@@ -48,6 +48,13 @@ NUAGE_TERMES = 40
 NUAGE_ARTICLES = 20
 FIN_OMBRE = "2026-12-12"  # fin de la période d'observation des détecteurs (deux semaines) ; décision de l'auteur ensuite
 PLACES_RESERVEES = 2      # places de brief réservées aux signaux faibles (validé par l'auteur), actives après FIN_OMBRE
+# Amendement du 2026-11-28 (20 h 20), avant tout bilan : la date d'un article du puits est sa date de PUBLICATION ;
+# les jours d'avant la mise en route de la collecte complète ne contiennent que quelques articles anciens (10 à 184
+# par jour, contre 2 382 le 27/11). Comparés à eux, tous les termes « montaient » (281 alertes le 27/11). L'historique
+# ne compte donc que les jours à partir de PUITS_DEBUT, et seulement ceux dont le volume atteint au moins la moitié de
+# celui du jour J (protection contre une panne de collecte). Seuils inchangés.
+PUITS_DEBUT = "2026-11-27"
+VOLUME_MIN_RELATIF = 0.5
 
 POIDS_TYPE = {"primaire_officielle": 4, "agence": 3, "ong_analyse": 3, "centre_recherche": 3, "presse_specialisee": 2,
               "revue_specialisee": 2, "media_public": 2, "presse_generaliste": 1, "blog_entreprise": 1,
@@ -89,6 +96,14 @@ def traites(jour: str) -> set[str]:
 def termes(r: dict) -> list[tuple[str, str]]:
     return ([(n, "nom") for n in r.get("n") or []] + [(p, "pays") for p in r.get("p") or []]
             + [(m, "matiere") for m in r.get("m") or []])
+
+
+def historique_valide(histo: list[dict], n_jour: int) -> list[dict]:
+    """Jours d'historique comparables au jour J (amendement du 2026-11-28) : à partir de PUITS_DEBUT, et d'un volume
+    au moins égal à VOLUME_MIN_RELATIF fois celui du jour J."""
+    vol = collections.Counter(r["j"] for r in histo)
+    bons = {d for d, n in vol.items() if d >= PUITS_DEBUT and n >= VOLUME_MIN_RELATIF * n_jour}
+    return [r for r in histo if r["j"] in bons]
 
 
 # ---------- 1. nuage ----------
@@ -240,7 +255,7 @@ def principal(argv=None) -> int:
     a = ap.parse_args(argv)
     j = date.fromisoformat(a.jour)
     rows_jour = puits.charger(j, j)
-    histo = puits.charger(j - timedelta(days=HISTO_JOURS), j - timedelta(days=1))
+    histo = historique_valide(puits.charger(j - timedelta(days=HISTO_JOURS), j - timedelta(days=1)), len(rows_jour))
     visibles = traites(a.jour)
     ouverts = compartiments_ouverts(a.jour)
     alertes = montee(rows_jour, histo, a.jour) + isole(rows_jour, ouverts) + inattendue(rows_jour, histo)

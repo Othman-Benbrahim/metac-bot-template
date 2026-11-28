@@ -44,3 +44,11 @@ def test_classement_une_histoire_une_fois_et_source_primaire():
               n=["FDA", "Leqembi Iqlik"])]
     out = c.classement(rows, set(), set(), et, 5)
     assert len(out) == 1 and out[0]["source"] == "fda.gov" and out[0]["sources_independantes"] == 2
+
+
+def test_historique_valide_exclut_le_rattrapage():
+    histo = [r("2026-11-20", f"https://o/{i}", "x") for i in range(10)] + \
+            [r("2026-11-28", f"https://p/{i}", "y") for i in range(900)] + \
+            [r("2026-11-29", f"https://q/{i}", "z") for i in range(100)]
+    ok = c.historique_valide(histo, 1000)
+    assert {x["j"] for x in ok} == {"2026-11-28"}
