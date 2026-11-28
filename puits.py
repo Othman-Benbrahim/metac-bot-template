@@ -11,6 +11,7 @@ Recherche : index plein texte SQLite (FTS5, intégré à Python) construit à la
 from __future__ import annotations
 
 import gzip
+import html
 import json
 import sqlite3
 from datetime import date, timedelta
@@ -34,7 +35,7 @@ def ajouter(lignes: list[dict], dossier: Path = DOSSIER) -> int:
     for l in lignes:
         if not l.get("lien") or not l.get("titre"):
             continue
-        r = {"j": l["jour"], "u": l["lien"][:500], "t": " ".join(l["titre"].split())[:300], "d": domaine(l["lien"]),
+        r = {"j": l["jour"], "u": l["lien"][:500], "t": " ".join(html.unescape(l["titre"]).split())[:300], "d": domaine(l["lien"]),
              "f": l.get("famille", ""), "p": sorted(l.get("pays") or []), "n": sorted(l.get("noms") or [])[:20],
              "m": sorted(l.get("matieres") or [])}
         if l.get("date_affichee"):   # pages sans flux : date montrée par la page (métadonnée)

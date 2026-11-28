@@ -16,3 +16,10 @@ def test_ajouter_et_chercher(tmp_path):
     r = puits.chercher("Ukraine ceasefire Putin", date(2026, 11, 27), dossier=tmp_path)
     assert [x["d"] for x in r] == ["reuters.com"]            # l'article du 5 décembre est après la date : exclu
     assert "texte" not in r[0] and r[0]["u"] == "https://www.reuters.com/a"
+
+
+def test_titre_entites_html_decodees(tmp_path):
+    import puits
+    puits.ajouter([{"jour": "2026-11-28", "lien": "https://a/1", "titre": "S&#xE9;n&#xE9;gal-Maroc &amp; CAF"}], tmp_path)
+    r = puits.charger(__import__("datetime").date(2026, 11, 28), __import__("datetime").date(2026, 11, 28), tmp_path)
+    assert r[0]["t"] == "Sénégal-Maroc & CAF"
