@@ -1,0 +1,350 @@
+{
+ "candidats": [
+  "COM@13",
+  "EME@13",
+  "POL@13",
+  "HIE@13"
+ ],
+ "contre_candidate": [
+  "POL@13"
+ ],
+ "mots": [
+  {
+   "carte": "HIE",
+   "strate": 13,
+   "intensite": "f",
+   "fait": "Au 13 novembre 2026 et dans les jours suivants, les médias ont rapporté qu'un vote formel au sein du Senate Democratic Caucus (vote par bulletin secret, majorité simple) déciderait qui sera le chef du caucus pour la 120e législature entre Chuck Schumer et Chris Van Hollen ; le résultat du vote déterminera la persistance ou non de la hiérarchie actuelle (réélection de Schumer).",
+   "objet": "élection du leader du Senate Democratic Caucus pour la 120e Congrès (résultat du vote interne)",
+   "source": "Axios (13/11/2026) ; AP News (novembre 2026)",
+   "source_url": "https://www.axios.com/2026/11/13/senate-democrats-van-hollen-schumer-election#:~:text=As%20House%20Democrats%20barrel%20toward,The%20winner%20will%20need%2029.",
+   "date_consultation": "2026-11-28",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "Axios, 13 novembre 2026, extrait",
+     "relation": "soutient",
+     "extrait": "The winner will need 29."
+    },
+    {
+     "localisation": "AP News, novembre 2026, 1er paragraphe",
+     "relation": "soutient",
+     "extrait": "The Democratic... race between Schumer and Van Hollen, with newly elected senators weighing who to support."
+    }
+   ],
+   "contre_observation": "Aucune observation fournie dans les résultats consultés n'annule l'existence d'un vote interne ; des discussions antérieures (2025) ont appelé au changement mais n'avaient pas abouti à un vote formel à ce moment-là.",
+   "portee": "marginale",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "deux organes de presse indépendants (Axios ; AP News) rendent compte du calendrier et des enjeux du vote interne"
+   },
+   "passage_support": [
+    {
+     "localisation": "Axios, 13/11/2026",
+     "relation": "soutient",
+     "extrait": "The winner will need 29."
+    },
+    {
+     "localisation": "AP News, novembre 2026",
+     "relation": "soutient",
+     "extrait": "The Democratic caucus faces a leadership choice between Schumer and Van Hollen..."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "La règle du caucus (élection interne par bulletin secret à la majorité simple) détermine formellement quel individu occupe la position de leader ; l'issue du vote confirme ou rompt la hiérarchie existante.",
+    "support": {
+     "type": "texte",
+     "reference": "rapports de presse contemporains décrivant la mécanique du vote interne (Axios ; AP News)",
+     "disponible_le": "2026-11-13"
+    },
+    "attendu": "un compte rendu officiel ou un reportage disant qui a obtenu la majorité simple dans le vote interne",
+    "contredirait": "l'absence d'un vote formel ou une règle de succession automatique empêchant un vote"
+   },
+   "option": {
+    "acteur": "Senate Democratic Caucus",
+    "avant": "déterminer le leader par un vote interne majoritaire",
+    "apres": "si Schumer obtient la majorité, la hiérarchie persiste ; sinon, elle change"
+   },
+   "a6": "COM@13 : → (les mobilisations externes peuvent influencer mais n'imposent pas la consigne de vote interne) ; EME@13 : → (pression émergente des nouveaux sénateurs vise directement la procédure du caucus) ; POL@13 : → (polarisation interne crée le clivage qui rend le vote contesté plutôt que consensuel)"
+  },
+  {
+   "carte": "POL",
+   "strate": 13,
+   "intensite": "f",
+   "fait": "Depuis début novembre 2026 la presse note un clivage au sein des sénateurs démocrates entre factions (centristes vs progressistes) exprimé publiquement lors du défi de Chris Van Hollen à Chuck Schumer, avec des déclarations publiques d'acteurs comme Bernie Sanders et Elissa Slotkin.",
+   "objet": "polarisation interne au sein du Senate Democratic Caucus autour du leadership",
+   "source": "Roll Call (10/11/2026) ; extraits d'articles contemporains cités dans les recherches",
+   "source_url": "https://rollcall.com/2026/11/10/rift-grows-among-senate-democrats-over-who-will-lead-in-majority/#:~:text=%23%23%20Rift%20grows%20among%20Senate,do%20that%20with%20Chuck%20Schumer.%E2%80%9D",
+   "date_consultation": "2026-11-28",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "Roll Call, 10 novembre 2026, chapeau",
+     "relation": "soutient",
+     "extrait": "Rift grows among Senate Democrats over who will lead in majority — senators call for 'bold direction' and debate Schumer's leadership."
+    }
+   ],
+   "contre_observation": "Des soutiens publics en faveur de l'incumbent ont aussi été rapportés (plusieurs sénateurs ont exprimé leur appui à Schumer), ce qui modère le pouvoir exclusif du clivage.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "unique",
+   "garantie": {
+    "mecanisme": "Des positions publiques et des appels de figures des deux bords structurent des alignements réciproques au sein du caucus.",
+    "support": {
+     "type": "texte",
+     "reference": "reportage Roll Call sur les divisions entre progressistes et centristes, 10/11/2026",
+     "disponible_le": "2026-11-10"
+    },
+    "attendu": "déclarations de soutien opposées et alignements publics de sénateurs identifiables sur deux pôles",
+    "contredirait": "une convergence générale d'appuis sans polarisation (trois camps stables)"
+   }
+  },
+  {
+   "carte": "COM",
+   "strate": 13,
+   "intensite": "f",
+   "fait": "Des organisations externes et coalitions (labour unions, groupes comme Indivisible et personnalités publiques) ont publiquement soutenu Chris Van Hollen et appelé les sénateurs à le soutenir, formant une coopération collective autour du projet de changement de leadership.",
+   "objet": "coalitions externes organisant pression pour un changement de leader",
+   "source": "The Hill (24/11/2026) ; extraits de reportages contemporains citant des endorsements d'organisations",
+   "source_url": "https://thehill.com/homenews/senate/6240220-celebs-endorse-van-hollen-majority-leader/#:~:text=by%20Finya%20Swai%20%2D%2011%2F24%2F26",
+   "date_consultation": "2026-11-28",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "The Hill, 24 novembre 2026, extrait",
+     "relation": "soutient",
+     "extrait": "Celebrities and outside groups urged senators to support Van Hollen for majority leader."
+    }
+   ],
+   "contre_observation": "Certaines organisations et donateurs ont appelé au maintien de Schumer, et des soutiens institutionnels traditionnels n'ont pas unanimement basculé.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "unique",
+   "garantie": {
+    "mecanisme": "des organisations forment une plate-forme commune d'appels publiques et d'endorsements, créant une pression coordonnée sur des sénateurs indécis",
+    "support": {
+     "type": "texte",
+     "reference": "reportage The Hill sur endorsements et pressions externes, 24/11/2026",
+     "disponible_le": "2026-11-24"
+    },
+    "attendu": "déclarations publiques, communiqués d'organisations et listes d'endorsements visant le résultat du vote interne",
+    "contredirait": "absence de coordination externe ou support dispersé sans action commune"
+   }
+  },
+  {
+   "carte": "EME",
+   "strate": 13,
+   "intensite": "f",
+   "fait": "Plusieurs nouveaux sénateurs élus en 2026 ont exprimé publiquement leur appui à Van Hollen et ont exercé une pression collective — signalant une coordination ascendante de la nouvelle cohorte plutôt que d'une consigne centrale préexistante.",
+   "objet": "pression organisée par la cohorte de nouveaux sénateurs en faveur d'un changement de leadership",
+   "source": "AP News (novembre 2026) ; NBC News (reportage 2026)",
+   "source_url": "https://apnews.com/article/schumer-vanhollen-majority-leader-progressives-new-senators-b7785d0b6aee5f4844f55b650a231f5d",
+   "date_consultation": "2026-11-28",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "AP News, novembre 2026, extrait",
+     "relation": "soutient",
+     "extrait": "Newly elected Democrats have been vocal about demanding change in leadership, backing Van Hollen."
+    }
+   ],
+   "contre_observation": "Ces nouveaux sénateurs restent en nombre limité par rapport à l'ensemble du caucus ; certains nouveaux élus se sont abstenus de prendre position publiquement.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "unique"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Le Senate Democratic Caucus élira-t-il Chuck Schumer comme leader pour la 120e législature lors du vote interne tenu avant le 2027-01-03 ?",
+   "si_oui": "HIE@13",
+   "si_non": "POL@13",
+   "resolution": "Un compte rendu officiel du résultat du vote interne publié par un média crédible (AP, Axios, NBC) ou un communiqué officiel du Senate Democratic Caucus indiquant qui a obtenu la majorité simple avant le 2027-01-03 répondrait.",
+   "justification": {
+    "oui": "La persistance de la hiérarchie est directement attestée par l'annonce officielle ou le reportage du résultat donnant la majorité à Schumer.",
+    "non": "Si le résultat indique qu'un autre sénateur (Van Hollen ou autre) a obtenu la majorité, cela signale une reconfiguration liée aux clivages (POL) plutôt qu'à la persistance."
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {},
+ "etat": "[2026-11-28 | 5 jours] HIÉRARCHIE@13[f] + POLARITÉ@13[f] + COMMUNAUTÉ@13[f] + ÉMERGENCE@13[f]",
+ "disponible_le": "2026-11-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "COM@13"
+   ],
+   "requete": "How often did pre-vote public endorsements by sitting senators determine the outcome of a U.S. Senate party caucus leadership election, 1990-2026?",
+   "executee": true,
+   "date_execution": "2026-11-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "COM@13"
+   ],
+   "requete": "Instances where a majority of public endorsements for an incumbent failed to prevent their loss in a U.S. Senate party leadership contest, 1990-2026?",
+   "executee": true,
+   "date_execution": "2026-11-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "COM@13",
+    "EME@13"
+   ],
+   "requete": "Comparative effect of collective pre-vote endorsements versus organized pressure from newly elected senators on incumbent re-election in U.S. Senate party leadership contests, 1990-2026.",
+   "executee": true,
+   "date_execution": "2026-11-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@13"
+   ],
+   "requete": "Cases where organized pressure from newly elected members or grassroots movements led to a change in the majority party's U.S. Senate leader, 1990-2026?",
+   "executee": true,
+   "date_execution": "2026-11-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@13"
+   ],
+   "requete": "Examples where organized pressure from new senators failed to change an incumbent U.S. Senate party leader, 1990-2026?",
+   "executee": true,
+   "date_execution": "2026-11-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@13",
+    "POL@13"
+   ],
+   "requete": "Comparative effect of organized pressure from new members versus factional polarization on outcomes of U.S. Senate party leadership elections, 1990-2026.",
+   "executee": true,
+   "date_execution": "2026-11-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@13"
+   ],
+   "requete": "Instances where intra-party polarization between centrist and progressive factions determined the result of a U.S. Senate party leadership election, 1990-2026?",
+   "executee": true,
+   "date_execution": "2026-11-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@13"
+   ],
+   "requete": "Cases where pronounced factional polarization within a party did not change the incumbent outcome in U.S. Senate leadership contests, 1990-2026?",
+   "executee": true,
+   "date_execution": "2026-11-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@13",
+    "COM@13"
+   ],
+   "requete": "Comparative impact of factional polarization versus collective endorsements on U.S. Senate party leadership election outcomes, 1990-2026.",
+   "executee": true,
+   "date_execution": "2026-11-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "COM@13",
+    "EME@13"
+   ],
+   "requete": "Which factor more often predicts incumbent retention in U.S. Senate leadership elections: pre-vote endorsements by sitting senators or organized pressure from newly elected members? Period 1990-2026.",
+   "executee": true,
+   "date_execution": "2026-11-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "COM@13",
+    "POL@13"
+   ],
+   "requete": "Which factor more often predicts incumbent retention in U.S. Senate leadership elections: pre-vote endorsements by sitting senators or intra-party factional polarization? Period 1990-2026.",
+   "executee": true,
+   "date_execution": "2026-11-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@13",
+    "POL@13"
+   ],
+   "requete": "Which factor more often predicts incumbent displacement in U.S. Senate leadership contests: organized pressure from newly elected members or factional polarization between centrists and progressives? Period 1990-2026.",
+   "executee": true,
+   "date_execution": "2026-11-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "HIÉRARCHIE@13 persiste",
+   "semantique": "continue",
+   "temporalite": "generique",
+   "resolution": "OUI si l'annonce officielle du Caucus démocrate du Sénat (ou un document officiel du Sénat) déclare Chuck Schumer élu leader pour le 120ᵉ Congrès ; NO/Other dans tous les autres cas (autre personne élue, absence d'élection, élection reportée hors fenêtre).",
+   "source_resolution": {
+    "emetteur": "Senate Democratic Caucus (democrats.senate.gov) ou le bureau du Sénat chargé de consigner les résultats officiels",
+    "document": "communiqué officiel du Caucus / procès-verbal ou communiqué du Sénat énonçant le résultat de l'élection du leader pour le 120ᵉ Congrès",
+    "regle_ambiguite": "la résolution suivra l'annonce officielle du Caucus ; à défaut d'annonce formelle avant le 03/12/2026, on considérera qu'aucune élection n'a eu lieu dans la fenêtre et on résoudra Other (donc pas OUI)."
+   },
+   "vue_exterieure": {
+    "frequence": 0.13157894736842105,
+    "classe_de_reference": "élections pour désigner le chef du Caucus démocrate du Sénat à l'entrée d’un nouveau Congrès (chaque élection compte comme un essai) ; on compte si le leader élu pour ce nouveau Congrès est la personne ciblée par la question",
+    "source": "Liste historique des leaders du Caucus démocrate du Sénat (Wikipedia: « List of Senate Democratic Leaders » / archives officielles du Senate Democrats)",
+    "periode": "1950-2026",
+    "disponible_le": "2026-11-28",
+    "classe_alternative": null,
+    "motif_sans_alternative": "la classe imposée correspond exactement à la définition de la question (sélections de leader à l'entrée d'un nouveau Congrès) ; aucune autre classe historique comparable, bien définie et préférable, n'a été fournie ou n'est nécessaire.",
+    "ecart_critere": "identique : la classe compte précisément les élections tenues pour établir le leader du Caucus démocrate au début d'un nouveau Congrès, ce qui est la condition de résolution."
+   }
+  }
+ ],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "POL@13",
+   "vers": "HIÉRARCHIE@13",
+   "extrait": "Pre-vote public endorsements by sitting senators determined the outcome of U.S. Senate party caucus leadership elections at least once between 1990 and 2026:",
+   "source": "https://en.wikipedia.org/wiki/1994_Senate_Democratic_Caucus_leadership_election#:~:text=1994%20Senate%20Democratic%20Caucus%20leadership,Call.%20Retrieved%20September%2019%2C%202026."
+  },
+  {
+   "instruction": "lien",
+   "de": "POL@13",
+   "vers": "HIÉRARCHIE@13",
+   "extrait": "Public endorsements played a significant role in this race as well.",
+   "source": "https://thehill.com/homenews/senate/6232111-senate-leadership-race-updates/#:~:text=%23%20Slotkin%20picks%20Van%20Hollen,Marylanders%20every%20day%2C%E2%80%9D%20he%20added."
+  },
+  {
+   "instruction": "lien",
+   "de": "COM@13",
+   "vers": "HIÉRARCHIE@13",
+   "extrait": "These new senators campaigned on promises of change and independence, and their organized pressure influenced the leadership race significantly.",
+   "source": "https://apnews.com/article/schumer-vanhollen-majority-leader-progressives-new-senators-b7785d0b6aee5f4844f55b650a231f5d"
+  },
+  {
+   "instruction": "bloque",
+   "de": "COM@13",
+   "extrait": "However, no formal challenge materialized, and Schumer retained his position",
+   "source": "https://www.wsj.com/politics/policy/chuck-schumer-democrat-leadership-replacement-talks-666f1d75#:~:text=Exclusive%20%7C%20Growing%20Frustration%20With,leadership%20position%2C%20according%20to%20people"
+  },
+  {
+   "instruction": "lien",
+   "de": "POL@13",
+   "vers": "HIÉRARCHIE@13",
+   "extrait": "Bernie Sanders and Elissa Slotkin publicly opposed Schumer's re-election, calling for a \"new generation of leadership\"",
+   "source": "https://www.foxnews.com/politics/bernie-sanders-wont-back-schumer-push-new-leadership-gains-steam#:~:text=%23%20Bernie%20Sanders%20says%20he,where%20we%E2%80%99re%20going%20to%20go.%22"
+  }
+ ]
+}
