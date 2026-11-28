@@ -46,6 +46,7 @@ MONTEE_PLANCHER = 0.25    # moyenne de référence plancher (un terme jamais vu 
 INATTENDUE_MIN_HISTO = 20  # une source doit avoir au moins 20 articles d'historique
 NUAGE_TERMES = 40
 NUAGE_ARTICLES = 20
+NUAGE_SOURCES_MIN = 2
 FIN_OMBRE = "2026-12-12"  # fin de la période d'observation des détecteurs (deux semaines) ; décision de l'auteur ensuite
 PLACES_RESERVEES = 2      # places de brief réservées aux signaux faibles (validé par l'auteur), actives après FIN_OMBRE
 # Amendement du 2026-11-28 (20 h 20), avant tout bilan : la date d'un article du puits est sa date de PUBLICATION ;
@@ -115,9 +116,12 @@ def nuage(rows: list[dict], visibles: set[str]) -> list[dict]:
             continue
         for t, ty in termes(r):
             par[(t, ty)].setdefault(r["u"], {"titre": r["t"], "lien": r["u"], "source": r.get("d", "")})
+    # 2026-11-28 : un terme n'entre dans le nuage que s'il est porté par au moins NUAGE_SOURCES_MIN sources
+    # différentes (un faux nom tiré d'un seul titre ou d'un seul site ne passe pas ; corroboration sans modèle)
+    par = {k: v for k, v in par.items() if len({a["source"] for a in v.values()}) >= NUAGE_SOURCES_MIN}
     tri = sorted(par.items(), key=lambda x: (-len(x[1]), x[0][0]))[:NUAGE_TERMES]
-    return [{"terme": t, "type": ty, "n": len(arts), "articles": list(arts.values())[:NUAGE_ARTICLES]}
-            for (t, ty), arts in tri]
+    return [{"terme": puits.nom_pays(t) if ty == "pays" else t, "type": ty, "n": len(arts),
+             "articles": list(arts.values())[:NUAGE_ARTICLES]} for (t, ty), arts in tri]
 
 
 # ---------- 2. détecteurs ----------

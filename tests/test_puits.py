@@ -23,3 +23,13 @@ def test_titre_entites_html_decodees(tmp_path):
     puits.ajouter([{"jour": "2026-11-28", "lien": "https://a/1", "titre": "S&#xE9;n&#xE9;gal-Maroc &amp; CAF"}], tmp_path)
     r = puits.charger(__import__("datetime").date(2026, 11, 28), __import__("datetime").date(2026, 11, 28), tmp_path)
     assert r[0]["t"] == "Sénégal-Maroc & CAF"
+
+
+def test_normaliser():
+    import puits
+    r = puits.normaliser({"j": "2026-11-28", "u": "https://www.bbc.co.uk/x", "t": "x", "d": "bbc.co.uk",
+                          "n": ["Green", "Airbus A350’s", "Espagne", "Russian", "Warum Lola Weippert", "Putin"],
+                          "p": ["FR"]})
+    assert r["n"] == ["Airbus A350", "Lola Weippert", "Putin"]
+    assert r["p"] == ["ES", "FR", "RU"]
+    assert r["type"] == "media_public"

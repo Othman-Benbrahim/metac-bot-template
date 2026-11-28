@@ -6,12 +6,15 @@ def r(j, u, t, d="ex.org", n=(), p=(), m=()):
 
 
 def test_nuage_exclut_les_articles_traites():
-    rows = [r("2026-12-01", "https://a/1", "Titre un", n=["Pezeshkian"]),
-            r("2026-12-01", "https://a/2", "Titre deux", n=["Pezeshkian"]),
-            r("2026-12-01", "https://a/3", "Titre trois", n=["Pezeshkian"])]
+    rows = [r("2026-12-01", "https://a/1", "Titre un", d="a.org", n=["Pezeshkian"]),
+            r("2026-12-01", "https://a/2", "Titre deux", d="b.org", n=["Pezeshkian"]),
+            r("2026-12-01", "https://a/3", "Titre trois", d="c.org", n=["Pezeshkian"]),
+            r("2026-12-01", "https://a/4", "Titre quatre", d="a.org", n=["Fauxnom"]),
+            r("2026-12-01", "https://a/5", "Titre cinq", d="a.org", n=["Fauxnom"])]
     nu = c.nuage(rows, {"https://a/3"})
     assert nu[0]["terme"] == "Pezeshkian" and nu[0]["n"] == 2
     assert {x["lien"] for x in nu[0]["articles"]} == {"https://a/1", "https://a/2"}
+    assert all(x["terme"] != "Fauxnom" for x in nu)      # une seule source : pas dans le nuage
 
 
 def test_montee_respecte_la_chauffe_et_les_seuils():
