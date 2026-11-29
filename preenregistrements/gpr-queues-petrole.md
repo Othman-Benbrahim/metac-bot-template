@@ -52,8 +52,8 @@ Fichier lu : `data_gpr_daily_recent.xls` (15 302 jours, 1985-01-01 → 2026-11-2
 apprentissage, 294 test). **β choisi = 0 : le GPR n'améliore pas la perte sur l'apprentissage, donc pas d'effet, pas de
 test ; critère non atteint.** Perte M0 : 0,546 (apprentissage), 0,523 (test). Même issue pour la variante « montée »
 (r₂, rapportée à la moyenne 90 jours, donc moins portée au-dessus de 1) et pour le WTI (β = 0, M0 0,547 et 0,498).
-Lecture : sur des seuils à ±10 % à un mois, la volatilité réalisée sur 30 jours absorbe déjà ce que le GPR annonce ;
-élargir σ quand le GPR monte coûte plus qu'il ne rapporte. Limite : β n'était cherché que dans [0 ; 1] et le rapport au
-niveau (médiane) est le plus souvent au-dessus de 1 ; le test dit « élargir avec le GPR n'aide pas », pas « le GPR ne
+Lecture (non mesurée) : la volatilité réalisée sur 30 jours absorbe peut-être déjà ce que le GPR annonce. Limites :
+β n'était cherché que dans [0 ; 1] ; la répartition du rapport r autour de 1 n'a pas été enregistrée (le fichier ne garde
+que les pertes) ; le test dit « élargir avec le GPR n'aide pas », pas « le GPR ne
 contient rien » (l'étude Zenodo regarde les quantiles extrêmes au jour, pas des seuils à ±10 % à un mois).
 **Piste close pour la brique**, consignée.
