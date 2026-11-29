@@ -14,7 +14,9 @@ from functools import lru_cache
 import httpx
 
 URL = "https://api.api-ninjas.com/v1/commodityprice"
-NOMS = {"DCOILBRENTEU": "brent_crude_oil"}            # série FRED → nom API Ninjas
+NOMS = {"DCOILBRENTEU": "brent_crude_oil",              # série FRED → nom API Ninjas
+        # 2026-11-29 (avenant 2, seuils-de-prix-wti.md) : contrat CL du NYMEX (WTI), offre gratuite vérifiée sur la page de l'API
+        "DCOILWTICO": "crude_oil"}
 
 
 @lru_cache(maxsize=16)

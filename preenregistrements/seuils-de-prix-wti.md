@@ -58,3 +58,18 @@ Défauts mineurs, consignés sans changer les règles de lecture (ce qui demande
    utilisait des prix plus frais que ceux du bot (limite déjà présente pour le Brent).
 4. Échéance non lue pour « in <mois> » : décalage d'un jour possible.
 5. Tests ajoutés pour 1 et 2 (comportement actuel figé, pour voir tout changement futur).
+
+## Avenant 2 : cours frais du WTI (2026-11-29, 10 h, décision de l'auteur « On fait les deux »)
+Constat de la relecture : sans secours, la brique WTI se tait dès que le dernier prix FRED a plus de 5 jours. Source
+déjà validée le 2026-11-24 (API Ninjas, offre gratuite, dernier règlement journalier). Nom vérifié sur la page de l'API
+(api-ninjas.com/api/commodityprice) : `crude_oil`, contrat racine CL (NYMEX, WTI), disponible en offre gratuite.
+Changement : `cours_frais.NOMS["DCOILWTICO"] = "crude_oil"` ; mêmes règles que le Brent (cours admis seulement s'il date
+d'avant la date d'information, à 5 jours au plus ; volatilité toujours tirée de FRED). Pas de banc possible : l'offre
+gratuite n'a pas d'historique ; c'est la règle déjà appliquée au Brent depuis le 24/11. Écart connu : le dernier prix
+devient un contrat à terme proche (CL) alors que la volatilité vient du comptant (EIA) ; pour les questions « Crude Oil
+(CL) », c'est le contrat même du critère. Relecture indépendante avant de dire « prêt ».
+Relecture indépendante (2026-11-29, 10 h 35) : « prêt », rien de bloquant. Mineurs, déjà vrais pour le Brent : le cours
+du jour même est admis (écart 0) alors que FRED exige une date strictement antérieure (pas de regard vers l'avant en
+direct, l'API ne renvoie qu'un prix publié) ; `source_prix` peut garder un espace si l'API omet le contrat ; libellés
+encore « Brent » ou « (FRED) » dans le workflow et `dossier_interne.py` ; petit écart de niveau CL / comptant EIA pour les
+questions réglées sur le comptant.

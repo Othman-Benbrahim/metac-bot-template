@@ -75,7 +75,7 @@ therecord.media,presse_specialisee,US,en,Recorded Future,cybersécurité ; propr
 tsa-algerie.com,presse_generaliste,DZ,fr,privé,presse nationale
 unwomen.org,primaire_officielle,international,en,ONU Femmes,organisation internationale
 who.int,primaire_officielle,international,en,OMS,organisation internationale
-securitycouncilreport.org,ong_analyse,international,en,"Security Council Report (fondations et États donateurs)",suivi du Conseil de sécurité de l'ONU
+securitycouncilreport.org,ong_analyse,international,en,Security Council Report (fondations et États donateurs),suivi du Conseil de sécurité de l'ONU
 crisisgroup.org,ong_analyse,international,en,"International Crisis Group (États, fondations, entreprises)",analyse des conflits ; CrisisWatch mensuel
 ec.europa.eu,primaire_officielle,UE,en,Commission européenne,communiqués et décisions
 economictimes.indiatimes.com,presse_specialisee,IN,en,"Times Group (Bennett, Coleman & Co.)",économie
@@ -94,7 +94,7 @@ abc.net.au,media_public,AU,en,Australian Broadcasting Corporation (État),
 prothomalo.com,presse_generaliste,BD,bn,Transcom Group,
 folha.uol.com.br,presse_generaliste,BR,pt,Grupo Folha,
 uol.com.br,agregateur,BR,pt,Grupo Folha,portail
-brasilwire.com,ong_media,BR,en,à compléter,site militant de gauche
+brasilwire.com,ong_media,BR,en,"indépendant (dons Patreon ; ni publicité ni fondations, selon sa page À propos)",site militant de gauche
 globalnews.ca,presse_generaliste,CA,en,Corus Entertainment,
 lapresse.ca,presse_generaliste,CA,fr,Structure sans but lucratif (fiducie),
 france24.com,media_public,FR,en/fr,France Médias Monde (État),audiovisuel extérieur de la France
@@ -116,8 +116,8 @@ internazionale.it,revue_specialisee,IT,it,Internazionale SpA,revue de presse int
 asahi.com,presse_generaliste,JP,ja,Asahi Shimbun Company,
 reforma.com,presse_generaliste,MX,es,Grupo Reforma,
 elfinanciero.com.mx,presse_specialisee,MX,es,Grupo Multimedios,économie
-mexiconewsdaily.com,presse_generaliste,MX,en,à compléter,anglophone
-dailypost.ng,presse_generaliste,NG,en,à compléter,
+mexiconewsdaily.com,presse_generaliste,MX,en,Tavana LLC (reprise par Travis Bembenek en 2022),anglophone
+dailypost.ng,presse_generaliste,NG,en,Daily Post Media Ltd,
 premiumtimesng.com,presse_generaliste,NG,en,Premium Times Services,presse d'enquête
 tribune.com.pk,presse_generaliste,PK,en,Lakson Group (Express Media),
 nation.com.pk,presse_generaliste,PK,en,Nawa-i-Waqt Group,
@@ -129,7 +129,7 @@ newsweek.pl,presse_generaliste,PL,pl,Ringier Axel Springer Polska,
 gazetaprawna.pl,presse_specialisee,PL,pl,Infor PL,droit et économie
 rp.pl,presse_generaliste,PL,pl,Gremi Media,
 rmf24.pl,presse_generaliste,PL,pl,Bauer Media,
-gazeta.ru,presse_generaliste,RU,ru,à compléter,presse russe sous contrôle de l'État
+gazeta.ru,presse_generaliste,RU,ru,"Rambler Media Group (Sberbank, État russe, depuis 2020)",presse russe sous contrôle de l'État
 rg.ru,media_d_etat,RU,ru,Gouvernement russe,journal officiel du gouvernement
 rt.com,media_d_etat,RU,en,État russe (TV-Novosti),média d'État ; sanctionné dans l'UE
 citizen.co.za,presse_generaliste,ZA,en,Caxton,
@@ -151,7 +151,7 @@ fast.ai,centre_recherche,US,en,fast.ai (sans but lucratif),
 mistral.ai,blog_entreprise,FR,en,Mistral AI,
 fda.gov,primaire_officielle,US,en,FDA (État fédéral),autorisations de médicaments
 ema.europa.eu,primaire_officielle,UE,en,Agence européenne des médicaments,autorisations de médicaments
-scotusblog.com,presse_specialisee,US,en,à compléter,référence sur la Cour suprême
+scotusblog.com,presse_specialisee,US,en,"Dispatch Media (The Dispatch), depuis avril 2025",référence sur la Cour suprême
 congress.gov,primaire_officielle,US,en,Bibliothèque du Congrès,procédure législative
 bills.parliament.uk,primaire_officielle,GB,en,Parlement britannique,procédure législative
 govinfo.gov,primaire_officielle,US,en,Imprimerie fédérale (GPO),"lois, Federal Register"
@@ -164,3 +164,6 @@ nobelprize.org,primaire_officielle,SE,en,Fondation Nobel,annonces des prix
 asp.icc-cpi.int,primaire_officielle,international,en,Assemblée des États parties de la CPI,
 icj-cij.org,primaire_officielle,international,en/fr,Cour internationale de justice (ONU),
 electionguide.org,ong_analyse,international,en,IFES (fonds publics et privés),calendrier des élections
+redir.folha.com.br,presse_generaliste,BR,pt,Grupo Folha,redirection des liens du flux Folha (même éditeur que folha.uol.com.br)
+rt-english.com,media_d_etat,RU,en,État russe (TV-Novosti),domaine des liens du flux officiel rt.com/rss (constaté dans le puits) ; sanctionné dans l'UE
+franceinfo.fr,media_public,FR,fr,"France Télévisions, Radio France, France Médias Monde, INA (État)",service public de l'information

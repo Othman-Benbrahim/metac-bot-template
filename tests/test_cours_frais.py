@@ -29,3 +29,12 @@ def test_sans_cle_silence(monkeypatch):
     monkeypatch.delenv("API_NINJAS_KEY", raising=False)
     cf.dernier.cache_clear()
     assert spx.estimer(T, "2026-11-24", "2026-11-27") is None
+
+
+def test_wti_cours_frais(monkeypatch):
+    """Avenant 2 (2026-11-29) : le WTI a son secours (crude_oil, contrat CL du NYMEX), mêmes règles de fraîcheur."""
+    assert cf.NOMS["DCOILWTICO"] == "crude_oil"
+    _fred(monkeypatch, "2026-11-17")
+    monkeypatch.setattr(cf, "dernier", lambda s: {"jour": "2026-11-23", "prix": 70.0, "contrat": "F27", "bourse": "NYMEX"} if s == "DCOILWTICO" else None)
+    e = spx.estimer("Will Crude Oil (CL) hit (HIGH) $90 by December 31, 2026?", "2026-11-24", "2026-12-31")
+    assert e and e["actif"] == "DCOILWTICO" and e["dernier_prix"] == 70.0 and "API Ninjas" in e["source_prix"]
