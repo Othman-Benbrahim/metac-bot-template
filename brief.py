@@ -92,6 +92,22 @@ def items_flux(xml: bytes) -> list[dict]:
     return out
 
 
+def date_iso(brut: str) -> str | None:
+    """Date de publication du flux (RFC 822 ou ISO 8601) en AAAA-MM-JJ ; None si illisible (2026-11-29)."""
+    if not brut:
+        return None
+    from email.utils import parsedate_to_datetime
+    try:
+        return parsedate_to_datetime(brut).date().isoformat()
+    except (TypeError, ValueError, IndexError):
+        pass
+    try:
+        return dt.datetime.fromisoformat(brut.strip().replace("Z", "+00:00")).date().isoformat()
+    except ValueError:
+        m = re.match(r"(\d{4}-\d{2}-\d{2})", brut.strip())
+        return m.group(1) if m else None
+
+
 def texte_page(brut: str) -> str:
     t = re.sub(r"(?is)<(script|style|nav|header|footer|aside|form)[^>]*>.*?</\1>", " ", brut)
     t = re.sub(r"(?s)<[^>]+>", " ", t)
@@ -356,7 +372,7 @@ def traiter(item: dict, routage, noms: dict, aujourdhui: str, appel=None, lecteu
     return {"url": url, "statut": "ok", "fichier": f"{aujourdhui}/{nom}.md", "modele": modele, "page_lue": page_lue,
             "media": media, "classe": sp.classe(url, item["titre"]), "titre_source": item["titre"],
             "brief": b, "compartiments": b["compartiments"], "mots": len(md.split()), "echecs_relais": list(ESSAIS),
-            "pays": sorted(pays_b)}
+            "pays": sorted(pays_b), "publie": date_iso(item.get("date", ""))}
 
 
 def principal() -> int:

@@ -55,3 +55,11 @@ def test_historique_valide_exclut_le_rattrapage():
             [r("2026-11-29", f"https://q/{i}", "z") for i in range(100)]
     ok = c.historique_valide(histo, 1000)
     assert {x["j"] for x in ok} == {"2026-11-28"}
+
+
+def test_isole_une_alerte_par_article(monkeypatch):
+    """2026-11-29 : un article seul sur trois compartiments ouverts sort une fois, compartiments réunis."""
+    monkeypatch.setattr(c, "_rattacher", lambda t: {"a:x", "b:y", "c:z"} if "Fed" in t else set())
+    rows = [r("2026-12-01", "https://a/1", "Fed holds rates")]
+    out = c.isole(rows, {"a:x", "b:y", "c:z"})
+    assert len(out) == 1 and out[0]["compartiments"] == ["a:x", "b:y", "c:z"] and out[0]["terme"] == "a:x, b:y, c:z"

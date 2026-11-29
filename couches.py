@@ -175,8 +175,16 @@ def isole(rows_jour: list[dict], ouverts: set) -> list[dict]:
     for r in rows_jour:
         for c in _rattacher(r["t"]) & ouverts:
             par_comp[c].append(r)
-    return [{"detecteur": "isole", "terme": c, "type": "compartiment", "titre": rs[0]["t"], "lien": rs[0]["u"],
-             "source": rs[0].get("d", "")} for c, rs in par_comp.items() if len(rs) == 1]
+    # 2026-11-29 : un article seul sur plusieurs compartiments = une seule alerte (il sortait en double ou en triple)
+    par_lien: dict[str, dict] = {}
+    for c, rs in sorted(par_comp.items()):
+        if len(rs) == 1:
+            a = par_lien.setdefault(rs[0]["u"], {"detecteur": "isole", "type": "compartiment", "titre": rs[0]["t"],
+                                                 "lien": rs[0]["u"], "source": rs[0].get("d", ""), "compartiments": []})
+            a["compartiments"].append(c)
+    for a in par_lien.values():
+        a["terme"] = ", ".join(a["compartiments"])
+    return list(par_lien.values())
 
 
 def _famille(titre: str) -> str:

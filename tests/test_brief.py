@@ -110,3 +110,10 @@ def test_cabinet_maison_blanche():
     r = ce.cabinet_maison_blanche(html)
     assert [(x["nom"], x["poste"]) for x in r] == [("Scott Bessent", "Secretary of the Treasury"), ("Todd Blanche", "Attorney General"),
                                                    ("John Ratcliffe", "Director of the Central Intelligence Agency")]
+
+
+def test_date_iso_du_flux():
+    import brief
+    assert brief.date_iso("Thu, 13 Nov 2026 10:00:00 +0000") == "2026-11-13"
+    assert brief.date_iso("2026-11-13T22:30:00Z") == "2026-11-13"
+    assert brief.date_iso("") is None and brief.date_iso("hier") is None
