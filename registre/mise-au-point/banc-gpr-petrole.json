@@ -1,0 +1,172 @@
+{
+ "preenregistrement": "gpr-queues-petrole.md",
+ "fichier_gpr": "data_gpr_daily_recent.xls",
+ "gpr_jours": 15302,
+ "gpr_periode": [
+  "1985-01-01",
+  "2026-11-23"
+ ],
+ "critere_brent": {
+  "beta": 0.0,
+  "n_apprentissage": 300,
+  "n_test": 294,
+  "perte_apprentissage": {
+   "M0": 0.5462,
+   "MG": 0.5462
+  },
+  "perte_test": {
+   "M0": 0.523,
+   "MG": 0.523
+  },
+  "ecart_test_MG_moins_M0": 0.0,
+  "intervalle_90": [
+   0.0,
+   0.0
+  ],
+  "atteint": false,
+  "queues": {
+   "grand_mouvement": {
+    "n": 160,
+    "ecart": 0.0
+   },
+   "autres": {
+    "n": 134,
+    "ecart": 0.0
+   }
+  }
+ },
+ "brent": {
+  "serie": "DCOILBRENTEU",
+  "origines": 594,
+  "periode": [
+   "2015-01-02",
+   "2026-11-24"
+  ],
+  "niveau_critere": {
+   "beta": 0.0,
+   "n_apprentissage": 300,
+   "n_test": 294,
+   "perte_apprentissage": {
+    "M0": 0.5462,
+    "MG": 0.5462
+   },
+   "perte_test": {
+    "M0": 0.523,
+    "MG": 0.523
+   },
+   "ecart_test_MG_moins_M0": 0.0,
+   "intervalle_90": [
+    0.0,
+    0.0
+   ],
+   "atteint": false,
+   "queues": {
+    "grand_mouvement": {
+     "n": 160,
+     "ecart": 0.0
+    },
+    "autres": {
+     "n": 134,
+     "ecart": 0.0
+    }
+   }
+  },
+  "montee_rapporte": {
+   "beta": 0.0,
+   "n_apprentissage": 300,
+   "n_test": 294,
+   "perte_apprentissage": {
+    "M0": 0.5462,
+    "MG": 0.5462
+   },
+   "perte_test": {
+    "M0": 0.523,
+    "MG": 0.523
+   },
+   "ecart_test_MG_moins_M0": 0.0,
+   "intervalle_90": [
+    0.0,
+    0.0
+   ],
+   "atteint": false,
+   "queues": {
+    "grand_mouvement": {
+     "n": 160,
+     "ecart": 0.0
+    },
+    "autres": {
+     "n": 134,
+     "ecart": 0.0
+    }
+   }
+  }
+ },
+ "wti_rapporte": {
+  "serie": "DCOILWTICO",
+  "origines": 584,
+  "periode": [
+   "2015-01-02",
+   "2026-11-24"
+  ],
+  "niveau_critere": {
+   "beta": 0.0,
+   "n_apprentissage": 294,
+   "n_test": 290,
+   "perte_apprentissage": {
+    "M0": 0.5468,
+    "MG": 0.5468
+   },
+   "perte_test": {
+    "M0": 0.4981,
+    "MG": 0.4981
+   },
+   "ecart_test_MG_moins_M0": 0.0,
+   "intervalle_90": [
+    0.0,
+    0.0
+   ],
+   "atteint": false,
+   "queues": {
+    "grand_mouvement": {
+     "n": 150,
+     "ecart": 0.0
+    },
+    "autres": {
+     "n": 140,
+     "ecart": 0.0
+    }
+   }
+  },
+  "montee_rapporte": {
+   "beta": 0.0,
+   "n_apprentissage": 294,
+   "n_test": 290,
+   "perte_apprentissage": {
+    "M0": 0.5468,
+    "MG": 0.5468
+   },
+   "perte_test": {
+    "M0": 0.4981,
+    "MG": 0.4981
+   },
+   "ecart_test_MG_moins_M0": 0.0,
+   "intervalle_90": [
+    0.0,
+    0.0
+   ],
+   "atteint": false,
+   "queues": {
+    "grand_mouvement": {
+     "n": 150,
+     "ecart": 0.0
+    },
+    "autres": {
+     "n": 140,
+     "ecart": 0.0
+    }
+   }
+  }
+ },
+ "source": "Caldara et Iacoviello (2022), AER 112(4) ; matteoiacoviello.com/gpr.htm (CC BY)",
+ "note": "perte log moyenne sur 4 questions par origine ; MG − M0 < 0 : le GPR aide ; aucune cote de marché"
+}
