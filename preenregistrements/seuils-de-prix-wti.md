@@ -46,5 +46,15 @@ Sortie : `registre/mise-au-point/seuils-prix-petrole.json`. Sous-ensemble pétro
 « exceed … in 2021 »…). **M − I = −0,2978, intervalle à 90 % [−0,4643 ; −0,1217] : critère atteint** (l'intervalle exclut
 même 0). Rapporté : σ × 1,5 → −0,2869 ; questions « touche » résolues oui : 4, dont 2 avec p_M < 0,5 (biais attendu des
 plus hauts de séance, pas assez de cas pour corriger). Ensemble hors actions avec le WTI : 148 lignes, M − I = −0,2112
-[−0,273 ; −0,149] (le 20/11 : −0,2062 sur 138). La porte reste fermée (`PETROLE_WTI_DANS_LE_BOT = False`) jusqu'au verdict de
-la relecture indépendante.
+[−0,273 ; −0,149] (le 20/11 : −0,2062 sur 138). Porte ouverte après relecture.
+
+## Relecture indépendante (2026-11-29, 10 h 20) : « prêt », aucun défaut bloquant
+Défauts mineurs, consignés sans changer les règles de lecture (ce qui demanderait un nouveau préenregistrement) :
+1. « hit (LOW) » : le motif BAS ne connaît pas « low », le sens est lu « au-dessus ». Sans effet sur la probabilité
+   (toucher est symétrique), mais le commentaire posté écrit « above ».
+2. « close above … before la fin de 2023 » est classé « à la date » (mot close) au lieu de « touche » : une ligne sur 12,
+   M − I passerait d'environ −0,298 à −0,286 ; verdict inchangé. Même règle que le calibrage du 20/11.
+3. Fraîcheur : pas de cours frais pour le WTI, la brique se tait dès que le dernier prix FRED a plus de 5 jours ; le banc
+   utilisait des prix plus frais que ceux du bot (limite déjà présente pour le Brent).
+4. Échéance non lue pour « in <mois> » : décalage d'un jour possible.
+5. Tests ajoutés pour 1 et 2 (comportement actuel figé, pour voir tout changement futur).

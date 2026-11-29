@@ -38,7 +38,7 @@ ACTIONS = {
 for _s, _rx in ACTIONS.items():
     ACTIFS[_s] = (re.compile(_rx, re.I), 252)
 ACTIONS_DANS_LE_BOT = False
-PETROLE_WTI_DANS_LE_BOT = False   # avenant WTI (seuils-de-prix-wti.md) : critère atteint (−0,298) ; ouverte après relecture indépendante
+PETROLE_WTI_DANS_LE_BOT = True    # avenant WTI (seuils-de-prix-wti.md) : critère atteint (−0,298), relecture indépendante « prêt » le 2026-11-29
 
 
 def phi(x: float) -> float:

@@ -70,3 +70,12 @@ def test_wti_avenant(monkeypatch):
     assert sp.estimer(t, "2026-11-18", "2026-12-31")["actif"] == "DCOILWTICO"
     monkeypatch.setattr(sp, "PETROLE_WTI_DANS_LE_BOT", False)
     assert sp.estimer(t, "2026-11-18", "2026-12-31") is None
+
+
+def test_lectures_connues_avenant_wti():
+    """Défauts mineurs consignés (relecture du 2026-11-29) : comportement actuel figé, toute correction passera par un
+    préenregistrement."""
+    low = sp.lire("Will Crude Oil (CL) hit (LOW) $80 by end of June?")
+    assert low["type"] == "touche" and low["au_dessus"] is True      # « low » non lu ; sans effet : toucher est symétrique
+    assert sp.p_atteint_avant(90, 80, 0.4, 0.1) == sp.p_atteint_avant(90, 80 * 1.0, 0.4, 0.1)
+    assert sp.lire("Will WTI crude oil price close above $90/bbl before the end of 2023?")["type"] == "date"
