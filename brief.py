@@ -108,6 +108,16 @@ def date_iso(brut: str) -> str | None:
         return m.group(1) if m else None
 
 
+FRAICHEUR_JOURS = 3   # 2026-11-29 (décision de l'auteur, 21 h 58) : Metaculus se joue sur les faits récents
+
+
+def trop_ancien(brut: str, aujourdhui: str) -> bool:
+    """Article publié plus de FRAICHEUR_JOURS avant le jour de traitement : écarté du choix des briefs (il reste dans le
+    puits). Sans date lisible, l'article est gardé."""
+    d = date_iso(brut)
+    return bool(d) and (dt.date.fromisoformat(aujourdhui) - dt.date.fromisoformat(d)).days > FRAICHEUR_JOURS
+
+
 def texte_page(brut: str) -> str:
     t = re.sub(r"(?is)<(script|style|nav|header|footer|aside|form)[^>]*>.*?</\1>", " ", brut)
     t = re.sub(r"(?s)<[^>]+>", " ", t)
@@ -407,6 +417,8 @@ def principal() -> int:
                     print("flux illisible :", flux, type(ex).__name__)
             files[fam] = []
             for x in pris:
+                if trop_ancien(x.get("date", ""), aujourdhui):
+                    continue
                 t = x["titre"] + " " + x["resume"]
                 comps = candidats(t, routage)
                 if comps:

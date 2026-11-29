@@ -39,7 +39,14 @@ DELAI_JOURS = {"seconde": 0, "secondes": 0, "minutes": 0, "heures": 0.1, "soiré
 FORCE = {"forte": 3, "moyenne": 2, "faible": 1}
 
 
+CASSE_NOMS_COURTS = False   # activé après relecture indépendante
+
+
 def _motif(t: str):
+    # 2026-11-29 (décision de l'auteur, 21 h 58) : un terme court (4 lettres au plus) qui porte une majuscule est un nom
+    # propre (Fed, Meta, Musk, Grok…) ; il ne rattache que tel quel ou tout en capitales (« fed » = nourrir, « musk » = musc)
+    if CASSE_NOMS_COURTS and len(t) <= 4 and any(c.isupper() for c in t) and not t.isupper():
+        return re.compile(r"(?<![\w-])(?:" + re.escape(t) + "|" + re.escape(t.upper()) + r")(?![\w-])")
     return re.compile(r"(?<![\w-])" + re.escape(t) + r"(?![\w-])", 0 if (t.isupper() and len(t) <= 4) else re.I)
 
 
