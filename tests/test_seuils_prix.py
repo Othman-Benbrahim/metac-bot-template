@@ -52,3 +52,21 @@ def test_quantiles_et_fourchette(monkeypatch):
     f = sp.fourchette("What will the Nasdaq Composite (^IXIC) close at on Friday, November 27, 2026?", "2026-11-18", "2026-11-27")
     assert f and len(f["percentiles"]) == 6
     assert sp.fourchette("What will Nvidia's (NVDA) closing share price be on Friday, November 27, 2026?", "2026-11-18", "2026-11-27") is None
+
+
+def test_wti_avenant(monkeypatch):
+    """0.10.523 : WTI et « Crude Oil (CL) » reconnus ; Brent + WTI dans le même titre reste ambigu ; fourchettes inchangées."""
+    import math
+    assert sp.actif("Will WTI Crude Oil (WTI) hit (HIGH) $110 in April?") == "DCOILWTICO"
+    assert sp.actif("Will Crude Oil (CL) hit (LOW) $80 by end of June?") == "DCOILWTICO"
+    assert sp.actif("Will Brent or WTI close above $90?") is None
+    assert sp.actif("Will Brent crude oil close above $100?") == "DCOILBRENTEU"
+    assert "DCOILWTICO" not in sp.FAMILLE_FOURCHETTES
+    pts = [(f"2026-10-{d:02d}", 60 * math.exp(0.01 * ((-1) ** d))) for d in range(1, 32)] + \
+          [(f"2026-11-{d:02d}", 60 * math.exp(0.01 * ((-1) ** d))) for d in range(1, 18)]
+    monkeypatch.setattr(sp, "series", lambda: {"DCOILWTICO": pts})
+    t = "Will WTI crude oil hit $90 by December 31, 2026?"
+    monkeypatch.setattr(sp, "PETROLE_WTI_DANS_LE_BOT", True)
+    assert sp.estimer(t, "2026-11-18", "2026-12-31")["actif"] == "DCOILWTICO"
+    monkeypatch.setattr(sp, "PETROLE_WTI_DANS_LE_BOT", False)
+    assert sp.estimer(t, "2026-11-18", "2026-12-31") is None

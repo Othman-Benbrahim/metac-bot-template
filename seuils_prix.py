@@ -16,6 +16,8 @@ ACTIFS = {  # motif du titre → (série FRED, jours de cotation par an)
     "CBBTCUSD": (re.compile(r"\b(bitcoin|btc)\b", re.I), 365),
     "CBETHUSD": (re.compile(r"\b(ethereum|ether|eth)\b", re.I), 365),
     "DCOILBRENTEU": (re.compile(r"\bbrent\b", re.I), 252),
+    # 0.10.523 (avenant seuils-de-prix-wti.md) : WTI au comptant (EIA via FRED) ; « Crude Oil (CL) » = contrat NYMEX sur le WTI
+    "DCOILWTICO": (re.compile(r"\bwti\b|\bcrude oil \(cl\)", re.I), 252),
     "NASDAQCOM": (re.compile(r"\bnasdaq\b(?!\s*(ticker|:|-?listed))(?!.{0,40}\bper share\b)", re.I), 252),
     "SP500": (re.compile(r"\b(s&p ?500|spx)\b", re.I), 252),
     "DJIA": (re.compile(r"\bdow jones\b|\bdjia\b", re.I), 252),
@@ -36,6 +38,7 @@ ACTIONS = {
 for _s, _rx in ACTIONS.items():
     ACTIFS[_s] = (re.compile(_rx, re.I), 252)
 ACTIONS_DANS_LE_BOT = False
+PETROLE_WTI_DANS_LE_BOT = False   # avenant WTI (seuils-de-prix-wti.md) : critère atteint (−0,298) ; ouverte après relecture indépendante
 
 
 def phi(x: float) -> float:
@@ -136,7 +139,8 @@ def estimer(titre: str, jour: str, fin: str) -> dict | None:
     """Probabilité du modèle pour une question de seuil de prix, à la date d'information `jour`, échéance `fin`
     (AAAA-MM-JJ). None si la question n'est pas reconnue ou si les prix manquent ou sont trop anciens."""
     q = lire(titre)
-    if not q or not fin or fin <= jour or (q["actif"] in ACTIONS and not ACTIONS_DANS_LE_BOT):
+    if not q or not fin or fin <= jour or (q["actif"] in ACTIONS and not ACTIONS_DANS_LE_BOT) \
+            or (q["actif"] == "DCOILWTICO" and not PETROLE_WTI_DANS_LE_BOT):
         return None
     e = etat(q["actif"], jour, 30)
     pts = [j for j, _ in points(q["actif"]) if j < jour]

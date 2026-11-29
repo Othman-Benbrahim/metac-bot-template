@@ -1,0 +1,201 @@
+{
+ "avenant": "seuils-de-prix-wti.md",
+ "critere_petrole_M_moins_I": {
+  "n": 12,
+  "questions_distinctes": 11,
+  "moyenne": -0.2978,
+  "intervalle_90": [
+   -0.4643,
+   -0.1217
+  ],
+  "atteint": true
+ },
+ "rapporte": {
+  "par_actif_et_type": {
+   "DCOILBRENTEU date": {
+    "n": 1,
+    "M": 0.4677,
+    "I": 0.6931
+   },
+   "DCOILBRENTEU touche": {
+    "n": 1,
+    "M": 0.1307,
+    "I": 0.6931
+   },
+   "DCOILWTICO date": {
+    "n": 1,
+    "M": 0.1241,
+    "I": 0.6046
+   },
+   "DCOILWTICO touche": {
+    "n": 9,
+    "M": 0.508,
+    "I": 0.7642
+   }
+  },
+  "M15_moins_I": -0.2869,
+  "touche_oui_avec_pM_sous_0_5": 2,
+  "touche_oui": 4,
+  "questions": [
+   {
+    "cle": "gjopen:146",
+    "jeu": "2016-02-16",
+    "fin": "2016-05-01",
+    "actif": "DCOILBRENTEU",
+    "type": "touche",
+    "k": 20.0,
+    "y": 0,
+    "titre": "Will the closing spot price for a barrel of Brent crude oil dip below $20.00 before 1 May ",
+    "p_M": 0.123,
+    "p_I": 0.5
+   },
+   {
+    "cle": "gjopen:2045",
+    "jeu": "2021-06-17",
+    "fin": "2021-12-30",
+    "actif": "DCOILBRENTEU",
+    "type": "date",
+    "k": 70.0,
+    "y": 1,
+    "titre": "Will the closing price of Brent crude oil be higher than $70.00 per barrel on 30 December ",
+    "p_M": 0.626,
+    "p_I": 0.5
+   },
+   {
+    "cle": "manifold:will-wti-crude-oil-price-close-abov",
+    "jeu": "2023-11-23",
+    "fin": "2023-12-31",
+    "actif": "DCOILWTICO",
+    "type": "date",
+    "k": 90.0,
+    "y": 0,
+    "titre": "Will WTI crude oil price close above $90/bbl before the end of 2023?",
+    "p_M": 0.117,
+    "p_I": 0.454
+   },
+   {
+    "cle": "polymarket:0xcb139a61f2cc201078f5ed717781b7227b740645d07fec2a07d2d4bcd16ff8a7",
+    "jeu": "2026-03-29",
+    "fin": "2026-06-30",
+    "actif": "DCOILWTICO",
+    "type": "touche",
+    "k": 110.0,
+    "y": 1,
+    "titre": "Will Crude Oil (CL) hit (HIGH) $110 by end of June?",
+    "p_M": 0.835,
+    "p_I": 0.283
+   },
+   {
+    "cle": "polymarket:0xf6890c707d1e327b006b9511bdba8c98ec4e4978646c6ffcf3ec8750c26a666a",
+    "jeu": "2026-03-29",
+    "fin": "2026-03-31",
+    "actif": "DCOILWTICO",
+    "type": "touche",
+    "k": 105.0,
+    "y": 0,
+    "titre": "Will Crude Oil (CL) hit (HIGH) $105 by end of March?",
+    "p_M": 0.534,
+    "p_I": 0.283
+   },
+   {
+    "cle": "polymarket:0x35d8c42a467d4e485ffba50c5d2d984ed0793f4935319ca923b494798051c8ef",
+    "jeu": "2026-04-26",
+    "fin": "2026-04-30",
+    "actif": "DCOILWTICO",
+    "type": "touche",
+    "k": 110.0,
+    "y": 1,
+    "titre": "Will WTI Crude Oil (WTI) hit (HIGH) $110 in April?",
+    "p_M": 0.243,
+    "p_I": 0.25
+   },
+   {
+    "cle": "polymarket:0xbaf252e7ac957d6636a6916da51892c9f42e59bfbf808bd4d8e16f194694d2b5",
+    "jeu": "2026-05-10",
+    "fin": "2026-06-30",
+    "actif": "DCOILWTICO",
+    "type": "touche",
+    "k": 80.0,
+    "y": 1,
+    "titre": "Will Crude Oil (CL) hit (LOW) $80 by end of June?",
+    "p_M": 0.522,
+    "p_I": 0.259
+   },
+   {
+    "cle": "polymarket:0x416e3cbe25a60b8210f4e67c056ea2b03f4d511e7b969826d69ef90b753ff214",
+    "jeu": "2026-05-24",
+    "fin": "2026-06-01",
+    "actif": "DCOILWTICO",
+    "type": "touche",
+    "k": 120.0,
+    "y": 0,
+    "titre": "Will WTI Crude Oil (WTI) hit (HIGH) $120 in May?",
+    "p_M": 0.087,
+    "p_I": 0.259
+   },
+   {
+    "cle": "polymarket:0xbaf252e7ac957d6636a6916da51892c9f42e59bfbf808bd4d8e16f194694d2b5",
+    "jeu": "2026-05-24",
+    "fin": "2026-06-30",
+    "actif": "DCOILWTICO",
+    "type": "touche",
+    "k": 80.0,
+    "y": 1,
+    "titre": "Will Crude Oil (CL) hit (LOW) $80 by end of June?",
+    "p_M": 0.314,
+    "p_I": 0.259
+   },
+   {
+    "cle": "polymarket:0x46f19d5bedd6d601d597d308d86814245974014d8a108395a7690d7a099cacdd",
+    "jeu": "2026-06-07",
+    "fin": "2026-06-30",
+    "actif": "DCOILWTICO",
+    "type": "touche",
+    "k": 115.0,
+    "y": 0,
+    "titre": "Will Crude Oil (CL) hit (HIGH) $115 by end of June?",
+    "p_M": 0.172,
+    "p_I": 0.253
+   },
+   {
+    "cle": "polymarket:0x55937e321733f53af84a7c74884fc86801b97def5b14be888250e7d5057f4be8",
+    "jeu": "2026-08-30",
+    "fin": "2026-09-01",
+    "actif": "DCOILWTICO",
+    "type": "touche",
+    "k": 90.0,
+    "y": 0,
+    "titre": "Will WTI Crude Oil (WTI) hit (HIGH) $90 in August?",
+    "p_M": 0.107,
+    "p_I": 0.261
+   },
+   {
+    "cle": "polymarket:0x9a3ff64dc7b27e7f084e9e87a23bd02d5299fd102108f370a58fcbac51963dc4",
+    "jeu": "2026-08-30",
+    "fin": "2026-09-01",
+    "actif": "DCOILWTICO",
+    "type": "touche",
+    "k": 75.0,
+    "y": 0,
+    "titre": "Will WTI Crude Oil (WTI) hit (LOW) $75 in August?",
+    "p_M": 0.002,
+    "p_I": 0.261
+   }
+  ]
+ },
+ "ensemble_hors_actions_avec_wti": {
+  "I témoin": 0.6303,
+  "M sigma 30 j": 0.4191,
+  "M sigma 90 j": 0.4395,
+  "M sigma x 1,5": 0.4395,
+  "critere": {
+   "moyenne": -0.2112,
+   "intervalle_90": [
+    -0.273,
+    -0.149
+   ]
+  },
+  "jugees": 148
+ },
+ "note": "perte log, plus bas = mieux ; M − I < 0 : le modèle aide ; aucune cote de marché en entrée"
+}

@@ -1,6 +1,6 @@
 # Bot Metaculus de l'alphabet situationnel
 
-Version 0.10.522 · skill alphabet-situationnel 0.7.77 · auteur Othman Ben Brahim · licence MIT pour les fichiers du bot
+Version 0.10.523 · skill alphabet-situationnel 0.7.77 · auteur Othman Ben Brahim · licence MIT pour les fichiers du bot
 (`LICENSE-alphabet` : `alphabet_*.py`, `score_registre.py`, `tests/`, workflows `*alphabet*`) ; le reste du dépôt est
 le modèle de Metaculus, sous ses propres conditions. Résumé en anglais : [`ABSTRACT-alphabet.md`](ABSTRACT-alphabet.md).
 
@@ -47,7 +47,8 @@ chiffre d'affaires ; questions numériques et à date : le modèle, avec une lec
 
 **Ce qui entre dans la prévision a passé un test préenregistré** (`preenregistrements/`), par exemple : football,
 perte 0,066 contre 0,219 sur 5 940 questions construites ; banque centrale, 0,469 contre 0,663 sur 47 questions ;
-seuils de prix, −0,206 contre le taux de base sur 138 questions. Le scrutin (S2, S3) est branché par décision de
+seuils de prix, −0,206 contre le taux de base sur 138 questions (WTI ajouté le 29/11 par avenant : −0,298 sur 12
+questions pétrole). Le scrutin (S2, S3) est branché par décision de
 l'auteur, risque déclaré, sur un étalonnage non tranché.
 
 **Autour du bot** : la carte des écosystèmes (`ecosystemes/`, support et terrain d'expérience du bot), la collecte

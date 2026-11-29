@@ -23,6 +23,11 @@ SORTIE = Path("registre") / "mise-au-point" / "seuils-prix.json"
 ACTIONS_SEULES = "--actions" in sys.argv
 if ACTIONS_SEULES:
     SORTIE = Path("registre") / "mise-au-point" / "seuils-prix-actions.json"
+# 0.10.523 : avenant WTI (preenregistrements/seuils-de-prix-wti.md) ; même calcul, critère lu sur le sous-ensemble pétrole
+PETROLE = "--petrole" in sys.argv
+PETROLE_ACTIFS = {"DCOILBRENTEU", "DCOILWTICO"}
+if PETROLE:
+    SORTIE = Path("registre") / "mise-au-point" / "seuils-prix-petrole.json"
 NUM = re.compile(r"\$\s?([\d,]+(?:\.\d+)?)\s*([kKmM]?)\b|\b([\d,]+(?:\.\d+)?)\s*([kKmM])\b")
 TOUCHE = re.compile(r"\b(reach|hit|touch|dip|drop|fall|trade (above|below|over|under)|at any (point|time)|again)\b", re.I)
 DATE = re.compile(r"\b(close|closing|settle|be (above|below|over|under)|end (of )?\w+ (above|below))\b", re.I)
@@ -139,6 +144,23 @@ def principal() -> int:
                         "echeance_lue_dans_le_titre": sum(1 for x in lignes if x["source_fin"] != "horizon"),
                         "calibrage_M (tranche: n, part de oui)": {f"{b*10}-{b*10+10} %": (len(v), round(sum(v) / len(v), 3)) for b, v in sorted(calib.items())}},
          "note": "perte log, plus bas = mieux ; M − I < 0 : le modèle aide ; aucune cote de marché en entrée"}
+    if PETROLE:
+        pet = [x for x in lignes if x["actif"] in PETROLE_ACTIFS]
+        e = [(x["cle"], perte(x["p_M"], x["y"]) - perte(x["p_I"], x["y"])) for x in pet]
+        b, h = cb.bootstrap(e, 0.05) if len(e) > 1 else (None, None)
+        moy = round(sum(v for _, v in e) / len(e), 4) if e else None
+        r = {"avenant": "seuils-de-prix-wti.md",
+             "critere_petrole_M_moins_I": {"n": len(pet), "questions_distinctes": len({x["cle"] for x in pet}), "moyenne": moy,
+                                           "intervalle_90": [round(b, 4), round(h, 4)] if b is not None else None,
+                                           "atteint": moy is not None and moy < 0},
+             "rapporte": {"par_actif_et_type": {f'{a} {t}': par([x for x in pet if x["actif"] == a and x["type"] == t])
+                                                for a in sorted(PETROLE_ACTIFS) for t in ("date", "touche")},
+                          "M15_moins_I": round(sum(perte(x["p_M15"], x["y"]) - perte(x["p_I"], x["y"]) for x in pet) / len(pet), 4) if pet else None,
+                          "touche_oui_avec_pM_sous_0_5": sum(1 for x in pet if x["type"] == "touche" and x["y"] and x["p_M"] < 0.5),
+                          "touche_oui": sum(1 for x in pet if x["type"] == "touche" and x["y"]),
+                          "questions": [{k: x[k] for k in ("cle", "jeu", "fin", "actif", "type", "k", "y", "titre")} | {"p_M": round(x["p_M"], 3), "p_I": round(x["p_I"], 3)} for x in pet]},
+             "ensemble_hors_actions_avec_wti": r["pertes"] | {"critere": r["critere_M_moins_I"], "jugees": r["jugees"]},
+             "note": r["note"]}
     SORTIE.write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps(r, ensure_ascii=False, indent=1))
     return 0
