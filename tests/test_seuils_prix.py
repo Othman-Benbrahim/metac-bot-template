@@ -79,3 +79,12 @@ def test_lectures_connues_avenant_wti():
     assert low["type"] == "touche" and low["au_dessus"] is True      # « low » non lu ; sans effet : toucher est symétrique
     assert sp.p_atteint_avant(90, 80, 0.4, 0.1) == sp.p_atteint_avant(90, 80 * 1.0, 0.4, 0.1)
     assert sp.lire("Will WTI crude oil price close above $90/bbl before the end of 2023?")["type"] == "date"
+
+
+def test_sens_texte_du_commentaire():
+    """« hit (LOW) $80 » depuis 90 $ s'écrit « below » ; « à la date » garde la lecture du titre."""
+    e = {**sp.lire("Will Crude Oil (CL) hit (LOW) $80 by end of June?"), "dernier_prix": 90.0}
+    assert e["au_dessus"] is True and sp.sens_texte(e) == "below"
+    assert sp.sens_texte({**e, "dernier_prix": 70.0}) == "above"
+    d = {**sp.lire("Will Brent crude oil close below $60 on 27 November 2026?"), "dernier_prix": 50.0}
+    assert d["type"] == "date" and sp.sens_texte(d) == "below"

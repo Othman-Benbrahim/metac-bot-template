@@ -162,6 +162,15 @@ def estimer(titre: str, jour: str, fin: str) -> dict | None:
             "echeance": fin, "duree_ans": round(t, 4)}
 
 
+def sens_texte(e: dict) -> str:
+    """Sens écrit dans le commentaire posté (2026-11-29, relecture de l'avenant WTI) : pour « touche », il se déduit du
+    prix (seuil au-dessus ou au-dessous du dernier prix), car le titre peut dire « (LOW) », mot que la lecture ignore ;
+    la probabilité, symétrique, n'en dépend pas. Pour « à la date », sens lu dans le titre."""
+    if e.get("type") == "touche" and e.get("dernier_prix") and e.get("k"):
+        return "above" if e["k"] >= e["dernier_prix"] else "below"
+    return "above" if e["au_dessus"] else "below"
+
+
 MOIS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
                                       "september", "october", "november", "december"], 1)}
 
