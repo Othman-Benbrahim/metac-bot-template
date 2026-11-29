@@ -336,10 +336,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-11-01",
-"valeur": 8351.0,
+"valeur": 8636.0,
 "age_jours": 25,
-"variation": -4008.0,
-"z": -1.02,
+"variation": -3723.0,
+"z": -0.95,
 "anormal": false
 }
 ],
@@ -992,10 +992,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-11-01",
-"valeur": 8351.0,
+"valeur": 8636.0,
 "age_jours": 26,
-"variation": -4008.0,
-"z": -1.02,
+"variation": -3723.0,
+"z": -0.95,
 "anormal": false
 }
 ],
@@ -1253,10 +1253,10 @@
 "adaptateur": "avions:US",
 "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
 "date": "2026-11-28",
-"valeur": 2.0,
+"valeur": 14.667,
 "age_jours": 0,
-"variation": -4.333,
-"z": 0.48,
+"variation": 8.334,
+"z": 1.0,
 "anormal": false
 },
 {
@@ -1436,10 +1436,10 @@
 "adaptateur": "avions:US",
 "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
 "date": "2026-11-28",
-"valeur": 2.0,
+"valeur": 14.667,
 "age_jours": 0,
-"variation": -4.333,
-"z": 0.48,
+"variation": 8.334,
+"z": 1.0,
 "anormal": false
 },
 {
@@ -1631,10 +1631,10 @@
 "adaptateur": "avions:US",
 "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
 "date": "2026-11-28",
-"valeur": 2.0,
+"valeur": 14.667,
 "age_jours": 0,
-"variation": -4.333,
-"z": 0.48,
+"variation": 8.334,
+"z": 1.0,
 "anormal": false
 },
 {
@@ -1711,6 +1711,478 @@
 {
 "compartiment": "militaire:forces",
 "series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-11-29/spain-votes-in-snap-election-dominated-by-housing-and-immigr.md": {
+"jour": "2026-11-29",
+"url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
+"compartiments": [
+{
+"compartiment": "politique-interieure:elections",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "economie-entreprises:immobilier_consommation",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "176",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "74 %",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-11-29/hong-kong-to-launch-citywide-checks-after-cigarettes-found-a.md": {
+"jour": "2026-11-29",
+"url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376165/hong-kong-launch-citywide-checks-after-cigarettes-found-tuen-mun-fire-site",
+"compartiments": [],
+"chiffres": []
+},
+"2026-11-29/ukrainian-intelligence-says-north-korea-has-stopped-sending.md": {
+"jour": "2026-11-29",
+"url": "https://meduza.io/en/feature/2026/11/27/ukrainian-intelligence-says-north-korea-has-stopped-sending-troops-and-missiles-to-russia",
+"compartiments": [
+{
+"compartiment": "militaire:forces",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "militaire:technologies",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-11-29/el-peligro-para-la-democracia-no-es-una-exageracion.md": {
+"jour": "2026-11-29",
+"url": "https://elpais.com/internacional/2026-11-29/el-peligro-para-la-democracia-no-es-una-exageracion.html",
+"compartiments": [
+{
+"compartiment": "politique-americaine:executif",
+"series": [
+{
+"adaptateur": "avions:US",
+"source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+"date": "2026-11-29",
+"valeur": 3.0,
+"age_jours": 0,
+"variation": -11.667,
+"z": -0.17,
+"anormal": false
+},
+{
+"adaptateur": "tfr:SECURITY",
+"source": "interdictions de survol de sécurité créées par jour (FAA)",
+"date": "2026-11-29",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0,
+"z": 0.0,
+"anormal": false
+},
+{
+"adaptateur": "federal_register",
+"source": "textes déposés en inspection publique au Federal Register par jour",
+"date": "2026-11-27",
+"valeur": 140.0,
+"age_jours": 2,
+"variation": 140.0,
+"z": 1.03,
+"anormal": false
+}
+],
+"attention": []
+},
+{
+"compartiment": "politique-interieure:elections",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-11-29/death-toll-in-baloch-colony-building-collapse-reaches-16-as.md": {
+"jour": "2026-11-29",
+"url": "https://www.dawn.com/news/2047868/death-toll-in-baloch-colony-building-collapse-reaches-16-as-rescuers-recover-three-more-bodies",
+"compartiments": [
+{
+"compartiment": "securite-publique:alertes",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "politique-interieure:gouvernement",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "16",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "4",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-11-29/myanmar-nationalists-protest-un-court-s-genocide-ruling.md": {
+"jour": "2026-11-29",
+"url": "https://www.thehindu.com/news/international/myanmar-nationalists-protest-un-courts-genocide-ruling/article71757186.ece",
+"compartiments": [
+{
+"compartiment": "humain:passage_acte",
+"series": [
+{
+"adaptateur": "manifestations:US",
+"source": "manifestations aux États-Unis (GDELT)",
+"date": "2026-11-27",
+"valeur": 63.0,
+"age_jours": 2,
+"variation": -21.0,
+"z": -0.32,
+"anormal": false
+},
+{
+"adaptateur": "manifestations:IL",
+"source": "manifestations en Israël (GDELT)",
+"date": "2026-11-27",
+"valeur": 33.0,
+"age_jours": 2,
+"variation": -11.0,
+"z": -0.41,
+"anormal": false
+},
+{
+"adaptateur": "hostilites:UA",
+"source": "hostilités en Ukraine (GDELT)",
+"date": "2026-11-27",
+"valeur": 42.0,
+"age_jours": 2,
+"variation": -10.0,
+"z": -0.35,
+"anormal": false
+}
+],
+"attention": []
+},
+{
+"compartiment": "organisations-internationales:justice_internationale",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-11-29/venezuela-faces-a-deepening-energy-crisis-as-protests-grow.md": {
+"jour": "2026-11-29",
+"url": "https://globalvoices.org/2026/10/22/venezuela-faces-a-deepening-energy-crisis-as-protests-grow/",
+"compartiments": [
+{
+"compartiment": "politique-interieure:contestation",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "4 000",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "38 %",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-11-29/at-least-19-injured-in-protests-on-albanias-independence-day.md": {
+"jour": "2026-11-29",
+"url": "https://tass.com/emergencies/2226465",
+"compartiments": [
+{
+"compartiment": "politique-interieure:contestation",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "19",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-11-29/russias-colossal-losses-in-ukraine-will-not-push-putin-towar.md": {
+"jour": "2026-11-29",
+"url": "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-colossal-losses-in-ukraine-will-not-push-putin-toward-peace/",
+"compartiments": [
+{
+"compartiment": "russie-ukraine:negociations",
+"series": [
+{
+"adaptateur": "gestes:RUS:UKR",
+"source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+"date": "2026-10-26",
+"valeur": 82.0,
+"age_jours": 34,
+"variation": -2.0,
+"z": -0.08,
+"anormal": false
+},
+{
+"adaptateur": "paire_mois:RU:UA:conflit",
+"source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+"date": "2026-11-01",
+"valeur": 8636.0,
+"age_jours": 28,
+"variation": -3723.0,
+"z": -0.95,
+"anormal": false
+}
+],
+"attention": []
+},
+{
+"compartiment": "militaire:forces",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "450 000",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "10 % ; 6 000",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-11-29/citing-trafficking-risks-georgia-plans-total-ban-on-surrogac.md": {
+"jour": "2026-11-29",
+"url": "https://www.occrp.org/en/news/citing-trafficking-risks-georgia-plans-total-ban-on-surrogacy",
+"compartiments": [
+{
+"compartiment": "crime-organise:traite",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "politique-interieure:gouvernement",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-11-29/voters-reject-alprs-and-surveillance-tech-at-the-ballot-box.md": {
+"jour": "2026-11-29",
+"url": "https://www.eff.org/deeplinks/2026/11/voters-reject-alprs-and-surveillance-tech-ballot-box",
+"compartiments": [
+{
+"compartiment": "surveillance-espionnage:biometrie",
+"series": [],
+"attention": [
+{
+"adaptateur": "rss_matiere:biometrie",
+"source": "articles qui nomment la reconnaissance faciale ou la biométrie, par jour ; flux suivis : Citizen Lab, EFF, The Record, Google TAG, CISA, CERT-FR, Intelligence O",
+"date": "2026-11-28",
+"valeur": 0.0,
+"age_jours": 1,
+"variation": 0.0
+}
+]
+},
+{
+"compartiment": "sciences-techniques:regulation",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "17 novembre",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-11-29/senegal-koussanar-bassirou-diomaye-faye-lance-un-projet-d-ac.md": {
+"jour": "2026-11-29",
+"url": "https://fr.allafrica.com/stories/202611280207.html",
+"compartiments": [
+{
+"compartiment": "eau-douce-potable:acces",
+"series": [
+{
+"adaptateur": "owid:proportion-using-safely-managed-drinking-water:World",
+"source": "part de la population disposant d'eau potable gérée en toute sécurité, monde (OMS/UNICEF, via Our World in Data)",
+"date": "2024-07-01",
+"valeur": 73.735176,
+"age_jours": 881,
+"variation": 1.6786960000000022,
+"z": 11.52,
+"anormal": true
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "10 milliards",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "60, 5, 51, 15, 3 000, 67 km",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-11-29/une-defaite-de-sanchez-en-espagne-laisserait-seulement-deux.md": {
+"jour": "2026-11-29",
+"url": "https://legrandcontinent.eu/fr/2026/11/27/une-defaite-de-sanchez-en-espagne-laisserait-seulement-deux-dirigeants-de-gauche-au-conseil-europeen/",
+"compartiments": [
+{
+"compartiment": "politique-interieure:partis",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-11-29/how-jensen-huangs-exit-from-nvidia-impacts-chinas-ai-supply.md": {
+"jour": "2026-11-29",
+"url": "https://restofworld.org/2026/jensen-huang-nvidia-exit-china-ai-chip-impact/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+"compartiments": [
+{
+"compartiment": "economie-entreprises:entreprises",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "sciences-techniques:ia",
+"series": [
+{
+"adaptateur": "epoch:frontiere",
+"source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY ; série déjà collectée, ajoutée ici le 2026-11-25 d'après les priorités de ",
+"date": "2026-11-01",
+"valeur": 8.0,
+"age_jours": 28,
+"variation": -4.0,
+"z": -2.7,
+"anormal": true
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "678 000, 44 %, 34 %",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "572 000, 28 %",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-11-29/canada-rejoint-le-fonds-d-innovation-de-l-otan-et-assure-la.md": {
+"jour": "2026-11-29",
+"url": "https://www.defenseone.com/policy/2026/11/canada-joins-nato-innovation-fund-promises-business-usual-us/417391/",
+"compartiments": [
+{
+"compartiment": "militaire:alliances",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "securite-europeenne:otan_ue",
+"series": [],
+"attention": [
+{
+"adaptateur": "rss:RU:conseil_ue",
+"source": "communiqués du Conseil de l'UE qui nomment la Russie, par jour (RSS)",
+"date": "2026-11-25",
+"valeur": 1.0,
+"age_jours": 4,
+"variation": 0.0
+}
+]
+}
+],
+"chiffres": [
+{
+"chiffre": "100 million Canadian dollars",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "1.1 billion euros",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "about 10",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-11-29/police-officer-set-on-fire-during-albania-protests.md": {
+"jour": "2026-11-29",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+"compartiments": [
+{
+"compartiment": "politique-interieure:contestation",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "humain:passage_acte",
+"series": [
+{
+"adaptateur": "manifestations:US",
+"source": "manifestations aux États-Unis (GDELT)",
+"date": "2026-11-27",
+"valeur": 63.0,
+"age_jours": 2,
+"variation": -21.0,
+"z": -0.32,
+"anormal": false
+},
+{
+"adaptateur": "manifestations:IL",
+"source": "manifestations en Israël (GDELT)",
+"date": "2026-11-27",
+"valeur": 33.0,
+"age_jours": 2,
+"variation": -11.0,
+"z": -0.41,
+"anormal": false
+},
+{
+"adaptateur": "hostilites:UA",
+"source": "hostilités en Ukraine (GDELT)",
+"date": "2026-11-27",
+"valeur": 42.0,
+"age_jours": 2,
+"variation": -10.0,
+"z": -0.35,
+"anormal": false
+}
+],
 "attention": []
 }
 ],

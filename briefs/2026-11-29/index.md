@@ -1,0 +1,18 @@
+# Briefs du 2026-11-29
+
+- [spain-votes-in-snap-election-dominated-by-housing-and-immigr](spain-votes-in-snap-election-dominated-by-housing-and-immigr.md) (openrouter/openai/gpt-oss-120b)
+- [hong-kong-to-launch-citywide-checks-after-cigarettes-found-a](hong-kong-to-launch-citywide-checks-after-cigarettes-found-a.md) (openrouter/openai/gpt-oss-120b)
+- [ukrainian-intelligence-says-north-korea-has-stopped-sending](ukrainian-intelligence-says-north-korea-has-stopped-sending.md) (openrouter/openai/gpt-oss-120b)
+- [el-peligro-para-la-democracia-no-es-una-exageracion](el-peligro-para-la-democracia-no-es-una-exageracion.md) (openrouter/openai/gpt-oss-120b)
+- [death-toll-in-baloch-colony-building-collapse-reaches-16-as](death-toll-in-baloch-colony-building-collapse-reaches-16-as.md) (openrouter/openai/gpt-oss-120b)
+- [myanmar-nationalists-protest-un-court-s-genocide-ruling](myanmar-nationalists-protest-un-court-s-genocide-ruling.md) (openrouter/openai/gpt-oss-120b)
+- [venezuela-faces-a-deepening-energy-crisis-as-protests-grow](venezuela-faces-a-deepening-energy-crisis-as-protests-grow.md) (openrouter/openai/gpt-oss-120b)
+- [at-least-19-injured-in-protests-on-albanias-independence-day](at-least-19-injured-in-protests-on-albanias-independence-day.md) (openrouter/openai/gpt-oss-120b)
+- [russias-colossal-losses-in-ukraine-will-not-push-putin-towar](russias-colossal-losses-in-ukraine-will-not-push-putin-towar.md) (openrouter/openai/gpt-oss-120b)
+- [citing-trafficking-risks-georgia-plans-total-ban-on-surrogac](citing-trafficking-risks-georgia-plans-total-ban-on-surrogac.md) (openrouter/openai/gpt-oss-120b)
+- [voters-reject-alprs-and-surveillance-tech-at-the-ballot-box](voters-reject-alprs-and-surveillance-tech-at-the-ballot-box.md) (openrouter/openai/gpt-oss-120b)
+- [senegal-koussanar-bassirou-diomaye-faye-lance-un-projet-d-ac](senegal-koussanar-bassirou-diomaye-faye-lance-un-projet-d-ac.md) (openrouter/openai/gpt-oss-120b)
+- [une-defaite-de-sanchez-en-espagne-laisserait-seulement-deux](une-defaite-de-sanchez-en-espagne-laisserait-seulement-deux.md) (openrouter/openai/gpt-oss-120b)
+- [how-jensen-huangs-exit-from-nvidia-impacts-chinas-ai-supply](how-jensen-huangs-exit-from-nvidia-impacts-chinas-ai-supply.md) (openrouter/openai/gpt-oss-120b)
+- [canada-rejoint-le-fonds-d-innovation-de-l-otan-et-assure-la](canada-rejoint-le-fonds-d-innovation-de-l-otan-et-assure-la.md) (openrouter/openai/gpt-oss-120b)
+- [police-officer-set-on-fire-during-albania-protests](police-officer-set-on-fire-during-albania-protests.md) (openrouter/openai/gpt-oss-120b)

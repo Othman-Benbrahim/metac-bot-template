@@ -1,9 +1,17 @@
 {
- "genere_le": "2026-11-28",
+ "genere_le": "2026-11-29",
  "compartiments_sans_serie": [
   [
    "dirigeants-elus:executifs",
    6
+  ],
+  [
+   "politique-interieure:gouvernement",
+   6
+  ],
+  [
+   "politique-interieure:contestation",
+   5
   ],
   [
    "securite-publique:justice",
@@ -14,8 +22,16 @@
    4
   ],
   [
-   "politique-interieure:gouvernement",
+   "politique-interieure:elections",
    4
+  ],
+  [
+   "militaire:forces",
+   4
+  ],
+  [
+   "economie-entreprises:entreprises",
+   3
   ],
   [
    "monnaie-pouvoir:sanctions_financieres",
@@ -30,11 +46,15 @@
    3
   ],
   [
-   "politique-interieure:contestation",
+   "sciences-techniques:regulation",
+   3
+  ],
+  [
+   "militaire:technologies",
    2
   ],
   [
-   "economie-entreprises:entreprises",
+   "surveillance-espionnage:biometrie",
    2
   ],
   [
@@ -54,31 +74,27 @@
    2
   ],
   [
+   "politique-interieure:partis",
+   2
+  ],
+  [
    "politique-americaine:poursuites_personnalites",
    2
   ],
   [
-   "politique-interieure:elections",
+   "militaire:alliances",
    2
   ],
   [
-   "sciences-techniques:regulation",
+   "securite-europeenne:otan_ue",
    2
   ],
   [
-   "militaire:forces",
+   "securite-publique:alertes",
    2
   ],
   [
    "information-cyber:recits",
-   1
-  ],
-  [
-   "militaire:technologies",
-   1
-  ],
-  [
-   "surveillance-espionnage:biometrie",
    1
   ],
   [
@@ -102,10 +118,6 @@
    1
   ],
   [
-   "politique-interieure:partis",
-   1
-  ],
-  [
    "politique-interieure:coups_transitions",
    1
   ],
@@ -115,14 +127,6 @@
   ],
   [
    "information-cyber:cyber",
-   1
-  ],
-  [
-   "militaire:alliances",
-   1
-  ],
-  [
-   "securite-europeenne:otan_ue",
    1
   ],
   [
@@ -150,10 +154,6 @@
    1
   ],
   [
-   "securite-publique:alertes",
-   1
-  ],
-  [
    "transport-maritime:detroit_ormuz",
    1
   ],
@@ -167,6 +167,18 @@
   ],
   [
    "politique-interieure:dirigeants",
+   1
+  ],
+  [
+   "economie-entreprises:immobilier_consommation",
+   1
+  ],
+  [
+   "organisations-internationales:justice_internationale",
+   1
+  ],
+  [
+   "crime-organise:traite",
    1
   ]
  ]
