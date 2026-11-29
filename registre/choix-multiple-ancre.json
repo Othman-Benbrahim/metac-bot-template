@@ -1,13 +1,15 @@
 {
  "w": 0.15,
- "questions_au_journal": 16,
- "resolues": 1,
- "ecart_moyen": 0.0253,
+ "questions_au_journal": 18,
+ "resolues": 3,
+ "ecart_moyen": 0.0537,
  "e_processus": {
   "richesse": 1.0,
   "seuil": 20.0,
   "atteint_a": null,
   "trajet": [
+   1.0,
+   1.0,
    1.0
   ]
  },
@@ -21,6 +23,24 @@
    "p_bot_gagnante": 0.3,
    "p_melange_gagnante": 0.2925,
    "ecart": 0.0253
+  },
+  {
+   "question_id": "46831",
+   "titre": "Which of Nvidia, AMD, Broadcom, or Micron will post the highest percentage change in closi",
+   "n_options": 4,
+   "constatee_le": "2026-11-29T09:31:25+00:00",
+   "p_bot_gagnante": 0.5,
+   "p_melange_gagnante": 0.4625,
+   "ecart": 0.078
+  },
+  {
+   "question_id": "46874",
+   "titre": "What will be the last date for filing claims and objections in Delhi's SIR, as of November",
+   "n_options": 4,
+   "constatee_le": "2026-11-29T09:31:25+00:00",
+   "p_bot_gagnante": 0.4,
+   "p_melange_gagnante": 0.3775,
+   "ecart": 0.0579
   }
  ],
  "note": "écart = perte(mélange) − perte(bot) sur l'option gagnante ; négatif : le mélange aide"

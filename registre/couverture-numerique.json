@@ -1,40 +1,83 @@
 {
-  "questions_resolues": 0,
+  "questions_resolues": 8,
   "note": "première distribution postée ; attendu : 10 % sous p10, 80 % entre p10 et p90, 10 % au-dessus de p90",
   "sous_p10": 0,
   "au_dessus_p90": 0,
-  "dans_p10_p90": 0,
+  "dans_p10_p90": 8,
   "cases": {
     "0.0-0.1": {
       "n": 0,
-      "attendu": 0.0
+      "attendu": 0.8
     },
     "0.1-0.2": {
       "n": 0,
-      "attendu": 0.0
+      "attendu": 0.8
     },
     "0.2-0.4": {
-      "n": 0,
-      "attendu": 0.0
+      "n": 1,
+      "attendu": 1.6
     },
     "0.4-0.6": {
-      "n": 0,
-      "attendu": 0.0
+      "n": 2,
+      "attendu": 1.6
     },
     "0.6-0.8": {
-      "n": 0,
-      "attendu": 0.0
+      "n": 5,
+      "attendu": 1.6
     },
     "0.8-0.9": {
       "n": 0,
-      "attendu": 0.0
+      "attendu": 0.8
     },
     "0.9-1.0": {
       "n": 0,
-      "attendu": 0.0
+      "attendu": 0.8
     }
   },
-  "detail": [],
+  "detail": [
+    {
+      "question_id": "46832",
+      "type": "numerique",
+      "rang": 0.7333
+    },
+    {
+      "question_id": "46836",
+      "type": "numerique",
+      "rang": 0.3883
+    },
+    {
+      "question_id": "46850",
+      "type": "numerique",
+      "rang": 0.7
+    },
+    {
+      "question_id": "46854",
+      "type": "numerique",
+      "rang": 0.6632
+    },
+    {
+      "question_id": "46862",
+      "type": "numerique",
+      "rang": 0.405
+    },
+    {
+      "question_id": "46867",
+      "type": "numerique",
+      "rang": 0.5988
+    },
+    {
+      "question_id": "46869",
+      "type": "numerique",
+      "rang": 0.6195
+    },
+    {
+      "question_id": "46875",
+      "type": "numerique",
+      "rang": 0.6
+    }
+  ],
+  "part_hors_fourchette": 0.0,
+  "p_valeur_trop_etroit": 1.0,
   "verdict": "en attente (moins de 30 questions résolues)",
-  "calcule_le": "2026-11-28T09:32:02+00:00"
+  "calcule_le": "2026-11-29T09:34:13+00:00"
 }
