@@ -39,7 +39,7 @@ DELAI_JOURS = {"seconde": 0, "secondes": 0, "minutes": 0, "heures": 0.1, "soiré
 FORCE = {"forte": 3, "moyenne": 2, "faible": 1}
 
 
-CASSE_NOMS_COURTS = False   # activé après relecture indépendante
+CASSE_NOMS_COURTS = True    # relecture indépendante « prêt » le 2026-11-29 (9 titres du registre changent, tous des pertes)
 
 
 def _motif(t: str):

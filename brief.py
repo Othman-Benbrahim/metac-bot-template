@@ -115,7 +115,10 @@ def trop_ancien(brut: str, aujourdhui: str) -> bool:
     """Article publié plus de FRAICHEUR_JOURS avant le jour de traitement : écarté du choix des briefs (il reste dans le
     puits). Sans date lisible, l'article est gardé."""
     d = date_iso(brut)
-    return bool(d) and (dt.date.fromisoformat(aujourdhui) - dt.date.fromisoformat(d)).days > FRAICHEUR_JOURS
+    try:
+        return bool(d) and (dt.date.fromisoformat(aujourdhui) - dt.date.fromisoformat(d)).days > FRAICHEUR_JOURS
+    except ValueError:            # date de flux impossible (ex. 2026-11-31) : article gardé, le passage continue
+        return False
 
 
 def texte_page(brut: str) -> str:

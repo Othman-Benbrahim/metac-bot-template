@@ -124,3 +124,8 @@ def test_trop_ancien():
     assert brief.trop_ancien("Thu, 13 Nov 2026 10:00:00 +0000", "2026-11-29")
     assert not brief.trop_ancien("2026-11-26T08:00:00Z", "2026-11-29")      # 3 jours : gardé
     assert not brief.trop_ancien("", "2026-11-29") and not brief.trop_ancien("hier", "2026-11-29")
+
+
+def test_trop_ancien_date_impossible():
+    import brief
+    assert brief.trop_ancien("2026-11-31T08:00:00Z", "2026-11-29") is False
