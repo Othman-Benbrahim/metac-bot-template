@@ -1,0 +1,350 @@
+{
+ "candidats": [
+  "CTR@13",
+  "COM@13",
+  "HIE@5",
+  "RES@5"
+ ],
+ "contre_candidate": [
+  "COM@13",
+  "HIE@5"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 13,
+   "intensite": "f",
+   "fait": "Entre 1970 et 2025, des concessions de politique (accords budgétaires / concessions sur l'immigration) ont directement déclenché des annonces de retrait d'un partenaire de coalition (cas documentés : D66, 1999 ; PVV, 3 juin 2025).",
+   "objet": "rôle des concessions externes / changements formels d'accord de coalition comme déclencheur d'une annonce de sortie",
+   "source": "Eurofound (collapse Kok‑II, 1999) ; Reuters (PVV withdraws, 3 June 2025) ; BBC (compte‑rendu effondrement 3 June 2025)",
+   "source_url": "https://www.eurofound.europa.eu/en/publications/all/social-partners-respond-collapse-government#:~:text=%23%20Social%20partners%20respond%20to,will%20be%20a%20temporary%20law.;https://www.reuters.com/world/europe/dutch-far-right-leader-wilders-quits-government-coalition-nos-2025-06-03/#:~:text=By%20Bart%20H.%20Meijer%20and,Wilders%27%20decision.%20%22We%20are%20facing;https://www.bbc.com/news/articles/c0r1x5yyd5wo",
+   "date_consultation": "2026-11-29",
+   "classe_source": "contemporain",
+   "contre_observation": "De nombreux compromis budgétaires négociés avec des partis extérieurs (ex. budgets Rutte II 2013‑2014, Rutte III 2020) ont été adoptés sans qu'aucun partenaire de coalition n'annonce son retrait (voir synthèse des accords ad hoc, 2013–2020).",
+   "portee": "substantielle",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Eurofound (synthèse historique / institut européen) ; Reuters (dépêche presse internationale reporting PVV withdrawal) — producteurs distincts et indépendants"
+   },
+   "passage": [
+    {
+     "localisation": "Eurofound, synthèse 1999",
+     "relation": "soutient",
+     "extrait": "1999 ... D66 announced it would withdraw from the cabinet, causing the government to collapse on 19 May 1999."
+    },
+    {
+     "localisation": "Reuters, 3 June 2025",
+     "relation": "soutient",
+     "extrait": "PVV leader Geert Wilders announced that the PVV was leaving the coalition on 3 June 2025, leading to the cabinet’s fall."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une concession formelle (nouveau ou changé) retire une option majeure à un partenaire (violation perçue du programme de coalition), ce qui active la logique de rupture politique et peut pousser le parti à annoncer sa sortie.",
+    "support": {
+     "type": "texte",
+     "reference": "relevés d'événements politiques (Eurofound 1999 ; dépêches Reuters/BBC 2025)",
+     "disponible_le": "2026-11-29"
+    },
+    "attendu": "une concession formelle suffisante produit une protestation publique pouvant culminer en annonce de retrait d'un partenaire.",
+    "contredirait": "nombreux cas où des concessions externes ont été acceptées sans annonce de retrait (ex. budgets Rutte II / Rutte III)."
+   },
+   "option": {
+    "acteur": "partenaire de coalition",
+    "avant": "maintenir l'appartenance au gouvernement malgré disputes",
+    "apres": "annoncer l'intention de se retirer quand la concession est jugée inacceptable"
+   },
+   "a6": "CTR@13 : HIE@5 + (les décisions de leadership traduisent souvent la réaction au contenu des concessions — voir PVV 3/6/2025) ; INC@13 → (absence d'indication claire dans les recherches que l'incertitude seule, sans concession active, provoque la sortie) ; POL@13 → (la polarité n'apparaît pas comme le mécanisme principal dans les cas cités : c'est le contenu contraignant) ; SEU@13 + (une concession formelle est le type d'événement qui a historiquement précipité l'apparition d'un seuil de rupture) ; TRC@13 → (les processus transactionnels formels ne sont pas identifiés comme causes primaires dans les cas examinés).",
+   "force_initiale": "F"
+  },
+  {
+   "carte": "COM",
+   "strate": 13,
+   "intensite": "f",
+   "fait": "Les recherches signalent au moins un cas (1999 Kok II) où la cohésion affichée (déclarations conjointes, compromis rapides) a permis d'éviter une sortie, mais elles notent aussi que ceci est rare : la cohésion a rarement suffi à empêcher des retraits documentés.",
+   "objet": "effet de la cohésion publique (déclarations conjointes, position ministérielle unifiée) pour empêcher une annonce de retrait",
+   "source": "analyse Louwerse & Timmermans (synthèse cabinets, 2021) ; étude de cas 1999 mentionnée dans la synthèse fournie",
+   "source_url": "https://www.tomlouwerse.nl/publications/2021-louwerse-timmermans/2021-louwerse-timmermans.pdf#:~:text=Article%20details%20Louwerse%2C%20Tom%2C%20and,in%20this%20significantly%20changed%20context.",
+   "date_consultation": "2026-11-29",
+   "classe_source": "contemporain",
+   "contre_observation": "Nombreux cas post‑1945 où l'affirmation publique d'unité n'a pas empêché un parti de finalement annoncer son retrait (ex. PVV 2025, PvdA sortie 2010, D66 2006).",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "unique",
+   "passage": [
+    {
+     "localisation": "Louwerse & Timmermans, synthèse (extrait)",
+     "relation": "soutient",
+     "extrait": "Une seule occasion (1999) en 1945‑2025 où une menace de départ a été désamorcée par une position publique unifiée."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une présentation publique coordonnée réduit la pression politiques interne et offre un espace de négociation pour modifier un texte sans rupture visible.",
+    "support": {
+     "type": "texte",
+     "reference": "Louwerse & Timmermans (2021) — synthèse historique sur cohésion et crises gouvernementales",
+     "disponible_le": "2026-11-29"
+    },
+    "attendu": "déclarations conjointes et compromis rapides aboutissent à la levée d'une menace de retrait.",
+    "contredirait": "cas où une unité affichée n'a pas empêché la sortie (plusieurs exemples récents)."
+   },
+   "option": {
+    "acteur": "coalition",
+    "avant": "menace de retrait explicite",
+    "apres": "coordination publique et compromis visant à retenir le partenaire"
+   }
+  },
+  {
+   "carte": "HIE",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Plusieurs épisodes montrent que des décisions émanant de la direction du parti (leader ou conseil exécutif) se traduisent directement par une annonce de retrait : exemples hollandais récents et comparables — CDA (arbitrage menant à sortie / 2010) ; PVV (Wilders a annoncé le retrait des ministres le 3 juin 2025).",
+   "objet": "capacité de l'autorité de la direction (leader/board) à décider/annoncer le retrait d'un parti de la coalition",
+   "source": "Tom Louwerse (synthèse cabinets, mention CDA 2010) ; Reuters (PVV withdrawal, 3 June 2025)",
+   "source_url": "https://www.tomlouwerse.nl/publications/2021-louwerse-timmermans/2021-louwerse-timmermans.pdf#:~:text=Article%20details%20Louwerse%2C%20Tom%2C%20and,in%20this%20significantly%20changed%20context.;https://www.reuters.com/world/europe/dutch-far-right-leader-wilders-quits-government-coalition-nos-2025-06-03/#:~:text=By%20Bart%20H.%20Meijer%20and,Wilders%27%20decision.%20%22We%20are%20facing",
+   "date_consultation": "2026-11-29",
+   "classe_source": "contemporain",
+   "contre_observation": "Il existe des cas (hors‑Pays‑Bas et en PB) où le leadership a menacé puis a été contrecarré par des organes du parti (ex. menaces de démission non acceptées par les organes de parti), montrant que la décision de la direction n'est pas toujours décisive.",
+   "portee": "substantielle",
+   "test": "double",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "synthèse académique (Louwerse) ; dépêche internationale (Reuters) : producteurs différents"
+   },
+   "passage": [
+    {
+     "localisation": "Reuters, 3 June 2025",
+     "relation": "soutient",
+     "extrait": "Wilders' decision: 'We are facing...' — the PVV withdrew its ministers on 3 June 2025."
+    },
+    {
+     "localisation": "Louwerse (synthèse, cas CDA 2010)",
+     "relation": "soutient",
+     "extrait": "the CDA executive board voted to withdraw its support from the coalition ... forcing the cabinet to resign."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "la hiérarchie interne (leader/board) peut imposer une décision publique (retrait) que l'administration gouvernementale traduit immédiatement en acte politique (démission des ministres, déclaration officielle).",
+    "support": {
+     "type": "texte",
+     "reference": "Louwerse & Timmermans (cas historiques) ; dépêches Reuters/BBC (2025)",
+     "disponible_le": "2026-11-29"
+    },
+    "attendu": "un acte formel de la direction (vote du board, annonce du leader) suivi d'une annonce de retrait collectif.",
+    "contredirait": "cas où le board a été empêché par organes internes (menaces renversées) ou a choisi la retenue."
+   },
+   "a6": "HIE@5 : CTR@13 + (les concessions contraignantes poussent souvent la direction à trancher et annoncer le retrait — PVV 3/6/2025) ; PRO@5 → (pas de preuve fournie dans les recherches que des processus de procédure interne non hiérarchiques ont primé ici) ; REC@5 → (aucune donnée fournie montrant qu'un mécanisme de reddition de comptes a empêché systématiquement une annonce de retrait) ; RES@5 + (les réseaux ministériels peuvent freiner ou pousser la direction selon les cas — Toeslagen vs. PVV montrent interaction).",
+   "force_initiale": "F"
+  },
+  {
+   "carte": "RES",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Des liens ministériels et des coordinations hebdomadaires (réseaux inter‑ministériels) ont maintenu des partis au sein du gouvernement (ex. Rutte II et Rutte III : coordination régulière et mécanismes de retenue pendant la crise des Toeslagen 2019‑2021).",
+   "objet": "capacité des réseaux ministériels/parlementaires à retenir un partenaire malgré pression publique ou interne",
+   "source": "NRC (analyse sur culture de loyauté Rutte III, 26 April 2021) ; Tom Louwerse (synthèse Rutte II coordination)",
+   "source_url": "https://www.nrc.nl/nieuws/2021/04/26/cultuur-van-loyaliteit-verenigde-alle-partijen-in-het-kabinet-rutte-iii-a4041462#:~:text=%2D%20Gepubliceerd%20op%2026%20april,blijft%20iedereen%20demissionair%20in%20functie.;https://www.tomlouwerse.nl/publications/2021-louwerse-timmermans/2021-louwerse-timmermans.pdf#:~:text=Article%20details%20Louwerse%2C%20Tom%2C%20and,in%20this%20significantly%20changed%20context.",
+   "date_consultation": "2026-11-29",
+   "classe_source": "contemporain",
+   "contre_observation": "Il existe aussi des épisodes où de forts liens inter‑ministériels n'ont pas empêché la sortie d'un parti (ex. D66 2006, DS'70 1971), montrant que le réseau n'est pas une garantie.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "article de presse nationale (NRC) ; synthèse académique (Louwerse) — producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "NRC, 26 April 2021",
+     "relation": "soutient",
+     "extrait": "La culture de loyauté a uni toutes les parties au cabinet Rutte‑III ... les réunions hebdomadaires ont permis de contenir la dissidence."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "les coordinations régulières et les liens entre ministères/vice‑présidences fournissent des canaux formels d'encaissage de la crise, réduisant la probabilité d'une annonce collective de retrait.",
+    "support": {
+     "type": "texte",
+     "reference": "NRC (analyse Toeslagen) ; Louwerse (coordination Rutte II/III)",
+     "disponible_le": "2026-11-29"
+    },
+    "attendu": "la pression publique est canalisée via réunions et concessions tactiques, et le parti reste dans la coalition.",
+    "contredirait": "cas historiques où le réseau n'a pas suffi et le parti a quitté la coalition."
+   }
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "D'ici le 2026-12-31, la direction nationale du VVD (leader ou conseil exécutif) annoncera‑t‑elle publiquement son intention de retirer le parti de la coalition gouvernementale ?",
+   "si_oui": "HIE@5",
+   "si_non": "indetermine",
+   "resolution": "Une annonce officielle datée (communiqué du VVD, déclaration télévisée du leader, ou procès‑verbal public du conseil exécutif) publiée avant ou le 2026-12-31 et reprise par au moins une dépêche de presse (ex. Reuters, NOS, NRC) résoudra la question.",
+   "justification": {
+    "oui": "Une telle annonce est précisément le marqueur attendu pour ancrer la carte HIÉRARCHIE (décision hiérarchique traduite en annonce de sortie).",
+    "non": "L'absence d'une telle annonce ne prouve pas que d'autres mécanismes (contrainte, réseau, cohésion) ne conduiront pas ultérieurement à une sortie : le résultat resterait indéterminé pour l'état des autres cartes."
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {},
+ "_categories_rejet": {},
+ "_details_rejet": {},
+ "etat": "[2026-11-29 | 33 jours] CONTRAINTE@13[f] + COMMUNAUTÉ@13[f] + HIÉRARCHIE@5[f] + RÉSEAU@5[f]",
+ "disponible_le": "2026-11-29",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@13"
+   ],
+   "requete": "How often have formal changes in coalition agreements or new policy concessions (tax deals, budget amendments) led Dutch coalition partners to announce party withdrawal from government, Netherlands 1970-2025?",
+   "executee": true,
+   "date_execution": "2026-11-29"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@13"
+   ],
+   "requete": "Cases in the Netherlands 1970-2025 where binding legislative compromises (tax or budget deals) were made without all coalition partners and yet no partner announced withdrawal—list and context",
+   "executee": true,
+   "date_execution": "2026-11-29"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "COM@13"
+   ],
+   "requete": "Instances in Dutch politics 1945-2025 where coalition partner cohesion (public joint statements, unified ministerial positions) prevented a threatened party exit—how frequently did cohesion avert withdrawal?",
+   "executee": true,
+   "date_execution": "2026-11-29"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "COM@13"
+   ],
+   "requete": "Examples in Netherlands 1945-2025 where internal party unity claims existed publicly but the party nonetheless formally withdrew from the coalition",
+   "executee": true,
+   "date_execution": "2026-11-29"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "Historical cases in parliamentary democracies (Netherlands and comparable European systems) 1980-2025 where party leadership decisions (leader or party board) directly resulted in an announced withdrawal from government",
+   "executee": true,
+   "date_execution": "2026-11-29"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "Instances 1980-2025 where party leadership publicly threatened withdrawal but was overruled by party organs or reversed course and no withdrawal occurred",
+   "executee": true,
+   "date_execution": "2026-11-29"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@5"
+   ],
+   "requete": "Occurrences in Netherlands 1970-2025 where ministerial or parliamentary network ties (ministries part of same party remaining in government) caused a party to stay despite public pressure to leave",
+   "executee": true,
+   "date_execution": "2026-11-29"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "RES@5"
+   ],
+   "requete": "Cases in the Netherlands 1970-2025 where strong inter-ministerial network bonds failed to prevent a party's decision to withdraw from the cabinet",
+   "executee": true,
+   "date_execution": "2026-11-29"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@13",
+    "COM@13"
+   ],
+   "requete": "Compare Dutch cases 1945-2025: when a coalition policy concession was negotiated with outsiders, was the decisive factor for party withdrawal more often (a) the policy constraint itself (content of deal) or (b) weakened coalition cohesion/public unity?",
+   "executee": true,
+   "date_execution": "2026-11-29"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@5",
+    "RES@5"
+   ],
+   "requete": "Compare Dutch and similar European cases 1980-2025: when withdrawal was threatened, was the outcome more determined by centralised party leadership choice or by ministerial/parliamentary network resistance?",
+   "executee": true,
+   "date_execution": "2026-11-29"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@13 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "Un OUI sera déterminé si, avant le 1er janvier 2027, le VVD publie une annonce officielle déclarant qu'il a l'intention de se retirer ou de cesser de soutenir la coalition gouvernementale.",
+   "source_resolution": {
+    "emetteur": "VVD (Volkspartij voor Vrijheid en Democratie) ou porte‑parole gouvernemental habilité",
+    "document": "communiqué de presse officiel du parti / lettre officielle au Premier ministre ou au Roi / déclaration publique formelle du chef du parti indiquant le retrait du soutien",
+    "regle_ambiguite": "Doit être une déclaration explicite d'intention de retrait du parti tout entier ou du retrait du soutien de la coalition. Les démissions partielles de ministres ou des formulations vagues (« réexamen du soutien ») ne suffisent pas."
+   },
+   "vue_exterieure": {
+    "frequence": 0.005580923389142566,
+    "classe_de_reference": "événements où un parti partenaire du gouvernement annonce officiellement son intention de se retirer de la coalition nationale (déclaration formelle de retrait ou de retrait du soutien)",
+    "source": "R1: «Dutch parties that have withdrawn from a governing coalition (1945‑2025)» (historical tabulation of partner‑withdrawal events)",
+    "periode": "1945-2025",
+    "disponible_le": "2026-11-29",
+    "classe_alternative": {
+     "frequence": 0.00796,
+     "classe_de_reference": "événements où un parti partenaire du gouvernement annonce officiellement son intention de se retirer de la coalition nationale, mesurés par la série comparative Schleiter & Evans (1945‑2012, 20 pays) ramenée par pays",
+     "source": "Schleiter & Evans (synthétisé dans R2) — 118 partner‑withdrawal events, 1945‑2012, 20 pays",
+     "pourquoi_ecartee": "cette alternative utilise une moyenne comparative paneuropéenne par pays (moins spécifique aux Pays‑Bas) ; la série nationale R1 est préférable pour une prévision ciblée sur les Pays‑Bas."
+    },
+    "ecart_critere": "La classe comptée inclut tout retrait officiel d'un partenaire de coalition quel qu'il soit ; la question porte spécifiquement sur le VVD. L'estimation principale suppose implicitement que le risque est réparti entre partenaires observés dans l'historique néerlandais — or certains partis (par ex. PVV) ont eu une propension plus élevée à se retirer que d'autres. R1 n'enregistre aucun retrait récent attribué au VVD, ce qui rend le risque spécifique au VVD probablement inférieur à l'estimation basée sur tous les partis."
+   }
+  }
+ ],
+ "_reparations": [
+  "CTR@13 : A7 substantielle sur F → f (force_initiale F)",
+  "COM@13 : independance retirée (source unique)",
+  "HIE@5 : A7 substantielle sur F → f (force_initiale F)",
+  "liaison illisible retirée : {'from': 'CTR@13', 'to': 'COM@13', 'type': 'conflit'}",
+  "liaison illisible retirée : {'from': 'CTR@13', 'to': 'HIE@5', 'type': 'transfert'}",
+  "liaison illisible retirée : {'from': 'HIE@5', 'to': 'RES@5', 'type': 'conflit'}",
+  "liaison illisible retirée : {'from': 'RES@5', 'to': 'COM@13', 'type': 'transfert'}"
+ ],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "CTR@13",
+   "vers": "cible",
+   "extrait": "Between 1970 and 2025 the Netherlands has experienced **only two occasions in which a formal change to a coalition agreement – or a new policy concession such as a tax‑deal or budget amendment – directly triggered a coalition partner to announce that it was leaving the government**.",
+   "source": ""
+  },
+  {
+   "instruction": "lien",
+   "de": "HIE@5",
+   "vers": "cible",
+   "extrait": "D66 announced it would withdraw from the cabinet, causing the government to collapse on 19 May 1999.",
+   "source": "https://www.eurofound.europa.eu/en/publications/all/social-partners-respond-collapse-government#:~:text=%23%20Social%20partners%20respond%20to,will%20be%20a%20temporary%20law."
+  },
+  {
+   "instruction": "lien",
+   "de": "COM@13",
+   "vers": "cible",
+   "extrait": "PVV leader Geert Wilders announced that the PVV was leaving the coalition on 3 June 2025, leading to the cabinet’s fall.",
+   "source": "https://www.reuters.com/world/europe/dutch-far-right-leader-wilders-quits-government-coalition-nos-2025-06-03/#:~:text=By%20Bart%20H.%20Meijer%20and,Wilders%27%20decision.%20%22We%20are%20facing"
+  }
+ ]
+}
