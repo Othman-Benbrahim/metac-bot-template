@@ -29,6 +29,8 @@ jobs:
       - run: uv sync --locked
       - name: Collecte
         timeout-minutes: 20
+        env:
+          LETTRES_FLUX: ${{ secrets.LETTRES_FLUX }}   # 2026-11-30 : flux de lettres d'information, adresses secrètes
         run: |
           uv run python collecte_consilium.py || true
           uv run python collecte_rss.py

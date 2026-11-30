@@ -332,6 +332,17 @@ FLUX = {
         "https://fr.yna.co.kr/RSS/international.xml",
     ],
 }
+# 2026-11-30 (idée de l'auteur) : lettres d'information converties en flux Atom (Kill the Newsletter) pour les sources
+# sans flux ou qui refusent les robots ; adresses dans le secret LETTRES_FLUX (séparées par des virgules), jamais dans le
+# dépôt (une adresse publique laisserait n'importe qui écrire dans le flux). Titres seuls ; en ombre.
+_LETTRES = [u.strip() for u in os.environ.get("LETTRES_FLUX", "").split(",") if u.strip().startswith("https://")]
+if _LETTRES:
+    FLUX["lettres_info"] = _LETTRES
+
+
+def masque(url: str) -> str:
+    """Adresse d'un flux de lettre remplacée par une empreinte partout où elle serait écrite (registre, journal public)."""
+    return "lettre:" + hashlib.sha256(url.encode()).hexdigest()[:10] if url in _LETTRES else url
 DEMONYMES = "https://raw.githubusercontent.com/mledoze/countries/master/countries.json"  # ODbL ; adjectifs en/fr
 CLDR = "https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-localenames-full/main/{l}/territories.json"
 COMPTES = Path("registre") / "rss-comptes.csv"
@@ -436,7 +447,7 @@ def detecter(texte: str, motifs: list[tuple[re.Pattern, str]]) -> set[str]:
     return trouves
 
 
-TITRES_SEULS = {"renseignement", "lettres_fr"}
+TITRES_SEULS = {"renseignement", "lettres_fr", "lettres_info"}
 LARGE_SEUL = {"cyber", "verification", "enquete"}
 ALLEMAND = {"verification", "enquete"}   # 0.10.200 : noms allemands (CLDR « de ») en plus, pour ces familles seulement       # 0.10.199 : familles sans historique « noms seuls », comptées d'emblée avec les adjectifs
 
@@ -686,8 +697,8 @@ def principal() -> int:
             for url in urls:
                 # 0.10.455 : robots.txt respecté pour chaque flux (politesse.autorise) ; un refus n'est jamais contourné
                 if not politesse.autorise(c, url):
-                    print(f"  flux refusé par robots.txt : {url[:70]}")
-                    st = sante.setdefault(url, {"url": url, "dernier_succes": "", "dernier_nouveau": ""})
+                    print(f"  flux refusé par robots.txt : {masque(url)[:70]}")
+                    st = sante.setdefault(masque(url), {"url": masque(url), "dernier_succes": "", "dernier_nouveau": ""})
                     st.update(famille=famille, dernier_essai=aujourdhui, statut="refuse_robots", articles=0)
                     continue
                 try:
@@ -696,8 +707,10 @@ def principal() -> int:
                             else articles(r.content, titres_seuls=famille in TITRES_SEULS))
                 except Exception as e:
                     detail = describe(e)
-                    print(f"  flux indisponible : {url[:70]} ({detail})")
-                    st = sante.setdefault(url, {"url": url, "dernier_succes": "", "dernier_nouveau": ""})
+                    if url in _LETTRES:          # un message d'erreur peut citer l'adresse : on n'en garde que le type
+                        detail = type(e).__name__ if not isinstance(e, httpx.HTTPStatusError) else detail
+                    print(f"  flux indisponible : {masque(url)[:70]} ({detail})")
+                    st = sante.setdefault(masque(url), {"url": masque(url), "dernier_succes": "", "dernier_nouveau": ""})
                     st.update(famille=famille, dernier_essai=aujourdhui, statut=f"erreur {detail}", articles=0)
                     continue
                 n = 0
@@ -718,7 +731,10 @@ def principal() -> int:
                     for n_ in noms_a:   # 2026-11-26 : veille anticipée (noms seuls)
                         entites_c[(a["jour"], n_)] = entites_c.get((a["jour"], n_), 0) + 1
                     # 2026-11-27 (décision de l'auteur, 19 h 43) : puits de données (lien, titre, métadonnées ; jamais le texte)
-                    puits_lignes.append({"jour": a["jour"], "lien": a.get("lien", ""), "titre": a.get("titre", ""),
+                    lien_ = a.get("lien", "")
+                    if famille == "lettres_info":    # le lien d'une entrée révèle l'identifiant du flux : empreinte seule
+                        lien_ = masque(url) + "/" + hashlib.sha256(lien_.encode()).hexdigest()[:10]
+                    puits_lignes.append({"jour": a["jour"], "lien": lien_, "titre": a.get("titre", ""),
                                          "famille": famille, "pays": pays, "noms": noms_a,
                                          "matieres": [m for m, rx in MATIERES.items() if rx.search(a["texte"])]
                                          if famille in FAMILLES_MATIERES else []})
@@ -776,13 +792,13 @@ def principal() -> int:
                                 ecarts_eux[p] = ecarts_eux.get(p, 0) + 1
                     n += 1
                 nouveaux += n
-                st = sante.setdefault(url, {"url": url, "dernier_succes": "", "dernier_nouveau": ""})
+                st = sante.setdefault(masque(url), {"url": masque(url), "dernier_succes": "", "dernier_nouveau": ""})
                 st.update(famille=famille, dernier_essai=aujourdhui, statut="ok" if arts else "vide", articles=len(arts))
                 if arts:
                     st["dernier_succes"] = aujourdhui
                 if n:
                     st["dernier_nouveau"] = aujourdhui
-                print(f"  {famille:8s} {url[:70]:70s} : {len(arts)} articles, {n} nouveaux")
+                print(f"  {famille:8s} {masque(url)[:70]:70s} : {len(arts)} articles, {n} nouveaux")
     COMPTES.parent.mkdir(exist_ok=True)
     with COMPTES.open("w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
@@ -854,7 +870,7 @@ def principal() -> int:
         for e, j in sorted(titres.items(), key=lambda t: (t[1], t[0])):
             if datetime.fromisoformat(j).date().toordinal() >= limite:
                 w.writerow([e, j])
-    actuels = {u for urls in FLUX.values() for u in urls}
+    actuels = {masque(u) for urls in FLUX.values() for u in urls}
     with SANTE.open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["url", "famille", "dernier_essai", "statut", "articles", "dernier_succes",
                                           "dernier_nouveau"])

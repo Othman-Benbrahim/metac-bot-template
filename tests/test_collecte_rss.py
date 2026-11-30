@@ -257,3 +257,20 @@ class TestFamillesEnOmbre(unittest.TestCase):
         self.assertIn("1 en bon état", b)
         self.assertIn("1 refusés par robots.txt", b)
         self.assertIn("Refusés par robots.txt", b)
+
+
+def test_lettres_masquees(monkeypatch):
+    """2026-11-30 : les adresses des flux de lettres (secret LETTRES_FLUX) ne sont jamais écrites en clair."""
+    import importlib
+    import collecte_rss as cr
+    monkeypatch.setenv("LETTRES_FLUX", "https://kill-the-newsletter.com/feeds/abc123.xml, pas-une-url")
+    m = importlib.reload(cr)
+    try:
+        assert m.FLUX["lettres_info"] == ["https://kill-the-newsletter.com/feeds/abc123.xml"]
+        assert m.masque("https://kill-the-newsletter.com/feeds/abc123.xml").startswith("lettre:")
+        assert "abc123" not in m.masque("https://kill-the-newsletter.com/feeds/abc123.xml")
+        assert m.masque("https://example.org/rss") == "https://example.org/rss"
+        assert "lettres_info" in m.TITRES_SEULS
+    finally:
+        monkeypatch.delenv("LETTRES_FLUX")
+        importlib.reload(cr)
