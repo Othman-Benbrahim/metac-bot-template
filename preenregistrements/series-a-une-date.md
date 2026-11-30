@@ -51,7 +51,7 @@ Conflit d'intérêts déclaré : la procédure est rédigée par un modèle d'An
 - **Sécheresse suisse, critère non atteint** (couverture 80 % : 0,40 ; 60 % : 0,30 à 0,34).
 - `MORTGAGE30US` absente au moment du calcul (collecte FRED pas encore passée) : au passage suivant, même règle.
 
-## Erreur de mesure constatée sur la Suisse (diagnostic sans nouveau calcul de couverture, 2 h 10)
+## Erreur de mesure constatée sur la Suisse (diagnostic, 2 h 10 : compte des égalités et couverture sans la règle des moitiés, à 30 jours seulement)
 À 30 jours, sur 1 346 ancres, la valeur réelle tombe **sur une borne** de l'intervalle dans 941 cas (69,9 %), presque
 toujours 0 (la série vaut 0 la plupart des semaines, la borne basse est ramenée à 0). La règle « une valeur égale à une
 borne compte pour moitié » fait donc tomber la couverture mécaniquement vers 0,40 ; sans elle, elle vaut 0,752. Aucune
