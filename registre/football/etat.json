@@ -1,45 +1,45 @@
 {
- "calcule_le": "2026-11-29",
+ "calcule_le": "2026-11-30",
  "saison": 2026,
  "ligues": {
   "en.1": {
    "titre": "2026–27 Premier League",
-   "mise_a_jour": "2026-11-28",
+   "mise_a_jour": "2026-11-29",
    "complete": false,
    "equipes": {
     "ARS": {
      "nom": "Arsenal",
-     "joues": 11,
-     "points": 28,
-     "elo": 1770.8,
+     "joues": 12,
+     "points": 29,
+     "elo": 1769.1,
      "cle": "arsenal"
     },
     "AVL": {
      "nom": "Aston Villa",
      "joues": 12,
      "points": 15,
-     "elo": 1604.5,
+     "elo": 1604.9,
      "cle": "aston villa"
     },
     "BOU": {
      "nom": "Bournemouth",
-     "joues": 11,
-     "points": 18,
-     "elo": 1603.5,
+     "joues": 12,
+     "points": 21,
+     "elo": 1612.9,
      "cle": "bournemouth"
     },
     "BRE": {
      "nom": "Brentford",
      "joues": 12,
      "points": 20,
-     "elo": 1576.5,
+     "elo": 1576.8,
      "cle": "brentford"
     },
     "BHA": {
      "nom": "Brighton & Hove Albion",
-     "joues": 11,
+     "joues": 12,
      "points": 22,
-     "elo": 1601.5,
+     "elo": 1590.1,
      "cle": "brighton"
     },
     "CHE": {
@@ -53,42 +53,42 @@
      "nom": "Coventry City",
      "joues": 12,
      "points": 12,
-     "elo": 1420.1,
+     "elo": 1420.8,
      "cle": "coventry city"
     },
     "CRY": {
      "nom": "Crystal Palace",
-     "joues": 11,
+     "joues": 12,
      "points": 7,
-     "elo": 1472.4,
+     "elo": 1461.6,
      "cle": "crystal palace"
     },
     "EVE": {
      "nom": "Everton",
-     "joues": 11,
-     "points": 16,
-     "elo": 1537.8,
+     "joues": 12,
+     "points": 17,
+     "elo": 1540.4,
      "cle": "everton"
     },
     "FUL": {
      "nom": "Fulham",
-     "joues": 11,
+     "joues": 12,
      "points": 11,
-     "elo": 1522.2,
+     "elo": 1513.9,
      "cle": "fulham"
     },
     "HUL": {
      "nom": "Hull City",
-     "joues": 11,
-     "points": 14,
-     "elo": 1455.3,
+     "joues": 12,
+     "points": 17,
+     "elo": 1465.9,
      "cle": "hull city"
     },
     "IPS": {
      "nom": "Ipswich Town",
      "joues": 12,
      "points": 12,
-     "elo": 1431.7,
+     "elo": 1432.3,
      "cle": "ipswich town"
     },
     "LEE": {
@@ -100,51 +100,51 @@
     },
     "LIV": {
      "nom": "Liverpool",
-     "joues": 11,
-     "points": 21,
-     "elo": 1656.9,
+     "joues": 12,
+     "points": 22,
+     "elo": 1654.4,
      "cle": "liverpool"
     },
     "MCI": {
      "nom": "Manchester City",
-     "joues": 11,
-     "points": 22,
-     "elo": 1713.9,
+     "joues": 12,
+     "points": 23,
+     "elo": 1715.2,
      "cle": "man city"
     },
     "MUN": {
      "nom": "Manchester United",
      "joues": 12,
      "points": 8,
-     "elo": 1562.2,
+     "elo": 1562.4,
      "cle": "man united"
     },
     "NEW": {
      "nom": "Newcastle United",
-     "joues": 11,
-     "points": 13,
-     "elo": 1533.7,
+     "joues": 12,
+     "points": 16,
+     "elo": 1544.1,
      "cle": "newcastle united"
     },
     "NFO": {
      "nom": "Nottingham Forest",
      "joues": 12,
      "points": 12,
-     "elo": 1513.4,
+     "elo": 1513.2,
      "cle": "forest"
     },
     "SUN": {
      "nom": "Sunderland",
-     "joues": 11,
+     "joues": 12,
      "points": 9,
-     "elo": 1467.7,
+     "elo": 1455.5,
      "cle": "sunderland"
     },
     "TOT": {
      "nom": "Tottenham Hotspur",
-     "joues": 11,
-     "points": 15,
-     "elo": 1485.4,
+     "joues": 12,
+     "points": 18,
+     "elo": 1496.0,
      "cle": "tottenham"
     }
    },
@@ -183,10 +183,6 @@
     ],
     [
      "ARS",
-     "MCI"
-    ],
-    [
-     "ARS",
      "MUN"
     ],
     [
@@ -403,10 +399,6 @@
     ],
     [
      "BHA",
-     "NEW"
-    ],
-    [
-     "BHA",
      "NFO"
     ],
     [
@@ -559,10 +551,6 @@
     ],
     [
      "CRY",
-     "HUL"
-    ],
-    [
-     "CRY",
      "LEE"
     ],
     [
@@ -611,10 +599,6 @@
     ],
     [
      "EVE",
-     "LIV"
-    ],
-    [
-     "EVE",
      "MCI"
     ],
     [
@@ -640,10 +624,6 @@
     [
      "FUL",
      "AVL"
-    ],
-    [
-     "FUL",
-     "BOU"
     ],
     [
      "FUL",
@@ -1156,10 +1136,6 @@
     [
      "SUN",
      "NFO"
-    ],
-    [
-     "SUN",
-     "TOT"
     ],
     [
      "TOT",
@@ -1217,23 +1193,23 @@
    "H": 60.0,
    "p_nul": 0.2375,
    "controle": {
-    "matchs_classement": 114,
-    "resultats_lus": 114,
-    "restants": 266,
+    "matchs_classement": 120,
+    "resultats_lus": 120,
+    "restants": 260,
     "attendu_total": 380,
-    "resultats_ajoutes_elo": 64
+    "resultats_ajoutes_elo": 70
    }
   },
   "es.1": {
    "titre": "2026–27 La Liga",
-   "mise_a_jour": "2026-11-28",
+   "mise_a_jour": "2026-11-29",
    "complete": false,
    "equipes": {
     "ALA": {
      "nom": "Alavés",
      "joues": 14,
      "points": 19,
-     "elo": 1501.1,
+     "elo": 1501.4,
      "cle": "alaves"
     },
     "ATH": {
@@ -1252,51 +1228,51 @@
     },
     "BAR": {
      "nom": "Barcelona",
-     "joues": 13,
-     "points": 36,
-     "elo": 1844.8,
+     "joues": 14,
+     "points": 39,
+     "elo": 1848.4,
      "cle": "barcelona"
     },
     "CEL": {
      "nom": "Celta Vigo",
-     "joues": 13,
+     "joues": 14,
      "points": 13,
-     "elo": 1546.4,
+     "elo": 1537.1,
      "cle": "celta"
     },
     "DEP": {
      "nom": "Deportivo A Coruña",
-     "joues": 13,
+     "joues": 14,
      "points": 15,
-     "elo": 1513.9,
+     "elo": 1511.3,
      "cle": "deportivo alaves"
     },
     "ELC": {
      "nom": "Elche",
      "joues": 14,
      "points": 11,
-     "elo": 1484.3,
+     "elo": 1484.2,
      "cle": "elche"
     },
     "ESP": {
      "nom": "Espanyol",
      "joues": 13,
      "points": 15,
-     "elo": 1498.8,
+     "elo": 1498.9,
      "cle": "espanyol"
     },
     "GET": {
      "nom": "Getafe",
      "joues": 13,
      "points": 12,
-     "elo": 1500.5,
+     "elo": 1500.6,
      "cle": "getafe"
     },
     "LEV": {
      "nom": "Levante",
      "joues": 14,
      "points": 12,
-     "elo": 1480.9,
+     "elo": 1480.8,
      "cle": "levante"
     },
     "MAL": {
@@ -1308,9 +1284,9 @@
     },
     "OSA": {
      "nom": "Osasuna",
-     "joues": 13,
-     "points": 15,
-     "elo": 1500.4,
+     "joues": 14,
+     "points": 16,
+     "elo": 1504.0,
      "cle": "osasuna"
     },
     "RAC": {
@@ -1324,14 +1300,14 @@
      "nom": "Rayo Vallecano",
      "joues": 13,
      "points": 15,
-     "elo": 1550.4,
+     "elo": 1550.2,
      "cle": "rayo vallecano"
     },
     "BET": {
      "nom": "Real Betis",
      "joues": 14,
      "points": 27,
-     "elo": 1649.6,
+     "elo": 1649.9,
      "cle": "betis"
     },
     "RMA": {
@@ -1343,30 +1319,30 @@
     },
     "RSO": {
      "nom": "Real Sociedad",
-     "joues": 13,
+     "joues": 14,
      "points": 22,
-     "elo": 1562.7,
+     "elo": 1550.1,
      "cle": "sociedad"
     },
     "SEV": {
      "nom": "Sevilla",
-     "joues": 13,
-     "points": 19,
-     "elo": 1539.9,
+     "joues": 14,
+     "points": 22,
+     "elo": 1551.4,
      "cle": "sevilla"
     },
     "VAL": {
      "nom": "Valencia",
-     "joues": 13,
-     "points": 12,
-     "elo": 1544.5,
+     "joues": 14,
+     "points": 13,
+     "elo": 1541.6,
      "cle": "valencia"
     },
     "VIL": {
      "nom": "Villarreal",
-     "joues": 13,
-     "points": 15,
-     "elo": 1597.8,
+     "joues": 14,
+     "points": 18,
+     "elo": 1606.3,
      "cle": "villarreal"
     }
    },
@@ -1612,10 +1588,6 @@
      "VAL"
     ],
     [
-     "CEL",
-     "VIL"
-    ],
-    [
      "DEP",
      "ALA"
     ],
@@ -1626,10 +1598,6 @@
     [
      "DEP",
      "ATM"
-    ],
-    [
-     "DEP",
-     "BAR"
     ],
     [
      "DEP",
@@ -2197,10 +2165,6 @@
     ],
     [
      "RSO",
-     "SEV"
-    ],
-    [
-     "RSO",
      "VAL"
     ],
     [
@@ -2286,10 +2250,6 @@
     [
      "VAL",
      "MAL"
-    ],
-    [
-     "VAL",
-     "OSA"
     ],
     [
      "VAL",
@@ -2359,16 +2319,16 @@
    "H": 70.0,
    "p_nul": 0.248,
    "controle": {
-    "matchs_classement": 134,
-    "resultats_lus": 134,
-    "restants": 246,
+    "matchs_classement": 138,
+    "resultats_lus": 138,
+    "restants": 242,
     "attendu_total": 380,
-    "resultats_ajoutes_elo": 77
+    "resultats_ajoutes_elo": 81
    }
   },
   "it.1": {
    "titre": "2026–27 Serie A",
-   "mise_a_jour": "2026-11-28",
+   "mise_a_jour": "2026-11-29",
    "complete": false,
    "equipes": {
     "ATA": {
@@ -2394,16 +2354,16 @@
     },
     "COM": {
      "nom": "Como",
-     "joues": 12,
-     "points": 26,
-     "elo": 1667.1,
+     "joues": 13,
+     "points": 29,
+     "elo": 1674.8,
      "cle": "como"
     },
     "FIO": {
      "nom": "Fiorentina",
-     "joues": 12,
+     "joues": 13,
      "points": 9,
-     "elo": 1521.1,
+     "elo": 1512.2,
      "cle": "fiorentina"
     },
     "FRO": {
@@ -2417,28 +2377,28 @@
      "nom": "Genoa",
      "joues": 13,
      "points": 16,
-     "elo": 1504.9,
+     "elo": 1504.8,
      "cle": "genoa"
     },
     "INT": {
      "nom": "Inter Milan",
      "joues": 13,
      "points": 32,
-     "elo": 1796.5,
+     "elo": 1796.6,
      "cle": "inter"
     },
     "JUV": {
      "nom": "Juventus",
-     "joues": 12,
+     "joues": 13,
      "points": 18,
-     "elo": 1641.2,
+     "elo": 1633.5,
      "cle": "juventus"
     },
     "LAZ": {
      "nom": "Lazio",
      "joues": 13,
      "points": 35,
-     "elo": 1679.0,
+     "elo": 1678.8,
      "cle": "lazio"
     },
     "LEC": {
@@ -2452,21 +2412,21 @@
      "nom": "AC Milan",
      "joues": 12,
      "points": 27,
-     "elo": 1680.3,
+     "elo": 1680.5,
      "cle": "milan"
     },
     "MON": {
      "nom": "Monza",
-     "joues": 12,
+     "joues": 13,
      "points": 10,
-     "elo": 1428.2,
+     "elo": 1425.8,
      "cle": "monza"
     },
     "NAP": {
      "nom": "Napoli",
-     "joues": 12,
-     "points": 18,
-     "elo": 1670.4,
+     "joues": 13,
+     "points": 19,
+     "elo": 1666.1,
      "cle": "napoli"
     },
     "PAR": {
@@ -2478,37 +2438,37 @@
     },
     "ROM": {
      "nom": "Roma",
-     "joues": 12,
-     "points": 30,
-     "elo": 1723.3,
+     "joues": 13,
+     "points": 33,
+     "elo": 1726.1,
      "cle": "roma"
     },
     "SAS": {
      "nom": "Sassuolo",
-     "joues": 12,
-     "points": 8,
-     "elo": 1472.2,
+     "joues": 13,
+     "points": 9,
+     "elo": 1476.6,
      "cle": "sassuolo"
     },
     "TOR": {
      "nom": "Torino",
      "joues": 13,
      "points": 14,
-     "elo": 1504.4,
+     "elo": 1504.5,
      "cle": "torino"
     },
     "UDI": {
      "nom": "Udinese",
-     "joues": 12,
-     "points": 6,
-     "elo": 1466.0,
+     "joues": 13,
+     "points": 9,
+     "elo": 1474.0,
      "cle": "udinese"
     },
     "VEN": {
      "nom": "Venezia",
      "joues": 13,
      "points": 10,
-     "elo": 1432.8,
+     "elo": 1432.9,
      "cle": "venezia"
     }
    },
@@ -2695,10 +2655,6 @@
     ],
     [
      "COM",
-     "JUV"
-    ],
-    [
-     "COM",
      "LAZ"
     ],
     [
@@ -3315,10 +3271,6 @@
     ],
     [
      "ROM",
-     "MON"
-    ],
-    [
-     "ROM",
      "NAP"
     ],
     [
@@ -3368,10 +3320,6 @@
     [
      "SAS",
      "MON"
-    ],
-    [
-     "SAS",
-     "NAP"
     ],
     [
      "SAS",
@@ -3444,10 +3392,6 @@
     [
      "UDI",
      "BOL"
-    ],
-    [
-     "UDI",
-     "FIO"
     ],
     [
      "UDI",
@@ -3541,23 +3485,23 @@
    "H": 60.0,
    "p_nul": 0.2408,
    "controle": {
-    "matchs_classement": 124,
-    "resultats_lus": 124,
-    "restants": 256,
+    "matchs_classement": 128,
+    "resultats_lus": 128,
+    "restants": 252,
     "attendu_total": 380,
-    "resultats_ajoutes_elo": 74
+    "resultats_ajoutes_elo": 78
    }
   },
   "de.1": {
    "titre": "2026–27 Bundesliga",
-   "mise_a_jour": "2026-11-28",
+   "mise_a_jour": "2026-11-29",
    "complete": false,
    "equipes": {
     "AUG": {
      "nom": "FC Augsburg",
-     "joues": 10,
-     "points": 12,
-     "elo": 1527.0,
+     "joues": 11,
+     "points": 15,
+     "elo": 1538.7,
      "cle": "augsburg"
     },
     "UNB": {
@@ -3576,9 +3520,9 @@
     },
     "DOR": {
      "nom": "Borussia Dortmund",
-     "joues": 10,
+     "joues": 11,
      "points": 24,
-     "elo": 1735.1,
+     "elo": 1722.8,
      "cle": "dortmund"
     },
     "ELV": {
@@ -3597,86 +3541,86 @@
     },
     "FRE": {
      "nom": "SC Freiburg",
-     "joues": 10,
-     "points": 22,
-     "elo": 1606.8,
+     "joues": 11,
+     "points": 23,
+     "elo": 1606.4,
      "cle": "freiburg"
     },
     "HAM": {
      "nom": "Hamburger SV",
      "joues": 11,
      "points": 13,
-     "elo": 1490.6,
+     "elo": 1490.3,
      "cle": "hamburg"
     },
     "HOF": {
      "nom": "TSG Hoffenheim",
-     "joues": 10,
+     "joues": 11,
      "points": 12,
-     "elo": 1557.0,
+     "elo": 1546.5,
      "cle": "hoffenheim"
     },
     "KÖL": {
      "nom": "1. FC Köln",
      "joues": 11,
      "points": 13,
-     "elo": 1458.1,
+     "elo": 1458.4,
      "cle": "koeln"
     },
     "LEI": {
      "nom": "RB Leipzig",
-     "joues": 10,
-     "points": 21,
-     "elo": 1664.0,
+     "joues": 11,
+     "points": 22,
+     "elo": 1664.9,
      "cle": "rb leipzig"
     },
     "LEV": {
      "nom": "Bayer Leverkusen",
-     "joues": 10,
-     "points": 19,
-     "elo": 1678.9,
+     "joues": 11,
+     "points": 22,
+     "elo": 1689.8,
      "cle": "leverkusen"
     },
     "MAI": {
      "nom": "Mainz 05",
      "joues": 11,
      "points": 13,
-     "elo": 1529.6,
+     "elo": 1529.8,
      "cle": "mainz"
     },
     "MÖN": {
      "nom": "Borussia Mönchengladbach",
      "joues": 11,
      "points": 5,
-     "elo": 1464.5,
+     "elo": 1463.9,
      "cle": "gladbach"
     },
     "MUN": {
      "nom": "Bayern Munich",
      "joues": 11,
      "points": 23,
-     "elo": 1825.5,
+     "elo": 1825.2,
      "cle": "bayern"
     },
     "PAD": {
      "nom": "SC Paderborn",
      "joues": 11,
      "points": 13,
-     "elo": 1476.2,
+     "elo": 1476.4,
      "cle": "paderborn"
     },
     "SCH": {
      "nom": "Schalke 04",
      "joues": 11,
      "points": 7,
-     "elo": 1442.5,
+     "elo": 1442.3,
      "cle": "schalke"
     },
     "STU": {
      "nom": "VfB Stuttgart",
      "joues": 11,
      "points": 14,
-     "elo": 1613.0,
+     "elo": 1613.3,
      "cle": "stuttgart"
     }
    },
@@ -3839,10 +3783,6 @@
     ],
     [
      "DOR",
-     "LEV"
-    ],
-    [
-     "DOR",
      "MAI"
     ],
     [
@@ -3984,10 +3924,6 @@
     [
      "FRE",
      "KÖL"
-    ],
-    [
-     "FRE",
-     "LEI"
     ],
     [
      "FRE",
@@ -4052,10 +3988,6 @@
     [
      "HAM",
      "SCH"
-    ],
-    [
-     "HOF",
-     "AUG"
     ],
     [
      "HOF",
@@ -4525,16 +4457,16 @@
    "H": 60.0,
    "p_nul": 0.2459,
    "controle": {
-    "matchs_classement": 96,
-    "resultats_lus": 96,
-    "restants": 210,
+    "matchs_classement": 99,
+    "resultats_lus": 99,
+    "restants": 207,
     "attendu_total": 306,
-    "resultats_ajoutes_elo": 60
+    "resultats_ajoutes_elo": 63
    }
   },
   "fr.1": {
    "titre": "2026–27 Ligue 1",
-   "mise_a_jour": "2026-11-28",
+   "mise_a_jour": "2026-11-29",
    "complete": false,
    "equipes": {
     "ANG": {
@@ -4546,44 +4478,44 @@
     },
     "AUX": {
      "nom": "Auxerre",
-     "joues": 11,
+     "joues": 12,
      "points": 11,
-     "elo": 1508.8,
+     "elo": 1501.5,
      "cle": "auxerre"
     },
     "BRE": {
      "nom": "Brest",
      "joues": 12,
      "points": 21,
-     "elo": 1586.5,
+     "elo": 1586.4,
      "cle": "brest"
     },
     "LEH": {
      "nom": "Le Havre",
      "joues": 12,
      "points": 2,
-     "elo": 1431.3,
+     "elo": 1431.2,
      "cle": "le havre"
     },
     "LMA": {
      "nom": "Le Mans",
      "joues": 12,
      "points": 14,
-     "elo": 1515.3,
+     "elo": 1515.5,
      "cle": "le mans"
     },
     "LEN": {
      "nom": "Lens",
      "joues": 12,
      "points": 17,
-     "elo": 1651.6,
+     "elo": 1651.8,
      "cle": "lens"
     },
     "LIL": {
      "nom": "Lille",
      "joues": 12,
      "points": 21,
-     "elo": 1679.6,
+     "elo": 1679.9,
      "cle": "lille"
     },
     "LOR": {
@@ -4595,72 +4527,72 @@
     },
     "OL": {
      "nom": "Lyon",
-     "joues": 11,
+     "joues": 12,
      "points": 20,
-     "elo": 1662.5,
+     "elo": 1651.5,
      "cle": "lyon"
     },
     "OM": {
      "nom": "Marseille",
-     "joues": 11,
-     "points": 18,
-     "elo": 1639.7,
+     "joues": 12,
+     "points": 21,
+     "elo": 1647.3,
      "cle": "marseille"
     },
     "ASM": {
      "nom": "Monaco",
-     "joues": 11,
-     "points": 17,
-     "elo": 1647.0,
+     "joues": 12,
+     "points": 20,
+     "elo": 1657.2,
      "cle": "monaco"
     },
     "NIC": {
      "nom": "Nice",
      "joues": 12,
      "points": 20,
-     "elo": 1572.0,
+     "elo": 1571.5,
      "cle": "nice"
     },
     "PFC": {
      "nom": "Paris FC",
      "joues": 12,
      "points": 23,
-     "elo": 1589.9,
+     "elo": 1590.0,
      "cle": "paris"
     },
     "PSG": {
      "nom": "Paris Saint-Germain",
      "joues": 12,
      "points": 29,
-     "elo": 1817.3,
+     "elo": 1817.1,
      "cle": "paris sg"
     },
     "REN": {
      "nom": "Rennes",
-     "joues": 11,
+     "joues": 12,
      "points": 17,
-     "elo": 1620.6,
+     "elo": 1610.7,
      "cle": "rennes"
     },
     "STR": {
      "nom": "Strasbourg",
      "joues": 12,
      "points": 13,
-     "elo": 1593.6,
+     "elo": 1593.7,
      "cle": "strasbourg"
     },
     "TFC": {
      "nom": "Toulouse",
-     "joues": 11,
-     "points": 14,
-     "elo": 1571.5,
+     "joues": 12,
+     "points": 17,
+     "elo": 1581.5,
      "cle": "toulouse"
     },
     "TRO": {
      "nom": "Troyes",
      "joues": 12,
      "points": 11,
-     "elo": 1415.6,
+     "elo": 1415.9,
      "cle": "troyes"
     }
    },
@@ -4727,10 +4659,6 @@
     ],
     [
      "AUX",
-     "OM"
-    ],
-    [
-     "AUX",
      "ASM"
     ],
     [
@@ -5039,10 +4967,6 @@
     ],
     [
      "OL",
-     "ASM"
-    ],
-    [
-     "OL",
      "PFC"
     ],
     [
@@ -5420,10 +5344,6 @@
     [
      "TFC",
      "PSG"
-    ],
-    [
-     "TFC",
-     "REN"
     ],
     [
      "TRO",
@@ -5473,11 +5393,11 @@
    "H": 65.0,
    "p_nul": 0.2691,
    "controle": {
-    "matchs_classement": 105,
-    "resultats_lus": 105,
-    "restants": 201,
+    "matchs_classement": 108,
+    "resultats_lus": 108,
+    "restants": 198,
     "attendu_total": 306,
-    "resultats_ajoutes_elo": 65
+    "resultats_ajoutes_elo": 68
    }
   }
  }
