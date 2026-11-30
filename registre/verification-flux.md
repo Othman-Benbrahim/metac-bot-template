@@ -2,11 +2,9 @@
 
 | Flux | Robots | HTTP | Articles | Plus récent |
 |---|---|---|---|---|
-| GovInfo | documents présidentiels (relevé) | autorisé | 200 | 99 | 2026-11-25 |
-| Congrès US | à l'ordre du jour de la Chambre (revérification) | autorisé | 200 | 0 | — |
-| Congrès US | à l'ordre du jour du Sénat (revérification) | autorisé | 200 | 0 | — |
+| darkreading | autorisé | 200 | 50 | 2026-11-27 |
 
-1 flux lisibles sur 3.
+1 flux lisibles sur 1.
 
 ## Pages sans flux connu
 
@@ -154,16 +152,16 @@
 - Fijian Parliament — Fiji — 2026-12-24 — https://www.electionguide.org/elections/id/5206/
 - Serbian Presidency — Serbia — 2026-12-27 — https://www.electionguide.org/elections/id/5295/
 
-### Lecture d'essai : Anthropic (30 liens retenus)
+### Lecture d'essai : Anthropic (29 liens retenus)
 
 - Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable — sans date — https://www.anthropic.com/claude-fable-and-mythos-5-2
 - Investing in the public benefit We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, — sans date — https://www.anthropic.com/news/public-benefit-fund
 - Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration — sans date — https://www.anthropic.com/news/s1-sec
 - Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like — sans date — https://www.anthropic.com/claude-haiku-5-5
 - Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than — sans date — https://www.anthropic.com/claude-opus-5-5
-- Features — sans date — https://www.anthropic.com/news/features
 - Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of — sans date — https://www.anthropic.com/news/ipo-close
 - Today Anthropic, PBC priced its initial public offering of its Class A common stock. — sans date — https://www.anthropic.com/news/anthropic-prices-initial-public-offering
+- Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock. — sans date — https://www.anthropic.com/news/roadshow-launch
 
 ### Lecture d'essai : Meta AI (10 liens retenus)
 
@@ -172,9 +170,9 @@
 - How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects — sans date — https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/
 - Introducing Muse Image and Muse Video — sans date — https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/
 - From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery — sans date — https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/
-- Learn More — sans date — https://ai.meta.com/blog/introducing-muse-spark-msl/
-- Learn More — sans date — https://ai.meta.com/blog/scaling-how-we-build-test-advanced-ai/
-- Learn More — sans date — https://ai.meta.com/blog/tribe-v2-brain-predictive-foundation-model/
+- introducing muse spark msl — sans date — https://ai.meta.com/blog/introducing-muse-spark-msl/
+- scaling how we build test advanced ai — sans date — https://ai.meta.com/blog/scaling-how-we-build-test-advanced-ai/
+- tribe v2 brain predictive foundation model — sans date — https://ai.meta.com/blog/tribe-v2-brain-predictive-foundation-model/
 
 ### Lecture d'essai : xAI (91 liens retenus)
 
@@ -200,22 +198,22 @@
 
 ### Lecture d'essai : CPI, Assemblée des États parties (43 liens retenus)
 
-- Statement by the Presidency of the Assembly of States Parties on the withdrawal from the Rome Statute by Naoero — sans date — https://asp.icc-cpi.int/press-releases/PR-20260930
-- Twenty-fifth session of the Assembly of States Parties to be held in The Hague — sans date — https://asp.icc-cpi.int/press-releases/PR-20260929
-- Presidency of the Assembly of States Parties expresses deep regret at the extension of US sanctions targeting the ICC — sans date — https://asp.icc-cpi.int/press-releases/PR-20260819
-- Statement by the Presidency of the Assembly of States Parties on the withdrawals from the Rome Statute by Chad and — sans date — https://asp.icc-cpi.int/press-releases/PR-20260807
-- Statement of the ASP President following the conclusion of disciplinary proceedings involving Prosecutor Karim Khan — sans date — https://asp.icc-cpi.int/press-releases/PR-20260726
-- Assembly of States Parties concludes its special session on disciplinary proceedings involving an elected official — sans date — https://asp.icc-cpi.int/press-releases/PR-20260724
-- The President of the Assembly of States Parties underscores the importance of upholding the rule of law over impunity — sans date — https://asp.icc-cpi.int/press-releases/PR-20260717
-- Statement by the Presidency of the Assembly of States Parties on the withdrawals from the Rome Statute by Burkina Faso, — sans date — https://asp.icc-cpi.int/press-releases/PR-20260701
+- Statement by the Presidency of the Assembly of States Parties on the withdrawal from the Rome Statute by Naoero — 2026-09-30 — https://asp.icc-cpi.int/press-releases/PR-20260930
+- Twenty-fifth session of the Assembly of States Parties to be held in The Hague — 2026-09-29 — https://asp.icc-cpi.int/press-releases/PR-20260929
+- Presidency of the Assembly of States Parties expresses deep regret at the extension of US sanctions targeting the ICC — 2026-08-19 — https://asp.icc-cpi.int/press-releases/PR-20260819
+- Statement by the Presidency of the Assembly of States Parties on the withdrawals from the Rome Statute by Chad and — 2026-08-07 — https://asp.icc-cpi.int/press-releases/PR-20260807
+- Statement of the ASP President following the conclusion of disciplinary proceedings involving Prosecutor Karim Khan — 2026-07-26 — https://asp.icc-cpi.int/press-releases/PR-20260726
+- Assembly of States Parties concludes its special session on disciplinary proceedings involving an elected official — 2026-07-24 — https://asp.icc-cpi.int/press-releases/PR-20260724
+- The President of the Assembly of States Parties underscores the importance of upholding the rule of law over impunity — 2026-07-17 — https://asp.icc-cpi.int/press-releases/PR-20260717
+- Statement by the Presidency of the Assembly of States Parties on the withdrawals from the Rome Statute by Burkina Faso, — 2026-07-01 — https://asp.icc-cpi.int/press-releases/PR-20260701
 
 ### Lecture d'essai : CIJ, communiqués (215 liens retenus)
 
-- Press release No. 2026/30 — sans date — https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-pre-01-00-en.pdf
-- Press release No. 2026/29 — sans date — https://www.icj-cij.org/sites/default/files/press-releases/0/000-20261109-pre-01-00-en.pdf
-- Press release No. 2026/28 — sans date — https://www.icj-cij.org/sites/default/files/press-releases/0/000-20261104-pre-01-00-en.pdf
-- Press release No. 2026/27 — sans date — https://www.icj-cij.org/sites/default/files/case-related/178/178-20261103-pre-01-00-en.pdf
-- Press release No. 2026/26 — sans date — https://www.icj-cij.org/sites/default/files/press-releases/0/000-20261029-pre-01-00-en.pdf
-- Press release No. 2026/25 — sans date — https://www.icj-cij.org/sites/default/files/press-releases/0/000-20261027-pre-01-00-en.pdf
-- Press release No. 2026/24 — sans date — https://www.icj-cij.org/sites/default/files/case-related/192/192-20260922-pre-01-00-en.pdf
-- Press release No. 2026/23 — sans date — https://www.icj-cij.org/sites/default/files/case-related/193/193-20260910-pre-01-00-en.pdf
+- Press release No. 2026/30 — 2026-11-19 — https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-pre-01-00-en.pdf
+- Press release No. 2026/29 — 2026-11-09 — https://www.icj-cij.org/sites/default/files/press-releases/0/000-20261109-pre-01-00-en.pdf
+- Press release No. 2026/28 — 2026-11-04 — https://www.icj-cij.org/sites/default/files/press-releases/0/000-20261104-pre-01-00-en.pdf
+- Press release No. 2026/27 — 2026-11-03 — https://www.icj-cij.org/sites/default/files/case-related/178/178-20261103-pre-01-00-en.pdf
+- Press release No. 2026/26 — 2026-10-29 — https://www.icj-cij.org/sites/default/files/press-releases/0/000-20261029-pre-01-00-en.pdf
+- Press release No. 2026/25 — 2026-10-27 — https://www.icj-cij.org/sites/default/files/press-releases/0/000-20261027-pre-01-00-en.pdf
+- Press release No. 2026/24 — 2026-09-22 — https://www.icj-cij.org/sites/default/files/case-related/192/192-20260922-pre-01-00-en.pdf
+- Press release No. 2026/23 — 2026-09-10 — https://www.icj-cij.org/sites/default/files/case-related/193/193-20260910-pre-01-00-en.pdf
