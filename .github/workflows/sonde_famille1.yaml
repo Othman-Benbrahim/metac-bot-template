@@ -5,8 +5,8 @@ on:
   workflow_dispatch:
     inputs:
       cible:
-        description: "famille1 (toutes les sources) ou suisse (contenu des fichiers suisses)"
-        default: "suisse"
+        description: "famille1 (toutes les sources), suisse (fichiers suisses) ou changes (Banque de Russie, Banque d'Ukraine)"
+        default: "changes"
 
 permissions:
   contents: read
@@ -26,4 +26,4 @@ jobs:
       - run: uv sync --locked
       - name: Sonde
         run: |
-          if [ "${{ inputs.cible }}" = "suisse" ]; then uv run python -u mise_au_point/sonde_suisse.py; else uv run python -u mise_au_point/sonde_famille1.py; fi
+          if [ "${{ inputs.cible }}" = "suisse" ]; then uv run python -u mise_au_point/sonde_suisse.py; elif [ "${{ inputs.cible }}" = "changes" ]; then uv run python -u mise_au_point/sonde_famille1.py --changes; else uv run python -u mise_au_point/sonde_famille1.py; fi

@@ -31,6 +31,15 @@ CANDIDATS = {
 }
 
 
+# 2026-11-30 (osint-globe, décision de l'auteur à 12 h 13) : cours officiels absents de DBnomics
+CHANGES = {
+    "cbr_usd_dynamique": "https://www.cbr.ru/scripts/XML_dynamic.asp?date_req1=01/11/2026&date_req2=29/11/2026&VAL_NM_RQ=R01235",
+    "cbr_jour": "https://www.cbr.ru/scripts/XML_daily.asp",
+    "nbu_jour": "https://bank.gov.ua/NBUStatService/v1/statdirectory/exchange?valcode=USD&json",
+    "nbu_periode": "https://bank.gov.ua/NBU_Exchange/exchange_site?start=20261101&end=20261129&valcode=usd&sort=exchangedate&order=asc&json",
+}
+
+
 def resume(r: httpx.Response) -> str:
     t = r.headers.get("content-type", "")
     if "json" in t:
@@ -52,7 +61,8 @@ def resume(r: httpx.Response) -> str:
 
 def principal() -> int:
     with httpx.Client(headers={"User-Agent": politesse.UA}, timeout=60, follow_redirects=True) as c:
-        for nom, url in CANDIDATS.items():
+        cibles = CHANGES if "--changes" in sys.argv else CANDIDATS
+        for nom, url in cibles.items():
             print(f"\n===== {nom}\n{url}", flush=True)
             if not politesse.autorise(c, url):
                 print("REFUSÉ par robots.txt")
