@@ -1,0 +1,18 @@
+# Briefs du 2026-11-30
+
+- [visite-de-shehbaz-sharif-a-moscou-et-perspectives-pour-le-pa](visite-de-shehbaz-sharif-a-moscou-et-perspectives-pour-le-pa.md) (openrouter/openai/gpt-oss-120b)
+- [hong-kong-unveils-merger-incentives-for-well-established-sch](hong-kong-unveils-merger-incentives-for-well-established-sch.md) (openrouter/openai/gpt-oss-120b)
+- [zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-fro](zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-fro.md) (openrouter/openai/gpt-oss-120b)
+- [visite-officielle-de-4-jours-du-premier-ministre-pakistanais](visite-officielle-de-4-jours-du-premier-ministre-pakistanais.md) (openrouter/openai/gpt-oss-120b)
+- [myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-st](myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-st.md) (openrouter/openai/gpt-oss-120b)
+- [guinee-le-pays-se-dote-pour-la-premiere-fois-de-son-histoire](guinee-le-pays-se-dote-pour-la-premiere-fois-de-son-histoire.md) (openrouter/openai/gpt-oss-120b)
+- [germanys-ruling-coalition-may-face-risk-of-collapse-in-early](germanys-ruling-coalition-may-face-risk-of-collapse-in-early.md) (openrouter/openai/gpt-oss-120b)
+- [international-court-of-justice-rules-myanmar-committed-genoc](international-court-of-justice-rules-myanmar-committed-genoc.md) (openrouter/openai/gpt-oss-120b)
+- [iraq-sentences-six-people-to-10-years-in-uranium-trafficking](iraq-sentences-six-people-to-10-years-in-uranium-trafficking.md) (openrouter/openai/gpt-oss-120b)
+- [cyberattack-disrupts-global-news-distribution-platform-at-fr](cyberattack-disrupts-global-news-distribution-platform-at-fr.md) (openrouter/openai/gpt-oss-120b)
+- [elections-en-espagne-lunion-des-droites-est-majoritaire](elections-en-espagne-lunion-des-droites-est-majoritaire.md) (openrouter/openai/gpt-oss-120b)
+- [brazil-to-defend-joint-negotiation-in-montevideo-against-arg](brazil-to-defend-joint-negotiation-in-montevideo-against-arg.md) (openrouter/openai/gpt-oss-120b)
+- [as-russia-stalls-in-ukraine-putin-escalates-against-europe](as-russia-stalls-in-ukraine-putin-escalates-against-europe.md) (openrouter/openai/gpt-oss-120b)
+- [indonesias-prabowo-claims-former-police-chief-wanted-to-kill](indonesias-prabowo-claims-former-police-chief-wanted-to-kill.md) (openrouter/openai/gpt-oss-120b)
+- [indonesians-demand-justice-after-teen-dies-in-alleged-bullyi](indonesians-demand-justice-after-teen-dies-in-alleged-bullyi.md) (openrouter/openai/gpt-oss-120b)
+- [strike-reported-in-yemen-s-mocha](strike-reported-in-yemen-s-mocha.md) (openrouter/openai/gpt-oss-120b)

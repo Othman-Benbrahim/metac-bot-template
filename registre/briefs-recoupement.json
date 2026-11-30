@@ -336,10 +336,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-11-01",
-"valeur": 8636.0,
+"valeur": 8887.0,
 "age_jours": 25,
-"variation": -3723.0,
-"z": -0.95,
+"variation": -3472.0,
+"z": -0.88,
 "anormal": false
 }
 ],
@@ -992,10 +992,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-11-01",
-"valeur": 8636.0,
+"valeur": 8887.0,
 "age_jours": 26,
-"variation": -3723.0,
-"z": -0.95,
+"variation": -3472.0,
+"z": -0.88,
 "anormal": false
 }
 ],
@@ -1776,20 +1776,20 @@
 "adaptateur": "avions:US",
 "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
 "date": "2026-11-29",
-"valeur": 3.0,
+"valeur": 13.0,
 "age_jours": 0,
-"variation": -11.667,
-"z": -0.17,
+"variation": -1.6669999999999998,
+"z": 0.2,
 "anormal": false
 },
 {
 "adaptateur": "tfr:SECURITY",
 "source": "interdictions de survol de sécurité créées par jour (FAA)",
 "date": "2026-11-29",
-"valeur": 0.0,
+"valeur": 1.0,
 "age_jours": 0,
-"variation": 0.0,
-"z": 0.0,
+"variation": 1.0,
+"z": 0.67,
 "anormal": false
 },
 {
@@ -1849,31 +1849,31 @@
 {
 "adaptateur": "manifestations:US",
 "source": "manifestations aux États-Unis (GDELT)",
-"date": "2026-11-27",
-"valeur": 63.0,
-"age_jours": 2,
-"variation": -21.0,
-"z": -0.32,
+"date": "2026-11-28",
+"valeur": 55.0,
+"age_jours": 1,
+"variation": -8.0,
+"z": -0.13,
 "anormal": false
 },
 {
 "adaptateur": "manifestations:IL",
 "source": "manifestations en Israël (GDELT)",
-"date": "2026-11-27",
-"valeur": 33.0,
-"age_jours": 2,
-"variation": -11.0,
-"z": -0.41,
+"date": "2026-11-28",
+"valeur": 11.0,
+"age_jours": 1,
+"variation": -22.0,
+"z": -0.82,
 "anormal": false
 },
 {
 "adaptateur": "hostilites:UA",
 "source": "hostilités en Ukraine (GDELT)",
-"date": "2026-11-27",
-"valeur": 42.0,
-"age_jours": 2,
-"variation": -10.0,
-"z": -0.35,
+"date": "2026-11-28",
+"valeur": 55.0,
+"age_jours": 1,
+"variation": 13.0,
+"z": 0.63,
 "anormal": false
 }
 ],
@@ -1946,10 +1946,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-11-01",
-"valeur": 8636.0,
+"valeur": 8887.0,
 "age_jours": 28,
-"variation": -3723.0,
-"z": -0.95,
+"variation": -3472.0,
+"z": -0.88,
 "anormal": false
 }
 ],
@@ -2000,9 +2000,9 @@
 {
 "adaptateur": "rss_matiere:biometrie",
 "source": "articles qui nomment la reconnaissance faciale ou la biométrie, par jour ; flux suivis : Citizen Lab, EFF, The Record, Google TAG, CISA, CERT-FR, Intelligence O",
-"date": "2026-11-28",
+"date": "2026-11-29",
 "valeur": 0.0,
-"age_jours": 1,
+"age_jours": 0,
 "variation": 0.0
 }
 ]
@@ -2155,34 +2155,418 @@
 {
 "adaptateur": "manifestations:US",
 "source": "manifestations aux États-Unis (GDELT)",
-"date": "2026-11-27",
-"valeur": 63.0,
-"age_jours": 2,
-"variation": -21.0,
-"z": -0.32,
+"date": "2026-11-28",
+"valeur": 55.0,
+"age_jours": 1,
+"variation": -8.0,
+"z": -0.13,
 "anormal": false
 },
 {
 "adaptateur": "manifestations:IL",
 "source": "manifestations en Israël (GDELT)",
-"date": "2026-11-27",
-"valeur": 33.0,
-"age_jours": 2,
-"variation": -11.0,
-"z": -0.41,
+"date": "2026-11-28",
+"valeur": 11.0,
+"age_jours": 1,
+"variation": -22.0,
+"z": -0.82,
 "anormal": false
 },
 {
 "adaptateur": "hostilites:UA",
 "source": "hostilités en Ukraine (GDELT)",
-"date": "2026-11-27",
-"valeur": 42.0,
-"age_jours": 2,
-"variation": -10.0,
-"z": -0.35,
+"date": "2026-11-28",
+"valeur": 55.0,
+"age_jours": 1,
+"variation": 13.0,
+"z": 0.63,
 "anormal": false
 }
 ],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-11-30/visite-de-shehbaz-sharif-a-moscou-et-perspectives-pour-le-pa.md": {
+"jour": "2026-11-30",
+"url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
+"compartiments": [
+{
+"compartiment": "asie-du-sud:pakistan_interieur",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "dirigeants-elus:executifs",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "5 bn",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "30 juin",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-11-30/hong-kong-unveils-merger-incentives-for-well-established-sch.md": {
+"jour": "2026-11-30",
+"url": "https://www.scmp.com/news/hong-kong/education/article/3376302/hong-kong-unveils-merger-incentives-well-established-schools",
+"compartiments": [
+{
+"compartiment": "politique-interieure:gouvernement",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-11-30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-fro.md": {
+"jour": "2026-11-30",
+"url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise",
+"compartiments": [
+{
+"compartiment": "dirigeants-elus:executifs",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "russie-ukraine:negociations",
+"series": [
+{
+"adaptateur": "gestes:RUS:UKR",
+"source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+"date": "2026-10-26",
+"valeur": 82.0,
+"age_jours": 35,
+"variation": -2.0,
+"z": -0.08,
+"anormal": false
+},
+{
+"adaptateur": "paire_mois:RU:UA:conflit",
+"source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+"date": "2026-11-01",
+"valeur": 8887.0,
+"age_jours": 29,
+"variation": -3472.0,
+"z": -0.88,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-11-30/visite-officielle-de-4-jours-du-premier-ministre-pakistanais.md": {
+"jour": "2026-11-30",
+"url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
+"compartiments": [
+{
+"compartiment": "dirigeants-elus:executifs",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "dirigeants-elus:diplomatie_personnelle",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "5 milliards",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "30",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-11-30/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-st.md": {
+"jour": "2026-11-30",
+"url": "https://www.thehindu.com/news/international/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say/article71759937.ece",
+"compartiments": [
+{
+"compartiment": "militaire:forces",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "securite-publique:alertes",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "49",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "plus de 90",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-11-30/guinee-le-pays-se-dote-pour-la-premiere-fois-de-son-histoire.md": {
+"jour": "2026-11-30",
+"url": "https://fr.allafrica.com/stories/202611300178.html",
+"compartiments": [
+{
+"compartiment": "calendriers-echeances:elections",
+"series": [
+{
+"adaptateur": "elections:US",
+"source": "jours avant la prochaine élection connue aux États-Unis (Wikidata)",
+"date": "2026-11-30",
+"valeur": 32.0,
+"age_jours": 0,
+"variation": -1.0
+}
+],
+"attention": []
+},
+{
+"compartiment": "dirigeants-elus:mandats_succession",
+"series": [
+{
+"adaptateur": "successions:monde:changements",
+"source": "nouveaux chefs d'État ou de gouvernement par mois, monde, depuis 2012 (Wikidata ; reconductions exclues)",
+"date": "2026-10-15",
+"valeur": 2.0,
+"age_jours": 46,
+"variation": 0.0,
+"z": 0.0,
+"anormal": false
+},
+{
+"adaptateur": "successions:monde:anciennete:gouvernement",
+"source": "ancienneté médiane des chefs de gouvernement en poste, années, depuis 2012 (Wikidata)",
+"date": "2026-11-15",
+"valeur": 3.08,
+"age_jours": 15,
+"variation": 0.03000000000000025,
+"z": 0.0,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "8 700, 424",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-11-30/germanys-ruling-coalition-may-face-risk-of-collapse-in-early.md": {
+"jour": "2026-11-30",
+"url": "https://tass.com/world/2226895",
+"compartiments": [
+{
+"compartiment": "partis-politiques:systemes_partisans",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "8 décembre",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-11-30/international-court-of-justice-rules-myanmar-committed-genoc.md": {
+"jour": "2026-11-30",
+"url": "https://globalvoices.org/2026/11/27/international-court-of-justice-rules-myanmar-committed-genocide-against-the-rohingya-people/",
+"compartiments": [
+{
+"compartiment": "organisations-internationales:justice_internationale",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "9–6",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "10 000, 700 000",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-11-30/iraq-sentences-six-people-to-10-years-in-uranium-trafficking.md": {
+"jour": "2026-11-30",
+"url": "https://www.occrp.org/en/news/iraq-sentences-six-people-to-10-years-in-uranium-trafficking-case",
+"compartiments": [
+{
+"compartiment": "dirigeants-elus:justice_immunites",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "securite-publique:justice",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "6, 10",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-11-30/cyberattack-disrupts-global-news-distribution-platform-at-fr.md": {
+"jour": "2026-11-30",
+"url": "https://therecord.media/france-afp-hit-by-cyberattack",
+"compartiments": [
+{
+"compartiment": "information-cyber:cyber",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "infrastructures-critiques:attaques",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-11-30/elections-en-espagne-lunion-des-droites-est-majoritaire.md": {
+"jour": "2026-11-30",
+"url": "https://legrandcontinent.eu/fr/2026/11/29/elections-en-espagne-selon-les-premieres-estimations-la-droite-serait-majoritaire-vox-se-dirige-vers-un-score-record/",
+"compartiments": [
+{
+"compartiment": "politique-interieure:partis",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "partis-politiques:systemes_partisans",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "184",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "99,9 %",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-11-30/brazil-to-defend-joint-negotiation-in-montevideo-against-arg.md": {
+"jour": "2026-11-30",
+"url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+"compartiments": [
+{
+"compartiment": "dirigeants-elus:diplomatie_personnelle",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "dirigeants-elus:executifs",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-11-30/as-russia-stalls-in-ukraine-putin-escalates-against-europe.md": {
+"jour": "2026-11-30",
+"url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/",
+"compartiments": [
+{
+"compartiment": "dirigeants-elus:executifs",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "russie-ukraine:negociations",
+"series": [
+{
+"adaptateur": "gestes:RUS:UKR",
+"source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+"date": "2026-10-26",
+"valeur": 82.0,
+"age_jours": 35,
+"variation": -2.0,
+"z": -0.08,
+"anormal": false
+},
+{
+"adaptateur": "paire_mois:RU:UA:conflit",
+"source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+"date": "2026-11-01",
+"valeur": 8887.0,
+"age_jours": 29,
+"variation": -3472.0,
+"z": -0.88,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "3",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-11-30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill.md": {
+"jour": "2026-11-30",
+"url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss",
+"compartiments": [
+{
+"compartiment": "politique-interieure:dirigeants",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "politique-interieure:gouvernement",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-11-30/indonesians-demand-justice-after-teen-dies-in-alleged-bullyi.md": {
+"jour": "2026-11-30",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
+"compartiments": [
+{
+"compartiment": "politique-interieure:contestation",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-11-30/strike-reported-in-yemen-s-mocha.md": {
+"jour": "2026-11-30",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/strike-reported-yemens-mocha",
+"compartiments": [
+{
+"compartiment": "militaire:doctrines",
+"series": [],
 "attention": []
 }
 ],
