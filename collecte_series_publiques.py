@@ -11,6 +11,7 @@ n'empêche pas les autres ; robots.txt vérifié pour chacune.
 - rhin_kaub_cm : niveau du Rhin à Kaub, moyenne du jour, cm (PEGELONLINE, administration fédérale allemande des voies
   navigables ; 30 jours d'historique, la série s'accumule) ;
 - mississippi_saint_louis, mississippi_memphis : débit moyen du jour, m³/s (USGS) ;
+- grand_lac_sale_sud_ft, grand_lac_sale_nord_ft : hauteur du Grand Lac Salé, moyenne du jour, pieds (USGS, 2026-11-30) ;
 - secheresse_us_d2plus : part du territoire américain en sécheresse sévère ou pire, % hebdomadaire (US Drought Monitor) ;
 - psd_<culture>_production, psd_<culture>_stocks : production et stocks de fin de campagne MONDIAUX prévus par l'USDA
   pour la dernière campagne (PSD Online, mêmes chiffres que le rapport WASDE), datés du jour de la collecte : la
@@ -46,6 +47,9 @@ GFZ = "https://kp.gfz-potsdam.de/app/files/Kp_ap_Ap_SN_F107_since_1932.txt"
 CPC = "https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for"
 KAUB = "https://www.pegelonline.wsv.de/webservices/rest-api/v2/stations/KAUB/W/measurements.json?start=P30D"
 USGS_SITES = {"mississippi_saint_louis": "07010000", "mississippi_memphis": "07032000"}
+# 2026-11-30 (famille 1 des questions numériques, décision de l'auteur) : hauteur du Grand Lac Salé, moyenne du jour,
+# pieds au-dessus du NGVD 1929 (paramètre 62614), unité publiée gardée ; vérifiée par la sonde du 30/11 (run 46329400293)
+USGS_NIVEAUX = {"grand_lac_sale_sud_ft": "10010000", "grand_lac_sale_nord_ft": "10010100"}
 USGS_ANCIEN = "https://waterservices.usgs.gov/nwis/dv/"
 USGS_NOUVEAU = "https://api.waterdata.usgs.gov/ogcapi/v0/collections/daily/items"
 USDM = "https://usdmdataservices.unl.edu/api/USStatistics/GetDroughtSeverityStatisticsByAreaPercent"
@@ -121,7 +125,7 @@ def lire_kaub(corps: list) -> list[tuple[str, float]]:
     return moyenne_par_jour([(x["timestamp"], float(x["value"])) for x in corps if x.get("value") is not None])
 
 
-def lire_usgs_ancien(corps: dict) -> list[tuple[str, float]]:
+def lire_usgs_ancien(corps: dict, facteur: float = PIED3) -> list[tuple[str, float]]:
     out = []
     for ts in (corps.get("value") or {}).get("timeSeries") or []:
         for bloc in ts.get("values") or []:
@@ -131,11 +135,11 @@ def lire_usgs_ancien(corps: dict) -> list[tuple[str, float]]:
                 except (KeyError, ValueError, TypeError):
                     continue
                 if v >= 0:
-                    out.append((x["dateTime"][:10], round(v * PIED3, 1)))
+                    out.append((x["dateTime"][:10], round(v * facteur, 1 if facteur != 1.0 else 2)))
     return sorted(out)
 
 
-def lire_usgs_nouveau(corps: dict) -> list[tuple[str, float]]:
+def lire_usgs_nouveau(corps: dict, facteur: float = PIED3) -> list[tuple[str, float]]:
     out = []
     for f in corps.get("features") or []:
         p = f.get("properties") or {}
@@ -144,7 +148,7 @@ def lire_usgs_nouveau(corps: dict) -> list[tuple[str, float]]:
         except (KeyError, ValueError, TypeError):
             continue
         if v >= 0:
-            out.append((str(p["time"])[:10], round(v * PIED3, 1)))
+            out.append((str(p["time"])[:10], round(v * facteur, 1 if facteur != 1.0 else 2)))
     return sorted(out)
 
 
@@ -258,18 +262,28 @@ def principal() -> int:
                 poser("rhin_kaub_cm", lire_kaub(r.json())[:-1])        # le jour en cours est incomplet
             except Exception as e:
                 print(f"::warning::Kaub : {type(e).__name__}")
-        for nom, site in USGS_SITES.items():
-            debut = "2016-01-01" if not series.get(nom) else (aujourdhui - timedelta(days=60)).isoformat()
+        usgs = [(n, st, "00060", PIED3) for n, st in USGS_SITES.items()] + \
+               [(n, st, "62614", 1.0) for n, st in USGS_NIVEAUX.items()]
+        for nom, site, param, facteur in usgs:
+            debut = "2000-01-01" if not series.get(nom) else (aujourdhui - timedelta(days=60)).isoformat()
+            if param == "00060" and not series.get(nom):
+                debut = "2016-01-01"
             v = []
-            r = get(USGS_ANCIEN, params={"format": "json", "sites": site, "parameterCd": "00060", "statCd": "00003",
+            r = get(USGS_ANCIEN, params={"format": "json", "sites": site, "parameterCd": param, "statCd": "00003",
                                          "startDT": debut})
             if r is not None:
-                v = lire_usgs_ancien(r.json())
+                try:
+                    v = lire_usgs_ancien(r.json(), facteur)
+                except ValueError:
+                    v = []
             if not v:
-                r = get(USGS_NOUVEAU, params={"f": "json", "monitoring_location_id": f"USGS-{site}", "parameter_code": "00060",
+                r = get(USGS_NOUVEAU, params={"f": "json", "monitoring_location_id": f"USGS-{site}", "parameter_code": param,
                                               "statistic_id": "00003", "time": f"{debut}/..", "limit": 10000})
                 if r is not None:
-                    v = lire_usgs_nouveau(r.json())
+                    try:
+                        v = lire_usgs_nouveau(r.json(), facteur)
+                    except ValueError:
+                        v = []
             if v:
                 poser(nom, v)
         r = get(USDM, params={"aoi": "us", "startdate": "1/1/2000", "enddate": aujourdhui.strftime("%m/%d/%Y"),

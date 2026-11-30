@@ -92,3 +92,13 @@ def test_toute_trace_branchee_a_une_nature():
                  for t in c.get("traces") or [] if isinstance(t, dict) and t.get("adaptateur")
                  and cs.nature(t["adaptateur"])[0] in ("non classé", "écarté")]
     assert not mauvaises, mauvaises
+
+
+def test_usgs_hauteur_du_grand_lac_sale_sans_conversion():
+    """2026-11-30 : la hauteur (paramètre 62614, pieds) garde son unité ; le débit reste converti en m³/s, au dixième."""
+    import collecte_series_publiques as c
+    corps = {"features": [{"properties": {"time": "2026-11-19", "value": "4190.2"}},
+                          {"properties": {"time": "2026-11-18", "value": "4190.1"}}]}
+    assert c.lire_usgs_nouveau(corps, 1.0) == [("2026-11-18", 4190.1), ("2026-11-19", 4190.2)]
+    assert c.lire_usgs_nouveau({"features": [{"properties": {"time": "2026-11-19", "value": "100"}}]}) == [("2026-11-19", 2.8)]
+    assert set(c.USGS_NIVEAUX.values()) == {"10010000", "10010100"}

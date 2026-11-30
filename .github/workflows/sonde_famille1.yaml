@@ -3,6 +3,10 @@ name: "Sonde des sources de la famille 1 (hydrologie, climat ; lecture seule)"
 # 2026-11-30 : statut et premières lignes de chaque source candidate, pour écrire les lecteurs sur le format réel.
 on:
   workflow_dispatch:
+    inputs:
+      cible:
+        description: "famille1 (toutes les sources) ou suisse (contenu des fichiers suisses)"
+        default: "suisse"
 
 permissions:
   contents: read
@@ -21,4 +25,5 @@ jobs:
           version: "0.13.1"
       - run: uv sync --locked
       - name: Sonde
-        run: uv run python -u mise_au_point/sonde_famille1.py
+        run: |
+          if [ "${{ inputs.cible }}" = "suisse" ]; then uv run python -u mise_au_point/sonde_suisse.py; else uv run python -u mise_au_point/sonde_famille1.py; fi
