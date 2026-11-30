@@ -1,0 +1,265 @@
+{
+ "candidats": [
+  "CRO@2",
+  "EME@2",
+  "CTR@5",
+  "RES@5"
+ ],
+ "contre_candidate": [
+  "EME@2",
+  "RES@5"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 2,
+   "intensite": "f",
+   "force_initiale": "F",
+   "fait": "OCHA/WHO EWARS and multiple reports document a large rise in suspected meningitis cases from 1 Oct to 23 Nov 2026, giving a cumulative 692 suspected cases for that period, showing an epidemic increase in October and continuing additions in November.",
+   "objet": "cumul de cas suspectés de méningite à Gaza (1 oct – 23 nov 2026)",
+   "source": "OCHA Humanitarian Situation Report (26 Nov 2026) ; Al Jazeera (26 Nov 2026)",
+   "source_url": "https://www.unocha.org/publications/report/occupied-palestinian-territory/opt-humanitarian-situation-report-26-november-2026 ; https://www.aljazeera.com/news/2026/11/26/gaza-meningitis-cases-surge-as-collapsing-infrastructure-fuels-health-fears",
+   "date_consultation": "2026-11-30",
+   "classe_source": "contemporain",
+   "contre_observation": "Des éléments (OCHA texte et interview rapportée par Al Jazeera) indiquent un ralentissement/plateau fin novembre (quotations de cliniciens et absence d'une hausse supplémentaire dans la semaine 15–22 Nov), ce qui contredit l'idée d'une accélération continue.",
+   "portee": "substantielle",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "OCHA/WHO (coordination et synthèse des données EWARS) et Al Jazeera (reportage et interviews) sont des producteurs distincts et indépendants rapportant la hausse et son évolution."
+   },
+   "passage": [
+    {
+     "localisation": "[5] OCHA Humanitarian Situation Report, 26 Nov 2026, health section",
+     "relation": "soutient",
+     "extrait": "Between 1 October and 23 November, the World Health Organization (WHO) recorded 692 suspected meningitis cases through the Early Warning, Alert and Response System (EWARS)..."
+    },
+    {
+     "localisation": "[3] Al Jazeera, 26 Nov 2026",
+     "relation": "soutient",
+     "extrait": "The ministry said 272 cases of meningitis were recorded in October... Cases continued to rise despite the alert; most were infants <1 yr."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "Des comptages datés (octobre puis novembre jusqu'au 23) montrent une augmentation cumulative de cas suspectés dans le temps — marqueur attendu pour CROISSANCE : série datée avec hausse.",
+    "support": {
+     "type": "texte",
+     "reference": "OCHA Humanitarian Situation Report | 26 November 2026 ; Al Jazeera (26 Nov 2026)",
+     "disponible_le": "2026-11-26"
+    },
+    "attendu": "une série de comptages datés montrant une hausse au cours d'intervalles successifs (par ex. total pour octobre puis total cumulatif à une date ultérieure).",
+    "contredirait": "des séries montrant une baisse nette et soutenue sans reprise, ou des rapports indiquant l'arrêt irréversible de la transmission."
+   },
+   "option": {
+    "acteur": "OCHA / WHO surveillance",
+    "avant": "rapports hebdomadaires reflétant cas détectés",
+    "apres": "si surveillance était interrompue/confirmations impedées, la lecture de croissance serait incertaine"
+   }
+  },
+  {
+   "carte": "CTR",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Rapports de l'OMS/WHO et OCHA indiquent que la capacité de laboratoire limitée et l'incomplétude du réseau de surveillance EWARS ont entravé l'identification et la confirmation des cas, réduisant la complétude du dénombrement des cas suspectés.",
+   "objet": "limites matérielles et organisationnelles de la surveillance et du diagnostic à Gaza affectant le comptage des cas",
+   "source": "WHO / EWARS reporting quoted in OCHA (26 Nov 2026) ; WHO summary and media reporting (Nov 2026)",
+   "source_url": "https://www.unocha.org/content/humanitarian-situation-report-26-november-2026 ; https://cdn.who.int/media/docs/default-source/emergencies-trauma-care/who-phsa-opt-111125-final.pdf?download=true&sfvrsn=efa97590_1",
+   "date_consultation": "2026-11-30",
+   "classe_source": "contemporain",
+   "contre_observation": "aucune dominante trouvée qui contredit l'existence d'une contrainte matérielle ; la preuve converge vers l'existence de limites de labo/surveillance.",
+   "portee": "marginale",
+   "test": "double",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "OCHA/WHO synthèse et un document WHO PDF indépendant décrivent la pénurie de capacités et leur effet sur la confirmation des cas."
+   },
+   "passage": [
+    {
+     "localisation": "[5] OCHA Humanitarian Situation Report, 26 Nov 2026, health section",
+     "relation": "soutient",
+     "extrait": "The World Health Organization recorded 692 suspected meningitis cases... [report] notes limited laboratory confirmation (~4%) and surveillance limitations."
+    },
+    {
+     "localisation": "[8] WHO summary / UNifeed and WHO statements (Nov 2026)",
+     "relation": "soutient",
+     "extrait": "Limited laboratory capacity is making it difficult to distinguish between viral and bacterial infections; laboratory supplies and equipment continue to be denied for entry..."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "Une contrainte matérielle (capacité laboratoire, fournitures) retire l'option de confirmer et catégoriser de nombreux cas, affectant directement le nombre rapporté.",
+    "support": {
+     "type": "texte",
+     "reference": "OCHA Humanitarian Situation Report (26 Nov 2026) ; WHO summary (Nov 2026)",
+     "disponible_le": "2026-11-26"
+    },
+    "attendu": "un effet mesurable sur la proportion de cas confirmés et sur la complétude des rapports (ex. faible % confirmé, rapports d'équipements non disponibles).",
+    "contredirait": "preuves montrant des capacités de laboratoire suffisantes et complètes pour confirmer la majorité des cas."
+   },
+   "option": {
+    "acteur": "laboratoires et autorités de surveillance",
+    "avant": "pouvoir confirmer et classer les cas",
+    "apres": "incapacité à confirmer réduit la précision du comptage cumulé rendu public"
+   }
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Est‑ce qu'un OCHA Humanitarian Situation Report publié AVANT 2026-12-12 (00:00 UTC) donnera un cumul de cas suspectés de méningite pour Gaza depuis le 1er octobre 2026 strictement supérieur à 850 ?",
+   "si_oui": "CRO@2",
+   "si_non": "indetermine",
+   "resolution": "un OCHA Humanitarian Situation Report (ou document officiel OCHA oPt listé sur https://www.ochaopt.org/publications/situation-reports) publié avant 2026-12-12 qui déclare une valeur cumulative > 850 pour la période depuis 1 Oct 2026 répondrait; la source attendue est une page ou un PDF OCHA daté ≤ 2026-12-11 contenant explicitement le chiffre.",
+   "justification": {
+    "oui": "Si OCHA publie avant la date-limite un bulletin actualisé contenant un cumul > 850, cela signifie que la dynamique observée (croissance cumulative depuis octobre) s'est poursuivie suffisamment pour franchir le seuil ; cela confirme l'hypothèse de CROISSANCE persistante en donnant le chiffre requis.",
+    "non": "L'absence d'un tel chiffre dans les rapports OCHA publiés avant 2026-12-12 ne prouve pas que le cumul réel soit ≤ 850 (sous‑déclaration possible), mais empêche la résolution demandée : la question est alors annulée selon les critères (aucun rapport OCHA oPt antérieur à la date ne déclarant la valeur)."
+   },
+   "statut": "ouverte",
+   "date": "2026-11-30"
+  }
+ ],
+ "rejets": {
+  "EME@2": "[marqueur_non_rempli] Les faits décrivent une hausse épidémique (comptages de cas) et des alertes sanitaires, pas l'apparition d'une régularité sociale ou d'une norme collective non prescrite. Aucun marqueur observable d'ÉMERGENCE (p.ex. diffusion par imitation ou adoption sociale d'un comportement nouveau sans prescription) n'est fourni.",
+  "RES@5": "[marqueur_non_rempli] Les sources documentent des pénuries de capacité de laboratoire et des lacunes de surveillance (contrainte matérielle ou organisationnelle). La fiche RES telle qu'attendue n'est pas précisément étayée par les éléments fournis ; l'effet observé est mieux décrit comme une CONTRAINTE (CTR) que comme une manifestation directe de 'ressources' configurant une autre classe."
+ },
+ "etat": "[2026-11-30 | 11 jours] CROISSANCE@2[f] + CONTRAINTE@5[f]",
+ "disponible_le": "2026-11-30",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@2"
+   ],
+   "requete": "Gaza meningitis cases Oct-Nov 2026 daily increase EWARS OCHA data to 23 November 2026",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@2"
+   ],
+   "requete": "evidence Gaza meningitis case counts slowed or plateaued late November early December 2026 EWARS OCHA",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@2"
+   ],
+   "requete": "sharp rise meningitis cases Gaza October 2026 infants under one enterovirus Ministry of Health statement 24 November 2026",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@2"
+   ],
+   "requete": "analysis suggesting Gaza Oct-Nov 2026 meningitis increase driven by reporting changes or case-definition expansion rather than new transmission",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "OCHA oPt situation report publication dates November December 2026 and EWARS data cutoff practices 'published 26 November data to 23 November'",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "no OCHA situation report with updated cumulative suspected meningitis figure published between 26 November and 12 December 2026",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@5"
+   ],
+   "requete": "WHO EWARS Gaza suspected meningitis weekly counts Oct-Nov 2026 laboratory capacity limits viral vs bacterial classification",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "RES@5"
+   ],
+   "requete": "reports EWARS surveillance incomplete in Gaza due to access or lab constraints causing underreporting of suspected meningitis Oct-Nov 2026",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@2",
+    "EME@2"
+   ],
+   "requete": "Is the Oct-Nov 2026 increase in suspected meningitis in Gaza consistent with sustained transmission-driven exponential growth versus a single emergent cluster or reporting surge?",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@5",
+    "RES@5"
+   ],
+   "requete": "For Nov 2026 Gaza suspected meningitis totals, did OCHA publication timing/data cutoff or surveillance network completeness and lab capacity more strongly affect the reported cumulative count?",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CROISSANCE@2 persiste",
+   "semantique": "continue",
+   "temporalite": "duree_de_vie",
+   "resolution": "La réponse sera OUI si et seulement si le Humanitarian Situation Report d'OCHA oPt publié le plus récemment avant le 12‑12‑2026 donne un cumul EWARS de cas suspects >850 ; sinon la réponse sera NO.",
+   "source_resolution": {
+    "emetteur": "OCHA oPt (United Nations Office for the Coordination of Humanitarian Affairs — occupied Palestinian territory)",
+    "document": "Humanitarian Situation Report – 26 November 2026, tableau 'Health and disease surveillance' (indique 692 suspected meningitis cases between 1 October and 23 November 2026)",
+    "regle_ambiguite": "Si un rapport OCHA publié avant 12‑12 inclut une valeur EWARS cumulative de 'suspected meningitis', utiliser cette valeur; si un rapport publié avant 12‑12 ne contient pas de telle valeur, reculer au rapport OCHA le plus récent qui en contient une (ex. 26‑11)."
+   },
+   "vue_exterieure": {
+    "frequence": 0.36,
+    "classe_de_reference": "cas suspects de méningite tels que comptabilisés dans les tableaux EWARS cités par les Humanitarian Situation Reports d'OCHA oPt (libellé « suspected meningitis » ou équivalent dans le rapport)",
+    "source": "OCHA oPt — Humanitarian Situation Reports (tableau 'Health and disease surveillance' / données EWARS)",
+    "periode": "2026-2026",
+    "disponible_le": "2026-11-30",
+    "classe_alternative": {
+     "frequence": 0.01,
+     "classe_de_reference": "cas suspects de méningite tels que comptabilisés dans les tableaux EWARS cités par les Humanitarian Situation Reports d'OCHA oPt (libellé « suspected meningitis » ou équivalent dans le rapport)",
+     "source": "OCHA oPt — Humanitarian Situation Report – 26 November 2026 (EWARS 1‑10‑2026 → 23‑11‑2026 : 692 suspected meningitis)",
+     "pourquoi_ecartee": "alternative stricte fondée uniquement sur le rapport le plus récent trouvé au 2026-11-30 : si aucun rapport ultérieur publié avant 12‑12 n'existe ou si un rapport ultérieur n'indique pas de figure EWARS pour la méningite, la valeur résolue sera 692 (<850). J'écarte cette alternative comme unique base car elle suppose l'absence de toute publication OCHA additionnelle entre le 27‑11 et le 11‑12, alors que la cadence de parution et la tendance épidémique rendent plausible au moins un rapport supplémentaire avec EWARS mis à jour.",
+     "pourquoi_ecartee_en_detail": "elle est déterministe et ignore la possibilité réaliste d'un rapport OCHA publié dans la fenêtre 27‑11 → 11‑12 qui intègre des données jusqu'à début/début‑mi‑décembre et montrerait un cumul >850."
+    },
+    "ecart_critere": "identique : la classe compte les personnes notifiées dans EWARS/OCHA comme cas suspects de méningite, cumul depuis 01‑10‑2026 (même définition requise par le critère de résolution)."
+   }
+  }
+ ],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "CARTE@2",
+   "vers": "cible",
+   "extrait": "Cumulative pressure – 692 suspected cases by 23 Nov (≈ 13 /day) – indicates a continuing outbreak that exceeds the health system’s capacity, especially for infants (< 1 yr) who represent > 75 % of documented cases.",
+   "source": ""
+  },
+  {
+   "instruction": "bloque",
+   "de": "CARTE@2",
+   "extrait": "provides credible, triangulated evidence that **meningitis case counts in Gaza slowed or plateaued in late November 2026** (and, by implication, were not accelerating into early December).",
+   "source": ""
+  }
+ ]
+}
