@@ -52,6 +52,7 @@ def q_fin(question) -> str | None:
     return fin.astimezone(timezone.utc).date().isoformat() if fin else None
 
 
+EPSS_OMBRE_ACTIF = False   # EPSS en ombre : activé après relecture
 KEENABLE_ACTIF = True    # Keenable en ombre (preenregistrements/keenable-ombre.md), relu « prêt » le 2026-11-30 ;
                          # ALPHABET_KEENABLE=0 (variable du dépôt) le coupe sans toucher au code
 COMMENTAIRE_MAX = 1200
@@ -627,11 +628,41 @@ class AlphabetBot(FallTemplateBot2026):
             trace["p_poste"] = j["p_poste"]
             self._tracer(q, trace)
             await self._keenable_ombre(q)
+            await self._epss_ombre(q, j["p_poste"])
             return ReasonedPrediction(prediction_value=j["p_poste"], reasoning=texte)
         trace["p_poste"] = p_mesure
         self._tracer(q, trace)
         await self._keenable_ombre(q)
+        await self._epss_ombre(q, p_mesure)
         return ReasonedPrediction(prediction_value=p_mesure, reasoning=texte)
+
+    async def _epss_ombre(self, q, p_poste) -> None:
+        """EPSS en ombre (décision de l'auteur, 2026-11-30, 13 h 42) : pour une question qui cite un identifiant CVE, le
+        score EPSS publié avant aujourd'hui est consigné à côté de la prévision postée ; le chercheur ne le voit pas."""
+        if not EPSS_OMBRE_ACTIF or ap.sous_test():
+            return
+        try:
+            import re as _re
+            texte = " ".join(str(x or "") for x in (q.titre, getattr(q, "question_text", ""), getattr(q, "resolution", "")))
+            cves = sorted(set(_re.findall(r"CVE-\d{4}-\d{4,7}", texte, _re.I)))[:3]
+            if not cves:
+                return
+            import alphabet_puits as apu
+            jour = datetime.now(timezone.utc).date()
+            lignes = []
+            for c in cves:
+                try:
+                    r = await asyncio.wait_for(apu.epss(c, avant=jour - timedelta(days=1)), timeout=20)
+                    pts = r.get("points") or []
+                    lignes.append({"cve": c.upper(), "epss": pts[-1]["valeur"] if pts else None,
+                                   "date": pts[-1]["date"] if pts else None})
+                except Exception as e:
+                    lignes.append({"cve": c.upper(), "erreur": type(e).__name__})
+            with open(ap.registre_ecrivable() / "epss-ombre.jsonl", "a", encoding="utf-8") as f:
+                f.write(json.dumps({"question_id": str(q.id), "jour": jour.isoformat(), "p_poste": p_poste,
+                                    "epss": lignes}, ensure_ascii=False) + "\n")
+        except Exception as e:
+            logger.warning("EPSS en ombre : non consigné (%s)", type(e).__name__)
 
     async def _keenable_ombre(self, q) -> None:
         """Keenable en ombre (preenregistrements/keenable-ombre.md, 2026-11-30) : une requête sur le titre, publiés avant
