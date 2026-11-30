@@ -1384,7 +1384,11 @@ CATALOGUE: dict[str, dict] = {
             "pour": "taux de change, taux directeurs et monnaie de la zone euro"},
     "eurostat": {"fn": eurostat, "nature": "niveau", "comptable": True,
                  "params": '{"jeu": "code, ex. une_rt_m", "filtres": {"geo": "FR", "...": "une valeur par dimension"}}',
-                 "pour": "statistiques européennes (chômage, inflation HICP, PIB) par pays"},
+                 "pour": "statistiques européennes (chômage, inflation HICP, PIB) par pays ; réfugiés en Europe, mensuel : "
+                         "migr_asytpsm (bénéficiaires de la protection temporaire en fin de mois, filtres geo, "
+                         "citizen, sex=T, age=TOTAL, unit=PER, freq=M) et migr_asyappctzm (demandes d'asile, mêmes "
+                         "filtres plus applicant=FRST pour les premières demandes ou TOTAL) ; codes pays à 2 lettres "
+                         "(UA, SY, AF, DE ; EU27_2020 pour l'UE)"},
     "tresor": {"fn": tresor, "nature": "niveau", "comptable": True,
                "params": '{"jeu": "ex. v2/accounting/od/avg_interest_rates", "champ": "ex. avg_interest_rate_amt", '
                          '"filtre": "facultatif, ex. security_desc:eq:Total Marketable"}',
