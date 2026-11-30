@@ -1,0 +1,183 @@
+{
+ "candidats": [
+  "HIE@7",
+  "REC@7"
+ ],
+ "contre_candidate": [
+  "REC@7"
+ ],
+ "mots": [
+  {
+   "carte": "REC",
+   "strate": 7,
+   "intensite": "f",
+   "fait": "Entre mars et août 2026, des autorités centrales du Golfe (notamment l'Arabie saoudite et les Émirats arabes unis) ont publiquement accusé l'Iran de tirs de missiles ou de drones visant leur territoire et ont multiplié condamnations et réunions coordonnées pour répondre à ces attaques (ex. Bloomberg 2026-03-01 ; Reuters 2026-03-10).",
+   "objet": "accusations et ripostes officielles entre États du Golfe et l'Iran",
+   "source": "Bloomberg (2026-03-01) ; Reuters (2026-03-10)",
+   "date_consultation": "2026-11-30",
+   "classe_source": "contemporain",
+   "contre_observation": "Certains incidents (notamment attaques maritimes ou par proxies) ont parfois été attribués à acteurs non-étatiques ou laissés anonymes par des gouvernements du Golfe (ex. cas de 2019 et de certains incidents où les États ont demandé davantage de preuves).",
+   "portee": "substantielle",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un reportage d'enquête/analytique (Bloomberg) et un compte rendu factuel d'un ministère/événement (Reuters) : deux producteurs distincts, chacun rendant compte d'incidents et de réactions gouvernementales."
+   },
+   "passage": [
+    {
+     "localisation": "Bloomberg, titre et résumé (2026-03-01)",
+     "relation": "soutient",
+     "extrait": "Saudi Arabia and the United Arab Emirates stepped up their criticism of Iran's attacks across the region, describing them as “treacherous” and “heinous.”"
+    },
+    {
+     "localisation": "Reuters, dépêche (2026-03-10)",
+     "relation": "soutient",
+     "extrait": "The UAE's defense ministry reported that they intercepted ballistic missiles and drones fired by Iran during recent attacks; they also mentioned specific incidents where Iranian drones fell within UAE territory."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "des attaques ou tirs attribués à l'Iran provoquent une réponse publique du pays visé ; cette réponse est exprimée par des organes gouvernementaux et s'inscrit dans une séquence d'accusation / condamnation qui invite à une réplique (tit-for-tat).",
+    "support": {
+     "type": "texte",
+     "reference": "Comptes rendus médiatiques contemporains et communiqués ministériels rapportés par Bloomberg et Reuters (voir source ci-dessus).",
+     "disponible_le": "2026-03-10"
+    },
+    "attendu": "déclarations datées émanant de ministères ou agences officielles accusant Iran et actions coordonnées (réunions, demandes de compensation, interdictions commerciales, etc.).",
+    "contredirait": "déclarations persistantes d'abstention d'attribution à l'égard de l'Iran ou preuves publiques solides montrant que tous les incidents ont été exclusivement attribués à des proxies non étatiques sans lien prouvé avec l'État iranien."
+   },
+   "option": {
+    "acteur": "États du Golfe (ex. UAE, Saudi)",
+    "avant": "réagir principalement par condamnations diplomatiques et sollicitations d'appui international",
+    "apres": "coordonner des réunions extraordinaires, exiger des compensations et multiplier accusations publiques visant directement l'Iran"
+   },
+   "a6": "COM → (non retenue : les faits montrent des accusations bilatérales, pas une communauté défensive formelle) ; HIE → (non retenue : les passages documentent réciprocité et rhétorique, pas une relation d'ordre où un État prime); RES → (non retenue : pas d'indication d'une simple synchronisation hors obligation réciproque) ; RSN → (non retenue : réseau d'intermédiaires non central à partir des extraits).",
+   "force_initiale": "F"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Un fait suffisant établit-il REC@7 dans la fenêtre ? (question inscrite par le bot)",
+   "si_oui": "REC@7",
+   "si_non": "indetermine",
+   "resolution": "une source primaire datée qui remplit un marqueur de la carte",
+   "justification": {
+    "oui": "non fournie par le lecteur (inscrite par le bot, 0.10.48) : un fait suffisant établit REC@7",
+    "non": "non fournie par le lecteur (inscrite par le bot, 0.10.48) : sans ce fait, le codage reste ouvert"
+   }
+  }
+ ],
+ "rejets": {
+  "HIE@7": "[marqueur_non_rempli] [marqueur_non_rempli] Les faits trouvés documentent des accusations réciproques et des ripostes verbales/mesures, mais pas une relation d'ordre où une partie valide ou annule la décision d'une autre (chaînes de validation effectives absentes)."
+ },
+ "_categories_rejet": {
+  "HIE@7": "marqueur_non_rempli"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-11-30 | 32 jours] RÉCIPROCITÉ@7[f]",
+ "disponible_le": "2026-11-30",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@7"
+   ],
+   "requete": "Which Gulf state central authorities (head of state, foreign or defense ministries, official news agencies) have issued formal statements accusing Iran of launching missiles or drones at their territory, 2019-2026?",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@7"
+   ],
+   "requete": "For accusations by Gulf states 2019-2026, list whether the statement came from central government leaders (president/prime minister), ministries (foreign/defense), or military general staff.",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@7"
+   ],
+   "requete": "Instances 2019-2026 where local authorities attributed strikes in Gulf states to non-state proxies or ambiguous actors rather than directly blaming Iran's state forces.",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "REC@7"
+   ],
+   "requete": "Incidents 2019-2026 where a Gulf state publicly accused Iran of an attack and where those accusations were embedded in a pattern of reciprocal statements or retaliatory actions.",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "REC@7"
+   ],
+   "requete": "Do official accusations 2019-2026 tend to follow direct strikes at territory (missiles/drones) versus proxy or maritime incidents? (compare cases)",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "REC@7"
+   ],
+   "requete": "Cases 2019-2026 where evidence of an attack existed but Gulf states publicly avoided naming Iran as the perpetrator despite pressure to do so.",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@7",
+    "REC@7"
+   ],
+   "requete": "When Gulf states accused Iran 2019-2026, were the accusations framed primarily as state-to-state attribution (hierarchical, official blame) or as part of reciprocal tit-for-tat rhetoric and retaliation?",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "POLARITÉ@7 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si, entre 2026-11-30 (inclus) et 2027-01-01 (exclus), le gouvernement d'au moins un des sept États publie une déclaration officielle accusant explicitement l'Iran d'avoir lancé au moins un missile ou drone depuis le territoire iranien visant ou frappant son territoire.",
+   "source_resolution": {
+    "emetteur": "le gouvernement de l'un des États listés (p. ex. ministère des Affaires étrangères, ministère de la Défense, état-major, ou agence de presse officielle attribuant la déclaration au gouvernement/militaires)",
+    "document": "communiqué officiel, déclaration ministérielle, note verbale ou communiqué d'état-major mentionnant explicitement un lancement depuis le territoire iranien visant/le frappant",
+    "regle_ambiguite": "ne comptent pas les communiqués vagues sans mention explicite d'un lancement depuis le territoire iranien; les projectiles interceptés comptent; plusieurs communiqués du même gouvernement au sujet du même incident comptent pour un seul cas"
+   },
+   "vue_exterieure": {
+    "frequence": 0.06570841889117043,
+    "classe_de_reference": "déclarations officielles émises par le gouvernement d'au moins un des sept États (Koweït, ÉAU, Qatar, Bahreïn, Arabie saoudite, Oman, Jordanie) accusant explicitement l'Iran d'avoir lancé au moins un missile ou un drone depuis le territoire iranien visant ou frappant le territoire de ce même État (accusation claire d'origine iranienne terrestre)",
+    "source": "résumé de recherche web compilé ([R1], [R2])",
+    "periode": "2019-2026",
+    "disponible_le": "2026-11-30",
+    "classe_alternative": {
+     "frequence": 0.011,
+     "classe_de_reference": "au moins un événement documenté (ex. l'attaque du 14 sept. 2019) où un État a accusé explicitement l'Iran d'avoir lancé des missiles/drones depuis le territoire iranien contre son territoire, compté = 1 sur 2019–2026",
+     "source": "exemple documenté cité dans [R1]",
+     "pourquoi_ecartee": "trop conservatrice : elle ne tient compte que d'un incident bien documenté et ignore autres accusations officielles rapportées par [R2], sous-estimant le taux historique"
+    },
+    "ecart_critere": "La classe de référence vise explicitement les mêmes types de déclarations que le critère de résolution (accusation explicite d'un lancement depuis le territoire iranien vers le territoire du pays accusateur). Différence principale : la classe sert d'historique pour estimer un taux journalier sur 2019–2026 tandis que la résolution porte sur une fenêtre spécifique en 2026–11-30→2027-01-01."
+   }
+  }
+ ],
+ "_reparations": [],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "REC@7",
+   "vers": "cible",
+   "extrait": "The following Gulf state central authorities have issued formal statements accusing Iran of launching missiles or drones at their territory between 2019 and 2026:",
+   "source": ""
+  }
+ ]
+}
