@@ -353,6 +353,16 @@ class AlphabetBot(FallTemplateBot2026):
                 if r_ is not None:
                     f = {"actif": "rougeole CDC", "dernier_prix": r_["dernier_total"], "date_prix": r_["date_total"],
                          "sigma_annuel": 0.0, "echeance": fin or q_fin(question), "percentiles": r_["percentiles"]}
+            if f is None:   # 0.10.525 : séries publiées à une date (preenregistrements/series-a-une-date.md)
+                import series_date as sdx
+                s_ = sdx.fourchette_serie(question.question_text or "", jour, fin or q_fin(question),
+                                          getattr(question, "lower_bound", None), getattr(question, "upper_bound", None))
+                if s_ is not None:
+                    f = {"actif": f"serie {s_['serie']}", "dernier_prix": s_["derniere_valeur"], "date_prix": s_["date"],
+                         "sigma_annuel": 0.0, "echeance": fin or q_fin(question), "percentiles": s_["percentiles"],
+                         "commentaire": (f"\n\nPublished-series rule (coded): last USGS daily mean {s_['derniere_valeur']:,.2f} ft "
+                                         f"on {s_['date']}; changes over the same {s_['horizon_jours']}-day horizon in past "
+                                         f"years, within 30 days of the same season, observed before that date.")}
             ombre = None
             if f is None:   # 0.10.406 : chiffre d'affaires trimestriel (Foster 1977), option 2 de l'auteur
                 import resultats_entreprises as rex

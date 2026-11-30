@@ -58,3 +58,10 @@ borne compte pour moitié » fait donc tomber la couverture mécaniquement vers 
 des deux règles ne convient à une série de comptes dominée par les zéros ; la mesure adaptée est la transformation
 intégrale de probabilité aléatoire (PIT randomisé) des distributions discrètes. Relance éventuelle de la Suisse avec
 cette mesure : **décision de l'auteur**, consignée ici avant tout calcul.
+
+## Branchement du Grand Lac Salé (0.10.525, 2026-11-30, décision de l'auteur à 1 h 47)
+Questions numériques seulement (`alphabet_bot._run_forecast_on_numeric`, après la rougeole) ; titre qui nomme le lac et
+sa hauteur, hors extremum ou moyenne ; bras sud par défaut (station 10010000), nord si le titre dit north arm, Saline ou
+Gunnison ; silence au-delà de 95 jours, si la dernière observation a plus de 10 jours, ou si elle sort de l'échelle de
+la question (± 5 pieds). Relecture indépendante : « prêt », défauts mineurs (motifs) corrigés avant l'envoi. Réserve
+relevée : le calibrage tourne sur des valeurs USGS déjà révisées (provisoires puis approuvées), léger avantage au passé.

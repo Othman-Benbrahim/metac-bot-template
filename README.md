@@ -1,6 +1,6 @@
 # Situational Alphabet — a Metaculus forecasting bot
 
-*Othman Ben Brahim · bot 0.10.524 · skill [alphabet-situationnel](https://github.com/Othman-Benbrahim/alphabet-situationnel) 0.7.77 · MIT for the bot files*
+*Othman Ben Brahim · bot 0.10.525 · skill [alphabet-situationnel](https://github.com/Othman-Benbrahim/alphabet-situationnel) 0.7.77 · MIT for the bot files*
 
 **Orientation (28 November 2026).** The project started as an open experiment: does a structural reading of a
 situation (the *situational alphabet*, arm C) forecast better than a plain base rate (arm B)? Measurements showed that

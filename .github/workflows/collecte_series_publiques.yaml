@@ -1,7 +1,7 @@
 name: "Collecte séries publiques (banquise, météo spatiale, El Niño, fleuves, sécheresse, récoltes, arXiv ; ombre)"
 
 # 0.10.358 : décision d'auteur du 2026-11-19 (16 h 41) ; sources officielles gratuites sans clé. Lancée par le
-# planificateur ; rien n'entre dans le bot.
+# planificateur. Depuis 0.10.525, la hauteur du Grand Lac Salé alimente la brique « série à une date » du bot.
 on:
   workflow_dispatch:
 

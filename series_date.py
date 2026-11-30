@@ -73,3 +73,63 @@ def centiles(points: list[tuple[date, float]], d0: date, h: int, serie: str) -> 
             v = min(bornes[1], max(bornes[0], v))
         out.append((p, v))
     return out
+
+
+# ---- branchement dans le bot (0.10.525, critère atteint pour le Grand Lac Salé le 2026-11-30, 2 h 05) ----
+import csv as _csv
+import re as _re
+from functools import lru_cache as _lru
+from pathlib import Path as _Path
+
+BRANCHEES = {"grand_lac_sale_sud_ft", "grand_lac_sale_nord_ft"}           # critère atteint aux horizons 7, 30, 90
+H_MAX = 95                                                              # au-delà du dernier horizon calibré : silence
+LAC = _re.compile(r"\bgreat salt lake\b", _re.I)
+NIVEAU = _re.compile(r"\b(water )?(level|elevation)\b|\bsurface elevation\b", _re.I)
+NORD = _re.compile(r"\bnorth(ern)? arm\b|\bsaline\b|\bgunnison\b|\b10010100\b", _re.I)
+# relecture du 2026-11-30 : un extremum ou une moyenne sur une période n'est pas la valeur à une date
+AUTRE_GRANDEUR = _re.compile(r"\b(minimum|maximum|min|max|average|mean|peak|highest|lowest|record)\b", _re.I)
+FICHIER = _Path("registre") / "series-publiques.csv"
+
+
+@_lru(maxsize=1)
+def _series_publiques() -> dict[str, list[tuple[date, float]]]:
+    s: dict[str, list[tuple[date, float]]] = {}
+    if not FICHIER.exists():
+        return s
+    for r in _csv.DictReader(FICHIER.open(encoding="utf-8")):
+        if r.get("serie") in BRANCHEES:
+            try:
+                s.setdefault(r["serie"], []).append((date.fromisoformat(r["jour"]), float(r["valeur"])))
+            except (KeyError, ValueError):
+                continue
+    return {k: sorted(v) for k, v in s.items()}
+
+
+def serie_du_titre(titre: str) -> str | None:
+    """Série nommée par une question numérique ; None si rien de calibré ne correspond."""
+    if LAC.search(titre or "") and NIVEAU.search(titre or "") and not AUTRE_GRANDEUR.search(titre or ""):
+        return "grand_lac_sale_nord_ft" if NORD.search(titre) else "grand_lac_sale_sud_ft"
+    return None
+
+
+def fourchette_serie(titre: str, jour: str, fin: str | None, bas=None, haut=None) -> dict | None:
+    """Percentiles de la série à l'échéance, sur les seules observations antérieures à `jour`. None si la série n'est
+    pas calibrée, si l'échéance dépasse H_MAX jours, ou si la dernière valeur sort de l'échelle de la question (unité
+    différente, par exemple des mètres)."""
+    serie = serie_du_titre(titre)
+    if not serie or not fin:
+        return None
+    j, f = date.fromisoformat(jour), date.fromisoformat(fin)
+    pts = [p for p in _series_publiques().get(serie, []) if p[0] < j]
+    if not pts:
+        return None
+    d0, x0 = pts[-1]
+    h = (f - d0).days
+    if not 1 <= h <= H_MAX or (j - d0).days > 10:
+        return None
+    if bas is not None and haut is not None and not (float(bas) - 5 <= x0 <= float(haut) + 5):
+        return None
+    c = centiles(pts, d0, h, serie)
+    if not c:
+        return None
+    return {"serie": serie, "derniere_valeur": x0, "date": d0.isoformat(), "horizon_jours": h, "percentiles": c}
