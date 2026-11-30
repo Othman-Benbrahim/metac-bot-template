@@ -49,7 +49,12 @@ FLUX_PRESSE_SUD = ("burkina24.com", "lefaso", "hespress")   # flux de « presse 
 RELAIS = [("openrouter/openai/gpt-oss-120b", "OPENROUTER_API_KEY"),
           ("gemini/gemini-flash-latest", "GEMINI_API_KEY"),    # alias de Google vers le Flash courant
           ("mistral/mistral-small-latest", "MISTRAL_API_KEY"),
-          ("cerebras/gpt-oss-120b", "CEREBRAS_API_KEY")]
+          ("cerebras/gpt-oss-120b", "CEREBRAS_API_KEY"),
+          # 2026-11-30 (décision de l'auteur, 16 h 51) : CCode (api.ccode.si, format OpenAI), dernier relais. Exploitant
+          # non identifié sur le site : uniquement pour les briefs (textes publics), jamais pour la prévision postée.
+          # Le plan gratuit refuse les appels hors de son application (403 plan_required) : il faut Starter ou Pro.
+          ("ccode/deepseek-v4.1-flash", "CCODE_API_KEY")]
+CCODE_BASE = "https://api.ccode.si/v1"
 TEXTE_MAX = 12_000
 MOTS_MAX_CHANGE = 45
 
@@ -239,6 +244,11 @@ def appeler(messages: list[dict], relais=None, appel=None) -> tuple[str, str]:
             # gpt-oss est un modèle à raisonnement : ses jetons de réflexion comptent dans max_tokens ; trop bas, la
             # réponse sort vide sur un texte long (premier passage du 2026-11-25). Effort bas et marge large.
             extra = {"reasoning": {"effort": "low"}} if m.startswith("openrouter/") else {}
+            if m.startswith("ccode/"):        # passerelle au format OpenAI
+                r = litellm.completion(model="openai/" + m.split("/", 1)[1], messages=msgs, temperature=0.2,
+                                       max_tokens=4000, timeout=120, api_base=CCODE_BASE,
+                                       api_key=os.environ.get("CCODE_API_KEY"))
+                return r.choices[0].message.content or ""
             r = litellm.completion(model=m, messages=msgs, temperature=0.2, max_tokens=4000, timeout=120,
                                    **({"extra_body": extra} if extra else {}))
             return r.choices[0].message.content or ""

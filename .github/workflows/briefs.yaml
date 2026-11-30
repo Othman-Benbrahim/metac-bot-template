@@ -39,6 +39,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          CCODE_API_KEY: ${{ secrets.CCODE_API_KEY }}   # 2026-11-30 : CCode, dernier relais des briefs
         run: uv run python -u brief.py --max "${{ github.event.inputs.max || '16' }}"
       - name: Questions ouvertes touchées par un brief (signal pour l'auteur, sans effet sur les prévisions)
         if: always()
@@ -55,6 +56,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          CCODE_API_KEY: ${{ secrets.CCODE_API_KEY }}   # 2026-11-30 : CCode, dernier relais des briefs
         run: uv run --with "google-cloud-bigquery==3.27.0" python -u treves.py || true
       - name: Couche non visible (nuage de mots, signaux faibles en ombre, classement en ombre ; sans modèle de langue)
         if: always()
