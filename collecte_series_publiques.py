@@ -13,6 +13,8 @@ n'empêche pas les autres ; robots.txt vérifié pour chacune.
 - mississippi_saint_louis, mississippi_memphis : débit moyen du jour, m³/s (USGS) ;
 - suisse_regions_sec_plus, suisse_regions_tres_sec_plus, suisse_regions_extremement_sec : nombre de régions (sur 38)
   par classe de sécheresse, hebdomadaire depuis 1991 (BAFU, plateforme trockenheit.admin.ch, 2026-11-30) ;
+- tresor_taux_moyen_dette : taux d'intérêt moyen de la dette fédérale américaine portant intérêt, mensuel, % (U.S.
+  Treasury FiscalData, 2026-11-30) ;
 - grand_lac_sale_sud_ft, grand_lac_sale_nord_ft : hauteur du Grand Lac Salé, moyenne du jour, pieds (USGS, 2026-11-30) ;
 - secheresse_us_d2plus : part du territoire américain en sécheresse sévère ou pire, % hebdomadaire (US Drought Monitor) ;
 - psd_<culture>_production, psd_<culture>_stocks : production et stocks de fin de campagne MONDIAUX prévus par l'USDA
@@ -60,6 +62,9 @@ USDM = "https://usdmdataservices.unl.edu/api/USStatistics/GetDroughtSeverityStat
 # (1 pas sec, 2 légèrement sec, 3 sec, 4 très sec, 5 extrêmement sec)
 SUISSE = {"actuel": "https://data.geo.admin.ch/ch.bafu.trockenheitsdaten-numerisch/trockenheitsdaten-numerisch_current/trockenheitsdaten-numerisch_current.csv.zip",
           "historique": "https://data.geo.admin.ch/ch.bafu.trockenheitsdaten-numerisch/trockenheitsdaten-numerisch_historic/trockenheitsdaten-numerisch_historic.csv.zip"}
+# 2026-11-30 (source validée par l'auteur à 3 h 13) : Treasury FiscalData, taux d'intérêt moyen de la dette fédérale
+# portant intérêt (ligne « Total Interest-bearing Debt »), mensuel, %, sans clé
+TRESOR_TAUX = "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/avg_interest_rates"
 PSD = {"grains": "https://apps.fas.usda.gov/psdonline/downloads/psd_grains_pulses_csv.zip",
        "oleagineux": "https://apps.fas.usda.gov/psdonline/downloads/psd_oilseeds_csv.zip"}
 CULTURES = {"Wheat": "ble", "Corn": "mais", "Rice, Milled": "riz", "Oilseed, Soybean": "soja"}
@@ -211,6 +216,21 @@ def lire_suisse(contenu_zip: bytes) -> dict[str, list[tuple[str, float]]]:
     return out
 
 
+def lire_tresor_taux(corps: dict) -> tuple[list[tuple[str, float]], list[str]]:
+    """(points de la ligne « Total Interest-bearing Debt », libellés vus) ; les libellés servent de sonde si rien n'est lu."""
+    pts, vus = [], set()
+    for x in corps.get("data") or []:
+        lib = (x.get("security_desc") or "").strip()
+        vus.add(lib)
+        if lib.lower() != "total interest-bearing debt":
+            continue
+        try:
+            pts.append((str(x["record_date"])[:10], float(x["avg_interest_rate_amt"])))
+        except (KeyError, ValueError, TypeError):
+            continue
+    return sorted(pts), sorted(vus)
+
+
 def lire_psd(contenu_zip: bytes) -> dict[str, float]:
     """Dernière campagne de chaque culture : production et stocks de fin mondiaux (somme des pays), millions de t."""
     with zipfile.ZipFile(io.BytesIO(contenu_zip)) as z:
@@ -321,6 +341,17 @@ def principal() -> int:
                               "statisticsType": 1}, headers={"Accept": "application/json"})
         if r is not None and (v := lire_usdm(r.text)):
             poser("secheresse_us_d2plus", v, remplacer=True)
+        r = get(TRESOR_TAUX, params={"fields": "record_date,security_desc,avg_interest_rate_amt",
+                                     "filter": "record_date:gte:2001-01-01", "page[size]": 10000})
+        if r is not None:
+            try:
+                v, vus = lire_tresor_taux(r.json())
+                if v:
+                    poser("tresor_taux_moyen_dette", v)
+                else:
+                    print(f"::warning::Trésor : ligne totale absente ; libellés vus : {vus[:30]}")
+            except Exception as e:
+                print(f"::warning::Trésor : {type(e).__name__}")
         for cle in (["historique"] if not series.get("suisse_regions_tres_sec_plus") else []) + ["actuel"]:
             if (r := get(SUISSE[cle])) is not None:
                 try:

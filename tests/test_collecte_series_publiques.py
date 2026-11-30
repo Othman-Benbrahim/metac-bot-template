@@ -120,3 +120,12 @@ def test_lire_suisse_compte_les_regions_par_classe():
     assert out["suisse_regions_tres_sec_plus"] == [("2026-11-16", 18.0)]               # classes 4 et 5 (9 + 9)
     assert out["suisse_regions_extremement_sec"] == [("2026-11-16", 9.0)]
     assert out["suisse_regions_sec_plus"] == [("2026-11-16", 28.0)]
+
+
+def test_lire_tresor_taux():
+    import collecte_series_publiques as c
+    corps = {"data": [{"record_date": "2026-10-31", "security_desc": "Total Interest-bearing Debt", "avg_interest_rate_amt": "3.385"},
+                      {"record_date": "2026-10-31", "security_desc": "Treasury Bills", "avg_interest_rate_amt": "4.1"},
+                      {"record_date": "2026-09-30", "security_desc": "Total Interest-bearing Debt", "avg_interest_rate_amt": "3.37"}]}
+    pts, vus = c.lire_tresor_taux(corps)
+    assert pts == [("2026-09-30", 3.37), ("2026-10-31", 3.385)] and "Treasury Bills" in vus
