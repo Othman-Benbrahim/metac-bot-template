@@ -1480,7 +1480,8 @@ CATALOGUE: dict[str, dict] = {
 
 
 # 2026-11-30 : sources exotiques (sonde run 46419489274) ; montrées au chercheur après relecture indépendante
-EXOTIQUES_ACTIFS = False   # corrections faites (retard FEC 31 j, robustesse) ; activé après la revérification
+EXOTIQUES_ACTIFS = True    # relecture indépendante « prêt » après corrections (2026-11-30)
+EPSS_ACTIF = False         # EPSS est une probabilité de modèle (FIRST) : en attente de la décision de l'auteur
 CATALOGUE_EXOTIQUES = {
     "rancongiciels": {"fn": rancongiciels, "nature": "evenements", "comptable": True,
                       "params": '{"pays": "code ISO2 facultatif, ex. US", "groupe": "nom facultatif, ex. akira, qilin"}',
@@ -1502,7 +1503,7 @@ CATALOGUE_EXOTIQUES = {
                         "pour": "régions d'Ukraine sous alerte aérienne en ce moment (état courant, sans historique)"},
 }
 if EXOTIQUES_ACTIFS:
-    CATALOGUE.update(CATALOGUE_EXOTIQUES)
+    CATALOGUE.update({k: v for k, v in CATALOGUE_EXOTIQUES.items() if k != "epss" or EPSS_ACTIF})
 
 
 def catalogue_texte(env=os.environ) -> str:
