@@ -43,3 +43,18 @@ et tester), en remplacement de la distribution du modèle seul, comme les fourch
 avant de dire « prêt ». Un seul passage ; relance seulement pour une erreur de mesure prouvée, consignée ici avant.
 
 Conflit d'intérêts déclaré : la procédure est rédigée par un modèle d'Anthropic.
+
+## Résultat du passage unique (2026-11-30, 2 h 05 ; `registre/mise-au-point/series-a-une-date.json`)
+- **Grand Lac Salé, critère atteint aux trois horizons, sur les deux bras** : couverture 80 % de 0,800 à 0,826 et 60 %
+  de 0,600 à 0,648 (environ 875 ancres par horizon) ; stable par saison (0,74 à 0,88). Largeur médiane 10-90 :
+  0,22 pied à 7 jours, 0,47 à 30 jours, 1,04 à 90 jours.
+- **Sécheresse suisse, critère non atteint** (couverture 80 % : 0,40 ; 60 % : 0,30 à 0,34).
+- `MORTGAGE30US` absente au moment du calcul (collecte FRED pas encore passée) : au passage suivant, même règle.
+
+## Erreur de mesure constatée sur la Suisse (diagnostic sans nouveau calcul de couverture, 2 h 10)
+À 30 jours, sur 1 346 ancres, la valeur réelle tombe **sur une borne** de l'intervalle dans 941 cas (69,9 %), presque
+toujours 0 (la série vaut 0 la plupart des semaines, la borne basse est ramenée à 0). La règle « une valeur égale à une
+borne compte pour moitié » fait donc tomber la couverture mécaniquement vers 0,40 ; sans elle, elle vaut 0,752. Aucune
+des deux règles ne convient à une série de comptes dominée par les zéros ; la mesure adaptée est la transformation
+intégrale de probabilité aléatoire (PIT randomisé) des distributions discrètes. Relance éventuelle de la Suisse avec
+cette mesure : **décision de l'auteur**, consignée ici avant tout calcul.

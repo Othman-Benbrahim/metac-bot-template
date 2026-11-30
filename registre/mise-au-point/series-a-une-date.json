@@ -1,0 +1,192 @@
+{
+ "preenregistrement": "series-a-une-date.md",
+ "series": {
+  "grand_lac_sale_sud_ft": {
+   "periode": [
+    "2000-01-01",
+    "2026-11-28"
+   ],
+   "critere": true,
+   "h7": {
+    "n": 882,
+    "couverture_80": 0.819,
+    "couverture_60": 0.644,
+    "atteint": true,
+    "largeur_mediane_10_90": 0.22,
+    "couverture_80_par_saison": {
+     "hiver": 0.781,
+     "printemps": 0.799,
+     "été": 0.834,
+     "automne": 0.859
+    }
+   },
+   "h30": {
+    "n": 878,
+    "couverture_80": 0.82,
+    "couverture_60": 0.648,
+    "atteint": true,
+    "largeur_mediane_10_90": 0.47,
+    "couverture_80_par_saison": {
+     "hiver": 0.819,
+     "printemps": 0.799,
+     "été": 0.834,
+     "automne": 0.829
+    }
+   },
+   "h90": {
+    "n": 870,
+    "couverture_80": 0.826,
+    "couverture_60": 0.629,
+    "atteint": true,
+    "largeur_mediane_10_90": 1.044,
+    "couverture_80_par_saison": {
+     "hiver": 0.74,
+     "printemps": 0.821,
+     "été": 0.865,
+     "automne": 0.88
+    }
+   }
+  },
+  "grand_lac_sale_nord_ft": {
+   "periode": [
+    "2000-01-01",
+    "2026-11-28"
+   ],
+   "critere": true,
+   "h7": {
+    "n": 882,
+    "couverture_80": 0.812,
+    "couverture_60": 0.62,
+    "atteint": true,
+    "largeur_mediane_10_90": 0.25,
+    "couverture_80_par_saison": {
+     "hiver": 0.744,
+     "printemps": 0.821,
+     "été": 0.843,
+     "automne": 0.836
+    }
+   },
+   "h30": {
+    "n": 878,
+    "couverture_80": 0.8,
+    "couverture_60": 0.6,
+    "atteint": true,
+    "largeur_mediane_10_90": 0.46,
+    "couverture_80_par_saison": {
+     "hiver": 0.786,
+     "printemps": 0.795,
+     "été": 0.78,
+     "automne": 0.838
+    }
+   },
+   "h90": {
+    "n": 870,
+    "couverture_80": 0.809,
+    "couverture_60": 0.631,
+    "atteint": true,
+    "largeur_mediane_10_90": 1.04,
+    "couverture_80_par_saison": {
+     "hiver": 0.763,
+     "printemps": 0.848,
+     "été": 0.812,
+     "automne": 0.812
+    }
+   }
+  },
+  "suisse_regions_tres_sec_plus": {
+   "periode": [
+    "1990-12-31",
+    "2026-11-16"
+   ],
+   "critere": true,
+   "h7": {
+    "n": 1350,
+    "couverture_80": 0.404,
+    "couverture_60": 0.342,
+    "atteint": false,
+    "largeur_mediane_10_90": 1.0,
+    "couverture_80_par_saison": {
+     "hiver": 0.416,
+     "printemps": 0.412,
+     "été": 0.405,
+     "automne": 0.382
+    }
+   },
+   "h30": {
+    "n": 1346,
+    "couverture_80": 0.402,
+    "couverture_60": 0.307,
+    "atteint": false,
+    "largeur_mediane_10_90": 2.0,
+    "couverture_80_par_saison": {
+     "hiver": 0.422,
+     "printemps": 0.425,
+     "été": 0.377,
+     "automne": 0.385
+    }
+   },
+   "h90": {
+    "n": 1338,
+    "couverture_80": 0.399,
+    "couverture_60": 0.297,
+    "atteint": false,
+    "largeur_mediane_10_90": 3.0,
+    "couverture_80_par_saison": {
+     "hiver": 0.431,
+     "printemps": 0.391,
+     "été": 0.388,
+     "automne": 0.385
+    }
+   }
+  },
+  "suisse_regions_sec_plus": {
+   "periode": [
+    "1990-12-31",
+    "2026-11-16"
+   ],
+   "critere": false,
+   "h7": {
+    "n": 1350,
+    "couverture_80": 0.5,
+    "couverture_60": 0.323,
+    "atteint": false,
+    "largeur_mediane_10_90": 4.0,
+    "couverture_80_par_saison": {
+     "hiver": 0.517,
+     "printemps": 0.507,
+     "été": 0.488,
+     "automne": 0.49
+    }
+   },
+   "h30": {
+    "n": 1346,
+    "couverture_80": 0.491,
+    "couverture_60": 0.333,
+    "atteint": false,
+    "largeur_mediane_10_90": 6.8,
+    "couverture_80_par_saison": {
+     "hiver": 0.535,
+     "printemps": 0.497,
+     "été": 0.472,
+     "automne": 0.462
+    }
+   },
+   "h90": {
+    "n": 1338,
+    "couverture_80": 0.488,
+    "couverture_60": 0.324,
+    "atteint": false,
+    "largeur_mediane_10_90": 9.0,
+    "couverture_80_par_saison": {
+     "hiver": 0.526,
+     "printemps": 0.49,
+     "été": 0.496,
+     "automne": 0.438
+    }
+   }
+  },
+  "MORTGAGE30US": {
+   "note": "absente au moment du calcul"
+  }
+ }
+}
