@@ -406,6 +406,134 @@ async def cours_officiel(banque: str = "cbr", devise: str = "USD", debut: str = 
                    lire_cbr(xml), avant, debut)
 
 
+# 2026-11-30, 13 h 30 (décision de l'auteur : élargir les sources avant que les questions n'arrivent) ; formats vus par
+# la sonde du 30/11 (run 46419489274), robots.txt autorisé pour chacune.
+async def rancongiciels(pays: str | None = None, groupe: str | None = None, avant: date | None = None) -> dict:
+    """Victimes revendiquées sur les sites de fuite des groupes de rançongiciels (ransomware.live). Organisations
+    seulement ; aucune description gardée (elles citent des données volées)."""
+    if groupe:
+        url = f"https://api.ransomware.live/v2/groupvictims/{groupe.strip().lower()}"
+    elif pays:
+        url = f"https://api.ransomware.live/v2/countryvictims/{pays.strip().upper()[:2]}"
+    else:
+        url = "https://api.ransomware.live/v2/recentvictims"
+    d = await _get(url)
+    pts = []
+    for v in d if isinstance(d, list) else []:
+        if not isinstance(v, dict):
+            continue
+        j = _jour(v.get("discovered") or v.get("published") or v.get("attackdate"))
+        if j:
+            pts.append({"date": j, "valeur": None,
+                        "titre": f"{v.get('group_name') or '?'} · {v.get('country') or '?'} · {v.get('activity') or '?'} · "
+                                 f"{(v.get('post_title') or '')[:80]}"})
+    cible = f"groupe {groupe}" if groupe else f"pays {pays.upper()[:2]}" if pays else "dernières victimes"
+    return _releve("ransomware.live", f"victimes revendiquées par des rançongiciels · {cible}", "https://www.ransomware.live/",
+                   pts, avant)
+
+
+async def epss(cve: str, avant: date | None = None) -> dict:
+    """Probabilité d'exploitation d'une faille dans les 30 jours (FIRST EPSS), avec son historique récent."""
+    d = await _get("https://api.first.org/data/v1/epss", {"cve": cve.strip().upper(), "scope": "time-series"})
+    pts = []
+    for x in (d.get("data") or []) if isinstance(d, dict) else []:
+        for y in [x] + list(x.get("time-series") or []):
+            try:
+                pts.append({"date": _jour(y["date"]), "valeur": float(y["epss"]),
+                            "titre": f"centile {float(y.get('percentile') or 0):.3f}"})
+            except (KeyError, TypeError, ValueError):
+                continue
+    uniques = {p["date"]: p for p in pts if p["date"]}
+    return _releve("FIRST EPSS", f"probabilité d'exploitation à 30 jours · {cve.upper()}", "https://www.first.org/epss/",
+                   list(uniques.values()), avant)
+
+
+async def meteo_spatiale(mesure: str = "kp", avant: date | None = None) -> dict:
+    """NOAA SWPC : indice Kp observé (7 derniers jours, par 3 heures) ou alertes émises (codes ALT, résumés SUM) ;
+    les veilles et avertissements (prévisions officielles) sont exclus."""
+    if (mesure or "kp").lower() == "alertes":
+        d = await _get("https://services.swpc.noaa.gov/products/alerts.json")
+        pts = []
+        for a in d if isinstance(d, list) else []:
+            msg = str(a.get("message") or "")
+            code = re.search(r"Message Code:\s*(\w+)", msg)
+            if not code or not code.group(1).startswith(("ALT", "SUM")):
+                continue
+            ligne = next((l.strip() for l in msg.splitlines() if l.strip().upper().startswith(("ALERT", "CONTINUED ALERT",
+                                                                                               "SUMMARY", "EXTENDED"))), "")
+            pts.append({"date": _jour(a.get("issue_datetime")), "valeur": None, "titre": f"{code.group(1)} : {ligne[:120]}"})
+        return _releve("NOAA SWPC", "alertes de météo spatiale émises (hors prévisions)",
+                       "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings", [p for p in pts if p["date"]], avant)
+    d = await _get("https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json")
+    jours: dict[str, float] = {}
+    for x in d if isinstance(d, list) else []:
+        try:
+            j, k = _jour(x["time_tag"]), float(x["Kp"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if j:
+            jours[j] = max(jours.get(j, 0.0), k)
+    pts = [{"date": j, "valeur": k, "titre": "Kp maximal du jour"} for j, k in sorted(jours.items())]
+    return _releve("NOAA SWPC", "indice planétaire Kp observé, maximum par jour (7 derniers jours)",
+                   "https://www.swpc.noaa.gov/products/planetary-k-index", pts, avant)
+
+
+async def fec(candidat: str, avant: date | None = None) -> dict:
+    """Commission électorale fédérale américaine : fonds levés par cycle (cumul), dépenses, trésorerie. Clé publique de
+    démonstration si FEC_API_KEY est absente. Rapports déposés environ 15 jours après la fin de période : 20 jours de retard."""
+    cle = os.environ.get("FEC_API_KEY", "").strip() or "DEMO_KEY"
+    r = await _get("https://api.open.fec.gov/v1/candidates/search/", {"q": candidat, "api_key": cle, "per_page": 5,
+                                                                      "sort": "-receipts"})
+    cands = [c for c in (r.get("results") or []) if c.get("has_raised_funds")] or (r.get("results") or [])
+    if not cands:
+        raise ErreurSource(f"candidat introuvable à la FEC : {candidat}")
+    c = cands[0]
+    t = await _get(f"https://api.open.fec.gov/v1/candidate/{c['candidate_id']}/totals/", {"api_key": cle, "per_page": 20})
+    pts = []
+    for x in t.get("results") or []:
+        j = _jour(x.get("coverage_end_date"))
+        if j and x.get("receipts") is not None:
+            pts.append({"date": j, "valeur": float(x["receipts"]),
+                        "titre": f"cycle {x.get('cycle')} : levés {x.get('receipts')}, dépensés {x.get('disbursements')}, "
+                                 f"trésorerie {x.get('last_cash_on_hand_end_period')}"})
+    return _releve("FEC (OpenFEC)", f"fonds levés · {c.get('name')} ({c.get('office_full')}, {c['candidate_id']})",
+                   f"https://www.fec.gov/data/candidate/{c['candidate_id']}/", pts, avant, retard=20)
+
+
+async def alertes_israel(avant: date | None = None) -> dict:
+    """Alertes de la défense passive en Israël, historique récent, par jour (Tzeva Adom, application privée qui relaie
+    les alertes officielles ; le site officiel bloque l'accès hors d'Israël). Exercices exclus."""
+    d = await _get("https://api.tzevaadom.co.il/alerts-history")
+    jours: dict[str, list] = {}
+    for g in d if isinstance(d, list) else []:
+        for a in (g.get("alerts") or []) if isinstance(g, dict) else []:
+            if a.get("isDrill"):
+                continue
+            try:
+                j = datetime.fromtimestamp(int(a["time"]), timezone.utc).date().isoformat()
+            except (KeyError, TypeError, ValueError, OSError):
+                continue
+            jours.setdefault(j, []).append(a)
+    pts = [{"date": j, "valeur": float(len(al)),
+            "titre": f"{len(al)} alertes, codes de menace {sorted({a.get('threat') for a in al})}, "
+                     f"{len({c for a in al for c in a.get('cities') or []})} localités"} for j, al in sorted(jours.items())]
+    return _releve("Tzeva Adom", "alertes de défense passive en Israël par jour (hors exercices)",
+                   "https://www.tzevaadom.co.il/", pts, avant)
+
+
+async def alertes_ukraine(avant: date | None = None) -> dict:
+    """Régions d'Ukraine sous alerte aérienne en ce moment (alerts.com.ua). Pas d'historique : refusé pour une date
+    passée (sinon ce serait un regard vers l'avant)."""
+    if avant is not None and avant < datetime.now(timezone.utc).date():
+        raise ErreurSource("alertes_ukraine : état courant seulement, pas d'historique pour une date passée")
+    d = await _get("https://alerts.com.ua/api/states")
+    pts = [{"date": _jour(x.get("changed")), "valeur": 1.0 if x.get("alert") else 0.0,
+            "titre": f"{x.get('name_en')} : {'alerte en cours' if x.get('alert') else 'pas d alerte'} depuis {x.get('changed')}"}
+           for x in (d.get("states") or []) if isinstance(x, dict)]
+    return _releve("alerts.com.ua", "régions d'Ukraine sous alerte aérienne (état courant)", "https://alerts.com.ua/",
+                   [p for p in pts if p["date"]], None)
+
+
 async def unhcr(pays_origine: str | None = None, pays_asile: str | None = None, champ: str = "refugees",
                 avant: date | None = None) -> dict:
     fin = (avant or date.today()).year
@@ -1335,6 +1463,32 @@ CATALOGUE: dict[str, dict] = {
                          "params": '{"benchmark": "nom, ex. GPQA Diamond, FrontierMath, SWE-bench", "modele": "facultatif"}',
                          "pour": "scores des modèles d'IA aux benchmarks, datés de la sortie du modèle (Epoch AI, CC BY 4.0)"},
 }
+
+
+# 2026-11-30 : sources exotiques (sonde run 46419489274) ; montrées au chercheur après relecture indépendante
+EXOTIQUES_ACTIFS = False
+CATALOGUE_EXOTIQUES = {
+    "rancongiciels": {"fn": rancongiciels, "nature": "evenements", "comptable": True,
+                      "params": '{"pays": "code ISO2 facultatif, ex. US", "groupe": "nom facultatif, ex. akira, qilin"}',
+                      "pour": "victimes revendiquées par les groupes de rançongiciels, datées (ransomware.live)"},
+    "epss": {"fn": epss, "nature": "niveau", "comptable": True,
+             "params": '{"cve": "identifiant, ex. CVE-2024-3400"}',
+             "pour": "probabilité qu'une faille informatique soit exploitée dans les 30 jours, avec historique (FIRST EPSS)"},
+    "meteo_spatiale": {"fn": meteo_spatiale, "nature": "niveau", "comptable": True,
+                       "params": '{"mesure": "kp (indice géomagnétique observé, 7 jours) ou alertes (alertes émises)"}',
+                       "pour": "tempêtes géomagnétiques et météo spatiale observées (NOAA SWPC, hors prévisions)"},
+    "fec": {"fn": fec, "nature": "niveau", "comptable": True,
+            "params": '{"candidat": "nom, ex. Newsom"}',
+            "pour": "fonds levés, dépensés et trésorerie d'un candidat américain par cycle (FEC, déclarations officielles)"},
+    "alertes_israel": {"fn": alertes_israel, "nature": "niveau", "comptable": True,
+                       "params": "{}",
+                       "pour": "nombre d'alertes de défense passive (roquettes, drones…) par jour en Israël, historique récent"},
+    "alertes_ukraine": {"fn": alertes_ukraine, "nature": "evenements", "comptable": False,
+                        "params": "{}",
+                        "pour": "régions d'Ukraine sous alerte aérienne en ce moment (état courant, sans historique)"},
+}
+if EXOTIQUES_ACTIFS:
+    CATALOGUE.update(CATALOGUE_EXOTIQUES)
 
 
 def catalogue_texte(env=os.environ) -> str:
