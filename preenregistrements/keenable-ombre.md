@@ -11,7 +11,8 @@ identifiée, cofondée par M. Petri et A. Styskin, 26 M$ levés auprès d'Accel 
   `/v1/search/public` (1 000 requêtes par heure et par IP, en-tête `X-Keenable-Title: alphabet-bot`).
 - Gardé dans `registre/keenable-ombre.jsonl` : question, jour, et pour chaque résultat le titre, l'adresse, le domaine,
   les dates de publication et d'indexation. **Aucun extrait de texte n'est gardé** (règle : lien, titre, métadonnées).
-- Délai maximal 20 secondes ; toute erreur est notée et n'arrête rien.
+- Attente coupée à 25 secondes (délai de 20 s par étape réseau) ; toute erreur est notée et n'arrête rien. Variable
+  `ALPHABET_KEENABLE=0` du dépôt : coupe l'essai. Relecture indépendante : « prêt » (2026-11-30, 3 h 15).
 
 ## Lecture prévue (avec la procédure « fait décisif dans le puits », `puits-fait-decisif.md`)
 Pour chaque question binaire résolue, prévue après le 30/11, le fait décisif écrit avant lecture est cherché dans trois

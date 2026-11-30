@@ -24,7 +24,7 @@ def test_resultats_sans_extrait():
     assert "TEXTE" not in json.dumps(r)
 
 
-def test_consigner_ne_leve_jamais(tmp_path):
+def test_consigner_note_les_pannes_reseau(tmp_path):
     def panne(request):
         raise httpx.ConnectError("hors ligne")
     c = httpx.Client(transport=httpx.MockTransport(panne))

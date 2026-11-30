@@ -52,7 +52,8 @@ def q_fin(question) -> str | None:
     return fin.astimezone(timezone.utc).date().isoformat() if fin else None
 
 
-KEENABLE_ACTIF = False   # Keenable en ombre (preenregistrements/keenable-ombre.md) : activé après relecture
+KEENABLE_ACTIF = True    # Keenable en ombre (preenregistrements/keenable-ombre.md), relu « prêt » le 2026-11-30 ;
+                         # ALPHABET_KEENABLE=0 (variable du dépôt) le coupe sans toucher au code
 COMMENTAIRE_MAX = 1200
 GARDER = ("rule (coded)", "Ecosystem probes", "Informed judge", "coded rule is the measure", "Since 0.10.")
 
@@ -634,7 +635,8 @@ class AlphabetBot(FallTemplateBot2026):
 
     async def _keenable_ombre(self, q) -> None:
         """Keenable en ombre (preenregistrements/keenable-ombre.md, 2026-11-30) : une requête sur le titre, publiés avant
-        la veille ; titres, adresses et dates consignés ; aucun effet sur la prévision, ne bloque jamais (20 s au plus)."""
+        la veille ; titres, adresses et dates consignés ; aucun effet sur la prévision. L'attente est coupée à 25 s ; le fil
+        peut finir un peu plus tard et écrire sa ligne quand même (le journal dit alors « non consigné (TimeoutError) »)."""
         if not KEENABLE_ACTIF or os.environ.get("ALPHABET_KEENABLE") == "0" or ap.sous_test():   # jamais pendant les tests
             return
         try:
