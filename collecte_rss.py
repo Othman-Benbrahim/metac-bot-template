@@ -335,7 +335,10 @@ FLUX = {
 # 2026-11-30 (idée de l'auteur) : lettres d'information converties en flux Atom (Kill the Newsletter) pour les sources
 # sans flux ou qui refusent les robots ; adresses dans le secret LETTRES_FLUX (séparées par des virgules), jamais dans le
 # dépôt (une adresse publique laisserait n'importe qui écrire dans le flux). Titres seuls ; en ombre.
-_LETTRES = [u.strip() for u in os.environ.get("LETTRES_FLUX", "").split(",") if u.strip().startswith("https://")]
+# 2026-11-30, 15 h 10 : second secret LETTRES_FLUX_2 pour ajouter des lettres sans ressaisir le premier (illisible
+# une fois enregistré).
+_LETTRES = [u.strip() for v in ("LETTRES_FLUX", "LETTRES_FLUX_2") for u in os.environ.get(v, "").split(",")
+            if u.strip().startswith("https://")]
 if _LETTRES:
     FLUX["lettres_info"] = _LETTRES
 
