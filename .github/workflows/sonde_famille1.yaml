@@ -1,0 +1,24 @@
+name: "Sonde des sources de la famille 1 (hydrologie, climat ; lecture seule)"
+
+# 2026-11-30 : statut et premières lignes de chaque source candidate, pour écrire les lecteurs sur le format réel.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sonde:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+      - run: uv sync --locked
+      - name: Sonde
+        run: uv run python -u mise_au_point/sonde_famille1.py

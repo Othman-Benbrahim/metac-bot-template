@@ -30,6 +30,8 @@ SERIES = {
     "DCOILWTICO": "prix du WTI, quotidien (énergie mondiale : prix)",
     "DHHNGSP": "prix du gaz Henry Hub, quotidien (énergie mondiale : prix)",
     "WCESTUS1": "stocks commerciaux de brut américains hors réserve stratégique, hebdomadaire (énergie mondiale : stocks)",
+    # 2026-11-30 (décision de l'auteur, famille 1 des questions numériques) : taux immobilier fixe à 30 ans, hebdomadaire
+    "MORTGAGE30US": "taux immobilier américain fixe à 30 ans (Freddie Mac), hebdomadaire",
     "WCSSTUS1": "réserve stratégique américaine de brut, hebdomadaire (énergie mondiale : stocks)",
     "T10YIE": "inflation anticipée à 10 ans par les marchés, quotidien (inflation mondiale : anticipations)",
     "DFF": "taux directeur effectif de la Réserve fédérale, quotidien (inflation mondiale : banques centrales)",
