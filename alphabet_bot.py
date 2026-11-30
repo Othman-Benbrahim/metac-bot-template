@@ -52,7 +52,7 @@ def q_fin(question) -> str | None:
     return fin.astimezone(timezone.utc).date().isoformat() if fin else None
 
 
-EPSS_OMBRE_ACTIF = False   # EPSS en ombre : activé après relecture
+EPSS_OMBRE_ACTIF = True    # EPSS en ombre, relu « prêt » (2026-11-30) ; ALPHABET_EPSS=0 le coupe
 KEENABLE_ACTIF = True    # Keenable en ombre (preenregistrements/keenable-ombre.md), relu « prêt » le 2026-11-30 ;
                          # ALPHABET_KEENABLE=0 (variable du dépôt) le coupe sans toucher au code
 COMMENTAIRE_MAX = 1200
@@ -639,12 +639,12 @@ class AlphabetBot(FallTemplateBot2026):
     async def _epss_ombre(self, q, p_poste) -> None:
         """EPSS en ombre (décision de l'auteur, 2026-11-30, 13 h 42) : pour une question qui cite un identifiant CVE, le
         score EPSS publié avant aujourd'hui est consigné à côté de la prévision postée ; le chercheur ne le voit pas."""
-        if not EPSS_OMBRE_ACTIF or ap.sous_test():
+        if not EPSS_OMBRE_ACTIF or os.environ.get("ALPHABET_EPSS") == "0" or ap.sous_test():
             return
         try:
             import re as _re
-            texte = " ".join(str(x or "") for x in (q.titre, getattr(q, "question_text", ""), getattr(q, "resolution", "")))
-            cves = sorted(set(_re.findall(r"CVE-\d{4}-\d{4,7}", texte, _re.I)))[:3]
+            texte = " ".join(str(getattr(q, k, "") or "") for k in ("titre", "contexte", "criteres", "precisions"))
+            cves = sorted({c.upper() for c in _re.findall(r"CVE-\d{4}-\d{4,7}", texte, _re.I)})[:3]
             if not cves:
                 return
             import alphabet_puits as apu

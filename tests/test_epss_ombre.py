@@ -19,7 +19,11 @@ def test_epss_ombre(tmp_path, monkeypatch):
         return {"points": [{"date": "2026-11-29", "valeur": 0.93}]}
     monkeypatch.setattr(apu, "epss", faux_epss)
     bot = ab.AlphabetBot.__new__(ab.AlphabetBot)
-    q = SimpleNamespace(id=1, titre="Will CVE-2024-3400 be added to CISA KEV by 2027?", question_text="", resolution="")
+    import dataclasses
+    champs = {f.name for f in dataclasses.fields(ap.Question)}
+    assert {"titre", "contexte", "criteres", "precisions"} <= champs                # les vrais champs lus
+    q = SimpleNamespace(id=1, titre="Will this flaw be added to CISA KEV by 2027?", contexte="",
+                        criteres="Resolves Yes if cve-2024-3400 or CVE-2024-3400 appears in KEV.", precisions="")
     asyncio.run(bot._epss_ombre(q, 0.4))
     ligne = json.loads((tmp_path / "epss-ombre.jsonl").read_text())
     assert ligne["epss"] == [{"cve": "CVE-2024-3400", "epss": 0.93, "date": "2026-11-29"}] and ligne["p_poste"] == 0.4
@@ -30,3 +34,12 @@ def test_epss_ombre(tmp_path, monkeypatch):
 
 def test_epss_absent_du_catalogue():
     assert "- epss" not in apu.catalogue_texte()
+
+
+def test_epss_ombre_eteint(tmp_path, monkeypatch):
+    monkeypatch.setattr(ap, "sous_test", lambda: False)
+    monkeypatch.setattr(ap, "registre_ecrivable", lambda: tmp_path)
+    monkeypatch.setattr(ab, "EPSS_OMBRE_ACTIF", False)
+    bot = ab.AlphabetBot.__new__(ab.AlphabetBot)
+    asyncio.run(bot._epss_ombre(SimpleNamespace(id=1, titre="CVE-2024-3400"), 0.4))
+    assert not (tmp_path / "epss-ombre.jsonl").exists()
