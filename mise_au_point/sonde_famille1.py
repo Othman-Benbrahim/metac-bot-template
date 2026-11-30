@@ -40,6 +40,32 @@ CHANGES = {
 }
 
 
+# 2026-11-30, 13 h 30 (décision de l'auteur : élargir les sources avant les questions) : sources exotiques
+EXOTIQUES = {
+    "ransomware_recents": "https://api.ransomware.live/v2/recentvictims",
+    "ransomware_pays": "https://api.ransomware.live/v2/countryvictims/US",
+    "ransomware_v1": "https://api.ransomware.live/recentvictims",
+    "epss": "https://api.first.org/data/v1/epss?cve=CVE-2024-3400",
+    "epss_haut": "https://api.first.org/data/v1/epss?epss-gt=0.95&limit=5",
+    "swpc_kp": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json",
+    "swpc_kp_prevu": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
+    "swpc_alertes": "https://services.swpc.noaa.gov/products/alerts.json",
+    "openfec_candidats": "https://api.open.fec.gov/v1/candidates/search/?q=Newsom&api_key=DEMO_KEY&per_page=3",
+    "openfec_totaux": "https://api.open.fec.gov/v1/candidates/totals/?q=Newsom&api_key=DEMO_KEY&per_page=3&election_year=2028",
+    "tzevaadom_historique": "https://api.tzevaadom.co.il/alerts-history",
+    "oref_historique": "https://www.oref.org.il/warningMessages/alert/History/AlertsHistory.json",
+    "alerts_in_ua_public": "https://alerts.com.ua/api/states",
+    "unhcr_ukraine_situation": "https://data.unhcr.org/en/situations/ukraine",
+    "unhcr_ukraine_api": "https://data.unhcr.org/population/get/sublocation?widget_id=283559&sv_id=54&population_group=5460",
+    "bonbast": "https://www.bonbast.com/",
+    "rbi_dbie": "https://data.rbi.org.in/DBIE/",
+    "pboc_lpr": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125440/3876551/index.html",
+    "lokdhaba": "https://lokdhaba.ashoka.edu.in/",
+    "eci_resultats": "https://results.eci.gov.in/",
+    "izbirkom": "http://www.izbirkom.ru/",
+}
+
+
 def resume(r: httpx.Response) -> str:
     t = r.headers.get("content-type", "")
     if "json" in t:
@@ -61,7 +87,7 @@ def resume(r: httpx.Response) -> str:
 
 def principal() -> int:
     with httpx.Client(headers={"User-Agent": politesse.UA}, timeout=60, follow_redirects=True) as c:
-        cibles = CHANGES if "--changes" in sys.argv else CANDIDATS
+        cibles = CHANGES if "--changes" in sys.argv else EXOTIQUES if "--exotiques" in sys.argv else CANDIDATS
         for nom, url in cibles.items():
             print(f"\n===== {nom}\n{url}", flush=True)
             if not politesse.autorise(c, url):
