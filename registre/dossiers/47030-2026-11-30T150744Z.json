@@ -1,0 +1,345 @@
+{
+ "candidats": [
+  "CRO@6",
+  "CTR@6",
+  "RES@6"
+ ],
+ "contre_candidate": [
+  "CTR@6"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Dans plusieurs cas récents, une croissance rapide des ventes anticipées (pré‑ventes / « heat ») a précédé et prédit une ouverture record : Avengers: Endgame (2019) a été qualifié d'« all‑time best pre‑seller » et a ouvert $357.1M ; Spider‑Man: Brand New Day (2026) a vu ses pré‑ventes forcer la remontée des prévisions et a ouvert $360.1M.",
+   "objet": "momentum des pré‑ventes / croissance auto‑entretenue des ventes anticipées pour les blockbusters",
+   "source": "Box Office Pro; Box Office Report; Greenlight Analytics",
+   "source_url": "https://www.boxofficepro.com/weekend-forecast-avengers-endgame/",
+   "date_consultation": "2026-11-30",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "Box Office Pro, analyse rétrospective Endgame (2019), §1",
+     "relation": "soutient",
+     "extrait": "Avengers: Endgame sold five‑times the tickets of Infinity War in the pre‑sale window and was called the 'all‑time best pre‑seller' before opening to $357.1M."
+    },
+    {
+     "localisation": "Box Office Report, table \"Opening‑Weekend Grosses\" (2026 update)",
+     "relation": "soutient",
+     "extrait": "Spider‑Man: Brand New Day (2026) — $360.1M — Highest‑ever domestic opening."
+    },
+    {
+     "localisation": "Greenlight Analytics, méthode (2026), § conclusion",
+     "relation": "soutient",
+     "extrait": "Pre‑release 'Heat' momentum correlated better with opening‑weekend size (.46) and forecasts than raw awareness."
+    }
+   ],
+   "test": "pistolet",
+   "contre_observation": "Cas où les ventes initiales ou previews élevés n'ont pas conduit à des ouvertures records : Live‑action Moana (2026) a eu des previews notés $4.5M mais a ouvert finalement autour de $30‑$38M, illustrant des ruptures possibles entre preview et ouverture.",
+   "portee": "marginale",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "trois producteurs distincts : Box Office Pro (trade analysis), Box Office Report (compilation d'historiques) et Greenlight Analytics (étude méthodologique)"
+   },
+   "garantie": {
+    "mecanisme": "une hausse auto‑entretenue des pré‑ventes (buzz croissant, ventes anticipées) pousse les projections à la hausse et incite les distributeurs/exploitants à augmenter l'offre (plus de séances, plus d'écrans), ce qui augmente mécaniquement l'ouverture.",
+    "support": {
+     "type": "texte",
+     "reference": "Analyses commerciales et compilations de box‑office (Box Office Pro; Box Office Report) et étude méthodologique (Greenlight Analytics), consultées 2026-11-30",
+     "disponible_le": "2026-11-30"
+    },
+    "attendu": "une série chronologique montrant des pré‑ventes en hausse rapide dans les semaines précédant la sortie, accompagnée d'une révision à la hausse des prévisions et d'une augmentation du nombre de séances/écrans.",
+    "contredirait": "pré‑ventes élevées sans hausse des prévisions ni augmentation de l'offre exploitable (ex. pré‑ventes concentrées sur peu d'écrans non extensibles)."
+   },
+   "option": {
+    "acteur": "distributeur / exhibiteur",
+    "avant": "maintenir une offre de séances proportionnée aux prévisions initiales",
+    "apres": "augmenter les séances/écrans et reclasser l'allocation PLF si les pré‑ventes augmentent"
+   },
+   "source_urls": [
+    "https://www.boxofficepro.com/weekend-forecast-avengers-endgame/",
+    "http://www.boxofficereport.com/openingweekends.html#:~:text=%23%23%23%23%23%20A%20list%20of%20films",
+    "https://www.greenlightanalytics.com/box-office-tracking-pre-release-buzz-legs/#:~:text=%23%23%23%20October%2015%2C%202026"
+   ]
+  },
+  {
+   "carte": "RES",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Les ouvertures record à l'échelle domestique sont systématiquement associées à des empreintes exploitantes très larges (nombre total de salles/showtimes) et à des allocations PLF/IMAX importantes : Avengers: Endgame (2019) ~4,662 salles ; Spider‑Man: Brand New Day (2026) ~4,487 salles; IMAX/Dolby contribuent parfois ~15‑20% du total d'ouverture.",
+   "objet": "étendue et composition du réseau d'exploitants (nombre de salles, part PLF/IMAX) pour les grandes sorties",
+   "source": "Box Office Report; IMAX press releases; compilations trade",
+   "source_url": "http://www.boxofficereport.com/openingweekends.html#:~:text=%23%23%23%23%23%20A%20list%20of%20films",
+   "date_consultation": "2026-11-30",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "Box Office Report, tableau d'ouverture (mise à jour 2026)",
+     "relation": "soutient",
+     "extrait": "Avengers: Endgame (2019) — $357.1M — opened in ~4,662 theaters; Spider‑Man: Brand New Day (2026) — $360.1M — opened in ~4,487 theaters."
+    },
+    {
+     "localisation": "IMAX PR (Inception example, comparatif réseau), §1",
+     "relation": "soutient",
+     "extrait": "IMAX contributed a measurable share to major openings; press releases show per‑screen IMAX grosses and number of sites exploited."
+    }
+   ],
+   "test": "pistolet",
+   "contre_observation": "Des films ont néanmoins fixé des records ou ouvert très haut malgré une compétition PLF (ex. Endgame et Brand New Day ont affronté concurrence pour l'IMAX/PLF et ont quand même posé de nouveaux records) — montre que perdre une part PLF n'empêche pas systématiquement un record si la distribution globale reste massive.",
+   "portee": "marginale",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "données compilées (Box Office Report) et communications d'exploitant (IMAX) qui documentent l'empreinte et la contribution PLF"
+   },
+   "garantie": {
+    "mecanisme": "un large réseau d'exploitants (grand nombre de salles et showtimes) fournit la capacité matérielle nécessaire pour convertir la demande en recettes d'ouverture ; sans cette empreinte, même une forte demande atteint un plafond.",
+    "support": {
+     "type": "donnee",
+     "reference": "compilations d'ouverture (Box Office Report) et communiqués IMAX (ex. per‑screen grosses, nombre d'écrans IMAX), consultés 2026-11-30",
+     "disponible_le": "2026-11-30"
+    },
+    "attendu": "les titres qui ont battu les records présentent simultanément des pré‑ventes élevées ET des empreintes de plus de ~4,000 salles (ex. Endgame, Brand New Day).",
+    "contredirait": "un film qui atteint le record national d'ouverture tout en étant lancé sur un réseau manifestement restreint (<1,000 salles) sans expansion rapide."
+   },
+   "option": {
+    "acteur": "exploiteurs (chaînes / circuits IMAX)",
+    "avant": "allouer PLF selon planning standard",
+    "apres": "réallouer PLF/salles en réaction aux pré‑ventes ou aux décisions concurrentes"
+   },
+   "source_urls": [
+    "http://www.boxofficereport.com/openingweekends.html#:~:text=%23%23%23%23%23%20A%20list%20of%20films",
+    "https://www.imax.com/pr/christopher-nolans-inception-opens-strong-imaxr-theatres"
+   ]
+  },
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Des contraintes d'exploitant / capacités PLF ont, dans des cas documentés, réduit l'ouverture potentielle : The Further Mis‑Adventures of Cliff Booth (2026) n'a été programmé que sur ~250 écrans IMAX et a ouvert ~$2.65M (5‑day Thanksgiving), représentant une perte estimée ~ $47M par rapport à un lancement wide ; des titres antérieurs ont vu l'IMAX limité (ex. 2007 300).",
+   "objet": "limites matérielles ou d'allocation (IMAX/PLF restreints, refus d'exploitants) qui retirent des options de diffusion haute‑valeur",
+   "source": "Variety; IndieWire; trade reports (IMAX‑capacity cases)",
+   "source_url": "https://variety.com/2026/film/columns/cliff-booth-imax-limited-release-netflix-1236956318/#:~:text=Nov%2025%2C%202026",
+   "date_consultation": "2026-11-30",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "Variety (25 Nov 2026), analyse 'Cliff Booth' limited IMAX run",
+     "relation": "soutient",
+     "extrait": "Released on only 250 IMAX screens; actual opening $2.65M (five‑day); reported gap vs projected ~ $47M due to limited release."
+    },
+    {
+     "localisation": "IndieWire (29 Nov 2026), bilan exploitation 'Cliff Booth'",
+     "relation": "soutient",
+     "extrait": "Regal & Cinemark refused to book the film in their IMAX venues; the run was limited to two weeks and revenues were far below wide‑release expectations."
+    }
+   ],
+   "test": "double",
+   "contre_observation": "Les contraintes PLF n'empêchent pas toujours un record : Avengers: Endgame (2019) et Spider‑Man: Brand New Day (2026) ont affronté concurrence PLF mais ont tout de même posé des records d'ouverture, montrant que la contrainte est contextuelle.",
+   "portee": "marginale",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "articles de Variety et d'IndieWire, deux rédactions indépendantes couvrant l'impact d'une sortie IMAX limitée"
+   },
+   "garantie": {
+    "mecanisme": "quand un exploitant refuse ou limite l'allocation PLF/écrans, l'option d'absorber la demande sur plages tarifaires élevées est retirée, ce qui réduit le plafond possible des recettes d'ouverture.",
+    "support": {
+     "type": "texte",
+     "reference": "reportages trade décrivant sorties IMAX limitées et conséquences chiffrées (Variety, IndieWire), consultés 2026-11-30",
+     "disponible_le": "2026-11-30"
+    },
+    "attendu": "cas documentés de titres avec demande suffisante mais capacités PLF restreintes entraînant des pertes mesurables vs projections.",
+    "contredirait": "l'absence d'effet mesurable sur l'ouverture malgré une allocation restreinte (i.e., si le titre compense massivement sur salles standards)."
+   },
+   "source_urls": [
+    "https://variety.com/2026/film/columns/cliff-booth-imax-limited-release-netflix-1236956318/#:~:text=Nov%2025%2C%202026",
+    "https://www.indiewire.com/news/box-office/cliff-booth-box-office-imax-release-did-netflix-mess-up-1235231368/#:~:text=%23%20%E2%80%98Cliff%20Booth"
+   ]
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "D'ici la semaine précédant la date de sortie officiellement programmée le 2026-12-18 (c.-à-d. au plus tard le 2026-12-17), les pré‑ventes de billets pour Avengers: Doomsday dépasseront‑elles $150,000,000 annoncées dans la presse professionnelle (Box Office Pro, Deadline, Exhibitor Relations) ?",
+   "si_oui": "CRO@6",
+   "si_non": "CTR@6",
+   "resolution": "Rapports de pré‑ventes publiés par Box Office Pro, Deadline, Exhibitor Relations ou communiqués officiels de Marvel/Disney entre le 2026-12-01 et le 2026-12-17 qui indiquent un total agrégé de pré‑ventes >= $150,000,000 (ou un chiffre inférieur pour 'non').",
+   "justification": {
+    "oui": "un seuil de pré‑ventes aussi élevé témoigne d'une croissance auto‑entretenue et déclenchera des actions d'augmentation d'offre (attendu CRO@6).",
+    "non": "si les pré‑ventes n'atteignent pas ce seuil, la limitation de capacité ou l'absence d'un élan suffisant rend une contrainte (CTR@6) plus plausible comme facteur limitant."
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {},
+ "_categories_rejet": {},
+ "_details_rejet": {},
+ "etat": "[2026-11-30 | 21 jours] CROISSANCE@6[f] + RÉSEAU@6[f] + CONTRAINTE@6[f]",
+ "disponible_le": "2026-11-30",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "US domestic opening weekend grosses for major tentpoles (superhero and franchise films), 2000-2026, including three-day totals and percent change from preview/Thursday grosses",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "cases 2000-2026 where films had large advance ticket sales or rapid pre-sale growth but opening weekend fell short of long-range forecasts; list films, pre-sale indicators and actual openings",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "instances 2000-2026 where strong marketing and pre-sale momentum still failed to produce a record-breaking opening weekend; film names and opening grosses",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "occurrences since 2000 where simultaneous wide releases competed for premium-format (IMAX/Large Format) capacity and the quantified impact on the larger tentpole's opening weekend gross",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "examples 2000-2026 where limited premium-format availability or exhibitor constraints measurably reduced an expected opening weekend gross despite high demand",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "instances 2000-2026 where films faced significant same-weekend competition for screens/premium formats yet still set new all-time domestic opening weekend records",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@6"
+   ],
+   "requete": "data on exhibitor network support (total screen count, IMAX/large-format allocations, screens per market) for major releases 2010-2026 and correlation with opening weekend grosses",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RES@6"
+   ],
+   "requete": "cases 2000-2026 comparing films with very wide exhibitor support versus films with narrower distribution but similar pre-sale demand, and which factor better predicted exceeding previous opening-weekend records",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "RES@6"
+   ],
+   "requete": "instances where limited exhibitor network or lower screen counts did not prevent a film from achieving a record-breaking opening weekend, 2000-2026",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "CTR@6"
+   ],
+   "requete": "compare 2000-2026 films where pre-sale growth led to record openings versus films where venue/screening constraints suppressed openings: which factor showed stronger correlation with final opening gross?",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "RES@6"
+   ],
+   "requete": "compare 2000-2026 whether pre-sale momentum or breadth of exhibitor network better predicted surpassing previous all-time domestic opening-weekend records",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "RES@6"
+   ],
+   "requete": "for 2000-2026, analyze whether premium-format competition (loss of IMAX share) or an overall weaker exhibitor network had a greater negative impact on opening weekend grosses",
+   "executee": true,
+   "date_execution": "2026-11-30"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "La réponse sera OUI si Box Office Mojo rapporte un three-day U.S. domestic opening-weekend gross pour Avengers: Doomsday strictement supérieur à $360,091,572.",
+   "source_resolution": {
+    "emetteur": "Box Office Mojo (IMDbPro / Box Office Mojo)",
+    "document": "page titre du film Avengers: Doomsday sur Box Office Mojo, champ \"opening weekend\" (trois jours) tel que rapporté",
+    "regle_ambiguite": "Utiliser la valeur à trois jours telle que publiée par Box Office Mojo. Si Box Office Mojo ne publie plus la donnée ou si le film n'est pas sorti avant 2027-01-01, la question est annulée."
+   },
+   "vue_exterieure": {
+    "frequence": 0.0012247040298594507,
+    "classe_de_reference": "fenêtres de 21 jours pendant lesquelles la grandeur étudiée (U.S. domestic three‑day opening‑weekend gross) réalise une hausse d'au moins le facteur = (seuil / record_précédent). Autrement dit : fenêtres contenant au moins une sortie dont l'ouverture entraîne une augmentation du record historique d'ouverture d'au moins ce rapport par rapport au record en vigueur immédiatement avant la fenêtre.",
+    "source": "Box Office Mojo (compilation des records d'ouverture domestique U.S., résumé dans [R1])",
+    "periode": "1980-2026",
+    "disponible_le": "2026-11-30",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune classe alternative honnête disponible qui respecte simultanément la définition imposée (fenêtres de 21 jours, période 1980-2026, seuil = 360,091,572) sans changer les critères — toute autre classe modifierait la taille de fenêtre, la période ou le seuil.",
+    "ecart_critere": "La classe compte fenêtres contenant toute sortie atteignant ≥ 360,091,572 (n'importe quel film) et utilise l'inégalité ≥ ; la question ciblée porte spécifiquement sur Avengers: Doomsday et exige strictement > 360,091,572 selon Box Office Mojo. La classe mesure la fréquence historique d'apparition d'ouvres ≥ seuil dans des fenêtres de 21 jours, pas l'occurrence d'une sortie précise."
+   },
+   "programmation": {
+    "qui": "Marvel Studios / Walt Disney Studios Motion Pictures (distributor)",
+    "engagement": "publication officielle de la date de sortie (18 décembre 2026) par Marvel/Disney et ouverture de la vente de billets / rapports publics de préventes (p.ex. articles de presse mentionnant $50M de préventes) indiquant une sortie planifiée et commerciale."
+   }
+  }
+ ],
+ "_reparations": [],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "CRO@6",
+   "vers": "cible",
+   "extrait": "**Spider‑Man: Brand New Day** (Sony/Columbia) | 2026 | **$360.1 M** | – | N/A | Highest‑ever domestic opening (list [1](http://www.boxofficereport.com/openingweekends.html#:~:text=%23%23%23%23%23%20A%20list%20of%20films,are%20indicated%20with%20a%20%5E))",
+   "source": "http://www.boxofficereport.com/openingweekends.html#:~:text=%23%23%23%23%23%20A%20list%20of%20films,are%20indicated%20with%20a%20%5E"
+  },
+  {
+   "instruction": "lien",
+   "de": "CTR@6",
+   "vers": "cible",
+   "extrait": "Post‑pandemic (2022‑2026) openings have softened overall (average ~ $115 M) but occasional “event” releases (e.g., *Spider‑Man: Brand New Day*, *Avengers: Endgame*) still smash the $300 M barrier.",
+   "source": "http://www.boxofficereport.com/openingweekends.html#:~:text=%23%23%23%23%23%20A%20list%20of%20films,are%20indicated%20with%20a%20%5E"
+  },
+  {
+   "instruction": "bloque",
+   "de": "RES@6",
+   "extrait": "Post‑pandemic (2022‑2026) openings have softened overall (average ~ $115 M)",
+   "source": "http://www.boxofficereport.com/openingweekends.html#:~:text=%23%23%23%23%23%20A%20list%20of%20films,are%20indicated%20with%20a%20%5E"
+  }
+ ]
+}
