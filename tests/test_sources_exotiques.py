@@ -52,8 +52,8 @@ def test_fec_retard_de_publication(monkeypatch):
         return {"results": [{"cycle": 2028, "receipts": 1000.0, "disbursements": 10, "last_cash_on_hand_end_period": 990,
                              "coverage_end_date": "2026-09-30T00:00:00"}]}
     monkeypatch.setattr(ap, "_get", faux(rep))
-    assert asyncio.run(ap.fec("Doe", avant=date(2026, 10, 10)))["points"] == []          # pas encore déposé
-    assert asyncio.run(ap.fec("Doe", avant=date(2026, 10, 25)))["points"][0]["valeur"] == 1000.0
+    assert asyncio.run(ap.fec("Doe", avant=date(2026, 10, 25)))["points"] == []          # 31 jours de délai de dépôt
+    assert asyncio.run(ap.fec("Doe", avant=date(2026, 10, 31)))["points"][0]["valeur"] == 1000.0
 
 
 def test_alertes_israel_par_jour_hors_exercices(monkeypatch):
@@ -71,3 +71,17 @@ def test_alertes_ukraine_refuse_le_passe(monkeypatch):
     assert asyncio.run(ap.alertes_ukraine())["points"][0]["valeur"] == 1.0
     with pytest.raises(ap.ErreurSource):
         asyncio.run(ap.alertes_ukraine(avant=date(2026, 1, 1)))
+
+
+def test_reponses_inattendues(monkeypatch):
+    monkeypatch.setattr(ap, "_get", faux({"error": {"code": "OVER_RATE_LIMIT"}}))
+    with pytest.raises(ap.ErreurSource):
+        asyncio.run(ap.fec("Doe"))
+    with pytest.raises(ap.ErreurSource):
+        asyncio.run(ap.rancongiciels())
+    monkeypatch.setattr(ap, "_get", faux([{"alerts": [{"time": 1795412074, "cities": ["a"], "isDrill": False},
+                                                      {"time": 1795412080, "cities": ["b"], "threat": 0, "isDrill": False}]}]))
+    assert asyncio.run(ap.alertes_israel())["points"][0]["valeur"] == 2.0       # menace absente sur une alerte
+    monkeypatch.setattr(ap, "_get", faux([{"group_name": "x", "attackdate": "2026-11-01T00:00:00Z"}]))
+    assert asyncio.run(ap.rancongiciels())["points"] == []                      # jamais la date d'attaque
+    assert "rancongiciels" in ap.CATALOGUE_EXOTIQUES

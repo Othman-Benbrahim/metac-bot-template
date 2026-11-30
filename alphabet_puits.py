@@ -418,11 +418,13 @@ async def rancongiciels(pays: str | None = None, groupe: str | None = None, avan
     else:
         url = "https://api.ransomware.live/v2/recentvictims"
     d = await _get(url)
+    if not isinstance(d, list):
+        raise ErreurSource(f"ransomware.live : réponse inattendue ({type(d).__name__})")
     pts = []
-    for v in d if isinstance(d, list) else []:
+    for v in d:
         if not isinstance(v, dict):
             continue
-        j = _jour(v.get("discovered") or v.get("published") or v.get("attackdate"))
+        j = _jour(v.get("discovered") or v.get("published"))     # date de la revendication, jamais celle de l'attaque
         if j:
             pts.append({"date": j, "valeur": None,
                         "titre": f"{v.get('group_name') or '?'} · {v.get('country') or '?'} · {v.get('activity') or '?'} · "
@@ -437,7 +439,9 @@ async def epss(cve: str, avant: date | None = None) -> dict:
     d = await _get("https://api.first.org/data/v1/epss", {"cve": cve.strip().upper(), "scope": "time-series"})
     pts = []
     for x in (d.get("data") or []) if isinstance(d, dict) else []:
-        for y in [x] + list(x.get("time-series") or []):
+        if not isinstance(x, dict):
+            continue
+        for y in [x] + [t for t in (x.get("time-series") or []) if isinstance(t, dict)]:
             try:
                 pts.append({"date": _jour(y["date"]), "valeur": float(y["epss"]),
                             "titre": f"centile {float(y.get('percentile') or 0):.3f}"})
@@ -455,6 +459,8 @@ async def meteo_spatiale(mesure: str = "kp", avant: date | None = None) -> dict:
         d = await _get("https://services.swpc.noaa.gov/products/alerts.json")
         pts = []
         for a in d if isinstance(d, list) else []:
+            if not isinstance(a, dict):
+                continue
             msg = str(a.get("message") or "")
             code = re.search(r"Message Code:\s*(\w+)", msg)
             if not code or not code.group(1).startswith(("ALT", "SUM")):
@@ -480,24 +486,30 @@ async def meteo_spatiale(mesure: str = "kp", avant: date | None = None) -> dict:
 
 async def fec(candidat: str, avant: date | None = None) -> dict:
     """Commission électorale fédérale américaine : fonds levés par cycle (cumul), dépenses, trésorerie. Clé publique de
-    démonstration si FEC_API_KEY est absente. Rapports déposés environ 15 jours après la fin de période : 20 jours de retard."""
+    démonstration si FEC_API_KEY est absente. Délais de dépôt jusqu'à 31 jours (fin d'année, semestriels) : 31 jours de
+    retard (relecture du 2026-11-30). Les totaux des cycles passés incluent les corrections déposées plus tard."""
     cle = os.environ.get("FEC_API_KEY", "").strip() or "DEMO_KEY"
     r = await _get("https://api.open.fec.gov/v1/candidates/search/", {"q": candidat, "api_key": cle, "per_page": 5,
                                                                       "sort": "-receipts"})
-    cands = [c for c in (r.get("results") or []) if c.get("has_raised_funds")] or (r.get("results") or [])
+    if not isinstance(r, dict) or r.get("error"):
+        raise ErreurSource(f"FEC : réponse d'erreur ({str(r.get('error') if isinstance(r, dict) else r)[:120]})")
+    res = [c for c in (r.get("results") or []) if isinstance(c, dict) and c.get("candidate_id")]
+    cands = [c for c in res if c.get("has_raised_funds")] or res
     if not cands:
         raise ErreurSource(f"candidat introuvable à la FEC : {candidat}")
     c = cands[0]
     t = await _get(f"https://api.open.fec.gov/v1/candidate/{c['candidate_id']}/totals/", {"api_key": cle, "per_page": 20})
+    if not isinstance(t, dict) or t.get("error"):
+        raise ErreurSource("FEC : réponse d'erreur sur les totaux")
     pts = []
-    for x in t.get("results") or []:
+    for x in [y for y in (t.get("results") or []) if isinstance(y, dict)]:
         j = _jour(x.get("coverage_end_date"))
         if j and x.get("receipts") is not None:
             pts.append({"date": j, "valeur": float(x["receipts"]),
                         "titre": f"cycle {x.get('cycle')} : levés {x.get('receipts')}, dépensés {x.get('disbursements')}, "
                                  f"trésorerie {x.get('last_cash_on_hand_end_period')}"})
     return _releve("FEC (OpenFEC)", f"fonds levés · {c.get('name')} ({c.get('office_full')}, {c['candidate_id']})",
-                   f"https://www.fec.gov/data/candidate/{c['candidate_id']}/", pts, avant, retard=20)
+                   f"https://www.fec.gov/data/candidate/{c['candidate_id']}/", pts, avant, retard=31)
 
 
 async def alertes_israel(avant: date | None = None) -> dict:
@@ -507,7 +519,7 @@ async def alertes_israel(avant: date | None = None) -> dict:
     jours: dict[str, list] = {}
     for g in d if isinstance(d, list) else []:
         for a in (g.get("alerts") or []) if isinstance(g, dict) else []:
-            if a.get("isDrill"):
+            if not isinstance(a, dict) or a.get("isDrill"):
                 continue
             try:
                 j = datetime.fromtimestamp(int(a["time"]), timezone.utc).date().isoformat()
@@ -515,7 +527,7 @@ async def alertes_israel(avant: date | None = None) -> dict:
                 continue
             jours.setdefault(j, []).append(a)
     pts = [{"date": j, "valeur": float(len(al)),
-            "titre": f"{len(al)} alertes, codes de menace {sorted({a.get('threat') for a in al})}, "
+            "titre": f"{len(al)} alertes, codes de menace {sorted({a.get('threat') for a in al}, key=str)}, "
                      f"{len({c for a in al for c in a.get('cities') or []})} localités"} for j, al in sorted(jours.items())]
     return _releve("Tzeva Adom", "alertes de défense passive en Israël par jour (hors exercices)",
                    "https://www.tzevaadom.co.il/", pts, avant)
@@ -527,6 +539,8 @@ async def alertes_ukraine(avant: date | None = None) -> dict:
     if avant is not None and avant < datetime.now(timezone.utc).date():
         raise ErreurSource("alertes_ukraine : état courant seulement, pas d'historique pour une date passée")
     d = await _get("https://alerts.com.ua/api/states")
+    if not isinstance(d, dict):
+        raise ErreurSource("alerts.com.ua : réponse inattendue")
     pts = [{"date": _jour(x.get("changed")), "valeur": 1.0 if x.get("alert") else 0.0,
             "titre": f"{x.get('name_en')} : {'alerte en cours' if x.get('alert') else 'pas d alerte'} depuis {x.get('changed')}"}
            for x in (d.get("states") or []) if isinstance(x, dict)]
@@ -1466,7 +1480,7 @@ CATALOGUE: dict[str, dict] = {
 
 
 # 2026-11-30 : sources exotiques (sonde run 46419489274) ; montrées au chercheur après relecture indépendante
-EXOTIQUES_ACTIFS = False
+EXOTIQUES_ACTIFS = False   # corrections faites (retard FEC 31 j, robustesse) ; activé après la revérification
 CATALOGUE_EXOTIQUES = {
     "rancongiciels": {"fn": rancongiciels, "nature": "evenements", "comptable": True,
                       "params": '{"pays": "code ISO2 facultatif, ex. US", "groupe": "nom facultatif, ex. akira, qilin"}',
@@ -1480,7 +1494,7 @@ CATALOGUE_EXOTIQUES = {
     "fec": {"fn": fec, "nature": "niveau", "comptable": True,
             "params": '{"candidat": "nom, ex. Newsom"}',
             "pour": "fonds levés, dépensés et trésorerie d'un candidat américain par cycle (FEC, déclarations officielles)"},
-    "alertes_israel": {"fn": alertes_israel, "nature": "niveau", "comptable": True,
+    "alertes_israel": {"fn": alertes_israel, "nature": "flux", "comptable": True,
                        "params": "{}",
                        "pour": "nombre d'alertes de défense passive (roquettes, drones…) par jour en Israël, historique récent"},
     "alertes_ukraine": {"fn": alertes_ukraine, "nature": "evenements", "comptable": False,
