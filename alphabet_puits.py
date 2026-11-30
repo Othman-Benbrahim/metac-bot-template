@@ -1262,7 +1262,12 @@ CATALOGUE: dict[str, dict] = {
                      "pour": "nouvelles cibles des sanctions américaines (OFAC, via OpenSanctions)"},
     "dbnomics": {"fn": dbnomics, "nature": "niveau", "comptable": True,
                  "params": '{"serie": "fournisseur/jeu/code, ex. IMF/WEO:latest/FRA.NGDP_RPCH, OECD/MEI/FRA.LRHUTTTT.STSA.M"}',
-                 "pour": "séries de près de 80 fournisseurs en une API (FMI, OCDE, BCE, Eurostat, BIS, OIT, instituts nationaux)"},
+                 "pour": "séries de près de 80 fournisseurs en une API (FMI, OCDE, BCE, Eurostat, BIS, OIT, instituts nationaux), "
+                         "dont BOE (Bank of England : taux directeur, monnaie), ONS (Royaume-Uni : prix, emploi, PIB), "
+                         "ROSSTAT (Russie), MOSPI (Inde), NBS (Chine), BOJ et STATJP (Japon), TCMB (Turquie), BCB (Brésil), "
+                         "SARB (Afrique du Sud), INEGI (Mexique), INDEC (Argentine), EIA (énergie américaine) ; "
+                         "pour les autres séries américaines, préférer fred ou bls ; "
+                         "trouver le code avec dbnomics_recherche"},   # fournisseurs nommés le 2026-11-30 (relu « prêt »)
     "dbnomics_recherche": {"fn": dbnomics_recherche, "nature": "texte", "comptable": False,
                            "params": '{"terme": "mots-clés en anglais, ex. unemployment France"}',
                            "pour": "trouver le jeu DBnomics qui contient une série (avant d'appeler dbnomics)"},
