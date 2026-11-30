@@ -259,6 +259,9 @@ async def bce(cle: str, avant: date | None = None) -> dict:
                    revisions="publication estimée selon la fréquence (jour +1, mois +35, trimestre +60 après la fin)")
 
 
+RETARD_MOIS_EUROSTAT = {"migr_asyappctzm": 90}
+
+
 async def eurostat(jeu: str, filtres: dict | None = None, avant: date | None = None) -> dict:
     """Eurostat (JSON-stat). Les filtres doivent réduire toutes les dimensions sauf le temps à une seule valeur."""
     p = {"format": "JSON", "lang": "en", **{k: v for k, v in (filtres or {}).items()}}
@@ -279,7 +282,8 @@ async def eurostat(jeu: str, filtres: dict | None = None, avant: date | None = N
         if j and _num(v) is not None:
             # 0.8.0 (audit M-05) : connu ≈ 60 j après le début du mois (mois, ou dernier mois du trimestre), ≈ 450 j
             # après le début d'une année.
-            retard_ = 450 if re.fullmatch(r"\d{4}", periode) else 60
+            # 2026-11-30 (relecture) : demandes d'asile mensuelles visibles environ 90 j après le début du mois
+            retard_ = 450 if re.fullmatch(r"\d{4}", periode) else RETARD_MOIS_EUROSTAT.get(jeu, 60)
             pts.append({"date": j, "valeur": _num(v),
                         "publie_le": (date.fromisoformat(j) + timedelta(days=retard_)).isoformat()})
     return _releve("Eurostat", f"{d.get('label', jeu)} {json.dumps(filtres or {}, ensure_ascii=False)}",
@@ -1388,7 +1392,8 @@ CATALOGUE: dict[str, dict] = {
                          "migr_asytpsm (bénéficiaires de la protection temporaire en fin de mois, filtres geo, "
                          "citizen, sex=T, age=TOTAL, unit=PER, freq=M) et migr_asyappctzm (demandes d'asile, mêmes "
                          "filtres plus applicant=FRST pour les premières demandes ou TOTAL) ; codes pays à 2 lettres "
-                         "(UA, SY, AF, DE ; EU27_2020 pour l'UE)"},
+                         "(UA, SY, AF, DE ; EU27_2020 pour l'UE ; EL pour la Grèce, UK pour le Royaume-Uni) ; "
+                         "valeurs actuelles, révisables"},
     "tresor": {"fn": tresor, "nature": "niveau", "comptable": True,
                "params": '{"jeu": "ex. v2/accounting/od/avg_interest_rates", "champ": "ex. avg_interest_rate_amt", '
                          '"filtre": "facultatif, ex. security_desc:eq:Total Marketable"}',
