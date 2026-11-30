@@ -1,8 +1,8 @@
 {
- "questions": 11,
- "reussites": 2,
+ "questions": 12,
+ "reussites": 3,
  "reussites_calendrier": 0,
- "reussites_totales": 2,
+ "reussites_totales": 3,
  "lignes": [
   {
    "question_id": "46884",
@@ -169,6 +169,31 @@
    "reussite_calendrier": false,
    "reussite_totale": false,
    "taille_moyenne_listes": 23.285714285714285
+  },
+  {
+   "question_id": "47022",
+   "titre": "Will Kuwait, the UAE, Qatar, Bahrain, Saudi Arabia, Oman or Jordan officially accuse Iran of a missile or drone strike targeting its territory in December 2026?",
+   "jour": "2026-11-30",
+   "noms": [
+    "bahrain",
+    "iran",
+    "jordan",
+    "kuwait",
+    "oman",
+    "qatar",
+    "saudi arabia"
+   ],
+   "trouves": [
+    "iran",
+    "kuwait",
+    "qatar",
+    "saudi arabia"
+   ],
+   "calendrier": [],
+   "reussite": true,
+   "reussite_calendrier": false,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 28.571428571428573
   }
  ]
 }
