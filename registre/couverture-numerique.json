@@ -1,37 +1,37 @@
 {
-  "questions_resolues": 8,
+  "questions_resolues": 9,
   "note": "première distribution postée ; attendu : 10 % sous p10, 80 % entre p10 et p90, 10 % au-dessus de p90",
   "sous_p10": 0,
   "au_dessus_p90": 0,
-  "dans_p10_p90": 8,
+  "dans_p10_p90": 9,
   "cases": {
     "0.0-0.1": {
       "n": 0,
-      "attendu": 0.8
+      "attendu": 0.9
     },
     "0.1-0.2": {
       "n": 0,
-      "attendu": 0.8
+      "attendu": 0.9
     },
     "0.2-0.4": {
       "n": 1,
-      "attendu": 1.6
+      "attendu": 1.8
     },
     "0.4-0.6": {
-      "n": 2,
-      "attendu": 1.6
+      "n": 3,
+      "attendu": 1.8
     },
     "0.6-0.8": {
       "n": 5,
-      "attendu": 1.6
+      "attendu": 1.8
     },
     "0.8-0.9": {
       "n": 0,
-      "attendu": 0.8
+      "attendu": 0.9
     },
     "0.9-1.0": {
       "n": 0,
-      "attendu": 0.8
+      "attendu": 0.9
     }
   },
   "detail": [
@@ -74,10 +74,15 @@
       "question_id": "46875",
       "type": "numerique",
       "rang": 0.6
+    },
+    {
+      "question_id": "46853",
+      "type": "numerique",
+      "rang": 0.4571
     }
   ],
   "part_hors_fourchette": 0.0,
   "p_valeur_trop_etroit": 1.0,
   "verdict": "en attente (moins de 30 questions résolues)",
-  "calcule_le": "2026-11-29T09:34:13+00:00"
+  "calcule_le": "2026-11-30T10:43:43+00:00"
 }

@@ -1,15 +1,30 @@
 {
-  "calcule_le": "2026-11-29T09:34:52+00:00",
+  "calcule_le": "2026-11-30T10:44:21+00:00",
   "version_bot": "0.10.410",
   "version_skill": "0.7.77",
-  "lignes_lues": 119,
-  "empreinte_registre": "317bc90dfa6a491cc06ae3b002113cdbadcdb160c32a643b3f937c095e29fe5b",
+  "lignes_lues": 123,
+  "empreinte_registre": "24cfcfd0c94f424cd3610c116afc651352b7b8062ce281ca6428354dee2a4def",
   "seuils": {
     "questions": 3,
     "sources_distinctes": 2
   },
   "candidates": [],
   "confirmations": [
+    {
+      "instruction": "lien",
+      "de": "COM",
+      "vers": "SEU",
+      "questions": 1,
+      "sources_distinctes": 1,
+      "exemples": [
+        {
+          "question_id": "47028",
+          "extrait": "PVV leader Geert Wilders announced that the PVV was leaving the coalition on 3 June 2025, leading to the cabinet’s fall.",
+          "source": "https://www.reuters.com/world/europe/dutch-far-right-leader-wilders-quits-government-coalition-nos-2025-06-03/#:~:text=By%20Bart%20H.%20Meijer%20and,Wilders%27%20decision.%20%22We%20are%20facing"
+        }
+      ],
+      "dans_la_matrice": "M"
+    },
     {
       "instruction": "lien",
       "de": "CRO",
@@ -42,6 +57,36 @@
     },
     {
       "instruction": "lien",
+      "de": "CTR",
+      "vers": "SEU",
+      "questions": 1,
+      "sources_distinctes": 0,
+      "exemples": [
+        {
+          "question_id": "47028",
+          "extrait": "Between 1970 and 2025 the Netherlands has experienced **only two occasions in which a formal change to a coalition agreement – or a new policy concession such as a tax‑deal or budget amendment – directly triggered a coalition partner to announce that it was leaving the government**.",
+          "source": ""
+        }
+      ],
+      "dans_la_matrice": "M"
+    },
+    {
+      "instruction": "lien",
+      "de": "HIE",
+      "vers": "SEU",
+      "questions": 1,
+      "sources_distinctes": 1,
+      "exemples": [
+        {
+          "question_id": "47028",
+          "extrait": "D66 announced it would withdraw from the cabinet, causing the government to collapse on 19 May 1999.",
+          "source": "https://www.eurofound.europa.eu/en/publications/all/social-partners-respond-collapse-government#:~:text=%23%20Social%20partners%20respond%20to,will%20be%20a%20temporary%20law."
+        }
+      ],
+      "dans_la_matrice": "f"
+    },
+    {
+      "instruction": "lien",
       "de": "INC",
       "vers": "CTR",
       "questions": 1,
@@ -51,6 +96,21 @@
           "question_id": "46896",
           "extrait": "While no substantive decisions were taken, the Negotiating Box has now become the central reference point, marking the transition towards more explicit political positioning by member states across the whole package. From this point onwards, discussions across individual budget headings and sectoral",
           "source": "https://ecdpm.org/work/whats-next-global-europe-2026-mff-negotiations"
+        }
+      ],
+      "dans_la_matrice": "M"
+    },
+    {
+      "instruction": "lien",
+      "de": "REC",
+      "vers": "POL",
+      "questions": 1,
+      "sources_distinctes": 0,
+      "exemples": [
+        {
+          "question_id": "47022",
+          "extrait": "The following Gulf state central authorities have issued formal statements accusing Iran of launching missiles or drones at their territory between 2019 and 2026:",
+          "source": ""
         }
       ],
       "dans_la_matrice": "M"
