@@ -1,7 +1,30 @@
 {
- "calcule_le": "2026-11-22T20:09Z",
- "inscrites": 4,
+ "calcule_le": "2026-11-30T02:15Z",
+ "inscrites": 7,
  "constatees": 0,
- "ouvertes": 4,
- "taux_depart": 0.315
+ "ouvertes": 7,
+ "taux_depart": 0.315,
+ "e_valeur": 1.0,
+ "e_max": 1.0,
+ "e_seuil": 20.0,
+ "e_franchi_le": "",
+ "e_comparees": 0,
+ "controles": {
+  "calibration": [],
+  "sous_ensembles": {},
+  "surprises": {
+   "nombre": 0,
+   "par_region": {},
+   "liste": []
+  }
+ },
+ "poids": {
+  "corroboration": 0.2,
+  "signal_faible": 0.2,
+  "rang_emetteur": 0.2,
+  "acte_haut_rang": 0.2,
+  "fait_passe": 0.2,
+  "echeance": 0.2
+ },
+ "appris_ce_passage": 0
 }
