@@ -102,3 +102,21 @@ def test_usgs_hauteur_du_grand_lac_sale_sans_conversion():
     assert c.lire_usgs_nouveau(corps, 1.0) == [("2026-11-18", 4190.1), ("2026-11-19", 4190.2)]
     assert c.lire_usgs_nouveau({"features": [{"properties": {"time": "2026-11-19", "value": "100"}}]}) == [("2026-11-19", 2.8)]
     assert set(c.USGS_NIVEAUX.values()) == {"10010000", "10010100"}
+
+
+def test_lire_suisse_compte_les_regions_par_classe():
+    import io
+    import zipfile
+    import collecte_series_publiques as c
+    tete = "# letzte Aktualisierung: 29.11.2026\n# https://trockenheit.admin.ch\n# ©\n" \
+           "drought_region_id;measured_at;cdi;precip_1m_index\n"
+    corps = "".join(f"{31 + i};16.11.2026;{[1, 3, 4, 5][i % 4]};1\n" for i in range(38))
+    corps += "".join(f"{31 + i};23.11.2026;1;1\n" for i in range(10))            # semaine incomplète : ignorée
+    b = io.BytesIO()
+    with zipfile.ZipFile(b, "w") as z:
+        z.writestr("weekly_current_regions.csv", tete + corps)
+        z.writestr("weekly_forecast_regions.csv", tete + "31;30.11.2026;5;1\n")      # prévision : ignorée
+    out = c.lire_suisse(b.getvalue())
+    assert out["suisse_regions_tres_sec_plus"] == [("2026-11-16", 18.0)]               # classes 4 et 5 (9 + 9)
+    assert out["suisse_regions_extremement_sec"] == [("2026-11-16", 9.0)]
+    assert out["suisse_regions_sec_plus"] == [("2026-11-16", 28.0)]

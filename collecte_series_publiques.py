@@ -11,6 +11,8 @@ n'empêche pas les autres ; robots.txt vérifié pour chacune.
 - rhin_kaub_cm : niveau du Rhin à Kaub, moyenne du jour, cm (PEGELONLINE, administration fédérale allemande des voies
   navigables ; 30 jours d'historique, la série s'accumule) ;
 - mississippi_saint_louis, mississippi_memphis : débit moyen du jour, m³/s (USGS) ;
+- suisse_regions_sec_plus, suisse_regions_tres_sec_plus, suisse_regions_extremement_sec : nombre de régions (sur 38)
+  par classe de sécheresse, hebdomadaire depuis 1991 (BAFU, plateforme trockenheit.admin.ch, 2026-11-30) ;
 - grand_lac_sale_sud_ft, grand_lac_sale_nord_ft : hauteur du Grand Lac Salé, moyenne du jour, pieds (USGS, 2026-11-30) ;
 - secheresse_us_d2plus : part du territoire américain en sécheresse sévère ou pire, % hebdomadaire (US Drought Monitor) ;
 - psd_<culture>_production, psd_<culture>_stocks : production et stocks de fin de campagne MONDIAUX prévus par l'USDA
@@ -53,6 +55,11 @@ USGS_NIVEAUX = {"grand_lac_sale_sud_ft": "10010000", "grand_lac_sale_nord_ft": "
 USGS_ANCIEN = "https://waterservices.usgs.gov/nwis/dv/"
 USGS_NOUVEAU = "https://api.waterdata.usgs.gov/ogcapi/v0/collections/daily/items"
 USDM = "https://usdmdataservices.unl.edu/api/USStatistics/GetDroughtSeverityStatisticsByAreaPercent"
+# 2026-11-30 (famille 1, décision de l'auteur ; format vu par la sonde du 30/11, run 46329882239) : plateforme fédérale
+# suisse de la sécheresse (BAFU, data.geo.admin.ch, citer la source) ; 38 régions, classe hebdomadaire « cdi »
+# (1 pas sec, 2 légèrement sec, 3 sec, 4 très sec, 5 extrêmement sec)
+SUISSE = {"actuel": "https://data.geo.admin.ch/ch.bafu.trockenheitsdaten-numerisch/trockenheitsdaten-numerisch_current/trockenheitsdaten-numerisch_current.csv.zip",
+          "historique": "https://data.geo.admin.ch/ch.bafu.trockenheitsdaten-numerisch/trockenheitsdaten-numerisch_historic/trockenheitsdaten-numerisch_historic.csv.zip"}
 PSD = {"grains": "https://apps.fas.usda.gov/psdonline/downloads/psd_grains_pulses_csv.zip",
        "oleagineux": "https://apps.fas.usda.gov/psdonline/downloads/psd_oilseeds_csv.zip"}
 CULTURES = {"Wheat": "ble", "Corn": "mais", "Rice, Milled": "riz", "Oilseed, Soybean": "soja"}
@@ -180,6 +187,30 @@ def lire_usdm(texte: str) -> list[tuple[str, float]]:
     return sorted(set(out))
 
 
+def lire_suisse(contenu_zip: bytes) -> dict[str, list[tuple[str, float]]]:
+    """Nombre de régions suisses par semaine en classe ≥ 3 (sec), ≥ 4 (très sec), ≥ 5 (extrêmement sec)."""
+    z = zipfile.ZipFile(io.BytesIO(contenu_zip))
+    noms = [n for n in z.namelist() if n.startswith("weekly_") and n.endswith("_regions.csv") and "forecast" not in n]
+    par_sem: dict[str, list[int]] = defaultdict(list)
+    for n in noms:
+        lignes = [l for l in z.read(n).decode("utf-8", "replace").splitlines() if l and not l.startswith("#")]
+        for row in csv.DictReader(lignes, delimiter=";"):
+            try:
+                j = datetime.strptime(row["measured_at"], "%d.%m.%Y").date().isoformat()
+                par_sem[j].append(int(float(row["cdi"])))
+            except (KeyError, ValueError, TypeError):
+                continue
+    out: dict[str, list[tuple[str, float]]] = {"suisse_regions_sec_plus": [], "suisse_regions_tres_sec_plus": [],
+                                               "suisse_regions_extremement_sec": []}
+    for j, cl in sorted(par_sem.items()):
+        if len(cl) < 30:                                   # semaine incomplète
+            continue
+        out["suisse_regions_sec_plus"].append((j, float(sum(c >= 3 for c in cl))))
+        out["suisse_regions_tres_sec_plus"].append((j, float(sum(c >= 4 for c in cl))))
+        out["suisse_regions_extremement_sec"].append((j, float(sum(c >= 5 for c in cl))))
+    return out
+
+
 def lire_psd(contenu_zip: bytes) -> dict[str, float]:
     """Dernière campagne de chaque culture : production et stocks de fin mondiaux (somme des pays), millions de t."""
     with zipfile.ZipFile(io.BytesIO(contenu_zip)) as z:
@@ -290,6 +321,14 @@ def principal() -> int:
                               "statisticsType": 1}, headers={"Accept": "application/json"})
         if r is not None and (v := lire_usdm(r.text)):
             poser("secheresse_us_d2plus", v, remplacer=True)
+        for cle in (["historique"] if not series.get("suisse_regions_tres_sec_plus") else []) + ["actuel"]:
+            if (r := get(SUISSE[cle])) is not None:
+                try:
+                    for nom, v in lire_suisse(r.content).items():
+                        if v:
+                            poser(nom, v)
+                except Exception as e:
+                    print(f"::warning::sécheresse suisse ({cle}) : {type(e).__name__}")
         dernier_psd = max(series.get("psd_ble_stocks", {}) or {"": 0})
         if not dernier_psd or dernier_psd < (aujourdhui - timedelta(days=6)).isoformat():
             for _, url in PSD.items():
