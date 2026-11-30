@@ -2,19 +2,21 @@
 
 | Flux | Robots | HTTP | Articles | Plus récent |
 |---|---|---|---|---|
-| darkreading | autorisé | 200 | 50 | 2026-11-27 |
+| cdc_mmwr | autorisé | 200 | 2357 | 2026-11-25 |
+| rbi_communiques | autorisé | 200 | 10 | 2026-11-30 |
+| arxiv_cs_ai | autorisé | 200 | 656 | 2026-11-30 |
 
-1 flux lisibles sur 1.
+3 flux lisibles sur 3.
 
 ## Pages sans flux connu
 
 | Page | Robots | HTTP | Liens | Flux annoncés |
 |---|---|---|---|---|
-| ElectionGuide | autorisé | 200 | 137 | — |
+| ElectionGuide | autorisé | 200 | 125 | — |
 | Anthropic | autorisé | 200 | 190 | — |
 | Meta AI | autorisé | 200 | 86 | — |
 | xAI | autorisé | 200 | 170 | — |
-| Prix Nobel | autorisé | 200 | 154 | — |
+| Prix Nobel | autorisé | 200 | 132 | — |
 | CPI, Assemblée des États parties | autorisé | 200 | 138 | — |
 | CIJ, communiqués | autorisé | 200 | 1761 | — |
 
@@ -26,8 +28,8 @@
 
 | Gabarit | Liens | Exemple | Titre |
 |---|---|---|---|
-| /elections/id/N | 56 | https://www.electionguide.org/elections/id/5097/ | Referendum |
-| /countries/id/N | 56 | https://www.electionguide.org/countries/id/207/ | Switzerland |
+| /elections/id/N | 50 | https://www.electionguide.org/elections/id/5106/ | Gambian Presidency |
+| /countries/id/N | 50 | https://www.electionguide.org/countries/id/80/ | Gambia, The |
 | / | 2 | https://www.electionguide.org/ |  |
 | /home | 2 | https://www.electionguide.org/home/ | Home |
 | /election-search | 2 | https://www.electionguide.org/election-search/ | Advanced Search |
@@ -94,15 +96,15 @@
 
 | Gabarit | Liens | Exemple | Titre |
 |---|---|---|---|
-| /prizes/chemistry/N | 16 | https://www.nobelprize.org/prizes/chemistry/2026/press-release/ | They made chemistry choose a mirror image |
-| /prizes/medicine/N | 14 | https://www.nobelprize.org/prizes/medicine/2026/press-release/ | Light-seeking algae gave us a switch for nerve cells |
-| /prizes/economic-sciences/N | 13 | https://www.nobelprize.org/prizes/economic-sciences/2026/press-release/ | Microfoundations deliver macro insights |
-| /prizes/physics/N | 9 | https://www.nobelprize.org/prizes/physics/2026/press-release/ | Ice at the South Pole reveals cosmic particle accelerators |
-| /prizes/literature/N | 6 | https://www.nobelprize.org/prizes/literature/2026/press-release/ | Anne Carson |
-| /prizes/peace/N | 6 | https://www.nobelprize.org/prizes/peace/2026/press-release/ | Navanethem “Navi” Pillay |
+| /prizes/chemistry/N | 10 | https://www.nobelprize.org/prizes/chemistry/2026/press-release/ | They made chemistry choose a mirror image |
+| /prizes/economic-sciences/N | 7 | https://www.nobelprize.org/prizes/economic-sciences/2026/press-release/ | Microfoundations deliver macro insights |
+| /prizes/physics/N | 6 | https://www.nobelprize.org/prizes/physics/2026/press-release/ | Ice at the South Pole reveals cosmic particle accelerators |
+| /prizes/medicine/N | 5 | https://www.nobelprize.org/prizes/medicine/2026/press-release/ | Light-seeking algae gave us a switch for nerve cells |
 | /alfred-nobel | 3 | https://www.nobelprize.org/alfred-nobel | Alfred Nobel |
-| /educational/gdp-hdi/breadonia | 3 | https://www.nobelprize.org/educational/gdp-hdi/breadonia/ | What would happen if you ruled a country? |
 | /press-room | 3 | https://www.nobelprize.org/press-room/ | Information for the media Press releases, images, use of material and more. |
+| /prizes/literature/N | 3 | https://www.nobelprize.org/prizes/literature/2026/press-release/ | Anne Carson |
+| /prizes/peace/N | 3 | https://www.nobelprize.org/prizes/peace/2026/press-release/ | Navanethem “Navi” Pillay |
+| /educational/gdp-hdi/breadonia | 3 | https://www.nobelprize.org/educational/gdp-hdi/breadonia/ | What would happen if you ruled a country? |
 | / | 2 | https://www.nobelprize.org | Nobel Prize |
 | /the-nobel-prize-organisation | 2 | https://www.nobelprize.org/the-nobel-prize-organisation | Organisation |
 | /stories | 2 | https://www.nobelprize.org/stories/ | Stories |
@@ -141,16 +143,16 @@
 | /press-room | 3 | https://www.icj-cij.org/press-room | Press Room |
 | /press-releases | 3 | https://www.icj-cij.org/press-releases | Press releases |
 
-### Lecture d'essai : ElectionGuide (28 liens retenus)
+### Lecture d'essai : ElectionGuide (25 liens retenus)
 
-- Referendum — Switzerland — 2026-11-29 — https://www.electionguide.org/elections/id/5097/
-- Spanish Senate — Spain — 2026-11-29 — https://www.electionguide.org/elections/id/5255/
-- Spanish Congress of Deputies — Spain — 2026-11-29 — https://www.electionguide.org/elections/id/5256/
 - Gambian Presidency — Gambia, The — 2026-12-05 — https://www.electionguide.org/elections/id/5106/
 - Northern Cypriot Assembly of the Republic — Northern Cyprus — 2026-12-06 — https://www.electionguide.org/elections/id/5208/
 - Dominican House of Assembly — Dominica — 2026-12-16 — https://www.electionguide.org/elections/id/5329/
 - Fijian Parliament — Fiji — 2026-12-24 — https://www.electionguide.org/elections/id/5206/
 - Serbian Presidency — Serbia — 2026-12-27 — https://www.electionguide.org/elections/id/5295/
+- Nigerian Senate — Nigeria — 2027-01-16 — https://www.electionguide.org/elections/id/5203/
+- Nigerian House of Representatives — Nigeria — 2027-01-16 — https://www.electionguide.org/elections/id/5202/
+- Nigerien Presidency — Nigeria — 2027-01-16 — https://www.electionguide.org/elections/id/5204/
 
 ### Lecture d'essai : Anthropic (29 liens retenus)
 
@@ -185,7 +187,7 @@
 - Introducing Grok Voice 3.0 The world’s most intelligent voice model. Oct 14, 2026 — sans date — https://x.ai/news/grok-voice-3
 - Introducing The X Subscription Grok, Grok Bot, Cursor, and X Premium, all on one plan. Oct 12, 2026 — sans date — https://x.ai/news/x-subscription
 
-### Lecture d'essai : Prix Nobel (34 liens retenus)
+### Lecture d'essai : Prix Nobel (24 liens retenus)
 
 - Ice at the South Pole reveals cosmic particle accelerators — sans date — https://www.nobelprize.org/prizes/physics/2026/press-release/
 - Francis Halzen — sans date — https://www.nobelprize.org/prizes/physics/2026/halzen/facts/
