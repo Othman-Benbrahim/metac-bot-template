@@ -350,6 +350,62 @@ async def census_eits(programme: str, categorie: str, type_donnee: str, ajuste: 
                    revisions="valeurs actuelles, sans millésime : révisions possibles")
 
 
+# 2026-11-30 (osint-globe, décision de l'auteur à 12 h 13) : cours officiels absents de DBnomics ; formats vus par la
+# sonde du 30/11 (run 46407935863). Cours fixés la veille de leur date d'effet, jamais révisés ; relecture « prêt ».
+def lire_cbr(xml: str) -> list[dict]:
+    import xml.etree.ElementTree as ET
+    out = []
+    for r in ET.fromstring(xml).iter("Record"):          # chaîne telle quelle : l'encodage annoncé est ignoré
+        try:
+            j = datetime.strptime(r.get("Date"), "%d.%m.%Y").date().isoformat()
+            v = float(r.findtext("Value").replace(",", ".")) / float(r.findtext("Nominal") or 1)
+            out.append({"date": j, "valeur": round(v, 4)})
+        except (TypeError, ValueError, AttributeError):
+            continue
+    return out
+
+
+def lire_nbu(lignes: list) -> list[dict]:
+    out = []
+    for x in lignes or []:
+        try:
+            j = datetime.strptime(x["exchangedate"], "%d.%m.%Y").date().isoformat()
+            pub = datetime.strptime(x.get("calcdate") or x["exchangedate"], "%d.%m.%Y").date().isoformat()
+            v = x["rate_per_unit"] if x.get("rate_per_unit") is not None else x["rate"]
+            out.append({"date": j, "valeur": float(v), "publie_le": min(pub, j)})
+        except (KeyError, TypeError, ValueError):
+            continue
+    return out
+
+
+async def cours_officiel(banque: str = "cbr", devise: str = "USD", debut: str = "2015-01-01",
+                         avant: date | None = None) -> dict:
+    """Cours officiel d'une devise : Banque de Russie (roubles pour 1 unité) ou Banque nationale d'Ukraine (hryvnias)."""
+    devise = (devise or "USD").upper()
+    banque = (banque or "").lower()
+    if banque not in ("cbr", "nbu"):
+        raise ErreurSource(f"banque inconnue : {banque} (cbr ou nbu)")
+    fin = (avant or date.today()) + timedelta(days=4)          # cours déjà publiés pour les jours suivants ; bornés ensuite
+    try:
+        d0 = date.fromisoformat(debut)
+    except (TypeError, ValueError):
+        raise ErreurSource(f"date de début illisible : {debut}") from None
+    if banque == "nbu":
+        url = "https://bank.gov.ua/NBU_Exchange/exchange_site"
+        d = await _get(url, {"start": d0.strftime("%Y%m%d"), "end": fin.strftime("%Y%m%d"), "valcode": devise.lower(),
+                             "sort": "exchangedate", "order": "asc", "json": ""})
+        return _releve("Banque nationale d'Ukraine", f"cours officiel {devise}/UAH", "https://bank.gov.ua/en/markets/exchangerates",
+                       lire_nbu(d), avant, debut)
+    jour = await _get("https://www.cbr.ru/scripts/XML_daily.asp", json_=False)
+    m = re.search(r'<Valute ID="(R\w+)">(?:(?!</Valute>).)*?<CharCode>' + re.escape(devise) + "</CharCode>", jour, re.S)
+    if not m:
+        raise ErreurSource(f"devise inconnue de la Banque de Russie : {devise}")
+    xml = await _get("https://www.cbr.ru/scripts/XML_dynamic.asp", {"date_req1": d0.strftime("%d/%m/%Y"),
+                     "date_req2": fin.strftime("%d/%m/%Y"), "VAL_NM_RQ": m.group(1)}, json_=False)
+    return _releve("Banque de Russie", f"cours officiel {devise}/RUB", "https://www.cbr.ru/eng/currency_base/",
+                   lire_cbr(xml), avant, debut)
+
+
 async def unhcr(pays_origine: str | None = None, pays_asile: str | None = None, champ: str = "refugees",
                 avant: date | None = None) -> dict:
     fin = (avant or date.today()).year
@@ -1260,6 +1316,10 @@ CATALOGUE: dict[str, dict] = {
     "sanctions_us": {"fn": sanctions_us, "nature": "evenements", "comptable": True,
                      "params": '{"terme": "nom facultatif", "programme": "facultatif, ex. RUSSIA-EO14024, IRAN, SDGT"}',
                      "pour": "nouvelles cibles des sanctions américaines (OFAC, via OpenSanctions)"},
+    "cours_officiel": {"fn": cours_officiel, "nature": "niveau", "comptable": True,
+                       "params": '{"banque": "cbr (Banque de Russie, roubles) ou nbu (Banque nationale d\'Ukraine, hryvnias)", '
+                                 '"devise": "USD, EUR, CNY…", "debut": "AAAA-MM-JJ"}',
+                       "pour": "cours officiel quotidien du rouble ou de la hryvnia (banques centrales, absents de DBnomics)"},
     "dbnomics": {"fn": dbnomics, "nature": "niveau", "comptable": True,
                  "params": '{"serie": "fournisseur/jeu/code, ex. IMF/WEO:latest/FRA.NGDP_RPCH, OECD/MEI/FRA.LRHUTTTT.STSA.M"}',
                  "pour": "séries de près de 80 fournisseurs en une API (FMI, OCDE, BCE, Eurostat, BIS, OIT, instituts nationaux), "
