@@ -110,6 +110,8 @@ jobs:
           ALPHABET_LLM: ${{ vars.ALPHABET_LLM }}
           ALPHABET_CHERCHEUR: ${{ vars.ALPHABET_CHERCHEUR }}
           ALPHABET_CONTRADICTEUR: ${{ vars.ALPHABET_CONTRADICTEUR }}
+          ALPHABET_KEENABLE: ${{ vars.ALPHABET_KEENABLE }}          # 2026-11-30 : « 0 » coupe Keenable en ombre
+          KEENABLE_API_KEY: ${{ secrets.KEENABLE_API_KEY }}       # facultatif : sans clé, point public
           ALPHABET_CHERCHEUR_2: ${{ vars.ALPHABET_CHERCHEUR_2 }}
           ALPHABET_VUES: ${{ vars.ALPHABET_VUES }}
           ALPHABET_HISTORIQUE: ${{ vars.ALPHABET_HISTORIQUE }}
