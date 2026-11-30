@@ -52,6 +52,7 @@ def q_fin(question) -> str | None:
     return fin.astimezone(timezone.utc).date().isoformat() if fin else None
 
 
+KEENABLE_ACTIF = False   # Keenable en ombre (preenregistrements/keenable-ombre.md) : activé après relecture
 COMMENTAIRE_MAX = 1200
 GARDER = ("rule (coded)", "Ecosystem probes", "Informed judge", "coded rule is the measure", "Since 0.10.")
 
@@ -624,10 +625,24 @@ class AlphabetBot(FallTemplateBot2026):
                       f"{j['marge']:.0%}: {p_mesure:.1%} -> {j['p_poste']:.1%}.")
             trace["p_poste"] = j["p_poste"]
             self._tracer(q, trace)
+            await self._keenable_ombre(q)
             return ReasonedPrediction(prediction_value=j["p_poste"], reasoning=texte)
         trace["p_poste"] = p_mesure
         self._tracer(q, trace)
+        await self._keenable_ombre(q)
         return ReasonedPrediction(prediction_value=p_mesure, reasoning=texte)
+
+    async def _keenable_ombre(self, q) -> None:
+        """Keenable en ombre (preenregistrements/keenable-ombre.md, 2026-11-30) : une requête sur le titre, publiés avant
+        la veille ; titres, adresses et dates consignés ; aucun effet sur la prévision, ne bloque jamais (20 s au plus)."""
+        if not KEENABLE_ACTIF or os.environ.get("ALPHABET_KEENABLE") == "0" or ap.sous_test():   # jamais pendant les tests
+            return
+        try:
+            import keenable as kn
+            d = ap.registre_ecrivable()
+            await asyncio.wait_for(asyncio.to_thread(kn.consigner, d, q.id, q.url, q.titre or ""), timeout=25)
+        except Exception as e:
+            logger.warning("Keenable en ombre : non consigné (%s)", type(e).__name__)
 
     def _tracer(self, q, trace: dict) -> None:
         """Trace par question (2026-11-28) : toutes les étapes d'une prévision binaire dans une seule ligne, avec l'écart
