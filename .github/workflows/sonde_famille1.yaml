@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       cible:
-        description: "famille1 (toutes les sources), suisse (fichiers suisses) changes (Banque de Russie, Banque d'Ukraine) ou exotiques (rançongiciels, EPSS, météo spatiale, FEC, alertes, HCR, rial…)"
+        description: "famille1 (toutes les sources), suisse (fichiers suisses) changes (Banque de Russie, Banque d'Ukraine) exotiques (rançongiciels, EPSS, météo spatiale, FEC, alertes, HCR, rial…) ou refugies (Eurostat : protection temporaire, asile)"
         default: "exotiques"
 
 permissions:
@@ -26,4 +26,4 @@ jobs:
       - run: uv sync --locked
       - name: Sonde
         run: |
-          if [ "${{ inputs.cible }}" = "suisse" ]; then uv run python -u mise_au_point/sonde_suisse.py; elif [ "${{ inputs.cible }}" = "changes" ]; then uv run python -u mise_au_point/sonde_famille1.py --changes; elif [ "${{ inputs.cible }}" = "exotiques" ]; then uv run python -u mise_au_point/sonde_famille1.py --exotiques; else uv run python -u mise_au_point/sonde_famille1.py; fi
+          if [ "${{ inputs.cible }}" = "refugies" ]; then uv run python -u mise_au_point/sonde_refugies.py; elif [ "${{ inputs.cible }}" = "suisse" ]; then uv run python -u mise_au_point/sonde_suisse.py; elif [ "${{ inputs.cible }}" = "changes" ]; then uv run python -u mise_au_point/sonde_famille1.py --changes; elif [ "${{ inputs.cible }}" = "exotiques" ]; then uv run python -u mise_au_point/sonde_famille1.py --exotiques; else uv run python -u mise_au_point/sonde_famille1.py; fi
