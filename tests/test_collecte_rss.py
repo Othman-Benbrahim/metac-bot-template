@@ -236,7 +236,7 @@ class TestFamillesEnOmbre(unittest.TestCase):
 
     def test_familles_et_total(self):
         import adaptateurs_sources_b as ab
-        nouvelles = {"monnaie": 2, "religion": 2, "biodiversite": 1, "defense": 1, "sante_afrique": 2, "crime": 2, "genre": 1,
+        nouvelles = {"monnaie": 3, "religion": 2, "biodiversite": 1, "defense": 1, "sante_afrique": 2, "crime": 2, "genre": 1,
                      "psyche": 2, "asie": 3, "transport": 2, "tech": 1, "minerais": 1, "inegalites": 1, "analyse": 1, "afrique": 1,
                      "geopolitique_europe": 1,   # 2026-11-25 : Le Grand Continent
                      "moyen_orient": 3, "chine": 2, "russie": 2, "amerique_latine": 3, "inde": 1, "voix_etat": 2,
@@ -274,3 +274,11 @@ def test_lettres_masquees(monkeypatch):
     finally:
         monkeypatch.delenv("LETTRES_FLUX")
         importlib.reload(cr)
+
+
+def test_recents_seuls_coupe_l_archive_mmwr():
+    """2026-11-30 : la coupe des flux qui servent toute leur archive est bien déclarée pour le MMWR."""
+    import collecte_rss as c
+    u = "https://tools.cdc.gov/api/v2/resources/media/342778.rss"
+    assert u in c.FLUX["sante"] and c.RECENTS_SEULS[u] == 14
+    assert "recherche_ia" in c.TITRES_SEULS

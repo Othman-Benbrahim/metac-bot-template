@@ -43,7 +43,7 @@ import re
 import sys
 import unicodedata
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -76,6 +76,7 @@ FLUX = {
         "https://www.ecdc.europa.eu/en/taxonomy/term/323/feed",    # grippe aviaire
         "https://www.theglobalfund.org/data/rss-feeds/news-releases/",  # 0.10.158 : Fonds mondial, communiqués
         "https://www.theglobalfund.org/data/rss-feeds/updates/",        # 0.10.158 : Fonds mondial, mises à jour
+        "https://tools.cdc.gov/api/v2/resources/media/342778.rss",      # 2026-11-30 : CDC, MMWR (run 46437900553)
     ],
     # 0.10.158 : Global Voices (médias citoyens, réseau mondial de blogueurs et traducteurs) ; les 11 flux régionaux
     # couvrent tous les pays, le pays de chaque article est détecté comme ailleurs.
@@ -147,7 +148,8 @@ FLUX = {
     # 0.10.455 (décision d'auteur du 2026-11-22, 10 h 13 : « tout ce qu'on peut brancher », inventaire du jour) : familles
     # nouvelles, EN OMBRE, pour les compartiments sans trace ; exclues du total « tout » (adaptateurs_sources_b.HORS_TOUT).
     "monnaie": ["https://www.ecb.europa.eu/rss/press.html",              # BCE : communiqués, discours, entretiens
-                "https://www.federalreserve.gov/feeds/press_all.xml"],   # Réserve fédérale : tous les communiqués
+                "https://www.federalreserve.gov/feeds/press_all.xml",    # Réserve fédérale : tous les communiqués
+                "https://rbi.org.in/pressreleases_rss.xml"],             # 2026-11-30 : Banque de réserve de l'Inde
     "religion": ["https://rss.vatican.va/xml/rss_en.xml",                 # Saint-Siège (vatican.va)
                  "https://press.vatican.va/content/salastampa/en/bollettino.feedrss.xml"],  # bulletin du Bureau de presse
     "biodiversite": ["https://news.mongabay.com/feed/"],                 # Mongabay (presse environnementale indépendante)
@@ -193,6 +195,8 @@ FLUX = {
                         "https://aws.amazon.com/blogs/machine-learning/feed/",   # AWS Machine Learning Blog
                         "https://www.fast.ai/index.xml",   # fast.ai
                         "https://mistral.ai/rss.xml"],  # Mistral (ajouts du 2026-11-27, run 46063994555)
+    # 2026-11-30 (décision de l'auteur, 14 h 59) : arXiv cs.AI, plusieurs centaines de titres par jour ; ombre, titres seuls
+    "recherche_ia": ["https://rss.arxiv.org/rss/cs.AI"],
     "chine": ["https://www.scmp.com/rss/91/feed",                                 # South China Morning Post : Chine
               "https://chinamediaproject.org/feed/"],                             # China Media Project (discours officiel)
     "russie": ["https://meduza.io/rss/en/all",                                    # Meduza (indépendant, en exil)
@@ -343,6 +347,10 @@ if _LETTRES:
     FLUX["lettres_info"] = _LETTRES
 
 
+# 2026-11-30 : le flux MMWR du CDC sert 2 357 articles depuis des années ; sans coupe, il gonflerait les comptes passés.
+RECENTS_SEULS = {"https://tools.cdc.gov/api/v2/resources/media/342778.rss": 14}
+
+
 def masque(url: str) -> str:
     """Adresse d'un flux de lettre remplacée par une empreinte partout où elle serait écrite (registre, journal public)."""
     return "lettre:" + hashlib.sha256(url.encode()).hexdigest()[:10] if url in _LETTRES else url
@@ -450,7 +458,7 @@ def detecter(texte: str, motifs: list[tuple[re.Pattern, str]]) -> set[str]:
     return trouves
 
 
-TITRES_SEULS = {"renseignement", "lettres_fr", "lettres_info"}
+TITRES_SEULS = {"renseignement", "lettres_fr", "lettres_info", "recherche_ia"}
 LARGE_SEUL = {"cyber", "verification", "enquete"}
 ALLEMAND = {"verification", "enquete"}   # 0.10.200 : noms allemands (CLDR « de ») en plus, pour ces familles seulement       # 0.10.199 : familles sans historique « noms seuls », comptées d'emblée avec les adjectifs
 
@@ -716,6 +724,9 @@ def principal() -> int:
                     st = sante.setdefault(masque(url), {"url": masque(url), "dernier_succes": "", "dernier_nouveau": ""})
                     st.update(famille=famille, dernier_essai=aujourdhui, statut=f"erreur {detail}", articles=0)
                     continue
+                if url in RECENTS_SEULS:      # flux qui servent toute leur archive : seulement les jours récents
+                    borne_ = (datetime.now(timezone.utc).date() - timedelta(days=RECENTS_SEULS[url])).isoformat()
+                    arts = [x for x in arts if (x.get("jour") or "") >= borne_]
                 n = 0
                 for a in arts:
                     # 0.10.458 : compte par famille tenu à part (son propre registre d'empreintes), pour que les articles

@@ -109,6 +109,8 @@ flux:
   war_on_the_rocks: {titre: "War on the Rocks (stratégie)", url: "https://warontherocks.com/feed/"}
   the_record: {titre: "The Record (cybersécurité)", url: "https://therecord.media/feed"}
   darkreading: {titre: "Dark Reading (cybersécurité, Informa TechTarget)", url: "https://www.darkreading.com/rss.xml"}
+  cdc_mmwr: {titre: "CDC, Morbidity and Mortality Weekly Report", url: "https://tools.cdc.gov/api/v2/resources/media/342778.rss"}
+  rbi_communiques: {titre: "Banque de réserve de l'Inde, communiqués", url: "https://rbi.org.in/pressreleases_rss.xml"}
   krebs: {titre: "Krebs on Security", url: "https://krebsonsecurity.com/feed/"}
   rest_of_world: {titre: "Rest of World (technologie hors Occident)", url: "https://restofworld.org/feed/latest"}
   arxiv_ia: {titre: "arXiv, intelligence artificielle (cs.AI)", url: "https://export.arxiv.org/rss/cs.AI", secours: ["https://rss.arxiv.org/rss/cs.AI"]}
@@ -506,7 +508,7 @@ fiches:
     - {titre: "OMS, bulletins des flambées épidémiques", url: "https://www.who.int/emergencies/disease-outbreak-news"}
     - {titre: "ECDC (Centre européen de prévention et de contrôle des maladies)", url: "https://www.ecdc.europa.eu/fr"}
     - {titre: "CDC (Centers for Disease Control and Prevention)", url: "https://www.cdc.gov/"}
-    flux: [oms, un_sante, bbc_sante]
+    flux: [oms, un_sante, bbc_sante, cdc_mmwr]
     compartiments:   # 2026-11-27, 21 h 50 : flux vérifiés depuis GitHub
       autorites: [fda_communiques, ema_actualites, oms]
       technique: [fda_vaccins, ema_avis, ema_retraits]
@@ -548,7 +550,7 @@ fiches:
     - {titre: "MoSPI, ministère indien de la Statistique", url: "https://www.mospi.gov.in/"}
     - {titre: "Press Information Bureau (communiqués du gouvernement indien)", url: "https://pib.gov.in/"}
     - {titre: "Commission électorale de l'Inde", url: "https://www.eci.gov.in/"}
-    flux: [the_hindu, bbc_inde, rfi_asie]
+    flux: [the_hindu, bbc_inde, rfi_asie, rbi_communiques]
     compartiments:
       mousson: [carbon_brief, the_hindu]
       nucleaire_defense: [bulletin, the_hindu]
