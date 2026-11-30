@@ -174,7 +174,8 @@ FLUX = {
                      "https://www.eff.org/rss/updates.xml",                        # Electronic Frontier Foundation
                      "https://therecord.media/feed",                               # The Record (Recorded Future News)
                      "https://blog.google/threat-analysis-group/rss/",             # Google Threat Analysis Group
-                     "https://www.cisa.gov/cybersecurity-advisories/all.xml"],     # CISA : avis (dont avis conjoints)
+                     "https://www.cisa.gov/cybersecurity-advisories/all.xml",      # CISA : avis (dont avis conjoints)
+                     "https://www.darkreading.com/rss.xml"],                       # Dark Reading (Informa TechTarget), 2026-11-30
     "analyse": ["https://www.atlanticcouncil.org/feed"],                         # Atlantic Council (dont DFRLab)
     "geopolitique_europe": ["https://legrandcontinent.eu/fr/feed/"],            # Le Grand Continent (revue géopolitique européenne), source ajoutée par l'auteur le 2026-11-25
     # 2026-11-25, 13 h 09 (sources validées par l'auteur) : regards régionaux pour diversifier les briefs ; en ombre.

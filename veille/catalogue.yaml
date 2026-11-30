@@ -108,6 +108,7 @@ flux:
   defense_news: {titre: "Defense News", url: "https://www.defensenews.com/arc/outboundfeeds/rss/"}
   war_on_the_rocks: {titre: "War on the Rocks (stratégie)", url: "https://warontherocks.com/feed/"}
   the_record: {titre: "The Record (cybersécurité)", url: "https://therecord.media/feed"}
+  darkreading: {titre: "Dark Reading (cybersécurité, Informa TechTarget)", url: "https://www.darkreading.com/rss.xml"}
   krebs: {titre: "Krebs on Security", url: "https://krebsonsecurity.com/feed/"}
   rest_of_world: {titre: "Rest of World (technologie hors Occident)", url: "https://restofworld.org/feed/latest"}
   arxiv_ia: {titre: "arXiv, intelligence artificielle (cs.AI)", url: "https://export.arxiv.org/rss/cs.AI", secours: ["https://rss.arxiv.org/rss/cs.AI"]}
@@ -589,20 +590,20 @@ fiches:
     liens:
     - {titre: "Citizen Lab (université de Toronto)", url: "https://citizenlab.ca/"}
     - {titre: "Electronic Frontier Foundation", url: "https://www.eff.org/"}
-    flux: [the_record, krebs, rest_of_world]
+    flux: [the_record, darkreading, krebs, rest_of_world]
   information-cyber:
     region: monde
     liens:
     - {titre: "ANSSI, CERT-FR (alertes)", url: "https://www.cert.ssi.gouv.fr/"}
     - {titre: "OONI (mesure de la censure d'internet)", url: "https://ooni.org/fr/"}
     - {titre: "Reporters sans frontières, classement de la liberté de la presse", url: "https://rsf.org/fr/classement"}
-    flux: [the_record, krebs, rest_of_world]
+    flux: [the_record, darkreading, krebs, rest_of_world]
   infrastructures-critiques:
     region: monde
     liens:
     - {titre: "ENISA (agence européenne de cybersécurité)", url: "https://www.enisa.europa.eu/"}
     - {titre: "TeleGeography, carte des câbles sous-marins", url: "https://www.submarinecablemap.com/"}
-    flux: [the_record, bbc_tech]
+    flux: [the_record, darkreading, bbc_tech]
   insularite:
     region: oceanie
     liens:
