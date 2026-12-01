@@ -1,0 +1,47 @@
+name: "Brique conflit pays-mois (prévisions mensuelles en ombre)"
+
+# preenregistrements/brique-conflit-prospective.md (2026-12-02). Après chaque lecture des cartes (UCDP) et à la main :
+# apprend une fois (si le modèle manque), prévoit le mois suivant pour chaque pays, note les mois publiés. Aucun coût.
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Lecture des cartes publiées"]
+    types: [completed]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: brique-conflit
+  cancel-in-progress: false
+
+jobs:
+  brique:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+      - run: uv sync --locked
+      - name: Apprendre (une seule fois)
+        run: |
+          if [ ! -e registre/brique-conflit/modele.json ]; then
+            uv run --with "scikit-learn==1.5.2" python -u brique_conflit.py entrainer
+          fi
+      - name: Prévoir et noter
+        run: |
+          uv run python -u brique_conflit.py prevoir
+          uv run python -u brique_conflit.py noter
+      - name: Enregistrer
+        if: always()
+        run: |
+          git config user.name "alphabet-bot"
+          git config user.email "alphabet-bot@users.noreply.github.com"
+          git add -f registre/brique-conflit/ || true
+          git commit -m "Brique conflit pays-mois : prévisions et notes" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
