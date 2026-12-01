@@ -43,6 +43,49 @@ def famille_mistral(modele) -> bool:
 # série ; autre version, autre lecteur.
 SERVIS: dict[str, dict[str, int]] = {}
 _TRACEUR = []
+# 2026-12-01 (demande de l'auteur : coûts par étape) : appels, jetons et coût estimé par (étape, modèle). L'étape est la
+# première fonction du dépôt (hors .venv et hors ce fichier) dans la pile au moment de l'appel ; comptabilité seule,
+# aucun effet sur la prévision.
+ETAPES: dict[tuple[str, str], dict[str, float]] = {}
+_ETAPE_APPEL: dict[str, str] = {}
+import contextvars as _cv
+_ETAPE_CV: "_cv.ContextVar[str | None]" = _cv.ContextVar("alphabet_etape", default=None)
+
+
+def _envelopper_async(fonction):
+    """Les appels asynchrones de litellm passent par un fil d'exécution à part (pile perdue) : l'étape est lue dans la
+    pile de la coroutine appelante, puis transmise par une variable de contexte (copiée par litellm)."""
+    async def enveloppe(*a, **k):
+        try:
+            etape = _etape_appelante()
+        except Exception:
+            etape = "?"
+        jeton = _ETAPE_CV.set(etape)
+        try:
+            return await fonction(*a, **k)
+        finally:
+            _ETAPE_CV.reset(jeton)
+    enveloppe.__wrapped__ = fonction
+    return enveloppe
+
+
+def _etape_appelante() -> str:
+    import inspect
+    racine = os.path.dirname(os.path.abspath(__file__))
+    f = inspect.currentframe()
+    vus: list[str] = []
+    try:
+        while f is not None and len(vus) < 2:     # les deux premières fonctions du dépôt : « appelée < appelante »
+            fn = os.path.abspath(f.f_code.co_filename)
+            if (fn.startswith(racine) and os.sep + ".venv" + os.sep not in fn and "site-packages" not in fn
+                    and os.path.basename(fn) != "alphabet_modeles.py"):
+                nom = f"{os.path.splitext(os.path.basename(fn))[0]}.{f.f_code.co_name}"
+                if nom not in vus:
+                    vus.append(nom)
+            f = f.f_back
+    finally:
+        del f
+    return " < ".join(vus) or "?"
 
 
 def installer_traceur() -> None:
@@ -61,15 +104,59 @@ def installer_traceur() -> None:
             SERVIS.setdefault(demande, {})
             SERVIS[demande][servi] = SERVIS[demande].get(servi, 0) + 1
 
+        def log_pre_api_call(self, model, messages, kwargs):
+            try:
+                cid = kwargs.get("litellm_call_id")
+                if cid and cid not in _ETAPE_APPEL:
+                    _ETAPE_APPEL[cid] = _ETAPE_CV.get() or _etape_appelante()
+            except Exception:
+                pass
+
+        def _compter(self, kwargs, response_obj):
+            try:
+                etape = _ETAPE_APPEL.pop(kwargs.get("litellm_call_id"), None) or "?"
+                modele = f"{kwargs.get('custom_llm_provider') or '?'}/{kwargs.get('model') or '?'}"
+                u = getattr(response_obj, "usage", None)
+                cout = kwargs.get("response_cost")
+                if cout is None:
+                    cout = (kwargs.get("standard_logging_object") or {}).get("response_cost")
+                e = ETAPES.setdefault((etape, modele), {"appels": 0, "entree": 0, "sortie": 0, "cout_usd": 0.0})
+                e["appels"] += 1
+                e["entree"] += int(getattr(u, "prompt_tokens", 0) or 0)
+                e["sortie"] += int(getattr(u, "completion_tokens", 0) or 0)
+                e["cout_usd"] += float(cout or 0)
+            except Exception:
+                pass
+
         def log_success_event(self, kwargs, response_obj, start_time, end_time):
             self._noter(kwargs, response_obj)
+            self._compter(kwargs, response_obj)
 
         async def async_log_success_event(self, kwargs, response_obj, start_time, end_time):
             self._noter(kwargs, response_obj)
+            self._compter(kwargs, response_obj)
 
     t = _Traceur()
     litellm.callbacks = list(getattr(litellm, "callbacks", []) or []) + [t]
     _TRACEUR.append(t)
+    try:                                                   # étape des appels asynchrones (comptabilité seule)
+        litellm.acompletion = _envelopper_async(litellm.acompletion)
+        litellm.aresponses = _envelopper_async(litellm.aresponses)
+        import forecasting_tools.ai_models.general_llm as _gl
+        for nom in ("acompletion", "aresponses"):
+            if hasattr(_gl, nom):
+                setattr(_gl, nom, _envelopper_async(getattr(_gl, nom)))
+    except Exception:
+        pass
+
+
+def etapes_et_vider() -> list[dict]:
+    """Coûts par étape depuis le dernier relevé, du plus cher au moins cher."""
+    out = [{"etape": e, "modele": m, **{k: (round(v, 5) if k == "cout_usd" else int(v)) for k, v in d.items()}}
+           for (e, m), d in ETAPES.items()]
+    ETAPES.clear()
+    _ETAPE_APPEL.clear()
+    return sorted(out, key=lambda x: -x["cout_usd"])
 
 
 def servis_et_vider() -> dict:

@@ -1287,6 +1287,25 @@ def depense_depuis(depuis: str | None) -> float:
     return tot
 
 
+def noter_couts_etapes(mode: str, rapports: list) -> None:
+    """2026-12-01 (demande de l'auteur) : une ligne par passage dans registre/couts-etapes.jsonl, avec appels, jetons
+    et coût estimé par étape et par modèle (traceur litellm). Comptabilité seule ; les moteurs de recherche hors
+    litellm n'y sont pas (leur usage est dans le journal des passages, « recherche_usage »)."""
+    try:
+        etapes = am.etapes_et_vider()
+        if not etapes:
+            return
+        maintenant = datetime.now(timezone.utc)
+        with open(ap.registre_ecrivable() / "couts-etapes.jsonl", "a", encoding="utf-8", newline="\n") as f:
+            f.write(json.dumps({"date": maintenant.date().isoformat(), "horodatage": maintenant.isoformat(timespec="seconds"),
+                                "mode": mode, "questions": sum(not isinstance(r, BaseException) for r in rapports),
+                                "version_bot": ap.VERSION_BOT, "etapes": etapes}, ensure_ascii=False) + "\n")
+        for e in etapes[:8]:
+            print(f"    {e['cout_usd']:.4f} $  {e['appels']:>3} appels  {e['etape']}  ({e['modele']})")
+    except Exception as e_:
+        print(f"⚠️  coûts par étape non notés : {e_}")
+
+
 def noter_couts(mode: str, rapports: list, lot: list) -> float:
     """0.10.33 : une ligne par question traitée dans registre/couts.jsonl : coût estimé par litellm (modèles appelés
     par le bot ; les moteurs de recherche payants hors litellm ne sont pas comptés), durée, modèles. Les lignes scellées
@@ -1486,6 +1505,7 @@ if __name__ == "__main__":
     am.appliquer(choix)
     am.installer_traceur()                       # 0.10.100 : versions exactes servies, relevées pour le passage
     am.servis_et_vider()
+    am.etapes_et_vider()
     print(f"🧠  Modèles du passage : {os.environ['ALPHABET_MODELES']}")
     bot = construire(publier=not args.sans_publier)
     bot.skip_previously_forecasted_questions = sauter_deja_prevues and not _reprevoir()
@@ -1514,6 +1534,7 @@ if __name__ == "__main__":
         print(a_)
     cout_passage = noter_couts(args.mode, rapports, lot)
     print(f"💶  Coût estimé du passage : {cout_passage} $")
+    noter_couts_etapes(args.mode, rapports)
     texte, code = bilan(rapports, lignes_registre()[avant:], not args.sans_publier, lignes_autres()[avant_autres:])
     print(texte)
     ch = getattr(bot, "_chaine_", None)
