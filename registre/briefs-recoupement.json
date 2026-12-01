@@ -14,11 +14,11 @@
 {
 "adaptateur": "successions:monde:changements",
 "source": "nouveaux chefs d'État ou de gouvernement par mois, monde, depuis 2012 (Wikidata ; reconductions exclues)",
-"date": "2026-10-15",
-"valeur": 2.0,
-"age_jours": 41,
-"variation": 0.0,
-"z": 0.0,
+"date": "2026-11-15",
+"valeur": 3.0,
+"age_jours": 10,
+"variation": 1.0,
+"z": 0.34,
 "anormal": false
 },
 {
@@ -2340,11 +2340,11 @@
 {
 "adaptateur": "successions:monde:changements",
 "source": "nouveaux chefs d'État ou de gouvernement par mois, monde, depuis 2012 (Wikidata ; reconductions exclues)",
-"date": "2026-10-15",
-"valeur": 2.0,
-"age_jours": 46,
-"variation": 0.0,
-"z": 0.0,
+"date": "2026-11-15",
+"valeur": 3.0,
+"age_jours": 15,
+"variation": 1.0,
+"z": 0.34,
 "anormal": false
 },
 {
@@ -2567,6 +2567,479 @@
 {
 "compartiment": "militaire:doctrines",
 "series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-01/if-we-dont-export-oil-no-one-else-can-iran-s-chief-negotiato.md": {
+"jour": "2026-12-01",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/if-we-dont-export-oil-no-one-else-can-irans-chief-negotiator-says",
+"compartiments": [
+{
+"compartiment": "energie-mondiale:decisions",
+"series": [
+{
+"adaptateur": "sanctions:RU",
+"source": "listes de sanctions visant la Russie",
+"date": "2026-11-12",
+"valeur": 11.0,
+"age_jours": 19,
+"variation": 10.0,
+"z": 0.34,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-01/hong-kong-adventist-hospital-hack-exposes-data-of-1-244-pati.md": {
+"jour": "2026-12-01",
+"url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376480/hong-kong-adventist-hospital-hack-exposes-data-1244-patients-and-individuals",
+"compartiments": [
+{
+"compartiment": "information-cyber:cyber",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "infrastructures-critiques:attaques",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "1 244",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "4",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-01/mipt-isolee-internationalement-mais-indispensable-en-russie.md": {
+"jour": "2026-12-01",
+"url": "https://meduza.io/en/feature/2026/12/01/military-research-has-isolated-one-of-russia-s-leading-technical-universities-internationally-but-made-it-indispensable-at-home",
+"compartiments": [
+{
+"compartiment": "militaire:industrie_armement",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "monnaie-pouvoir:sanctions_financieres",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "830 million",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "5.2 million",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-01/milei-lance-un-livre-en-trois-volumes-et-affirme-diriger-le.md": {
+"jour": "2026-12-01",
+"url": "https://en.mercopress.com/2026/12/01/milei-launches-three-volume-book-and-says-he-leads-the-best-government-in-history?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+"compartiments": [
+{
+"compartiment": "dirigeants-elus:executifs",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "politique-interieure:gouvernement",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "1 500",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-01/pakistan-sees-12-decline-in-terrorist-attacks-in-november-bu.md": {
+"jour": "2026-12-01",
+"url": "https://www.dawn.com/news/2048342/pakistan-sees-12pc-decline-in-terrorist-attacks-in-november-but-kp-posts-increase-by-same-margin-picss",
+"compartiments": [
+{
+"compartiment": "asie-du-sud:pakistan_interieur",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "securite-publique:alertes",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "12 %",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "12 %",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "91 %",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-01/testing-of-ebola-vaccine-begins-in-congo-where-more-than-6-0.md": {
+"jour": "2026-12-01",
+"url": "https://www.thehindu.com/news/international/testing-of-ebola-vaccine-begins-in-congo-where-more-than-6000-people-have-died/article71766613.ece",
+"compartiments": [
+{
+"compartiment": "epidemies:agent",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "plus de 6 000",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-01/dangote-refinery-leve-2-05-milliards-de-dollars-lors-de-l-ip.md": {
+"jour": "2026-12-01",
+"url": "https://fr.allafrica.com/stories/202612010179.html",
+"compartiments": [
+{
+"compartiment": "economie-entreprises:finance_entreprise",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "economie-entreprises:entreprises",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "2 798 milliards de nairas (2,05 milliards de dollars)",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "5 850 milliards de nairas, 172 %, 271,86 %",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "3,69 millions",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-01/british-actor-michael-caine-dies-at-93.md": {
+"jour": "2026-12-01",
+"url": "https://tass.com/society/2227831",
+"compartiments": [
+{
+"compartiment": "medias-diffusion:cinema_series",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "93",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "160",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "2",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-01/kushner-interview-raises-questions-over-us-role-in-russia-uk.md": {
+"jour": "2026-12-01",
+"url": "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks/",
+"compartiments": [
+{
+"compartiment": "russie-ukraine:negociations",
+"series": [
+{
+"adaptateur": "gestes:RUS:UKR",
+"source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+"date": "2026-10-26",
+"valeur": 82.0,
+"age_jours": 36,
+"variation": -2.0,
+"z": -0.08,
+"anormal": false
+},
+{
+"adaptateur": "paire_mois:RU:UA:conflit",
+"source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+"date": "2026-11-01",
+"valeur": 8887.0,
+"age_jours": 30,
+"variation": -3472.0,
+"z": -0.88,
+"anormal": false
+}
+],
+"attention": []
+},
+{
+"compartiment": "union-europeenne:institutions",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "70 minutes",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "20 percent",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "700 000",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-01/four-things-a-bill-prohibiting-weaponized-police-drones-and.md": {
+"jour": "2026-12-01",
+"url": "https://www.eff.org/deeplinks/2026/11/four-things-bill-prohibiting-weaponized-police-drones-and-robots-must-do",
+"compartiments": [
+{
+"compartiment": "politique-interieure:procedures",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "militaire:technologies",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "1 828",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "2016",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "2024, 2026",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-01/netflix-retire-une-serie-pakistanaise-de-son-catalogue-indie.md": {
+"jour": "2026-12-01",
+"url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india/",
+"compartiments": [],
+"chiffres": [
+{
+"chiffre": "4 décembre 2026",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-01/la-montee-des-extremes-a-allonge-de-moitie-la-formation-des.md": {
+"jour": "2026-12-01",
+"url": "https://legrandcontinent.eu/fr/2026/11/30/la-montee-des-extremes-a-allonge-de-moitie-la-formation-des-gouvernements-en-europe-de-louest/",
+"compartiments": [
+{
+"compartiment": "partis-politiques:systemes_partisans",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "politique-interieure:partis",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-01/baghdad-targets-foreign-firms-and-local-operators-in-escalat.md": {
+"jour": "2026-12-01",
+"url": "https://www.occrp.org/en/news/baghdad-targets-foreign-firms-and-local-operators-in-escalating-crackdown-on-alleged-kurdish-oil-smuggling",
+"compartiments": [
+{
+"compartiment": "politique-interieure:gouvernement",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "energie-mondiale:decisions",
+"series": [
+{
+"adaptateur": "sanctions:RU",
+"source": "listes de sanctions visant la Russie",
+"date": "2026-11-12",
+"valeur": 11.0,
+"age_jours": 19,
+"variation": 10.0,
+"z": 0.34,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-01/pentagone-envisage-un-pret-de-15-milliards-de-dollars-a-une.md": {
+"jour": "2026-12-01",
+"url": "https://www.defenseone.com/business/2026/11/startup-trump-loan-pentagon/417466/",
+"compartiments": [
+{
+"compartiment": "politique-americaine:executif",
+"series": [
+{
+"adaptateur": "avions:US",
+"source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+"date": "2026-12-01",
+"valeur": 21.0,
+"age_jours": 0,
+"variation": -61.0,
+"z": -1.97,
+"anormal": false
+},
+{
+"adaptateur": "tfr:SECURITY",
+"source": "interdictions de survol de sécurité créées par jour (FAA)",
+"date": "2026-11-30",
+"valeur": 0.0,
+"age_jours": 1,
+"variation": -1.0,
+"z": -0.67,
+"anormal": false
+},
+{
+"adaptateur": "federal_register",
+"source": "textes déposés en inspection publique au Federal Register par jour",
+"date": "2026-11-27",
+"valeur": 140.0,
+"age_jours": 4,
+"variation": 140.0,
+"z": 1.03,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "15 milliards",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-01/oil-prices-surge-after-irgc-says-three-tankers-hit-mines-in.md": {
+"jour": "2026-12-01",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/oil-prices-surge-after-irgc-says-three-tankers-hit-mines-hormuz",
+"compartiments": [
+{
+"compartiment": "transport-maritime:detroit_ormuz",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "energie-mondiale:prix",
+"series": [
+{
+"adaptateur": "fred:DCOILBRENTEU",
+"source": "prix quotidien du Brent (FRED)",
+"date": "2026-11-24",
+"valeur": 91.8,
+"age_jours": 7,
+"variation": 0.5999999999999943,
+"z": 0.43,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "93 $",
+"verdict": "cohérent avec la série",
+"adaptateur": "fred:DCOILBRENTEU",
+"source": "prix quotidien du Brent (FRED)",
+"date": "2026-11-24",
+"valeur": 91.8
+},
+{
+"chiffre": "84,50 $",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-01/un-groupe-americain-demande-a-la-cpi-d-emettre-des-mandats-d.md": {
+"jour": "2026-12-01",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-group-urges-icc-seek-trump-and-rubio-arrest-warrants-over-israels",
+"compartiments": [
+{
+"compartiment": "organisations-internationales:justice_internationale",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "politique-americaine:executif",
+"series": [
+{
+"adaptateur": "avions:US",
+"source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+"date": "2026-12-01",
+"valeur": 21.0,
+"age_jours": 0,
+"variation": -61.0,
+"z": -1.97,
+"anormal": false
+},
+{
+"adaptateur": "tfr:SECURITY",
+"source": "interdictions de survol de sécurité créées par jour (FAA)",
+"date": "2026-11-30",
+"valeur": 0.0,
+"age_jours": 1,
+"variation": -1.0,
+"z": -0.67,
+"anormal": false
+},
+{
+"adaptateur": "federal_register",
+"source": "textes déposés en inspection publique au Federal Register par jour",
+"date": "2026-11-27",
+"valeur": 140.0,
+"age_jours": 4,
+"variation": 140.0,
+"z": 1.03,
+"anormal": false
+}
+],
 "attention": []
 }
 ],

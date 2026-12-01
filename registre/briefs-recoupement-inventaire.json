@@ -1,17 +1,21 @@
 {
- "genere_le": "2026-11-30",
+ "genere_le": "2026-12-01",
  "compartiments_sans_serie": [
   [
    "dirigeants-elus:executifs",
-   11
+   12
   ],
   [
    "politique-interieure:gouvernement",
-   8
+   10
   ],
   [
    "politique-interieure:contestation",
    6
+  ],
+  [
+   "partis-politiques:systemes_partisans",
+   5
   ],
   [
    "securite-publique:justice",
@@ -22,7 +26,19 @@
    5
   ],
   [
-   "partis-politiques:systemes_partisans",
+   "economie-entreprises:entreprises",
+   4
+  ],
+  [
+   "monnaie-pouvoir:sanctions_financieres",
+   4
+  ],
+  [
+   "politique-interieure:procedures",
+   4
+  ],
+  [
+   "politique-interieure:partis",
    4
   ],
   [
@@ -34,19 +50,19 @@
    4
   ],
   [
-   "economie-entreprises:entreprises",
+   "securite-publique:alertes",
+   4
+  ],
+  [
+   "militaire:technologies",
    3
   ],
   [
-   "monnaie-pouvoir:sanctions_financieres",
+   "epidemies:agent",
    3
   ],
   [
-   "politique-interieure:procedures",
-   3
-  ],
-  [
-   "politique-interieure:partis",
+   "information-cyber:cyber",
    3
   ],
   [
@@ -62,12 +78,8 @@
    3
   ],
   [
-   "securite-publique:alertes",
+   "organisations-internationales:justice_internationale",
    3
-  ],
-  [
-   "militaire:technologies",
-   2
   ],
   [
    "surveillance-espionnage:biometrie",
@@ -78,7 +90,7 @@
    2
   ],
   [
-   "epidemies:agent",
+   "medias-diffusion:cinema_series",
    2
   ],
   [
@@ -90,15 +102,15 @@
    2
   ],
   [
-   "information-cyber:cyber",
-   2
-  ],
-  [
    "militaire:alliances",
    2
   ],
   [
    "securite-europeenne:otan_ue",
+   2
+  ],
+  [
+   "transport-maritime:detroit_ormuz",
    2
   ],
   [
@@ -114,7 +126,11 @@
    2
   ],
   [
-   "organisations-internationales:justice_internationale",
+   "asie-du-sud:pakistan_interieur",
+   2
+  ],
+  [
+   "infrastructures-critiques:attaques",
    2
   ],
   [
@@ -131,10 +147,6 @@
   ],
   [
    "economie-entreprises:regles_sectorielles",
-   1
-  ],
-  [
-   "medias-diffusion:cinema_series",
    1
   ],
   [
@@ -170,10 +182,6 @@
    1
   ],
   [
-   "transport-maritime:detroit_ormuz",
-   1
-  ],
-  [
    "economie-entreprises:immobilier_consommation",
    1
   ],
@@ -182,11 +190,15 @@
    1
   ],
   [
-   "asie-du-sud:pakistan_interieur",
+   "militaire:industrie_armement",
    1
   ],
   [
-   "infrastructures-critiques:attaques",
+   "economie-entreprises:finance_entreprise",
+   1
+  ],
+  [
+   "union-europeenne:institutions",
    1
   ]
  ]

@@ -1,0 +1,18 @@
+# Briefs du 2026-12-01
+
+- [if-we-dont-export-oil-no-one-else-can-iran-s-chief-negotiato](if-we-dont-export-oil-no-one-else-can-iran-s-chief-negotiato.md) (openrouter/openai/gpt-oss-120b)
+- [hong-kong-adventist-hospital-hack-exposes-data-of-1-244-pati](hong-kong-adventist-hospital-hack-exposes-data-of-1-244-pati.md) (openrouter/openai/gpt-oss-120b)
+- [mipt-isolee-internationalement-mais-indispensable-en-russie](mipt-isolee-internationalement-mais-indispensable-en-russie.md) (openrouter/openai/gpt-oss-120b)
+- [milei-lance-un-livre-en-trois-volumes-et-affirme-diriger-le](milei-lance-un-livre-en-trois-volumes-et-affirme-diriger-le.md) (openrouter/openai/gpt-oss-120b)
+- [pakistan-sees-12-decline-in-terrorist-attacks-in-november-bu](pakistan-sees-12-decline-in-terrorist-attacks-in-november-bu.md) (openrouter/openai/gpt-oss-120b)
+- [testing-of-ebola-vaccine-begins-in-congo-where-more-than-6-0](testing-of-ebola-vaccine-begins-in-congo-where-more-than-6-0.md) (openrouter/openai/gpt-oss-120b)
+- [dangote-refinery-leve-2-05-milliards-de-dollars-lors-de-l-ip](dangote-refinery-leve-2-05-milliards-de-dollars-lors-de-l-ip.md) (openrouter/openai/gpt-oss-120b)
+- [british-actor-michael-caine-dies-at-93](british-actor-michael-caine-dies-at-93.md) (openrouter/openai/gpt-oss-120b)
+- [kushner-interview-raises-questions-over-us-role-in-russia-uk](kushner-interview-raises-questions-over-us-role-in-russia-uk.md) (openrouter/openai/gpt-oss-120b)
+- [four-things-a-bill-prohibiting-weaponized-police-drones-and](four-things-a-bill-prohibiting-weaponized-police-drones-and.md) (openrouter/openai/gpt-oss-120b)
+- [netflix-retire-une-serie-pakistanaise-de-son-catalogue-indie](netflix-retire-une-serie-pakistanaise-de-son-catalogue-indie.md) (mistral/mistral-small-latest)
+- [la-montee-des-extremes-a-allonge-de-moitie-la-formation-des](la-montee-des-extremes-a-allonge-de-moitie-la-formation-des.md) (openrouter/openai/gpt-oss-120b)
+- [baghdad-targets-foreign-firms-and-local-operators-in-escalat](baghdad-targets-foreign-firms-and-local-operators-in-escalat.md) (openrouter/openai/gpt-oss-120b)
+- [pentagone-envisage-un-pret-de-15-milliards-de-dollars-a-une](pentagone-envisage-un-pret-de-15-milliards-de-dollars-a-une.md) (mistral/mistral-small-latest)
+- [oil-prices-surge-after-irgc-says-three-tankers-hit-mines-in](oil-prices-surge-after-irgc-says-three-tankers-hit-mines-in.md) (openrouter/openai/gpt-oss-120b)
+- [un-groupe-americain-demande-a-la-cpi-d-emettre-des-mandats-d](un-groupe-americain-demande-a-la-cpi-d-emettre-des-mandats-d.md) (mistral/mistral-small-latest)
