@@ -1,8 +1,8 @@
 {
- "questions": 12,
+ "questions": 14,
  "reussites": 3,
- "reussites_calendrier": 0,
- "reussites_totales": 3,
+ "reussites_calendrier": 2,
+ "reussites_totales": 5,
  "lignes": [
   {
    "question_id": "46884",
@@ -59,10 +59,12 @@
     "russian foreign"
    ],
    "trouves": [],
-   "calendrier": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
    "reussite": false,
-   "reussite_calendrier": false,
-   "reussite_totale": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
    "taille_moyenne_listes": 8.428571428571429
   },
   {
@@ -71,10 +73,12 @@
    "jour": "2026-11-24",
    "noms": [],
    "trouves": [],
-   "calendrier": [],
+   "calendrier": [
+    "elections to the Congress of Deputies in 2023"
+   ],
    "reussite": false,
-   "reussite_calendrier": false,
-   "reussite_totale": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
    "taille_moyenne_listes": 8.428571428571429
   },
   {
@@ -194,6 +198,33 @@
    "reussite_calendrier": false,
    "reussite_totale": true,
    "taille_moyenne_listes": 28.571428571428573
+  },
+  {
+   "question_id": "47030",
+   "titre": "Will Avengers: Doomsday set the all-time domestic gross opening weekend record?",
+   "jour": "2026-11-30",
+   "noms": [
+    "avengers",
+    "doomsday"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 28.571428571428573
+  },
+  {
+   "question_id": "47024",
+   "titre": "Will the Sun have a spotless day during December 2026?",
+   "jour": "2026-12-01",
+   "noms": [],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 33.142857142857146
   }
  ]
 }
