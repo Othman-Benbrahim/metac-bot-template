@@ -1,5 +1,5 @@
 {
- "calcule_le": "2026-11-30",
+ "calcule_le": "2026-12-01",
  "saison": 2026,
  "ligues": {
   "en.1": {
@@ -1202,7 +1202,7 @@
   },
   "es.1": {
    "titre": "2026–27 La Liga",
-   "mise_a_jour": "2026-11-29",
+   "mise_a_jour": "2026-11-30",
    "complete": false,
    "equipes": {
     "ALA": {
@@ -1223,7 +1223,7 @@
      "nom": "Atlético Madrid",
      "joues": 14,
      "points": 34,
-     "elo": 1716.0,
+     "elo": 1716.1,
      "cle": "atletico"
     },
     "BAR": {
@@ -1256,16 +1256,16 @@
     },
     "ESP": {
      "nom": "Espanyol",
-     "joues": 13,
-     "points": 15,
-     "elo": 1498.9,
+     "joues": 14,
+     "points": 16,
+     "elo": 1497.6,
      "cle": "espanyol"
     },
     "GET": {
      "nom": "Getafe",
-     "joues": 13,
-     "points": 12,
-     "elo": 1500.6,
+     "joues": 14,
+     "points": 13,
+     "elo": 1501.8,
      "cle": "getafe"
     },
     "LEV": {
@@ -1279,7 +1279,7 @@
      "nom": "Málaga",
      "joues": 14,
      "points": 5,
-     "elo": 1416.6,
+     "elo": 1416.5,
      "cle": "malaga"
     },
     "OSA": {
@@ -1698,10 +1698,6 @@
     [
      "ESP",
      "CEL"
-    ],
-    [
-     "ESP",
-     "GET"
     ],
     [
      "ESP",
@@ -2319,44 +2315,44 @@
    "H": 70.0,
    "p_nul": 0.248,
    "controle": {
-    "matchs_classement": 138,
-    "resultats_lus": 138,
-    "restants": 242,
+    "matchs_classement": 139,
+    "resultats_lus": 139,
+    "restants": 241,
     "attendu_total": 380,
-    "resultats_ajoutes_elo": 81
+    "resultats_ajoutes_elo": 82
    }
   },
   "it.1": {
    "titre": "2026–27 Serie A",
-   "mise_a_jour": "2026-11-29",
+   "mise_a_jour": "2026-11-30",
    "complete": false,
    "equipes": {
     "ATA": {
      "nom": "Atalanta",
-     "joues": 12,
-     "points": 15,
-     "elo": 1606.5,
+     "joues": 13,
+     "points": 18,
+     "elo": 1613.5,
      "cle": "atalanta"
     },
     "BOL": {
      "nom": "Bologna",
      "joues": 13,
      "points": 19,
-     "elo": 1599.8,
+     "elo": 1599.3,
      "cle": "bologna"
     },
     "CAG": {
      "nom": "Cagliari",
-     "joues": 12,
+     "joues": 13,
      "points": 16,
-     "elo": 1502.2,
+     "elo": 1495.0,
      "cle": "cagliari"
     },
     "COM": {
      "nom": "Como",
      "joues": 13,
      "points": 29,
-     "elo": 1674.8,
+     "elo": 1674.7,
      "cle": "como"
     },
     "FIO": {
@@ -2370,7 +2366,7 @@
      "nom": "Frosinone",
      "joues": 13,
      "points": 23,
-     "elo": 1495.3,
+     "elo": 1495.5,
      "cle": "frosinone"
     },
     "GEN": {
@@ -2390,29 +2386,29 @@
     "JUV": {
      "nom": "Juventus",
      "joues": 13,
-     "points": 18,
-     "elo": 1633.5,
+     "points": 21,
+     "elo": 1652.9,
      "cle": "juventus"
     },
     "LAZ": {
      "nom": "Lazio",
      "joues": 13,
      "points": 35,
-     "elo": 1678.8,
+     "elo": 1678.7,
      "cle": "lazio"
     },
     "LEC": {
      "nom": "Lecce",
-     "joues": 12,
+     "joues": 13,
      "points": 10,
-     "elo": 1438.1,
+     "elo": 1432.3,
      "cle": "lecce"
     },
     "MIL": {
      "nom": "AC Milan",
-     "joues": 12,
-     "points": 27,
-     "elo": 1680.5,
+     "joues": 13,
+     "points": 30,
+     "elo": 1687.3,
      "cle": "milan"
     },
     "MON": {
@@ -2426,7 +2422,7 @@
      "nom": "Napoli",
      "joues": 13,
      "points": 19,
-     "elo": 1666.1,
+     "elo": 1665.7,
      "cle": "napoli"
     },
     "PAR": {
@@ -2440,35 +2436,35 @@
      "nom": "Roma",
      "joues": 13,
      "points": 33,
-     "elo": 1726.1,
+     "elo": 1726.0,
      "cle": "roma"
     },
     "SAS": {
      "nom": "Sassuolo",
      "joues": 13,
      "points": 9,
-     "elo": 1476.6,
+     "elo": 1476.7,
      "cle": "sassuolo"
     },
     "TOR": {
      "nom": "Torino",
      "joues": 13,
      "points": 14,
-     "elo": 1504.5,
+     "elo": 1504.3,
      "cle": "torino"
     },
     "UDI": {
      "nom": "Udinese",
      "joues": 13,
      "points": 9,
-     "elo": 1474.0,
+     "elo": 1473.5,
      "cle": "udinese"
     },
     "VEN": {
      "nom": "Venezia",
      "joues": 13,
-     "points": 10,
-     "elo": 1432.9,
+     "points": 7,
+     "elo": 1414.6,
      "cle": "venezia"
     }
    },
@@ -2595,10 +2591,6 @@
     ],
     [
      "CAG",
-     "MIL"
-    ],
-    [
-     "CAG",
      "MON"
     ],
     [
@@ -2980,10 +2972,6 @@
     [
      "LAZ",
      "VEN"
-    ],
-    [
-     "LEC",
-     "ATA"
     ],
     [
      "LEC",
@@ -3485,11 +3473,11 @@
    "H": 60.0,
    "p_nul": 0.2408,
    "controle": {
-    "matchs_classement": 128,
-    "resultats_lus": 128,
-    "restants": 252,
+    "matchs_classement": 130,
+    "resultats_lus": 130,
+    "restants": 250,
     "attendu_total": 380,
-    "resultats_ajoutes_elo": 78
+    "resultats_ajoutes_elo": 80
    }
   },
   "de.1": {
