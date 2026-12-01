@@ -1,0 +1,278 @@
+{
+ "candidats": [
+  "RSN@6",
+  "RES@6",
+  "CTR@6"
+ ],
+ "contre_candidate": [
+  "RES@6"
+ ],
+ "mots": [
+  {
+   "carte": "RSN",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Plusieurs analyses et notes de marché relient des journées d'annonce macro (CPI, FOMC) à des épisodes de dé-risking et à des sorties nettes d'ETF BTC ; par exemple des commentaires sur des sorties groupées autour d'annonces Fed/CPI et des synthèses statistiques sur les fenêtres autour de ces publications.",
+   "objet": "synchronisation des réactions des investisseurs ETF autour d'annonces macro programmées (CPI/FOMC)",
+   "source": "CryptoETF.Today (analyse statistique) ; KuCoin (compte‑rendu d'épisodes d'outflows autour du FOMC) ; KCeX (guide CPI week)",
+   "source_url": "https://cryptoetf.today/en/blog/macro-impact-on-bitcoin-etf-flows ; https://www.kucoin.com/blog/how-bitcoin-etf-inflows-and-outflows-impact-btc-price-in-2026 ; https://blog.kcex.com/crypto-insights/bitcoin-etf-outflows-november-2026-cpi-week",
+   "date_consultation": "2026-12-01",
+   "classe_source": "contemporain",
+   "contre_observation": "L'analyse statistique citée note que l'effet statistique autour des FOMC n'est pas significatif (permutation p ≈ 0.38) et que l'association générale est faible ; l'auteur précise que la variation journalière est très bruyante.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "CryptoETF.Today fournit une analyse statistique ; KuCoin rapporte des épisodes de marché et interprétations de terrain ; KCeX offre un guide pratique — trois producteurs distincts, pas des relais d'une même source."
+   },
+   "passage": [
+    {
+     "localisation": "CryptoETF.Today, TL;DR",
+     "relation": "soutient",
+     "extrait": "Across 676 trading sessions ... Around the 22 FOMC decisions ... the gap doesn't survive a test (permutation p = 0.38) ... Around the 31 CPI releases it was +$116.8m against +$68.8m on every other session, a tilt that's consistent in direction but weak in evidence (p = 0.09)."
+    },
+    {
+     "localisation": "KuCoin blog, section 'Why Do Outflows Sometimes Hit Even During Bullish Periods?'",
+     "relation": "soutient",
+     "extrait": "Outflows typically cluster around macro events — FOMC meetings, CPI prints, and geopolitical shocks — even when the longer-term trend remains bullish."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "Les dates macro programmées fournissent un signal de couplage (horaire commun) qui peut synchroniser les décisions de rééquilibrage/dérisking d'acteurs hétérogènes, produisant une simultanéité observable des ventes.",
+    "support": {
+     "type": "texte",
+     "reference": "cryptoetf.today (analyse fenêtre FOMC/CPI) ; KuCoin (compte‑rendu d'épisodes autour de FOMC)",
+     "disponible_le": "2026-12-01"
+    },
+    "attendu": "on observe des journées où plusieurs acteurs réduisent l'exposition simultanément après une annonce macro, produisant un pic net d'outflows agrégé.",
+    "contredirait": "des analyses montrant l'absence de toute surreprésentation statistique d'outflows sur les jours FOMC/CPI."
+   },
+   "option": {
+    "acteur": "investisseurs institutionnels (autorised participants, gestionnaires d'actifs)",
+    "avant": "gestion discrétionnaire des flux hors fenêtre d'annonce",
+    "apres": "réduction coordonnée de l'exposition autour d'une annonce programmée"
+   }
+  },
+  {
+   "carte": "RES",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "La littérature et rapports de marché montrent que certains grands émetteurs (notamment BlackRock IBIT) ont souvent représenté la majeure partie des sorties lors des journées record : un compte‑rendu indique qu'IBIT a représenté ~93% d'un total journalier de $582m sur un jour record, et plusieurs analyses notent la part dominante d'IBIT dans les séries d'outflows de novembre 2026.",
+   "objet": "concentration des redemptions sur quelques fonds (effet d'un nœud central qui amplifie le total agrégé)",
+   "source": "EdgeX / Pro.EdgeX (reportage) ; Gate Blog / miniapp.gate (analyse de concentration) ; Farside (tableau quotidien archivé montrant contributions par fonds)",
+   "source_url": "https://pro.edgex.exchange/en-US/news/article/blackrock-bitcoin-etf-ibit-record-541m-outflow ; https://miniapp.gate.com/blog/bitcoin-etf-liquidity-shift-2024-vs-2026-capital-rotation-structural-differences ; https://web.archive.org/web/20261201022147/https://farside.co.uk/btc/",
+   "date_consultation": "2026-12-01",
+   "classe_source": "contemporain",
+   "contre_observation": "Il existe des jours où une grosse sortie d'un fonds individuellement n'a pas suffi à pousser l'agrégé sous −$400m ; des comptes indiquent des cas où la sortie fut concentrée mais le total restait en dessous du seuil.",
+   "portee": "substantielle",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "EdgeX publie un reportage sur un jour record avec décomposition ; Gate Blog offre une analyse indépendante de novembre 2026 ; Farside fournit le détail journalier archivé — trois producteurs distincts."
+   },
+   "passage": [
+    {
+     "localisation": "EdgeX (reportage cité dans les résultats)",
+     "relation": "soutient",
+     "extrait": "On the record day, the twelve funds combined posted net outflows of USD 582 million, of which IBIT alone accounted for roughly 93%."
+    },
+    {
+     "localisation": "Gate Blog (analyse novembre 2026)",
+     "relation": "soutient",
+     "extrait": "In November 2026 ... BlackRock’s IBIT accounted for roughly 74% of the withdrawals ... IBIT accounting for the majority of withdrawals."
+    }
+   ],
+   "force_initiale": "F"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Le dépassement du seuil agrégé (> $400M de sorties nettes) le 10 décembre 2026 proviendra-t-il principalement d'une sortie concentrée d'un grand émetteur (p. ex. IBIT) plutôt que d'une vente synchronisée large mais dispersée ?",
+   "si_oui": "RES@6",
+   "si_non": "RSN@6",
+   "resolution": "Comparer la décomposition par fonds du 'Total' pour la date de séance 10 Dec 2026 dans le tableau quotidien de Farside (ou, si indisponible, le 'Daily Total Net Inflow' de SoSoValue), pour voir si un fonds représente >50% du total d'outflow.",
+   "justification": {
+    "oui": "si un seul émetteur représente la majorité du total, la carte RÉSEAU (concentration) explique le franchissement du seuil ; l'effet de contrainte est alors amplifié localement.",
+    "non": "si la décomposition montre des sorties dispersées sans concentration majeure, la synchronie macro (RÉSONANCE) et les mécanismes de marché qui transforment ventes dispersées en outflows agrégés seraient la meilleure explication."
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "CTR@6": "[non_classe] La classe CTR@6 a été retirée parce qu'il n'existe aucun élément 'mot' correspondant dans la liste 'mots' (fait, source, etc.). Plutôt que d'inventer des sources ou des valeurs manquantes (p.ex. fréquence), on retire la classe et motive ce retrait ici."
+ },
+ "_categories_rejet": {
+  "CTR@6": "non_classe"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-01 | 10 jours] RÉSONANCE@6[f] + RÉSEAU@6[f]",
+ "disponible_le": "2026-12-01",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "RSN@6"
+   ],
+   "requete": "days when CPI or FOMC releases coincided with US spot bitcoin ETF net outflows exceeding $400 million, 2024-2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RSN@6"
+   ],
+   "requete": "compare frequency of US spot bitcoin ETF daily outflows >$400M on CPI/FOMC release days versus non-release days, 2024-2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "RSN@6"
+   ],
+   "requete": "instances where CPI or FOMC releases occurred but US spot bitcoin ETFs had inflows or outflows smaller than $400M on the same trading day, 2024-2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "historic days with US spot bitcoin ETF net outflows >$400M associated with large intraday BTC price moves or reported liquidity/arbitrage strains, 2024-2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "are daily outflows >$400M more strongly correlated with large BTC price moves (e.g. >5% intraday) or with macro release days, US spot bitcoin ETFs 2024-2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "days when BTC moved more than 5% intraday but total ETF outflows did not exceed $400M, US spot bitcoin ETFs 2024-2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@6"
+   ],
+   "requete": "role of single large issuers (e.g. BlackRock IBIT) in days with total net outflows exceeding $400M: share of total contributed, US spot bitcoin ETFs 2024-2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RES@6"
+   ],
+   "requete": "compare days where one fund accounted for >50% of total outflows versus days with distributed outflows: which pattern more often produces total outflows >$400M, 2024-2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "RES@6"
+   ],
+   "requete": "historic days where a single fund had large redemptions but aggregate ETF outflow stayed below $400M, US spot bitcoin ETFs 2024-2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RSN@6",
+    "CTR@6"
+   ],
+   "requete": "are large total outflow events (> $400M) more often explained by macro-driven synchronized selling (CPI/FOMC responses) or by price/liquidity shocks independent of scheduled releases, 2024-2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RSN@6",
+    "RES@6"
+   ],
+   "requete": "do synchronized reactions to macro news or concentrated withdrawals from one/few funds explain more of the variance in daily totals above $400M, US spot bitcoin ETFs 2024-2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "RES@6"
+   ],
+   "requete": "which predicts >$400M aggregate outflows better: evidence of market/arbitrage constraints (liquidity, large price gaps) or high concentration of redemptions in a single issuer, 2024-2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "La résolution dira OUI si la cellule 'Total' de la ligne datée 10 Dec 2026 sur la page Bitcoin ETF Flow (US$m) de Farside Investors est un nombre négatif strictement inférieur à −400.0 (par exemple (512.3) → OUI). Sinon NON.",
+   "source_resolution": {
+    "emetteur": "Farside Investors",
+    "document": "page 'Bitcoin ETF Flow (US$m)' — ligne datée 10 Dec 2026, colonne 'Total' (si indisponible ou ligne incomplète, utiliser 'Daily Total Net Inflow' de SoSoValue pour 10 Dec 2026)",
+    "regle_ambiguite": "Lire le Total publié au moment de la résolution; si la ligne Farside est incomplète ou absente, recourir à SoSoValue. Appliquer le seuil strict: Total < −400.0 = OUI; sinon NON. Ne pas ajuster pour révisions ultérieures."
+   },
+   "vue_exterieure": {
+    "frequence": 0.5570374221822906,
+    "classe_de_reference": "lignes datées du tableau de flux où la colonne « Total » montre un flux net SORTANT strictement supérieur à 400 millions USD (c.-à-d. une valeur numérique négative < −400.0)",
+    "source": "cryptoetf.today (article « Macro Impact on Bitcoin ETF Flows », résumé statistique couvrant 676 sessions jusqu'au 22 Sep 2026) [R3]",
+    "periode": "2024-01-11 - 2026-12-10",
+    "disponible_le": "2026-12-01",
+    "classe_alternative": {
+     "frequence": null,
+     "classe_de_reference": "lignes datées du tableau de flux où la colonne « Total » montre un flux net SORTANT strictement supérieur à 400 millions USD (c.-à-d. une valeur numérique négative < −400.0)",
+     "source": "Farside Investors, page 'Bitcoin ETF Flow (US$m)' (tableau quotidien) — accès via captures Internet Archive / site direct [R4]",
+     "pourquoi_ecartee": "La méthode prévue (comptage direct sur la table Farside pour toute la période via archives) a échoué parce que les captures Wayback sont partielles et non utilisables pour un comptage complet et reproductible sur 2024-01-11 → 2026-12-10. Par conséquent je n'ai pas fait de comptage exhaustif fondé sur Farside et ne peux certifier une fréquence exacte à partir de ce registre ici."
+    },
+    "ecart_critere": "La classe utilisée (jours avec Total < −400) est identique au critère de résolution; l'écart vient de la méthode: l'estimation fournie provient d'une approximation probabiliste (normalité) appliquée aux moments (moyenne et écart-type) publiés dans [R3], pas d'un comptage exact des lignes datées sur la table Farside couvrant toute la période."
+   }
+  }
+ ],
+ "_reparations": [
+  "candidate ajoutée : CTR@6 (rejetée par le lecteur)"
+ ],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "RSN@6",
+   "vers": "RES@6",
+   "extrait": "Outflows typically cluster around macro events — FOMC meetings, CPI prints, and geopolitical shocks — even when the longer-term trend remains bullish.",
+   "source": "https://www.kucoin.com/blog/how-bitcoin-etf-inflows-and-outflows-impact-btc-price-in-2026"
+  },
+  {
+   "instruction": "lien",
+   "de": "RSN@6",
+   "vers": "RES@6",
+   "extrait": "June 2026 saw approximately $4.5 billion in cumulative outflows from spot Bitcoin ETFs as the FOMC’s hawkish pivot repriced rate expectations.",
+   "source": "https://financefeeds.com/how-macro-events-move-crypto"
+  },
+  {
+   "instruction": "bloque",
+   "de": "CTR@6",
+   "extrait": "Flows around FOMC decisions: nothing there",
+   "source": "https://cryptoetf.today/en/blog/macro-impact-on-bitcoin-etf-flows"
+  }
+ ]
+}
