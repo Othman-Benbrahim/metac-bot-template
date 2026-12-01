@@ -191,6 +191,8 @@ class TestsCaptureTavily(unittest.TestCase):
             with mock.patch.object(cr, "DOSSIER", __import__("pathlib").Path(d)):
                 self.assertIsNone(cr.capturer(object(), "[moteur : tavily]\n[2026-11-01] t — https://x\ne"))
                 self.assertEqual(list(__import__("pathlib").Path(d).iterdir()), [])
+        self.assertFalse(cr.capture_utilisable({"trace": {"moteur": "tavily"}}))
+        self.assertTrue(cr.capture_utilisable({"trace": {"moteur": "keenable"}}))
 
 
 if __name__ == "__main__":
