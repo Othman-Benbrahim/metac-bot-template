@@ -1,0 +1,40 @@
+name: "Registre des sources et accès (moteur de faits, étapes 1 et 2)"
+
+# 2026-12-01 (accord de l'auteur, 23 h 44) : relève les domaines cités dans le registre du bot, puis regarde pour
+# chacun ce que robots.txt permet à notre robot, ses plans de site et ses flux RSS déclarés. Deux requêtes au plus par
+# site, identité claire, aucun contournement. Lancé à la main ; aucun modèle, aucun coût.
+on:
+  workflow_dispatch:
+    inputs:
+      max:
+        description: "nombre maximal de domaines à sonder"
+        default: "2500"
+
+permissions:
+  contents: write
+
+jobs:
+  registre:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+      - run: uv sync --locked
+      - name: Registre des sources (sans réseau)
+        run: uv run python -u registre_sources.py
+      - name: Accès de chaque site (robots.txt, plans de site, flux)
+        run: uv run python -u sonde_acces_sources.py --max "${{ github.event.inputs.max || '2500' }}"
+      - name: Enregistrer
+        if: always()
+        run: |
+          git config user.name "alphabet-bot"
+          git config user.email "alphabet-bot@users.noreply.github.com"
+          git add -f registre/sources/
+          git commit -m "Registre des sources et accès des sites (moteur de faits)" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
