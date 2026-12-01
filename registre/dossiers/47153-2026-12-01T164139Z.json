@@ -1,0 +1,285 @@
+{
+ "candidats": [
+  "CTR@10",
+  "SEU@10",
+  "HIE@5",
+  "COM@5"
+ ],
+ "contre_candidate": [
+  "SEU@10",
+  "COM@5"
+ ],
+ "mots": [
+  {
+   "carte": "HIE",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Des comptes-rendus et présentations (JPL papers et vidéos de l'équipe) montrent que la résolution de la panne FDS historique a reposé sur décisions coordonnées de l'équipe d'ingénierie (approche en phases : prioriser retour télémétrie d'ingénierie puis modes science), démontrant une chaîne de décision opérationnelle et un arbitrage technique à JPL.",
+   "objet": "structures décisionnelles et procédures d'opérations (JPL mission team, planification d'uplinks et séquences d'essai)",
+   "source": "JPL operating-paper / conférences (castano et al., SpaceOps 2023) ; vidéo NASA/JPL 'How We Diagnosed and Fixed the 2023 Voyager 1 Anomaly' (YouTube, consultation résultat)",
+   "source_url": "https://ai.jpl.nasa.gov/public/documents/papers/castano-et-al-spaceops2023.pdf",
+   "date_consultation": "2026-12-01",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "castano et al., SpaceOps 2023, §'Uplink planning / closing the U'",
+     "relation": "soutient",
+     "extrait": "Uplink planning and downlink analysis teams ... a tighter link between what is commanded and the analysis of telemetry returned from the spacecraft"
+    },
+    {
+     "localisation": "YouTube 'How We Diagnosed...' (timestamp ~40:43-55:00)",
+     "relation": "soutient",
+     "extrait": "we broke it into two phases... first restore engineering telemetry mode ... then the science modes"
+    }
+   ],
+   "test": "cerceau",
+   "contre_observation": "Aucun texte public issu de JPL consulté n'indique une paralysie décisionnelle empêchant toute tentative de reprise ; au contraire, des décisions actives et planifiées sont documentées.",
+   "portee": "marginale",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "un article technique JPL et une présentation/entretien vidéo de l'équipe : deux origines distinctes mais concordantes."
+   },
+   "garantie": {
+    "mecanisme": "une chaîne hiérarchique et des procédures opérationnelles permettent de prioriser et d'approuver séquences d'essais et uplinks sur des durées longues, influençant directement la vitesse et la méthode de résolution d'anomalies.",
+    "support": {
+     "type": "texte",
+     "reference": "castano et al., SpaceOps 2023 ; vidéo explicative JPL (YouTube)",
+     "disponible_le": "2023-01-01"
+    },
+    "attendu": "des décisions formelles (séquences d'essai, approbations) sont prises et documentées et conduisent à actions uplink coordonnées.",
+    "contredirait": "des témoignages ou documents montrant absence de processus d'arbitrage effectif ou blocage durable des décisions."
+   },
+   "option": {
+    "acteur": "équipe de mission JPL",
+    "avant": "diagnostic en attente / multiples options tactiques",
+    "apres": "exécution d'une stratégie en phases (restauration ingénierie puis science)"
+   }
+  },
+  {
+   "carte": "COM",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Témoignages et vidéos de post-mortem indiquent que la résolution a requis la relecture d'archives techniques (notes manuscrites, procédures anciennes) et l'expertise concentrée d'équipes réduites, permettant de concevoir des command-sequences compatibles avec l'architecture ancienne du FDS.",
+   "objet": "rôle des équipes d'ingénieurs et de la mémoire institutionnelle (archives, procédures d'essai) dans la réparation à distance",
+   "source": "vidéos explicatives 'Fixing Voyager' / 'How NASA Repaired Voyager 1' (YouTube) ; article/compte-rendu de post-mortem repris par médias (résultats indexés)",
+   "source_url": "https://www.youtube.com/watch?v=wpA8NBzzy00",
+   "date_consultation": "2026-12-01",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "YouTube 'Fixing Voyager' (extrait clips post-mortem)",
+     "relation": "soutient",
+     "extrait": "we had to relearn things that the designers knew... there's handwritten notes in the margins of 47 year old documents"
+    },
+    {
+     "localisation": "YouTube 'How NASA Repaired Voyager 1' (exposé technique)",
+     "relation": "soutient",
+     "extrait": "The engineers took a spacecraft with sixty-eight kilobytes of memory ... they performed the equivalent of brain surgery across fifteen billion miles"
+    }
+   ],
+   "test": "cerceau",
+   "contre_observation": "Si la panne était strictement matérielle et irréversible, la mémoire institutionnelle n'aurait pas suffi ; or des cas antérieurs montrent à la fois succès et échec dépendant de la nature du défaut.",
+   "portee": "marginale",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "deux productions vidéo/explicatives distinctes (diffuseur officiel NASA/JPL et une autre production documentaire) issues d'équipes différentes."
+   }
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Un fait suffisant établit-il COM@5 dans la fenêtre ? (question inscrite par le bot)",
+   "si_oui": "COM@5",
+   "si_non": "indetermine",
+   "resolution": "une source primaire datée qui remplit un marqueur de la carte",
+   "justification": {
+    "oui": "non fournie par le lecteur (inscrite par le bot, 0.10.48) : un fait suffisant établit COM@5",
+    "non": "non fournie par le lecteur (inscrite par le bot, 0.10.48) : sans ce fait, le codage reste ouvert"
+   }
+  }
+ ],
+ "rejets": {
+  "SEU@10": "[contredit] [contredit] Des faits documentés montrent qu'une panne de mémoire FDS apparue en novembre 2023 a été corrigée par reconfiguration logicielle et relocalisation de code, avec retour de la télémétrie d'ingénierie en avril 2024 puis des instruments scientifiques en juin 2024 ; ceci contredit l'idée d'un franchissement irréversible (SEUIL).",
+  "CTR@10": "[contredit] [contredit] A7 : contre-observation substantielle sur une lecture f"
+ },
+ "_categories_rejet": {
+  "SEU@10": "contredit",
+  "CTR@10": "contredit"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-01 | 10 jours] HIÉRARCHIE@5[f] + COMMUNAUTÉ@5[f]",
+ "disponible_le": "2026-12-01",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "historical cases of spacecraft telemetry outages caused by onboard data-formatter or flight-data-subsystem faults and time-to-recovery (examples and durations)",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "how often are onboard telemetry/frame-formatter corruptions recoverable by software commands or workarounds versus being irreversible hardware failures (deep-space probes history)",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "cases where a spacecraft lost frame sync/telemetry due to data-formatter failure and never resumed sending usable data (permanent loss examples)",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "SEU@10"
+   ],
+   "requete": "Voyager 1 flight data subsystem memory corruption 2023 recovery steps and 2024 timeline (engineering blog posts, JPL updates)",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "SEU@10"
+   ],
+   "requete": "examples where memory corruption or software-state faults on decades-old spacecraft were fixed by command sequences vs required hardware repair (impossible) — frequency and typical delay",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "SEU@10"
+   ],
+   "requete": "cases where aged flight-data-subsystem faults on long-duration missions led to permanent loss of science/engineering telemetry despite attempts to diagnose (post-1990 deep-space probes)",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "instances where mission-management decisions at JPL or equivalent agencies enabled rapid restoration of deep-space spacecraft telemetry (press releases, mission blogs)",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "do organizational factors (available staff, existing procedures, decision authority) measurably shorten time-to-recovery for remote spacecraft anomalies compared with purely technical constraints?",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "examples where organizational bottlenecks or coordination failures at mission centers prevented effective recovery of a spacecraft's telemetry (resulting in prolonged or permanent silence)",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "COM@5"
+   ],
+   "requete": "role of small engineering teams and archived procedures/knowledge in restoring communications for very old spacecraft (case studies, post-mortem reports)",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "COM@5"
+   ],
+   "requete": "how often does institutional memory/archived test procedures enable fixes for century-old or multi-decade spacecraft anomalies compared with cases where expertise was insufficient?",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "COM@5"
+   ],
+   "requete": "instances where the engineering community's knowledge and available procedures failed to recover a spacecraft's telemetry because the fault was fundamentally unrecoverable",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "TRANSFORMATION@10 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si, dans la dernière annonce publique de NASA/JPL datée au plus tard 2026-12-11 23:59 UTC, l'agence déclare explicitement que Voyager 1 transmet à nouveau des données scientifiques et/ou d'ingénierie (rétablissement de la trame).",
+   "source_resolution": {
+    "emetteur": "NASA/JPL (Voyager blog ou JPL News / comptes officiels NASA/JPL Voyager)",
+    "document": "article de blog Voyager (https://science.nasa.gov/blogs/voyager/), communiqué JPL (https://www.jpl.nasa.gov/news/) ou message officiel des comptes NASA/JPL Voyager",
+    "regle_ambiguite": "Si les pages officielles sont inaccessibles, utiliser un média crédible citant explicitement une déclaration de NASA/JPL (citation directe d'un responsable ou extrait textuel) ; les affichages bruts du DSN ou pages de planification ne comptent pas."
+   },
+   "vue_exterieure": {
+    "frequence": 0.0005475701574264203,
+    "classe_de_reference": "les occurrences où, d'après les comptes rendus officiels de la source (NASA/JPL), Voyager 1 est décrit comme ayant regagné la synchronisation de trame et transmettant à nouveau des données scientifiques et/ou d'ingénierie après une période où seules un porteuse ou des données inutilisables étaient reçues",
+    "source": "rapport public résumé dans SpaceDaily et CloudPress décrivant la reprise des données de Voyager 1 (avril–juin 2024) — voir [R2]",
+    "periode": "1977-2026",
+    "disponible_le": "2026-12-01",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune base historique vérifiable et nommée n'a été trouvée listant exhaustivement tous les événements de récupération de trame de Voyager 1 autres que le cas documenté en 2024 ; sans un tel registre complet ou un ensemble d'annonces NASA/JPL datées et récupérables automatiquement, on ne peut raisonnablement produire une autre fréquence fiable.",
+    "ecart_critere": "proche/identique : la classe compte précisément les annonces NASA/JPL déclarant la reprise de données scientifiques et/ou d'ingénierie (rétablissement de la trame). Cependant la valeur numérique ici provient d'un comptage minimal (N=1) fondé sur un rapport secondaire ([R2]) résumant des communiqués NASA/JPL, plutôt que d'un inventaire exhaustif original directement extrait des archives officielles."
+   }
+  }
+ ],
+ "_reparations": [
+  "recherche « historical cases of spacecraft telemetry » : cartes ramenées à CTR@10",
+  "recherche « how often are onboard telemetry/frame-fo » : cartes ramenées à CTR@10",
+  "recherche « cases where a spacecraft lost frame sync » : cartes ramenées à CTR@10",
+  "recherche « Voyager 1 flight data subsystem memory c » : cartes ramenées à SEU@10",
+  "recherche « examples where memory corruption or soft » : cartes ramenées à SEU@10",
+  "recherche « cases where aged flight-data-subsystem f » : cartes ramenées à SEU@10",
+  "recherche « instances where mission-management decis » : cartes ramenées à HIE@5",
+  "recherche « do organizational factors (available sta » : cartes ramenées à HIE@5",
+  "recherche « examples where organizational bottleneck » : cartes ramenées à HIE@5",
+  "recherche « role of small engineering teams and arch » : cartes ramenées à COM@5",
+  "recherche « how often does institutional memory/arch » : cartes ramenées à COM@5",
+  "recherche « instances where the engineering communit » : cartes ramenées à COM@5"
+ ],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "CTR@10",
+   "vers": "HIE@5",
+   "extrait": "In March, engineers discovered the cause of the communication snafu: a stuck bit in one of the chips comprising part of Voyager’s onboard memory.",
+   "source": "https://spectrum.ieee.org/voyager-1"
+  },
+  {
+   "instruction": "lien",
+   "de": "HIE@5",
+   "vers": "COM@5",
+   "extrait": "Voyager 1 has three onboard computers. The FDS is responsible for aggregating data from the science instruments, as well as data about the probe’s health. It then sends that data on to the telemetry modulation unit (TMU), which beams it back to Earth.",
+   "source": "https://payloadspace.com/voyager-1-flight-data-system-glitches"
+  },
+  {
+   "instruction": "lien",
+   "de": "COM@5",
+   "vers": "cible",
+   "extrait": "On October 20, 2026, antennas in NASA’s Deep Space Network reestablished contact with Voyager 1 after a two-day communications interruption more than 15 billion miles from Earth. Before ground controllers in California could transmit a single troubleshooting command, Voyager 1 restored communications through its own onboard fault-protection software, which detected an anomaly in an active thruster branch and switched control to a backup thruster group.",
+   "source": "https://newspaceeconomy.ca/2026/11/16/how-do-human-and-autonomous-deep-space-spacecraft-recover-from-aging-and-space-environment-faults"
+  }
+ ]
+}
