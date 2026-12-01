@@ -1,0 +1,181 @@
+{
+ "candidats": [
+  "CRO@13",
+  "EME@13",
+  "INC@13"
+ ],
+ "contre_candidate": [
+  "INC@13"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CRO@13": "[marqueur_non_rempli] Aucun fait daté dans les résultats fournis ne montre une hausse mesurée et datée de pression législative (dépôts annoncés ou séries de présentations) visant spécifiquement le serment au Roi dans la fenêtre pertinente ; les éléments trouvés sont soit historiques (2022) soit post-jugement (30 nov. 2026) et n'établissent pas une croissance observable dans la période 23–30 nov. 2026 menant au dépôt d'un nouveau projet pendant la session du 1–11 déc. 2026.",
+  "EME@13": "[marqueur_non_rempli] Les résultats fournis n'établissent pas, pour la période considérée, l'apparition récente d'une régularité collective auto-organisée (mobilisation nouvelle et datée) qui exigerait ou entraînerait le dépôt d'un projet de loi sur le serment durant la session 1–11 déc. 2026. Les études citées sont d'ordre historique/analytique (ex. Bill 60) et ne montrent pas une émergence actuelle replacée dans la fenêtre.",
+  "INC@13": "[contredit] La principale trace factuelle datée disponible montre que l'incertitude judiciaire qui aurait pu organiser les conduites a été résolue immédiatement avant l'ouverture de la session : la Cour d'appel du Québec a rendu une décision le 30 novembre 2026 levant le sursis précédemment imposé par la Cour supérieure, permettant l'ouverture de la session le 1er décembre 2026. Cette décision contredit l'attendu d'une incertitude persistante organisant des conduites (attente, report, dépôt réactif) durant la fenêtre 1–11 déc. 2026."
+ },
+ "_categories_rejet": {
+  "CRO@13": "marqueur_non_rempli",
+  "EME@13": "marqueur_non_rempli",
+  "INC@13": "contredit"
+ },
+ "_details_rejet": {
+  "CRO@13": {
+   "fait_attendu": "une série datée (au moins deux occurrences récentes) montrant une intensification des annonces de dépôt de projets de loi ou de pressions publiques/procédurales spécifiquement visant le serment au Roi entre fin novembre et le 11 décembre 2026.",
+   "extrait_proche": "[1] \"La nouvelle session est marquée par le dépôt de deux projets de loi visant à supprimer l’obligation de prêter allégeance au roi selon des modalités différentes...\" (passage historique montrant qu'à une autre date des dépôts ont marqué une session, mais ce passage se rapporte à 2022 et n'établit pas une croissance datée pour 2026)"
+  },
+  "EME@13": {
+   "fait_attendu": "une mobilisation coordonnée, datée et non prescrite (communiqués, appels décentralisés, journées d'action ou signatures) explicitement liée à l'exigence de modifier/abolir/valider le serment au Roi entre la mi-novembre et le 11 décembre 2026.",
+   "extrait_proche": "[2] (analyse historique) \"L’introduction du projet de loi no 60... a mobilisé l’attention des médias, de la classe politique, des groupes d’intéressés et du grand public\" — exemple historique d'une mobilisation liée à une loi symbolique, mais sans preuve d'une émergence comparable et datée pour fin nov–déc 2026"
+  },
+  "INC@13": {
+   "fait_attendu": "preuves qu'une injonction ou un sursis judiciaire restait en place et que les acteurs publiques reportaient ou conditionnaient leurs actions (ex. report de l'ouverture, annonces publiques d'attente) après le 30 nov. 2026.",
+   "extrait_proche": "[3] \"Serment au peuple québécois : le gouvernement salue une première historique pour les députés de l'Assemblée nationale ... La Cour d'appel concernant le sursis précédemment imposé par la Cour supérieure...\" (communiqué du gouvernement, 2026-11-30)"
+  }
+ },
+ "etat": "",
+ "disponible_le": "2026-12-01",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@13"
+   ],
+   "requete": "Combien de fois, au Canada (1970-2026), un gouvernement provincial a-t-il déposé un projet de loi visant à modifier ou abolir le serment d'allégeance au monarque après une victoire électorale marquée ou un mandat fort (catalyse 'mandat électoral') ?",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@13",
+    "EME@13"
+   ],
+   "requete": "Dans les provinces canadiennes (1970-2026), quel catalyse est statistiquement plus souvent suivie par le dépôt d'un projet de loi controversé sur un symbole constitutionnel : un mandat électoral fort (politique ascendante) ou une mobilisation sociale de masse / protestations publiques ?",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@13"
+   ],
+   "requete": "Combien de fois (Canada, 1980-2026) un gouvernement provincial avec un mandat attendu pour agir n'a-t-il finalement pas déposé de projet de loi pour modifier une règle constitutionnelle après un obstacle judiciaire ou une incertitude légale ?",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@13"
+   ],
+   "requete": "Combien de cas (Canada, 1990-2026) de modification proposée de règles parlementaires ou symboles constitutionnels ont été déclenchés principalement par des mobilisations citoyennes, manifestations ou campagnes publiques (plutôt que par une décision de l'exécutif) ?",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@13",
+    "INC@13"
+   ],
+   "requete": "Entre 1990 et 2026 au niveau provincial canadien, les initiatives législatives sur des sujets constitutionnels ont-elles été plus souvent déclenchées par l'émergence d'un mouvement social ou par une incertitude juridique (ordonnances judiciaires, suspensions) ?",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@13"
+   ],
+   "requete": "Combien de fois (Canada, 1990-2026) une forte mobilisation publique a-t-elle conduit à une promesse de légiférer suivie d'aucun dépôt effectif de projet de loi avant la fin de la session parlementaire ?",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@13"
+   ],
+   "requete": "Combien de cas (Canada, 1990-2026) de gouvernements provinciaux ayant subi une décision judiciaire défavorable ou une suspension de loi ont abouti, pendant la même session, au dépôt d'un projet de loi visant à clarifier/valider la situation juridique (par ex. validation rétroactive, modification législative) ?",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@13",
+    "INC@13"
+   ],
+   "requete": "Pour les provinces canadiennes (1970-2026), quel scénario a plus souvent mené au dépôt rapide d'un projet de loi constitutionnel : la pression politique issue d'un mandat électoral ou la pression venant d'une décision judiciaire (incertitude légale) ?",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@13"
+   ],
+   "requete": "Combien de fois (Canada, 1990-2026) un gouvernement provincial confronté à une injonction ou suspension judiciaire a-t-il choisi d'attendre l'issue des appels plutôt que de déposer immédiatement un projet de loi pour régler la question ?",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@13",
+    "EME@13"
+   ],
+   "requete": "Dans des cas provinciaux canadiens (1970-2026) impliquant des enjeux identitaires ou symboliques, lequel des deux facteurs suit le plus souvent d'un dépôt de loi : un mandat électoral nationaliste ou une séquence d'événements d'émergence sociale (manifestations, signatures publiques) ?",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@13",
+    "INC@13"
+   ],
+   "requete": "Entre 1990 et 2026 au Canada, les législatures ont-elles déposé plus fréquemment des projets de loi réactifs à des mobilisations sociales ou en réponse à des décisions judiciaires d'urgence ?",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@13",
+    "INC@13"
+   ],
+   "requete": "Historique provincial canadien (1970-2026) : la présence d'un mandat politique clair ou l'existence d'une incertitude judiciaire immédiate est-elle la condition la plus courante pour l'apparition, durant la même session, d'un projet de loi modifiant une règle constitutionnelle ?",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@13 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si le registre 'projets-loi-44-1' de l'Assemblée nationale du Québec montre au moins un projet dont l'étape 'Présentation' est datée au plus tard le 2026-12-11 et dont le titre ou les notes explicatives indiquent l'objet décrit (abolir/modifier/exempter/suspendre le serment, invoquer l'art.33 pour l'en protéger, ou valider des actes de députés n'ayant pas prêté le serment).",
+   "source_resolution": {
+    "emetteur": "Assemblée nationale du Québec",
+    "document": "https://www.assnat.qc.ca/fr/travaux-parlementaires/projets-loi/rapport/projets-loi-44-1.html",
+    "regle_ambiguite": "Si le registre officiel est indisponible ou omet la date de 'Présentation', accepter des comptes rendus crédibles et datés (média de référence, communiqué officiel) indiquant l'introduction formelle d'un projet au plus tard le 2026-12-11. 'Présentation' signifie introduction à la première lecture; avis d'intention, déclarations ou communiqués ne suffisent pas sans entrée au registre ou rapport crédible précisant la 'Présentation'."
+   },
+   "vue_exterieure": {
+    "frequence": 0.0004803073967339097,
+    "classe_de_reference": "projets de loi présentés (étape « Présentation » à la première lecture) visant pour objet principal, seul ou parmi plusieurs, à abolir, supprimer, modifier, rétablir, exempter, remplacer ou suspendre le serment d'allégeance au Roi; à soustraire une telle mesure au contrôle judiciaire (p.ex. par invocation de l'art.33 de la Charte); ou à valider des lois/actes de députés n'ayant pas prêté ce serment",
+    "source": "Registre des projets de loi de l'Assemblée nationale du Québec (assnat.qc.ca) ; estimation fondée principalement sur l'article de revue (MLJ) référencé en [R1] rapportant la loi de 2022",
+    "periode": "1970-2026",
+    "disponible_le": "2026-11-08",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune base historiquement complète et vérifiée (registre consulté automatiquement) n'a été accessible pour produire un comptage exact; les résultats publiés ([R1]) attestent d'au moins un cas (2022) mais ne constituent pas un inventaire exhaustif couvrant 1970–2026, d'où l'absence d'une alternative fiable.",
+    "ecart_critere": "L'objet compté (projets visant à abolir/modifier/le protéger du contrôle judiciaire etc. le serment d'allégeance) est identique au critère de résolution; l'écart porte sur l'horizon temporel: la fréquence est un taux historique 1970–2026 ramené à une fenêtre de 10 jours, tandis que la résolution demande l'existence d'un projet présenté spécifiquement dans la 1re session de la 44e législature (fenêtre 2026-12-01→2026-12-11)."
+   }
+  }
+ ],
+ "_reparations": [
+  "question irréparable retirée : La feuille de suivi des projets de loi de la 1re session de "
+ ]
+}
