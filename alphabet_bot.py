@@ -112,7 +112,7 @@ class AlphabetBot(FallTemplateBot2026):
         return g if g[0] != "memoire" else None
 
     def _chaine(self):
-        """0.6.1 : chaîne de recherche du passage (Exa, seconde clé Exa, Tavily, GDELT)."""
+        """0.6.1 : chaîne de recherche du passage (Exa, seconde clé Exa, Keenable, TinyFish, GDELT ; Tavily hors de l ordre par défaut depuis le 2026-12-01)."""
         if getattr(self, "_chaine_", None) is None:
             import alphabet_recherche as ar_
             genre = self._genre_chercheur()
@@ -175,7 +175,7 @@ class AlphabetBot(FallTemplateBot2026):
             return ""
 
     async def _run_research_brut(self, question) -> str:
-        """Recherche générale du bras A (bot modèle). 0.6.1 : si Exa échoue, seconde clé Exa, puis Tavily, GDELT."""
+        """Recherche générale du bras A (bot modèle). 0.6.1 : si Exa échoue, seconde clé Exa, puis Keenable, TinyFish, GDELT (2026-12-01)."""
         try:
             return await super().run_research(question)
         except Exception as e:

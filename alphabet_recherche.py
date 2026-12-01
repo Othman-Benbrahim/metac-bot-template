@@ -1,4 +1,4 @@
-"""Chaîne de recherche (0.6.3) : Exa, puis la seconde clé Exa, puis Tavily, puis TinyFish, puis GDELT.
+"""Chaîne de recherche (0.6.3 ; 2026-12-01) : Exa, puis la seconde clé Exa, puis Keenable, puis TinyFish, puis GDELT.
 
 Chaque requête essaie les moteurs dans l'ordre et s'arrête au premier qui rend un résultat. Un moteur sans clé est
 sauté. Quand la première clé Exa échoue (quota épuisé, erreur), le bot passe à la seconde pour le reste du passage.
@@ -6,7 +6,7 @@ Chaque résultat commence par « [moteur : …] » : le registre sait quel moteu
 
 Ordre modifiable par la variable ALPHABET_RECHERCHE_ORDRE (par défaut « exa,keenable,tinyfish,gdelt » depuis le
 2026-12-01 ; Tavily reste disponible mais hors de l'ordre par défaut).
-Secrets : EXA_API_KEY, EXA_API_KEY_2, TAVILY_API_KEY, TINYFISH_API_KEY ; GDELT n'a pas de clé. (Brave Search, qui exige une carte
+Secrets : EXA_API_KEY, EXA_API_KEY_2, KEENABLE_API_KEY, TINYFISH_API_KEY (TAVILY_API_KEY si Tavily est remis dans l'ordre) ; GDELT n'a pas de clé. (Brave Search, qui exige une carte
 bancaire même en offre gratuite, a été retiré en 0.6.2.)
 """
 from __future__ import annotations
@@ -98,21 +98,35 @@ async def tavily(requete: str, avant: datetime | None = None) -> str:
 
 
 async def keenable(requete: str, avant: datetime | None = None) -> str:
-    """Keenable (2026-12-01, décision de l'auteur : remplace Tavily) : 100 000 requêtes par mois gratuites avec clé ;
-    ses conditions (§11.2 c) permettent de garder les réponses en cache, contrairement à celles de Tavily. Date limite
-    par « published_before » (la veille de la date donnée, comme l'ombre Keenable)."""
-    cle = os.environ.get("KEENABLE_API_KEY")
+    """Keenable (2026-12-01, décision de l'auteur : remplace Tavily) : 100 000 requêtes par mois gratuites avec clé
+    (secret KEENABLE_API_KEY) ; sans clé, le point public nommé, comme l'ombre Keenable. Ses conditions (§11.2 c)
+    permettent de garder les réponses en cache, contrairement à celles de Tavily. Avec une date limite : publiés avant
+    cette date (« published_before ») et, comme pour TinyFish, résultats sans date écartés (anti-fuite)."""
+    cle = (os.environ.get("KEENABLE_API_KEY") or "").strip()
     corps = {"query": requete[:400], "max_results": 8, "mode": "pro"}
     if avant is not None:
         corps["published_before"] = avant.date().isoformat()
+    url, entetes = "https://api.keenable.ai/v1/search", {"Content-Type": "application/json"}
+    if cle:
+        entetes["X-API-Key"] = cle
+    else:
+        url, entetes["X-Keenable-Title"] = url + "/public", "alphabet-bot"
     async with httpx.AsyncClient(timeout=DELAI) as c:
-        r = await c.post("https://api.keenable.ai/v1/search", json=corps,
-                         headers={"X-API-Key": cle, "Content-Type": "application/json"})
+        r = await c.post(url, json=corps, headers=entetes)
         r.raise_for_status()
-        res = r.json().get("results") or []
-    return "\n\n".join(_ligne((x.get("published_at") or "")[:10] or None, x.get("title"), x.get("url"),
-                              _premiere(x, "snippet", "content", "description", "text", "summary") or "")
-                       for x in res if isinstance(x, dict))
+        corps_r = r.json()
+    res = corps_r.get("results") if isinstance(corps_r, dict) else None
+    lignes = []
+    for x in res if isinstance(res, list) else []:
+        if not isinstance(x, dict):
+            continue
+        date = str(x.get("published_at") or "")[:10] or None
+        if avant is not None and (date is None or date >= avant.date().isoformat()):
+            continue
+        extrait = _premiere(x, "snippet", "content", "description", "text", "summary")
+        lignes.append(_ligne(date, str(x.get("title") or ""), str(x.get("url") or ""),
+                             extrait if isinstance(extrait, str) else ""))
+    return "\n\n".join(lignes)
 
 
 def _premiere(x: dict, *cles):
@@ -298,7 +312,8 @@ async def gdelt(requete: str, avant: datetime | None = None) -> str:
                        for x in res)
 
 
-MOTEURS_HTTP = {"keenable": ("KEENABLE_API_KEY", keenable), "tavily": ("TAVILY_API_KEY", tavily),
+MOTEURS_HTTP = {"keenable": (None, keenable),   # sans clé : point public (voir keenable())
+                 "tavily": ("TAVILY_API_KEY", tavily),
                 "tinyfish": ("TINYFISH_API_KEY", tinyfish),
                 "gdelt": (None, gdelt)}
 

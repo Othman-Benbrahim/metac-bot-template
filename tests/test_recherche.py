@@ -134,7 +134,9 @@ class TestsChaine(unittest.TestCase):
 
             def json(self):
                 return {"results": [{"title": "Titre", "url": "https://a/b", "snippet": "extrait",
-                                     "published_at": "2026-10-01T08:00:00Z"}, "pas un dict"]}
+                                     "published_at": "2026-10-01T08:00:00Z"}, "pas un dict",
+                                    {"title": "Sans date", "url": "https://c", "snippet": ["liste"]},
+                                    {"title": "Récent", "url": "https://d", "published_at": 20261101}]}
 
         class Client:
             def __init__(self, *a, **k):
@@ -156,6 +158,13 @@ class TestsChaine(unittest.TestCase):
         self.assertEqual(vu["corps"]["published_before"], "2026-10-15")
         self.assertIn("[2026-10-01] Titre — https://a/b", t)
         self.assertIn("extrait", t)
+        self.assertNotIn("Sans date", t)                           # borné : sans date écarté (anti-fuite)
+        self.assertNotIn("Récent", t)
+        with mock.patch.dict(os.environ, {"KEENABLE_API_KEY": ""}), \
+                mock.patch.object(ar.httpx, "AsyncClient", Client):
+            libre = asyncio.run(ar.keenable("q"))
+        self.assertTrue(vu["url"].endswith("/public"))              # sans clé : point public
+        self.assertIn("Sans date — https://c", libre)
 
 
 
@@ -174,10 +183,6 @@ class TestsCleExa(unittest.TestCase):
         self.assertIn("at capacity", ch.erreurs["exa"])
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class TestsCaptureTavily(unittest.TestCase):
     def test_tavily_jamais_capture(self):
         import tempfile
@@ -186,3 +191,7 @@ class TestsCaptureTavily(unittest.TestCase):
             with mock.patch.object(cr, "DOSSIER", __import__("pathlib").Path(d)):
                 self.assertIsNone(cr.capturer(object(), "[moteur : tavily]\n[2026-11-01] t — https://x\ne"))
                 self.assertEqual(list(__import__("pathlib").Path(d).iterdir()), [])
+
+
+if __name__ == "__main__":
+    unittest.main()
