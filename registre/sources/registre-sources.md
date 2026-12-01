@@ -34,7 +34,7 @@ Par catégorie : presse ou autre 2222, officiel 149, académique 46, réseau soc
 | 26 | jamestown.org | presse ou autre | 11 | 21 | autre 16, recherche 5 |  |
 | 27 | npr.org | presse ou autre | 11 | 13 | autre 7, recherche 5, signal 1 |  |
 | 28 | forbes.com | presse ou autre | 10 | 48 | signal 16, autre 14, flux 10, recherche 8 | oui |
-| 29 | economictimes.indiatimes.com | presse ou autre | 9 | 47 | signal 14, recherche 13, flux 10, autre 10 | oui |
+| 29 | economictimes.indiatimes.com | presse ou autre | 9 | 47 | signal 14, recherche 13, autre 10, flux 10 | oui |
 | 30 | eco3min.fr | presse ou autre | 9 | 31 | autre 31 |  |
 | 31 | politico.eu | presse ou autre | 9 | 29 | autre 14, flux 9, recherche 6 |  |
 | 32 | cnn.com | presse ou autre | 9 | 22 | autre 13, recherche 7, signal 2 |  |
@@ -83,13 +83,13 @@ Par catégorie : presse ou autre 2222, officiel 149, académique 46, réseau soc
 | 75 | theconversation.com | presse ou autre | 5 | 16 | flux 9, recherche 4, autre 3 |  |
 | 76 | thenationalnews.com | presse ou autre | 5 | 16 | autre 11, signal 3, recherche 2 |  |
 | 77 | cboe.com | presse ou autre | 5 | 11 | autre 11 |  |
-| 78 | euronews.com | presse ou autre | 5 | 9 | recherche 4, autre 3, signal 2 |  |
-| 79 | everycrsreport.com | presse ou autre | 5 | 9 | autre 5, recherche 4 |  |
-| 80 | businessinsider.com | presse ou autre | 5 | 8 | recherche 4, signal 2, autre 2 |  |
-| 81 | linkedin.com | réseau social | 5 | 8 | autre 8 |  |
-| 82 | openai.com | presse ou autre | 5 | 7 | recherche 5, flux 1, autre 1 | oui |
-| 83 | pbs.org | presse ou autre | 5 | 6 | autre 3, recherche 3 |  |
-| 84 | snopes.com | presse ou autre | 5 | 6 | recherche 5, autre 1 |  |
+| 78 | everycrsreport.com | presse ou autre | 5 | 9 | autre 5, recherche 4 |  |
+| 79 | euronews.com | presse ou autre | 5 | 9 | recherche 4, autre 3, signal 2 |  |
+| 80 | linkedin.com | réseau social | 5 | 8 | autre 8 |  |
+| 81 | businessinsider.com | presse ou autre | 5 | 8 | recherche 4, autre 2, signal 2 |  |
+| 82 | openai.com | presse ou autre | 5 | 7 | recherche 5, autre 1, flux 1 | oui |
+| 83 | snopes.com | presse ou autre | 5 | 6 | recherche 5, autre 1 |  |
+| 84 | pbs.org | presse ou autre | 5 | 6 | autre 3, recherche 3 |  |
 | 85 | thesoufancenter.org | presse ou autre | 5 | 6 | recherche 4, autre 2 |  |
 | 86 | cmarmitage.substack.com | blog | 5 | 5 | recherche 5 |  |
 | 87 | thehindu.com | presse ou autre | 4 | 66 | signal 29, autre 14, recherche 13, flux 10 | oui |
@@ -106,39 +106,39 @@ Par catégorie : presse ou autre 2222, officiel 149, académique 46, réseau soc
 | 98 | la1ere.franceinfo.fr | presse ou autre | 4 | 10 | autre 10 |  |
 | 99 | amnesty.org | presse ou autre | 4 | 9 | autre 7, recherche 2 |  |
 | 100 | libertystreeteconomics.newyorkfed.org | presse ou autre | 4 | 9 | autre 9 |  |
-| 101 | fool.com | presse ou autre | 4 | 8 | autre 6, recherche 1, signal 1 |  |
+| 101 | fool.com | presse ou autre | 4 | 8 | autre 6, signal 1, recherche 1 |  |
 | 102 | esm.europa.eu | officiel | 4 | 8 | autre 8 |  |
 | 103 | oecd.org | officiel | 4 | 8 | autre 8 |  |
 | 104 | wolfstreet.com | presse ou autre | 4 | 7 | autre 7 |  |
 | 105 | independent.co.uk | presse ou autre | 4 | 6 | autre 3, recherche 2, signal 1 |  |
-| 106 | algemeiner.com | presse ou autre | 4 | 6 | recherche 5, signal 1 |  |
-| 107 | ria.ru | presse ou autre | 4 | 6 | recherche 6 |  |
-| 108 | turkishminute.com | presse ou autre | 4 | 6 | recherche 6 |  |
-| 109 | ssga.com | presse ou autre | 4 | 6 | autre 6 |  |
-| 110 | suerf.org | presse ou autre | 4 | 6 | autre 6 |  |
-| 111 | timesofisrael.com | presse ou autre | 4 | 5 | recherche 4, flux 1 |  |
+| 106 | ssga.com | presse ou autre | 4 | 6 | autre 6 |  |
+| 107 | suerf.org | presse ou autre | 4 | 6 | autre 6 |  |
+| 108 | algemeiner.com | presse ou autre | 4 | 6 | recherche 5, signal 1 |  |
+| 109 | ria.ru | presse ou autre | 4 | 6 | recherche 6 |  |
+| 110 | turkishminute.com | presse ou autre | 4 | 6 | recherche 6 |  |
+| 111 | cambridge.org | presse ou autre | 4 | 5 | autre 5 |  |
 | 112 | stimson.org | groupe de réflexion | 4 | 5 | recherche 4, autre 1 |  |
-| 113 | cambridge.org | presse ou autre | 4 | 5 | autre 5 |  |
+| 113 | timesofisrael.com | presse ou autre | 4 | 5 | recherche 4, flux 1 |  |
 | 114 | tickeron.com | presse ou autre | 4 | 5 | autre 5 |  |
-| 115 | newarab.com | presse ou autre | 4 | 4 | autre 2, recherche 2 |  |
-| 116 | fifa.com | presse ou autre | 4 | 4 | autre 3, recherche 1 |  |
-| 117 | polisobserver.substack.com | blog | 4 | 4 | recherche 4 |  |
-| 118 | eurovisionworld.com | presse ou autre | 4 | 4 | recherche 4 |  |
-| 119 | news-pravda.com | presse ou autre | 4 | 4 | recherche 4 |  |
-| 120 | cryptoslate.com | presse ou autre | 4 | 4 | recherche 4 |  |
-| 121 | osw.waw.pl | presse ou autre | 4 | 4 | recherche 4 |  |
-| 122 | forecast.agenticlearning.ai | presse ou autre | 4 | 4 | recherche 4 |  |
-| 123 | marketbeat.com | presse ou autre | 4 | 4 | autre 4 |  |
-| 124 | osac.gov | officiel | 4 | 4 | autre 4 |  |
+| 115 | marketbeat.com | presse ou autre | 4 | 4 | autre 4 |  |
+| 116 | osac.gov | officiel | 4 | 4 | autre 4 |  |
+| 117 | newarab.com | presse ou autre | 4 | 4 | autre 2, recherche 2 |  |
+| 118 | fifa.com | presse ou autre | 4 | 4 | autre 3, recherche 1 |  |
+| 119 | polisobserver.substack.com | blog | 4 | 4 | recherche 4 |  |
+| 120 | eurovisionworld.com | presse ou autre | 4 | 4 | recherche 4 |  |
+| 121 | news-pravda.com | presse ou autre | 4 | 4 | recherche 4 |  |
+| 122 | cryptoslate.com | presse ou autre | 4 | 4 | recherche 4 |  |
+| 123 | osw.waw.pl | presse ou autre | 4 | 4 | recherche 4 |  |
+| 124 | forecast.agenticlearning.ai | presse ou autre | 4 | 4 | recherche 4 |  |
 | 125 | whitehouse.gov | officiel | 3 | 118 | autre 116, recherche 2 |  |
 | 126 | france24.com | presse ou autre | 3 | 93 | autre 38, flux 28, signal 26, recherche 1 | oui |
 | 127 | investinglive.com | presse ou autre | 3 | 77 | autre 40, signal 36, flux 1 | oui |
 | 128 | atlanticcouncil.org | groupe de réflexion | 3 | 39 | autre 22, recherche 16, flux 1 | oui |
-| 129 | rfi.fr | presse ou autre | 3 | 27 | flux 19, signal 4, autre 4 | oui |
+| 129 | rfi.fr | presse ou autre | 3 | 27 | flux 19, autre 4, signal 4 | oui |
 | 130 | hiringlab.indeed.com | presse ou autre | 3 | 25 | autre 25 |  |
 | 131 | elpais.com | presse ou autre | 3 | 18 | autre 11, signal 6, recherche 1 |  |
-| 132 | rnz.co.nz | presse ou autre | 3 | 16 | flux 9, autre 6, signal 1 |  |
-| 133 | stcatharinesstandard.ca | presse ou autre | 3 | 16 | autre 16 |  |
+| 132 | stcatharinesstandard.ca | presse ou autre | 3 | 16 | autre 16 |  |
+| 133 | rnz.co.nz | presse ou autre | 3 | 16 | flux 9, autre 6, signal 1 |  |
 | 134 | minnpost.com | presse ou autre | 3 | 14 | autre 14 |  |
 | 135 | infobae.com | presse ou autre | 3 | 14 | autre 13, signal 1 |  |
 | 136 | rollcall.com | presse ou autre | 3 | 11 | autre 11 |  |
@@ -152,7 +152,7 @@ Par catégorie : presse ou autre 2222, officiel 149, académique 46, réseau soc
 | 144 | infomoney.com.br | presse ou autre | 3 | 7 | autre 7 |  |
 | 145 | banque-france.fr | presse ou autre | 3 | 7 | autre 7 |  |
 | 146 | rpc.cfainstitute.org | presse ou autre | 3 | 7 | autre 7 |  |
-| 147 | aol.com | presse ou autre | 3 | 6 | autre 4, recherche 1, signal 1 |  |
+| 147 | aol.com | presse ou autre | 3 | 6 | autre 4, signal 1, recherche 1 |  |
 | 148 | elpais.com.uy | presse ou autre | 3 | 6 | autre 6 |  |
 | 149 | advisorperspectives.com | presse ou autre | 3 | 6 | autre 6 |  |
 | 150 | lens.civicus.org | presse ou autre | 3 | 6 | autre 6 |  |
