@@ -224,7 +224,7 @@ registre montre qu'il améliore le score.
 **Recherche (0.6.1 à 0.6.3)** : chaque requête essaie, dans l'ordre, Exa (première clé, puis seconde clé
 `EXA_API_KEY_2` quand la première échoue, pour le reste du passage), Tavily (`TAVILY_API_KEY`), TinyFish (`TINYFISH_API_KEY`, gratuit, sans carte), puis GDELT (sans
 clé). Un moteur sans clé est sauté ; l'ordre se change par la variable `ALPHABET_RECHERCHE_ORDRE`
-(`exa,tavily,tinyfish,gdelt` par défaut). TinyFish ne sait pas borner par date : quand une date limite
+(`exa,keenable,tinyfish,gdelt` par défaut). TinyFish ne sait pas borner par date : quand une date limite
 s'applique, il ne garde que les résultats datés et antérieurs. Brave Search, qui exige une carte bancaire même en offre gratuite, a été retiré. Chaque recherche du registre porte son `moteur`. La
 recherche générale du bras A suit le même secours. Les tests rétrospectifs n'utilisent qu'Exa et GDELT, les deux
 qu'on sait borner à une date passée.

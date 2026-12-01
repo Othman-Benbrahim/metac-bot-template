@@ -22,11 +22,24 @@ logger = logging.getLogger(__name__)
 DOSSIER = Path(os.environ.get("ALPHABET_CAPTURE_DOSSIER", "cache/recherche-tournoi"))
 
 
+def capture_utilisable(ligne: dict) -> bool:
+    """2026-12-02 (décision de l'auteur, 0 h 07) : les captures Tavily déjà gardées (87 au 2026-12-01) restent dans le
+    registre, le cache et l'archive, pour ne pas trouer l'historique, mais ne servent plus à rien : tout banc ou
+    rejeu qui lit les captures doit passer par ce filtre."""
+    t = ligne.get("trace") if isinstance(ligne.get("trace"), dict) else {}
+    return "tavily" not in str(t.get("moteur") or ligne.get("moteur") or "").lower()
+
+
 def capturer(question, texte: str) -> str | None:
     """Gèle le texte lu pour cette question et ce passage ; rend le nom du fichier, ou None. Jamais d'exception."""
     try:
         import alphabet_pipeline as ap
         import trace_recherche as tr
+        from alphabet_recherche import moteur_de
+        if moteur_de(texte or "") == "tavily":
+            # 2026-12-01 : les conditions de Tavily interdisent de stocker ou mettre en cache ses résultats, même en
+            # partie (Search API Agreement, restrictions 1 et 13) : rien n'est gelé ni noté pour ces recherches.
+            return None
         qid = str(getattr(question, "id_of_question", None) or getattr(question, "id_of_post", None)
                   or getattr(question, "page_url", ""))
         maintenant = datetime.now(timezone.utc)
