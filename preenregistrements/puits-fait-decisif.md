@@ -30,3 +30,18 @@ Les questions Metaculus binaires résolues sur lesquelles le bot a publié, dont
 - Peu de questions au début ; le puits est jeune (collecte complète depuis le 27/11).
 
 Conflit d'intérêts déclaré : la procédure est rédigée par un modèle d'Anthropic.
+
+## Avenant 1 (2026-12-01, 8 h 49, décision de l'auteur) : l'issue était-elle envisagée ?
+Origine : veille Snowden du 01/12 (une mise à jour bayésienne ne fait pas naître une hypothèse absente au départ).
+**But fixé par l'auteur : améliorer les scénarios de raisonnement pour les intégrer au processus, pas juger le bot.**
+Ajouté à l'étape 2, pour **toutes** les questions lues (gagnées comme perdues), avant de lire le puits :
+5. **Issue envisagée ?** Le raisonnement posté (`--forecaster`, un ou deux prévisionnistes) évoquait-il le chemin par
+   lequel la question s'est réellement résolue ? **oui** (nommé et pesé), **évoqué** (cité sans être pesé), **non**.
+6. **Si « évoqué » ou « non » : le scénario manquant**, en une ligne générique réutilisable, sans le nom de la question
+   (par exemple « report administratif de l'échéance », « annonce faite par un tiers et non par l'acteur nommé »,
+   « résolution sur un détail du critère »). Ces lignes forment une **liste de scénarios candidats**.
+
+Usage : la liste est relue avec l'auteur à chaque revue. Un scénario qui revient sur plusieurs questions devient une
+proposition d'**ajout aux scénarios du raisonnement** (par exemple une liste de chemins à vérifier dans la consigne du
+prévisionniste). Cet ajout touche la prévision postée : décision de l'auteur, essai scellé, relecture indépendante. La
+part de « non » est rapportée sans seuil ni conclusion sur la qualité du bot.
