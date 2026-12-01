@@ -1,0 +1,166 @@
+{
+ "candidats": [
+  "CRO@13",
+  "EME@13",
+  "INC@13"
+ ],
+ "contre_candidate": [
+  "INC@13"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CRO@13": "[marqueur_non_rempli] Aucun élément trouvé ne fournit la série datée et mesurée requise pour établir une hausse dont le taux dépend du niveau (marqueur observable de CROISSANCE). Les sources décrivent mobilisations ponctuelles et annonces partisanes mais pas une 'extension mesurée' vérifiable.",
+  "EME@13": "[contredit] A7 : contre-observation substantielle sur une lecture f",
+  "INC@13": "[contredit] A7 : contre-observation substantielle sur une lecture f"
+ },
+ "_categories_rejet": {
+  "CRO@13": "marqueur_non_rempli",
+  "EME@13": "contredit",
+  "INC@13": "contredit"
+ },
+ "_details_rejet": {
+  "CRO@13": {
+   "fait_attendu": "une série datée (au moins 3 points) montrant une hausse de la mobilisation ou d'une grandeur analogue avec estimation du taux d'accroissement.",
+   "extrait_proche": null
+  }
+ },
+ "etat": "",
+ "disponible_le": "2026-12-01",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@13"
+   ],
+   "requete": "instances where a large ruling-party parliamentary majority in South Korea successfully passed impeachment motions against senior officials or judges 1990..2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@13"
+   ],
+   "requete": "cases where a ruling-party majority in South Korea considered or announced impeachment but failed to pass the motion 1990..2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@13",
+    "EME@13"
+   ],
+   "requete": "comparative cases in South Korea where ruling-party seat majority (parliamentary arithmetic) versus grassroots/judiciary mobilization determined whether an impeachment motion against a judge or judicial officer was passed 1990..2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@13"
+   ],
+   "requete": "instances where collective action or mobilization by the judiciary (judges' conferences, court presidents' statements, mass internal meetings) affected the outcome of impeachment efforts in South Korea 2000..2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@13"
+   ],
+   "requete": "cases in South Korea where strong judiciary mobilization occurred but did not prevent an impeachment vote or did not result in the motion being dropped 2000..2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@13",
+    "INC@13"
+   ],
+   "requete": "comparative evidence whether judiciary mobilization or public opinion/uncertainty had more influence on National Assembly decisions about impeachments in South Korea 2000..2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@13"
+   ],
+   "requete": "cases where public opinion levels or uncertainty (polling majorities for/against impeachment) correlated with National Assembly decisions to bring and pass impeachment motions in South Korea 1995..2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@13"
+   ],
+   "requete": "cases in South Korea where public opinion opposed impeachment but the Assembly nonetheless passed an impeachment resolution, or where public support existed but Assembly did not act 1995..2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@13",
+    "INC@13"
+   ],
+   "requete": "comparative evidence of whether parliamentary majority strength or public-opinion dynamics were decisive in South Korean impeachment votes against public officials 1990..2026",
+   "executee": true,
+   "date_execution": "2026-12-01"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@13 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "La question sera résolue OUI si, à 23:59 KST le 2026-12-11, l'Assemblée nationale n'a pas adopté une motion d'impeachment suspendant Cho Hee-dae ET Cho Hee-dae n'a pas quitté effectivement le poste (démission, révocation, décès, mise à la retraite anticipée, ou autre cessation effective).",
+   "source_resolution": {
+    "emetteur": "Assemblée nationale de la République de Corée (National Assembly of the Republic of Korea)",
+    "document": "procès-verbal officiel (roll-call) de la séance de vote sur la motion d'impeachment; à défaut, communiqué officiel de l'Assemblée nationale ou dépêche d'agence citant le résultat du vote",
+    "regle_ambiguite": "Un vote « adopté » requiert la majorité de l'ensemble des 300 membres (Article 65(2) de la Constitution). Les horaires sont en KST (UTC+9). Si l'Assemblée n'a pas adopté une motion majoritaire ou si aucun acte officiel de cessation n'est rapporté par l'Assemblée/la Cour suprême, la résolution est OUI."
+   },
+   "vue_exterieure": {
+    "frequence": 0.0005537,
+    "classe_de_reference": "les cas où le titulaire du poste de Chief Justice (président) de la Cour suprême de la République de Corée cesse d'exercer ses fonctions avant une date donnée, soit parce que l'Assemblée nationale a adopté une motion d'impeachment le suspendant, soit parce qu'il/qu'elle a quitté le poste (démission, décès, révocation, mise à la retraite anticipée ou autre cessation effective d'exercice).",
+    "source": "Wikidata — page Q277239 (liste des titulaires du poste « Chief Justice of South Korea')",
+    "periode": "1999-2026",
+    "disponible_le": "2026-12-01",
+    "classe_alternative": {
+     "frequence": null,
+     "classe_de_reference": "les cas où le titulaire du poste de Chief Justice de la Cour suprême de Corée cesse d'exercer ses fonctions (impeachment adopté par l'Assemblée nationale OU toute autre cessation effective) comptés à partir des archives officielles consolidées 1948–2026",
+     "source": "Registre officiel consolidé : liste historique des Chief Justices publiée par la Cour suprême de la République de Corée + procès-verbaux (roll-call) de l'Assemblée nationale",
+     "pourquoi_ecartee": "La source alternative (registres officiels de la Cour suprême et procès-verbaux de l'Assemblée nationale) serait la base la plus exacte pour appliquer strictement la classe imposée sur 1948–2026, mais ces jeux de données consolidés et accessibles machine‑readables n'étaient pas fournis ici ; Wikidata, bien que partiel avant 1999 et n'enregistrant pas explicitement les votes d'impeachment qui ne provoquent pas immédiatement une sortie de fonction, reste le seul registre exploitable dans les sources fournies."
+    },
+    "ecart_critere": "Wikidata enregistre directement les dates de fin de mandat (donc détecte les cessations effectives de fonction — composante (b) du critère) mais ne recense pas systématiquement les votes d'impeachment adoptés par l'Assemblée nationale qui suspendraient le titulaire sans changement immédiat de titulaire (composante (a)); par ailleurs la période couverte par la source retenue (1999–2026) est plus courte que la période imposée (1948–2026)."
+   }
+  }
+ ],
+ "_reparations": [
+  "EME@13 : mot non retenu ([contredit] A7 : contre-observation substantielle sur une lecture f)",
+  "INC@13 : mot non retenu ([contredit] A7 : contre-observation substantielle sur une lecture f)",
+  "question irréparable retirée : La National Judges' Representatives Conference adoptera-t-el",
+  "liaison retirée, mot absent de l'état : EME@13 appui INC@13"
+ ],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "INC@13",
+   "vers": "cible",
+   "extrait": "meeting the constitutional simple majority requirement of 151 votes for impeaching the Prime Minister and triggering immediate suspension.",
+   "source": "https://grokipedia.com/page/impeachment_of_han_duck_soo"
+  },
+  {
+   "instruction": "lien",
+   "de": "EME@13",
+   "vers": "cible",
+   "extrait": "Park's presidential powers and duties are suspended for the duration of the impeachment trial",
+   "source": "https://en.wikipedia.org/w/index.php?title=Impeachment_of_Park_Geun-hye&useparsoid=0"
+  }
+ ]
+}
