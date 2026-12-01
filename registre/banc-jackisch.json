@@ -1,0 +1,36 @@
+{
+ "calcule_le": "2026-12-01T23:52+00:00",
+ "rapide_exploratoire": {
+  "n": 131,
+  "perte_log": {
+   "B": 0.5162,
+   "I": 0.5097,
+   "FIXE_lin": 0.5067,
+   "FIXE_log": 0.5052,
+   "VAR_lin": 0.5052,
+   "VAR_log": 0.5036
+  },
+  "C_moyen": 0.331,
+  "VAR_log_moins_FIXE_log": {
+   "diff": -0.0016,
+   "ic95": [
+    -0.0108,
+    0.0014
+   ],
+   "jeux": 9
+  },
+  "VAR_log_moins_B": {
+   "diff": -0.0126,
+   "ic95": [
+    -0.0194,
+    0.0131
+   ],
+   "jeux": 9
+  },
+  "correlation_C_erreur_I": -0.013
+ },
+ "neuf_decisionnel": {
+  "n": 0
+ },
+ "critere": "neuf : VAR_log − FIXE_log, IC 95 % par blocs de jeu entièrement sous 0"
+}
