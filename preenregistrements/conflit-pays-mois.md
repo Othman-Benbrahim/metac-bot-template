@@ -53,3 +53,7 @@ est connue avant janvier de cette année (mois t ≤ décembre de l'année préc
 - Non atteint → la matrice d'enchaînements reste la référence ; pas de nouvel essai sur ces données.
 Un seul passage. Relance seulement sur erreur de mesure prouvée, consignée ici avant. Aucun coût (processeur seul).
 Conflit d'intérêts déclaré : procédure rédigée par un modèle d'Anthropic.
+
+Précision avant calcul (0 h 45, contrôle du panneau sans modèle) : 126 pays ont des événements dans la source
+« historique » (les 4 autres n'apparaissent que dans les événements candidats 2026, exclus) ; tous ont des voisins
+connus ; 55 818 lignes pays-mois (1989-01 à 2025-11 pour les variables).
