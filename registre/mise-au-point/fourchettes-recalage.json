@@ -1,0 +1,288 @@
+{
+ "preenregistrement": "preenregistrements/fourchettes-recalage-continu.md",
+ "ensemble": {
+  "7 j": {
+   "normal": {
+    "n": 2148,
+    "couverture_80": 0.7491,
+    "couverture_60": 0.5754,
+    "sous_0_1": 0.1122,
+    "au_dessus_0_9": 0.1387,
+    "pinball_moyen": 0.016734
+   },
+   "recale": {
+    "n": 2148,
+    "couverture_80": 0.8073,
+    "couverture_60": 0.5945,
+    "sous_0_1": 0.0838,
+    "au_dessus_0_9": 0.1089,
+    "pinball_moyen": 0.016766
+   },
+   "difference_pinball": {
+    "moyenne": 3.2e-05,
+    "ic95": [
+     -4.1e-05,
+     0.00011
+    ]
+   },
+   "critere_horizon": false
+  },
+  "14 j": {
+   "normal": {
+    "n": 2148,
+    "couverture_80": 0.7649,
+    "couverture_60": 0.5782,
+    "sous_0_1": 0.1071,
+    "au_dessus_0_9": 0.128,
+    "pinball_moyen": 0.023285
+   },
+   "recale": {
+    "n": 2148,
+    "couverture_80": 0.8142,
+    "couverture_60": 0.6024,
+    "sous_0_1": 0.0833,
+    "au_dessus_0_9": 0.1024,
+    "pinball_moyen": 0.023344
+   },
+   "difference_pinball": {
+    "moyenne": 5.9e-05,
+    "ic95": [
+     -4.4e-05,
+     0.00017
+    ]
+   },
+   "critere_horizon": false
+  }
+ },
+ "actifs": {
+  "CBBTCUSD": {
+   "7 j": {
+    "normal": {
+     "n": 358,
+     "couverture_80": 0.7486,
+     "couverture_60": 0.6117,
+     "sous_0_1": 0.1089,
+     "au_dessus_0_9": 0.1425,
+     "pinball_moyen": 0.024477
+    },
+    "recale": {
+     "n": 358,
+     "couverture_80": 0.7989,
+     "couverture_60": 0.6201,
+     "sous_0_1": 0.0866,
+     "au_dessus_0_9": 0.1145,
+     "pinball_moyen": 0.02454
+    }
+   },
+   "14 j": {
+    "normal": {
+     "n": 358,
+     "couverture_80": 0.7486,
+     "couverture_60": 0.5754,
+     "sous_0_1": 0.1117,
+     "au_dessus_0_9": 0.1397,
+     "pinball_moyen": 0.035034
+    },
+    "recale": {
+     "n": 358,
+     "couverture_80": 0.7821,
+     "couverture_60": 0.6006,
+     "sous_0_1": 0.0922,
+     "au_dessus_0_9": 0.1257,
+     "pinball_moyen": 0.035124
+    }
+   }
+  },
+  "CBETHUSD": {
+   "7 j": {
+    "normal": {
+     "n": 358,
+     "couverture_80": 0.7626,
+     "couverture_60": 0.6089,
+     "sous_0_1": 0.1034,
+     "au_dessus_0_9": 0.1341,
+     "pinball_moyen": 0.0326
+    },
+    "recale": {
+     "n": 358,
+     "couverture_80": 0.7933,
+     "couverture_60": 0.6201,
+     "sous_0_1": 0.0894,
+     "au_dessus_0_9": 0.1173,
+     "pinball_moyen": 0.032766
+    }
+   },
+   "14 j": {
+    "normal": {
+     "n": 358,
+     "couverture_80": 0.7402,
+     "couverture_60": 0.5838,
+     "sous_0_1": 0.1201,
+     "au_dessus_0_9": 0.1397,
+     "pinball_moyen": 0.046133
+    },
+    "recale": {
+     "n": 358,
+     "couverture_80": 0.7793,
+     "couverture_60": 0.6006,
+     "sous_0_1": 0.0978,
+     "au_dessus_0_9": 0.1229,
+     "pinball_moyen": 0.046337
+    }
+   }
+  },
+  "DCOILBRENTEU": {
+   "7 j": {
+    "normal": {
+     "n": 358,
+     "couverture_80": 0.743,
+     "couverture_60": 0.5642,
+     "sous_0_1": 0.1397,
+     "au_dessus_0_9": 0.1173,
+     "pinball_moyen": 0.019417
+    },
+    "recale": {
+     "n": 358,
+     "couverture_80": 0.8101,
+     "couverture_60": 0.5754,
+     "sous_0_1": 0.1034,
+     "au_dessus_0_9": 0.0866,
+     "pinball_moyen": 0.019568
+    }
+   },
+   "14 j": {
+    "normal": {
+     "n": 358,
+     "couverture_80": 0.7486,
+     "couverture_60": 0.5894,
+     "sous_0_1": 0.1257,
+     "au_dessus_0_9": 0.1257,
+     "pinball_moyen": 0.026844
+    },
+    "recale": {
+     "n": 358,
+     "couverture_80": 0.8045,
+     "couverture_60": 0.6089,
+     "sous_0_1": 0.1034,
+     "au_dessus_0_9": 0.0922,
+     "pinball_moyen": 0.027121
+    }
+   }
+  },
+  "NASDAQCOM": {
+   "7 j": {
+    "normal": {
+     "n": 358,
+     "couverture_80": 0.7291,
+     "couverture_60": 0.5391,
+     "sous_0_1": 0.1145,
+     "au_dessus_0_9": 0.1564,
+     "pinball_moyen": 0.009443
+    },
+    "recale": {
+     "n": 358,
+     "couverture_80": 0.8268,
+     "couverture_60": 0.5615,
+     "sous_0_1": 0.0642,
+     "au_dessus_0_9": 0.1089,
+     "pinball_moyen": 0.009364
+    }
+   },
+   "14 j": {
+    "normal": {
+     "n": 358,
+     "couverture_80": 0.7793,
+     "couverture_60": 0.5503,
+     "sous_0_1": 0.0894,
+     "au_dessus_0_9": 0.1313,
+     "pinball_moyen": 0.012635
+    },
+    "recale": {
+     "n": 358,
+     "couverture_80": 0.8352,
+     "couverture_60": 0.5754,
+     "sous_0_1": 0.067,
+     "au_dessus_0_9": 0.0978,
+     "pinball_moyen": 0.012546
+    }
+   }
+  },
+  "SP500": {
+   "7 j": {
+    "normal": {
+     "n": 358,
+     "couverture_80": 0.7682,
+     "couverture_60": 0.5503,
+     "sous_0_1": 0.095,
+     "au_dessus_0_9": 0.1369,
+     "pinball_moyen": 0.007351
+    },
+    "recale": {
+     "n": 358,
+     "couverture_80": 0.8184,
+     "couverture_60": 0.5754,
+     "sous_0_1": 0.0726,
+     "au_dessus_0_9": 0.1089,
+     "pinball_moyen": 0.00729
+    }
+   },
+   "14 j": {
+    "normal": {
+     "n": 358,
+     "couverture_80": 0.7849,
+     "couverture_60": 0.5838,
+     "sous_0_1": 0.0922,
+     "au_dessus_0_9": 0.1229,
+     "pinball_moyen": 0.009707
+    },
+    "recale": {
+     "n": 358,
+     "couverture_80": 0.8352,
+     "couverture_60": 0.6201,
+     "sous_0_1": 0.0698,
+     "au_dessus_0_9": 0.095,
+     "pinball_moyen": 0.00961
+    }
+   }
+  },
+  "DJIA": {
+   "7 j": {
+    "normal": {
+     "n": 358,
+     "couverture_80": 0.743,
+     "couverture_60": 0.5782,
+     "sous_0_1": 0.1117,
+     "au_dessus_0_9": 0.1453,
+     "pinball_moyen": 0.007116
+    },
+    "recale": {
+     "n": 358,
+     "couverture_80": 0.7961,
+     "couverture_60": 0.6145,
+     "sous_0_1": 0.0866,
+     "au_dessus_0_9": 0.1173,
+     "pinball_moyen": 0.007068
+    }
+   },
+   "14 j": {
+    "normal": {
+     "n": 358,
+     "couverture_80": 0.7877,
+     "couverture_60": 0.5866,
+     "sous_0_1": 0.1034,
+     "au_dessus_0_9": 0.1089,
+     "pinball_moyen": 0.009357
+    },
+    "recale": {
+     "n": 358,
+     "couverture_80": 0.8492,
+     "couverture_60": 0.6089,
+     "sous_0_1": 0.0698,
+     "au_dessus_0_9": 0.081,
+     "pinball_moyen": 0.009322
+    }
+   }
+  }
+ },
+ "critere_remplacement_atteint": false
+}
