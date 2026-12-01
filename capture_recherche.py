@@ -27,6 +27,11 @@ def capturer(question, texte: str) -> str | None:
     try:
         import alphabet_pipeline as ap
         import trace_recherche as tr
+        from alphabet_recherche import moteur_de
+        if moteur_de(texte or "") == "tavily":
+            # 2026-12-01 : les conditions de Tavily interdisent de stocker ou mettre en cache ses résultats, même en
+            # partie (Search API Agreement, restrictions 1 et 13) : rien n'est gelé ni noté pour ces recherches.
+            return None
         qid = str(getattr(question, "id_of_question", None) or getattr(question, "id_of_post", None)
                   or getattr(question, "page_url", ""))
         maintenant = datetime.now(timezone.utc)

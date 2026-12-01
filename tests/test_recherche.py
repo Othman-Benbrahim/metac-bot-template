@@ -18,7 +18,7 @@ import alphabet_recherche as ar  # noqa: E402
 
 class TestsChaine(unittest.TestCase):
     def test_bascule_seconde_cle_puis_moteurs(self):
-        env = {"EXA_API_KEY": "k1", "EXA_API_KEY_2": "k2", "TAVILY_API_KEY": "t"}
+        env = {"EXA_API_KEY": "k1", "EXA_API_KEY_2": "k2", "KEENABLE_API_KEY": "kn"}
         vues = []
 
         async def exa(q):
@@ -37,13 +37,14 @@ class TestsChaine(unittest.TestCase):
         async def exa_mort(q):
             raise RuntimeError("402")
 
-        async def tavily(q, avant=None):
+        async def keenable(q, avant=None):
             return "[2026-11-01] titre — https://x\nextrait"
         ch = ar.Chaine(exa_mort, dict(env, EXA_API_KEY_2=""))
-        with mock.patch.dict(ar.MOTEURS_HTTP, {"tavily": ("TAVILY_API_KEY", tavily)}):
+        with mock.patch.dict(ar.MOTEURS_HTTP, {"keenable": ("KEENABLE_API_KEY", keenable)}):
             t = asyncio.run(ch.chercher("q"))
-        self.assertTrue(t.startswith("[moteur : tavily]"))
-        self.assertEqual(ar.moteur_de(t), "tavily")
+        self.assertTrue(t.startswith("[moteur : keenable]"))   # 2026-12-01 : Keenable remplace Tavily par défaut
+        self.assertEqual(ar.moteur_de(t), "keenable")
+        self.assertNotIn("tavily", ar.ORDRE_DEFAUT)
         self.assertNotIn("brave", ar.MOTEURS_HTTP)                 # 0.6.2 : Brave retiré
 
     def test_sans_cle_saute_et_tout_echoue(self):
@@ -122,7 +123,39 @@ class TestsChaine(unittest.TestCase):
         self.assertIn("Ancien — u1", borne)
         self.assertNotIn("Récent", borne)
         self.assertNotIn("Sans date", borne)                       # pas de date : écarté quand on borne
-        self.assertEqual(ar.ORDRE_DEFAUT, "exa,tavily,tinyfish,gdelt")
+        self.assertEqual(ar.ORDRE_DEFAUT, "exa,keenable,tinyfish,gdelt")
+
+    def test_keenable_lit_et_borne(self):
+        vu = {}
+
+        class Rep:
+            def raise_for_status(self):
+                pass
+
+            def json(self):
+                return {"results": [{"title": "Titre", "url": "https://a/b", "snippet": "extrait",
+                                     "published_at": "2026-10-01T08:00:00Z"}, "pas un dict"]}
+
+        class Client:
+            def __init__(self, *a, **k):
+                pass
+
+            async def __aenter__(self):
+                return self
+
+            async def __aexit__(self, *a):
+                pass
+
+            async def post(self, url, json=None, headers=None):
+                vu.update(url=url, corps=json, entetes=headers)
+                return Rep()
+        with mock.patch.dict(os.environ, {"KEENABLE_API_KEY": "kn"}), \
+                mock.patch.object(ar.httpx, "AsyncClient", Client):
+            t = asyncio.run(ar.keenable("q", datetime(2026, 10, 15, tzinfo=timezone.utc)))
+        self.assertEqual(vu["entetes"]["X-API-Key"], "kn")
+        self.assertEqual(vu["corps"]["published_before"], "2026-10-15")
+        self.assertIn("[2026-10-01] Titre — https://a/b", t)
+        self.assertIn("extrait", t)
 
 
 
@@ -143,3 +176,13 @@ class TestsCleExa(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestsCaptureTavily(unittest.TestCase):
+    def test_tavily_jamais_capture(self):
+        import tempfile
+        import capture_recherche as cr
+        with tempfile.TemporaryDirectory() as d:
+            with mock.patch.object(cr, "DOSSIER", __import__("pathlib").Path(d)):
+                self.assertIsNone(cr.capturer(object(), "[moteur : tavily]\n[2026-11-01] t — https://x\ne"))
+                self.assertEqual(list(__import__("pathlib").Path(d).iterdir()), [])

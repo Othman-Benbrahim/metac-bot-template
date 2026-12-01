@@ -4,7 +4,8 @@ Chaque requête essaie les moteurs dans l'ordre et s'arrête au premier qui rend
 sauté. Quand la première clé Exa échoue (quota épuisé, erreur), le bot passe à la seconde pour le reste du passage.
 Chaque résultat commence par « [moteur : …] » : le registre sait quel moteur a servi chaque requête.
 
-Ordre modifiable par la variable ALPHABET_RECHERCHE_ORDRE (par défaut « exa,tavily,tinyfish,gdelt »).
+Ordre modifiable par la variable ALPHABET_RECHERCHE_ORDRE (par défaut « exa,keenable,tinyfish,gdelt » depuis le
+2026-12-01 ; Tavily reste disponible mais hors de l'ordre par défaut).
 Secrets : EXA_API_KEY, EXA_API_KEY_2, TAVILY_API_KEY, TINYFISH_API_KEY ; GDELT n'a pas de clé. (Brave Search, qui exige une carte
 bancaire même en offre gratuite, a été retiré en 0.6.2.)
 """
@@ -17,7 +18,8 @@ from typing import Awaitable, Callable
 
 import httpx
 
-ORDRE_DEFAUT = "exa,tavily,tinyfish,gdelt"
+# 2026-12-01 (décision de l'auteur) : Keenable remplace Tavily, dont les conditions interdisent de garder les résultats.
+ORDRE_DEFAUT = "exa,keenable,tinyfish,gdelt"
 DELAI = 40
 
 # 0.10.260 (trace du 2026-11-18, run 44291087818) : la recherche ramenait des pages de marchés de prédiction
@@ -93,6 +95,24 @@ async def tavily(requete: str, avant: datetime | None = None) -> str:
         r.raise_for_status()
         res = r.json().get("results") or []
     return "\n\n".join(_ligne(x.get("published_date"), x.get("title"), x.get("url"), x.get("content")) for x in res)
+
+
+async def keenable(requete: str, avant: datetime | None = None) -> str:
+    """Keenable (2026-12-01, décision de l'auteur : remplace Tavily) : 100 000 requêtes par mois gratuites avec clé ;
+    ses conditions (§11.2 c) permettent de garder les réponses en cache, contrairement à celles de Tavily. Date limite
+    par « published_before » (la veille de la date donnée, comme l'ombre Keenable)."""
+    cle = os.environ.get("KEENABLE_API_KEY")
+    corps = {"query": requete[:400], "max_results": 8, "mode": "pro"}
+    if avant is not None:
+        corps["published_before"] = avant.date().isoformat()
+    async with httpx.AsyncClient(timeout=DELAI) as c:
+        r = await c.post("https://api.keenable.ai/v1/search", json=corps,
+                         headers={"X-API-Key": cle, "Content-Type": "application/json"})
+        r.raise_for_status()
+        res = r.json().get("results") or []
+    return "\n\n".join(_ligne((x.get("published_at") or "")[:10] or None, x.get("title"), x.get("url"),
+                              _premiere(x, "snippet", "content", "description", "text", "summary") or "")
+                       for x in res if isinstance(x, dict))
 
 
 def _premiere(x: dict, *cles):
@@ -278,7 +298,8 @@ async def gdelt(requete: str, avant: datetime | None = None) -> str:
                        for x in res)
 
 
-MOTEURS_HTTP = {"tavily": ("TAVILY_API_KEY", tavily), "tinyfish": ("TINYFISH_API_KEY", tinyfish),
+MOTEURS_HTTP = {"keenable": ("KEENABLE_API_KEY", keenable), "tavily": ("TAVILY_API_KEY", tavily),
+                "tinyfish": ("TINYFISH_API_KEY", tinyfish),
                 "gdelt": (None, gdelt)}
 
 
