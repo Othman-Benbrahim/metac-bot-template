@@ -1,14 +1,63 @@
 {
-  "calcule_le": "2026-11-30T10:44:21+00:00",
+  "calcule_le": "2026-12-01T18:16:09+00:00",
   "version_bot": "0.10.410",
   "version_skill": "0.7.77",
-  "lignes_lues": 123,
-  "empreinte_registre": "24cfcfd0c94f424cd3610c116afc651352b7b8062ce281ca6428354dee2a4def",
+  "lignes_lues": 167,
+  "empreinte_registre": "591e804d8008d0ffec0f56dbd096b161b5ffda4bedee675998ca08a1cf08b7dd",
   "seuils": {
     "questions": 3,
     "sources_distinctes": 2
   },
-  "candidates": [],
+  "candidates": [
+    {
+      "instruction": "lien",
+      "de": "COM",
+      "vers": "TRA",
+      "questions": 1,
+      "sources_distinctes": 1,
+      "exemples": [
+        {
+          "question_id": "47153",
+          "extrait": "On October 20, 2026, antennas in NASA’s Deep Space Network reestablished contact with Voyager 1 after a two-day communications interruption more than 15 billion miles from Earth. Before ground controllers in California could transmit a single troubleshooting command, Voyager 1 restored communication",
+          "source": "https://newspaceeconomy.ca/2026/11/16/how-do-human-and-autonomous-deep-space-spacecraft-recover-from-aging-and-space-environment-faults"
+        }
+      ],
+      "dans_la_matrice": null,
+      "seuil_atteint": false
+    },
+    {
+      "instruction": "lien",
+      "de": "CTR",
+      "vers": "HIE",
+      "questions": 1,
+      "sources_distinctes": 1,
+      "exemples": [
+        {
+          "question_id": "47153",
+          "extrait": "In March, engineers discovered the cause of the communication snafu: a stuck bit in one of the chips comprising part of Voyager’s onboard memory.",
+          "source": "https://spectrum.ieee.org/voyager-1"
+        }
+      ],
+      "dans_la_matrice": null,
+      "seuil_atteint": false
+    },
+    {
+      "instruction": "lien",
+      "de": "HIE",
+      "vers": "COM",
+      "questions": 1,
+      "sources_distinctes": 1,
+      "exemples": [
+        {
+          "question_id": "47153",
+          "extrait": "Voyager 1 has three onboard computers. The FDS is responsible for aggregating data from the science instruments, as well as data about the probe’s health. It then sends that data on to the telemetry modulation unit (TMU), which beams it back to Earth.",
+          "source": "https://payloadspace.com/voyager-1-flight-data-system-glitches"
+        }
+      ],
+      "dans_la_matrice": null,
+      "seuil_atteint": false
+    }
+  ],
   "confirmations": [
     {
       "instruction": "lien",
@@ -72,6 +121,21 @@
     },
     {
       "instruction": "lien",
+      "de": "EME",
+      "vers": "CTR",
+      "questions": 1,
+      "sources_distinctes": 1,
+      "exemples": [
+        {
+          "question_id": "47148",
+          "extrait": "Park's presidential powers and duties are suspended for the duration of the impeachment trial",
+          "source": "https://en.wikipedia.org/w/index.php?title=Impeachment_of_Park_Geun-hye&useparsoid=0"
+        }
+      ],
+      "dans_la_matrice": "M"
+    },
+    {
+      "instruction": "lien",
       "de": "HIE",
       "vers": "SEU",
       "questions": 1,
@@ -89,13 +153,18 @@
       "instruction": "lien",
       "de": "INC",
       "vers": "CTR",
-      "questions": 1,
-      "sources_distinctes": 1,
+      "questions": 2,
+      "sources_distinctes": 2,
       "exemples": [
         {
           "question_id": "46896",
           "extrait": "While no substantive decisions were taken, the Negotiating Box has now become the central reference point, marking the transition towards more explicit political positioning by member states across the whole package. From this point onwards, discussions across individual budget headings and sectoral",
           "source": "https://ecdpm.org/work/whats-next-global-europe-2026-mff-negotiations"
+        },
+        {
+          "question_id": "47148",
+          "extrait": "meeting the constitutional simple majority requirement of 151 votes for impeaching the Prime Minister and triggering immediate suspension.",
+          "source": "https://grokipedia.com/page/impeachment_of_han_duck_soo"
         }
       ],
       "dans_la_matrice": "M"

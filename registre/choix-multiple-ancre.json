@@ -1,13 +1,14 @@
 {
  "w": 0.15,
- "questions_au_journal": 19,
- "resolues": 3,
- "ecart_moyen": 0.0537,
+ "questions_au_journal": 20,
+ "resolues": 4,
+ "ecart_moyen": 0.0607,
  "e_processus": {
   "richesse": 1.0,
   "seuil": 20.0,
   "atteint_a": null,
   "trajet": [
+   1.0,
    1.0,
    1.0,
    1.0
@@ -41,6 +42,15 @@
    "p_bot_gagnante": 0.4,
    "p_melange_gagnante": 0.3775,
    "ecart": 0.0579
+  },
+  {
+   "question_id": "47027",
+   "titre": "Who will be elected leader of the Senate Democratic Caucus in the 120th Congress?",
+   "n_options": 3,
+   "constatee_le": "2026-12-01T18:11:42+00:00",
+   "p_bot_gagnante": 0.7,
+   "p_melange_gagnante": 0.645,
+   "ecart": 0.0818
   }
  ],
  "note": "écart = perte(mélange) − perte(bot) sur l'option gagnante ; négatif : le mélange aide"

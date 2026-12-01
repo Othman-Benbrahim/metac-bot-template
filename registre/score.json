@@ -1,8 +1,8 @@
 {
   "a_lire_d_abord": "Orientation : voir README.md et README-alphabet.md (« Orientation actuelle »). Ce qui est POSTÉ : bras M ou A, remplacés par une brique mécanique quand une règle testée s'applique (journaux journal-*.jsonl : seuils, competitions, scrutin, banque-centrale, garde-fou, juge…). EN OMBRE, jamais posté : le bras C et ses variantes. Les diagnostics fidelite_plan, diversite_lectures, invariance_lecteur, preselection_ombre, C_*_sur_B et C_*_sur_C portent sur cette ombre, pas sur la prévision postée.",
-  "lignes": 41,
+  "lignes": 62,
   "lignes_essai_exclues": 9,
-  "questions": 24,
+  "questions": 45,
   "resolues": 8,
   "retouchees": [],
   "dossiers_non_conformes": [
@@ -85,7 +85,7 @@
     "lecture": "entropie basse, états distincts rares ou états nuls quasi constants : le lecteur s'effondre"
   },
   "sorties_illisibles": {
-    "lignes": 32,
+    "lignes": 53,
     "illisibles": 0,
     "part": 0.0,
     "par_modele": {
@@ -96,7 +96,7 @@
         "part": 0.0
       },
       "azure_ai/gpt-5-mini": {
-        "lignes": 21,
+        "lignes": 42,
         "illisibles": 0,
         "etapes": {},
         "part": 0.0
@@ -105,24 +105,24 @@
     "lecture": "part élevée : le modèle échoue au format ; ces lignes n'ont pas de lecture, ce n'est pas un état nul"
   },
   "preselection_ombre": {
-    "questions": 21,
-    "calculees": 21,
+    "questions": 41,
+    "calculees": 41,
     "indisponibles": 0,
-    "recouvrement_moyen": 0.1984,
-    "jaccard_moyen": 0.1322,
-    "rang_moyen_evenement": 6.5238,
+    "recouvrement_moyen": 0.2215,
+    "jaccard_moyen": 0.144,
+    "rang_moyen_evenement": 5.6585,
     "modeles": [
       "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
     ],
     "lecture": "recouvrement haut et stable : la présélection retrouve le choix du planificateur ; bas : le planificateur voit autre chose que le texte de la question"
   },
   "couts": {
-    "total_usd": 18.84,
+    "total_usd": 24.92,
     "par_modele": {
       "azure_ai/gpt-5-mini": {
-        "questions": 57,
-        "total_usd": 18.84,
-        "moyenne_usd": 0.331
+        "questions": 101,
+        "total_usd": 24.92,
+        "moyenne_usd": 0.247
       }
     },
     "par_jour": {
@@ -139,29 +139,30 @@
       "2026-11-27": 1.03,
       "2026-11-28": 0.81,
       "2026-11-29": 1.06,
-      "2026-11-30": 0.47
+      "2026-11-30": 2.15,
+      "2026-12-01": 4.39
     }
   },
   "negation_A": {
-    "questions": 3,
-    "testees": 2,
+    "questions": 7,
+    "testees": 6,
     "erreurs": 1,
-    "incoherence_moyenne": 0.11,
-    "incoherence_mediane": 0.1,
-    "part_au_dela_de_0_1": 0.5,
+    "incoherence_moyenne": 0.0567,
+    "incoherence_mediane": 0.05,
+    "part_au_dela_de_0_1": 0.1667,
     "lecture": "incohérence élevée : la probabilité du modèle dépend de la formulation, pas seulement de la situation"
   },
   "fidelite_plan": {
-    "relus": 21,
+    "relus": 41,
     "verdicts": {
-      "non": 21
+      "non": 41
     },
     "types_ecart": {
-      "autre_evenement": 21,
-      "mauvaise_semantique": 11,
+      "autre_evenement": 41,
+      "mauvaise_semantique": 15,
       "evenement_plus_difficile": 1,
       "negation": 3,
-      "mauvaise_fenetre": 6,
+      "mauvaise_fenetre": 8,
       "evenement_plus_facile": 1,
       "autre": 1
     },
@@ -180,12 +181,12 @@
     }
   },
   "discordances_B": {
-    "questions": 7,
-    "alarmes": 6,
-    "part": 0.8571,
+    "questions": 11,
+    "alarmes": 9,
+    "part": 0.8182,
     "alarmes_par_methode": {
-      "vue_modele": 5,
-      "vue_modele_compte_echoue": 1
+      "vue_modele": 7,
+      "vue_modele_compte_echoue": 2
     },
     "B_moins_A_avec_alarme": {
       "n": 2,
@@ -349,27 +350,29 @@
       "dispersion_B_moyenne": null
     },
     "0.10.410": {
-      "lignes": 11,
+      "lignes": 32,
       "statuts": {
-        "sans_vue": 7,
+        "sans_vue": 23,
         "estime": 2,
-        "hors_strate": 2
+        "hors_strate": 6,
+        "hors_alphabet": 1
       },
       "classe": {
-        "figee": 11
+        "figee": 31
       },
-      "mots_ancres": 9,
-      "mots_non_attribues": 6,
-      "dispersion_B_moyenne": 0.0022270874271494738
+      "mots_ancres": 16,
+      "mots_non_attribues": 7,
+      "dispersion_B_moyenne": 0.0011135437135747369
     }
   },
   "effectifs_diagnostics": {
-    "lignes_publiees": 32,
-    "questions_scorees": 24
+    "lignes_publiees": 53,
+    "questions_scorees": 45
   },
   "statuts_exploratoires": {
-    "estime": 4,
-    "etat_nul": 1
+    "estime": 5,
+    "etat_nul": 2,
+    "refuse": 2
   },
   "C_exploratoire_sur_B": {
     "note": "hors verdict ; lecture hors strate 7, chiffre scellé non posté (§29)",
@@ -478,13 +481,13 @@
   },
   "exploratoire_non_binaire": {
     "note": "hors verdict ; questions non binaires ramenées à une question binaire dérivée (§29)",
-    "questions": 37,
+    "questions": 60,
     "statuts": {
-      "sans_vue": 25,
+      "sans_vue": 46,
       "estime": 4,
       "etat_nul": 4,
-      "refuse": 2,
-      "hors_alphabet": 2
+      "refuse": 3,
+      "hors_alphabet": 3
     },
     "resolues_chiffrees": 1,
     "C_exploratoire_sur_B": {
@@ -586,8 +589,8 @@
       }
     },
     "C_symetrique_sur_B": {
-      "gain_log_moyen": 0.0,
-      "questions_gagnees": 0,
+      "gain_log_moyen": 12.565721414045298,
+      "questions_gagnees": 1,
       "questions_perdues": 0,
       "verdict": "C_symetrique indéterminé par rapport à B",
       "intervalle_sequentiel_95": [
@@ -595,8 +598,8 @@
         230.25850929898576
       ],
       "test_sequentiel": {
-        "e_mieux": 1.0,
-        "e_moins_bien": 1.0,
+        "e_mieux": 1.0168567569445384,
+        "e_moins_bien": 0.9831432430554619,
         "seuil_mieux": 60.0,
         "seuil_moins_bien": 60.0,
         "hypothese_principale": false,
@@ -622,11 +625,11 @@
       },
       "fragilite": {
         "pire_question": 0.0,
-        "gain_sans_pire_question": null,
+        "gain_sans_pire_question": 25.131442828090595,
         "lecture": "diagnostic d'influence, pas un test"
       },
       "brier_critere_L7": {
-        "ecart_moyen": 0.0,
+        "ecart_moyen": -0.061224489795918366,
         "accord_avec_log": true
       },
       "auc": {
@@ -1103,9 +1106,10 @@
   "statuts_alphabet": {
     "refuse": 5,
     "etat_nul": 2,
-    "hors_strate": 9,
-    "sans_vue": 14,
-    "estime": 2
+    "hors_strate": 13,
+    "sans_vue": 30,
+    "estime": 2,
+    "hors_alphabet": 1
   },
   "calibration_par_groupe": {
     "horizon": {
@@ -1140,17 +1144,18 @@
   },
   "motifs_rejet": {
     "compte": {
-      "marqueur_non_rempli": 9,
-      "contredit": 1
+      "marqueur_non_rempli": 10,
+      "contredit": 5,
+      "non_classe": 1
     },
     "lecture": "aucun_fait = recherche ; marqueur_non_rempli = marqueur ou vraie absence ; contredit = vraie absence de structure (seul motif qui renseigne sur l'alphabet)"
   },
   "bras_poste": {
-    "A": 13,
+    "A": 16,
     "B": 1,
     "C": 0,
     "AB": 0,
-    "M": 10
+    "M": 28
   },
   "regle_arret_M": {
     "n": 0,
@@ -1161,7 +1166,7 @@
   },
   "par_modele": {
     "azure_ai/gpt-5-mini": {
-      "questions": 21,
+      "questions": 42,
       "resolues": 8,
       "C_sur_B_gain_log_moyen": null,
       "C_sur_B_verdict": null
@@ -1185,5 +1190,5 @@
       "C_sur_B_verdict": null
     }
   },
-  "calcule_le": "2026-11-30T10:41:29+00:00"
+  "calcule_le": "2026-12-01T18:11:42+00:00"
 }

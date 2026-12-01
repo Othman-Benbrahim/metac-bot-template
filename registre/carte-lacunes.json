@@ -1,30 +1,30 @@
 {
- "genere_le": "2026-11-30",
+ "genere_le": "2026-12-01",
  "questions": 2196,
  "par_type": [
   [
    "amont sans série",
-   2305
+   2332
   ],
   [
    "aucune relation entrante",
-   2016
+   1970
   ],
   [
    "sens du oui illisible",
-   606
+   608
   ],
   [
    "série sans état récent",
-   415
+   414
   ],
   [
    "aucune relation retenue aux échelles de la question",
-   276
+   280
   ],
   [
    "aucun compartiment rattaché",
-   244
+   230
   ]
  ],
  "par_compartiment": [
@@ -70,7 +70,7 @@
   ],
   [
    "sciences-techniques:attentes → sciences-techniques:sorties_modeles",
-   72
+   86
   ],
   [
    "competitions-culture:argent → competitions-culture:forme",
@@ -86,15 +86,7 @@
   ],
   [
    "dirigeants-elus:entourage → dirigeants-elus:executifs",
-   58
-  ],
-  [
-   "liban-institutions:exterieur",
-   55
-  ],
-  [
-   "afrique-subsaharienne:puissances_exterieures",
-   54
+   59
   ],
   [
    "competitions-culture:geopolitique",
@@ -109,8 +101,16 @@
    53
   ],
   [
+   "liban-institutions:exterieur",
+   52
+  ],
+  [
    "politique-interieure:dirigeants",
    52
+  ],
+  [
+   "afrique-subsaharienne:puissances_exterieures",
+   49
   ],
   [
    "politique-interieure:procedures",
@@ -121,28 +121,24 @@
    44
   ],
   [
-   "antarctique:presences",
-   43
-  ],
-  [
-   "asie-centrale:partenaires",
-   43
-  ],
-  [
-   "asie-du-sud:puissances",
-   43
-  ],
-  [
-   "arctique:militarisation",
-   42
-  ],
-  [
    "soleil-espace:magnetosphere → soleil-espace:satellites",
    42
   ],
   [
-   "transport-maritime:detroit_bering",
+   "antarctique:presences",
    38
+  ],
+  [
+   "asie-centrale:partenaires",
+   38
+  ],
+  [
+   "asie-du-sud:puissances",
+   38
+  ],
+  [
+   "arctique:militarisation",
+   37
   ],
   [
    "sciences-techniques:calcul → sciences-techniques:ia",
@@ -153,8 +149,8 @@
    34
   ],
   [
-   "ormuz:puissances",
-   34
+   "transport-maritime:detroit_bering",
+   33
   ],
   [
    "militaire:bases_projection",
@@ -169,15 +165,7 @@
    32
   ],
   [
-   "rivalite-sino-americaine:atomique",
-   31
-  ],
-  [
-   "rivalite-sino-americaine:finance",
-   31
-  ],
-  [
-   "rivalite-sino-americaine:recits",
+   "ormuz:puissances",
    31
   ],
   [
@@ -185,7 +173,15 @@
    29
   ],
   [
-   "politique-americaine:executif → politique-americaine:sanctions",
+   "rivalite-sino-americaine:atomique",
+   28
+  ],
+  [
+   "rivalite-sino-americaine:finance",
+   28
+  ],
+  [
+   "rivalite-sino-americaine:recits",
    28
   ],
   [
@@ -193,20 +189,32 @@
    27
   ],
   [
-   "politique-americaine:climat_risques",
-   26
-  ],
-  [
-   "politique-americaine:eau_fleuves",
-   26
-  ],
-  [
    "rivalite-sino-americaine:commerce → rivalite-sino-americaine:diplomatie",
    26
   ],
   [
+   "politique-americaine:executif → politique-americaine:sanctions",
+   25
+  ],
+  [
+   "sciences-techniques:calcul → sciences-techniques:sorties_modeles",
+   24
+  ],
+  [
+   "sciences-techniques:regulation → sciences-techniques:sorties_modeles",
+   24
+  ],
+  [
+   "politique-americaine:climat_risques",
+   23
+  ],
+  [
+   "politique-americaine:eau_fleuves",
+   23
+  ],
+  [
    "securite-europeenne:etats_unis",
-   26
+   23
   ],
   [
    "reseaux-sociaux:donnees_ciblage → reseaux-sociaux:personnalites",
@@ -214,14 +222,6 @@
   ],
   [
    "guerre-levant:convention",
-   20
-  ],
-  [
-   "sciences-techniques:calcul → sciences-techniques:sorties_modeles",
-   20
-  ],
-  [
-   "sciences-techniques:regulation → sciences-techniques:sorties_modeles",
    20
   ],
   [
@@ -253,15 +253,15 @@
    18
   ],
   [
+   "guerre-levant:epidemies → guerre-levant:humanitaire",
+   17
+  ],
+  [
    "antarctique:revendications",
    17
   ],
   [
-   "iran-nucleaire:russie_chine",
-   17
-  ],
-  [
-   "guerre-levant:epidemies → guerre-levant:humanitaire",
+   "epidemies:agent → epidemies:agent",
    16
   ],
   [
@@ -281,7 +281,7 @@
    15
   ],
   [
-   "epidemies:agent → epidemies:agent",
+   "epidemies:reservoirs → epidemies:agent",
    15
   ],
   [
@@ -297,16 +297,12 @@
    15
   ],
   [
-   "turquie:energie_transit",
+   "iran-nucleaire:russie_chine",
    15
   ],
   [
    "non-proliferation:dissuasion",
    15
-  ],
-  [
-   "epidemies:reservoirs → epidemies:agent",
-   14
   ],
   [
    "epidemies:comportements → epidemies:malades",
@@ -321,23 +317,11 @@
    13
   ],
   [
-   "russie-ukraine:hiver_saisons",
-   13
-  ],
-  [
-   "russie-ukraine:front → russie-ukraine:mer_noire",
-   13
-  ],
-  [
-   "russie-ukraine:opinions",
+   "turquie:energie_transit",
    13
   ],
   [
    "guerre-levant:relief",
-   12
-  ],
-  [
-   "asie-du-nord-est:russie_coree",
    12
   ],
   [
@@ -357,6 +341,22 @@
    11
   ],
   [
+   "russie-ukraine:hiver_saisons",
+   11
+  ],
+  [
+   "russie-ukraine:front → russie-ukraine:mer_noire",
+   11
+  ],
+  [
+   "russie-ukraine:opinions",
+   11
+  ],
+  [
+   "asie-du-nord-est:russie_coree",
+   10
+  ],
+  [
    "politique-interieure:contestation → politique-interieure:gouvernement",
    10
   ],
@@ -373,6 +373,10 @@
    9
   ],
   [
+   "guerre-levant:gaza → guerre-levant:humanitaire",
+   9
+  ],
+  [
    "transport-maritime:detroit_gibraltar",
    9
   ],
@@ -381,11 +385,11 @@
    9
   ],
   [
-   "amerique-latine:usa_chine_latam → amerique-latine:venezuela",
+   "information-cyber:cyber",
    8
   ],
   [
-   "guerre-levant:gaza → guerre-levant:humanitaire",
+   "amerique-latine:usa_chine_latam → amerique-latine:venezuela",
    8
   ],
   [
@@ -403,10 +407,6 @@
   [
    "medias-diffusion:jeux_video → medias-diffusion:createurs",
    8
-  ],
-  [
-   "information-cyber:cyber",
-   7
   ],
   [
    "infrastructures-critiques:attaques",
@@ -433,19 +433,19 @@
    7
   ],
   [
+   "elections-amerique-latine:executif",
+   6
+  ],
+  [
    "inflation-mondiale:approvisionnement → inflation-mondiale:prix_conso",
    6
   ],
   [
-   "russie-ukraine:capacites → russie-ukraine:front",
+   "reseaux-sociaux:proprietaires_ligne",
    6
   ],
   [
    "organisations-internationales:commerce_mondial",
-   6
-  ],
-  [
-   "russie-ukraine:hiver_saisons → russie-ukraine:front",
    6
   ],
   [
@@ -469,11 +469,19 @@
    5
   ],
   [
+   "russie-ukraine:capacites → russie-ukraine:front",
+   5
+  ],
+  [
    "epidemies:convention → epidemies:autorites",
    5
   ],
   [
-   "arctique:glace_arctique → arctique:route_nord",
+   "russie-ukraine:hiver_saisons → russie-ukraine:front",
+   5
+  ],
+  [
+   "rivalite-sino-americaine:taiwan → rivalite-sino-americaine:diplomatie",
    5
   ],
   [
@@ -529,11 +537,19 @@
    4
   ],
   [
+   "minerais-critiques:terres_rares_uranium",
+   4
+  ],
+  [
    "dette-emergents:gisements",
    4
   ],
   [
-   "rivalite-sino-americaine:taiwan → rivalite-sino-americaine:diplomatie",
+   "relief-et-montagnes:seismes_volcans",
+   4
+  ],
+  [
+   "arctique:glace_arctique → arctique:route_nord",
    4
   ],
   [
@@ -542,6 +558,10 @@
   ],
   [
    "monnaie-pouvoir:paiements → monnaie-pouvoir:sanctions_financieres",
+   3
+  ],
+  [
+   "sciences-techniques:regulation → sciences-techniques:calcul",
    3
   ],
   [
@@ -569,10 +589,6 @@
    3
   ],
   [
-   "relief-et-montagnes:seismes_volcans",
-   3
-  ],
-  [
    "eau-moyen-orient:fleuves → eau-moyen-orient:barrages",
    3
   ],
@@ -593,10 +609,6 @@
    3
   ],
   [
-   "amerique-latine:ressources_latam",
-   3
-  ],
-  [
    "politique-interieure:contestation",
    3
   ],
@@ -607,6 +619,10 @@
   [
    "organisations-internationales:retraits",
    3
+  ],
+  [
+   "union-europeenne:institutions → union-europeenne:sanctions_ue",
+   2
   ],
   [
    "guerre-levant:relief → guerre-levant:eau",
@@ -694,6 +710,10 @@
   ],
   [
    "crime-organise:escroqueries_cyber → crime-organise:traite",
+   1
+  ],
+  [
+   "reseaux-sociaux:graphe_algorithme → reseaux-sociaux:createurs",
    1
   ],
   [
@@ -806,26 +826,6 @@
   ],
   [
    "soleil-espace:debris → soleil-espace:satellites",
-   1
-  ],
-  [
-   "organisations-internationales:conseil_securite",
-   1
-  ],
-  [
-   "culture-memoire:restitutions → culture-memoire:usages_memoire",
-   1
-  ],
-  [
-   "afrique-subsaharienne:demographie_jeunesse",
-   1
-  ],
-  [
-   "frontieres:frontieres_contestees",
-   1
-  ],
-  [
-   "frontieres:frontieres_contestees → frontieres:etats",
    1
   ]
  ],

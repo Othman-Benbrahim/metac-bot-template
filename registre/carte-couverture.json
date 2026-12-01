@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-11-30",
+ "genere_le": "2026-12-01",
  "fraicheur_jours": 45,
  "avancement": {
   "compartiments": 882,
   "par_statut": {
    "a_trouver": 616,
-   "ancienne": 61,
-   "fraiche": 191,
+   "ancienne": 59,
+   "fraiche": 193,
    "vide": 14
   },
   "relations": 1040,
@@ -372,7 +372,7 @@
   "calendriers-echeances:elections": {
    "statut": "fraiche",
    "serie": "elections:US",
-   "derniere": "2027-01-01"
+   "derniere": "2028-01-01"
   },
   "calendriers-echeances:banques_centrales": {
    "statut": "fraiche",
@@ -871,9 +871,9 @@
    "statut": "a_trouver"
   },
   "dirigeants-elus:mandats_succession": {
-   "statut": "ancienne",
+   "statut": "fraiche",
    "serie": "successions:monde:changements",
-   "derniere": "2026-10-15"
+   "derniere": "2026-11-15"
   },
   "dirigeants-elus:departs": {
    "statut": "a_trouver"
@@ -902,9 +902,9 @@
    "statut": "a_trouver"
   },
   "dirigeants-elus:survie_politique": {
-   "statut": "ancienne",
+   "statut": "fraiche",
    "serie": "successions:monde:changements",
-   "derniere": "2026-10-15"
+   "derniere": "2026-11-15"
   },
   "eau-douce-potable:ressources": {
    "statut": "a_trouver"
@@ -1495,7 +1495,7 @@
   "humain:hierarchie": {
    "statut": "fraiche",
    "serie": "elections:US:proche30",
-   "derniere": "2027-01-01"
+   "derniere": "2028-01-01"
   },
   "humain:morale": {
    "statut": "a_trouver"
@@ -2348,7 +2348,7 @@
   "ormuz:force": {
    "statut": "fraiche",
    "serie": "avions:AE",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-01"
   },
   "ormuz:droit": {
    "statut": "fraiche",
@@ -2444,7 +2444,7 @@
   "politique-americaine:executif": {
    "statut": "fraiche",
    "serie": "avions:US",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-01"
   },
   "politique-americaine:congres": {
    "statut": "fraiche",
@@ -2459,7 +2459,7 @@
   "politique-americaine:elections": {
    "statut": "fraiche",
    "serie": "elections:US",
-   "derniere": "2027-01-01"
+   "derniere": "2028-01-01"
   },
   "politique-americaine:budget": {
    "statut": "fraiche",
@@ -2715,7 +2715,7 @@
   "rivalite-sino-americaine:alliances": {
    "statut": "fraiche",
    "serie": "avions",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-01"
   },
   "rivalite-sino-americaine:diplomatie": {
    "statut": "fraiche",
@@ -3056,7 +3056,7 @@
   "transport-maritime:securite": {
    "statut": "fraiche",
    "serie": "avions:mer",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-01"
   },
   "transport-maritime:climat": {
    "statut": "a_trouver"
@@ -3165,7 +3165,7 @@
   "union-europeenne:relations_exterieures": {
    "statut": "fraiche",
    "serie": "rss_famille:geopolitique_europe",
-   "derniere": "2026-11-29"
+   "derniere": "2026-11-30"
   },
   "union-europeenne:budget": {
    "statut": "a_trouver"
@@ -9460,7 +9460,7 @@
   },
   {
    "compartiment": "sciences-techniques:attentes",
-   "lectures_manquees": 72,
+   "lectures_manquees": 86,
    "relations_sortantes": 2
   },
   {
@@ -9470,7 +9470,7 @@
   },
   {
    "compartiment": "dirigeants-elus:entourage",
-   "lectures_manquees": 58,
+   "lectures_manquees": 59,
    "relations_sortantes": 1
   },
   {
@@ -9490,18 +9490,18 @@
   },
   {
    "compartiment": "epidemies:agent",
-   "lectures_manquees": 30,
+   "lectures_manquees": 31,
    "relations_sortantes": 2
+  },
+  {
+   "compartiment": "sciences-techniques:regulation",
+   "lectures_manquees": 27,
+   "relations_sortantes": 4
   },
   {
    "compartiment": "economie-entreprises:defaillances",
    "lectures_manquees": 27,
    "relations_sortantes": 1
-  },
-  {
-   "compartiment": "sciences-techniques:regulation",
-   "lectures_manquees": 20,
-   "relations_sortantes": 4
   },
   {
    "compartiment": "reseaux-sociaux:donnees_ciblage",
@@ -9520,7 +9520,7 @@
   },
   {
    "compartiment": "guerre-levant:epidemies",
-   "lectures_manquees": 16,
+   "lectures_manquees": 17,
    "relations_sortantes": 1
   },
   {
@@ -9529,14 +9529,14 @@
    "relations_sortantes": 2
   },
   {
+   "compartiment": "epidemies:reservoirs",
+   "lectures_manquees": 15,
+   "relations_sortantes": 2
+  },
+  {
    "compartiment": "eau-moyen-orient:maladies_hydriques",
    "lectures_manquees": 15,
    "relations_sortantes": 1
-  },
-  {
-   "compartiment": "epidemies:reservoirs",
-   "lectures_manquees": 14,
-   "relations_sortantes": 2
   },
   {
    "compartiment": "epidemies:comportements",
@@ -9599,17 +9599,17 @@
    "relations_sortantes": 1
   },
   {
-   "compartiment": "russie-ukraine:hiver_saisons",
-   "lectures_manquees": 6,
-   "relations_sortantes": 2
-  },
-  {
    "compartiment": "epidemies:convention",
    "lectures_manquees": 5,
    "relations_sortantes": 2
   },
   {
    "compartiment": "iran-nucleaire:verification",
+   "lectures_manquees": 5,
+   "relations_sortantes": 2
+  },
+  {
+   "compartiment": "russie-ukraine:hiver_saisons",
    "lectures_manquees": 5,
    "relations_sortantes": 2
   },
@@ -9664,6 +9664,11 @@
    "relations_sortantes": 2
   },
   {
+   "compartiment": "union-europeenne:institutions",
+   "lectures_manquees": 2,
+   "relations_sortantes": 2
+  },
+  {
    "compartiment": "canada:energie_minerais_can",
    "lectures_manquees": 2,
    "relations_sortantes": 1
@@ -9704,6 +9709,11 @@
    "relations_sortantes": 3
   },
   {
+   "compartiment": "reseaux-sociaux:graphe_algorithme",
+   "lectures_manquees": 1,
+   "relations_sortantes": 3
+  },
+  {
    "compartiment": "cultures-emboitees:culture_algorithmique",
    "lectures_manquees": 1,
    "relations_sortantes": 2
@@ -9739,17 +9749,7 @@
    "relations_sortantes": 1
   },
   {
-   "compartiment": "culture-memoire:restitutions",
-   "lectures_manquees": 1,
-   "relations_sortantes": 1
-  },
-  {
    "compartiment": "dirigeants-elus:departs",
-   "lectures_manquees": 1,
-   "relations_sortantes": 1
-  },
-  {
-   "compartiment": "frontieres:frontieres_contestees",
    "lectures_manquees": 1,
    "relations_sortantes": 1
   },
@@ -9844,11 +9844,6 @@
    "relations_sortantes": 3
   },
   {
-   "compartiment": "reseaux-sociaux:graphe_algorithme",
-   "lectures_manquees": 0,
-   "relations_sortantes": 3
-  },
-  {
    "compartiment": "afrique-subsaharienne:integration_commerciale",
    "lectures_manquees": 0,
    "relations_sortantes": 2
@@ -9925,6 +9920,11 @@
   },
   {
    "compartiment": "corps-humain:soins",
+   "lectures_manquees": 0,
+   "relations_sortantes": 2
+  },
+  {
+   "compartiment": "corruption:grande_corruption",
    "lectures_manquees": 0,
    "relations_sortantes": 2
   }
