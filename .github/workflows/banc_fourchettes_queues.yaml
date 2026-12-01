@@ -1,0 +1,49 @@
+name: "Banc fourchettes de prix : queues épaisses (ombre)"
+
+# 2026-12-01 : contrôle des queues du log-normal en service et bras Student (preenregistrements/fourchettes-queues-epaisses.md).
+# Un seul passage par famille ; aucun effet sur le bot.
+on:
+  workflow_dispatch:
+    inputs:
+      famille:
+        description: "fred (cryptos, Brent, indices) ou actions (Twelve Data)"
+        required: true
+        default: "fred"
+
+concurrency:
+  group: bot-alphabet-registre
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  banc_fourchettes_queues:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+      - run: uv sync --locked
+      - name: Calcul
+        run: |
+          if [ "${{ inputs.famille }}" = "actions" ]; then uv run python mise_au_point/fourchettes_queues.py --actions
+          else uv run python mise_au_point/fourchettes_queues.py; fi
+        env:
+          TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
+      - name: Enregistrer
+        if: always()
+        run: |
+          git config user.name "alphabet-bot"
+          git config user.email "alphabet-bot@users.noreply.github.com"
+          git add registre/mise-au-point/fourchettes-queues*.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "registre : banc fourchettes queues du $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase || (sleep 20 && git pull --rebase)
+            git push || (sleep 20 && git pull --rebase && git push)
+          fi
