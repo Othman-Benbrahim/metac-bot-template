@@ -1,0 +1,146 @@
+{
+ "meta": {
+  "calcule_le": "2026-12-01T23:26+00:00",
+  "pays": 126,
+  "pays_mois_testes": 24192,
+  "seuil_morts": 25,
+  "annees_test": [
+   2010,
+   2025
+  ],
+  "source": "registre/cartes/ucdp-pays-mois.csv (historique)"
+ },
+ "tous": {
+  "P": {
+   "n": 24192,
+   "positifs": 3865,
+   "brier": 0.0527,
+   "log_loss": 0.72812,
+   "auc": 0.90117,
+   "ap": 0.72348
+  },
+  "M": {
+   "n": 24192,
+   "positifs": 3865,
+   "brier": 0.04553,
+   "log_loss": 0.1635,
+   "auc": 0.95617,
+   "ap": 0.83205
+  },
+  "L": {
+   "n": 24192,
+   "positifs": 3865,
+   "brier": 0.03547,
+   "log_loss": 0.12357,
+   "auc": 0.98186,
+   "ap": 0.92879
+  },
+  "G": {
+   "n": 24192,
+   "positifs": 3865,
+   "brier": 0.03391,
+   "log_loss": 0.11872,
+   "auc": 0.98245,
+   "ap": 0.93348
+  }
+ },
+ "declenchements": {
+  "P": {
+   "n": 13057,
+   "positifs": 19,
+   "brier": 0.00146,
+   "log_loss": 0.0201,
+   "auc": 0.5,
+   "ap": 0.00146
+  },
+  "M": {
+   "n": 13057,
+   "positifs": 19,
+   "brier": 0.00161,
+   "log_loss": 0.02033,
+   "auc": 0.56669,
+   "ap": 0.00183
+  },
+  "L": {
+   "n": 13057,
+   "positifs": 19,
+   "brier": 0.00146,
+   "log_loss": 0.01164,
+   "auc": 0.54419,
+   "ap": 0.00196
+  },
+  "G": {
+   "n": 13057,
+   "positifs": 19,
+   "brier": 0.00147,
+   "log_loss": 0.01213,
+   "auc": 0.52957,
+   "ap": 0.00182
+  }
+ },
+ "critere_principal": {
+  "diff_brier_G_moins_M": -0.011615,
+  "ic95": [
+   -0.014322,
+   -0.009022
+  ],
+  "atteint": true
+ },
+ "critere_secondaire": {
+  "ap_G": 0.00182,
+  "ap_M": 0.00183,
+  "G_superieur": false
+ },
+ "calibration_G": [
+  {
+   "p_moyen": 0.0016,
+   "frequence": 0.0017,
+   "n": 2420
+  },
+  {
+   "p_moyen": 0.0021,
+   "frequence": 0.0004,
+   "n": 2523
+  },
+  {
+   "p_moyen": 0.0025,
+   "frequence": 0.0013,
+   "n": 2984
+  },
+  {
+   "p_moyen": 0.0031,
+   "frequence": 0.003,
+   "n": 2662
+  },
+  {
+   "p_moyen": 0.0054,
+   "frequence": 0.0008,
+   "n": 2428
+  },
+  {
+   "p_moyen": 0.0126,
+   "frequence": 0.0058,
+   "n": 2426
+  },
+  {
+   "p_moyen": 0.0211,
+   "frequence": 0.0153,
+   "n": 2423
+  },
+  {
+   "p_moyen": 0.0862,
+   "frequence": 0.0735,
+   "n": 2421
+  },
+  {
+   "p_moyen": 0.4943,
+   "frequence": 0.5316,
+   "n": 2419
+  },
+  {
+   "p_moyen": 0.9132,
+   "frequence": 0.9636,
+   "n": 2420
+  }
+ ]
+}
