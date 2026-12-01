@@ -44,3 +44,12 @@ Un seul passage par famille. Conflit d'intérêts déclaré : procédure rédig�
 - Lecture : la forme à queues épaisses décrit mieux les rendements (log-densité), mais les fourchettes sont surtout
   **trop étroites et sans dérive**. Aucun réglage sur ces données ; une autre correction (largeur, dérive) demanderait
   un nouveau préenregistrement et des données hors de cette période.
+
+## Résultat, actions (2026-12-01, run 46654601874 ; `registre/mise-au-point/fourchettes-queues-actions.json`)
+**Critère non atteint aux deux horizons : le log-normal reste en service.** 18 actions, 7 771 ancrages par horizon.
+- Contrôle du modèle en service : sous le centile 10, 11,4 % et 11,1 % ; au-dessus du centile 90, 13,2 % et 13,3 % ;
+  rang moyen 0,53. Même tableau que la famille FRED : trop étroit, surtout vers le haut.
+- Bras Student (ν médian 9,6 et 15,2) : couverture 80 % 0,731 et 0,738, **hors bornes** aux deux horizons.
+  Log-densité nettement meilleure (+0,78 et +0,65), mais cet écart est **gonflé** par quelques rendements extrêmes que
+  la loi normale juge presque impossibles ; les cours Twelve Data ne sont pas ajustés des divisions d'actions, ce qui
+  peut en créer d'artificiels. Écart non interprété au-delà du critère.
