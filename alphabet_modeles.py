@@ -48,6 +48,8 @@ _TRACEUR = []
 # aucun effet sur la prévision.
 ETAPES: dict[tuple[str, str], dict[str, float]] = {}
 _ETAPE_APPEL: dict[str, str] = {}
+import threading as _th
+_VERROU = _th.Lock()
 import contextvars as _cv
 _ETAPE_CV: "_cv.ContextVar[str | None]" = _cv.ContextVar("alphabet_etape", default=None)
 
@@ -75,7 +77,7 @@ def _etape_appelante() -> str:
     f = inspect.currentframe()
     vus: list[str] = []
     try:
-        while f is not None and len(vus) < 2:     # les deux premières fonctions du dépôt : « appelée < appelante »
+        while f is not None and not vus:          # la première fonction du dépôt (revue : la seconde est peu fiable)
             fn = os.path.abspath(f.f_code.co_filename)
             if (fn.startswith(racine) and os.sep + ".venv" + os.sep not in fn and "site-packages" not in fn
                     and os.path.basename(fn) != "alphabet_modeles.py"):
@@ -85,7 +87,7 @@ def _etape_appelante() -> str:
             f = f.f_back
     finally:
         del f
-    return " < ".join(vus) or "?"
+    return vus[0] if vus else "?"
 
 
 def installer_traceur() -> None:
@@ -107,24 +109,33 @@ def installer_traceur() -> None:
         def log_pre_api_call(self, model, messages, kwargs):
             try:
                 cid = kwargs.get("litellm_call_id")
-                if cid and cid not in _ETAPE_APPEL:
-                    _ETAPE_APPEL[cid] = _ETAPE_CV.get() or _etape_appelante()
+                if cid:
+                    etape = _ETAPE_CV.get() or _etape_appelante()
+                    with _VERROU:
+                        _ETAPE_APPEL.setdefault(cid, etape)
             except Exception:
                 pass
 
         def _compter(self, kwargs, response_obj):
             try:
-                etape = _ETAPE_APPEL.pop(kwargs.get("litellm_call_id"), None) or "?"
-                modele = f"{kwargs.get('custom_llm_provider') or '?'}/{kwargs.get('model') or '?'}"
+                with _VERROU:
+                    etape = _ETAPE_APPEL.pop(kwargs.get("litellm_call_id"), None)
+                etape = etape or _ETAPE_CV.get() or "?"
+                fournisseur = (kwargs.get("custom_llm_provider")
+                               or (kwargs.get("litellm_params") or {}).get("custom_llm_provider") or "?")
+                modele = f"{fournisseur}/{kwargs.get('model') or '?'}"
                 u = getattr(response_obj, "usage", None)
                 cout = kwargs.get("response_cost")
                 if cout is None:
                     cout = (kwargs.get("standard_logging_object") or {}).get("response_cost")
-                e = ETAPES.setdefault((etape, modele), {"appels": 0, "entree": 0, "sortie": 0, "cout_usd": 0.0})
-                e["appels"] += 1
-                e["entree"] += int(getattr(u, "prompt_tokens", 0) or 0)
-                e["sortie"] += int(getattr(u, "completion_tokens", 0) or 0)
-                e["cout_usd"] += float(cout or 0)
+                entree = int(getattr(u, "prompt_tokens", 0) or getattr(u, "input_tokens", 0) or 0)
+                sortie = int(getattr(u, "completion_tokens", 0) or getattr(u, "output_tokens", 0) or 0)
+                with _VERROU:
+                    e = ETAPES.setdefault((etape, modele), {"appels": 0, "entree": 0, "sortie": 0, "cout_usd": 0.0})
+                    e["appels"] += 1
+                    e["entree"] += entree
+                    e["sortie"] += sortie
+                    e["cout_usd"] += float(cout or 0)
             except Exception:
                 pass
 
@@ -152,10 +163,11 @@ def installer_traceur() -> None:
 
 def etapes_et_vider() -> list[dict]:
     """Coûts par étape depuis le dernier relevé, du plus cher au moins cher."""
-    out = [{"etape": e, "modele": m, **{k: (round(v, 5) if k == "cout_usd" else int(v)) for k, v in d.items()}}
-           for (e, m), d in ETAPES.items()]
-    ETAPES.clear()
-    _ETAPE_APPEL.clear()
+    with _VERROU:
+        out = [{"etape": e, "modele": m, **{k: (round(v, 5) if k == "cout_usd" else int(v)) for k, v in d.items()}}
+               for (e, m), d in ETAPES.items()]
+        ETAPES.clear()
+        _ETAPE_APPEL.clear()
     return sorted(out, key=lambda x: -x["cout_usd"])
 
 
