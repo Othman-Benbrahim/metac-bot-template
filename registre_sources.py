@@ -7,7 +7,8 @@ première et dernière date, origine (recherche / flux / signal / autre), catég
     python registre_sources.py
 Sorties : registre/sources/registre-sources.json, registre/sources/registre-sources.md
 
-Ne garde que des noms de domaine et des comptes : jamais de texte d'article. Les sites de marchés de prédiction et
+Ne garde que des noms de domaine et des comptes : jamais de texte d'article. Les lignes issues de Tavily sont
+écartées (ses conditions interdisent de stocker ses résultats ou d'en faire une base). Les sites de marchés de prédiction et
 de prévisions collectives sont marqués « exclu » (règle de l'auteur : jamais en entrée).
 """
 from __future__ import annotations
@@ -73,6 +74,29 @@ def origine(chemin: str) -> str:
     return "autre"
 
 
+def moteur_tavily(o) -> bool:
+    """2026-12-01 : les conditions de Tavily (Search API Agreement, restrictions 1, 13, 15, 16) interdisent de stocker
+    ses résultats, d'en faire une base ou de s'en servir pour bâtir un service : ses liens n'entrent pas au registre."""
+    if not isinstance(o, dict):
+        return False
+    t = o.get("trace") if isinstance(o.get("trace"), dict) else {}
+    return "tavily" in str(o.get("moteur") or t.get("moteur") or "").lower()
+
+
+def texte_sans_tavily(chemin: Path, texte: str) -> str:
+    if chemin.suffix != ".jsonl":
+        return texte
+    garde = []
+    for l in texte.splitlines():
+        try:
+            if moteur_tavily(json.loads(l)):
+                continue
+        except Exception:
+            pass
+        garde.append(l)
+    return "\n".join(garde)
+
+
 def questions_par_url(chemin: Path) -> dict[str, set]:
     """Lignes JSON portant une question : URL → identifiants de question (recherches, bancs)."""
     out = defaultdict(set)
@@ -82,6 +106,8 @@ def questions_par_url(chemin: Path) -> dict[str, set]:
         try:
             o = json.loads(l)
         except Exception:
+            continue
+        if moteur_tavily(o):
             continue
         q = o.get("question_id") if isinstance(o, dict) else None
         if q:
@@ -108,7 +134,7 @@ def main() -> int:
         print(f"⚠️  flux de collecte_rss non lus : {e}")
     for p in fichiers:
         try:
-            texte = p.read_text(encoding="utf-8", errors="replace")
+            texte = texte_sans_tavily(p, p.read_text(encoding="utf-8", errors="replace"))
         except Exception:
             continue
         rel = str(p.relative_to(REG))
