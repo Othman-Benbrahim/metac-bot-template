@@ -29,3 +29,14 @@ Le modèle recalé remplace le log-normal si, **aux deux horizons** : couverture
 Ancrages qui se chevauchent ; réservoir commun à des actifs de volatilités différentes (z est déjà normalisé par σ) ;
 la dérive apprise est celle du passé récent, elle peut s'inverser.
 Un seul passage par famille. Conflit d'intérêts déclaré : procédure rédigée par un modèle d'Anthropic.
+
+## Résultats (2026-12-01 ; runs 46655261410 FRED et 46655509386 actions ; `registre/mise-au-point/fourchettes-recalage*.json`)
+**Critère non atteint pour les deux familles : le log-normal reste en service.**
+- FRED (2 148 ancrages par horizon, depuis 2020) : couverture 80 % du recalé **0,807** et **0,814** (en service 0,749 et
+  0,765) ; queues équilibrées (au-dessus de 0,90 : 10,9 % et 10,2 %). Perte pinball **sans différence** (+0,00003,
+  IC [−0,00004 ; 0,00011] à 7 j ; +0,00006, IC [−0,00004 ; 0,00017] à 14 j).
+- Actions (6 301 ancrages) : couverture 80 % 0,783 et 0,787 (en service 0,748 et 0,751) ; au-dessus de 0,90 : 10,5 %
+  et 10,3 %. Perte pinball **légèrement pire** (+0,00010, IC [0,00003 ; 0,00018] ; +0,00016, IC [0,00003 ; 0,00031]).
+**Lecture** : le recalage corrige bien la couverture et l'asymétrie, mais en élargissant les fourchettes ; la perte
+pinball, qui récompense aussi la finesse, ne s'améliore pas. Le modèle en service est un peu trop étroit mais pas
+moins juste au total. Piste close sous cette forme ; aucun réglage sur ces données.
