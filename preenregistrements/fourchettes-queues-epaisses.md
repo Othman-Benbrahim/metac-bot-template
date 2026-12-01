@@ -32,3 +32,15 @@ Ancrages qui se chevauchent (14 jours, pas de 7 jours) : marges optimistes. Kurt
 La variance reste celle des 30 derniers rendements : le bras ne corrige que la forme, pas le niveau.
 
 Un seul passage par famille. Conflit d'intérêts déclaré : procédure rédigée par un modèle d'Anthropic.
+
+## Résultat, famille FRED (2026-12-01, run 46654268494 ; `registre/mise-au-point/fourchettes-queues.json`)
+**Critère non atteint (7 jours) : le log-normal reste en service pour cette famille.** 2 778 ancrages par horizon.
+- Contrôle du modèle en service : sous le centile 10, 11,6 % (7 j) et 11,5 % (14 j) ; au-dessus du centile 90,
+  13,4 % et 12,3 % ; rang moyen 0,53 et 0,54. Les deux queues débordent un peu, **surtout la haute** : la clôture
+  réelle finit plus souvent au-dessus que prévu (modèle sans dérive, période de hausse 2018-2026).
+- Bras Student (ν médian 14 à 7 j, 24 à 14 j) : log-densité **meilleure** (+0,129 à 7 j, IC 95 % [0,073 ; 0,207] ;
+  +0,100 à 14 j, [0,055 ; 0,153]), mais couverture plus basse (80 % : 0,734 à 7 j, **hors bornes** ; 0,755 à 14 j) :
+  à variance égale, la loi de Student resserre le centre. Critère atteint à 14 j seulement.
+- Lecture : la forme à queues épaisses décrit mieux les rendements (log-densité), mais les fourchettes sont surtout
+  **trop étroites et sans dérive**. Aucun réglage sur ces données ; une autre correction (largeur, dérive) demanderait
+  un nouveau préenregistrement et des données hors de cette période.
