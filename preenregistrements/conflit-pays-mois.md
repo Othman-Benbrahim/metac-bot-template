@@ -57,3 +57,15 @@ Conflit d'intérêts déclaré : procédure rédigée par un modèle d'Anthropic
 Précision avant calcul (0 h 45, contrôle du panneau sans modèle) : 126 pays ont des événements dans la source
 « historique » (les 4 autres n'apparaissent que dans les événements candidats 2026, exclus) ; tous ont des voisins
 connus ; 55 818 lignes pays-mois (1989-01 à 2025-11 pour les variables).
+
+## Résultat du passage unique (2026-12-01, 23 h 26 UTC ; `registre/banc-conflit-pays-mois.json`)
+**Critère principal atteint.** 24 192 pays-mois testés (2010-2025), 3 865 avec au moins 25 morts le mois suivant.
+- Brier : persistance 0,0527 ; enchaînements (M) 0,0455 ; logistique (L) 0,0355 ; gradient boosting (G) 0,0339.
+  G − M = −0,0116, IC à 95 % [−0,0143 ; −0,0090] (bootstrap par pays). AUC G 0,982 contre M 0,956.
+- **Déclenchements : aucune capacité** (critère secondaire non atteint) : 19 cas sur 13 057 pays-mois calmes depuis un
+  an ; AP G 0,0018 contre M 0,0018, AUC 0,53. Comme dans la littérature (Mueller et Rauh 2022) : la persistance et
+  l'intensité se prévoient, le basculement d'un pays calme non.
+- Calibration de G correcte au milieu ; légèrement trop prudente en haut (décile supérieur : 0,91 annoncé, 0,96 observé).
+- La régression logistique, beaucoup plus simple, fait presque aussi bien que G.
+Suite prévue : brique « conflit pays-mois » en ombre pour les questions de morts par pays, nouveau préenregistrement
+avant tout branchement (décision de l'auteur).
