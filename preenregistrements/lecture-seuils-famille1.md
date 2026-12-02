@@ -58,3 +58,20 @@ comme l'auteur de l'extracteur ; il ne voit ni l'extracteur ni ses règles.
   unité 96 %, 73 % ; sens non mesurable (vérité du professeur fausse). Une large part des « erreurs » de
   développement sont des seuils inventés par le professeur (0 pour « any », 50 pour une question sans nombre).
   Les notes du contrôleur sur le test ont été lues après le gel des règles ; aucune règle n'a été changée depuis.
+
+## Résultat du passage de test unique (2026-12-02 ; `registre/banc-seuils.json`)
+274 questions de test. **Critère non atteint pour les trois champs**, de peu :
+| Champ | Exactitude | Réponse | Critère (95 % / 90 %) |
+|---|---|---|---|
+| seuil (vérité professeur) | 94,4 % | 84,2 % | non |
+| sens (vérité contrôleur) | 96,9 % | 86,1 % | non (réponse) |
+| unité (vérité contrôleur) | 92,3 % | 93,2 % | non (exactitude) |
+Erreurs principales (descriptif, aucune règle modifiée) :
+- « no change in Fed interest rates » : la règle écrite au développement rend 0 et « égal » ; le contrôleur dit
+  « pas de seuil ». Désaccord de définition, 4 questions, qui pèse sur les trois champs.
+- Deux nombres dans le titre (VIX au-dessus de 30 plus de 5 jours ; 3 % de remboursement et 18 mois) : la règle
+  prend le premier.
+- Prix sans signe monétaire (« over 600k », « WTI > 106.99 ») : unité lue « nombre » au lieu de « monnaie ».
+- Abstentions : seuils implicites ou formulés sans comparateur repérable.
+**Décision** : ces champs restent au modèle. Pistes pour un banc suivant (préenregistré à part, sur d'autres
+questions) : définition du « no change », choix entre deux nombres, actifs cotés sans signe monétaire.

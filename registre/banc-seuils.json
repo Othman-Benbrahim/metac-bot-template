@@ -1,0 +1,162 @@
+{
+ "champs": {
+  "seuil": {
+   "n_avec_valeur": 165,
+   "rendus": 139,
+   "justes": 135,
+   "faux_positifs": 4,
+   "exactitude": 0.9441,
+   "taux_reponse": 0.8424,
+   "atteint": false
+  },
+  "sens": {
+   "n_avec_valeur": 144,
+   "rendus": 124,
+   "justes": 124,
+   "faux_positifs": 4,
+   "exactitude": 0.9688,
+   "taux_reponse": 0.8611,
+   "atteint": false
+  },
+  "unite": {
+   "n_avec_valeur": 147,
+   "rendus": 137,
+   "justes": 132,
+   "faux_positifs": 6,
+   "exactitude": 0.9231,
+   "taux_reponse": 0.932,
+   "atteint": false
+  }
+ },
+ "erreurs": {
+  "seuil": [
+   {
+    "q": "Will 0xBclub win the Defi App trading competition?",
+    "lu": 0.0,
+    "vrai": null
+   },
+   {
+    "q": "Ragnarök Question Series: if a global biological catastrophe occurs, will it reduce the human population by 95% or more?",
+    "lu": 95.0,
+    "vrai": 5
+   },
+   {
+    "q": "Will the peak 7-day average of COVID-19 cases OR CLI in Virginia during a summer exceed the same peak during the preceding winter for any year before 1 November",
+    "lu": 7.0,
+    "vrai": null
+   },
+   {
+    "q": "Will there be no change in Fed interest rates after the April 2026 meeting?",
+    "lu": 0.0,
+    "vrai": null
+   },
+   {
+    "q": "Will unlimited 3% cash back on the Robinhood Gold Card last at least 18 months?",
+    "lu": 3.0,
+    "vrai": 18
+   },
+   {
+    "q": "Will the CBOE Volatility Index (VIX) close above 30 on more than 5 trading days between April 20, 2026 and May 31, 2026?",
+    "lu": 30.0,
+    "vrai": 5
+   },
+   {
+    "q": "Will the S&P 500 decrease by over 5% in one day in 2026?",
+    "lu": 5.0,
+    "vrai": -5
+   },
+   {
+    "q": "Will the new programming language Mojo enter the TIOBE Top 20 popularity index before 2027?",
+    "lu": 20.0,
+    "vrai": null
+   }
+  ],
+  "sens": [
+   {
+    "q": "Will there be no change in Fed interest rates after the June 2026 meeting?",
+    "lu": "egal_ou_intervalle",
+    "vrai": null
+   },
+   {
+    "q": "Will there be no change in Fed interest rates after the April 2026 meeting?",
+    "lu": "egal_ou_intervalle",
+    "vrai": null
+   },
+   {
+    "q": "Will there be no change in Fed interest rates after the July 2026 meeting?",
+    "lu": "egal_ou_intervalle",
+    "vrai": null
+   },
+   {
+    "q": "Will there be no change in Fed interest rates after the September 2026 meeting?",
+    "lu": "egal_ou_intervalle",
+    "vrai": null
+   }
+  ],
+  "unite": [
+   {
+    "q": "Will 0xBclub win the Defi App trading competition?",
+    "lu": "nombre",
+    "vrai": null
+   },
+   {
+    "q": "Will there be no change in Fed interest rates after the June 2026 meeting?",
+    "lu": "nombre",
+    "vrai": null
+   },
+   {
+    "q": "Will a European Union member state be one of the first 10 countries to select 10% of its population for IQ?",
+    "lu": "pourcentage",
+    "vrai": "nombre"
+   },
+   {
+    "q": "Will the peak 7-day average of COVID-19 cases OR CLI in Virginia during a summer exceed the same peak during the preceding winter for any year before 1 November",
+    "lu": "nombre",
+    "vrai": null
+   },
+   {
+    "q": "Will the Logan Paul 1st Edition Charizard sale price be over 600k?",
+    "lu": "nombre",
+    "vrai": "monnaie"
+   },
+   {
+    "q": "Will there be no change in Fed interest rates after the April 2026 meeting?",
+    "lu": "nombre",
+    "vrai": null
+   },
+   {
+    "q": "Will unlimited 3% cash back on the Robinhood Gold Card last at least 18 months?",
+    "lu": "pourcentage",
+    "vrai": "nombre"
+   },
+   {
+    "q": "Will there be no change in Fed interest rates after the July 2026 meeting?",
+    "lu": "nombre",
+    "vrai": null
+   },
+   {
+    "q": "Will there be no change in Fed interest rates after the September 2026 meeting?",
+    "lu": "nombre",
+    "vrai": null
+   },
+   {
+    "q": "Will the WTI front-month settle oil price  be >106.99 on Nov 3, 2026?",
+    "lu": "nombre",
+    "vrai": "monnaie"
+   },
+   {
+    "q": "Will the WTI front-month settle oil price  be >79.99 on Nov 3, 2026?",
+    "lu": "nombre",
+    "vrai": "monnaie"
+   }
+  ]
+ },
+ "meta": {
+  "passe_le": "2026-12-02T02:40+00:00",
+  "n": 274,
+  "verite_controleur": [
+   "sens",
+   "unite"
+  ]
+ }
+}
