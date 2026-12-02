@@ -25,3 +25,14 @@ Justesse des compartiments ≥ 85 % et justesse des familles ≥ 85 % (séparém
 construire les profils de sources et la table « famille × sources » (étape 3). Un étiquetage qui échoue est corrigé
 d'après les erreurs (développement), puis remesuré sur un nouvel échantillon. Un seul passage par version.
 Conflit d'intérêts : étiqueteur et contrôleur viennent d'un modèle d'Anthropic.
+
+## Résultat (2026-12-02, 20 h ; `registre/index-prototype/etiquetage-resultat.json`)
+200 titres. **Compartiments : 68 % justes (160 / 235) ; familles : 50 % (62 / 123) ; titres bien classés : 41 %.**
+**Critère non atteint** (85 %), pour les deux.
+- Compartiments : les pays et régions tiennent (48 / 52) ; erreurs de sens (« russian » vers les biais de langue,
+  « Chad » prénom vers le Tchad, « Georgia » l'État vers la Géorgie, « court » de tennis vers la justice, « Stock
+  News » suffixe de site vers les marchés).
+- Familles : la grille faite pour les titres de questions se trompe sur les titres d'articles (`marche_prix`
+  fourre-tout : 18 fausses sur 31) ; familles posées sans terme qui les justifie.
+- Étiquette juste mais accessoire : le pays seul, sujet réel non étiqueté.
+Suite : corrections en développement d'après ces erreurs, puis nouvel échantillon (un seul passage par version).
