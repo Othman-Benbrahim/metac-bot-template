@@ -13,6 +13,7 @@ from __future__ import annotations
 import json
 import pickle
 import random
+import re
 import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
@@ -42,6 +43,103 @@ def etiqueteur(chemin_lexique: str):
         f = fs.familles(titre)
         return {"compartiments": sorted(cs), "termes": sorted(termes), "famille": f[0] if f else None}
     return etiqueter
+
+
+# --------------------------------------------------------------------------- version 2 (2026-12-02, 20 h)
+# Corrections d'après les erreurs du premier contrôle (développement) : un terme du lexique ne compte que s'il désigne
+# bien la chose (nom propre reconnu, lieu reconnu comme lieu, terme de plusieurs mots) ; termes « étiquette seule »
+# écartés ; démonymes hors des compartiments de langue ; homonymes géographiques (New Mexico, Georgia l'État,
+# Chad le prénom) ; une famille seulement si une étiquette la justifie, « marche_prix » seulement avec un mot de prix.
+PRIX = re.compile(r"\b(price|prices|priced|stock price|shares?|stocks?|index|indices|oil|crude|brent|gold price|bitcoin|"
+                  r"btc|crypto|yield|yields|futures|closes?|closing|rates?|dollar|euro|yen|inflation|cpi|valuation|"
+                  r"market cap|cours|prix|bourse|taux)\b", re.I)
+ETATS_US = {"georgia": r"\b(governor|county|atlanta|house district|state senate|georgian? (gop|democrat)|ga\b)"}
+DEMONYMES = re.compile(r"^(russian|chinese|ukrainian|french|german|american|british|iranian|israeli|indian|spanish|"
+                       r"arabic|japanese|korean|turkish|polish|italian)$")
+
+
+def lexique_v2(chemin: Path):
+    t2c = defaultdict(set)
+    for l in chemin.read_text(encoding="utf-8").splitlines():
+        if not l.startswith("+"):
+            continue
+        p = [x.strip() for x in l.split("|")]
+        if len(p) < 4 or not p[1] or not p[3] or p[3] == "?":
+            continue
+        if len(p) > 4 and "étiquette seule" in p[4]:
+            continue
+        for c in p[3].split(";"):
+            if c.strip():
+                t2c[ir.normaliser(p[1])].add(c.strip())
+    return {k: v for k, v in t2c.items() if len(k) > 3}
+
+
+def etiqueter_doc(d, titre: str, lex: dict, maxn: int) -> dict:
+    """Étiquettes d'un titre déjà analysé par spaCy (doc d)."""
+    w = ir.normaliser(titre).split()
+    brut = titre
+    ents = [(e.text.lower(), e.label_) for e in d.ents]
+    lieux = {ir.normaliser(t) for t, lab in ents if lab in ("GPE", "LOC", "NORP", "FAC")}
+    personnes = {ir.normaliser(t) for t, lab in ents if lab in ("PERSON", "PER", "ORG")}
+    propres = {ir.normaliser(t.text) for t in d if t.pos_ == "PROPN"}
+    cs, termes = set(), set()
+    for n in range(1, min(maxn, len(w)) + 1):
+        for i in range(len(w) - n + 1):
+            g = " ".join(w[i:i + n])
+            if g not in lex:
+                continue
+            comps = set(lex[g])
+            geo = all(c.startswith("espace:") for c in comps)
+            if n == 1 and not (g in propres or g in lieux or any(g in p for p in personnes)):
+                continue                                   # mot commun seul (business, health, space…) : trop vague
+            if geo:
+                if g not in lieux or any(g in p and g != p for p in personnes):
+                    continue                               # « Chad Michael Murray », « Georgia » sans être un lieu
+                if re.search(rf"\bnew {re.escape(g)}\b", brut, re.I):
+                    continue                               # New Mexico ≠ Mexique
+                if g in ETATS_US and re.search(ETATS_US[g], brut, re.I):
+                    continue                               # Georgia l'État américain
+            if DEMONYMES.match(g):
+                comps = {c for c in comps if "langue" not in c}
+            if re.search(r"\b(governor|county|state senate|house district|primary)\b", brut, re.I):
+                comps = {c for c in comps if not c.startswith("elections-amerique-latine")}
+            if comps:
+                cs |= comps
+                termes.add(g)
+    f = fs.familles(titre)
+    fam = f[0] if f else None
+    if fam and not cs:
+        fam = None                                         # une famille doit être justifiée par une étiquette
+    if fam == "marche_prix" and not PRIX.search(titre):
+        fam = None
+    return {"compartiments": sorted(cs), "termes": sorted(termes), "famille": fam}
+
+
+def etiqueter_v2(chemin_lexique: str, chemin_index: str) -> int:
+    I = pickle.loads(Path(chemin_index).read_bytes())
+    lex = lexique_v2(Path(chemin_lexique))
+    maxn = max(len(k.split()) for k in lex)
+    profils = defaultdict(lambda: {"titres": 0, "familles": Counter(), "compartiments": Counter()})
+    out_e = [None] * len(I.T)
+    for cle in ("en", "fr"):
+        idx = [i for i, x in enumerate(I.T) if ("fr" if (x.get("langue") or "").lower().startswith("fr") else "en") == cle]
+        for i, d in zip(idx, ir.nlp(cle).pipe((I.T[i]["titre"][:400] for i in idx), batch_size=512)):
+            out_e[i] = etiqueter_doc(d, I.T[i]["titre"], lex, maxn)
+    with (D / "etiquettes-v2.jsonl").open("w", encoding="utf-8") as f:
+        for x, e in zip(I.T, out_e):
+            f.write(json.dumps({"url": x["url"], "domaine": x["domaine"], **e}, ensure_ascii=False) + "\n")
+            p = profils[x["domaine"]]
+            p["titres"] += 1
+            if e["famille"]:
+                p["familles"][e["famille"]] += 1
+            p["compartiments"].update(c.split(":")[0] for c in e["compartiments"])
+    out = {d: {"titres": p["titres"], "familles": dict(p["familles"].most_common(8)),
+               "compartiments": dict(p["compartiments"].most_common(8))} for d, p in profils.items()}
+    (D / "profils-sources-v2.json").write_text(json.dumps(out, ensure_ascii=False, indent=0), encoding="utf-8")
+    n_c = sum(1 for e in out_e if e["compartiments"])
+    n_f = sum(1 for e in out_e if e["famille"])
+    print(f"{len(I.T)} titres ; avec compartiment {n_c} ; avec famille {n_f}")
+    return 0
 
 
 def etiqueter(chemin_lexique: str, chemin_index: str) -> int:

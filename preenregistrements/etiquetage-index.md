@@ -36,3 +36,17 @@ Conflit d'intérêts : étiqueteur et contrôleur viennent d'un modèle d'Anthro
   fourre-tout : 18 fausses sur 31) ; familles posées sans terme qui les justifie.
 - Étiquette juste mais accessoire : le pays seul, sujet réel non étiqueté.
 Suite : corrections en développement d'après ces erreurs, puis nouvel échantillon (un seul passage par version).
+
+## Version 2 (2026-12-02, 20 h 15 ; décision de l'auteur, 19 h 47 : « tu peux y aller »)
+Corrections en développement d'après les erreurs du premier contrôle (`index_etiquetage.etiqueter_doc`) :
+- un mot seul du lexique ne compte que s'il est un nom propre ou une entité reconnue par spaCy (les mots communs seuls,
+  « business », « health », « space », « court », « research », n'étiquettent plus) ; termes « étiquette seule » écartés ;
+- un terme géographique ne compte que si spaCy le reconnaît comme lieu, et pas dans un nom de personne ; « New
+  Mexico » ≠ Mexique ; Georgia l'État américain (contexte gouverneur, comté…) ≠ Géorgie ; démonymes hors des
+  compartiments de langue ; contexte d'élection américaine hors « élections Amérique latine » ;
+- une famille seulement si au moins un compartiment la justifie ; « marche_prix » seulement avec un mot de prix.
+Estimation sur l'échantillon de développement (déjà jugé, donc pas une mesure) : compartiments gardés 84 % justes
+(88 / 105), familles 83 % (25 / 30). **Prix : la couverture baisse** (titres avec compartiment : 37,6 % → 20,2 % ;
+avec famille : 36,4 % → 11,0 %).
+**Mesure** : nouvel échantillon de 200 titres (graine 20261211), sans aucun titre du premier, même contrôle, même
+critère (85 % pour chacun), un seul passage. Couverture rapportée.
