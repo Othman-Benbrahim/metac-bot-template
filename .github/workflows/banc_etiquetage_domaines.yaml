@@ -6,8 +6,8 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: "Version du banc (2 = descriptions réécrites, familles au rang 1)"
-        default: "2"
+        description: "2 = banc v2 ; tout = étiqueter tout l'index (étape 3)"
+        default: "tout"
 
 permissions:
   contents: write
@@ -15,7 +15,7 @@ permissions:
 jobs:
   banc:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,11 +27,15 @@ jobs:
           pip install "sentence-transformers==6.3.0" "transformers==5.25.1"
       - name: Décisions
         run: |
-          if [ "${{ inputs.version }}" = "1" ]; then python -u etiquetage_domaines.py calculer; else python -u etiquetage_domaines.py calculer_v2; fi
+          case "${{ inputs.version }}" in
+            1) python -u etiquetage_domaines.py calculer ;;
+            tout) python -u etiquetage_domaines.py calculer_tout ;;
+            *) python -u etiquetage_domaines.py calculer_v2 ;;
+          esac
       - name: Enregistrer
         run: |
           git config user.name "alphabet-bot"
           git config user.email "alphabet-bot@users.noreply.github.com"
-          git add -f registre/index-prototype/domaines/decisions.json registre/index-prototype/domaines-v2/decisions.json || true
+          git add -f registre/index-prototype/domaines/decisions.json registre/index-prototype/domaines-v2/decisions.json registre/index-prototype/profils/ || true
           git commit -m "Banc étiquetage par grands domaines : décisions" || exit 0
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done

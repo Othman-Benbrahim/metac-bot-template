@@ -279,6 +279,132 @@ def calculer_v2() -> int:
     return 0
 
 
+# --------------------------------------------------------------------------- étape 3 (2026-12-02, 22 h) : profils
+# preenregistrements/profils-sources.md. Étiqueteur retenu (voie 1, auteur 21 h 54) : version 2 (domaines rang ≤ 3,
+# familles rang 1), appliqué à tous les titres où la mécanique propose quelque chose.
+P = D / "profils"
+
+
+def calculer_tout() -> int:
+    import numpy as np
+    from sentence_transformers import SentenceTransformer
+    titres = {}
+    for l in (D / "titres.jsonl").read_text(encoding="utf-8").splitlines():
+        if l.strip():
+            x = json.loads(l)
+            titres.setdefault(x["url"], x["titre"])
+    E = [json.loads(l) for l in (D / "etiquettes-v2.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+    for e in E:
+        e["prop_d"] = sorted({VERS_DOMAINE[c.split(":")[0]] for c in e["compartiments"]
+                              if c.split(":")[0] in VERS_DOMAINE})
+    E = [e for e in E if e["prop_d"] or e["famille"]]
+    desc = json.loads((C2 / "descriptions.json").read_text(encoding="utf-8"))
+    m = SentenceTransformer(MODELE, device="cpu")
+    t = m.encode([titres[e["url"]] for e in E], normalize_embeddings=True, batch_size=128, show_progress_bar=False)
+    rangs = {}
+    for cle in ("domaines", "familles"):
+        noms = list(desc[cle])
+        S = np.stack([(t @ m.encode(desc[cle][k], normalize_embeddings=True).T).max(1) for k in noms], 1)
+        ordre = np.argsort(-S, 1)
+        rangs[cle] = (noms, {n: i for i, n in enumerate(noms)}, np.argsort(ordre, 1) + 1)
+    P.mkdir(parents=True, exist_ok=True)
+    nd = nf = 0
+    with (P / "etiquettes-domaines.jsonl").open("w", encoding="utf-8") as f:
+        for i, e in enumerate(E):
+            nmd, idd, rd = rangs["domaines"]
+            nmf, idf, rf = rangs["familles"]
+            dom = [d for d in e["prop_d"] if rd[i][idd[d]] <= RANG_DOMAINES]
+            fam = e["famille"] if e["famille"] and rf[i][idf[e["famille"]]] <= RANG_FAMILLES else None
+            nd += bool(dom); nf += bool(fam)
+            f.write(json.dumps({"url": e["url"], "site": e["domaine"], "domaines": dom, "famille": fam,
+                                "lieux": [c for c in e["compartiments"] if c.startswith("espace:")]},
+                               ensure_ascii=False) + "\n")
+    print(f"{len(E)} titres proposés ; avec domaine gardé {nd} ; avec famille gardée {nf}")
+    return 0
+
+
+MIN_TITRES_SITE, MIN_TITRES_CASE, TOP, LEURRES = 30, 10, 10, 5
+GRAINE_PROFILS = 20261216
+
+
+def profils() -> int:
+    from collections import Counter, defaultdict
+    L = [json.loads(l) for l in (P / "etiquettes-domaines.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+    n_site = Counter(x["site"] for x in L if x["domaines"] or x["famille"])
+    cases = defaultdict(Counter)
+    for x in L:
+        for d in x["domaines"]:
+            cases[("domaine", d)][x["site"]] += 1
+        if x["famille"]:
+            cases[("famille", x["famille"])][x["site"]] += 1
+    out = {}
+    for (ty, k), c in sorted(cases.items()):
+        elig = [s for s in n_site if n_site[s] >= MIN_TITRES_SITE]
+        part = {s: c[s] / n_site[s] for s in elig}
+        top = sorted([s for s in elig if c[s] >= MIN_TITRES_CASE], key=lambda s: (-part[s], s))[:TOP]
+        out[f"{ty}:{k}"] = {"top": [{"site": s, "part": round(part[s], 3), "titres": c[s]} for s in top],
+                            "sites_eligibles": len(elig)}
+    (P / "profils.json").write_text(json.dumps({"sites": dict(n_site.most_common()), "cases": out},
+                                               ensure_ascii=False, indent=0), encoding="utf-8")
+    print(f"{len(n_site)} sites ; {sum(1 for v in n_site.values() if v >= MIN_TITRES_SITE)} avec au moins "
+          f"{MIN_TITRES_SITE} titres étiquetés ; cases avec au moins 5 sources : "
+          f"{sum(1 for v in out.values() if len(v['top']) >= 5)} / {len(out)}")
+    return 0
+
+
+def controle() -> int:
+    """Fichier aveugle : pour chaque case (domaine ou famille) ayant au moins 5 sources, ses sources de tête mêlées à
+    LEURRES sources tirées au hasard parmi les sites éligibles ; 3 titres du site tirés au hasard (sans regarder les
+    étiquettes) pour aider à le reconnaître."""
+    R = json.loads((P / "profils.json").read_text(encoding="utf-8"))
+    titres_site = {}
+    for l in (D / "titres.jsonl").read_text(encoding="utf-8").splitlines():
+        if l.strip():
+            x = json.loads(l)
+            titres_site.setdefault(x["domaine"], []).append(x["titre"])
+    elig = sorted(s for s, n in R["sites"].items() if n >= MIN_TITRES_SITE)
+    h = random.Random(GRAINE_PROFILS)
+    av, cles = [], []
+    for case, v in sorted(R["cases"].items()):
+        top = [x["site"] for x in v["top"]]
+        if len(top) < 5:
+            continue
+        leurres = h.sample([s for s in elig if s not in top], LEURRES)
+        lot = [(s, "tete") for s in top] + [(s, "leurre") for s in leurres]
+        h.shuffle(lot)
+        for s, role in lot:
+            ex = h.sample(titres_site.get(s, []), min(3, len(titres_site.get(s, []))))
+            av.append({"i": len(av) + 1, "case": case, "site": s, "exemples": ex})
+            cles.append({"i": len(cles) + 1, "role": role})
+    (P / "controle-aveugle.json").write_text(json.dumps(av, ensure_ascii=False, indent=0), encoding="utf-8")
+    (P / "controle-cles.json").write_text(json.dumps(cles, ensure_ascii=False, indent=0), encoding="utf-8")
+    print(f"{len(av)} paires (case, site) à juger ; {len({a['case'] for a in av})} cases")
+    return 0
+
+
+def noter_profils() -> int:
+    from collections import defaultdict
+    J = {j["i"]: j for j in json.loads((P / "controle-jugements.json").read_text(encoding="utf-8"))}
+    K = {k["i"]: k["role"] for k in json.loads((P / "controle-cles.json").read_text(encoding="utf-8"))}
+    A = {a["i"]: a for a in json.loads((P / "controle-aveugle.json").read_text(encoding="utf-8"))}
+    par = defaultdict(lambda: {"tete": [], "leurre": []})
+    for i, a in A.items():
+        par[a["case"]][K[i]].append(bool(J[i]["pertinente"]))
+    cases = {c: {"tete": round(sum(v["tete"]) / len(v["tete"]), 3), "leurres": round(sum(v["leurre"]) / len(v["leurre"]), 3),
+                 "n_tete": len(v["tete"])} for c, v in sorted(par.items())}
+    ok = [c for c, v in cases.items() if v["tete"] >= 0.8]
+    tete = [x for v in par.values() for x in v["tete"]]
+    leur = [x for v in par.values() for x in v["leurre"]]
+    res = {"cases": cases, "cases_tete_80": len(ok), "n_cases": len(cases),
+           "tete_global": round(sum(tete) / len(tete), 4), "leurres_global": round(sum(leur) / len(leur), 4),
+           "passe_le": datetime.now(timezone.utc).isoformat(timespec="minutes")}
+    res["atteint"] = res["cases_tete_80"] >= 0.75 * res["n_cases"] and res["tete_global"] >= res["leurres_global"] + 0.3
+    (P / "controle-resultat.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(json.dumps(res, ensure_ascii=False, indent=1))
+    return 0
+
+
 if __name__ == "__main__":
     raise SystemExit({"preparer": preparer, "calculer": calculer, "noter": noter, "preparer_v2": preparer_v2,
-                     "calculer_v2": calculer_v2, "noter_v2": lambda: noter(C2)}[sys.argv[1]]())
+                     "calculer_v2": calculer_v2, "noter_v2": lambda: noter(C2), "calculer_tout": calculer_tout,
+                     "profils": profils, "controle": controle, "noter_profils": noter_profils}[sys.argv[1]]())
