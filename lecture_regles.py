@@ -163,3 +163,11 @@ def lire(q: dict) -> dict:
         if d:
             out["date_limite"] = d
     return out
+
+
+# --------------------------------------------------------------------------- seuil, sens, unité (famille 1)
+# preenregistrements/lecture-seuils-famille1.md : règles écrites sur le développement seulement, après les étiquettes du
+# professeur. Tant qu'elles ne sont pas écrites, l'extracteur s'abstient.
+
+def lire_seuil(q: dict) -> dict:
+    return {}

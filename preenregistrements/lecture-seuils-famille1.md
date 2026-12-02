@@ -31,3 +31,7 @@ réponse ≥ 90 %, sur le test, un seul passage, règles figées avant. Un champ
 (ombre d'abord, revue indépendante).
 Aucun coût hors professeur. Conflit d'intérêts déclaré : procédure rédigée par un modèle d'Anthropic ; le professeur
 est un modèle d'OpenAI.
+
+Précision avant tout appel (3 h 25) : le professeur peut répondre « pas de seuil » (null). L'exactitude d'un champ
+compte comme fausse toute valeur rendue par l'extracteur là où le professeur dit null (faux positif) ; le taux de
+réponse se calcule sur les questions où le professeur donne une valeur.

@@ -1,0 +1,38 @@
+name: "Banc lecture des seuils (professeur)"
+
+# preenregistrements/lecture-seuils-famille1.md (2026-12-02) : étiquettes du professeur (gpt-5-mini, 0,50 $ au plus)
+# sur les questions de plateformes de la famille 1 ; puis l'échantillon de contrôle pour l'auteur.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  professeur:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+      - run: uv sync --locked
+      - name: Professeur, puis échantillon
+        run: |
+          uv run python -u banc_seuils.py professeur --budget 0.5
+          uv run python -u banc_seuils.py echantillon
+        env:
+          AZURE_AI_API_KEY: ${{ secrets.AZURE_AI_API_KEY }}
+          AZURE_AI_API_BASE: ${{ secrets.AZURE_AI_API_BASE || vars.AZURE_AI_API_BASE }}
+      - name: Enregistrer
+        if: always()
+        run: |
+          git config user.name "alphabet-bot"
+          git config user.email "alphabet-bot@users.noreply.github.com"
+          for f in registre/banc-seuils-professeur.jsonl registre/banc-seuils-echantillon.md; do if [ -e "$f" ]; then git add -f "$f"; fi; done
+          git commit -m "Banc lecture des seuils : étiquettes du professeur et échantillon" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
