@@ -79,6 +79,8 @@ def candidats_seuil(q: dict) -> list[dict]:
     regle = lr.lire_seuil(q).get("seuil")
     for c in out:
         c["regle"] = regle is not None and _juste_seuil(c["valeur"], regle)
+    if AUCUN["active"] and out:
+        out.append({"aucun": True, "t": q.get("question") or "", "n": len(out), "regle_vide": regle is None})
     return out
 
 
@@ -137,12 +139,68 @@ def candidats_date(q: dict) -> list[dict]:
     return uniques
 
 
+# --------------------------------------------------------------------------- syntaxe (version 2, 2026-12-02)
+SYNTAXE = {"active": False}
+_NLP, _CACHE = {}, {}
+DUREES = {"day", "days", "week", "weeks", "month", "months", "year", "years", "quarter", "quarters", "session",
+          "sessions", "time", "times", "hour", "hours"}
+INTRO = {"if", "when", "unless", "given", "assuming", "should", "once", "after", "before", "until", "while", "provided"}
+
+
+def _doc(t: str):
+    if t not in _CACHE:
+        if "nlp" not in _NLP:
+            import spacy
+            _NLP["nlp"] = spacy.load("en_core_web_sm")
+        if len(_CACHE) > 5000:
+            _CACHE.clear()
+        _CACHE[t] = _NLP["nlp"](t[:3000])
+    return _CACHE[t]
+
+
+def traits_syntaxe(t: str, debut: int) -> list[str]:
+    """Place du candidat dans l'arbre : relation, chemin vers la racine, subordonnée et son introducteur."""
+    if not SYNTAXE["active"] or debut >= 3000:
+        return []
+    d = _doc(t)
+    tok = next((k for k in d if k.idx <= debut < k.idx + max(1, len(k.text))), None)
+    if tok is None:
+        tok = next((k for k in d if k.idx >= debut), None)
+    if tok is None:
+        return ["syn_aucun"]
+    anc = list(tok.ancestors)
+    chemin = [a.dep_ for a in anc][:4]
+    f = [f"syn_dep_{tok.dep_}", f"syn_tete_dep_{tok.head.dep_}", f"syn_prof_{min(len(anc), 6)}",
+         "syn_chemin_" + "_".join(chemin[:3])]
+    f += [f"syn_anc_{a}" for a in set(chemin)]
+    sub = next((a for a in [tok] + anc if a.dep_ in ("advcl", "relcl", "ccomp", "acl", "csubj")), None)
+    if sub is not None:
+        intro = next((c.lower_ for c in sub.children if c.dep_ in ("mark", "advmod") and c.lower_ in INTRO), "aucun")
+        f += [f"syn_sub_{sub.dep_}", f"syn_intro_{intro}"]
+    else:
+        f.append("syn_principale")
+    tete_nom = tok.head if tok.dep_ in ("nummod", "quantmod", "compound") else tok
+    if tete_nom.lower_ in DUREES or tok.head.lower_ in DUREES:
+        f.append("syn_duree")
+    racine = next((a for a in anc if a.dep_ == "ROOT"), None)
+    if racine is not None and tok.head == racine or (tok.head.head == racine and tok.head.dep_ in ("prep", "pobj", "dobj", "attr", "npadvmod")):
+        f.append("syn_proche_racine")
+    if racine is not None:
+        f.append(f"syn_racine_{racine.lemma_.lower()}")
+    return f
+
+
 # --------------------------------------------------------------------------- traits
 def _mots(s: str) -> list[str]:
     return re.findall(r"[a-zà-ÿ]+|[$€£%<>≥≤+]|\d+", s.lower())
 
 
 def traits_seuil(c: dict) -> str:
+    if c.get("aucun"):
+        mots = _mots(c["t"])
+        f = ["AUCUN", f"AUCUN_n_{min(c['n'], 4)}", f"AUCUN_regle_vide_{c['regle_vide']}"]
+        f += [f"Q_{w}" for w in mots] + [f"Q2_{a}_{b}" for a, b in zip(mots, mots[1:])]
+        return " ".join(f)
     t, m = c["t"], c["m"]
     av, ap = _mots(t[:m.start()])[-8:], _mots(t[m.end():])[:6]
     tl = t.lower()
@@ -156,6 +214,7 @@ def traits_seuil(c: dict) -> str:
     duree = bool(re.match(r"^\s*(consecutive\s+)?(trading days?|days?|weeks?|months?|years?|times|quarters?)",
                           tl[m.end():m.end() + 25]))
     f += [f"cond_{cond}", f"ou_{ou}", f"duree_{duree}"]
+    f += traits_syntaxe(t, m.start())
     return " ".join(f)
 
 
@@ -174,6 +233,7 @@ def traits_date(c: dict) -> str:
           f"regle_genre_{c['regle']}_{c.get('genre')}", f"src_genre_{c['source']}_{c.get('genre')}", f"fin_annee_{(c['date'].month, c['date'].day) == (12, 31)}",
           f"premier_jour_{c['date'].day == 1}",
           f"annul_{annul}", f"cond_{cond}"]
+    f += traits_syntaxe(t, pos)
     return " ".join(f)
 
 
@@ -196,10 +256,15 @@ def _juste_seuil(v, vrai) -> bool:
         return False
 
 
-def _choisir(scores: list[float], tau: float):
+AUCUN = {"active": False}      # version 2 : candidat « pas de seuil », toujours en dernier
+
+
+def _choisir(scores: list[float], tau: float, aucun_dernier: bool = False):
     if not scores:
         return None
     i = max(range(len(scores)), key=lambda k: scores[k])
+    if aucun_dernier and i == len(scores) - 1:
+        return None
     return i if scores[i] >= tau else None
 
 
@@ -208,8 +273,8 @@ def _tau(resultats: list[tuple[list[float], list[bool], bool]]) -> float:
     Le seuil le plus bas dont l'exactitude en validation croisée atteint EXACTITUDE_CIBLE."""
     for tau in [k / 100 for k in range(0, 100)]:
         rendus = justes = 0
-        for sc, ok, a_valeur in resultats:
-            i = _choisir(sc, tau)
+        for sc, ok, a_valeur, ad in resultats:
+            i = _choisir(sc, tau, ad)
             if i is None:
                 continue
             rendus += 1
@@ -230,7 +295,8 @@ def entrainer(exemples_seuil: list[dict], exemples_date: list[dict]) -> dict:
             ("date", exemples_date, candidats_date, traits_date,
              lambda c, e: e["echeance"] is not None and abs((c["date"] - date.fromisoformat(e["echeance"])).days) <= 1)):
         cands = [gen(e["q"]) for e in exemples]
-        oks = [[bool(juste(c, e)) if e.get("seuil" if champ == "seuil" else "echeance") is not None else False
+        cle = "seuil" if champ == "seuil" else "echeance"
+        oks = [[(e.get(cle) is None) if c.get("aucun") else (e.get(cle) is not None and bool(juste(c, e)))
                 for c in cs] for cs, e in zip(cands, exemples)]
         a_val = [e.get("seuil" if champ == "seuil" else "echeance") is not None for e in exemples]
         resultats = []
@@ -242,17 +308,17 @@ def entrainer(exemples_seuil: list[dict], exemples_date: list[dict]) -> dict:
             m = _lr().fit(vec.transform(X), y)
             for i in val:
                 sc = list(m.predict_proba(vec.transform([tr(c) for c in cands[i]]))[:, 1]) if cands[i] else []
-                resultats.append((sc, oks[i], a_val[i]))
+                resultats.append((sc, oks[i], a_val[i], bool(cands[i] and cands[i][-1].get("aucun"))))
         tau = _tau(resultats)
         def _vc(t):
             r = j = 0
-            for sc, ok, av in resultats:
-                i = _choisir(sc, t)
+            for sc, ok, av, ad in resultats:
+                i = _choisir(sc, t, ad)
                 if i is not None:
                     r += 1; j += bool(av and ok[i])
-            n = sum(av for _, _, av in resultats)
+            n = sum(av for _, _, av, _ in resultats)
             return {"exactitude": round(j / r, 4) if r else None, "reponse": round(sum(
-                1 for sc, ok, av in resultats if av and _choisir(sc, t) is not None) / n, 4) if n else None}
+                1 for sc, ok, av, ad in resultats if av and _choisir(sc, t, ad) is not None) / n, 4) if n else None}
         vc = {"au_tau": _vc(tau), "sans_abstention": _vc(0.0)}
         m = _lr().fit(vec.transform([tr(c) for cs in cands for c in cs]), [o for os in oks for o in os])
         out[champ] = {"modele": m, "tau": tau, "n_exemples": len(exemples), "validation_croisee": vc,
@@ -261,21 +327,25 @@ def entrainer(exemples_seuil: list[dict], exemples_date: list[dict]) -> dict:
     Xs, ys, yu = [], [], []
     for e in exemples_seuil:
         for c in candidats_seuil(e["q"]):
-            if e.get("seuil") is not None and _juste_seuil(c["valeur"], e["seuil"]):
+            if not c.get("aucun") and e.get("seuil") is not None and _juste_seuil(c["valeur"], e["seuil"]):
                 Xs.append(traits_seuil(c)); ys.append(e.get("sens") or "aucun"); yu.append(e.get("unite") or "aucune")
                 break
     out["sens"] = {"modele": _lr().fit(vec.transform(Xs), ys)}
     out["unite"] = {"modele": _lr().fit(vec.transform(Xs), yu)}
+    out["syntaxe"] = SYNTAXE["active"]
+    out["aucun"] = AUCUN["active"]
     return out
 
 
 def lire(q: dict, modele: dict) -> dict:
+    SYNTAXE["active"] = bool(modele.get("syntaxe"))
+    AUCUN["active"] = bool(modele.get("aucun"))
     vec = _vectoriseur()
     res = {}
     cs = candidats_seuil(q)
     if cs:
         sc = list(modele["seuil"]["modele"].predict_proba(vec.transform([traits_seuil(c) for c in cs]))[:, 1])
-        i = _choisir(sc, modele["seuil"]["tau"])
+        i = _choisir(sc, modele["seuil"]["tau"], bool(cs[-1].get("aucun")))
         if i is not None:
             x = vec.transform([traits_seuil(cs[i])])
             res["seuil"] = cs[i]["valeur"]

@@ -30,3 +30,22 @@ sans lecture : 300 pour la date ; 300 dont le titre contient un nombre pour le s
 l'aveugle après le gel du modèle. Un seul passage.
 Limite déclarée : ces questions sont surtout des marchés (plus formatées que celles de Metaculus) ; le résultat vaut
 pour ce format. Conflit d'intérêts : règles, modèle et contrôleurs viennent d'un modèle d'Anthropic.
+
+## Plafond mesuré (2026-12-02, avant le gel)
+Accord entre les deux contrôleurs sur les 526 questions : **seuil 98,4 %, sens 98,9 %, unité 98,4 % (186) ; date
+99,4 % (340)**. Tous au-dessus de 96 % : la règle du § 1 ne s'applique pas, le critère reste 95 %. La vérité n'est
+pas floue : 95 % est atteignable en principe. (Le modèle du bot, gpt-5-mini, lisait 91 % et 94 % : sous ce plafond.)
+
+## Gel de la version 2 (2026-12-02, avant l'étiquetage du test)
+Ajout pendant le développement, en plus des traits syntaxiques : un candidat « pas de seuil » appris, classé avec les
+autres (la plupart des questions n'ont pas de seuil). Validation croisée (5 plis ; 916 questions pour le seuil, 980
+pour la date) :
+| | v1 | v2 (syntaxe + « pas de seuil ») |
+|---|---|---|
+| seuil, sans abstention | 56,1 % / 100 % | 92,4 % / 85,0 % |
+| seuil, au seuil d'abstention (96 % visés) | 96,6 % / 63,8 % | 96,4 % / 65,8 % |
+| date, sans abstention | 89,6 % / 99,8 % | 89,6 % / 99,8 % |
+| date, au seuil d'abstention | 96,2 % / 83,8 % | 96,2 % / 86,0 % |
+(exactitude / réponse). La syntaxe seule apporte peu ; le candidat « pas de seuil » apporte l'essentiel.
+**Prévision déclarée avant le test** : le critère (95 % et 90 % de réponse) a peu de chances d'être atteint ; le
+taux de réponse reste le point faible. Modèle figé : `registre/lecture-petit-modele-v2.pkl`.
