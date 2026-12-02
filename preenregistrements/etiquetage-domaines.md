@@ -60,3 +60,18 @@ Ces réglages ont été vus sur l'échantillon de test : ils ne valent qu'après
   (`registre/index-prototype/domaines-v2/test.json`) : 227 domaines proposés, 122 familles ; contrôleur à l'aveugle,
   même consigne, avant le passage du modèle.
 - Critère inchangé : précision ≥ 85 % et part des justes gardée ≥ 70 %, domaines et familles séparément. Un seul passage.
+
+## Résultat de la version 2 (2026-12-02, 21 h 53 ; passage 46967601961 ; `registre/index-prototype/domaines-v2/resultat.json`)
+| | Précision | Part des justes gardée |
+|---|---|---|
+| Domaines, mécanique seule | 61,7 % (140 / 227) | 100 % |
+| **Domaines, modèle (rang ≤ 3, descriptions v2)** | **78,0 % (128 / 164)** | **91,4 %** |
+| Familles, mécanique seule | 58,2 % (71 / 122) | 100 % |
+| **Familles, modèle (rang 1)** | **82,3 % (51 / 62)** | **71,8 %** |
+**Critère non atteint.** Gain sur la mécanique : +16 points (domaines), +24 points (familles).
+- Les descriptions réécrites gardent beaucoup plus de justes (91 % contre 77 %) à précision voisine (78 % contre 80 %).
+- Le réglage « familles au rang 1 », repéré a posteriori à 87 %, retombe à 82 % sur titres neufs (retour vers la
+  moyenne, comme attendu d'un réglage vu sur le test).
+Lecture secondaire (a posteriori) : domaines au rang ≤ 2, 81,5 % / 85,0 %. Aucun réglage ne passe 85 %.
+Bilan des deux passages : avec ce petit modèle, le tri par le sens plafonne vers 80 % de précision, contre
+60-68 % pour la mécanique seule.
