@@ -150,3 +150,73 @@ def noter() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(preparer(sys.argv[2]) if sys.argv[1] == "preparer" else noter())
+
+
+# --------------------------------------------------------------------------- version 2 : bruit (2026-12-02, 19 h 35)
+# Feuille de route de l'auteur (19 h 32) : corriger le bruit d'abord. Développement sur les 33 questions du premier
+# banc (déjà vues) ; la mesure se fera sur de nouvelles questions, préenregistrée.
+MOIS_MOTS = {"january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
+             "november", "december", "janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
+             "septembre", "octobre", "novembre", "décembre", "monday", "tuesday", "wednesday", "thursday", "friday",
+             "saturday", "sunday", "today", "tomorrow", "week", "month", "year", "day", "noon", "et", "est", "pm", "am"}
+ENT_BRUIT = {"DATE", "TIME", "CARDINAL", "ORDINAL", "PERCENT", "MONEY", "QUANTITY"}
+ENT_FORTES = {"PERSON", "ORG", "GPE", "LOC", "NORP", "FAC", "EVENT", "PER", "MISC", "PRODUCT", "WORK_OF_ART", "LAW"}
+GENERIQUES = {"home", "accueil", "news", "latest news", "actualités", "homepage", "index", "search", "contact",
+              "about", "about us", "subscribe", "login", "markets", "stock quote", "page not found"}
+
+
+def titre_valable(titre: str) -> bool:
+    """Écarte les titres sans contenu : adresse en guise de titre, page générique, trop court."""
+    t = titre.strip().lower()
+    if not t or t.startswith(("http://", "https://", "www.")) or "/" in t and " " not in t:
+        return False
+    if t in GENERIQUES or re.fullmatch(r"[\W\d_]+", t):
+        return False
+    return len(re.findall(r"[^\W\d_]{2,}", t)) >= 3
+
+
+def normaliser(titre: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", titre.lower())).strip()
+
+
+def jetons_v2(d) -> tuple[list[str], set[str]]:
+    """Lemmes pleins sans dates ni nombres, et entités « fortes » (acteurs, lieux, organisations, événements)."""
+    lem = [t.lemma_.lower() for t in d if t.is_alpha and not t.is_stop and len(t) > 1 and t.lemma_.lower() not in MOIS_MOTS
+           and t.ent_type_ not in ENT_BRUIT]
+    ents = {e.text.lower().strip() for e in d.ents if e.label_ in ENT_FORTES and len(e.text) > 2}
+    ents = {re.sub(r"^(the|will|did|does|is|has|le|la|les)\s+", "", e) for e in ents}
+    return lem + ["ENT:" + e.replace(" ", "_") for e in ents], ents
+
+
+class IndexV2:
+    def __init__(self, T: list[dict]):
+        from rank_bm25 import BM25Okapi
+        vus, garde = set(), []
+        for x in T:                                       # titres vides écartés ; dépêches reprises dédoublonnées
+            if not titre_valable(x["titre"]):
+                continue
+            n = normaliser(x["titre"])
+            if n in vus:
+                continue
+            vus.add(n)
+            garde.append(x)
+        self.T = garde
+        self.corpus, self.titres_bas = [None] * len(garde), [normaliser(x["titre"]) for x in garde]
+        for cle in ("en", "fr"):
+            idx = [i for i, x in enumerate(garde) if ("fr" if (x.get("langue") or "").lower().startswith("fr") else "en") == cle]
+            for i, d in zip(idx, nlp(cle).pipe((garde[i]["titre"][:400] for i in idx), batch_size=512,
+                                                 disable=["parser"])):
+                self.corpus[i] = jetons_v2(d)[0]
+        self.bm = BM25Okapi(self.corpus)
+
+    def chercher(self, requete: str, k: int = 5) -> list[dict]:
+        jq, ents = jetons_v2(nlp("en")(requete[:400]))
+        if not jq:
+            return []
+        s = self.bm.get_scores(jq)
+        ordre = [i for i in sorted(range(len(self.T)), key=lambda i: -s[i]) if s[i] > 0][:400]
+        if ents:                                          # homonymes : une entité de la question doit être dans le titre
+            avec = [i for i in ordre if any(normaliser(e) in self.titres_bas[i] for e in ents)]
+            if avec:                                      # mieux vaut peu de résultats justes que du remplissage
+                ordre = avec
+        return [self.T[i] for i in ordre[:k]]

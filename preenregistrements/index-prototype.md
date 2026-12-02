@@ -63,3 +63,12 @@ Réserve : le critère de complémentarité (un domaine différent) est indulgen
 pas Keenable, pas qu'elles le valent.
 Pistes pour la suite (développement, nouveau test préenregistré) : ne pas chercher sur les dates et nombres de la
 question ; écarter pages génériques et titres sans contenu ; mesurer la justesse de l'étiquetage par compartiment.
+
+## Version 2 : bruit (2026-12-02, 19 h 45, développement ; décision de l'auteur, 19 h 32)
+`index_recherche.IndexV2` : titres vides écartés (adresse en guise de titre, pages génériques, moins de 3 mots) ;
+dépêches reprises dédoublonnées (titre normalisé) ; requête sans dates ni nombres (mois, jours, années, entités de
+type date, nombre, pourcentage, montant) ; quand la question nomme un acteur, un lieu, une organisation ou un
+événement, seuls les titres qui le contiennent sont gardés. 117 052 titres gardés sur 124 078.
+Développement sur les 33 questions du premier banc (déjà vues, donc pas une mesure) : parmi les résultats déjà
+jugés, 38 % utiles (32 sur 84) contre 28 % pour la version 1 ; 63 résultats nouveaux non jugés.
+**Mesure** : sur de nouvelles questions du bot, avec le même banc (préenregistrement à venir avec l'étape 2).
