@@ -1,0 +1,97 @@
+"""Tirage des questions du nouveau test de lecture (preenregistrements/lecture-reprise-seuil-echeance.md, 2026-12-02).
+
+Questions binaires Metaculus absentes des jeux ForecastBench ; textes seuls, jamais la prévision de la communauté.
+Jeton METACULUS_TOKEN. Une requête toutes les 0,5 s.
+
+    python tirage_reprise_lecture.py
+Sortie : registre/reprise-lecture-echantillon.json
+"""
+from __future__ import annotations
+
+import asyncio
+import json
+import os
+import random
+import re
+import time
+from datetime import date, datetime, timezone
+from pathlib import Path
+
+import httpx
+
+import familles_situation as fs
+
+API = "https://www.metaculus.com/api/posts/"
+SORTIE = Path("registre/reprise-lecture-echantillon.json")
+GRAINE = 20261203
+N_DATE, N_SEUIL = 340, 300
+FAMILLE1 = {"marche_prix", "statistique_publiee", "banque_centrale"}
+
+
+async def deja_vus() -> set[str]:
+    import banc_forecastbench as fb
+    vus = set()
+    for j in sorted(fb.jeux_candidats(date.today(), date(2024, 7, 1), n_max=80)):
+        try:
+            qs = await fb._json(f"{fb.DEPOT}/question_sets/{j}-llm.json")
+        except Exception:
+            continue
+        vus |= {q["id"] for q in qs.get("questions", []) if q.get("source") == "metaculus" and isinstance(q.get("id"), str)}
+    p = Path("registre/metaculus-echeances.json")
+    if p.exists():
+        vus |= set(json.loads(p.read_text(encoding="utf-8"))["questions"])
+    return vus
+
+
+def collecter(vus: set[str]) -> list[dict]:
+    tete = {"Authorization": f"Token {os.environ.get('METACULUS_TOKEN', '')}", "Accept": "application/json"}
+    out, offset = [], 0
+    with httpx.Client(timeout=40, headers=tete) as c:
+        for statut in ("open", "closed"):
+            offset = 0
+            while offset < 6000:
+                try:
+                    r = c.get(API, params={"statuses": statut, "forecast_type": "binary", "limit": 100,
+                                           "offset": offset, "order_by": "-published_at"})
+                    if r.status_code == 429:
+                        time.sleep(30)
+                        continue
+                    r.raise_for_status()
+                except Exception as e:
+                    print(f"{statut} {offset} : {type(e).__name__}", flush=True)
+                    break
+                res = r.json().get("results") or []
+                if not res:
+                    break
+                for p in res:
+                    q = p.get("question") or {}
+                    if q.get("type") != "binary" or str(p.get("id")) in vus:
+                        continue
+                    out.append({"id": str(p["id"]), "question": p.get("title") or q.get("title") or "",
+                                "resolution_criteria": q.get("resolution_criteria") or "",
+                                "fine_print": q.get("fine_print") or "",
+                                "background": (q.get("description") or "")[:1500]})
+                offset += 100
+                time.sleep(0.5)
+                print(f"{statut} {offset} : {len(out)} questions", flush=True)
+    uniques = {x["id"]: x for x in out}
+    return sorted(uniques.values(), key=lambda x: int(x["id"]))
+
+
+def main() -> int:
+    vus = asyncio.run(deja_vus())
+    tout = collecter(vus)
+    hasard = random.Random(GRAINE)
+    date_lim = hasard.sample(tout, min(N_DATE, len(tout)))
+    f1 = [x for x in tout if re.search(r"\d", x["question"]) and set(fs.familles(x["question"])) & FAMILLE1]
+    seuil = hasard.sample(f1, min(N_SEUIL, len(f1)))
+    SORTIE.write_text(json.dumps({"tire_le": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+                                  "graine": GRAINE, "vivier": len(tout), "vivier_famille1": len(f1),
+                                  "date_limite": date_lim, "seuil": seuil}, ensure_ascii=False, indent=1),
+                      encoding="utf-8")
+    print(f"vivier {len(tout)} ; date limite {len(date_lim)} ; famille 1 {len(f1)} → seuil {len(seuil)}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
