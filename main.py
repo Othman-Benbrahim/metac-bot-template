@@ -259,8 +259,9 @@ class FallTemplateBot2026(ForecastBot):
         logger.info(f"Reasoning for URL {question.page_url}: {reasoning}")
         # 2026-12-02 (décision de l'auteur, « let's go », levier 1 des coûts ; revue indépendante : option b) : UN seul
         # appel au lecteur de format au lieu de deux, recoupé par la lecture mécanique de la dernière ligne
-        # « Probability: ZZ% ». Le refus du lecteur (question déjà résolue) reste garanti ; si les deux lectures
-        # divergent ou si la lecture mécanique échoue, on revient à l'ancien chemin (deux lectures concordantes).
+        # « Probability: ZZ% ». Le refus du lecteur (question déjà résolue) bloque toujours, mais il n'a plus qu'une
+        # chance au lieu de deux (seconde revue) ; si les deux lectures divergent ou si la lecture mécanique échoue, on
+        # revient à l'ancien chemin (deux lectures concordantes). Le chiffre posté vient toujours du lecteur.
         p_meca = lire_probabilite_finale(reasoning)
         parsing_instructions = clean_indents(
             f"""
