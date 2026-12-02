@@ -1,0 +1,34 @@
+name: "Banc : étiquetage par le sens de la phrase"
+
+# preenregistrements/etiquetage-contexte.md (2026-12-02). Deux petits modèles lisent le titre entier et gardent ou
+# écartent les étiquettes proposées par l'étiqueteur v2 : E (plongements de phrase) et S (SetFit). Aucun coût d'appel :
+# tout tourne sur le processeur du runner. Le modèle est téléchargé dans le runner, qui est effacé à la fin (rien ne
+# s'accumule). Les paquets du modèle ne sont pas ajoutés au projet (le bot ne les installe pas).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  banc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Paquets du modèle (processeur seulement)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install "sentence-transformers==6.3.0" "setfit==1.2.0" "datasets==5.2.0" "transformers==5.25.1"
+      - name: Décisions des deux bras
+        run: python -u etiquetage_contexte.py calculer
+      - name: Enregistrer
+        run: |
+          git config user.name "alphabet-bot"
+          git config user.email "alphabet-bot@users.noreply.github.com"
+          git add -f registre/index-prototype/contexte/decisions.json
+          git commit -m "Banc étiquetage par le sens : décisions des deux bras" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
