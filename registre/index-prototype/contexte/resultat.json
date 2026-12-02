@@ -1,0 +1,55 @@
+{
+ "passe_le": "2026-12-02T20:36+00:00",
+ "seuils": {
+  "E_c": 0.5124621391296387,
+  "E_f": 0.3203021287918091,
+  "S_c": 0.97109454870224,
+  "S_f": 0.9909493327140808
+ },
+ "v2_compartiments": {
+  "gardees": 234,
+  "justes": 143,
+  "precision": 0.6111,
+  "part_des_justes_gardee": 1.0,
+  "atteint": false
+ },
+ "v2_familles": {
+  "gardees": 102,
+  "justes": 69,
+  "precision": 0.6765,
+  "part_des_justes_gardee": 1.0,
+  "atteint": false
+ },
+ "E_compartiments": {
+  "gardees": 34,
+  "justes": 28,
+  "precision": 0.8235,
+  "part_des_justes_gardee": 0.1958,
+  "atteint": false
+ },
+ "E_familles": {
+  "gardees": 35,
+  "justes": 31,
+  "precision": 0.8857,
+  "part_des_justes_gardee": 0.4493,
+  "atteint": false
+ },
+ "S_compartiments": {
+  "gardees": 12,
+  "justes": 11,
+  "precision": 0.9167,
+  "part_des_justes_gardee": 0.0769,
+  "atteint": false
+ },
+ "S_familles": {
+  "gardees": 0,
+  "justes": 0,
+  "precision": null,
+  "part_des_justes_gardee": 0.0,
+  "atteint": false
+ },
+ "lieux": {
+  "jugees": 82,
+  "justes": 79
+ }
+}
