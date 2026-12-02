@@ -48,3 +48,19 @@ où le contrôleur dit null compte comme fausse) ET taux de réponse ≥ 90 % (s
 valeur). Un seul passage, règles figées par un commit avant. Un champ qui passe peut être confié aux règles (ombre
 d'abord, revue indépendante) ; sinon il reste au modèle et la piste est close pour ce champ.
 Conflit d'intérêts déclaré : règles et contrôleur sont des modèles d'Anthropic ; le contrôleur ne voit pas les règles.
+
+## Conventions ajoutées pendant le développement (2026-12-02, avant le tirage et avant tout étiquetage du test)
+Seuil : « increase/decrease rates by 25 bps » sans « + » → exactement (égal ou intervalle) ; « drop/fall/rise by
+(more than) 30% » → au-dessus (ampleur du mouvement) ; « first N » / « top N » → rang, au-dessous ; « more than half »
+→ 50, au-dessus, pourcentage. Date limite : dates numériques européennes (« do 30. 6. 2027 ») ; mois en espagnol et
+portugais ; « until at least DATE » → DATE ; un mois nommé sans marque (« Will July 2026 be … ») → dernier jour du mois.
+Ces conventions sont transmises au contrôleur du nouveau test avec les autres.
+
+## Gel des règles (2026-12-02, avant le tirage)
+Mesures de développement (vérité du contrôleur, anciennes conventions) :
+- seuil sur l'ancien test : seuil 98,6 % / 93,9 % ; sens 100 % / 93,1 % ; unité 97,9 % / 93,9 % ;
+- date limite : ancien test 90,8 % / 97,0 % ; 120 questions de développement 88,8 % / 92,9 %. La baisse d'exactitude
+  vient surtout de la nouvelle convention « année d'un événement → 31 décembre » face aux dates d'événements que
+  l'ancien contrôleur avait mises de mémoire (Mondial, Oscars, élections) : environ 20 cas sur l'ancien test.
+**Risque déclaré** : l'exactitude de la date limite est sous 95 % en développement sur les questions conditionnelles
+(« if X before 2035, will Y within 3 years ») et les séries ; le nouveau test peut échouer pour cette raison.

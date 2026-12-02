@@ -17,7 +17,11 @@ MOIS = {m.lower(): i for i, m in enumerate(calendar.month_name) if m}
 MOIS.update({m.lower(): i for i, m in enumerate(calendar.month_abbr) if m})
 MOIS.update({"sept": 9})
 MOIS_FR = {"janvier": 1, "février": 2, "fevrier": 2, "mars": 3, "avril": 4, "mai": 5, "juin": 6, "juillet": 7,
-           "août": 8, "aout": 8, "septembre": 9, "octobre": 10, "novembre": 11, "décembre": 12, "decembre": 12}
+           "août": 8, "aout": 8, "septembre": 9, "octobre": 10, "novembre": 11, "décembre": 12, "decembre": 12,
+           # reprise (2026-12-02) : espagnol et portugais
+           "enero": 1, "febrero": 2, "marzo": 3, "mayo": 5, "junio": 6, "julio": 7, "agosto": 8, "septiembre": 9,
+           "octubre": 10, "noviembre": 11, "diciembre": 12, "janeiro": 1, "fevereiro": 2, "março": 3, "marco": 3,
+           "maio": 5, "junho": 6, "julho": 7, "setembro": 9, "outubro": 10, "dezembro": 12}
 NOM_MOIS = "|".join(sorted(list(MOIS) + list(MOIS_FR), key=len, reverse=True))
 
 R_FRED = re.compile(r"fred\.stlouisfed\.org/series/([A-Za-z0-9_.\-]+)")
@@ -93,7 +97,12 @@ def _dates_explicites(t: str):
             out.append((date(int(m[3]), mo, int(m[2])), m.start(), "mjA"))
         except (ValueError, TypeError):
             pass
-    for m in re.finditer(rf"\b(\d{{1,2}})(?:er)? ({NOM_MOIS}) (2[0-9]\d\d)\b", t, re.I):
+    for m in re.finditer(r"\b(\d{1,2})\.\s?(\d{1,2})\.\s?(2[0-9]\d\d)\b", t):
+        try:
+            out.append((date(int(m[3]), int(m[2]), int(m[1])), m.start(), "j.m.A"))
+        except ValueError:
+            pass
+    for m in re.finditer(rf"\b(\d{{1,2}})(?:er)? (?:de )?({NOM_MOIS}) (?:de )?(2[0-9]\d\d)\b", t, re.I):
         mo = MOIS.get(m[2].lower()) or MOIS_FR.get(m[2].lower())
         try:
             out.append((date(int(m[3]), mo, int(m[1])), m.start(), "jmA"))
@@ -103,7 +112,9 @@ def _dates_explicites(t: str):
 
 
 MOT_ECHEANCE = r"(before|by|prior to|no later than|on or before|until|till|through|thru|by the end of|end of|" \
-               r"before the end of|ending|ends?|and|to|in|during|on|as of|at|for|for the year|antes del?|para|en|a finales de)"
+               r"before the end of|ending|ends?|and|to|in|during|on|as of|at|for|for the year|antes del?|para|en|a finales de|" \
+               r"até|até o fim de|até o final de|no fim de|d'ici|avant|fin|fin de|à la fin de|do|do konce roku|v roce|" \
+               r"until at least|through at least)"
 R_AN = r"(2[0-9]\d\d)"
 
 
@@ -112,11 +123,13 @@ def date_limite(q: dict) -> str | None:
     Les critères priment sur le titre quand ils donnent une échéance marquée (« before », « by », « no later than »)."""
     titre = (q.get("question") or "").strip()
     crit = _texte(q, "market_info_resolution_criteria", "resolution_criteria")
-    for t in (crit, titre):
-        d = _echeance_marquee(t, strict=(t is crit))
-        if d:
-            return d.isoformat()
-    return None
+    dc = _echeance_marquee(crit, strict=True)
+    dt = _echeance_marquee(titre, strict=False)
+    if dc and dt and re.search(rf"\b(for|in)\s+(the month of\s+)?({NOM_MOIS})\.?,?\s+{R_AN}\b", titre, re.I) and \
+       0 < (dc - dt).days <= 60:
+        dc = dt                                          # reprise : série mensuelle, le mois mesuré prime sur la publication
+    d = dc or dt
+    return d.isoformat() if d else None
 
 
 def _apres_before(d: date, avant: str, jour_precis: bool) -> date:
@@ -133,7 +146,7 @@ def _echeance_marquee(t: str, strict: bool) -> date | None:
         return None
     tl = t.lower()
     forts = r"(before|by|prior to|no later than|on or before|until|till|through|by the end of|before the end of|" \
-            r"end of|on|antes del?|a finales de|between [^.]{0,40}? and)"
+            r"end of|on|antes del?|a finales de|até|do|until at least|between [^.]{0,40}? and)"
     marque = forts if strict else MOT_ECHEANCE
     cands: list[tuple[int, date]] = []
     for d, pos, _ in _dates_explicites(t):                  # dates complètes
@@ -144,13 +157,17 @@ def _echeance_marquee(t: str, strict: bool) -> date | None:
             cands.append((pos, d - timedelta(days=1)))       # « between 2021 and January 1, 2030 » : borne exclue
         elif re.search(rf"\b{marque}\s*(the\s*)?$", avant):
             cands.append((pos, _apres_before(d, avant, True)))
-    for m in re.finditer(rf"\b({NOM_MOIS})\.?,?\s+{R_AN}\b", t, re.I):   # mois et année
+    for m in re.finditer(rf"\b({NOM_MOIS})\.?,?\s+(?:of\s+|de\s+)?{R_AN}\b", t, re.I):   # mois et année
         if re.match(r"\s*\d", t[m.end(1):m.end(1) + 3]) and re.match(r"\s*\d{1,2}\b(?!\d)", t[m.end(1):m.end(1) + 4]):
             continue                                         # « March 3, 2027 » : déjà vu comme date complète
         mo = MOIS.get(m[1].lower()) or MOIS_FR.get(m[1].lower())
         a = int(m[2])
         avant = tl[max(0, m.start() - 40):m.start()]
-        if not mo or not re.search(rf"\b{marque}\s*(the\s*)?$", avant):
+        if not mo:
+            continue
+        if not re.search(rf"\b{marque}\s*(the\s*)?$", avant):
+            if not strict and re.search(r"(^|will|is|be)\s*$", avant.strip() + " "[:0]):
+                cands.append((m.start(), _fin_mois(a, mo)))   # « Will July 2026 be the warmest » : le mois nommé
             continue
         if re.search(r"(before|prior to|antes del?)\s*(the\s*)?$", avant) and not re.search(r"end of\s*$", avant):
             cands.append((m.start(), _fin_mois(a, mo - 1) if mo > 1 else date(a - 1, 12, 31)))
@@ -166,17 +183,33 @@ def _echeance_marquee(t: str, strict: bool) -> date | None:
                 cands.append((m.start(), _fin_mois(a, 3 * q_)))
     for m in re.finditer(rf"\b{R_AN}\b", t):                  # année seule
         debut, fin = t[max(0, m.start() - 1):m.start()], t[m.end():m.end() + 1]
-        if debut in ("-", "/", "–") or fin in ("-", "/", "–") or re.match(r"\s*(usd|dollars|\$|rates?|levels?|baseline)", tl[m.end():m.end() + 10]):
+        if (debut in ("-", "/", "–") and not re.search(r"\b(mid|early|late)-$", tl[max(0, m.start() - 6):m.start()])) or \
+           fin in ("-", "/", "–") or re.match(r"\s*(usd|dollars|\$|rates?|levels?|baseline)", tl[m.end():m.end() + 10]):
             continue                                         # plage d'années, année de référence
         avant = tl[max(0, m.start() - 40):m.start()]
         if re.search(rf"({NOM_MOIS})\.?\s*(\d{{1,2}}(st|nd|rd|th)?,?\s*)?$", avant) or re.search(r"\bq[1-4]\s*$", avant):
             continue                                         # déjà lue avec son mois
         if re.search(r"(compared (with|to)|than( in)?|since|from|those in|relative to|in \d{4} usd|(?<!end )of|born before|born in)\s*$", avant):
             continue
-        if re.match(r"\s+(the\s+)?([A-Z][a-z]+|us |u\.s\.|presidential|general|federal|olympics?|elections?|world cup|cup|season|"
+        if re.match(r"\s+(the\s+)?([A-Z][a-z]+|[A-Z]{2,}\b|us |u\.s\.|presidential|general|federal|olympics?|elections?|world cup|cup|season|"
                     r"census|games|survey|budget|fiscal)", t[m.end():m.end() + 16]) and not re.match(r"\s+(AD|CE)\b", t[m.end():m.end() + 4]):
-            continue                                         # « the 2026 Melbourne Cup », « 2028 election » : année d'un événement
+            if not strict:                               # reprise : l'année d'un événement daté → 31 décembre (convention)
+                cands.append((m.start(), date(int(m[1]), 12, 31)))
+            continue
+        if not strict and re.search(r"\b[A-Z][A-Za-z]+\s$", t[max(0, m.start() - 25):m.start()]) and \
+           not re.search(rf"\b{MOT_ECHEANCE}\s*(the\s*)?$", avant):
+            cands.append((m.start(), date(int(m[1]), 12, 31)))   # « Eurovision Song Contest 2026 » : année d'un événement
+            continue
         a = int(m[1])
+        if re.search(r"\b(mid|middle of|early|late|end of|beginning of|start of)[- ]?\s*(the\s*)?$", avant) and \
+           re.search(r"\b(mid|middle of|early|late)[- ]?\s*$", avant):
+            k = re.search(r"\b(mid|middle of|early|late)[- ]?\s*$", avant).group(1)
+            fin_partie = {"mid": date(a, 6, 30), "middle of": date(a, 6, 30), "early": date(a, 3, 31), "late": date(a, 12, 31)}[k]
+            if re.search(r"(before|prior to)\s*(the\s*)?(mid|middle of|early|late)", avant):
+                fin_partie = {"mid": date(a, 6, 29), "middle of": date(a, 6, 29), "early": date(a - 1, 12, 31),
+                              "late": date(a, 9, 30)}[k]
+            cands.append((m.start(), fin_partie))        # reprise : « mid-2027 » → 30 juin (convention)
+            continue
         if re.search(r"(before|prior to|antes del?)\s*(the\s*)?(start of\s*)?$", avant) and not re.search(r"end of\s*$", avant):
             cands.append((m.start(), date(a - 1, 12, 31)))
         elif re.search(rf"\b{marque}\s*(the\s*)?(year\s*)?$", avant):
@@ -278,26 +311,37 @@ def _regle_resolution(t: str, m) -> bool:
     return bool(re.search(r"\(\s*$", t[max(0, m.start() - 2):m.start()]) and re.match(r"^\s*if\b", t[m.end():m.end() + 6].lower()))
 
 
+def unite_bp(m) -> bool:
+    return (m.group("apres") or "").lower() in ("bps", "basis points", "bp")
+
+
 def lire_seuil(q: dict) -> dict:
     """Seuil, sens et unité d'après le TITRE (règles écrites sur le développement, 2026-12-02)."""
     t = (q.get("question") or "").strip()
     t = re.sub(r"\b(at least|more than|fewer than|less than|over|under|exactly)\s+(one|two|three|four|five|six|seven|eight|nine|ten)\b",
                lambda m: f"{m.group(1)} {MOTS_NOMBRES[m.group(2).lower()]}", t, flags=re.I)
+    t = re.sub(r"\bmore than (one )?half\b", "more than 50%", t, flags=re.I)
     tl = t.lower()
     if re.search(r"\bno (fed )?(rate cuts?|rate hikes?|change in (fed )?interest rates?)\b", tl):
-        return {"seuil": 0.0, "unite": "nombre", "sens": "egal_ou_intervalle"}
+        return {}                                        # reprise : « no change » n'a pas de seuil (convention)
     cands = [m for m in R_NOMBRE.finditer(t) if not _est_annee_ou_date(t, m) and not _regle_resolution(t, m)]
     if not cands:
         return {}
     m = None
-    for c in cands:                                     # le nombre le plus proche d'un comparateur
+    marques = []
+    for c in cands:                                     # les nombres rattachés à un comparateur
         avant = tl[max(0, c.start() - 30):c.start()]
         suite = tl[c.end():c.end() + 14]
         if re.search(rf"{HAUT}|{BAS}|{EGAL}", avant) or c.group("avant") or c.group("apres") or \
            re.match(r"^\s*(\+|or more|or higher|or greater|or above|or fewer|or less|or lower)", suite) or \
            (c.group("ech") and re.search(r"\+", t[c.end() - 1:c.end() + 1])):
-            m = c
-            break
+            marques.append(c)
+    if marques:
+        m = marques[0]
+        der = marques[-1]                                # reprise : deux nombres, celui qui décide l'issue finale
+        if len(marques) > 1 and re.match(r"^\s*(trading days?|days?|weeks?|months?|years?|times|quarters?|sessions?)\b",
+                                         tl[der.end():der.end() + 14]):
+            m = der
     if m is None:
         if len(cands) == 1 and re.search(r"\b(times?|rate cuts?|cuts?|hikes?|seats?|medals?|goals?|wins?|cases|deaths|"
                                          r"views|subscribers|downloads|traders|people|countries|states)\b", tl):
@@ -314,7 +358,7 @@ def lire_seuil(q: dict) -> dict:
     avant = tl[max(0, m.start() - 30):m.start()]
     apres = tl[m.end():m.end() + 25]
     plus = "+" in t[m.start():m.end()]
-    if re.search(r"\btop\s*$", avant):
+    if re.search(r"\b(top|first)\s*$", avant):
         sens = "au-dessous"                              # top 10 : rang ≤ 10
     elif re.search(rf"{BAS}{REMPLISSAGE}\s*[$€£¥]?\s*$", avant) or re.match(r"^\s*(or less|or lower|or fewer)", apres):
         sens = "au-dessous"
@@ -323,6 +367,11 @@ def lire_seuil(q: dict) -> dict:
     elif plus or re.search(rf"{HAUT}{REMPLISSAGE}\s*[$€£¥]?\s*$", avant) or \
             re.match(r"^\s*(\+|or more|or higher|or greater|or above|plus)", apres):
         sens = "au-dessus"
+    elif re.search(r"\bby\s*$", avant) and unite_bp(m) and not plus:
+        sens = "egal_ou_intervalle"                      # « decrease rates by 25 bps » : exactement (convention)
+    elif re.search(r"\b(drop\w*|fall\w*|declin\w*|decreas\w*|ris\w*|increas\w*|grow\w*|gain\w*|lose|loses|los\w*|"
+                   r"reduc\w*|cut\w*)\s+by\s+(more than\s+|over\s+|at least\s+)?$", avant):
+        sens = "au-dessus"                               # « drop by 30% » : l'ampleur du mouvement (convention)
     elif re.search(r"\b(times?|rate cuts?|cuts?|hikes?)\b", apres):
         sens = "egal_ou_intervalle"                      # « 3 rate cuts » : exactement N (forme des marchés)
     else:
@@ -332,8 +381,9 @@ def lire_seuil(q: dict) -> dict:
         unite = "pourcentage"
     elif u in ("bps", "basis points", "bp"):
         unite = "points_de_base"
-    elif m.group("avant") or re.match(r"^\s*(dollars?|euros?|usd|eur)\b", apres):
-        unite = "monnaie"
+    elif m.group("avant") or re.match(r"^\s*(dollars?|euros?|usd|eur)\b", apres) or \
+            re.search(r"\b(price|prices|settle\w*|sale|sold for|sells? for|crude|oil|wti|brent|share price|stock price)\b", tl):
+        unite = "monnaie"                                # reprise : prix d'actif écrit sans signe
     else:
         unite = "nombre"
     out = {"seuil": v, "unite": unite}
