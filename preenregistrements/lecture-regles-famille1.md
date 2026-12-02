@@ -1,0 +1,43 @@
+# Banc de lecture par règles, famille 1 (préenregistrement, 2026-12-02, 2 h 30)
+
+Plan validé par l'auteur (claude/plan-fiches-procedure-2026-12-02.md, 2 h 03 et 2 h 15). Palier 1 : lire la question
+sans modèle de langue. Écrit avant tout calcul ; aucune règle n'a encore été écrite ni essayée.
+
+## Ce qui a été vérifié avant (faisabilité, sans score)
+Les jeux de questions ForecastBench (`question_sets/AAAA-MM-JJ-llm.json`, CC BY-SA 4.0) donnent, pour chaque question,
+des métadonnées qui servent de vérité SANS étiquetage manuel :
+- questions de séries (fred, dbnomics, yfinance, acled) : produites par des gabarits ; identifiant de la série ou des
+  titres (`id`), adresse (`url`), explication de la dernière valeur ;
+- questions de plateformes (metaculus, polymarket, kalshi) : date de fermeture (`market_info_close_datetime`).
+La valeur gelée (`freeze_datetime_value`) des plateformes est une prévision de la foule ou un prix de marché : elle
+n'est JAMAIS lue par l'extracteur ni utilisée (règle de l'auteur).
+
+## Entrée de l'extracteur
+Uniquement ce que le bot voit d'une question : `question`, `resolution_criteria`, `background`, et pour les plateformes
+`market_info_resolution_criteria`. Jamais `id`, `url`, `source`, `market_info_*_datetime` ni `freeze_*`.
+
+## Champs mesurés et vérité
+| Champ | Questions | Vérité |
+|---|---|---|
+| gabarit (fred / dbnomics / yfinance / acled / plateforme) | toutes | `source` (metaculus, polymarket, kalshi → plateforme ; serpapi écarté) |
+| série (identifiant FRED ou DBnomics) | fred, dbnomics | `id` |
+| titres (paire de symboles) | yfinance | `id` (« A_B ») |
+| pays et type d'événement | acled | `freeze_datetime_value_explanation` (« … of 'X' … in PAYS ») |
+| date limite | plateformes | jour de `market_info_close_datetime` ; juste si l'écart est d'au plus 1 jour |
+
+## Séparation développement / test (anti-réglage)
+- **Développement** : jeux dont la date est antérieure au 2026-01-01. Les règles s'écrivent et s'ajustent sur eux seuls.
+- **Test** : jeux 2026 (du 2026-01-01 au dernier jeu disponible au moment du passage). Jamais lus avant le passage de
+  test ; une question (source, id) déjà présente en développement est retirée du test.
+- Le passage de test est unique ; aucune règle n'est modifiée après.
+
+## Critère
+Pour chaque champ : exactitude ≥ 95 % sur le test, parmi les questions où l'extracteur rend une valeur ; ET taux de
+réponse (valeur rendue) ≥ 90 %. Un champ qui passe peut être confié aux règles dans le bot (en ombre d'abord, revue
+indépendante) ; un champ qui échoue reste au modèle. Résultats rapportés aussi par source et par jeu.
+
+## Hors de ce banc (suite)
+Seuil chiffré, actif ou indicateur des questions de plateformes de la famille 1 (marché, statistique, banque
+centrale) : pas de vérité dans les métadonnées ; banc suivant avec un professeur (lecture actuelle du modèle) et un
+échantillon jugé par l'auteur.
+Aucun coût (aucun appel de modèle). Conflit d'intérêts déclaré : procédure rédigée par un modèle d'Anthropic.
