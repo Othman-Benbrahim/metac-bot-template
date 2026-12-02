@@ -33,3 +33,11 @@ Précision (11 h 20, avant tout appel au modèle) : 300 questions tirées parmi 
 (`registre/banc-reflexion-questions.json`, textes seuls). Un essai à blanc du script, avec un faux modèle rendant
 20 % partout, a affiché la perte de cette constante sur l'échantillon : cela révèle seulement la part de oui globale,
 identique pour les deux bras ; sans effet sur la comparaison appariée.
+
+## Résultat du passage unique (2026-12-02, 11 h 37 UTC ; `registre/banc-reflexion.json`)
+292 questions appariées (8 réponses illisibles sur 600 : 3 en D, 5 en L).
+- Qualité : perte D 0,540, L 0,542 ; écart +0,001, IC 95 % [−0,037 ; +0,037]. Brier D 0,176, L 0,176.
+- Coût moyen par question : D 0,00377 $, L 0,00196 $ : **−48 %**.
+**Critère non atteint** : l'économie est nette (critère tenu), mais la non-infériorité n'est pas établie (borne haute
++0,037 > +0,02). En moyenne, aucune différence de qualité ; l'échantillon est trop petit pour exclure une perte de
+0,02. Rien ne change dans le bot.
