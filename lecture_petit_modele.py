@@ -117,6 +117,23 @@ def candidats_date(q: dict) -> list[dict]:
             for d, g in ((date(a_, 12, 31), "fin_annee"), (date(a_ - 1, 12, 31), "fin_annee_avant"),
                          (date(a_, 6, 30), "mi_annee"), (date(a_, 1, 1), "debut_annee")):
                 out.append({"source": source, "t": t, "pos": m.start(), "date": d, "genre": g})
+    if V3["active"]:                                # v3 : « by June 30 » sans année → année courante et suivante
+        annees = [int(a_) for a_ in re.findall(r"(?<![\d.])(20[2-9]\d)(?![\d.])", (q.get("question") or "") + " " + crit)]
+        if not annees and q.get("jeu"):
+            annees = [int(str(q["jeu"])[:4])]
+        if annees:
+            an = max(annees)
+            for source, t in (("criteres", crit), ("titre", (q.get("question") or "").strip())):
+                if not t:
+                    continue
+                for m in re.finditer(rf"\b({lr.NOM_MOIS})\.?\s+(\d{{1,2}})(?:st|nd|rd|th)?\b(?!,?\s*\d{{4}})", t, re.I):
+                    mo = lr.MOIS.get(m[1].lower()) or lr.MOIS_FR.get(m[1].lower())
+                    for a_ in (an, an + 1):
+                        try:
+                            out.append({"source": source, "t": t, "pos": m.start(), "date": date(a_, mo, int(m[2])),
+                                        "genre": "sans_annee" if a_ == an else "sans_annee_suivante"})
+                        except (TypeError, ValueError):
+                            pass
     vus, uniques = set(), []
     for c in out:                                   # une date par jour et par source, la première occurrence
         k = (c["source"], c["date"])
@@ -136,6 +153,8 @@ def candidats_date(q: dict) -> list[dict]:
         c["deux_sources"] = len(par_source[c["date"]]) == 2
         c["annee_titre"] = c["date"].year in annees_titre
         c["annee_titre_plus1"] = (c["date"].year + 1) in annees_titre
+    if V3["active"] and uniques:
+        uniques.append({"aucun": True, "t": titre, "n": len(uniques), "regle_vide": regle is None, "regle": regle is None})
     return uniques
 
 
@@ -219,6 +238,11 @@ def traits_seuil(c: dict) -> str:
 
 
 def traits_date(c: dict) -> str:
+    if c.get("aucun"):
+        mots = _mots(c["t"])
+        f = ["AUCUN", f"AUCUN_n_{min(c['n'], 6)}", f"AUCUN_regle_vide_{c['regle_vide']}"]
+        f += [f"Q_{w}" for w in mots] + [f"Q2_{a}_{b}" for a, b in zip(mots, mots[1:])]
+        return " ".join(f)
     t, pos = c["t"], c["pos"]
     av, ap = _mots(t[max(0, pos - 80):pos])[-8:], _mots(t[pos:pos + 60])[:6]
     tl = t.lower()
@@ -257,31 +281,50 @@ def _juste_seuil(v, vrai) -> bool:
 
 
 AUCUN = {"active": False}      # version 2 : candidat « pas de seuil », toujours en dernier
+V3 = {"active": False}         # version 3 : dates sans année, « pas d'échéance », abstention selon l'accord avec la règle
 
 
-def _choisir(scores: list[float], tau: float, aucun_dernier: bool = False):
+def _choisir(scores: list[float], tau, aucun_dernier: bool = False, regles: list[bool] | None = None):
+    """tau : un nombre, ou (tau_accord, tau_desaccord) en v3 selon que la règle figée choisit le même candidat."""
     if not scores:
         return None
     i = max(range(len(scores)), key=lambda k: scores[k])
     if aucun_dernier and i == len(scores) - 1:
         return None
-    return i if scores[i] >= tau else None
+    if isinstance(tau, (tuple, list)):
+        t = tau[0] if (regles and regles[i]) else tau[1]
+    else:
+        t = tau
+    return i if scores[i] >= t else None
 
 
-def _tau(resultats: list[tuple[list[float], list[bool], bool]]) -> float:
-    """resultats : (scores des candidats, justesse de chaque candidat, la vérité a une valeur).
-    Le seuil le plus bas dont l'exactitude en validation croisée atteint EXACTITUDE_CIBLE."""
-    for tau in [k / 100 for k in range(0, 100)]:
-        rendus = justes = 0
-        for sc, ok, a_valeur, ad in resultats:
-            i = _choisir(sc, tau, ad)
+def _tau(resultats) -> float | tuple:
+    """resultats : (scores, justesse par candidat, la vérité a une valeur, « aucun » en dernier, accord règle par
+    candidat). v1-v2 : un seuil. v3 : la paire (accord, désaccord) qui maximise la réponse à exactitude visée."""
+    def mesure(tau):
+        rendus = justes = rep = 0
+        for sc, ok, av, ad, rg in resultats:
+            i = _choisir(sc, tau, ad, rg)
             if i is None:
                 continue
             rendus += 1
-            justes += bool(a_valeur and ok[i])
-        if rendus and justes / rendus >= EXACTITUDE_CIBLE:
-            return tau
-    return 1.0
+            justes += bool(av and ok[i])
+            rep += bool(av)
+        return (justes / rendus if rendus else 0.0), rep
+    grille = [k / 100 for k in range(0, 100)]
+    if not V3["active"]:
+        for tau in grille:
+            exa, _ = mesure(tau)
+            if exa >= EXACTITUDE_CIBLE:
+                return tau
+        return 1.0
+    meilleur, rep_max = (1.0, 1.0), -1
+    for ta in grille[::2]:
+        for td in grille[::2]:
+            exa, rep = mesure((ta, td))
+            if exa >= EXACTITUDE_CIBLE and rep > rep_max:
+                meilleur, rep_max = (ta, td), rep
+    return meilleur
 
 
 def entrainer(exemples_seuil: list[dict], exemples_date: list[dict]) -> dict:
@@ -308,18 +351,21 @@ def entrainer(exemples_seuil: list[dict], exemples_date: list[dict]) -> dict:
             m = _lr().fit(vec.transform(X), y)
             for i in val:
                 sc = list(m.predict_proba(vec.transform([tr(c) for c in cands[i]]))[:, 1]) if cands[i] else []
-                resultats.append((sc, oks[i], a_val[i], bool(cands[i] and cands[i][-1].get("aucun"))))
+                resultats.append((sc, oks[i], a_val[i], bool(cands[i] and cands[i][-1].get("aucun")),
+                                  [bool(c.get("regle")) for c in cands[i]]))
         tau = _tau(resultats)
         def _vc(t):
             r = j = 0
-            for sc, ok, av, ad in resultats:
-                i = _choisir(sc, t, ad)
+            for sc, ok, av, ad, rg in resultats:
+                i = _choisir(sc, t, ad, rg)
                 if i is not None:
                     r += 1; j += bool(av and ok[i])
-            n = sum(av for _, _, av, _ in resultats)
+            n = sum(r[2] for r in resultats)
             return {"exactitude": round(j / r, 4) if r else None, "reponse": round(sum(
-                1 for sc, ok, av, ad in resultats if av and _choisir(sc, t, ad) is not None) / n, 4) if n else None}
+                1 for sc, ok, av, ad, rg in resultats if av and _choisir(sc, t, ad, rg) is not None) / n, 4) if n else None}
         vc = {"au_tau": _vc(tau), "sans_abstention": _vc(0.0)}
+        if isinstance(tau, tuple):
+            tau = list(tau)
         m = _lr().fit(vec.transform([tr(c) for cs in cands for c in cs]), [o for os in oks for o in os])
         out[champ] = {"modele": m, "tau": tau, "n_exemples": len(exemples), "validation_croisee": vc,
                       "couverture_candidats": round(sum(any(o) for o in oks) / max(1, sum(a_val)), 4)}
@@ -334,18 +380,20 @@ def entrainer(exemples_seuil: list[dict], exemples_date: list[dict]) -> dict:
     out["unite"] = {"modele": _lr().fit(vec.transform(Xs), yu)}
     out["syntaxe"] = SYNTAXE["active"]
     out["aucun"] = AUCUN["active"]
+    out["v3"] = V3["active"]
     return out
 
 
 def lire(q: dict, modele: dict) -> dict:
     SYNTAXE["active"] = bool(modele.get("syntaxe"))
     AUCUN["active"] = bool(modele.get("aucun"))
+    V3["active"] = bool(modele.get("v3"))
     vec = _vectoriseur()
     res = {}
     cs = candidats_seuil(q)
     if cs:
         sc = list(modele["seuil"]["modele"].predict_proba(vec.transform([traits_seuil(c) for c in cs]))[:, 1])
-        i = _choisir(sc, modele["seuil"]["tau"], bool(cs[-1].get("aucun")))
+        i = _choisir(sc, modele["seuil"]["tau"], bool(cs[-1].get("aucun")), [bool(c.get("regle")) for c in cs])
         if i is not None:
             x = vec.transform([traits_seuil(cs[i])])
             res["seuil"] = cs[i]["valeur"]
@@ -358,7 +406,7 @@ def lire(q: dict, modele: dict) -> dict:
     cd = candidats_date(q)
     if cd:
         sc = list(modele["date"]["modele"].predict_proba(vec.transform([traits_date(c) for c in cd]))[:, 1])
-        i = _choisir(sc, modele["date"]["tau"])
+        i = _choisir(sc, modele["date"]["tau"], bool(cd[-1].get("aucun")), [bool(c.get("regle")) for c in cd])
         if i is not None:
             res["date_limite"] = cd[i]["date"].isoformat()
     return res

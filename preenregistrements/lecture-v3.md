@@ -27,3 +27,17 @@ indépendant à l'aveugle, après le gel, avec les conventions des bancs précé
 Par champ (seuil, sens, unité, date) : exactitude ≥ 95 % et taux de réponse ≥ 90 %. (Plafond mesuré entre deux
 contrôleurs : 98,4 % à 99,4 %.) Un champ qui passe peut servir aux briques (ombre, revue indépendante).
 Conflit d'intérêts : règles, modèle et contrôleur viennent d'un modèle d'Anthropic.
+
+## Gel de la version 3 (2026-12-02, avant l'étiquetage du test ; tirage non lu)
+Validation croisée (5 plis), exactitude / réponse :
+| | v2 | v3 |
+|---|---|---|
+| seuil, au seuil d'abstention | 96,4 % / 65,8 % | 96,1 % / 71,3 % (1 216 questions, toutes les étiquettes) |
+| seuil, sans abstention | 92,4 % / 85,0 % | 91,5 % / 85,1 % |
+| date, au seuil d'abstention | 96,2 % / 86,0 % | 96,1 % / 84,4 % (980 questions de type Metaculus) |
+| date, sans abstention | 89,6 % / 99,8 % | 92,0 % / 98,0 % |
+Choix de développement : la date est apprise sur les seules questions de type Metaculus (avec les marchés, la
+réponse tombait à 59 % au même niveau d'exactitude). Seuils d'abstention : seuil (accord 0,84 ; désaccord 0,74),
+date (accord 0,96 ; désaccord 0,66).
+**Prévision déclarée avant le test** : le taux de réponse (90 %) reste le point faible pour les deux champs ; la date
+est la plus proche. Modèle figé : `registre/lecture-petit-modele-v3.pkl`.
