@@ -35,3 +35,12 @@ est un modèle d'OpenAI.
 Précision avant tout appel (3 h 25) : le professeur peut répondre « pas de seuil » (null). L'exactitude d'un champ
 compte comme fausse toute valeur rendue par l'extracteur là où le professeur dit null (faux positif) ; le taux de
 réponse se calcule sur les questions où le professeur donne une valeur.
+
+## Amendement 1 (2026-12-02, 3 h 40, avant tout passage de test et avant la rédaction des règles)
+L'auteur ne peut pas juger les 30 questions (en anglais, vocabulaire de marché) : « je vais juste me tromper ».
+Le contrôle du professeur est confié à un **contrôleur indépendant** : une instance de Claude qui n'a écrit ni ce
+préenregistrement ni l'extracteur, et qui ne voit pas les réponses du professeur. Il étiquette les 30 mêmes questions
+(seuil, sens, unité, avec les mêmes définitions). Pour chaque champ, si le professeur diffère du contrôleur sur plus de
+2 questions sur 30, le contrôleur étiquette **toutes** les questions de test pour ce champ, et ses étiquettes
+remplacent celles du professeur comme vérité de ce champ. Conflit déclaré : le contrôleur est un modèle d'Anthropic,
+comme l'auteur de l'extracteur ; il ne voit ni l'extracteur ni ses règles.
