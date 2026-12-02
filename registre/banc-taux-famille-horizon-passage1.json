@@ -1,0 +1,337 @@
+{
+ "meta": {
+  "passe_le": "2026-12-02T08:16+00:00",
+  "mise_au_point": 2363,
+  "test": 1275,
+  "part_oui_mise_au_point": 0.067
+ },
+ "principal_famille2": {
+  "n": 409,
+  "oui": 0.355,
+  "perte_procedure": 0.7898,
+  "perte_reference": 1.0099,
+  "perte_famille_seule": 0.8001,
+  "ecart": -0.2201,
+  "ic95": [
+   -0.2715,
+   -0.173
+  ]
+ },
+ "confirmation_tout": {
+  "n": 1275,
+  "oui": 0.387,
+  "perte_procedure": 0.9203,
+  "perte_reference": 1.0994,
+  "perte_famille_seule": 0.9774,
+  "ecart": -0.179,
+  "ic95": [
+   -0.2027,
+   -0.1563
+  ]
+ },
+ "par_source": {
+  "infer": {
+   "n": 10,
+   "oui": 0.4,
+   "perte_procedure": 0.8372,
+   "perte_reference": 1.1904,
+   "perte_famille_seule": 0.8704,
+   "ecart": -0.3532,
+   "ic95": [
+    -0.7978,
+    0.0323
+   ]
+  },
+  "manifold": {
+   "n": 228,
+   "oui": 0.417,
+   "perte_procedure": 0.966,
+   "perte_reference": 1.1054,
+   "perte_famille_seule": 1.1354,
+   "ecart": -0.1394,
+   "ic95": [
+    -0.1876,
+    -0.0943
+   ]
+  },
+  "metaculus": {
+   "n": 163,
+   "oui": 0.344,
+   "perte_procedure": 0.8213,
+   "perte_reference": 0.9124,
+   "perte_famille_seule": 0.8472,
+   "ecart": -0.0911,
+   "ic95": [
+    -0.1426,
+    -0.0424
+   ]
+  },
+  "polymarket": {
+   "n": 874,
+   "oui": 0.387,
+   "perte_procedure": 0.9278,
+   "perte_reference": 1.1316,
+   "perte_famille_seule": 0.9617,
+   "ecart": -0.2038,
+   "ic95": [
+    -0.2337,
+    -0.1746
+   ]
+  }
+ },
+ "par_famille": {
+  "accord_conflit": {
+   "n": 20,
+   "oui": 0.55,
+   "perte_procedure": 1.4602,
+   "perte_reference": 1.5556,
+   "perte_famille_seule": 1.4229,
+   "ecart": -0.0954,
+   "ic95": [
+    -0.1788,
+    -0.0304
+   ]
+  },
+  "accord_general": {
+   "n": 12,
+   "oui": 0.333,
+   "perte_procedure": 1.1456,
+   "perte_reference": 0.9634,
+   "perte_famille_seule": 1.0868,
+   "ecart": 0.1822,
+   "ic95": [
+    0.0119,
+    0.3739
+   ]
+  },
+  "action_executive": {
+   "n": 18,
+   "oui": 0.333,
+   "perte_procedure": 0.8252,
+   "perte_reference": 0.9077,
+   "perte_famille_seule": 0.8447,
+   "ecart": -0.0824,
+   "ic95": [
+    -0.1879,
+    0.0005
+   ]
+  },
+  "autorisation_reglementaire": {
+   "n": 13,
+   "oui": 0.308,
+   "perte_procedure": 0.7155,
+   "perte_reference": 0.8444,
+   "perte_famille_seule": 0.6932,
+   "ecart": -0.1289,
+   "ic95": [
+    -0.3179,
+    0.0382
+   ]
+  },
+  "banque_centrale": {
+   "n": 10,
+   "oui": 0.6,
+   "perte_procedure": 1.5849,
+   "perte_reference": 1.6955,
+   "perte_famille_seule": 1.6986,
+   "ecart": -0.1106,
+   "ic95": [
+    -0.298,
+    0.0851
+   ]
+  },
+  "climat_catastrophe": {
+   "n": 3,
+   "oui": 0.333,
+   "perte_procedure": 0.6482,
+   "perte_reference": 0.9995,
+   "perte_famille_seule": 0.6872,
+   "ecart": -0.3513,
+   "ic95": [
+    -1.3853,
+    0.1867
+   ]
+  },
+  "conflit_escalade": {
+   "n": 66,
+   "oui": 0.288,
+   "perte_procedure": 0.6684,
+   "perte_reference": 0.8266,
+   "perte_famille_seule": 0.6798,
+   "ecart": -0.1581,
+   "ic95": [
+    -0.2637,
+    -0.0632
+   ]
+  },
+  "distinction_classement": {
+   "n": 46,
+   "oui": 0.391,
+   "perte_procedure": 0.7729,
+   "perte_reference": 1.0952,
+   "perte_famille_seule": 0.7973,
+   "ecart": -0.3223,
+   "ic95": [
+    -0.4896,
+    -0.1618
+   ]
+  },
+  "election": {
+   "n": 439,
+   "oui": 0.444,
+   "perte_procedure": 1.0909,
+   "perte_reference": 1.2782,
+   "perte_famille_seule": 1.0764,
+   "ecart": -0.1873,
+   "ic95": [
+    -0.2234,
+    -0.155
+   ]
+  },
+  "entreprise": {
+   "n": 12,
+   "oui": 0.583,
+   "perte_procedure": 1.8826,
+   "perte_reference": 1.6377,
+   "perte_famille_seule": 1.8144,
+   "ecart": 0.245,
+   "ic95": [
+    0.1007,
+    0.401
+   ]
+  },
+  "jalon_projet": {
+   "n": 12,
+   "oui": 0.5,
+   "perte_procedure": 1.3955,
+   "perte_reference": 1.3268,
+   "perte_famille_seule": 1.426,
+   "ecart": 0.0687,
+   "ic95": [
+    0.0002,
+    0.154
+   ]
+  },
+  "justice": {
+   "n": 13,
+   "oui": 0.154,
+   "perte_procedure": 0.4874,
+   "perte_reference": 0.4765,
+   "perte_famille_seule": 0.4695,
+   "ecart": 0.0109,
+   "ic95": [
+    -0.0148,
+    0.0459
+   ]
+  },
+  "maintien": {
+   "n": 21,
+   "oui": 0.524,
+   "perte_procedure": 1.1001,
+   "perte_reference": 1.4114,
+   "perte_famille_seule": 1.128,
+   "ecart": -0.3113,
+   "ic95": [
+    -0.5074,
+    -0.1303
+   ]
+  },
+  "marche_prix": {
+   "n": 80,
+   "oui": 0.3,
+   "perte_procedure": 0.633,
+   "perte_reference": 0.8593,
+   "perte_famille_seule": 0.6622,
+   "ecart": -0.2263,
+   "ic95": [
+    -0.3429,
+    -0.1142
+   ]
+  },
+  "procedure_legislative": {
+   "n": 17,
+   "oui": 0.294,
+   "perte_procedure": 0.664,
+   "perte_reference": 0.8108,
+   "perte_famille_seule": 0.679,
+   "ecart": -0.1468,
+   "ic95": [
+    -0.3376,
+    0.0119
+   ]
+  },
+  "rencontre": {
+   "n": 51,
+   "oui": 0.588,
+   "perte_procedure": 0.968,
+   "perte_reference": 1.6568,
+   "perte_famille_seule": 1.0295,
+   "ecart": -0.6888,
+   "ic95": [
+    -0.8863,
+    -0.4825
+   ]
+  },
+  "sans": {
+   "n": 156,
+   "oui": 0.353,
+   "perte_procedure": 0.8428,
+   "perte_reference": 0.9852,
+   "perte_famille_seule": 1.3442,
+   "ecart": -0.1424,
+   "ic95": [
+    -0.1871,
+    -0.0976
+   ]
+  },
+  "sante_epidemie": {
+   "n": 2,
+   "oui": 0.5,
+   "perte_procedure": 1.6469,
+   "perte_reference": 1.2885,
+   "perte_famille_seule": 1.5781,
+   "ecart": 0.3584,
+   "ic95": [
+    -0.0431,
+    0.7599
+   ]
+  },
+  "sport": {
+   "n": 193,
+   "oui": 0.269,
+   "perte_procedure": 0.6629,
+   "perte_reference": 0.784,
+   "perte_famille_seule": 0.6632,
+   "ecart": -0.1211,
+   "ic95": [
+    -0.1769,
+    -0.0689
+   ]
+  },
+  "statistique_publiee": {
+   "n": 24,
+   "oui": 0.375,
+   "perte_procedure": 0.7183,
+   "perte_reference": 1.0445,
+   "perte_famille_seule": 0.7406,
+   "ecart": -0.3262,
+   "ic95": [
+    -0.5911,
+    -0.0624
+   ]
+  },
+  "technologie_ia": {
+   "n": 67,
+   "oui": 0.403,
+   "perte_procedure": 1.0437,
+   "perte_reference": 1.1135,
+   "perte_famille_seule": 0.9406,
+   "ecart": -0.0698,
+   "ic95": [
+    -0.1407,
+    -0.0063
+   ]
+  }
+ },
+ "atteint": true
+}

@@ -37,3 +37,18 @@ Rapporté aussi par source et par famille (descriptif).
 Le corpus est surtout fait de marchés (Polymarket) ; les questions du tournoi Metaculus du bot sont plus variées et à
 horizon plus court. Le biais des rédacteurs varie dans le temps (règle du questionneur) : la mise au point est
 antérieure au test. Conflit d'intérêts : procédure écrite par un modèle d'Anthropic.
+
+## Passage 1 (2026-12-02, 8 h 16 UTC) : erreur de mesure prouvée, résultat invalide
+Critère formellement atteint (famille 2 : −0,220, IC [−0,272 ; −0,173] ; tout : −0,179), **mais la mesure est
+fausse** : part de oui 6,7 % en mise au point contre 38,7 % au test. Les deux pertes (0,79 et 1,01 sur la famille 2)
+sont pires qu'une pièce à 0,5 (0,693). Cause : **biais de survie à la résolution**. Le corpus ne garde que les
+questions déjà résolues ; pour les jeux récents, les « oui » se résolvent tôt (l'événement arrive) tandis que les
+« non » attendent l'échéance. Les questions 2026 encore ouvertes sont surtout des « non » à venir.
+
+## Amendement 1 (2026-12-02, 9 h 25) : cohortes complètes, un seul nouveau passage
+Erreur de mesure prouvée ci-dessus : nouveau passage unique autorisé par la règle. La procédure, la référence, les
+tranches, le rétrécissement (K = 20) et le critère sont **inchangés**. Seule la sélection change :
+- ne garder que les questions dont l'horizon est connu et dont l'échéance (jeu + horizon) tombe au plus tard le
+  2026-11-01 (un mois avant l'extraction du corpus, le 2026-12-01) : pour elles, oui et non sont tous résolus ;
+- même séparation (jeux 2025 et avant / jeux 2026).
+Les résultats par famille du passage 1 ont été vus ; rien n'est réglé sur eux (aucun paramètre libre).

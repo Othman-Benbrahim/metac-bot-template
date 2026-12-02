@@ -9,13 +9,14 @@ import json
 import math
 import random
 from collections import defaultdict
-from datetime import datetime, timezone
+from datetime import datetime, timezone  # noqa
 from pathlib import Path
 
 import familles_situation as fs
 
 CORPUS = Path("registre/jugement-questions.jsonl")
 SORTIE = Path("registre/banc-taux-famille-horizon.json")
+ECHEANCE_MAX = "2026-11-01"      # amendement 1 : cohortes complètes (biais de survie à la résolution)
 F2 = {"conflit_escalade", "accord_conflit", "maintien", "rencontre", "accord_general", "sport",
       "distinction_classement"}
 K = 20
@@ -48,6 +49,11 @@ def main() -> int:
             continue
         x = json.loads(l)
         if x.get("issue") not in (0, 1) or (x["source"], x["id"]) in vus:
+            continue
+        if not isinstance(x.get("horizon"), (int, float)):
+            continue
+        from datetime import date as _d, timedelta as _td
+        if (_d.fromisoformat(x["jeu"]) + _td(days=int(x["horizon"]))).isoformat() > ECHEANCE_MAX:
             continue
         vus.add((x["source"], x["id"]))
         L.append({**x, "fam": famille(x["titre"]), "tr": tranche(x.get("horizon"))})
