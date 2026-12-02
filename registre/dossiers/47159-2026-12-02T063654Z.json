@@ -1,0 +1,249 @@
+{
+ "candidats": [
+  "CRO@8",
+  "EME@8",
+  "INC@8"
+ ],
+ "contre_candidate": [
+  "INC@8"
+ ],
+ "mots": [
+  {
+   "carte": "INC",
+   "strate": 8,
+   "intensite": "f",
+   "fait": "Fin novembre–début décembre 2026, sources indépendantes rapportent que la majorité parlementaire pèse le calendrier de dépôt et de mise aux voix d'une motion d'impeachment (options : dépôt autour du 3 déc. ou vote possible le 9 déc.), tout en faisant face à des obstacles pratiques (date limite budgétaire, opposition politique) et à une forte contestation organisée de la magistrature — ce qui maintient plusieurs issues possibles et organise les conduites des acteurs.",
+   "objet": "timing et conditionnalité de la saisine parlementaire et judiciaire pour l'impeachment de Cho Hee-dae",
+   "source": "Korea Times (2026-11-30) ; MK (Maekyung) (2026-12-01)",
+   "source_url": "https://koreatimes.co.kr/amp/southkorea/20261130/judges-vote-to-express-their-stance-on-ruling-party-push-to-impeach;https://mk.co.kr/en/society/12223056",
+   "date_consultation": "2026-12-02",
+   "classe_source": "contemporain",
+   "contre_observation": "Des éléments montrent une capacité d'action du parti (motion presque finalisée) et une intention publique de tenir un vote avant la fin de la session (ce qui tempère mais ne supprime pas l'incertitude).",
+   "portee": "substantielle",
+   "force_initiale": "F",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "deux organes de presse indépendants (Korea Times ; MK Maekyung) rendant compte séparément des mêmes dilemmes calendaires et des réactions judiciaires."
+   },
+   "passage": [
+    {
+     "localisation": "article, 2026-11-30, Korea Times (extrait)",
+     "relation": "soutient",
+     "extrait": "Judges nationwide voiced opposition Monday to the ruling Democratic Party of Korea's push to impeach... The Democratic Party's groundwork for filing the impeachment motion is also nearing completion... considering submitting the motion on Dec. 3 and putting it to a vote at the plenary session on…"
+    },
+    {
+     "localisation": "article, 2026-12-01, MK (extrait)",
+     "relation": "soutient",
+     "extrait": "the party has nearly completed its impeachment motion without clearly stating when it will introduce it, prompting analysis that it is pacing its push."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "Plusieurs issues plausibles (dépôt/décalage/abandon) restent ouvertes; les acteurs (députés, partis, magistrats) adaptent leurs stratégies au calendrier incertain et au risque politique, dépensant ressources pour affiner le calendrier (rédaction longue du projet, consultations).",
+    "support": {
+     "type": "texte",
+     "reference": "Règle du National Assembly Act: un projet d'impeachment doit être mis au vote entre 24 et 72 heures après son inscription au rôle ; presse rapportant contraintes calendaires (Korea Times, MK).",
+     "disponible_le": "2026-12-02"
+    },
+    "attendu": "actes conditionnels (report, scénario alternatif de dépôt, consultations internes) et communications publiques indiquant options concurrentes ; dépenses de ressources pour réduire l'incertitude (rédaction étendue du projet, formation de task force).",
+    "contredirait": "une annonce unique, datée et exécutée (dépôt et vote fixés et réalisés sans alternatives) montrant qu'il n'y avait pas d'option concurrente."
+   },
+   "option": {
+    "acteur": "Democratic Party / majorité parlementaire",
+    "avant": "décider et exécuter un calendrier unique pour le dépôt et le vote",
+    "apres": "retarder, fragmenter ou coordonner le dépôt en réponse aux contraintes calendaires et à l'opposition judiciaire"
+   },
+   "a6": "CTR@8 : Averti → (si l'Assemblée reporte ou dépose, l'apparition d'une contrainte juridique effective devient possible ; l'observation d'un dépôt avertirait d'un changement d'état) ; EME@8 : Renforcement → (une mobilisation organisée des juges renforce l'incertitude politique sur le calendrier et la légitimité de l'action)."
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Le National Assembly aura-t-il déposé et rapporté une motion d'impeachment contre Cho Hee-dae à la séance plénière avant ou le 9 décembre 2026 (date de clôture de la session régulière évoquée) ?",
+   "si_oui": "INC@8",
+   "si_non": "indetermine",
+   "resolution": "Consulter le compte rendu officiel de la séance plénière de l'Assemblée nationale (procès-verbal / ordre du jour) ou des dépêches crédibles publiées par des médias cités plus haut (Korea Times, MK) datées au plus tard du 2026-12-09 indiquant le dépôt et le reportage du motion.",
+   "justification": {
+    "oui": "un dépôt et rapport effectif mettraient fin à une part importante de l'incertitude sur la possibilité même d'une saisine prochaine de la Cour constitutionnelle et conditionnerait fortement la suite (assignation par la Cour).",
+    "non": "l'absence de dépôt/rapport maintient l'état concurrent d'options et laisse l'incertitude telle qu'analysée (acteurs prennent des mesures préparatoires sans événement déclencheur)."
+   },
+   "statut": "ouverte",
+   "date_question": "2026-12-02"
+  }
+ ],
+ "rejets": {
+  "CRO@8": "[marqueur_non_rempli] [marqueur_non_rempli] Les sources montrent un effort politique et un rythme de travail (drafting, task forces) mais pas une série datée mesurable indiquant une hausse mesurable et accélérée; aucun indicateur chiffré de croissance temporelle n'est fourni.",
+  "EME@8": "[marqueur_non_rempli] [marqueur_non_rempli] Les prises de position des associations de juges sont coordonnées (conférences, votes formels) et se présentent comme décisions collectives d'organisations représentatives plutôt que comme une régularité spontanée et non prescrite par un centre; donc le marqueur d'émergence (apparition d'une régularité sans prescription centrale) n'est pas rempli."
+ },
+ "_categories_rejet": {
+  "CRO@8": "marqueur_non_rempli",
+  "EME@8": "marqueur_non_rempli"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-02 | 10 jours] INCERTITUDE@8[f]",
+ "disponible_le": "2026-12-02",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@8"
+   ],
+   "requete": "How quickly has the Constitutional Court of Korea assigned and publicly disclosed a lead justice after National Assembly impeachment votes? (cases: Park Geun-hye 2016, Yoon Suk Yeol 2024) timing and official announcements",
+   "executee": true,
+   "date_execution": "2026-12-02"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@8",
+    "EME@8"
+   ],
+   "requete": "Did strong collective actions or public statements by legal communities (judges' associations, legal peers) in past Korean impeachment episodes correlate with faster or slower naming/announcement of the Court's lead justice?",
+   "executee": true,
+   "date_execution": "2026-12-02"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@8"
+   ],
+   "requete": "Instances where the Constitutional Court delayed or initially refused to name a lead justice after impeachment saisine (for example, initial hesitation in the 2024 Yoon case) — sources and explanations",
+   "executee": true,
+   "date_execution": "2026-12-02"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@8"
+   ],
+   "requete": "News and official statements in Nov–Dec 2026 showing emergence of collective pressure (statements by judges' associations, groups of lawyers) opposing or supporting the impeachment push against Cho Hee-dae",
+   "executee": true,
+   "date_execution": "2026-12-02"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@8",
+    "INC@8"
+   ],
+   "requete": "Does high public opposition or visible legal-community mobilization in Korea tend to affect the National Assembly's scheduling of impeachment reporting/voting or the Constitutional Court's publicity about docketing?",
+   "executee": true,
+   "date_execution": "2026-12-02"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@8"
+   ],
+   "requete": "Examples where strong emergence of organized statements failed to alter procedural timing of impeachment or the Court's administrative acts in Korea",
+   "executee": true,
+   "date_execution": "2026-12-02"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@8"
+   ],
+   "requete": "Records of uncertainty-driven delays: instances where scheduled parliamentary timing or legal ambiguities caused impeachment votes to be postponed past anticipated dates in South Korea (december plenary scheduling conflicts, budget deadlines)",
+   "executee": true,
+   "date_execution": "2026-12-02"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@8",
+    "INC@8"
+   ],
+   "requete": "Does a rapid growth in party momentum (single-party majority pushing to vote quickly) overcome procedural uncertainty (e.g., competing calendar priorities) in past Korean impeachment efforts?",
+   "executee": true,
+   "date_execution": "2026-12-02"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@8"
+   ],
+   "requete": "Instances where procedural uncertainty (calendar, reporting windows, legal deadlines) did not prevent the Constitutional Court from assigning or announcing a lead justice promptly after impeachment (i.e., Court acted despite ambiguous scheduling)",
+   "executee": true,
+   "date_execution": "2026-12-02"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@8"
+   ],
+   "requete": "Historical frequency: how many impeachment cases against high officials in Korea (since 1987) reached the Constitutional Court and had a lead justice publicly designated? list and dates",
+   "executee": true,
+   "date_execution": "2026-12-02"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@8",
+    "CRO@8"
+   ],
+   "requete": "When political actors publicly commit to a specific filing/vote timetable (press statements, party briefings), is the Court's naming of a lead justice temporally correlated with that timetable or strictly with the actual date of the Assembly's vote?",
+   "executee": true,
+   "date_execution": "2026-12-02"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@8",
+    "INC@8"
+   ],
+   "requete": "Cases where public declarations by parties about intended impeachment scheduling were contradicted by calendar constraints (budget deadlines, required reporting windows) and how that affected subsequent Court actions",
+   "executee": true,
+   "date_execution": "2026-12-02"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@8 apparait",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "OUI si, avant 00:00 KST le 13 décembre 2026, la 헌법재판소 a rendu publique (par communiqué officiel ou par reportage attribuant explicitement la désignation à la Cour) l'identité du 주심 재판관 pour l'affaire de destitution visant Cho Hee-dae.",
+   "source_resolution": {
+    "emetteur": "Constitutional Court of Korea (헌법재판소)",
+    "document": "Communiqué officiel / page '보도자료' du site de la Cour (https://www.ccourt.go.kr/site/kor/ex/bbs/List.do?cbIdx=1128) ou déclaration officielle du porte-parole",
+    "regle_ambiguite": "Une désignation publiée par la Cour elle-même ou un reportage crédible attribuant la désignation explicitement à la Cour (p. ex. Yonhap, Korea Times, KBS, Hankyoreh) satisfera le critère; rumeurs non attribuées ou mentions anonymes ne suffisent."
+   },
+   "vue_exterieure": {
+    "frequence": 0.0037332005973120955,
+    "classe_de_reference": "la publication, dans le vocabulaire de la Cour ou des médias, d'une '주심 재판관 지정' — c.-à-d. la désignation par la 헌법재판소 (Constitutional Court of Korea) d'un juge chargé (lead justice / presiding justice) d'un 탄핵심판 (procès de destitution)",
+    "source": "compilation de comptes rendus contemporains : Korea Herald / Korea Times / Hankyoreh / Yonhap / KBS (voir [R1],[R2],[R3])",
+    "periode": "2004-2025",
+    "disponible_le": "2026-12-02",
+    "classe_alternative": null,
+    "motif_sans_alternative": "L'alternative (fraction des affaires pour lesquelles l'identité du 주심 est rendue publique DANS les 10 jours suivant la saisine) n'est pas utilisée parce que l'instant précis de la publication pour 2004 n'est pas explicitement daté dans les extraits fournis; faute d'une source datée et vérifiable pour chaque cas, la méthode conditionnelle serait incertaine.",
+    "ecart_critere": "identique : la classe compte exactement les publications publiques de '주심 재판관 지정' pour des affaires de 탄핵심판 dans la période 2004–2025, comme demandé."
+   },
+   "programmation": {
+    "qui": "National Assembly (vote/report of impeachment) et Constitutional Court (docketing and electronic allocation)",
+    "engagement": "Le calendrier plénier de l'Assemblée (séances programmées 1, 2, 9 décembre 2026) et les déclarations publiques du parti démocrate (plan indiqué le 25 nov. : dépôt le 3 déc., vote le 9 déc. ou alternatives de report le 2/3 déc.) et la règle légale (국회법: report → vote sous 24–72 heures) montrent que le vote — si décidé — serait programmé début/milieu décembre; la Constitutional Court est tenue par sa pratique et son règlement interne d'assigner un 주심 après saisine (par notification de l'Assemblée)."
+   }
+  }
+ ],
+ "_reparations": [],
+ "programme": [
+  {
+   "instruction": "bloque",
+   "de": "INCERTITUDE@8",
+   "extrait": "The court designated the lead justice for the case through an electronic draw but said it will keep the designation confidential, saying it was a \"decision of the justices.\"",
+   "source": "https://en.yna.co.kr/view/AEN20241216002352315"
+  },
+  {
+   "instruction": "bloque",
+   "de": "INCERTITUDE@8",
+   "extrait": "In principle, the court does not reveal the presiding justice in constitutional trials.",
+   "source": "https://en.yna.co.kr/view/AEN20241216002352315"
+  },
+  {
+   "instruction": "bloque",
+   "de": "INCERTITUDE@8",
+   "extrait": "It also did not officially confirm or deny the news reports that Jeong has been designated as the chief justice, adhering to its principle of confidentiality.",
+   "source": "https://koreaherald.com/article/10019125"
+  }
+ ]
+}
