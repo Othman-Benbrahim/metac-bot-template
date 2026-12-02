@@ -95,3 +95,15 @@ de la vérité, comme la date de fermeture avant elle.
   92,3 % d'exactitude, 91,1 % de réponse. Les étiquettes de test (`registre/banc-echeances-controleur.json`, 340
   questions, 4 sans échéance) ont été rendues avant le gel ; leurs notes ont été reçues à ce moment et aucune règle
   n'a été changée ensuite. Limite déclarée : le contrôleur a daté quelques événements de mémoire (finales, élections).
+
+## Résultat du passage de test unique, date limite (2026-12-02, 7 h 43 UTC ; `registre/banc-echeances.json`)
+336 questions de test avec une échéance selon le contrôleur (4 sans échéance). **Exactitude 96,6 %** (284 justes sur
+293 rendues, 1 date rendue là où le contrôleur n'en voit pas) : objectif atteint. **Taux de réponse 87,2 %** : sous
+les 90 %. **Critère non atteint** (un seul passage, aucune règle modifiée).
+- Erreurs : surtout des événements datés par le contrôleur de mémoire (Coupe du monde 2026, Nobel, élection
+  municipale) alors que la règle rend le 31 décembre de l'année ; une série mensuelle (« February 2026 ») lue à la
+  date de publication.
+- Abstentions : années d'événement écartées volontairement (« 2026 Hungarian election », « Eurovision 2026 »),
+  « mid-2027 », titres en portugais (« até 2026 »), « at the end of the program ».
+**Décision** : la date limite reste au modèle. Quand la règle répond, elle est juste à 96,6 % : elle peut servir de
+contrôle de cohérence de la lecture du modèle (en ombre, revue indépendante), pas de remplaçante.
