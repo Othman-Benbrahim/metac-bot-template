@@ -71,7 +71,7 @@ def _envelopper_async(fonction):
     return enveloppe
 
 
-_ENVELOPPES = {"invoke", "_invoke", "_appeler", "appeler", "llm", "_llm", "_essayer", "essayer"}
+_ENVELOPPES = {"invoke", "_invoke", "_appeler", "appeler", "llm", "_llm", "_essayer", "essayer", "json_avec_reprise"}
 
 
 def _etape_appelante() -> str:
