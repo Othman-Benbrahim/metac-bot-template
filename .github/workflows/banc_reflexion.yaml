@@ -1,0 +1,37 @@
+name: "Banc : réflexion réduite de gpt-5-mini"
+
+# preenregistrements/reflexion-reduite.md (2026-12-02) : deux bras par question (réflexion par défaut, réduite)
+# (gpt-5-mini, 3 $ au plus).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  prevoir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+      - run: uv sync --locked
+      - name: Prévisions
+        run: |
+          uv run python -u banc_reflexion.py prevoir --budget 3
+        env:
+          AZURE_AI_API_KEY: ${{ secrets.AZURE_AI_API_KEY }}
+          AZURE_AI_API_BASE: ${{ secrets.AZURE_AI_API_BASE || vars.AZURE_AI_API_BASE }}
+      - name: Enregistrer
+        if: always()
+        run: |
+          git config user.name "alphabet-bot"
+          git config user.email "alphabet-bot@users.noreply.github.com"
+          for f in registre/banc-reflexion.jsonl; do if [ -e "$f" ]; then git add -f "$f"; fi; done
+          git commit -m "Banc réflexion réduite : prévisions des deux bras" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
