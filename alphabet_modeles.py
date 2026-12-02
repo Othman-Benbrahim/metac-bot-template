@@ -71,6 +71,9 @@ def _envelopper_async(fonction):
     return enveloppe
 
 
+_ENVELOPPES = {"invoke", "_invoke", "_appeler", "appeler", "llm", "_llm", "_essayer", "essayer"}
+
+
 def _etape_appelante() -> str:
     import inspect
     racine = os.path.dirname(os.path.abspath(__file__))
@@ -80,7 +83,8 @@ def _etape_appelante() -> str:
         while f is not None and not vus:          # la première fonction du dépôt (revue : la seconde est peu fiable)
             fn = os.path.abspath(f.f_code.co_filename)
             if (fn.startswith(racine) and os.sep + ".venv" + os.sep not in fn and "site-packages" not in fn
-                    and os.path.basename(fn) != "alphabet_modeles.py"):
+                    and os.path.basename(fn) != "alphabet_modeles.py"
+                    and f.f_code.co_name not in _ENVELOPPES):  # 2026-12-02 : tout tombait sous « alphabet_bot.invoke »
                 nom = f"{os.path.splitext(os.path.basename(fn))[0]}.{f.f_code.co_name}"
                 if nom not in vus:
                     vus.append(nom)
