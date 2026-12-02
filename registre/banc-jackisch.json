@@ -1,5 +1,5 @@
 {
- "calcule_le": "2026-12-01T23:52+00:00",
+ "calcule_le": "2026-12-02T00:56+00:00",
  "rapide_exploratoire": {
   "n": 131,
   "perte_log": {
@@ -30,7 +30,48 @@
   "correlation_C_erreur_I": -0.013
  },
  "neuf_decisionnel": {
-  "n": 0
+  "n": 50,
+  "perte_log": {
+   "B": 0.6386,
+   "I": 0.722,
+   "FIXE_lin": 0.6446,
+   "FIXE_log": 0.6571,
+   "VAR_lin": 0.663,
+   "VAR_log": 0.6801
+  },
+  "C_moyen": 0.467,
+  "VAR_log_moins_FIXE_log": {
+   "diff": 0.0229,
+   "ic95": [
+    0.0229,
+    0.0229
+   ],
+   "jeux": 1
+  },
+  "VAR_log_moins_B": {
+   "diff": 0.0415,
+   "ic95": [
+    0.0415,
+    0.0415
+   ],
+   "jeux": 1
+  },
+  "par_famille": {
+   "acled": {
+    "n": 50,
+    "C_moyen": 0.467,
+    "perte_log": {
+     "B": 0.6386,
+     "I": 0.722,
+     "FIXE_lin": 0.6446,
+     "FIXE_log": 0.6571,
+     "VAR_lin": 0.663,
+     "VAR_log": 0.6801
+    }
+   }
+  },
+  "correlation_C_erreur_I": 0.521
  },
- "critere": "neuf : VAR_log − FIXE_log, IC 95 % par blocs de jeu entièrement sous 0"
+ "critere": "neuf : VAR_log − FIXE_log, IC 95 % par blocs de jeu entièrement sous 0",
+ "atteint": false
 }
