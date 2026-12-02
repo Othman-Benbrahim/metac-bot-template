@@ -41,3 +41,11 @@ réponse tombait à 59 % au même niveau d'exactitude). Seuils d'abstention : se
 date (accord 0,96 ; désaccord 0,66).
 **Prévision déclarée avant le test** : le taux de réponse (90 %) reste le point faible pour les deux champs ; la date
 est la plus proche. Modèle figé : `registre/lecture-petit-modele-v3.pkl`.
+
+## Erreur de mesure (2026-12-02, 13 h 05, avant tout passage du test)
+Le tirage (6 192 questions résolues au vivier ; 340 + 300 tirées) n'a enregistré que les titres : la liste des
+questions résolues de l'API ne renvoie ni critères ni contexte. Un premier contrôleur a étiqueté les 300 questions du
+seuil sur les seuls titres ; le second a été arrêté. Ces étiquettes sont écartées (le bot lit toujours les critères ;
+la convention « les critères priment » ne pouvait pas s'appliquer). Correction : les fiches complètes des **mêmes**
+questions sont lues une par une (`completer_reprise_lecture.py`), puis deux nouveaux contrôleurs étiquettent à
+l'aveugle. Le tirage et le modèle ne changent pas.
