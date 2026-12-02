@@ -22,6 +22,7 @@ import lecture_regles as lr
 PROF = Path("registre/banc-seuils-professeur.jsonl")
 ECH = Path("registre/banc-seuils-echantillon.md")
 SORTIE = Path("registre/banc-seuils.json")
+CONTROLEUR = Path("registre/banc-seuils-controleur.json")   # amendement 1 : vérité du contrôleur pour sens et unité
 PLATEFORMES = {"metaculus", "polymarket", "kalshi", "manifold", "infer"}
 FAMILLE1 = {"marche_prix", "statistique_publiee", "banque_centrale"}
 MODELE = "azure_ai/gpt-5-mini"
@@ -104,6 +105,8 @@ def echantillon() -> int:
 
 
 def juste(champ: str, lu, vrai) -> bool:
+    if champ == "seuil" and isinstance(vrai, list) and vrai:
+        vrai = vrai[0]                       # intervalle [a, b] : l'extracteur rend la borne basse (amendement 2)
     if champ == "seuil":
         try:
             a, b = float(lu), float(vrai)
@@ -155,7 +158,16 @@ if __name__ == "__main__":
         sys.exit(echantillon())
     if o.mode == "dev":
         print(json.dumps(evaluer(lignes("dev"), exemples=15), ensure_ascii=False, indent=1)); sys.exit(0)
-    r = evaluer(lignes("test"), exemples=15)
-    r["meta"] = {"passe_le": datetime.now(timezone.utc).isoformat(timespec="minutes"), "n": len(lignes("test"))}
+    L = lignes("test")
+    remplaces = []
+    if CONTROLEUR.exists():
+        C = {c["id"]: c for c in json.loads(CONTROLEUR.read_text(encoding="utf-8"))}
+        remplaces = ["sens", "unite"]       # écart professeur / contrôleur sur 30 : seuil 1, sens 12, unité 3
+        assert set(C) >= {x["id"] for x in L}, "contrôleur incomplet"
+        for x in L:
+            x["professeur"] = {**x["professeur"], **{k: C[x["id"]][k] for k in remplaces}}
+    r = evaluer(L, exemples=15)
+    r["meta"] = {"passe_le": datetime.now(timezone.utc).isoformat(timespec="minutes"), "n": len(L),
+                 "verite_controleur": remplaces}
     SORTIE.write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps(r["champs"], ensure_ascii=False, indent=1))

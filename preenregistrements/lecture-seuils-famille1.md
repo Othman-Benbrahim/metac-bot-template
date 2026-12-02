@@ -44,3 +44,17 @@ préenregistrement ni l'extracteur, et qui ne voit pas les réponses du professe
 2 questions sur 30, le contrôleur étiquette **toutes** les questions de test pour ce champ, et ses étiquettes
 remplacent celles du professeur comme vérité de ce champ. Conflit déclaré : le contrôleur est un modèle d'Anthropic,
 comme l'auteur de l'extracteur ; il ne voit ni l'extracteur ni ses règles.
+
+## Résultat du contrôle sur 30 et amendement 2 (2026-12-02, avant le passage de test)
+- Contrôleur indépendant (aveugle) contre professeur sur les 30 questions : écarts **seuil 1/30, sens 12/30, unité
+  3/30**. Le professeur range « reach, hit (HIGH), dip to, at least » en « égal ou intervalle » : il est jugé non
+  fiable pour le sens et l'unité. Selon l'amendement 1, le contrôleur a étiqueté les 274 questions de test, à
+  l'aveugle ; ses étiquettes sont la vérité du **sens** et de l'**unité**
+  (`registre/banc-seuils-controleur.json`). Le **seuil** garde la vérité du professeur.
+- Amendement 2 (format, avant le test) : quand la vérité d'un seuil est un intervalle [a, b], l'extracteur rend la
+  borne basse et il est juste si elle concorde avec a.
+- Règles figées dans `lecture_regles.lire_seuil` au commit de cet amendement, écrites sur le développement seul
+  (lecture du titre seulement). Sur le développement, contre le professeur : seuil 93 % d'exactitude, 75 % de réponse ;
+  unité 96 %, 73 % ; sens non mesurable (vérité du professeur fausse). Une large part des « erreurs » de
+  développement sont des seuils inventés par le professeur (0 pour « any », 50 pour une question sans nombre).
+  Les notes du contrôleur sur le test ont été lues après le gel des règles ; aucune règle n'a été changée depuis.

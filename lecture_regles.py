@@ -169,5 +169,121 @@ def lire(q: dict) -> dict:
 # preenregistrements/lecture-seuils-famille1.md : règles écrites sur le développement seulement, après les étiquettes du
 # professeur. Tant qu'elles ne sont pas écrites, l'extracteur s'abstient.
 
+MOTS_NOMBRES = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10}
+ECHELLE = {"k": 1e3, "thousand": 1e3, "m": 1e6, "mn": 1e6, "million": 1e6, "millions": 1e6, "b": 1e9, "bn": 1e9,
+           "billion": 1e9, "billions": 1e9, "t": 1e12, "tn": 1e12, "trillion": 1e12, "trillions": 1e12}
+R_NOMBRE = re.compile(
+    r"(?P<avant>[$€£¥]|usd\s*|eur\s*)?(?P<n>\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)"
+    r"(?:\s*(?P<ech>k|m|mn|b|bn|t|tn|thousand|millions?|billions?|trillions?)\b)?"
+    r"\s*\+?\s*(?P<apres>%|percent\b|per cent\b|bps\b|basis points\b|bp\b|°c|°f)?", re.I)
+HAUT = r"(above|over|exceed\w*|more than|greater than|higher than|at least|or more|or higher|reach\w*|hit\w*(?: \(high\))?|" \
+       r"surpass\w*|top|break\w*|climb\w*|rise to|rises to|más de|superar\w*|supera\w*|≥|>=|>)"
+BAS = r"(below|under|less than|fewer than|lower than|at most|or less|or lower|dip\w*|drop\w* to|fall\w* to|fall below|" \
+      r"hit\w* \(low\)|menos de|≤|<=|<)"
+EGAL = r"(exactly|between|be \d|equal to|=)"
+REMPLISSAGE = r"(\s+(to|at|of|an|a|the|average|level|mark|price|new|high|low|record))*"
+
+
+def _valeur(m) -> float | None:
+    try:
+        v = float(m.group("n").replace(",", ""))
+    except ValueError:
+        return None
+    e = (m.group("ech") or "").lower()
+    return v * ECHELLE.get(e, 1)
+
+
+def _est_annee_ou_date(t: str, m) -> bool:
+    n = m.group("n").replace(",", "")
+    if m.group("avant") or m.group("apres") or m.group("ech"):
+        return False
+    if re.fullmatch(r"(19|20|21)\d\d", n):
+        return True
+    if re.search(rf"({NOM_MOIS})\.?\s*$", t[max(0, m.start() - 12):m.start()].lower()) or \
+       re.match(rf"^(st|nd|rd|th)?,?\s*({NOM_MOIS})", t[m.end():m.end() + 14].lower()):
+        return True
+    pre = t[max(0, m.start() - 10):m.start()].lower()
+    if re.search(r"(sha|gpt|claude|iphone|ps|xbox|windows|python|covid)[- ]?$", pre) or \
+       re.search(r"\b(h\dn|h|q|im|f|m|o)$", pre):
+        return True                                    # noms de produits, de virus ou de trimestres (SHA-256, H5, Q3, IM1)
+    if re.fullmatch(r"\d{4}", n) and re.search(r"\b(before|by|in|until|after|since|of|from|through)\s*$", pre):
+        return True                                    # « before 2200 » : une année
+    if re.match(r"^(st|nd|rd|th)\b", t[m.end():m.end() + 3].lower()):
+        return True                                    # 68th, 2nd : rang d'édition
+    if re.match(r"^\s*(days?|weeks?|months?|years?|hours?|quarters?)\b", t[m.end():m.end() + 10].lower()) and \
+       re.search(r"(within|next|in|after|over|last|past|following|first)\s*(the\s*)?(next\s*)?$",
+                 t[max(0, m.start() - 22):m.start()].lower().strip()):
+        return True                                    # « within 60 days » : fenêtre de temps, pas un seuil
+    voisin = t[max(0, m.start() - 12):m.end() + 12].lower()
+    if "-" in voisin and re.search(r"\d{4}-\d{2}", voisin):
+        return True                                    # date ISO
+    return False
+
+
+def _regle_resolution(t: str, m) -> bool:
+    """« (50% if neither …) » : une règle de résolution, pas un seuil."""
+    return bool(re.search(r"\(\s*$", t[max(0, m.start() - 2):m.start()]) and re.match(r"^\s*if\b", t[m.end():m.end() + 6].lower()))
+
+
 def lire_seuil(q: dict) -> dict:
-    return {}
+    """Seuil, sens et unité d'après le TITRE (règles écrites sur le développement, 2026-12-02)."""
+    t = (q.get("question") or "").strip()
+    t = re.sub(r"\b(at least|more than|fewer than|less than|over|under|exactly)\s+(one|two|three|four|five|six|seven|eight|nine|ten)\b",
+               lambda m: f"{m.group(1)} {MOTS_NOMBRES[m.group(2).lower()]}", t, flags=re.I)
+    tl = t.lower()
+    if re.search(r"\bno (fed )?(rate cuts?|rate hikes?|change in (fed )?interest rates?)\b", tl):
+        return {"seuil": 0.0, "unite": "nombre", "sens": "egal_ou_intervalle"}
+    cands = [m for m in R_NOMBRE.finditer(t) if not _est_annee_ou_date(t, m) and not _regle_resolution(t, m)]
+    if not cands:
+        return {}
+    m = None
+    for c in cands:                                     # le nombre le plus proche d'un comparateur
+        avant = tl[max(0, c.start() - 30):c.start()]
+        suite = tl[c.end():c.end() + 14]
+        if re.search(rf"{HAUT}|{BAS}|{EGAL}", avant) or c.group("avant") or c.group("apres") or \
+           re.match(r"^\s*(\+|or more|or higher|or greater|or above|or fewer|or less|or lower)", suite) or \
+           (c.group("ech") and re.search(r"\+", t[c.end() - 1:c.end() + 1])):
+            m = c
+            break
+    if m is None:
+        if len(cands) == 1 and re.search(r"\b(times?|rate cuts?|cuts?|hikes?|seats?|medals?|goals?|wins?|cases|deaths|"
+                                         r"views|subscribers|downloads|traders|people|countries|states)\b", tl):
+            m = cands[0]
+        else:
+            return {}
+    v = _valeur(m)
+    if v is None:
+        return {}
+    plage = re.match(r"^\s*(?:-|–|to)\s*[$€£¥]?\d+(?:\.\d+)?\s*(k|m|mn|b|bn|t|tn|thousand|millions?|billions?|trillions?)\b",
+                     t[m.end():m.end() + 24], re.I)
+    if plage and not m.group("ech"):
+        v *= ECHELLE.get(plage.group(1).lower(), 1)        # « $20-25b » : l'échelle vaut pour les deux bornes
+    avant = tl[max(0, m.start() - 30):m.start()]
+    apres = tl[m.end():m.end() + 25]
+    plus = "+" in t[m.start():m.end()]
+    if re.search(r"\btop\s*$", avant):
+        sens = "au-dessous"                              # top 10 : rang ≤ 10
+    elif re.search(rf"{BAS}{REMPLISSAGE}\s*[$€£¥]?\s*$", avant) or re.match(r"^\s*(or less|or lower|or fewer)", apres):
+        sens = "au-dessous"
+    elif re.search(r"\b(between|exactly)\b", avant) or re.match(r"^\s*(-|–|to|and)\s*[$€£¥]?\d", apres):
+        sens = "egal_ou_intervalle"
+    elif plus or re.search(rf"{HAUT}{REMPLISSAGE}\s*[$€£¥]?\s*$", avant) or \
+            re.match(r"^\s*(\+|or more|or higher|or greater|or above|plus)", apres):
+        sens = "au-dessus"
+    elif re.search(r"\b(times?|rate cuts?|cuts?|hikes?)\b", apres):
+        sens = "egal_ou_intervalle"                      # « 3 rate cuts » : exactement N (forme des marchés)
+    else:
+        sens = None
+    u = (m.group("apres") or "").lower()
+    if u in ("%", "percent", "per cent"):
+        unite = "pourcentage"
+    elif u in ("bps", "basis points", "bp"):
+        unite = "points_de_base"
+    elif m.group("avant") or re.match(r"^\s*(dollars?|euros?|usd|eur)\b", apres):
+        unite = "monnaie"
+    else:
+        unite = "nombre"
+    out = {"seuil": v, "unite": unite}
+    if sens:
+        out["sens"] = sens
+    return out
