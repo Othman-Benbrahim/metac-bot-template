@@ -163,6 +163,39 @@ def installer_traceur() -> None:
                 setattr(_gl, nom, _envelopper_async(getattr(_gl, nom)))
     except Exception:
         pass
+    # 2026-12-02 (décision de l'auteur, 15 h 19) : le relevé par étape ne voyait qu'environ la moitié de la dépense
+    # comptée par le bot. Tout ce qui s'ajoute au compteur de la bibliothèque est maintenant relevé, par origine :
+    # recherche Exa (prix catalogue de la bibliothèque), coût direct d'un modèle, ou appel déjà suivi par le traceur.
+    try:
+        from forecasting_tools import MonetaryCostManager as _MCM
+        _orig = _MCM.increase_current_usage_in_parent_managers.__func__
+
+        def _augmenter(cls, cout, *a, **k):
+            try:
+                import sys as _sys
+                f = _sys._getframe(1)
+                fichier = f.f_code.co_filename.replace("\\", "/")
+                if fichier.endswith("exa_searcher.py"):
+                    origine, modele = "recherche Exa (prix catalogue)", "exa"
+                elif fichier.endswith("monetary_cost_manager.py"):
+                    origine = None                          # rappel de litellm : déjà relevé par le traceur
+                else:
+                    origine = "coût direct hors traceur : " + fichier.rsplit("/", 1)[-1].removesuffix(".py")
+                    modele = "?"
+                if origine and float(cout or 0) > 0:
+                    etape = _ETAPE_CV.get() or _etape_appelante()
+                    with _VERROU:
+                        e = ETAPES.setdefault((f"{origine} ← {etape}", modele),
+                                              {"appels": 0, "entree": 0, "sortie": 0, "cout_usd": 0.0})
+                        e["appels"] += 1
+                        e["cout_usd"] += float(cout)
+            except Exception:
+                pass
+            return _orig(cls, cout, *a, **k)
+
+        _MCM.increase_current_usage_in_parent_managers = classmethod(_augmenter)
+    except Exception:
+        pass
 
 
 def etapes_et_vider() -> list[dict]:
