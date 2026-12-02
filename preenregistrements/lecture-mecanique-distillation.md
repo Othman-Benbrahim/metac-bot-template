@@ -50,3 +50,22 @@ une valeur : **le bon candidat est classé premier dans 93,0 % des cas pour le s
 96,5 % d'exactitude pour 72 % de réponse ; date : le seuil d'abstention retenu (0,99) ne répond presque plus.
 **Prévision déclarée avant le test** : le critère (95 % et 90 %) a peu de chances d'être atteint ; le gain sur les
 règles est réel pour le seuil. Modèle figé : `registre/lecture-petit-modele.pkl` (commit de ce texte).
+
+## Résultat du test unique (2026-12-02, 8 h 46 UTC ; `registre/banc-lecture-petit-modele.json`)
+Tirage : 542 questions Metaculus jamais vues ; 340 pour la date, 186 pour le seuil (63 avec un seuil selon le
+contrôleur). Modèle inchangé depuis le gel (vérifié avant le passage).
+| Champ | Exactitude | Réponse |
+|---|---|---|
+| seuil | 81,8 % | 46,0 % |
+| sens | 78,8 % | 46,8 % |
+| unité | 87,9 % | 46,0 % |
+| date limite | 97,9 % | 15,8 % |
+**Critère non atteint pour les quatre champs**, comme annoncé avant le test. Le seuil d'abstention fixé en validation
+croisée (96 % visés) fait taire le modèle presque partout.
+Descriptif (hors critère) : sans abstention, sur les questions qui ont une valeur, le premier choix du petit modèle
+est juste pour le seuil dans 50 cas sur 63 (79 %), contre 33 (52 %) pour les règles seules ; pour la date, 278 sur
+304 (91,4 %) contre 272 (89,5 %) pour les règles.
+**Conclusion** : le petit modèle améliore nettement le choix du seuil par rapport aux règles, mais ni lui ni les
+règles n'atteignent la fiabilité qui permettrait de remplacer la lecture du modèle du bot. La piste « remplacer » est
+close pour ces champs. L'usage « indice transmis au modèle, qui peut le contredire » (principe de l'auteur, 9 h 30)
+demanderait un autre banc, préenregistré à part.
