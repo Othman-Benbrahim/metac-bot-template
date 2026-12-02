@@ -52,3 +52,13 @@ Aucun coût (aucun appel de modèle). Conflit d'intérêts déclaré : procédur
 - Décision : la **date limite sort du critère** de ce banc (rapportée à titre descriptif seulement). Elle sera mesurée
   plus tard sur une vérité adaptée (date de résolution prévue de l'API Metaculus, ou échantillon jugé par l'auteur).
 - Les autres champs et le critère (≥ 95 % d'exactitude, ≥ 90 % de réponse) sont inchangés.
+
+## Résultat du passage de test unique (2026-12-02, 2 h 55 ; `registre/banc-lecture-regles.json`)
+Jeux 2026 (19 jeux disponibles), 3 752 questions jamais vues en développement (2 500 retirées car déjà présentes).
+- **Critère atteint pour tous les champs mesurés** : gabarit 100 % (3 752) ; série FRED et DBnomics 100 % (112) ;
+  titres yfinance 100 % (252, dont les paires de 2026, absentes du développement) ; type d'événement et pays ACLED
+  100 % (723). Taux de réponse 100 % partout.
+- Date limite (descriptive, hors critère, voir amendement 1) : 62 %, réponse 50 %.
+**Portée.** Ces champs sont ceux des questions produites par gabarit : leur lecture par règles est sûre et peut
+remplacer le modèle pour ces questions (en ombre d'abord, revue indépendante). La partie difficile reste les questions
+de plateformes rédigées librement (échéance, seuil, actif, acteur) : bancs suivants, avec une vérité adaptée.

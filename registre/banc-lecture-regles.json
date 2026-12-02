@@ -1,0 +1,391 @@
+{
+ "champs": {
+  "gabarit": {
+   "n": 3752,
+   "rendus": 3752,
+   "justes": 3752,
+   "exactitude": 1.0,
+   "taux_reponse": 1.0,
+   "atteint": true
+  },
+  "date_limite": {
+   "n": 2663,
+   "rendus": 1327,
+   "justes": 822,
+   "exactitude": 0.6194,
+   "taux_reponse": 0.4983,
+   "atteint": false
+  },
+  "evenement": {
+   "n": 723,
+   "rendus": 723,
+   "justes": 723,
+   "exactitude": 1.0,
+   "taux_reponse": 1.0,
+   "atteint": true
+  },
+  "pays": {
+   "n": 723,
+   "rendus": 723,
+   "justes": 723,
+   "exactitude": 1.0,
+   "taux_reponse": 1.0,
+   "atteint": true
+  },
+  "titres": {
+   "n": 252,
+   "rendus": 252,
+   "justes": 252,
+   "exactitude": 1.0,
+   "taux_reponse": 1.0,
+   "atteint": true
+  },
+  "serie": {
+   "n": 112,
+   "rendus": 112,
+   "justes": 112,
+   "exactitude": 1.0,
+   "taux_reponse": 1.0,
+   "atteint": true
+  }
+ },
+ "par_source": {
+  "manifold": {
+   "gabarit": {
+    "n": 492,
+    "rendus": 492,
+    "justes": 492,
+    "exactitude": 1.0,
+    "taux_reponse": 1.0
+   },
+   "date_limite": {
+    "n": 491,
+    "rendus": 230,
+    "justes": 152,
+    "exactitude": 0.6609,
+    "taux_reponse": 0.4684
+   }
+  },
+  "metaculus": {
+   "gabarit": {
+    "n": 340,
+    "rendus": 340,
+    "justes": 340,
+    "exactitude": 1.0,
+    "taux_reponse": 1.0
+   },
+   "date_limite": {
+    "n": 339,
+    "rendus": 292,
+    "justes": 204,
+    "exactitude": 0.6986,
+    "taux_reponse": 0.8614
+   }
+  },
+  "infer": {
+   "gabarit": {
+    "n": 22,
+    "rendus": 22,
+    "justes": 22,
+    "exactitude": 1.0,
+    "taux_reponse": 1.0
+   },
+   "date_limite": {
+    "n": 22,
+    "rendus": 18,
+    "justes": 17,
+    "exactitude": 0.9444,
+    "taux_reponse": 0.8182
+   }
+  },
+  "polymarket": {
+   "gabarit": {
+    "n": 1286,
+    "rendus": 1286,
+    "justes": 1286,
+    "exactitude": 1.0,
+    "taux_reponse": 1.0
+   },
+   "date_limite": {
+    "n": 1286,
+    "rendus": 466,
+    "justes": 276,
+    "exactitude": 0.5923,
+    "taux_reponse": 0.3624
+   }
+  },
+  "acled": {
+   "gabarit": {
+    "n": 723,
+    "rendus": 723,
+    "justes": 723,
+    "exactitude": 1.0,
+    "taux_reponse": 1.0
+   },
+   "evenement": {
+    "n": 723,
+    "rendus": 723,
+    "justes": 723,
+    "exactitude": 1.0,
+    "taux_reponse": 1.0
+   },
+   "pays": {
+    "n": 723,
+    "rendus": 723,
+    "justes": 723,
+    "exactitude": 1.0,
+    "taux_reponse": 1.0
+   }
+  },
+  "yfinance": {
+   "gabarit": {
+    "n": 252,
+    "rendus": 252,
+    "justes": 252,
+    "exactitude": 1.0,
+    "taux_reponse": 1.0
+   },
+   "titres": {
+    "n": 252,
+    "rendus": 252,
+    "justes": 252,
+    "exactitude": 1.0,
+    "taux_reponse": 1.0
+   }
+  },
+  "kalshi": {
+   "gabarit": {
+    "n": 525,
+    "rendus": 525,
+    "justes": 525,
+    "exactitude": 1.0,
+    "taux_reponse": 1.0
+   },
+   "date_limite": {
+    "n": 525,
+    "rendus": 321,
+    "justes": 173,
+    "exactitude": 0.5389,
+    "taux_reponse": 0.6114
+   }
+  },
+  "dbnomics": {
+   "gabarit": {
+    "n": 112,
+    "rendus": 112,
+    "justes": 112,
+    "exactitude": 1.0,
+    "taux_reponse": 1.0
+   },
+   "serie": {
+    "n": 112,
+    "rendus": 112,
+    "justes": 112,
+    "exactitude": 1.0,
+    "taux_reponse": 1.0
+   }
+  }
+ },
+ "erreurs": {
+  "date_limite_abstention": [
+   {
+    "source": "manifold",
+    "q": "Will the Dallas Mavericks \"win\" the Luka trade?",
+    "vrai": "2030-09-01"
+   },
+   {
+    "source": "manifold",
+    "q": "Will Patrick Mahomes have more than 7 Super Bowl wins before he retires?",
+    "vrai": "2035-02-12"
+   },
+   {
+    "source": "manifold",
+    "q": "Will Fernando Alonso end up in top-3 of F1 WDC 2026?",
+    "vrai": "2027-01-01"
+   },
+   {
+    "source": "manifold",
+    "q": "Will AI be Recursively Self Improving by mid 2026?",
+    "vrai": "2027-08-24"
+   },
+   {
+    "source": "manifold",
+    "q": "Republicans have a House majority after 2026 midterms?",
+    "vrai": "2026-11-04"
+   },
+   {
+    "source": "infer",
+    "q": "Will Hezbollah and its March 8 coalition allies win a majority of seats in the 2026 Lebanese Parliamentary elections?",
+    "vrai": "2026-06-01"
+   },
+   {
+    "source": "infer",
+    "q": "Will Hezbollah and/or Amal Movement candidates maintain control of all Shia-majority seats in the 2026 Lebanese Parliament?",
+    "vrai": "2026-06-01"
+   },
+   {
+    "source": "polymarket",
+    "q": "Will Anthony Davis win the 2025–2026 NBA Defensive Player of the Year?",
+    "vrai": "2026-06-30"
+   },
+   {
+    "source": "polymarket",
+    "q": "Will the Los Angeles Chargers win the AFC West?",
+    "vrai": "2026-01-06"
+   },
+   {
+    "source": "polymarket",
+    "q": "Will Santi Aldama win the 2025–2026 NBA Sixth Man of the Year?",
+    "vrai": "2026-06-30"
+   },
+   {
+    "source": "polymarket",
+    "q": "Will the Detroit Pistons make the NBA Playoffs?",
+    "vrai": "2026-04-12"
+   },
+   {
+    "source": "polymarket",
+    "q": "Will Tottenham finish in 2nd place in the 2025-26 English Premier League?",
+    "vrai": "2026-05-27"
+   },
+   {
+    "source": "polymarket",
+    "q": "Will Arsenal win the 2025–26 English Premier League?",
+    "vrai": "2026-05-27"
+   },
+   {
+    "source": "polymarket",
+    "q": "Will the Memphis Grizzlies finish with the best record in the NBA?",
+    "vrai": "2026-04-12"
+   },
+   {
+    "source": "polymarket",
+    "q": "Will the Toronto Raptors win the NBA Eastern Conference Finals?",
+    "vrai": "2026-06-13"
+   }
+  ],
+  "date_limite": [
+   {
+    "source": "manifold",
+    "q": "AI outperforms humans in all mathematical research areas by 2028?",
+    "lu": "2028-12-31",
+    "vrai": "2028-07-18"
+   },
+   {
+    "source": "metaculus",
+    "q": "Will the next assassination of a sitting US President occur after January 1, 2100?",
+    "lu": "2017-01-20",
+    "vrai": "2099-12-31"
+   },
+   {
+    "source": "metaculus",
+    "q": "Will Ron DeSantis become US president by 2029?",
+    "lu": "2029-12-31",
+    "vrai": "2029-01-20"
+   },
+   {
+    "source": "metaculus",
+    "q": "Will Israel recognize Palestine by 2070?",
+    "lu": "2070-12-31",
+    "vrai": "2048-05-14"
+   },
+   {
+    "source": "metaculus",
+    "q": "Will Trump win the 2024 presidential election and retain supreme executive power past 2028?",
+    "lu": "2029-01-21",
+    "vrai": "2029-01-31"
+   },
+   {
+    "source": "metaculus",
+    "q": "Will the US dollar continuously remain >50% of global foreign currency exchange reserves through Q3 2028?",
+    "lu": "2028-09-30",
+    "vrai": "2028-12-01"
+   },
+   {
+    "source": "metaculus",
+    "q": "Will any bitcoins belonging to Satoshi Nakamoto be spent by April 5, 2075?",
+    "lu": "2075-04-05",
+    "vrai": "2027-01-01"
+   },
+   {
+    "source": "metaculus",
+    "q": "Is the Collatz Conjecture true?",
+    "lu": "2010-12-31",
+    "vrai": "2050-06-21"
+   },
+   {
+    "source": "polymarket",
+    "q": "Will UNRWA win the Nobel Peace Prize in 2026?",
+    "lu": "2026-12-31",
+    "vrai": "2026-10-10"
+   },
+   {
+    "source": "polymarket",
+    "q": "Will the Democrats win the Texas governor race in 2026?",
+    "lu": "2026-12-31",
+    "vrai": "2026-11-03"
+   },
+   {
+    "source": "polymarket",
+    "q": "Israel x Iran ceasefire broken by June 30, 2026?",
+    "lu": "2026-06-30",
+    "vrai": "2026-03-31"
+   },
+   {
+    "source": "polymarket",
+    "q": "Will the U.S. test a nuclear weapon by December 31 2025?",
+    "lu": "2025-12-31",
+    "vrai": "2026-03-31"
+   },
+   {
+    "source": "manifold",
+    "q": "All 3 promoted Premier League teams relegated in 2025/26 season?",
+    "lu": "2025-12-31",
+    "vrai": "2026-05-31"
+   },
+   {
+    "source": "manifold",
+    "q": "Will we get AGI before 2036?",
+    "lu": "2035-12-31",
+    "vrai": "2036-03-01"
+   },
+   {
+    "source": "manifold",
+    "q": "Will Netflix be defunct by 2030?",
+    "lu": "2030-12-31",
+    "vrai": "2030-01-01"
+   }
+  ]
+ },
+ "meta": {
+  "passe_le": "2026-12-02T01:19+00:00",
+  "jeux_test": [
+   "2026-01-04",
+   "2026-01-18",
+   "2026-02-01",
+   "2026-02-15",
+   "2026-03-01",
+   "2026-03-15",
+   "2026-03-29",
+   "2026-04-12",
+   "2026-04-26",
+   "2026-05-10",
+   "2026-05-24",
+   "2026-06-07",
+   "2026-06-21",
+   "2026-07-05",
+   "2026-07-19",
+   "2026-08-02",
+   "2026-08-16",
+   "2026-08-30",
+   "2026-09-13",
+   "2026-09-27",
+   "2026-10-11",
+   "2026-10-25",
+   "2026-11-08",
+   "2026-11-22"
+  ],
+  "questions": 3752,
+  "retirees_vues_en_dev": 2500
+ }
+}
