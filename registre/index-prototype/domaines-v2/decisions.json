@@ -1,0 +1,4547 @@
+{
+"modele": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+"rang": {
+"domaines": 3,
+"familles": 1
+},
+"calcule_le": "2026-12-02T20:50+00:00",
+"decisions": [
+{
+"n": 1,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 3,
+"score": 0.123,
+"garde": true,
+"trois_premiers": [
+"sciences_technologies",
+"finance_monnaie",
+"economie_entreprises"
+]
+},
+{
+"n": 1,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 1,
+"score": 0.1574,
+"garde": true,
+"trois_premiers": [
+"sciences_technologies",
+"finance_monnaie",
+"economie_entreprises"
+]
+},
+{
+"n": 2,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 2,
+"score": 0.2315,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"economie_entreprises",
+"finance_monnaie"
+]
+},
+{
+"n": 2,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 1,
+"score": 0.3258,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"economie_entreprises",
+"finance_monnaie"
+]
+},
+{
+"n": 2,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 8,
+"score": 0.0292,
+"garde": false,
+"trois_premiers": [
+"politique_americaine",
+"economie_entreprises",
+"finance_monnaie"
+]
+},
+{
+"n": 3,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 2,
+"score": 0.0316,
+"garde": true,
+"trois_premiers": [
+"sciences_technologies",
+"economie_entreprises",
+"finance_monnaie"
+]
+},
+{
+"n": 3,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 1,
+"score": 0.1552,
+"garde": true,
+"trois_premiers": [
+"sciences_technologies",
+"economie_entreprises",
+"finance_monnaie"
+]
+},
+{
+"n": 4,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 1,
+"score": 0.3233,
+"garde": true,
+"trois_premiers": [
+"politique_interieure",
+"politique_americaine",
+"justice_securite"
+]
+},
+{
+"n": 5,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 1,
+"score": 0.393,
+"garde": true,
+"trois_premiers": [
+"politique_interieure",
+"politique_americaine",
+"justice_securite"
+]
+},
+{
+"n": 6,
+"type": "domaines",
+"etiquette": "finance_monnaie",
+"rang": 1,
+"score": 0.4047,
+"garde": true,
+"trois_premiers": [
+"finance_monnaie",
+"justice_securite",
+"energie_ressources"
+]
+},
+{
+"n": 6,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 6,
+"score": 0.0448,
+"garde": false,
+"trois_premiers": [
+"finance_monnaie",
+"justice_securite",
+"energie_ressources"
+]
+},
+{
+"n": 7,
+"type": "domaines",
+"etiquette": "energie_ressources",
+"rang": 1,
+"score": 0.3015,
+"garde": true,
+"trois_premiers": [
+"energie_ressources",
+"relations_internationales",
+"economie_entreprises"
+]
+},
+{
+"n": 8,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 2,
+"score": 0.2273,
+"garde": true,
+"trois_premiers": [
+"finance_monnaie",
+"economie_entreprises",
+"justice_securite"
+]
+},
+{
+"n": 9,
+"type": "domaines",
+"etiquette": "societe",
+"rang": 6,
+"score": 0.0879,
+"garde": false,
+"trois_premiers": [
+"finance_monnaie",
+"alimentation_agriculture",
+"climat_environnement"
+]
+},
+{
+"n": 10,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 1,
+"score": 0.2892,
+"garde": true,
+"trois_premiers": [
+"economie_entreprises",
+"justice_securite",
+"politique_americaine"
+]
+},
+{
+"n": 10,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 4,
+"score": 0.1743,
+"garde": false,
+"trois_premiers": [
+"economie_entreprises",
+"justice_securite",
+"politique_americaine"
+]
+},
+{
+"n": 11,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.2947,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"numerique_medias"
+]
+},
+{
+"n": 13,
+"type": "domaines",
+"etiquette": "numerique_medias",
+"rang": 12,
+"score": 0.0308,
+"garde": false,
+"trois_premiers": [
+"sciences_technologies",
+"nucleaire",
+"guerre_conflits"
+]
+},
+{
+"n": 14,
+"type": "domaines",
+"etiquette": "numerique_medias",
+"rang": 3,
+"score": 0.1572,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"relations_internationales",
+"numerique_medias"
+]
+},
+{
+"n": 14,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 1,
+"score": 0.2797,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"relations_internationales",
+"numerique_medias"
+]
+},
+{
+"n": 15,
+"type": "domaines",
+"etiquette": "finance_monnaie",
+"rang": 9,
+"score": -0.0073,
+"garde": false,
+"trois_premiers": [
+"energie_ressources",
+"economie_entreprises",
+"transports_infrastructures"
+]
+},
+{
+"n": 17,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.3317,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"climat_environnement"
+]
+},
+{
+"n": 18,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 1,
+"score": 0.303,
+"garde": true,
+"trois_premiers": [
+"politique_interieure",
+"societe",
+"guerre_conflits"
+]
+},
+{
+"n": 19,
+"type": "domaines",
+"etiquette": "energie_ressources",
+"rang": 1,
+"score": 0.355,
+"garde": true,
+"trois_premiers": [
+"energie_ressources",
+"finance_monnaie",
+"transports_infrastructures"
+]
+},
+{
+"n": 20,
+"type": "domaines",
+"etiquette": "guerre_conflits",
+"rang": 3,
+"score": 0.1917,
+"garde": true,
+"trois_premiers": [
+"relations_internationales",
+"politique_interieure",
+"guerre_conflits"
+]
+},
+{
+"n": 21,
+"type": "domaines",
+"etiquette": "numerique_medias",
+"rang": 7,
+"score": 0.1376,
+"garde": false,
+"trois_premiers": [
+"guerre_conflits",
+"relations_internationales",
+"nucleaire"
+]
+},
+{
+"n": 23,
+"type": "domaines",
+"etiquette": "sante",
+"rang": 4,
+"score": 0.043,
+"garde": false,
+"trois_premiers": [
+"religion_culture",
+"societe",
+"justice_securite"
+]
+},
+{
+"n": 24,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 1,
+"score": 0.4357,
+"garde": true,
+"trois_premiers": [
+"economie_entreprises",
+"finance_monnaie",
+"sciences_technologies"
+]
+},
+{
+"n": 24,
+"type": "domaines",
+"etiquette": "numerique_medias",
+"rang": 4,
+"score": 0.0928,
+"garde": false,
+"trois_premiers": [
+"economie_entreprises",
+"finance_monnaie",
+"sciences_technologies"
+]
+},
+{
+"n": 25,
+"type": "domaines",
+"etiquette": "finance_monnaie",
+"rang": 1,
+"score": 0.4448,
+"garde": true,
+"trois_premiers": [
+"finance_monnaie",
+"politique_interieure",
+"nucleaire"
+]
+},
+{
+"n": 26,
+"type": "domaines",
+"etiquette": "justice_securite",
+"rang": 1,
+"score": 0.2361,
+"garde": true,
+"trois_premiers": [
+"justice_securite",
+"sciences_technologies",
+"energie_ressources"
+]
+},
+{
+"n": 27,
+"type": "domaines",
+"etiquette": "sante",
+"rang": 1,
+"score": 0.1876,
+"garde": true,
+"trois_premiers": [
+"sante",
+"nucleaire",
+"politique_americaine"
+]
+},
+{
+"n": 28,
+"type": "domaines",
+"etiquette": "guerre_conflits",
+"rang": 1,
+"score": 0.4226,
+"garde": true,
+"trois_premiers": [
+"guerre_conflits",
+"relations_internationales",
+"nucleaire"
+]
+},
+{
+"n": 29,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.3002,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"numerique_medias"
+]
+},
+{
+"n": 30,
+"type": "domaines",
+"etiquette": "religion_culture",
+"rang": 2,
+"score": 0.0557,
+"garde": true,
+"trois_premiers": [
+"justice_securite",
+"religion_culture",
+"societe"
+]
+},
+{
+"n": 31,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.3564,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"numerique_medias"
+]
+},
+{
+"n": 32,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 9,
+"score": 0.0411,
+"garde": false,
+"trois_premiers": [
+"guerre_conflits",
+"relations_internationales",
+"nucleaire"
+]
+},
+{
+"n": 33,
+"type": "domaines",
+"etiquette": "energie_ressources",
+"rang": 8,
+"score": 0.2657,
+"garde": false,
+"trois_premiers": [
+"relations_internationales",
+"guerre_conflits",
+"politique_americaine"
+]
+},
+{
+"n": 34,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 4,
+"score": 0.1502,
+"garde": false,
+"trois_premiers": [
+"politique_americaine",
+"relations_internationales",
+"religion_culture"
+]
+},
+{
+"n": 35,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 1,
+"score": 0.3553,
+"garde": true,
+"trois_premiers": [
+"politique_interieure",
+"societe",
+"relations_internationales"
+]
+},
+{
+"n": 36,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 1,
+"score": 0.2831,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"relations_internationales",
+"energie_ressources"
+]
+},
+{
+"n": 38,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 1,
+"score": 0.3073,
+"garde": true,
+"trois_premiers": [
+"sciences_technologies",
+"politique_americaine",
+"economie_entreprises"
+]
+},
+{
+"n": 39,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 3,
+"score": 0.1816,
+"garde": true,
+"trois_premiers": [
+"sciences_technologies",
+"justice_securite",
+"economie_entreprises"
+]
+},
+{
+"n": 39,
+"type": "domaines",
+"etiquette": "justice_securite",
+"rang": 2,
+"score": 0.242,
+"garde": true,
+"trois_premiers": [
+"sciences_technologies",
+"justice_securite",
+"economie_entreprises"
+]
+},
+{
+"n": 39,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 1,
+"score": 0.3006,
+"garde": true,
+"trois_premiers": [
+"sciences_technologies",
+"justice_securite",
+"economie_entreprises"
+]
+},
+{
+"n": 40,
+"type": "domaines",
+"etiquette": "societe",
+"rang": 1,
+"score": 0.185,
+"garde": true,
+"trois_premiers": [
+"societe",
+"transports_infrastructures",
+"guerre_conflits"
+]
+},
+{
+"n": 41,
+"type": "domaines",
+"etiquette": "numerique_medias",
+"rang": 14,
+"score": -0.0186,
+"garde": false,
+"trois_premiers": [
+"politique_interieure",
+"sciences_technologies",
+"nucleaire"
+]
+},
+{
+"n": 42,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 1,
+"score": 0.3699,
+"garde": true,
+"trois_premiers": [
+"politique_interieure",
+"politique_americaine",
+"societe"
+]
+},
+{
+"n": 43,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 1,
+"score": 0.296,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"relations_internationales",
+"guerre_conflits"
+]
+},
+{
+"n": 45,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 1,
+"score": 0.1928,
+"garde": true,
+"trois_premiers": [
+"politique_interieure",
+"religion_culture",
+"relations_internationales"
+]
+},
+{
+"n": 46,
+"type": "domaines",
+"etiquette": "finance_monnaie",
+"rang": 1,
+"score": 0.4442,
+"garde": true,
+"trois_premiers": [
+"finance_monnaie",
+"politique_americaine",
+"relations_internationales"
+]
+},
+{
+"n": 46,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 2,
+"score": 0.3301,
+"garde": true,
+"trois_premiers": [
+"finance_monnaie",
+"politique_americaine",
+"relations_internationales"
+]
+},
+{
+"n": 47,
+"type": "domaines",
+"etiquette": "energie_ressources",
+"rang": 1,
+"score": 0.2751,
+"garde": true,
+"trois_premiers": [
+"energie_ressources",
+"nucleaire",
+"finance_monnaie"
+]
+},
+{
+"n": 47,
+"type": "domaines",
+"etiquette": "finance_monnaie",
+"rang": 3,
+"score": 0.1499,
+"garde": true,
+"trois_premiers": [
+"energie_ressources",
+"nucleaire",
+"finance_monnaie"
+]
+},
+{
+"n": 48,
+"type": "domaines",
+"etiquette": "guerre_conflits",
+"rang": 11,
+"score": 0.0869,
+"garde": false,
+"trois_premiers": [
+"economie_entreprises",
+"politique_interieure",
+"alimentation_agriculture"
+]
+},
+{
+"n": 49,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 1,
+"score": 0.3918,
+"garde": true,
+"trois_premiers": [
+"politique_interieure",
+"politique_americaine",
+"relations_internationales"
+]
+},
+{
+"n": 50,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.23,
+"garde": true,
+"trois_premiers": [
+"climat_environnement",
+"politique_interieure",
+"politique_americaine"
+]
+},
+{
+"n": 51,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.422,
+"garde": true,
+"trois_premiers": [
+"relations_internationales",
+"politique_interieure",
+"guerre_conflits"
+]
+},
+{
+"n": 52,
+"type": "domaines",
+"etiquette": "finance_monnaie",
+"rang": 13,
+"score": -0.0482,
+"garde": false,
+"trois_premiers": [
+"justice_securite",
+"politique_interieure",
+"sport_competitions"
+]
+},
+{
+"n": 52,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.1137,
+"garde": true,
+"trois_premiers": [
+"justice_securite",
+"politique_interieure",
+"sport_competitions"
+]
+},
+{
+"n": 53,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 10,
+"score": 0.0379,
+"garde": false,
+"trois_premiers": [
+"justice_securite",
+"politique_americaine",
+"numerique_medias"
+]
+},
+{
+"n": 53,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 4,
+"score": 0.1307,
+"garde": false,
+"trois_premiers": [
+"justice_securite",
+"politique_americaine",
+"numerique_medias"
+]
+},
+{
+"n": 54,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.4005,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"numerique_medias"
+]
+},
+{
+"n": 55,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 6,
+"score": 0.1466,
+"garde": false,
+"trois_premiers": [
+"finance_monnaie",
+"economie_entreprises",
+"climat_environnement"
+]
+},
+{
+"n": 56,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 3,
+"score": 0.2461,
+"garde": true,
+"trois_premiers": [
+"finance_monnaie",
+"politique_americaine",
+"economie_entreprises"
+]
+},
+{
+"n": 56,
+"type": "domaines",
+"etiquette": "finance_monnaie",
+"rang": 1,
+"score": 0.4827,
+"garde": true,
+"trois_premiers": [
+"finance_monnaie",
+"politique_americaine",
+"economie_entreprises"
+]
+},
+{
+"n": 56,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 8,
+"score": 0.1284,
+"garde": false,
+"trois_premiers": [
+"finance_monnaie",
+"politique_americaine",
+"economie_entreprises"
+]
+},
+{
+"n": 57,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 1,
+"score": 0.5947,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"relations_internationales",
+"guerre_conflits"
+]
+},
+{
+"n": 58,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.3465,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"climat_environnement"
+]
+},
+{
+"n": 59,
+"type": "domaines",
+"etiquette": "energie_ressources",
+"rang": 3,
+"score": 0.3271,
+"garde": true,
+"trois_premiers": [
+"nucleaire",
+"relations_internationales",
+"energie_ressources"
+]
+},
+{
+"n": 59,
+"type": "domaines",
+"etiquette": "relations_internationales",
+"rang": 2,
+"score": 0.3486,
+"garde": true,
+"trois_premiers": [
+"nucleaire",
+"relations_internationales",
+"energie_ressources"
+]
+},
+{
+"n": 60,
+"type": "domaines",
+"etiquette": "finance_monnaie",
+"rang": 1,
+"score": 0.5452,
+"garde": true,
+"trois_premiers": [
+"finance_monnaie",
+"economie_entreprises",
+"nucleaire"
+]
+},
+{
+"n": 61,
+"type": "domaines",
+"etiquette": "societe",
+"rang": 1,
+"score": 0.3164,
+"garde": true,
+"trois_premiers": [
+"societe",
+"sante",
+"politique_interieure"
+]
+},
+{
+"n": 62,
+"type": "domaines",
+"etiquette": "relations_internationales",
+"rang": 10,
+"score": 0.0243,
+"garde": false,
+"trois_premiers": [
+"politique_interieure",
+"politique_americaine",
+"nucleaire"
+]
+},
+{
+"n": 64,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.3203,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"climat_environnement"
+]
+},
+{
+"n": 65,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 7,
+"score": 0.0236,
+"garde": false,
+"trois_premiers": [
+"relations_internationales",
+"sport_competitions",
+"politique_americaine"
+]
+},
+{
+"n": 66,
+"type": "domaines",
+"etiquette": "guerre_conflits",
+"rang": 2,
+"score": 0.3287,
+"garde": true,
+"trois_premiers": [
+"relations_internationales",
+"guerre_conflits",
+"nucleaire"
+]
+},
+{
+"n": 67,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.3514,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"numerique_medias"
+]
+},
+{
+"n": 68,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 1,
+"score": 0.4813,
+"garde": true,
+"trois_premiers": [
+"politique_interieure",
+"politique_americaine",
+"societe"
+]
+},
+{
+"n": 68,
+"type": "domaines",
+"etiquette": "relations_internationales",
+"rang": 10,
+"score": 0.0985,
+"garde": false,
+"trois_premiers": [
+"politique_interieure",
+"politique_americaine",
+"societe"
+]
+},
+{
+"n": 69,
+"type": "domaines",
+"etiquette": "justice_securite",
+"rang": 2,
+"score": 0.435,
+"garde": true,
+"trois_premiers": [
+"numerique_medias",
+"justice_securite",
+"sciences_technologies"
+]
+},
+{
+"n": 70,
+"type": "domaines",
+"etiquette": "transports_infrastructures",
+"rang": 3,
+"score": 0.0962,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"transports_infrastructures"
+]
+},
+{
+"n": 71,
+"type": "domaines",
+"etiquette": "finance_monnaie",
+"rang": 1,
+"score": 0.4345,
+"garde": true,
+"trois_premiers": [
+"finance_monnaie",
+"alimentation_agriculture",
+"politique_americaine"
+]
+},
+{
+"n": 72,
+"type": "domaines",
+"etiquette": "finance_monnaie",
+"rang": 1,
+"score": 0.3391,
+"garde": true,
+"trois_premiers": [
+"finance_monnaie",
+"relations_internationales",
+"justice_securite"
+]
+},
+{
+"n": 72,
+"type": "domaines",
+"etiquette": "guerre_conflits",
+"rang": 6,
+"score": 0.1523,
+"garde": false,
+"trois_premiers": [
+"finance_monnaie",
+"relations_internationales",
+"justice_securite"
+]
+},
+{
+"n": 72,
+"type": "domaines",
+"etiquette": "nucleaire",
+"rang": 7,
+"score": 0.1462,
+"garde": false,
+"trois_premiers": [
+"finance_monnaie",
+"relations_internationales",
+"justice_securite"
+]
+},
+{
+"n": 73,
+"type": "domaines",
+"etiquette": "finance_monnaie",
+"rang": 2,
+"score": 0.1652,
+"garde": true,
+"trois_premiers": [
+"economie_entreprises",
+"finance_monnaie",
+"nucleaire"
+]
+},
+{
+"n": 74,
+"type": "domaines",
+"etiquette": "transports_infrastructures",
+"rang": 4,
+"score": 0.1104,
+"garde": false,
+"trois_premiers": [
+"relations_internationales",
+"guerre_conflits",
+"nucleaire"
+]
+},
+{
+"n": 75,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 2,
+"score": 0.2344,
+"garde": true,
+"trois_premiers": [
+"sciences_technologies",
+"economie_entreprises",
+"numerique_medias"
+]
+},
+{
+"n": 75,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 1,
+"score": 0.2468,
+"garde": true,
+"trois_premiers": [
+"sciences_technologies",
+"economie_entreprises",
+"numerique_medias"
+]
+},
+{
+"n": 76,
+"type": "domaines",
+"etiquette": "relations_internationales",
+"rang": 7,
+"score": 0.1617,
+"garde": false,
+"trois_premiers": [
+"religion_culture",
+"climat_environnement",
+"alimentation_agriculture"
+]
+},
+{
+"n": 77,
+"type": "domaines",
+"etiquette": "finance_monnaie",
+"rang": 1,
+"score": 0.5515,
+"garde": true,
+"trois_premiers": [
+"finance_monnaie",
+"politique_interieure",
+"economie_entreprises"
+]
+},
+{
+"n": 79,
+"type": "domaines",
+"etiquette": "relations_internationales",
+"rang": 1,
+"score": 0.1506,
+"garde": true,
+"trois_premiers": [
+"relations_internationales",
+"nucleaire",
+"politique_interieure"
+]
+},
+{
+"n": 80,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.374,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"climat_environnement"
+]
+},
+{
+"n": 81,
+"type": "domaines",
+"etiquette": "energie_ressources",
+"rang": 1,
+"score": 0.2907,
+"garde": true,
+"trois_premiers": [
+"energie_ressources",
+"economie_entreprises",
+"relations_internationales"
+]
+},
+{
+"n": 82,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 9,
+"score": 0.022,
+"garde": false,
+"trois_premiers": [
+"relations_internationales",
+"politique_interieure",
+"transports_infrastructures"
+]
+},
+{
+"n": 83,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 9,
+"score": 0.1885,
+"garde": false,
+"trois_premiers": [
+"numerique_medias",
+"politique_americaine",
+"politique_interieure"
+]
+},
+{
+"n": 84,
+"type": "domaines",
+"etiquette": "energie_ressources",
+"rang": 2,
+"score": 0.1848,
+"garde": true,
+"trois_premiers": [
+"climat_environnement",
+"energie_ressources",
+"relations_internationales"
+]
+},
+{
+"n": 85,
+"type": "domaines",
+"etiquette": "finance_monnaie",
+"rang": 1,
+"score": 0.3953,
+"garde": true,
+"trois_premiers": [
+"finance_monnaie",
+"economie_entreprises",
+"numerique_medias"
+]
+},
+{
+"n": 87,
+"type": "domaines",
+"etiquette": "numerique_medias",
+"rang": 4,
+"score": 0.0749,
+"garde": false,
+"trois_premiers": [
+"sciences_technologies",
+"politique_americaine",
+"guerre_conflits"
+]
+},
+{
+"n": 88,
+"type": "domaines",
+"etiquette": "guerre_conflits",
+"rang": 1,
+"score": 0.1815,
+"garde": true,
+"trois_premiers": [
+"guerre_conflits",
+"relations_internationales",
+"nucleaire"
+]
+},
+{
+"n": 89,
+"type": "domaines",
+"etiquette": "finance_monnaie",
+"rang": 8,
+"score": 0.0305,
+"garde": false,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"nucleaire"
+]
+},
+{
+"n": 89,
+"type": "domaines",
+"etiquette": "guerre_conflits",
+"rang": 10,
+"score": 0.0162,
+"garde": false,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"nucleaire"
+]
+},
+{
+"n": 90,
+"type": "domaines",
+"etiquette": "climat_environnement",
+"rang": 1,
+"score": 0.4495,
+"garde": true,
+"trois_premiers": [
+"climat_environnement",
+"energie_ressources",
+"societe"
+]
+},
+{
+"n": 91,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 1,
+"score": 0.5237,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"nucleaire",
+"relations_internationales"
+]
+},
+{
+"n": 92,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 2,
+"score": 0.2778,
+"garde": true,
+"trois_premiers": [
+"finance_monnaie",
+"economie_entreprises",
+"politique_interieure"
+]
+},
+{
+"n": 93,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.3386,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"climat_environnement"
+]
+},
+{
+"n": 94,
+"type": "domaines",
+"etiquette": "relations_internationales",
+"rang": 11,
+"score": -0.0307,
+"garde": false,
+"trois_premiers": [
+"transports_infrastructures",
+"politique_interieure",
+"societe"
+]
+},
+{
+"n": 95,
+"type": "domaines",
+"etiquette": "guerre_conflits",
+"rang": 14,
+"score": 0.1076,
+"garde": false,
+"trois_premiers": [
+"transports_infrastructures",
+"religion_culture",
+"relations_internationales"
+]
+},
+{
+"n": 96,
+"type": "domaines",
+"etiquette": "relations_internationales",
+"rang": 2,
+"score": 0.176,
+"garde": true,
+"trois_premiers": [
+"politique_interieure",
+"relations_internationales",
+"guerre_conflits"
+]
+},
+{
+"n": 97,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 6,
+"score": 0.1359,
+"garde": false,
+"trois_premiers": [
+"politique_interieure",
+"justice_securite",
+"relations_internationales"
+]
+},
+{
+"n": 98,
+"type": "domaines",
+"etiquette": "transports_infrastructures",
+"rang": 1,
+"score": 0.2876,
+"garde": true,
+"trois_premiers": [
+"transports_infrastructures",
+"sciences_technologies",
+"energie_ressources"
+]
+},
+{
+"n": 99,
+"type": "domaines",
+"etiquette": "finance_monnaie",
+"rang": 1,
+"score": 0.5622,
+"garde": true,
+"trois_premiers": [
+"finance_monnaie",
+"economie_entreprises",
+"alimentation_agriculture"
+]
+},
+{
+"n": 100,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 3,
+"score": 0.477,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"economie_entreprises",
+"politique_interieure"
+]
+},
+{
+"n": 101,
+"type": "domaines",
+"etiquette": "climat_environnement",
+"rang": 1,
+"score": 0.3887,
+"garde": true,
+"trois_premiers": [
+"climat_environnement",
+"sante",
+"guerre_conflits"
+]
+},
+{
+"n": 102,
+"type": "domaines",
+"etiquette": "numerique_medias",
+"rang": 9,
+"score": 0.0458,
+"garde": false,
+"trois_premiers": [
+"transports_infrastructures",
+"justice_securite",
+"economie_entreprises"
+]
+},
+{
+"n": 105,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 1,
+"score": 0.2523,
+"garde": true,
+"trois_premiers": [
+"economie_entreprises",
+"energie_ressources",
+"nucleaire"
+]
+},
+{
+"n": 105,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 4,
+"score": 0.1203,
+"garde": false,
+"trois_premiers": [
+"economie_entreprises",
+"energie_ressources",
+"nucleaire"
+]
+},
+{
+"n": 106,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.4196,
+"garde": true,
+"trois_premiers": [
+"economie_entreprises",
+"politique_interieure",
+"finance_monnaie"
+]
+},
+{
+"n": 107,
+"type": "domaines",
+"etiquette": "sport_competitions",
+"rang": 1,
+"score": 0.3129,
+"garde": true,
+"trois_premiers": [
+"sport_competitions",
+"politique_americaine",
+"religion_culture"
+]
+},
+{
+"n": 108,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 1,
+"score": 0.483,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"climat_environnement"
+]
+},
+{
+"n": 108,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.2606,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"climat_environnement"
+]
+},
+{
+"n": 109,
+"type": "domaines",
+"etiquette": "guerre_conflits",
+"rang": 2,
+"score": 0.3982,
+"garde": true,
+"trois_premiers": [
+"relations_internationales",
+"guerre_conflits",
+"politique_americaine"
+]
+},
+{
+"n": 110,
+"type": "domaines",
+"etiquette": "numerique_medias",
+"rang": 1,
+"score": 0.4076,
+"garde": true,
+"trois_premiers": [
+"numerique_medias",
+"religion_culture",
+"politique_americaine"
+]
+},
+{
+"n": 111,
+"type": "domaines",
+"etiquette": "societe",
+"rang": 1,
+"score": 0.4444,
+"garde": true,
+"trois_premiers": [
+"societe",
+"alimentation_agriculture",
+"climat_environnement"
+]
+},
+{
+"n": 112,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 1,
+"score": 0.4353,
+"garde": true,
+"trois_premiers": [
+"economie_entreprises",
+"finance_monnaie",
+"politique_interieure"
+]
+},
+{
+"n": 112,
+"type": "domaines",
+"etiquette": "numerique_medias",
+"rang": 6,
+"score": 0.0841,
+"garde": false,
+"trois_premiers": [
+"economie_entreprises",
+"finance_monnaie",
+"politique_interieure"
+]
+},
+{
+"n": 113,
+"type": "domaines",
+"etiquette": "guerre_conflits",
+"rang": 2,
+"score": 0.4619,
+"garde": true,
+"trois_premiers": [
+"nucleaire",
+"guerre_conflits",
+"relations_internationales"
+]
+},
+{
+"n": 114,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 2,
+"score": 0.1714,
+"garde": true,
+"trois_premiers": [
+"guerre_conflits",
+"politique_americaine",
+"climat_environnement"
+]
+},
+{
+"n": 115,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 4,
+"score": 0.0464,
+"garde": false,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"justice_securite"
+]
+},
+{
+"n": 115,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 1,
+"score": 0.1231,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"justice_securite"
+]
+},
+{
+"n": 115,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 7,
+"score": 0.0089,
+"garde": false,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"justice_securite"
+]
+},
+{
+"n": 116,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 8,
+"score": 0.289,
+"garde": false,
+"trois_premiers": [
+"transports_infrastructures",
+"energie_ressources",
+"politique_americaine"
+]
+},
+{
+"n": 116,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 4,
+"score": 0.3729,
+"garde": false,
+"trois_premiers": [
+"transports_infrastructures",
+"energie_ressources",
+"politique_americaine"
+]
+},
+{
+"n": 117,
+"type": "domaines",
+"etiquette": "guerre_conflits",
+"rang": 3,
+"score": 0.1977,
+"garde": true,
+"trois_premiers": [
+"societe",
+"nucleaire",
+"guerre_conflits"
+]
+},
+{
+"n": 118,
+"type": "domaines",
+"etiquette": "guerre_conflits",
+"rang": 3,
+"score": 0.1835,
+"garde": true,
+"trois_premiers": [
+"relations_internationales",
+"politique_interieure",
+"guerre_conflits"
+]
+},
+{
+"n": 119,
+"type": "domaines",
+"etiquette": "transports_infrastructures",
+"rang": 7,
+"score": 0.1328,
+"garde": false,
+"trois_premiers": [
+"justice_securite",
+"numerique_medias",
+"relations_internationales"
+]
+},
+{
+"n": 121,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 1,
+"score": 0.3739,
+"garde": true,
+"trois_premiers": [
+"economie_entreprises",
+"politique_interieure",
+"finance_monnaie"
+]
+},
+{
+"n": 121,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 4,
+"score": 0.0852,
+"garde": false,
+"trois_premiers": [
+"economie_entreprises",
+"politique_interieure",
+"finance_monnaie"
+]
+},
+{
+"n": 122,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 1,
+"score": 0.2623,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"nucleaire",
+"relations_internationales"
+]
+},
+{
+"n": 123,
+"type": "domaines",
+"etiquette": "societe",
+"rang": 1,
+"score": 0.0903,
+"garde": true,
+"trois_premiers": [
+"societe",
+"religion_culture",
+"politique_interieure"
+]
+},
+{
+"n": 124,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 1,
+"score": 0.1332,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"relations_internationales",
+"finance_monnaie"
+]
+},
+{
+"n": 125,
+"type": "domaines",
+"etiquette": "guerre_conflits",
+"rang": 1,
+"score": 0.4713,
+"garde": true,
+"trois_premiers": [
+"guerre_conflits",
+"sciences_technologies",
+"nucleaire"
+]
+},
+{
+"n": 126,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.3781,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"climat_environnement"
+]
+},
+{
+"n": 127,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.3572,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"climat_environnement"
+]
+},
+{
+"n": 128,
+"type": "domaines",
+"etiquette": "relations_internationales",
+"rang": 1,
+"score": 0.2983,
+"garde": true,
+"trois_premiers": [
+"relations_internationales",
+"nucleaire",
+"societe"
+]
+},
+{
+"n": 129,
+"type": "domaines",
+"etiquette": "justice_securite",
+"rang": 1,
+"score": 0.1633,
+"garde": true,
+"trois_premiers": [
+"justice_securite",
+"numerique_medias",
+"alimentation_agriculture"
+]
+},
+{
+"n": 130,
+"type": "domaines",
+"etiquette": "relations_internationales",
+"rang": 2,
+"score": 0.4025,
+"garde": true,
+"trois_premiers": [
+"politique_interieure",
+"relations_internationales",
+"politique_americaine"
+]
+},
+{
+"n": 131,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.3844,
+"garde": true,
+"trois_premiers": [
+"relations_internationales",
+"politique_interieure",
+"guerre_conflits"
+]
+},
+{
+"n": 131,
+"type": "domaines",
+"etiquette": "relations_internationales",
+"rang": 1,
+"score": 0.4557,
+"garde": true,
+"trois_premiers": [
+"relations_internationales",
+"politique_interieure",
+"guerre_conflits"
+]
+},
+{
+"n": 132,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 5,
+"score": 0.2755,
+"garde": false,
+"trois_premiers": [
+"relations_internationales",
+"guerre_conflits",
+"justice_securite"
+]
+},
+{
+"n": 133,
+"type": "domaines",
+"etiquette": "guerre_conflits",
+"rang": 2,
+"score": 0.2643,
+"garde": true,
+"trois_premiers": [
+"relations_internationales",
+"guerre_conflits",
+"sport_competitions"
+]
+},
+{
+"n": 133,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 4,
+"score": 0.1755,
+"garde": false,
+"trois_premiers": [
+"relations_internationales",
+"guerre_conflits",
+"sport_competitions"
+]
+},
+{
+"n": 134,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 1,
+"score": 0.579,
+"garde": true,
+"trois_premiers": [
+"politique_interieure",
+"politique_americaine",
+"societe"
+]
+},
+{
+"n": 135,
+"type": "domaines",
+"etiquette": "sport_competitions",
+"rang": 1,
+"score": 0.3857,
+"garde": true,
+"trois_premiers": [
+"sport_competitions",
+"relations_internationales",
+"religion_culture"
+]
+},
+{
+"n": 136,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 1,
+"score": 0.5791,
+"garde": true,
+"trois_premiers": [
+"politique_interieure",
+"politique_americaine",
+"relations_internationales"
+]
+},
+{
+"n": 137,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 1,
+"score": 0.4561,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"climat_environnement"
+]
+},
+{
+"n": 137,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.3017,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"climat_environnement"
+]
+},
+{
+"n": 138,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 4,
+"score": 0.3095,
+"garde": false,
+"trois_premiers": [
+"guerre_conflits",
+"relations_internationales",
+"politique_americaine"
+]
+},
+{
+"n": 139,
+"type": "domaines",
+"etiquette": "sport_competitions",
+"rang": 2,
+"score": 0.3191,
+"garde": true,
+"trois_premiers": [
+"economie_entreprises",
+"sport_competitions",
+"finance_monnaie"
+]
+},
+{
+"n": 140,
+"type": "domaines",
+"etiquette": "numerique_medias",
+"rang": 3,
+"score": 0.1299,
+"garde": true,
+"trois_premiers": [
+"sciences_technologies",
+"justice_securite",
+"numerique_medias"
+]
+},
+{
+"n": 140,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 1,
+"score": 0.3037,
+"garde": true,
+"trois_premiers": [
+"sciences_technologies",
+"justice_securite",
+"numerique_medias"
+]
+},
+{
+"n": 141,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 1,
+"score": 0.5187,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"numerique_medias"
+]
+},
+{
+"n": 142,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.3782,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"numerique_medias"
+]
+},
+{
+"n": 143,
+"type": "domaines",
+"etiquette": "nucleaire",
+"rang": 1,
+"score": 0.4716,
+"garde": true,
+"trois_premiers": [
+"nucleaire",
+"sciences_technologies",
+"relations_internationales"
+]
+},
+{
+"n": 144,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 16,
+"score": -0.0999,
+"garde": false,
+"trois_premiers": [
+"nucleaire",
+"justice_securite",
+"politique_americaine"
+]
+},
+{
+"n": 145,
+"type": "domaines",
+"etiquette": "sante",
+"rang": 1,
+"score": 0.195,
+"garde": true,
+"trois_premiers": [
+"sante",
+"economie_entreprises",
+"alimentation_agriculture"
+]
+},
+{
+"n": 146,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 9,
+"score": 0.1417,
+"garde": false,
+"trois_premiers": [
+"finance_monnaie",
+"religion_culture",
+"justice_securite"
+]
+},
+{
+"n": 147,
+"type": "domaines",
+"etiquette": "sport_competitions",
+"rang": 1,
+"score": 0.3715,
+"garde": true,
+"trois_premiers": [
+"sport_competitions",
+"relations_internationales",
+"politique_interieure"
+]
+},
+{
+"n": 148,
+"type": "domaines",
+"etiquette": "sport_competitions",
+"rang": 1,
+"score": 0.3375,
+"garde": true,
+"trois_premiers": [
+"sport_competitions",
+"relations_internationales",
+"politique_interieure"
+]
+},
+{
+"n": 149,
+"type": "domaines",
+"etiquette": "guerre_conflits",
+"rang": 16,
+"score": 0.0483,
+"garde": false,
+"trois_premiers": [
+"transports_infrastructures",
+"energie_ressources",
+"finance_monnaie"
+]
+},
+{
+"n": 150,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.3803,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"numerique_medias"
+]
+},
+{
+"n": 151,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 4,
+"score": 0.1476,
+"garde": false,
+"trois_premiers": [
+"politique_interieure",
+"justice_securite",
+"finance_monnaie"
+]
+},
+{
+"n": 152,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 2,
+"score": 0.2409,
+"garde": true,
+"trois_premiers": [
+"sciences_technologies",
+"economie_entreprises",
+"finance_monnaie"
+]
+},
+{
+"n": 152,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 1,
+"score": 0.2953,
+"garde": true,
+"trois_premiers": [
+"sciences_technologies",
+"economie_entreprises",
+"finance_monnaie"
+]
+},
+{
+"n": 153,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 1,
+"score": 0.3671,
+"garde": true,
+"trois_premiers": [
+"sciences_technologies",
+"nucleaire",
+"guerre_conflits"
+]
+},
+{
+"n": 154,
+"type": "domaines",
+"etiquette": "finance_monnaie",
+"rang": 15,
+"score": -0.0593,
+"garde": false,
+"trois_premiers": [
+"sciences_technologies",
+"economie_entreprises",
+"transports_infrastructures"
+]
+},
+{
+"n": 155,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.2918,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"sciences_technologies"
+]
+},
+{
+"n": 156,
+"type": "domaines",
+"etiquette": "finance_monnaie",
+"rang": 1,
+"score": 0.2545,
+"garde": true,
+"trois_premiers": [
+"finance_monnaie",
+"sciences_technologies",
+"energie_ressources"
+]
+},
+{
+"n": 156,
+"type": "domaines",
+"etiquette": "numerique_medias",
+"rang": 6,
+"score": 0.1099,
+"garde": false,
+"trois_premiers": [
+"finance_monnaie",
+"sciences_technologies",
+"energie_ressources"
+]
+},
+{
+"n": 157,
+"type": "domaines",
+"etiquette": "finance_monnaie",
+"rang": 1,
+"score": 0.2469,
+"garde": true,
+"trois_premiers": [
+"finance_monnaie",
+"energie_ressources",
+"nucleaire"
+]
+},
+{
+"n": 158,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.288,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"climat_environnement"
+]
+},
+{
+"n": 159,
+"type": "domaines",
+"etiquette": "religion_culture",
+"rang": 1,
+"score": 0.3312,
+"garde": true,
+"trois_premiers": [
+"religion_culture",
+"numerique_medias",
+"justice_securite"
+]
+},
+{
+"n": 160,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 1,
+"score": 0.3634,
+"garde": true,
+"trois_premiers": [
+"economie_entreprises",
+"politique_interieure",
+"sciences_technologies"
+]
+},
+{
+"n": 160,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 3,
+"score": 0.1712,
+"garde": true,
+"trois_premiers": [
+"economie_entreprises",
+"politique_interieure",
+"sciences_technologies"
+]
+},
+{
+"n": 162,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.3817,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"societe"
+]
+},
+{
+"n": 163,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 1,
+"score": 0.2623,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"relations_internationales",
+"politique_interieure"
+]
+},
+{
+"n": 164,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 1,
+"score": 0.2571,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"relations_internationales",
+"guerre_conflits"
+]
+},
+{
+"n": 165,
+"type": "domaines",
+"etiquette": "numerique_medias",
+"rang": 5,
+"score": 0.2275,
+"garde": false,
+"trois_premiers": [
+"economie_entreprises",
+"finance_monnaie",
+"alimentation_agriculture"
+]
+},
+{
+"n": 166,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.2885,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"societe"
+]
+},
+{
+"n": 167,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 12,
+"score": 0.1844,
+"garde": false,
+"trois_premiers": [
+"relations_internationales",
+"guerre_conflits",
+"politique_americaine"
+]
+},
+{
+"n": 167,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 16,
+"score": 0.1117,
+"garde": false,
+"trois_premiers": [
+"relations_internationales",
+"guerre_conflits",
+"politique_americaine"
+]
+},
+{
+"n": 168,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.3721,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"finance_monnaie"
+]
+},
+{
+"n": 169,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 1,
+"score": 0.273,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"relations_internationales",
+"transports_infrastructures"
+]
+},
+{
+"n": 170,
+"type": "domaines",
+"etiquette": "numerique_medias",
+"rang": 14,
+"score": -0.0183,
+"garde": false,
+"trois_premiers": [
+"sciences_technologies",
+"nucleaire",
+"economie_entreprises"
+]
+},
+{
+"n": 171,
+"type": "domaines",
+"etiquette": "numerique_medias",
+"rang": 3,
+"score": 0.0547,
+"garde": true,
+"trois_premiers": [
+"economie_entreprises",
+"politique_americaine",
+"numerique_medias"
+]
+},
+{
+"n": 172,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.3481,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"climat_environnement"
+]
+},
+{
+"n": 173,
+"type": "domaines",
+"etiquette": "numerique_medias",
+"rang": 2,
+"score": 0.2021,
+"garde": true,
+"trois_premiers": [
+"justice_securite",
+"numerique_medias",
+"relations_internationales"
+]
+},
+{
+"n": 174,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 1,
+"score": 0.2918,
+"garde": true,
+"trois_premiers": [
+"economie_entreprises",
+"finance_monnaie",
+"sciences_technologies"
+]
+},
+{
+"n": 174,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 3,
+"score": 0.1701,
+"garde": true,
+"trois_premiers": [
+"economie_entreprises",
+"finance_monnaie",
+"sciences_technologies"
+]
+},
+{
+"n": 175,
+"type": "domaines",
+"etiquette": "sante",
+"rang": 1,
+"score": 0.4029,
+"garde": true,
+"trois_premiers": [
+"sante",
+"climat_environnement",
+"guerre_conflits"
+]
+},
+{
+"n": 176,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 1,
+"score": 0.4881,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"sciences_technologies"
+]
+},
+{
+"n": 176,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.2679,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"sciences_technologies"
+]
+},
+{
+"n": 177,
+"type": "domaines",
+"etiquette": "relations_internationales",
+"rang": 9,
+"score": -0.0565,
+"garde": false,
+"trois_premiers": [
+"religion_culture",
+"politique_interieure",
+"sport_competitions"
+]
+},
+{
+"n": 178,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.3072,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"finance_monnaie"
+]
+},
+{
+"n": 179,
+"type": "domaines",
+"etiquette": "energie_ressources",
+"rang": 1,
+"score": 0.1263,
+"garde": true,
+"trois_premiers": [
+"energie_ressources",
+"economie_entreprises",
+"religion_culture"
+]
+},
+{
+"n": 179,
+"type": "domaines",
+"etiquette": "religion_culture",
+"rang": 3,
+"score": 0.0759,
+"garde": true,
+"trois_premiers": [
+"energie_ressources",
+"economie_entreprises",
+"religion_culture"
+]
+},
+{
+"n": 180,
+"type": "domaines",
+"etiquette": "guerre_conflits",
+"rang": 1,
+"score": 0.2211,
+"garde": true,
+"trois_premiers": [
+"guerre_conflits",
+"relations_internationales",
+"energie_ressources"
+]
+},
+{
+"n": 181,
+"type": "domaines",
+"etiquette": "relations_internationales",
+"rang": 3,
+"score": 0.2012,
+"garde": true,
+"trois_premiers": [
+"societe",
+"economie_entreprises",
+"relations_internationales"
+]
+},
+{
+"n": 182,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 1,
+"score": 0.1726,
+"garde": true,
+"trois_premiers": [
+"sciences_technologies",
+"finance_monnaie",
+"relations_internationales"
+]
+},
+{
+"n": 183,
+"type": "domaines",
+"etiquette": "climat_environnement",
+"rang": 3,
+"score": 0.2284,
+"garde": true,
+"trois_premiers": [
+"relations_internationales",
+"guerre_conflits",
+"climat_environnement"
+]
+},
+{
+"n": 184,
+"type": "domaines",
+"etiquette": "numerique_medias",
+"rang": 14,
+"score": -0.0219,
+"garde": false,
+"trois_premiers": [
+"politique_americaine",
+"relations_internationales",
+"sciences_technologies"
+]
+},
+{
+"n": 184,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 1,
+"score": 0.262,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"relations_internationales",
+"sciences_technologies"
+]
+},
+{
+"n": 185,
+"type": "domaines",
+"etiquette": "relations_internationales",
+"rang": 1,
+"score": 0.2847,
+"garde": true,
+"trois_premiers": [
+"relations_internationales",
+"politique_interieure",
+"economie_entreprises"
+]
+},
+{
+"n": 187,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 8,
+"score": 0.0509,
+"garde": false,
+"trois_premiers": [
+"numerique_medias",
+"sciences_technologies",
+"energie_ressources"
+]
+},
+{
+"n": 187,
+"type": "domaines",
+"etiquette": "numerique_medias",
+"rang": 1,
+"score": 0.1502,
+"garde": true,
+"trois_premiers": [
+"numerique_medias",
+"sciences_technologies",
+"energie_ressources"
+]
+},
+{
+"n": 188,
+"type": "domaines",
+"etiquette": "justice_securite",
+"rang": 1,
+"score": 0.3565,
+"garde": true,
+"trois_premiers": [
+"justice_securite",
+"numerique_medias",
+"societe"
+]
+},
+{
+"n": 189,
+"type": "domaines",
+"etiquette": "relations_internationales",
+"rang": 9,
+"score": 0.1668,
+"garde": false,
+"trois_premiers": [
+"guerre_conflits",
+"politique_interieure",
+"justice_securite"
+]
+},
+{
+"n": 191,
+"type": "domaines",
+"etiquette": "politique_americaine",
+"rang": 1,
+"score": 0.4401,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"finance_monnaie"
+]
+},
+{
+"n": 192,
+"type": "domaines",
+"etiquette": "guerre_conflits",
+"rang": 2,
+"score": 0.2636,
+"garde": true,
+"trois_premiers": [
+"nucleaire",
+"guerre_conflits",
+"politique_americaine"
+]
+},
+{
+"n": 194,
+"type": "domaines",
+"etiquette": "numerique_medias",
+"rang": 1,
+"score": 0.1734,
+"garde": true,
+"trois_premiers": [
+"numerique_medias",
+"transports_infrastructures",
+"societe"
+]
+},
+{
+"n": 195,
+"type": "domaines",
+"etiquette": "economie_entreprises",
+"rang": 2,
+"score": 0.2546,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"economie_entreprises",
+"numerique_medias"
+]
+},
+{
+"n": 195,
+"type": "domaines",
+"etiquette": "sciences_technologies",
+"rang": 4,
+"score": 0.1836,
+"garde": false,
+"trois_premiers": [
+"politique_americaine",
+"economie_entreprises",
+"numerique_medias"
+]
+},
+{
+"n": 196,
+"type": "domaines",
+"etiquette": "politique_interieure",
+"rang": 2,
+"score": 0.3772,
+"garde": true,
+"trois_premiers": [
+"politique_americaine",
+"politique_interieure",
+"climat_environnement"
+]
+},
+{
+"n": 198,
+"type": "domaines",
+"etiquette": "finance_monnaie",
+"rang": 1,
+"score": 0.5143,
+"garde": true,
+"trois_premiers": [
+"finance_monnaie",
+"politique_americaine",
+"economie_entreprises"
+]
+},
+{
+"n": 199,
+"type": "domaines",
+"etiquette": "sante",
+"rang": 4,
+"score": 0.1175,
+"garde": false,
+"trois_premiers": [
+"politique_americaine",
+"nucleaire",
+"economie_entreprises"
+]
+},
+{
+"n": 200,
+"type": "domaines",
+"etiquette": "sante",
+"rang": 7,
+"score": 0.1369,
+"garde": false,
+"trois_premiers": [
+"numerique_medias",
+"finance_monnaie",
+"climat_environnement"
+]
+},
+{
+"n": 2,
+"type": "familles",
+"etiquette": "technologie_ia",
+"rang": 7,
+"score": 0.0131,
+"garde": false,
+"trois_premiers": [
+"banque_centrale",
+"conflit_escalade",
+"election"
+]
+},
+{
+"n": 3,
+"type": "familles",
+"etiquette": "technologie_ia",
+"rang": 2,
+"score": 0.0704,
+"garde": false,
+"trois_premiers": [
+"election",
+"technologie_ia",
+"jalon_projet"
+]
+},
+{
+"n": 4,
+"type": "familles",
+"etiquette": "procedure_legislative",
+"rang": 1,
+"score": 0.5113,
+"garde": true,
+"trois_premiers": [
+"procedure_legislative",
+"action_executive",
+"accord_conflit"
+]
+},
+{
+"n": 5,
+"type": "familles",
+"etiquette": "procedure_legislative",
+"rang": 1,
+"score": 0.3971,
+"garde": true,
+"trois_premiers": [
+"procedure_legislative",
+"action_executive",
+"accord_conflit"
+]
+},
+{
+"n": 6,
+"type": "familles",
+"etiquette": "banque_centrale",
+"rang": 2,
+"score": 0.2161,
+"garde": false,
+"trois_premiers": [
+"marche_prix",
+"banque_centrale",
+"election"
+]
+},
+{
+"n": 10,
+"type": "familles",
+"etiquette": "technologie_ia",
+"rang": 3,
+"score": 0.1849,
+"garde": false,
+"trois_premiers": [
+"autorisation_reglementaire",
+"entreprise",
+"technologie_ia"
+]
+},
+{
+"n": 11,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5404,
+"garde": true,
+"trois_premiers": [
+"election",
+"statistique_publiee",
+"action_executive"
+]
+},
+{
+"n": 12,
+"type": "familles",
+"etiquette": "statistique_publiee",
+"rang": 4,
+"score": 0.073,
+"garde": false,
+"trois_premiers": [
+"sport",
+"distinction_classement",
+"maintien"
+]
+},
+{
+"n": 13,
+"type": "familles",
+"etiquette": "autorisation_reglementaire",
+"rang": 10,
+"score": 0.0636,
+"garde": false,
+"trois_premiers": [
+"jalon_projet",
+"technologie_ia",
+"action_executive"
+]
+},
+{
+"n": 14,
+"type": "familles",
+"etiquette": "justice",
+"rang": 2,
+"score": 0.1707,
+"garde": false,
+"trois_premiers": [
+"accord_conflit",
+"justice",
+"technologie_ia"
+]
+},
+{
+"n": 16,
+"type": "familles",
+"etiquette": "conflit_escalade",
+"rang": 1,
+"score": 0.2415,
+"garde": true,
+"trois_premiers": [
+"conflit_escalade",
+"accord_general",
+"banque_centrale"
+]
+},
+{
+"n": 17,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5723,
+"garde": true,
+"trois_premiers": [
+"election",
+"procedure_legislative",
+"action_executive"
+]
+},
+{
+"n": 18,
+"type": "familles",
+"etiquette": "sport",
+"rang": 6,
+"score": 0.1506,
+"garde": false,
+"trois_premiers": [
+"maintien",
+"election",
+"climat_catastrophe"
+]
+},
+{
+"n": 19,
+"type": "familles",
+"etiquette": "banque_centrale",
+"rang": 2,
+"score": 0.2062,
+"garde": false,
+"trois_premiers": [
+"marche_prix",
+"banque_centrale",
+"climat_catastrophe"
+]
+},
+{
+"n": 20,
+"type": "familles",
+"etiquette": "rencontre",
+"rang": 1,
+"score": 0.2817,
+"garde": true,
+"trois_premiers": [
+"rencontre",
+"accord_general",
+"banque_centrale"
+]
+},
+{
+"n": 21,
+"type": "familles",
+"etiquette": "technologie_ia",
+"rang": 2,
+"score": 0.2006,
+"garde": false,
+"trois_premiers": [
+"conflit_escalade",
+"technologie_ia",
+"banque_centrale"
+]
+},
+{
+"n": 22,
+"type": "familles",
+"etiquette": "sport",
+"rang": 1,
+"score": 0.2055,
+"garde": true,
+"trois_premiers": [
+"sport",
+"accord_conflit",
+"climat_catastrophe"
+]
+},
+{
+"n": 23,
+"type": "familles",
+"etiquette": "action_executive",
+"rang": 9,
+"score": 0.0608,
+"garde": false,
+"trois_premiers": [
+"statistique_publiee",
+"maintien",
+"entreprise"
+]
+},
+{
+"n": 24,
+"type": "familles",
+"etiquette": "marche_prix",
+"rang": 2,
+"score": 0.252,
+"garde": false,
+"trois_premiers": [
+"entreprise",
+"marche_prix",
+"technologie_ia"
+]
+},
+{
+"n": 28,
+"type": "familles",
+"etiquette": "conflit_escalade",
+"rang": 1,
+"score": 0.2632,
+"garde": true,
+"trois_premiers": [
+"conflit_escalade",
+"accord_conflit",
+"accord_general"
+]
+},
+{
+"n": 29,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5621,
+"garde": true,
+"trois_premiers": [
+"election",
+"statistique_publiee",
+"action_executive"
+]
+},
+{
+"n": 31,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5608,
+"garde": true,
+"trois_premiers": [
+"election",
+"statistique_publiee",
+"procedure_legislative"
+]
+},
+{
+"n": 32,
+"type": "familles",
+"etiquette": "justice",
+"rang": 1,
+"score": 0.284,
+"garde": true,
+"trois_premiers": [
+"justice",
+"conflit_escalade",
+"accord_conflit"
+]
+},
+{
+"n": 36,
+"type": "familles",
+"etiquette": "autorisation_reglementaire",
+"rang": 1,
+"score": 0.3483,
+"garde": true,
+"trois_premiers": [
+"autorisation_reglementaire",
+"marche_prix",
+"accord_conflit"
+]
+},
+{
+"n": 37,
+"type": "familles",
+"etiquette": "entreprise",
+"rang": 8,
+"score": 0.1185,
+"garde": false,
+"trois_premiers": [
+"accord_general",
+"accord_conflit",
+"jalon_projet"
+]
+},
+{
+"n": 38,
+"type": "familles",
+"etiquette": "distinction_classement",
+"rang": 6,
+"score": 0.1771,
+"garde": false,
+"trois_premiers": [
+"jalon_projet",
+"rencontre",
+"technologie_ia"
+]
+},
+{
+"n": 39,
+"type": "familles",
+"etiquette": "technologie_ia",
+"rang": 1,
+"score": 0.2528,
+"garde": true,
+"trois_premiers": [
+"technologie_ia",
+"autorisation_reglementaire",
+"justice"
+]
+},
+{
+"n": 41,
+"type": "familles",
+"etiquette": "technologie_ia",
+"rang": 5,
+"score": 0.1279,
+"garde": false,
+"trois_premiers": [
+"maintien",
+"entreprise",
+"jalon_projet"
+]
+},
+{
+"n": 42,
+"type": "familles",
+"etiquette": "autorisation_reglementaire",
+"rang": 12,
+"score": 0.0699,
+"garde": false,
+"trois_premiers": [
+"maintien",
+"action_executive",
+"election"
+]
+},
+{
+"n": 44,
+"type": "familles",
+"etiquette": "sport",
+"rang": 15,
+"score": -0.0859,
+"garde": false,
+"trois_premiers": [
+"technologie_ia",
+"sante_epidemie",
+"climat_catastrophe"
+]
+},
+{
+"n": 46,
+"type": "familles",
+"etiquette": "banque_centrale",
+"rang": 1,
+"score": 0.5167,
+"garde": true,
+"trois_premiers": [
+"banque_centrale",
+"action_executive",
+"marche_prix"
+]
+},
+{
+"n": 48,
+"type": "familles",
+"etiquette": "rencontre",
+"rang": 6,
+"score": 0.1624,
+"garde": false,
+"trois_premiers": [
+"banque_centrale",
+"statistique_publiee",
+"jalon_projet"
+]
+},
+{
+"n": 49,
+"type": "familles",
+"etiquette": "rencontre",
+"rang": 1,
+"score": 0.538,
+"garde": true,
+"trois_premiers": [
+"rencontre",
+"procedure_legislative",
+"action_executive"
+]
+},
+{
+"n": 52,
+"type": "familles",
+"etiquette": "sport",
+"rang": 1,
+"score": 0.2316,
+"garde": true,
+"trois_premiers": [
+"sport",
+"distinction_classement",
+"accord_conflit"
+]
+},
+{
+"n": 53,
+"type": "familles",
+"etiquette": "technologie_ia",
+"rang": 1,
+"score": 0.1792,
+"garde": true,
+"trois_premiers": [
+"technologie_ia",
+"rencontre",
+"autorisation_reglementaire"
+]
+},
+{
+"n": 54,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5838,
+"garde": true,
+"trois_premiers": [
+"election",
+"procedure_legislative",
+"statistique_publiee"
+]
+},
+{
+"n": 55,
+"type": "familles",
+"etiquette": "banque_centrale",
+"rang": 1,
+"score": 0.5738,
+"garde": true,
+"trois_premiers": [
+"banque_centrale",
+"marche_prix",
+"statistique_publiee"
+]
+},
+{
+"n": 56,
+"type": "familles",
+"etiquette": "technologie_ia",
+"rang": 8,
+"score": 0.1786,
+"garde": false,
+"trois_premiers": [
+"marche_prix",
+"banque_centrale",
+"election"
+]
+},
+{
+"n": 58,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5486,
+"garde": true,
+"trois_premiers": [
+"election",
+"statistique_publiee",
+"action_executive"
+]
+},
+{
+"n": 63,
+"type": "familles",
+"etiquette": "distinction_classement",
+"rang": 12,
+"score": 0.0211,
+"garde": false,
+"trois_premiers": [
+"autorisation_reglementaire",
+"jalon_projet",
+"climat_catastrophe"
+]
+},
+{
+"n": 64,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5455,
+"garde": true,
+"trois_premiers": [
+"election",
+"procedure_legislative",
+"action_executive"
+]
+},
+{
+"n": 67,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5608,
+"garde": true,
+"trois_premiers": [
+"election",
+"statistique_publiee",
+"action_executive"
+]
+},
+{
+"n": 68,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.6343,
+"garde": true,
+"trois_premiers": [
+"election",
+"procedure_legislative",
+"action_executive"
+]
+},
+{
+"n": 71,
+"type": "familles",
+"etiquette": "marche_prix",
+"rang": 2,
+"score": 0.3621,
+"garde": false,
+"trois_premiers": [
+"banque_centrale",
+"marche_prix",
+"entreprise"
+]
+},
+{
+"n": 74,
+"type": "familles",
+"etiquette": "marche_prix",
+"rang": 16,
+"score": -0.0093,
+"garde": false,
+"trois_premiers": [
+"accord_general",
+"autorisation_reglementaire",
+"accord_conflit"
+]
+},
+{
+"n": 75,
+"type": "familles",
+"etiquette": "technologie_ia",
+"rang": 2,
+"score": 0.2349,
+"garde": false,
+"trois_premiers": [
+"jalon_projet",
+"technologie_ia",
+"rencontre"
+]
+},
+{
+"n": 78,
+"type": "familles",
+"etiquette": "rencontre",
+"rang": 2,
+"score": 0.373,
+"garde": false,
+"trois_premiers": [
+"maintien",
+"rencontre",
+"election"
+]
+},
+{
+"n": 79,
+"type": "familles",
+"etiquette": "rencontre",
+"rang": 1,
+"score": 0.0627,
+"garde": true,
+"trois_premiers": [
+"rencontre",
+"banque_centrale",
+"accord_conflit"
+]
+},
+{
+"n": 80,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5829,
+"garde": true,
+"trois_premiers": [
+"election",
+"procedure_legislative",
+"action_executive"
+]
+},
+{
+"n": 82,
+"type": "familles",
+"etiquette": "entreprise",
+"rang": 13,
+"score": -0.0065,
+"garde": false,
+"trois_premiers": [
+"rencontre",
+"banque_centrale",
+"maintien"
+]
+},
+{
+"n": 86,
+"type": "familles",
+"etiquette": "marche_prix",
+"rang": 2,
+"score": 0.1849,
+"garde": false,
+"trois_premiers": [
+"autorisation_reglementaire",
+"marche_prix",
+"banque_centrale"
+]
+},
+{
+"n": 89,
+"type": "familles",
+"etiquette": "rencontre",
+"rang": 2,
+"score": 0.1518,
+"garde": false,
+"trois_premiers": [
+"maintien",
+"rencontre",
+"election"
+]
+},
+{
+"n": 91,
+"type": "familles",
+"etiquette": "procedure_legislative",
+"rang": 1,
+"score": 0.4499,
+"garde": true,
+"trois_premiers": [
+"procedure_legislative",
+"action_executive",
+"statistique_publiee"
+]
+},
+{
+"n": 93,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.547,
+"garde": true,
+"trois_premiers": [
+"election",
+"action_executive",
+"procedure_legislative"
+]
+},
+{
+"n": 94,
+"type": "familles",
+"etiquette": "autorisation_reglementaire",
+"rang": 1,
+"score": 0.2264,
+"garde": true,
+"trois_premiers": [
+"autorisation_reglementaire",
+"procedure_legislative",
+"action_executive"
+]
+},
+{
+"n": 95,
+"type": "familles",
+"etiquette": "rencontre",
+"rang": 2,
+"score": 0.2888,
+"garde": false,
+"trois_premiers": [
+"sport",
+"rencontre",
+"autorisation_reglementaire"
+]
+},
+{
+"n": 96,
+"type": "familles",
+"etiquette": "rencontre",
+"rang": 2,
+"score": 0.2122,
+"garde": false,
+"trois_premiers": [
+"action_executive",
+"rencontre",
+"maintien"
+]
+},
+{
+"n": 97,
+"type": "familles",
+"etiquette": "procedure_legislative",
+"rang": 2,
+"score": 0.279,
+"garde": false,
+"trois_premiers": [
+"accord_general",
+"procedure_legislative",
+"autorisation_reglementaire"
+]
+},
+{
+"n": 99,
+"type": "familles",
+"etiquette": "marche_prix",
+"rang": 2,
+"score": 0.593,
+"garde": false,
+"trois_premiers": [
+"banque_centrale",
+"marche_prix",
+"statistique_publiee"
+]
+},
+{
+"n": 101,
+"type": "familles",
+"etiquette": "climat_catastrophe",
+"rang": 1,
+"score": 0.4345,
+"garde": true,
+"trois_premiers": [
+"climat_catastrophe",
+"sante_epidemie",
+"conflit_escalade"
+]
+},
+{
+"n": 103,
+"type": "familles",
+"etiquette": "climat_catastrophe",
+"rang": 3,
+"score": 0.1327,
+"garde": false,
+"trois_premiers": [
+"accord_conflit",
+"banque_centrale",
+"climat_catastrophe"
+]
+},
+{
+"n": 104,
+"type": "familles",
+"etiquette": "election",
+"rang": 3,
+"score": 0.3282,
+"garde": false,
+"trois_premiers": [
+"sport",
+"distinction_classement",
+"election"
+]
+},
+{
+"n": 105,
+"type": "familles",
+"etiquette": "technologie_ia",
+"rang": 3,
+"score": 0.1465,
+"garde": false,
+"trois_premiers": [
+"entreprise",
+"banque_centrale",
+"technologie_ia"
+]
+},
+{
+"n": 107,
+"type": "familles",
+"etiquette": "sport",
+"rang": 1,
+"score": 0.2483,
+"garde": true,
+"trois_premiers": [
+"sport",
+"distinction_classement",
+"autorisation_reglementaire"
+]
+},
+{
+"n": 108,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5216,
+"garde": true,
+"trois_premiers": [
+"election",
+"procedure_legislative",
+"action_executive"
+]
+},
+{
+"n": 111,
+"type": "familles",
+"etiquette": "statistique_publiee",
+"rang": 2,
+"score": 0.331,
+"garde": false,
+"trois_premiers": [
+"climat_catastrophe",
+"statistique_publiee",
+"entreprise"
+]
+},
+{
+"n": 112,
+"type": "familles",
+"etiquette": "entreprise",
+"rang": 1,
+"score": 0.4348,
+"garde": true,
+"trois_premiers": [
+"entreprise",
+"maintien",
+"banque_centrale"
+]
+},
+{
+"n": 114,
+"type": "familles",
+"etiquette": "procedure_legislative",
+"rang": 16,
+"score": 0.0925,
+"garde": false,
+"trois_premiers": [
+"accord_conflit",
+"maintien",
+"action_executive"
+]
+},
+{
+"n": 115,
+"type": "familles",
+"etiquette": "procedure_legislative",
+"rang": 3,
+"score": 0.0515,
+"garde": false,
+"trois_premiers": [
+"justice",
+"election",
+"procedure_legislative"
+]
+},
+{
+"n": 117,
+"type": "familles",
+"etiquette": "conflit_escalade",
+"rang": 2,
+"score": 0.1838,
+"garde": false,
+"trois_premiers": [
+"maintien",
+"conflit_escalade",
+"action_executive"
+]
+},
+{
+"n": 118,
+"type": "familles",
+"etiquette": "maintien",
+"rang": 1,
+"score": 0.3284,
+"garde": true,
+"trois_premiers": [
+"maintien",
+"rencontre",
+"action_executive"
+]
+},
+{
+"n": 120,
+"type": "familles",
+"etiquette": "distinction_classement",
+"rang": 6,
+"score": 0.0578,
+"garde": false,
+"trois_premiers": [
+"entreprise",
+"autorisation_reglementaire",
+"jalon_projet"
+]
+},
+{
+"n": 121,
+"type": "familles",
+"etiquette": "election",
+"rang": 13,
+"score": 0.0144,
+"garde": false,
+"trois_premiers": [
+"entreprise",
+"maintien",
+"distinction_classement"
+]
+},
+{
+"n": 124,
+"type": "familles",
+"etiquette": "banque_centrale",
+"rang": 5,
+"score": 0.1182,
+"garde": false,
+"trois_premiers": [
+"distinction_classement",
+"sport",
+"entreprise"
+]
+},
+{
+"n": 125,
+"type": "familles",
+"etiquette": "conflit_escalade",
+"rang": 2,
+"score": 0.2908,
+"garde": false,
+"trois_premiers": [
+"technologie_ia",
+"conflit_escalade",
+"jalon_projet"
+]
+},
+{
+"n": 126,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5721,
+"garde": true,
+"trois_premiers": [
+"election",
+"procedure_legislative",
+"action_executive"
+]
+},
+{
+"n": 127,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5835,
+"garde": true,
+"trois_premiers": [
+"election",
+"procedure_legislative",
+"action_executive"
+]
+},
+{
+"n": 129,
+"type": "familles",
+"etiquette": "jalon_projet",
+"rang": 12,
+"score": 0.0114,
+"garde": false,
+"trois_premiers": [
+"marche_prix",
+"entreprise",
+"distinction_classement"
+]
+},
+{
+"n": 131,
+"type": "familles",
+"etiquette": "rencontre",
+"rang": 1,
+"score": 0.4497,
+"garde": true,
+"trois_premiers": [
+"rencontre",
+"accord_general",
+"action_executive"
+]
+},
+{
+"n": 132,
+"type": "familles",
+"etiquette": "justice",
+"rang": 3,
+"score": 0.3238,
+"garde": false,
+"trois_premiers": [
+"accord_conflit",
+"conflit_escalade",
+"justice"
+]
+},
+{
+"n": 133,
+"type": "familles",
+"etiquette": "sport",
+"rang": 2,
+"score": 0.2822,
+"garde": false,
+"trois_premiers": [
+"distinction_classement",
+"sport",
+"conflit_escalade"
+]
+},
+{
+"n": 134,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5083,
+"garde": true,
+"trois_premiers": [
+"election",
+"conflit_escalade",
+"climat_catastrophe"
+]
+},
+{
+"n": 137,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5252,
+"garde": true,
+"trois_premiers": [
+"election",
+"procedure_legislative",
+"action_executive"
+]
+},
+{
+"n": 140,
+"type": "familles",
+"etiquette": "technologie_ia",
+"rang": 1,
+"score": 0.3748,
+"garde": true,
+"trois_premiers": [
+"technologie_ia",
+"marche_prix",
+"accord_conflit"
+]
+},
+{
+"n": 141,
+"type": "familles",
+"etiquette": "procedure_legislative",
+"rang": 2,
+"score": 0.2704,
+"garde": false,
+"trois_premiers": [
+"election",
+"procedure_legislative",
+"rencontre"
+]
+},
+{
+"n": 142,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5937,
+"garde": true,
+"trois_premiers": [
+"election",
+"procedure_legislative",
+"statistique_publiee"
+]
+},
+{
+"n": 146,
+"type": "familles",
+"etiquette": "technologie_ia",
+"rang": 8,
+"score": 0.182,
+"garde": false,
+"trois_premiers": [
+"marche_prix",
+"distinction_classement",
+"entreprise"
+]
+},
+{
+"n": 147,
+"type": "familles",
+"etiquette": "sport",
+"rang": 1,
+"score": 0.2039,
+"garde": true,
+"trois_premiers": [
+"sport",
+"rencontre",
+"jalon_projet"
+]
+},
+{
+"n": 148,
+"type": "familles",
+"etiquette": "sport",
+"rang": 1,
+"score": 0.345,
+"garde": true,
+"trois_premiers": [
+"sport",
+"autorisation_reglementaire",
+"sante_epidemie"
+]
+},
+{
+"n": 150,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5378,
+"garde": true,
+"trois_premiers": [
+"election",
+"statistique_publiee",
+"action_executive"
+]
+},
+{
+"n": 151,
+"type": "familles",
+"etiquette": "entreprise",
+"rang": 3,
+"score": 0.1293,
+"garde": false,
+"trois_premiers": [
+"maintien",
+"action_executive",
+"entreprise"
+]
+},
+{
+"n": 152,
+"type": "familles",
+"etiquette": "technologie_ia",
+"rang": 1,
+"score": 0.1943,
+"garde": true,
+"trois_premiers": [
+"technologie_ia",
+"entreprise",
+"banque_centrale"
+]
+},
+{
+"n": 153,
+"type": "familles",
+"etiquette": "technologie_ia",
+"rang": 1,
+"score": 0.3384,
+"garde": true,
+"trois_premiers": [
+"technologie_ia",
+"sante_epidemie",
+"action_executive"
+]
+},
+{
+"n": 154,
+"type": "familles",
+"etiquette": "action_executive",
+"rang": 9,
+"score": 0.0024,
+"garde": false,
+"trois_premiers": [
+"jalon_projet",
+"technologie_ia",
+"entreprise"
+]
+},
+{
+"n": 155,
+"type": "familles",
+"etiquette": "rencontre",
+"rang": 1,
+"score": 0.3098,
+"garde": true,
+"trois_premiers": [
+"rencontre",
+"procedure_legislative",
+"jalon_projet"
+]
+},
+{
+"n": 156,
+"type": "familles",
+"etiquette": "marche_prix",
+"rang": 1,
+"score": 0.3183,
+"garde": true,
+"trois_premiers": [
+"marche_prix",
+"banque_centrale",
+"technologie_ia"
+]
+},
+{
+"n": 158,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5036,
+"garde": true,
+"trois_premiers": [
+"election",
+"action_executive",
+"statistique_publiee"
+]
+},
+{
+"n": 159,
+"type": "familles",
+"etiquette": "jalon_projet",
+"rang": 5,
+"score": 0.074,
+"garde": false,
+"trois_premiers": [
+"distinction_classement",
+"technologie_ia",
+"accord_general"
+]
+},
+{
+"n": 160,
+"type": "familles",
+"etiquette": "technologie_ia",
+"rang": 10,
+"score": 0.1353,
+"garde": false,
+"trois_premiers": [
+"autorisation_reglementaire",
+"entreprise",
+"jalon_projet"
+]
+},
+{
+"n": 161,
+"type": "familles",
+"etiquette": "conflit_escalade",
+"rang": 1,
+"score": 0.3328,
+"garde": true,
+"trois_premiers": [
+"conflit_escalade",
+"accord_conflit",
+"technologie_ia"
+]
+},
+{
+"n": 162,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5676,
+"garde": true,
+"trois_premiers": [
+"election",
+"action_executive",
+"statistique_publiee"
+]
+},
+{
+"n": 163,
+"type": "familles",
+"etiquette": "procedure_legislative",
+"rang": 13,
+"score": -0.0311,
+"garde": false,
+"trois_premiers": [
+"maintien",
+"rencontre",
+"election"
+]
+},
+{
+"n": 164,
+"type": "familles",
+"etiquette": "accord_general",
+"rang": 4,
+"score": 0.0953,
+"garde": false,
+"trois_premiers": [
+"action_executive",
+"election",
+"accord_conflit"
+]
+},
+{
+"n": 166,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5498,
+"garde": true,
+"trois_premiers": [
+"election",
+"statistique_publiee",
+"procedure_legislative"
+]
+},
+{
+"n": 168,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.6027,
+"garde": true,
+"trois_premiers": [
+"election",
+"procedure_legislative",
+"action_executive"
+]
+},
+{
+"n": 169,
+"type": "familles",
+"etiquette": "sport",
+"rang": 3,
+"score": 0.0247,
+"garde": false,
+"trois_premiers": [
+"rencontre",
+"banque_centrale",
+"sport"
+]
+},
+{
+"n": 171,
+"type": "familles",
+"etiquette": "marche_prix",
+"rang": 10,
+"score": -0.014,
+"garde": false,
+"trois_premiers": [
+"entreprise",
+"autorisation_reglementaire",
+"maintien"
+]
+},
+{
+"n": 172,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5415,
+"garde": true,
+"trois_premiers": [
+"election",
+"action_executive",
+"maintien"
+]
+},
+{
+"n": 173,
+"type": "familles",
+"etiquette": "justice",
+"rang": 2,
+"score": 0.2383,
+"garde": false,
+"trois_premiers": [
+"distinction_classement",
+"justice",
+"autorisation_reglementaire"
+]
+},
+{
+"n": 174,
+"type": "familles",
+"etiquette": "sport",
+"rang": 6,
+"score": 0.1765,
+"garde": false,
+"trois_premiers": [
+"banque_centrale",
+"statistique_publiee",
+"entreprise"
+]
+},
+{
+"n": 178,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.533,
+"garde": true,
+"trois_premiers": [
+"election",
+"procedure_legislative",
+"action_executive"
+]
+},
+{
+"n": 180,
+"type": "familles",
+"etiquette": "conflit_escalade",
+"rang": 1,
+"score": 0.1673,
+"garde": true,
+"trois_premiers": [
+"conflit_escalade",
+"autorisation_reglementaire",
+"accord_conflit"
+]
+},
+{
+"n": 182,
+"type": "familles",
+"etiquette": "accord_general",
+"rang": 11,
+"score": 0.0007,
+"garde": false,
+"trois_premiers": [
+"marche_prix",
+"technologie_ia",
+"distinction_classement"
+]
+},
+{
+"n": 185,
+"type": "familles",
+"etiquette": "rencontre",
+"rang": 1,
+"score": 0.2799,
+"garde": true,
+"trois_premiers": [
+"rencontre",
+"accord_general",
+"accord_conflit"
+]
+},
+{
+"n": 186,
+"type": "familles",
+"etiquette": "technologie_ia",
+"rang": 1,
+"score": 0.3576,
+"garde": true,
+"trois_premiers": [
+"technologie_ia",
+"sante_epidemie",
+"jalon_projet"
+]
+},
+{
+"n": 187,
+"type": "familles",
+"etiquette": "accord_general",
+"rang": 6,
+"score": 0.0625,
+"garde": false,
+"trois_premiers": [
+"technologie_ia",
+"statistique_publiee",
+"procedure_legislative"
+]
+},
+{
+"n": 189,
+"type": "familles",
+"etiquette": "conflit_escalade",
+"rang": 1,
+"score": 0.3393,
+"garde": true,
+"trois_premiers": [
+"conflit_escalade",
+"maintien",
+"accord_conflit"
+]
+},
+{
+"n": 190,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.3931,
+"garde": true,
+"trois_premiers": [
+"election",
+"procedure_legislative",
+"banque_centrale"
+]
+},
+{
+"n": 193,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.584,
+"garde": true,
+"trois_premiers": [
+"election",
+"procedure_legislative",
+"maintien"
+]
+},
+{
+"n": 195,
+"type": "familles",
+"etiquette": "technologie_ia",
+"rang": 1,
+"score": 0.2151,
+"garde": true,
+"trois_premiers": [
+"technologie_ia",
+"rencontre",
+"banque_centrale"
+]
+},
+{
+"n": 196,
+"type": "familles",
+"etiquette": "election",
+"rang": 1,
+"score": 0.5737,
+"garde": true,
+"trois_premiers": [
+"election",
+"procedure_legislative",
+"action_executive"
+]
+},
+{
+"n": 197,
+"type": "familles",
+"etiquette": "technologie_ia",
+"rang": 3,
+"score": 0.1815,
+"garde": false,
+"trois_premiers": [
+"marche_prix",
+"banque_centrale",
+"technologie_ia"
+]
+}
+]
+}
