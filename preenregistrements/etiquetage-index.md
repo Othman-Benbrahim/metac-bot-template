@@ -86,3 +86,16 @@ Rapporté à part : justesse des sous-compartiments confirmés, justesse des ét
 remontées. Familles : rien n'a changé pour elles, on attend environ 71 % (non atteint) ; elles demandent un autre
 travail (grille faite pour des questions). Un seul passage.
 Conflit d'intérêts : étiqueteur et contrôleur viennent d'un modèle d'Anthropic.
+
+## Résultat de la version 3 (2026-12-02, 20 h 10 UTC+1 ; `registre/index-prototype/etiquetage-resultat-v3.json`)
+200 nouveaux titres. **Compartiments : 77,7 % (223 / 287) ; familles : 54,9 % (62 / 113) ; titres bien classés :
+41 %.** **Critère non atteint.** La cooccurrence n'apporte rien de mesurable :
+- sous-compartiments confirmés : 69,4 % (34 / 49), loin des 90 % du développement (encore un réglage optimiste) ;
+- étiquettes remontées au compartiment général : 68,3 % (99 / 145) : l'erreur est souvent au niveau du domaine
+  lui-même (« senate », « polls » d'Inde ou du Nigeria → politique américaine ; « Turkey » la dinde, « Gold Glove ») ;
+- lieux : 96,8 % (90 / 93).
+Les compagnons appris disent ce qui accompagne un nom (« Putin » va avec « talks », « Xi », « leaders »), pas de quoi
+parle ce titre : « Putin » + « talks » confirme encore « négociations Russie-Ukraine » pour l'APEC ou le Pakistan.
+**Bruit de mesure** : les familles, inchangées depuis la v2, passent de 70,9 % à 54,9 % d'un échantillon à l'autre.
+Sur 100 à 300 étiquettes, l'écart d'un échantillon à l'autre peut donc dépasser 10 points : les comparaisons entre
+versions (68 → 79 → 78 %) sont moins sûres qu'elles n'en ont l'air.
