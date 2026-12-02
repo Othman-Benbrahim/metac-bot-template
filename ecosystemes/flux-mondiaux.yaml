@@ -228,6 +228,32 @@ compartiments:
   traces:
   - source: bases et troupes à l'étranger (IISS Military Balance, SIPRI ; à trouver en source libre)
     statut: a_brancher
+- id: corridor_imec
+  nom: Corridor Inde-Moyen-Orient-Europe (IMEC)
+  geopolitique:
+    pays: [IND, ARE, SAU, JOR, ISR, FRA, DEU, ITA, USA]
+  organisation: technique
+  elements:
+  - 'lancé au G20 de New Delhi (septembre 2023) ; signataires : Inde, États-Unis, Émirats, Arabie saoudite, Israël, Jordanie, France, Allemagne, Italie, UE ; hors IMEC : Turquie, Irak, Qatar, Oman, Iran (MEI, juin 2026)'
+  - 'deux tronçons : maritime Inde → ports émiratis ; ferroviaire Émirats → Arabie saoudite → Jordanie → Haïfa, puis mer vers l''Europe ; s''y ajoutent câbles, réseaux électriques, hydrogène ; contourne Suez et Bab-el-Mandeb (MEI, juin 2026)'
+  - 'logique : contrepoids aux Nouvelles routes de la soie, arrimage de l''Inde au Golfe et à l''Europe sous parrainage américain, base économique d''un rapprochement Arabie saoudite-Israël (verrou politique principal)'
+  - 'état fin 2026 : aucune réunion ministérielle ni budget commun ; maillon jordanien (environ 897 km, 3,4 milliards de dollars) non financé ; l''entrée d''un membre exige l''unanimité d''une réunion jamais tenue ; candidats déclarés : Égypte, Liban, Oman, Grèce, Chypre (MEPEI, 27 novembre 2026 ; relayé)'
+  - 'mécanisme : la fermeture d''Ormuz (Gardiens de la révolution, mars 2026 ; blocus américain des ports iraniens depuis avril) a coupé les ports émiratis intérieurs au Golfe ; le centre de gravité glisse vers Oman et la côte est des Émirats (Khor Fakkan : environ 8 000 → 65 000 EVP par semaine ; Sohar + 52 % au premier semestre 2026) ; d''un corridor, l''IMEC devient un réseau qui compte les projets des autres (MEPEI, 27 novembre 2026 ; IntelliNews repris par Yahoo, 1er décembre 2026 ; relayé)'
+  - 'pièces construites hors IMEC mais comptées dedans : chemin de fer du Golfe (accord des six, 8 novembre 2026, service visé fin 2030) ; rail Hafeet Oman-Émirats (238 km, 40 % construits en avril, essais fin 2027) ; ligne Émirats-Aqaba ; câble Blue-Raman (environ 400 millions d''euros, resté en service pendant la guerre) ; Haïfa (70 % Adani) a fonctionné malgré les missiles iraniens'
+  - 'Israël et Jordanie : aucun projet ferroviaire annoncé entre les deux pays (OCDE, 5 novembre 2026, repris par Wisevoter le 25 novembre) ; risque d''être contournés'
+  - 'concurrents : Route du développement Irak-Turquie (Grand Faw → frontière turque, 1 200 km, 17 milliards de dollars, études presque finies, aucun contrat) ; axe syrien soutenu par Riyad (accord ferroviaire Syrie-Jordanie du 9 novembre 2026, environ 400 km à refaire) ; corridor Nord-Sud Iran-Russie ; Nouvelles routes de la soie'
+  - 'soutiens : appui de Trump (fin septembre 2026) ; Jaishankar (Munich, 14 février 2026) : progrès « plus lent que prévu », l''IMEC « n''a pas pour but de régler la question palestinienne » ; envoyé français Gérard Mestrallet'
+  - 'à surveiller (questions possibles) : première réunion ministérielle ou sommet ; financement du rail jordanien ; entrée d''un nouveau membre ; réouverture d''Ormuz ; reprise du rapprochement Arabie saoudite-Israël ; premier contrat de la Route du développement'
+  niveau:
+    espace: corridor de l'Inde à l'Europe
+    temps: années à décennies
+    vitesse: trimestres
+    taille: macro
+  traces:
+  - source: ports de Sohar, Salalah, Khor Fakkan (volumes trimestriels publiés) ; FMI PortWatch pour les escales
+    statut: a_brancher
+  - source: annonces officielles des signataires (réunions, financements, adhésions)
+    statut: a_brancher
 relations:
 - de: noeuds_passages
   vers: flux_energie
@@ -301,6 +327,14 @@ relations:
   force: moyenne
   statut: a_verifier
   texte: un pouvoir qui se replie sur l'identité tend à filtrer ou couper les flux d'information venus de l'extérieur (censure mesurée par OONI) ; supposé
+- de: corridor_imec
+  vers: noeuds_passages
+  fondement: lien
+  effet: '-'
+  delai: années
+  force: faible
+  statut: a_verifier
+  texte: un corridor terrestre réduit la dépendance à Suez et Bab-el-Mandeb, mais ses ports émiratis restent derrière Ormuz ; la fermeture d'Ormuz de 2026 l'a montré
 ponts:
 - depuis: noeuds_passages
   vers: transport-maritime:detroits
@@ -318,3 +352,27 @@ ponts:
   vers: energie-mondiale:decisions
   type: voisinage
   nature: les décisions des producteurs (OPEP+)
+- depuis: corridor_imec
+  vers: transport-maritime:detroit_ormuz
+  type: influence
+  nature: les ports émiratis de l'IMEC sont derrière Ormuz ; sa fermeture déplace le corridor vers Oman et la côte est des Émirats
+- depuis: corridor_imec
+  vers: transport-maritime:detroit_bab_el_mandeb
+  type: influence
+  nature: l'IMEC est conçu pour contourner Bab-el-Mandeb et Suez
+- depuis: corridor_imec
+  vers: rivalite-sino-americaine:alliances
+  type: voisinage
+  nature: contrepoids aux Nouvelles routes de la soie, sous parrainage américain
+- depuis: corridor_imec
+  vers: asie-du-sud:inde_puissance
+  type: meme
+  nature: l'IMEC, pièce de la réponse indienne aux points d'appui chinois
+- depuis: corridor_imec
+  vers: guerre-levant:israel
+  type: influence
+  nature: le tronçon Jordanie-Haïfa dépend d'un rapprochement Arabie saoudite-Israël gelé par Gaza
+- depuis: corridor_imec
+  vers: guerre-levant:iran
+  type: influence
+  nature: la guerre contre l'Iran et la fermeture d'Ormuz ont coupé le premier tronçon
