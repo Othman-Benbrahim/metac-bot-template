@@ -37,6 +37,11 @@ async def identifiants() -> dict[str, str]:
     return out
 
 
+def ecrire(questions: dict) -> None:
+    SORTIE.write_text(json.dumps({"collecte_le": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+                                  "questions": questions}, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def main() -> int:
     ids = asyncio.run(identifiants())
     print(f"{len(ids)} questions Metaculus dans les jeux ForecastBench", flush=True)
@@ -62,10 +67,10 @@ def main() -> int:
                 erreurs += 1
                 ancien[pid] = {"premier_jeu": jeu, "erreur": f"{type(e).__name__}"}
             time.sleep(0.4)
-            if i % 200 == 0:
+            if i % 50 == 0:
                 print(f"{i} / {len(ids)}", flush=True)
-    SORTIE.write_text(json.dumps({"collecte_le": datetime.now(timezone.utc).isoformat(timespec="minutes"),
-                                  "questions": ancien}, ensure_ascii=False, indent=1), encoding="utf-8")
+                ecrire(ancien)          # 2026-12-02 : sauvegarde au fil de l'eau (le premier passage, coupé, a tout perdu)
+    ecrire(ancien)
     print(f"{len(ancien)} questions, {erreurs} erreurs")
     return 0
 
