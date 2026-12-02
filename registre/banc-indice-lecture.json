@@ -1,0 +1,73 @@
+{
+ "champs": {
+  "seuil": {
+   "n": 186,
+   "exactitude_avec": 0.828,
+   "exactitude_sans": 0.9086,
+   "ecart": -0.0806,
+   "ic95": [
+    -0.1344,
+    -0.0323
+   ],
+   "indice_faux_n": 68,
+   "indice_faux_avec": 0.6029,
+   "indice_faux_sans": 0.8235,
+   "aide": false,
+   "garde_fou": false,
+   "atteint": false
+  },
+  "sens": {
+   "n": 186,
+   "exactitude_avec": 0.7796,
+   "exactitude_sans": 0.8172,
+   "ecart": -0.0376,
+   "ic95": [
+    -0.1022,
+    0.0269
+   ],
+   "indice_faux_n": 59,
+   "indice_faux_avec": 0.5763,
+   "indice_faux_sans": 0.8305,
+   "aide": false,
+   "garde_fou": false,
+   "atteint": false
+  },
+  "unite": {
+   "n": 186,
+   "exactitude_avec": 0.8387,
+   "exactitude_sans": 0.914,
+   "ecart": -0.0753,
+   "ic95": [
+    -0.1237,
+    -0.0269
+   ],
+   "indice_faux_n": 62,
+   "indice_faux_avec": 0.5806,
+   "indice_faux_sans": 0.8226,
+   "aide": false,
+   "garde_fou": false,
+   "atteint": false
+  },
+  "echeance": {
+   "n": 340,
+   "exactitude_avec": 0.9412,
+   "exactitude_sans": 0.9412,
+   "ecart": 0.0,
+   "ic95": [
+    -0.0206,
+    0.0176
+   ],
+   "indice_faux_n": 36,
+   "indice_faux_avec": 0.6389,
+   "indice_faux_sans": 0.6389,
+   "aide": false,
+   "garde_fou": true,
+   "atteint": false
+  }
+ },
+ "meta": {
+  "passe_le": "2026-12-02T09:32+00:00",
+  "lectures": 1052,
+  "cout_usd": 0.982
+ }
+}

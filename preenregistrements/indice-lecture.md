@@ -29,3 +29,16 @@ contrôleur dit null compte comme fausse ; null rendu là où il y a une valeur 
 Si les deux tiennent pour un champ, l'indice peut être poussé au modèle du bot pour ce champ (ombre d'abord, revue
 indépendante, décision de l'auteur). Un seul passage.
 Conflit d'intérêts déclaré : indice et contrôleur viennent d'un modèle d'Anthropic ; le lecteur est un modèle d'OpenAI.
+
+## Résultat du passage unique (2026-12-02, 9 h 32 UTC ; `registre/banc-indice-lecture.json`, coût 0,98 $)
+1 052 lectures, aucune erreur d'appel.
+| Champ | Sans indice | Avec indice | Écart [IC 95 %] | Indice faux : sans → avec |
+|---|---|---|---|---|
+| seuil | 90,9 % | 82,8 % | −8,1 [−13,4 ; −3,2] | 82,4 % → 60,3 % (68) |
+| sens | 81,7 % | 78,0 % | −3,8 [−10,2 ; +2,7] | 83,1 % → 57,6 % (59) |
+| unité | 91,4 % | 83,9 % | −7,5 [−12,4 ; −2,7] | 82,3 % → 58,1 % (62) |
+| échéance | 94,1 % | 94,1 % | 0,0 [−2,1 ; +1,8] | 63,9 % → 63,9 % (36) |
+**Critère non atteint ; l'indice nuit.** Pour le seuil, le modèle suit l'indice même quand il est faux (−22 points
+sur ces questions), malgré la mention « peut être fausse ». Pour l'échéance, l'indice ne change rien.
+Constat à retenir : **le modèle du bot lit déjà mieux que la mécanique et le petit modèle** (seuil 91 %, échéance 94 %
+contre le contrôleur). L'indice n'est pas poussé au bot.
