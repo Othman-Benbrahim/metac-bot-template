@@ -1,6 +1,7 @@
 import argparse
 import asyncio
 import logging
+import re
 from datetime import datetime, timezone
 from typing import Literal
 
@@ -45,6 +46,23 @@ from forecasting_tools import (
 
 dotenv.load_dotenv()
 logger = logging.getLogger(__name__)
+
+_R_PROBA_FINALE = re.compile(r"^\W*(?:final\s+answer\s*:\s*)?\W*probability\W*:\s*\**\s*(\d{1,3}(?:\.\d+)?)\s*%\W*$", re.I)
+
+
+def lire_probabilite_finale(texte: str) -> float | None:
+    """Probabilité de la dernière ligne non vide si elle a exactement la forme « Probability: ZZ% » (0-100) ; None
+    sinon. Sert seulement à recouper UNE lecture du lecteur de format (qui garde seul le droit de refuser)."""
+    if not texte:
+        return None
+    lignes = [l.strip() for l in texte.strip().splitlines() if l.strip()]
+    if not lignes:
+        return None
+    m = _R_PROBA_FINALE.match(lignes[-1])
+    if not m:
+        return None
+    v = float(m.group(1))
+    return v / 100 if 0 <= v <= 100 else None
 
 
 class FallTemplateBot2026(ForecastBot):
@@ -239,19 +257,32 @@ class FallTemplateBot2026(ForecastBot):
     ) -> ReasonedPrediction[float]:
         reasoning = await self.get_llm("default", "llm").invoke(prompt)
         logger.info(f"Reasoning for URL {question.page_url}: {reasoning}")
+        # 2026-12-02 (décision de l'auteur, « let's go », levier 1 des coûts ; revue indépendante : option b) : UN seul
+        # appel au lecteur de format au lieu de deux, recoupé par la lecture mécanique de la dernière ligne
+        # « Probability: ZZ% ». Le refus du lecteur (question déjà résolue) bloque toujours, mais il n'a plus qu'une
+        # chance au lieu de deux (seconde revue) ; si les deux lectures divergent ou si la lecture mécanique échoue, on
+        # revient à l'ancien chemin (deux lectures concordantes). Le chiffre posté vient toujours du lecteur.
+        p_meca = lire_probabilite_finale(reasoning)
         parsing_instructions = clean_indents(
             f"""
             The text given to you is trying to give a probability forecast for a binary question.
             {self._create_resolved_question_parsing_message()}
             """
         )
-        binary_prediction: BinaryPrediction = await structure_output(
-            reasoning,
-            BinaryPrediction,
-            model=self.get_llm("parser", "llm"),
-            num_validation_samples=self._structure_output_validation_samples,
-            additional_instructions=parsing_instructions,
-        )
+        binary_prediction: BinaryPrediction | None = None
+        if p_meca is not None:
+            une = await structure_output(reasoning, BinaryPrediction, model=self.get_llm("parser", "llm"),
+                                         num_validation_samples=1, additional_instructions=parsing_instructions)
+            if abs(max(0.01, min(0.99, une.prediction_in_decimal)) - max(0.01, min(0.99, p_meca))) < 1e-6:
+                binary_prediction = une
+        if binary_prediction is None:
+            binary_prediction = await structure_output(
+                reasoning,
+                BinaryPrediction,
+                model=self.get_llm("parser", "llm"),
+                num_validation_samples=self._structure_output_validation_samples,
+                additional_instructions=parsing_instructions,
+            )
         decimal_pred = max(0.01, min(0.99, binary_prediction.prediction_in_decimal))
 
         logger.info(
