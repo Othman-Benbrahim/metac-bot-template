@@ -50,3 +50,12 @@ Estimation sur l'échantillon de développement (déjà jugé, donc pas une mesu
 avec famille : 36,4 % → 11,0 %).
 **Mesure** : nouvel échantillon de 200 titres (graine 20261211), sans aucun titre du premier, même contrôle, même
 critère (85 % pour chacun), un seul passage. Couverture rapportée.
+
+## Résultat de la version 2 (2026-12-02, 20 h 30 ; `registre/index-prototype/etiquetage-resultat-v2.json`)
+200 nouveaux titres. **Compartiments : 79,2 % (217 / 274) ; familles : 70,9 % (78 / 110) ; titres bien classés :
+48 %.** **Critère non atteint** (85 %), mais nette hausse (68 % et 50 % en version 1). L'estimation de développement
+(84 % et 83 %) était optimiste : ajustée sur les erreurs qu'elle corrigeait.
+Erreurs restantes (contrôleur) : sens d'un nom propre (« Gemini » l'horoscope, « Diesel » l'acteur) ; termes larges
+(« council », « government ») ; **le lexique attache chaque terme à tous ses sous-compartiments** (« Poutine » →
+négociations Russie-Ukraine, « OpenAI » → sorties de modèles, « maïs » → climat) ; familles mal choisies par la grille
+faite pour les questions. Le sujet principal manque souvent (pays seul).

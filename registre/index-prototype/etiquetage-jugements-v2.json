@@ -1,0 +1,2940 @@
+[
+ {
+  "n": 1,
+  "compartiments": [
+   {
+    "compartiment": "sciences-techniques:sorties_modeles",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  },
+  "titre_bien_classe": false,
+  "note": "sorties_modeles: il s'agit d'une décision commerciale, pas d'une sortie de modèle"
+ },
+ {
+  "n": 2,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Tunisie",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "rencontre",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "visite d'un rabbin, pas une rencontre diplomatique"
+ },
+ {
+  "n": 3,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Chine",
+    "juste": true
+   },
+   {
+    "compartiment": "espace:pays:Pakistan",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "thème (vol spatial) non couvert"
+ },
+ {
+  "n": 4,
+  "compartiments": [
+   {
+    "compartiment": "epidemies:agent",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "sante_epidemie",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 5,
+  "compartiments": [
+   {
+    "compartiment": "politique-americaine:congres",
+    "juste": true
+   },
+   {
+    "compartiment": "politique-americaine:elections",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "procedure_legislative",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "élection de leader au Sénat, pas une procédure législative"
+ },
+ {
+  "n": 6,
+  "compartiments": [
+   {
+    "compartiment": "alimentation-mondiale:climat",
+    "juste": false
+   },
+   {
+    "compartiment": "alimentation-mondiale:cultures",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "climat faux ; famille marche_prix manquante"
+ },
+ {
+  "n": 7,
+  "compartiments": [
+   {
+    "compartiment": "non-proliferation:dissuasion",
+    "juste": true
+   },
+   {
+    "compartiment": "non-proliferation:etats_du_seuil",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "titre ambigu ; états du seuil non fondé"
+ },
+ {
+  "n": 8,
+  "compartiments": [
+   {
+    "compartiment": "politique-americaine:congres",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "maintien",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 9,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Russie",
+    "juste": true
+   },
+   {
+    "compartiment": "militaire:alliances",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "l'OTAN n'est que la source"
+ },
+ {
+  "n": 10,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Inde",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "cinéma non couvert"
+ },
+ {
+  "n": 11,
+  "compartiments": [
+   {
+    "compartiment": "medias-diffusion:geants_mango",
+    "juste": false
+   },
+   {
+    "compartiment": "sciences-techniques:ia",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "article crypto ; l'IA est un prétexte"
+ },
+ {
+  "n": 12,
+  "compartiments": [
+   {
+    "compartiment": "competitions-culture:forme",
+    "juste": false
+   },
+   {
+    "compartiment": "competitions-culture:public",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "sport",
+   "juste": true
+  },
+  "titre_bien_classe": false,
+  "note": "forme : faux, on parle de supporters"
+ },
+ {
+  "n": 13,
+  "compartiments": [
+   {
+    "compartiment": "espace:région:Europe",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "réparations de l'esclavage non couvertes"
+ },
+ {
+  "n": 14,
+  "compartiments": [
+   {
+    "compartiment": "dette-emergents:gisements",
+    "juste": false
+   },
+   {
+    "compartiment": "monnaie-pouvoir:or",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "marche_prix",
+   "juste": true
+  },
+  "titre_bien_classe": false,
+  "note": "gisements des émergents : faux"
+ },
+ {
+  "n": 15,
+  "compartiments": [
+   {
+    "compartiment": "economie-entreprises:dirigeants_entreprise",
+    "juste": true
+   },
+   {
+    "compartiment": "politique-americaine:executif",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 16,
+  "compartiments": [
+   {
+    "compartiment": "calendriers-echeances:banques_centrales",
+    "juste": true
+   },
+   {
+    "compartiment": "politique-americaine:reserve_federale",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "banque_centrale",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "il s'agit du cours d'une crypto, pas d'une décision de banque centrale"
+ },
+ {
+  "n": 17,
+  "compartiments": [
+   {
+    "compartiment": "dirigeants-elus:executifs",
+    "juste": true
+   },
+   {
+    "compartiment": "russie-ukraine:negociations",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "aucune négociation"
+ },
+ {
+  "n": 18,
+  "compartiments": [
+   {
+    "compartiment": "politique-americaine:executif",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 19,
+  "compartiments": [
+   {
+    "compartiment": "economie-entreprises:entreprises",
+    "juste": true
+   },
+   {
+    "compartiment": "sciences-techniques:calcul",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "marche_prix",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 20,
+  "compartiments": [
+   {
+    "compartiment": "dirigeants-elus:justice_immunites",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true,
+  "note": "famille justice manquante"
+ },
+ {
+  "n": 21,
+  "compartiments": [
+   {
+    "compartiment": "politique-interieure:gouvernement",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "conflit_escalade",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "cyberattaque ; « government » pris au sens de services publics"
+ },
+ {
+  "n": 22,
+  "compartiments": [
+   {
+    "compartiment": "dette-emergents:gisements",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true,
+  "note": "mine d'or en Tanzanie"
+ },
+ {
+  "n": 23,
+  "compartiments": [
+   {
+    "compartiment": "energie-mondiale:prix",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 24,
+  "compartiments": [
+   {
+    "compartiment": "energie-mondiale:prix",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "Vin Diesel, l'acteur"
+ },
+ {
+  "n": 25,
+  "compartiments": [
+   {
+    "compartiment": "politique-interieure:elections",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 26,
+  "compartiments": [
+   {
+    "compartiment": "politique-americaine:executif",
+    "juste": false
+   },
+   {
+    "compartiment": "politique-americaine:tribunaux",
+    "juste": false
+   },
+   {
+    "compartiment": "union-europeenne:institutions",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "justice",
+   "juste": true
+  },
+  "titre_bien_classe": false,
+  "note": "conseil local israélien ; ni exécutif ni tribunaux américains ni UE"
+ },
+ {
+  "n": 27,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Inde",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "cricket non couvert"
+ },
+ {
+  "n": 28,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Iran",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "conflit_escalade",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 29,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Chine",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "autorisation_reglementaire",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "protestation diplomatique"
+ },
+ {
+  "n": 30,
+  "compartiments": [
+   {
+    "compartiment": "politique-interieure:elections",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 31,
+  "compartiments": [
+   {
+    "compartiment": "espace:lieu:Gaza",
+    "juste": true
+   },
+   {
+    "compartiment": "politique-interieure:gouvernement",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 32,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:France",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "statistique_publiee",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 33,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Espagne",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 34,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Colombie",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 35,
+  "compartiments": [
+   {
+    "compartiment": "economie-entreprises:entreprises",
+    "juste": true
+   },
+   {
+    "compartiment": "sciences-techniques:calcul",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 36,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Chine",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "banque_centrale",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "billet de recherche de la Fed, pas une décision de politique monétaire"
+ },
+ {
+  "n": 37,
+  "compartiments": [
+   {
+    "compartiment": "crises-bancaires:marches",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "marche_prix",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "famille attendue : autorisation_reglementaire"
+ },
+ {
+  "n": 38,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Espagne",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 39,
+  "compartiments": [
+   {
+    "compartiment": "politique-americaine:congres",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true,
+  "note": "famille maintien manquante"
+ },
+ {
+  "n": 40,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Venezuela",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 41,
+  "compartiments": [
+   {
+    "compartiment": "crises-bancaires:marches",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "marche_prix",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 42,
+  "compartiments": [
+   {
+    "compartiment": "corruption:grande_corruption",
+    "juste": true
+   },
+   {
+    "compartiment": "dirigeants-elus:executifs",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "action_executive",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 43,
+  "compartiments": [
+   {
+    "compartiment": "economie-entreprises:entreprises",
+    "juste": true
+   },
+   {
+    "compartiment": "medias-diffusion:geants_mango",
+    "juste": true
+   },
+   {
+    "compartiment": "sciences-techniques:calcul",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 44,
+  "compartiments": [
+   {
+    "compartiment": "partis-politiques:droite_radicale_populiste",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": false,
+  "note": "populisme économique de gauche, pas la droite radicale"
+ },
+ {
+  "n": 45,
+  "compartiments": [
+   {
+    "compartiment": "corps-humain:sante_mentale",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "l'enquête sur l'enseignant n'est pas couverte"
+ },
+ {
+  "n": 46,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Chine",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "justice",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "essai clinique, pas une affaire de justice"
+ },
+ {
+  "n": 47,
+  "compartiments": [
+   {
+    "compartiment": "economie-entreprises:entreprises",
+    "juste": true
+   },
+   {
+    "compartiment": "espace:pays:Chine",
+    "juste": true
+   },
+   {
+    "compartiment": "sciences-techniques:calcul",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 48,
+  "compartiments": [
+   {
+    "compartiment": "economie-entreprises:regles_sectorielles",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "autorisation, pas une élection"
+ },
+ {
+  "n": 49,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Argentine",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "agriculture (lait) non couverte"
+ },
+ {
+  "n": 50,
+  "compartiments": [
+   {
+    "compartiment": "competitions-culture:calendrier",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "gouvernance des clubs, pas le calendrier"
+ },
+ {
+  "n": 51,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Canada",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "« Canada » est le nom d'une salle"
+ },
+ {
+  "n": 52,
+  "compartiments": [
+   {
+    "compartiment": "politique-interieure:elections",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 53,
+  "compartiments": [
+   {
+    "compartiment": "russie-ukraine:sanctions",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "normes CO2 automobiles, pas les sanctions"
+ },
+ {
+  "n": 54,
+  "compartiments": [
+   {
+    "compartiment": "calendriers-echeances:elections",
+    "juste": true
+   },
+   {
+    "compartiment": "dirigeants-elus:mandats_succession",
+    "juste": true
+   },
+   {
+    "compartiment": "politique-interieure:dirigeants",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 55,
+  "compartiments": [
+   {
+    "compartiment": "sciences-techniques:sorties_modeles",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  },
+  "titre_bien_classe": false,
+  "note": "financement, pas une sortie de modèle"
+ },
+ {
+  "n": 56,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Arabie saoudite",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "conflit_escalade",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 57,
+  "compartiments": [
+   {
+    "compartiment": "minerais-critiques:terres_rares_uranium",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "marche_prix",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 58,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Inde",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "rencontre",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 59,
+  "compartiments": [
+   {
+    "compartiment": "sciences-techniques:sorties_modeles",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  },
+  "titre_bien_classe": false,
+  "note": "industriel/financier, pas une sortie de modèle"
+ },
+ {
+  "n": 60,
+  "compartiments": [
+   {
+    "compartiment": "dirigeants-elus:ministres",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "autorisation_reglementaire",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "exhortation, pas une autorisation"
+ },
+ {
+  "n": 61,
+  "compartiments": [
+   {
+    "compartiment": "plancher-social:logement",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "explosion dans une maison (accident)"
+ },
+ {
+  "n": 62,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Thaïlande",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "mode/culture non couvertes"
+ },
+ {
+  "n": 63,
+  "compartiments": [
+   {
+    "compartiment": "medias-diffusion:geants_mango",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "rumeur sur un acteur, pas Netflix comme entreprise"
+ },
+ {
+  "n": 64,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Russie",
+    "juste": true
+   },
+   {
+    "compartiment": "espace:pays:Ukraine",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "conflit_escalade",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 65,
+  "compartiments": [
+   {
+    "compartiment": "economie-entreprises:echanges",
+    "juste": true
+   },
+   {
+    "compartiment": "espace:pays:Chine",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 66,
+  "compartiments": [
+   {
+    "compartiment": "economie-entreprises:investissement_ia",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "procedure_legislative",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 67,
+  "compartiments": [
+   {
+    "compartiment": "inflation-mondiale:banques_centrales",
+    "juste": true
+   },
+   {
+    "compartiment": "monnaie-pouvoir:banques_centrales_puissance",
+    "juste": true
+   },
+   {
+    "compartiment": "politique-americaine:reserve_federale",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "banque_centrale",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 68,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Inde",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "commerce des diamants non couvert"
+ },
+ {
+  "n": 69,
+  "compartiments": [
+   {
+    "compartiment": "asie-du-sud:afghanistan_pakistan",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 70,
+  "compartiments": [
+   {
+    "compartiment": "sciences-techniques:ia",
+    "juste": true
+   },
+   {
+    "compartiment": "sciences-techniques:sorties_modeles",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "autorisation_reglementaire",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "conseil d'administration, pas un régulateur"
+ },
+ {
+  "n": 71,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Ukraine",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "guerre (front, frappes) non couverte"
+ },
+ {
+  "n": 72,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Chine",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "Comores et aide alimentaire non couvertes"
+ },
+ {
+  "n": 73,
+  "compartiments": [
+   {
+    "compartiment": "economie-entreprises:entreprises",
+    "juste": true
+   },
+   {
+    "compartiment": "sciences-techniques:calcul",
+    "juste": true
+   },
+   {
+    "compartiment": "sciences-techniques:ia",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 74,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Allemagne",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "agriculture/foncier non couverts"
+ },
+ {
+  "n": 75,
+  "compartiments": [
+   {
+    "compartiment": "union-europeenne:institutions",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "procedure_legislative",
+   "juste": true
+  },
+  "titre_bien_classe": false,
+  "note": "conseil municipal de l'Iowa, pas les institutions de l'UE"
+ },
+ {
+  "n": 76,
+  "compartiments": [
+   {
+    "compartiment": "epidemies:malades",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 77,
+  "compartiments": [
+   {
+    "compartiment": "sciences-techniques:ia",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 78,
+  "compartiments": [
+   {
+    "compartiment": "espace:région:Europe",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "GNL russe non couvert"
+ },
+ {
+  "n": 79,
+  "compartiments": [
+   {
+    "compartiment": "competitions-culture:forme",
+    "juste": false
+   },
+   {
+    "compartiment": "competitions-culture:public",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "sport",
+   "juste": true
+  },
+  "titre_bien_classe": false,
+  "note": "forme : faux, on parle de supporters"
+ },
+ {
+  "n": 80,
+  "compartiments": [
+   {
+    "compartiment": "croyances-religions:extremes_islam",
+    "juste": false
+   },
+   {
+    "compartiment": "guerre-levant:gaza",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "accord_conflit",
+   "juste": true
+  },
+  "titre_bien_classe": false,
+  "note": "Hamas pris comme thème religieux à tort"
+ },
+ {
+  "n": 81,
+  "compartiments": [
+   {
+    "compartiment": "politique-interieure:elections",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 82,
+  "compartiments": [
+   {
+    "compartiment": "calendriers-echeances:parlements",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "« sede electrónica » (administration en ligne)"
+ },
+ {
+  "n": 83,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Ukraine",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "rencontre",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 84,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Pakistan",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "cricket, scandale de matchs truqués"
+ },
+ {
+  "n": 85,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Inde",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "tribune culturelle non couverte"
+ },
+ {
+  "n": 86,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Inde",
+    "juste": true
+   },
+   {
+    "compartiment": "espace:pays:Taïwan",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "vols aériens, pas l'IA"
+ },
+ {
+  "n": 87,
+  "compartiments": [
+   {
+    "compartiment": "climat-extremes:oscillations",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "climat_catastrophe",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 88,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:France",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "famille statistique_publiee manquante"
+ },
+ {
+  "n": 89,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Inde",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "justice",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 90,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Corée du Nord",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "vol de cryptos / cyber non couverts"
+ },
+ {
+  "n": 91,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Inde",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "économie des mariages non couverte"
+ },
+ {
+  "n": 92,
+  "compartiments": [
+   {
+    "compartiment": "militaire:alliances",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 93,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:France",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "prêt de musée non couvert"
+ },
+ {
+  "n": 94,
+  "compartiments": [
+   {
+    "compartiment": "asie-du-sud:inde_puissance",
+    "juste": true
+   },
+   {
+    "compartiment": "espace:pays:Inde",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 95,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Arabie saoudite",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "conflit_escalade",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 96,
+  "compartiments": [
+   {
+    "compartiment": "economie-entreprises:entreprises",
+    "juste": true
+   },
+   {
+    "compartiment": "politique-americaine:executif",
+    "juste": true
+   },
+   {
+    "compartiment": "sciences-techniques:calcul",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  },
+  "titre_bien_classe": false,
+  "note": "calcul : le titre ne parle pas de puissance de calcul"
+ },
+ {
+  "n": 97,
+  "compartiments": [
+   {
+    "compartiment": "politique-interieure:elections",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 98,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Allemagne",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "handball non couvert"
+ },
+ {
+  "n": 99,
+  "compartiments": [
+   {
+    "compartiment": "politique-americaine:elections",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "conflit_escalade",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "boycott d'un événement, ni élection ni conflit armé"
+ },
+ {
+  "n": 100,
+  "compartiments": [
+   {
+    "compartiment": "politique-interieure:elections",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 101,
+  "compartiments": [
+   {
+    "compartiment": "transports-villes:transports_publics",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "agression d'un chauffeur Uber, pas les transports publics"
+ },
+ {
+  "n": 102,
+  "compartiments": [
+   {
+    "compartiment": "societe-droits:genre_minorites",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "action_executive",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "émission télé"
+ },
+ {
+  "n": 103,
+  "compartiments": [
+   {
+    "compartiment": "economie-entreprises:conjoncture",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 104,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Chine",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "procedure_legislative",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "mise en garde, pas une procédure législative"
+ },
+ {
+  "n": 105,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Pérou",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "séisme non couvert"
+ },
+ {
+  "n": 106,
+  "compartiments": [
+   {
+    "compartiment": "asie-du-sud:inde_puissance",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "procedure_legislative",
+   "juste": true
+  },
+  "titre_bien_classe": false,
+  "note": "révision constitutionnelle intérieure, pas la puissance indienne"
+ },
+ {
+  "n": 107,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Inde",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "statistique_publiee",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 108,
+  "compartiments": [
+   {
+    "compartiment": "politique-interieure:gouvernement",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "recherche économique, pas la vie gouvernementale"
+ },
+ {
+  "n": 109,
+  "compartiments": [
+   {
+    "compartiment": "crises-bancaires:marches",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "marche_prix",
+   "juste": true
+  },
+  "titre_bien_classe": false,
+  "note": "Argentine/Milei non couverts"
+ },
+ {
+  "n": 110,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Iran",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "marche_prix",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 111,
+  "compartiments": [
+   {
+    "compartiment": "dirigeants-elus:executifs",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "président d'université"
+ },
+ {
+  "n": 112,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Israël",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 113,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Espagne",
+    "juste": true
+   },
+   {
+    "compartiment": "partis-politiques:conservateurs",
+    "juste": true
+   },
+   {
+    "compartiment": "politique-interieure:elections",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 114,
+  "compartiments": [
+   {
+    "compartiment": "information-cyber:plateformes",
+    "juste": true
+   },
+   {
+    "compartiment": "medias-diffusion:plateformes_sociales",
+    "juste": true
+   },
+   {
+    "compartiment": "reseaux-sociaux:plateformes",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true,
+  "note": "famille justice manquante"
+ },
+ {
+  "n": 115,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Inde",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "don culturel non couvert"
+ },
+ {
+  "n": 116,
+  "compartiments": [
+   {
+    "compartiment": "economie-entreprises:entreprises",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "marche_prix",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 117,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Chine",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "distinction_classement",
+   "juste": true
+  },
+  "titre_bien_classe": true,
+  "note": "article de type liste promotionnelle"
+ },
+ {
+  "n": 118,
+  "compartiments": [
+   {
+    "compartiment": "politique-interieure:elections",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 119,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Inde",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "minerais en mer non couverts"
+ },
+ {
+  "n": 120,
+  "compartiments": [
+   {
+    "compartiment": "politique-americaine:executif",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "potins people"
+ },
+ {
+  "n": 121,
+  "compartiments": [
+   {
+    "compartiment": "dirigeants-elus:executifs",
+    "juste": true
+   },
+   {
+    "compartiment": "politique-americaine:executif",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "accord_general",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "revendication de reconnaissance, pas un accord"
+ },
+ {
+  "n": 122,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Japon",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "marché des changes non couvert"
+ },
+ {
+  "n": 123,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Colombie",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "marche_prix",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 124,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Espagne",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 125,
+  "compartiments": [
+   {
+    "compartiment": "espace:région:Afrique",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "contrat d'entreprise non couvert"
+ },
+ {
+  "n": 126,
+  "compartiments": [
+   {
+    "compartiment": "economie-entreprises:entreprises",
+    "juste": true
+   },
+   {
+    "compartiment": "sciences-techniques:calcul",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 127,
+  "compartiments": [
+   {
+    "compartiment": "espace:lieu:Gaza",
+    "juste": true
+   },
+   {
+    "compartiment": "politique-americaine:executif",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 128,
+  "compartiments": [
+   {
+    "compartiment": "espace:région:Europe",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "classement non couvert"
+ },
+ {
+  "n": 129,
+  "compartiments": [
+   {
+    "compartiment": "sciences-techniques:ia",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "horoscope Gémeaux, pas l'IA Gemini"
+ },
+ {
+  "n": 130,
+  "compartiments": [
+   {
+    "compartiment": "asie-du-sud:inde_puissance",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "procedure_legislative",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "invective politique, pas une loi"
+ },
+ {
+  "n": 131,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Philippines",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 132,
+  "compartiments": [
+   {
+    "compartiment": "politique-interieure:elections",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 133,
+  "compartiments": [
+   {
+    "compartiment": "politique-americaine:executif",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "décès d'un chanteur"
+ },
+ {
+  "n": 134,
+  "compartiments": [
+   {
+    "compartiment": "politique-interieure:contestation",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 135,
+  "compartiments": [
+   {
+    "compartiment": "politique-interieure:elections",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 136,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Argentine",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "rencontre",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "lancement d'entreprise, pas une rencontre"
+ },
+ {
+  "n": 137,
+  "compartiments": [
+   {
+    "compartiment": "asie-du-nord-est:coree_du_sud",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "enrichissement d'uranium non couvert"
+ },
+ {
+  "n": 138,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Colombie",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "commerce de détail non couvert"
+ },
+ {
+  "n": 139,
+  "compartiments": [
+   {
+    "compartiment": "politique-interieure:elections",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 140,
+  "compartiments": [
+   {
+    "compartiment": "dette-emergents:matieres_premieres",
+    "juste": false
+   },
+   {
+    "compartiment": "espace:pays:France",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "redevances industrielles ; aucune élection"
+ },
+ {
+  "n": 141,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Iran",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "marché boursier non couvert"
+ },
+ {
+  "n": 142,
+  "compartiments": [
+   {
+    "compartiment": "information-cyber:plateformes",
+    "juste": true
+   },
+   {
+    "compartiment": "medias-diffusion:plateformes_sociales",
+    "juste": true
+   },
+   {
+    "compartiment": "reseaux-sociaux:plateformes",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 143,
+  "compartiments": [
+   {
+    "compartiment": "environnement-dechets:dechets_electroniques",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 144,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Japon",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "marche_prix",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "prix d'un accessoire de console"
+ },
+ {
+  "n": 145,
+  "compartiments": [
+   {
+    "compartiment": "corps-humain:soins",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "batteries solaires ; « hospitals » cité seulement comme client"
+ },
+ {
+  "n": 146,
+  "compartiments": [
+   {
+    "compartiment": "dirigeants-elus:executifs",
+    "juste": true
+   },
+   {
+    "compartiment": "russie-ukraine:negociations",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "jalon_projet",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "sondage sur une 3e guerre mondiale"
+ },
+ {
+  "n": 147,
+  "compartiments": [
+   {
+    "compartiment": "economie-entreprises:entreprises",
+    "juste": true
+   },
+   {
+    "compartiment": "sciences-techniques:calcul",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "procedure_legislative",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "contrôle parlementaire, pas une loi"
+ },
+ {
+  "n": 148,
+  "compartiments": [
+   {
+    "compartiment": "sciences-techniques:ia",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "article crypto ; l'IA est un prétexte"
+ },
+ {
+  "n": 149,
+  "compartiments": [
+   {
+    "compartiment": "inflation-mondiale:banques_centrales",
+    "juste": true
+   },
+   {
+    "compartiment": "monnaie-pouvoir:banques_centrales_puissance",
+    "juste": true
+   },
+   {
+    "compartiment": "politique-americaine:reserve_federale",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "banque_centrale",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 150,
+  "compartiments": [
+   {
+    "compartiment": "politique-interieure:elections",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 151,
+  "compartiments": [
+   {
+    "compartiment": "politique-interieure:gouvernement",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "recherche économique, pas la vie gouvernementale"
+ },
+ {
+  "n": 152,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Inde",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "collection de mode israélienne"
+ },
+ {
+  "n": 153,
+  "compartiments": [
+   {
+    "compartiment": "politique-interieure:elections",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 154,
+  "compartiments": [
+   {
+    "compartiment": "politique-americaine:executif",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 155,
+  "compartiments": [
+   {
+    "compartiment": "afrique-subsaharienne:juntes_sahel",
+    "juste": true
+   },
+   {
+    "compartiment": "afrique-subsaharienne:puissances_exterieures",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true,
+  "note": "famille conflit manquante"
+ },
+ {
+  "n": 156,
+  "compartiments": [
+   {
+    "compartiment": "corps-humain:maladies_chroniques",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 157,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Israël",
+    "juste": true
+   },
+   {
+    "compartiment": "guerre-levant:gaza",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 158,
+  "compartiments": [
+   {
+    "compartiment": "politique-interieure:elections",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 159,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Azerbaïdjan",
+    "juste": true
+   },
+   {
+    "compartiment": "politique-americaine:executif",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "action_executive",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 160,
+  "compartiments": [
+   {
+    "compartiment": "politique-interieure:elections",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 161,
+  "compartiments": [
+   {
+    "compartiment": "climat-extremes:tendance",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 162,
+  "compartiments": [
+   {
+    "compartiment": "sciences-techniques:sorties_modeles",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "recrutement chez OpenAI"
+ },
+ {
+  "n": 163,
+  "compartiments": [
+   {
+    "compartiment": "eau-douce-potable:stress",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 164,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Pakistan",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 165,
+  "compartiments": [
+   {
+    "compartiment": "calendriers-echeances:anticipations",
+    "juste": false
+   },
+   {
+    "compartiment": "calendriers-echeances:dates_limites",
+    "juste": true
+   },
+   {
+    "compartiment": "espace:pays:Chine",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "accord_conflit",
+   "juste": true
+  },
+  "titre_bien_classe": false,
+  "note": "« anticipations » non fondé"
+ },
+ {
+  "n": 166,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Kirghizistan",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 167,
+  "compartiments": [
+   {
+    "compartiment": "economie-entreprises:investissement_ia",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "autorisation_reglementaire",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 168,
+  "compartiments": [
+   {
+    "compartiment": "asie-du-sud:inde_puissance",
+    "juste": true
+   },
+   {
+    "compartiment": "russie-ukraine:negociations",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "rencontre",
+   "juste": true
+  },
+  "titre_bien_classe": false,
+  "note": "aucune négociation Russie-Ukraine"
+ },
+ {
+  "n": 169,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Arabie saoudite",
+    "juste": true
+   },
+   {
+    "compartiment": "guerre-levant:yemen",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true,
+  "note": "famille conflit manquante"
+ },
+ {
+  "n": 170,
+  "compartiments": [
+   {
+    "compartiment": "epidemies:agent",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "statistique_publiee",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "conseils de prévention"
+ },
+ {
+  "n": 171,
+  "compartiments": [
+   {
+    "compartiment": "dirigeants-elus:justice_immunites",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 172,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Russie",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "marche_prix",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "fermeture d'une frontière, pas un prix"
+ },
+ {
+  "n": 173,
+  "compartiments": [
+   {
+    "compartiment": "economie-entreprises:entreprises",
+    "juste": true
+   },
+   {
+    "compartiment": "sciences-techniques:calcul",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "cours de bourse"
+ },
+ {
+  "n": 174,
+  "compartiments": [
+   {
+    "compartiment": "competitions-culture:forme",
+    "juste": true
+   },
+   {
+    "compartiment": "competitions-culture:public",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "sport",
+   "juste": true
+  },
+  "titre_bien_classe": false,
+  "note": "public : faux"
+ },
+ {
+  "n": 175,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Inde",
+    "juste": true
+   },
+   {
+    "compartiment": "espace:pays:Nouvelle-Zélande",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "cricket non couvert"
+ },
+ {
+  "n": 176,
+  "compartiments": [
+   {
+    "compartiment": "crises-bancaires:marches",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "statistique_publiee",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "record historique, pas une statistique officielle"
+ },
+ {
+  "n": 177,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Espagne",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 178,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Australie",
+    "juste": true
+   },
+   {
+    "compartiment": "espace:région:Europe",
+    "juste": true
+   },
+   {
+    "compartiment": "information-cyber:plateformes",
+    "juste": true
+   },
+   {
+    "compartiment": "medias-diffusion:plateformes_sociales",
+    "juste": true
+   },
+   {
+    "compartiment": "reseaux-sociaux:plateformes",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 179,
+  "compartiments": [
+   {
+    "compartiment": "sciences-techniques:ia",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 180,
+  "compartiments": [
+   {
+    "compartiment": "calendriers-echeances:elections",
+    "juste": true
+   },
+   {
+    "compartiment": "dirigeants-elus:popularite",
+    "juste": false
+   },
+   {
+    "compartiment": "humain:opinion_publique",
+    "juste": false
+   },
+   {
+    "compartiment": "politique-americaine:elections",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": false,
+  "note": "élections en Inde (UP) ; « polls » signifie scrutins, pas sondages"
+ },
+ {
+  "n": 181,
+  "compartiments": [
+   {
+    "compartiment": "inflation-mondiale:budget",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "distribution d'un ETF"
+ },
+ {
+  "n": 182,
+  "compartiments": [
+   {
+    "compartiment": "dirigeants-elus:executifs",
+    "juste": true
+   },
+   {
+    "compartiment": "espace:pays:Ukraine",
+    "juste": true
+   },
+   {
+    "compartiment": "securite-europeenne:otan_ue",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 183,
+  "compartiments": [
+   {
+    "compartiment": "espace:région:Europe",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "justice",
+   "juste": true
+  },
+  "titre_bien_classe": true,
+  "note": "Iran non couvert"
+ },
+ {
+  "n": 184,
+  "compartiments": [
+   {
+    "compartiment": "espace:région:Europe",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "étude médicale"
+ },
+ {
+  "n": 185,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Inde",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "sucre et commerce non couverts"
+ },
+ {
+  "n": 186,
+  "compartiments": [
+   {
+    "compartiment": "espace:lieu:Gaza",
+    "juste": true
+   },
+   {
+    "compartiment": "espace:pays:Espagne",
+    "juste": true
+   },
+   {
+    "compartiment": "politique-americaine:executif",
+    "juste": true
+   },
+   {
+    "compartiment": "russie-ukraine:negociations",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": false,
+  "note": "aucune négociation Russie-Ukraine"
+ },
+ {
+  "n": 187,
+  "compartiments": [
+   {
+    "compartiment": "politique-interieure:elections",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 188,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Ukraine",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "santé/maternité non couvertes"
+ },
+ {
+  "n": 189,
+  "compartiments": [
+   {
+    "compartiment": "sciences-techniques:sorties_modeles",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 190,
+  "compartiments": [
+   {
+    "compartiment": "medias-diffusion:geants_mango",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "maintien",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "anecdote RH ; démission ≠ maintien"
+ },
+ {
+  "n": 191,
+  "compartiments": [
+   {
+    "compartiment": "medias-diffusion:geants_mango",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "rencontre",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "lancement d'une appli tierce"
+ },
+ {
+  "n": 192,
+  "compartiments": [
+   {
+    "compartiment": "politique-americaine:congres",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "procedure_legislative",
+   "juste": false
+  },
+  "titre_bien_classe": false,
+  "note": "leadership de groupe, pas une loi"
+ },
+ {
+  "n": 193,
+  "compartiments": [
+   {
+    "compartiment": "reseaux-transport:route",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 194,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Papouasie-Nouvelle-Guinée",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 195,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Iran",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": false,
+  "note": "nucléaire/technologie non couverts"
+ },
+ {
+  "n": 196,
+  "compartiments": [
+   {
+    "compartiment": "dirigeants-elus:executifs",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "justice",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 197,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Russie",
+    "juste": true
+   },
+   {
+    "compartiment": "espace:pays:Ukraine",
+    "juste": true
+   },
+   {
+    "compartiment": "russie-ukraine:front",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "conflit_escalade",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 198,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Guatemala",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "titre_bien_classe": true
+ },
+ {
+  "n": 199,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Iran",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "conflit_escalade",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ },
+ {
+  "n": 200,
+  "compartiments": [
+   {
+    "compartiment": "espace:pays:Arabie saoudite",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "conflit_escalade",
+   "juste": true
+  },
+  "titre_bien_classe": true
+ }
+]
