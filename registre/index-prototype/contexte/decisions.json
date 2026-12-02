@@ -1,0 +1,3036 @@
+{
+"modele": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+"calcule_le": "2026-12-02T19:33+00:00",
+"seuils": {
+"E_c": 0.5124621391296387,
+"E_f": 0.3203021287918091,
+"S_c": 0.97109454870224,
+"S_f": 0.9909493327140808
+},
+"decisions": [
+{
+"n": 1,
+"type": "c",
+"etiquette": "militaire:forces",
+"E_score": 0.2545,
+"E_garde": false,
+"S_score": 0.8335,
+"S_garde": false
+},
+{
+"n": 1,
+"type": "c",
+"etiquette": "politique-americaine:executif",
+"E_score": 0.1596,
+"E_garde": false,
+"S_score": 0.8226,
+"S_garde": false
+},
+{
+"n": 1,
+"type": "f",
+"etiquette": "conflit_escalade",
+"E_score": 0.1244,
+"E_garde": false,
+"S_score": 0.7665,
+"S_garde": false
+},
+{
+"n": 2,
+"type": "c",
+"etiquette": "guerre-levant:iran",
+"E_score": 0.3853,
+"E_garde": false,
+"S_score": 0.9786,
+"S_garde": true
+},
+{
+"n": 2,
+"type": "f",
+"etiquette": "conflit_escalade",
+"E_score": 0.1663,
+"E_garde": false,
+"S_score": 0.8807,
+"S_garde": false
+},
+{
+"n": 3,
+"type": "c",
+"etiquette": "economie-entreprises:entreprises",
+"E_score": -0.0762,
+"E_garde": false,
+"S_score": 0.9225,
+"S_garde": false
+},
+{
+"n": 3,
+"type": "c",
+"etiquette": "politique-americaine:congres",
+"E_score": 0.2134,
+"E_garde": false,
+"S_score": 0.9242,
+"S_garde": false
+},
+{
+"n": 3,
+"type": "c",
+"etiquette": "sciences-techniques:calcul",
+"E_score": 0.0452,
+"E_garde": false,
+"S_score": 0.8996,
+"S_garde": false
+},
+{
+"n": 3,
+"type": "f",
+"etiquette": "accord_general",
+"E_score": 0.01,
+"E_garde": false,
+"S_score": 0.7963,
+"S_garde": false
+},
+{
+"n": 6,
+"type": "c",
+"etiquette": "calendriers-echeances:elections",
+"E_score": 0.3156,
+"E_garde": false,
+"S_score": 0.6312,
+"S_garde": false
+},
+{
+"n": 6,
+"type": "c",
+"etiquette": "dirigeants-elus:popularite",
+"E_score": 0.3447,
+"E_garde": false,
+"S_score": 0.6216,
+"S_garde": false
+},
+{
+"n": 6,
+"type": "c",
+"etiquette": "humain:opinion_publique",
+"E_score": 0.4269,
+"E_garde": false,
+"S_score": 0.6471,
+"S_garde": false
+},
+{
+"n": 6,
+"type": "c",
+"etiquette": "politique-americaine:elections",
+"E_score": 0.5423,
+"E_garde": true,
+"S_score": 0.6293,
+"S_garde": false
+},
+{
+"n": 6,
+"type": "c",
+"etiquette": "politique-americaine:executif",
+"E_score": 0.5586,
+"E_garde": true,
+"S_score": 0.6205,
+"S_garde": false
+},
+{
+"n": 6,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.4149,
+"E_garde": true,
+"S_score": 0.575,
+"S_garde": false
+},
+{
+"n": 7,
+"type": "c",
+"etiquette": "politique-americaine:congres",
+"E_score": 0.1092,
+"E_garde": false,
+"S_score": 0.6702,
+"S_garde": false
+},
+{
+"n": 7,
+"type": "f",
+"etiquette": "procedure_legislative",
+"E_score": 0.1176,
+"E_garde": false,
+"S_score": 0.4667,
+"S_garde": false
+},
+{
+"n": 8,
+"type": "c",
+"etiquette": "politique-americaine:executif",
+"E_score": 0.3631,
+"E_garde": false,
+"S_score": 0.8406,
+"S_garde": false
+},
+{
+"n": 8,
+"type": "f",
+"etiquette": "statistique_publiee",
+"E_score": 0.2173,
+"E_garde": false,
+"S_score": 0.5314,
+"S_garde": false
+},
+{
+"n": 9,
+"type": "c",
+"etiquette": "dirigeants-elus:executifs",
+"E_score": -0.019,
+"E_garde": false,
+"S_score": 0.9138,
+"S_garde": false
+},
+{
+"n": 10,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.5264,
+"E_garde": true,
+"S_score": 0.9848,
+"S_garde": true
+},
+{
+"n": 10,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.5042,
+"E_garde": true,
+"S_score": 0.9725,
+"S_garde": false
+},
+{
+"n": 11,
+"type": "f",
+"etiquette": "statistique_publiee",
+"E_score": 0.1663,
+"E_garde": false,
+"S_score": 0.551,
+"S_garde": false
+},
+{
+"n": 12,
+"type": "c",
+"etiquette": "calendriers-echeances:dates_limites",
+"E_score": 0.1532,
+"E_garde": false,
+"S_score": 0.3571,
+"S_garde": false
+},
+{
+"n": 12,
+"type": "c",
+"etiquette": "politique-americaine:budget",
+"E_score": 0.2125,
+"E_garde": false,
+"S_score": 0.5591,
+"S_garde": false
+},
+{
+"n": 12,
+"type": "c",
+"etiquette": "politique-americaine:congres",
+"E_score": 0.1625,
+"E_garde": false,
+"S_score": 0.571,
+"S_garde": false
+},
+{
+"n": 12,
+"type": "c",
+"etiquette": "politique-interieure:gouvernement",
+"E_score": 0.2216,
+"E_garde": false,
+"S_score": 0.4941,
+"S_garde": false
+},
+{
+"n": 12,
+"type": "f",
+"etiquette": "marche_prix",
+"E_score": 0.2383,
+"E_garde": false,
+"S_score": 0.2882,
+"S_garde": false
+},
+{
+"n": 13,
+"type": "c",
+"etiquette": "economie-entreprises:investissement_ia",
+"E_score": -0.0406,
+"E_garde": false,
+"S_score": 0.2388,
+"S_garde": false
+},
+{
+"n": 14,
+"type": "f",
+"etiquette": "conflit_escalade",
+"E_score": 0.2874,
+"E_garde": false,
+"S_score": 0.6722,
+"S_garde": false
+},
+{
+"n": 15,
+"type": "c",
+"etiquette": "politique-americaine:executif",
+"E_score": 0.2202,
+"E_garde": false,
+"S_score": 0.8141,
+"S_garde": false
+},
+{
+"n": 15,
+"type": "f",
+"etiquette": "conflit_escalade",
+"E_score": 0.1578,
+"E_garde": false,
+"S_score": 0.6616,
+"S_garde": false
+},
+{
+"n": 16,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.5334,
+"E_garde": true,
+"S_score": 0.9414,
+"S_garde": false
+},
+{
+"n": 16,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.5595,
+"E_garde": true,
+"S_score": 0.8698,
+"S_garde": false
+},
+{
+"n": 17,
+"type": "c",
+"etiquette": "competitions-culture:forme",
+"E_score": 0.0699,
+"E_garde": false,
+"S_score": 0.2518,
+"S_garde": false
+},
+{
+"n": 17,
+"type": "c",
+"etiquette": "competitions-culture:public",
+"E_score": 0.0451,
+"E_garde": false,
+"S_score": 0.2739,
+"S_garde": false
+},
+{
+"n": 17,
+"type": "f",
+"etiquette": "sport",
+"E_score": 0.2901,
+"E_garde": false,
+"S_score": 0.2566,
+"S_garde": false
+},
+{
+"n": 18,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.5015,
+"E_garde": false,
+"S_score": 0.9672,
+"S_garde": false
+},
+{
+"n": 18,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.4596,
+"E_garde": true,
+"S_score": 0.9349,
+"S_garde": false
+},
+{
+"n": 19,
+"type": "c",
+"etiquette": "economie-entreprises:dirigeants_entreprise",
+"E_score": -0.0377,
+"E_garde": false,
+"S_score": 0.897,
+"S_garde": false
+},
+{
+"n": 19,
+"type": "f",
+"etiquette": "procedure_legislative",
+"E_score": 0.1743,
+"E_garde": false,
+"S_score": 0.5496,
+"S_garde": false
+},
+{
+"n": 20,
+"type": "c",
+"etiquette": "economie-entreprises:dirigeants_entreprise",
+"E_score": 0.0416,
+"E_garde": false,
+"S_score": 0.3753,
+"S_garde": false
+},
+{
+"n": 21,
+"type": "c",
+"etiquette": "politique-americaine:executif",
+"E_score": 0.1576,
+"E_garde": false,
+"S_score": 0.7894,
+"S_garde": false
+},
+{
+"n": 22,
+"type": "c",
+"etiquette": "calendriers-echeances:banques_centrales",
+"E_score": 0.0775,
+"E_garde": false,
+"S_score": 0.335,
+"S_garde": false
+},
+{
+"n": 22,
+"type": "c",
+"etiquette": "politique-americaine:reserve_federale",
+"E_score": 0.0345,
+"E_garde": false,
+"S_score": 0.5047,
+"S_garde": false
+},
+{
+"n": 22,
+"type": "f",
+"etiquette": "banque_centrale",
+"E_score": 0.0808,
+"E_garde": false,
+"S_score": 0.4315,
+"S_garde": false
+},
+{
+"n": 23,
+"type": "c",
+"etiquette": "economie-entreprises:dirigeants_entreprise",
+"E_score": 0.1353,
+"E_garde": false,
+"S_score": 0.854,
+"S_garde": false
+},
+{
+"n": 23,
+"type": "c",
+"etiquette": "economie-entreprises:entreprises",
+"E_score": 0.0955,
+"E_garde": false,
+"S_score": 0.8629,
+"S_garde": false
+},
+{
+"n": 23,
+"type": "c",
+"etiquette": "information-cyber:etats",
+"E_score": 0.172,
+"E_garde": false,
+"S_score": 0.8111,
+"S_garde": false
+},
+{
+"n": 23,
+"type": "c",
+"etiquette": "sciences-techniques:calcul",
+"E_score": 0.1032,
+"E_garde": false,
+"S_score": 0.8334,
+"S_garde": false
+},
+{
+"n": 23,
+"type": "f",
+"etiquette": "entreprise",
+"E_score": 0.1185,
+"E_garde": false,
+"S_score": 0.4686,
+"S_garde": false
+},
+{
+"n": 24,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.5277,
+"E_garde": true,
+"S_score": 0.9748,
+"S_garde": true
+},
+{
+"n": 24,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.5362,
+"E_garde": true,
+"S_score": 0.9518,
+"S_garde": false
+},
+{
+"n": 25,
+"type": "c",
+"etiquette": "politique-americaine:congres",
+"E_score": 0.373,
+"E_garde": false,
+"S_score": 0.4967,
+"S_garde": false
+},
+{
+"n": 26,
+"type": "c",
+"etiquette": "economie-entreprises:entreprises",
+"E_score": 0.3457,
+"E_garde": false,
+"S_score": 0.5437,
+"S_garde": false
+},
+{
+"n": 26,
+"type": "c",
+"etiquette": "sciences-techniques:calcul",
+"E_score": 0.0497,
+"E_garde": false,
+"S_score": 0.5639,
+"S_garde": false
+},
+{
+"n": 26,
+"type": "f",
+"etiquette": "technologie_ia",
+"E_score": 0.4284,
+"E_garde": true,
+"S_score": 0.4805,
+"S_garde": false
+},
+{
+"n": 27,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.5292,
+"E_garde": true,
+"S_score": 0.9264,
+"S_garde": false
+},
+{
+"n": 27,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.5416,
+"E_garde": true,
+"S_score": 0.878,
+"S_garde": false
+},
+{
+"n": 28,
+"type": "c",
+"etiquette": "asie-du-sud:inde_puissance",
+"E_score": -0.0036,
+"E_garde": false,
+"S_score": 0.8941,
+"S_garde": false
+},
+{
+"n": 31,
+"type": "c",
+"etiquette": "dirigeants-elus:executifs",
+"E_score": 0.1161,
+"E_garde": false,
+"S_score": 0.7064,
+"S_garde": false
+},
+{
+"n": 31,
+"type": "c",
+"etiquette": "politique-interieure:gouvernement",
+"E_score": 0.2027,
+"E_garde": false,
+"S_score": 0.6987,
+"S_garde": false
+},
+{
+"n": 31,
+"type": "f",
+"etiquette": "sport",
+"E_score": 0.3373,
+"E_garde": true,
+"S_score": 0.665,
+"S_garde": false
+},
+{
+"n": 32,
+"type": "f",
+"etiquette": "justice",
+"E_score": 0.0999,
+"E_garde": false,
+"S_score": 0.6378,
+"S_garde": false
+},
+{
+"n": 33,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.5768,
+"E_garde": true,
+"S_score": 0.9447,
+"S_garde": false
+},
+{
+"n": 33,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.5813,
+"E_garde": true,
+"S_score": 0.9007,
+"S_garde": false
+},
+{
+"n": 34,
+"type": "c",
+"etiquette": "information-cyber:plateformes",
+"E_score": 0.1011,
+"E_garde": false,
+"S_score": 0.0051,
+"S_garde": false
+},
+{
+"n": 34,
+"type": "c",
+"etiquette": "medias-diffusion:plateformes_sociales",
+"E_score": 0.237,
+"E_garde": false,
+"S_score": 0.0116,
+"S_garde": false
+},
+{
+"n": 34,
+"type": "c",
+"etiquette": "reseaux-sociaux:plateformes",
+"E_score": 0.1173,
+"E_garde": false,
+"S_score": 0.006,
+"S_garde": false
+},
+{
+"n": 35,
+"type": "c",
+"etiquette": "politique-americaine:executif",
+"E_score": 0.2113,
+"E_garde": false,
+"S_score": 0.9265,
+"S_garde": false
+},
+{
+"n": 36,
+"type": "c",
+"etiquette": "medias-diffusion:geants_mango",
+"E_score": 0.1703,
+"E_garde": false,
+"S_score": 0.0532,
+"S_garde": false
+},
+{
+"n": 38,
+"type": "c",
+"etiquette": "asie-du-nord-est:coree_du_nord",
+"E_score": 0.3834,
+"E_garde": false,
+"S_score": 0.966,
+"S_garde": false
+},
+{
+"n": 39,
+"type": "c",
+"etiquette": "inflation-mondiale:monnaies",
+"E_score": 0.6971,
+"E_garde": true,
+"S_score": 0.7647,
+"S_garde": false
+},
+{
+"n": 39,
+"type": "c",
+"etiquette": "monnaie-pouvoir:paiements",
+"E_score": 0.4594,
+"E_garde": false,
+"S_score": 0.6112,
+"S_garde": false
+},
+{
+"n": 39,
+"type": "f",
+"etiquette": "marche_prix",
+"E_score": 0.4279,
+"E_garde": true,
+"S_score": 0.5086,
+"S_garde": false
+},
+{
+"n": 40,
+"type": "c",
+"etiquette": "competitions-culture:forme",
+"E_score": 0.2947,
+"E_garde": false,
+"S_score": 0.8409,
+"S_garde": false
+},
+{
+"n": 40,
+"type": "c",
+"etiquette": "competitions-culture:public",
+"E_score": 0.258,
+"E_garde": false,
+"S_score": 0.8421,
+"S_garde": false
+},
+{
+"n": 40,
+"type": "f",
+"etiquette": "sport",
+"E_score": 0.4238,
+"E_garde": true,
+"S_score": 0.7597,
+"S_garde": false
+},
+{
+"n": 41,
+"type": "c",
+"etiquette": "politique-americaine:executif",
+"E_score": 0.1353,
+"E_garde": false,
+"S_score": 0.9205,
+"S_garde": false
+},
+{
+"n": 41,
+"type": "f",
+"etiquette": "rencontre",
+"E_score": 0.1795,
+"E_garde": false,
+"S_score": 0.875,
+"S_garde": false
+},
+{
+"n": 42,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.1382,
+"E_garde": false,
+"S_score": 0.9233,
+"S_garde": false
+},
+{
+"n": 42,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.1135,
+"E_garde": false,
+"S_score": 0.809,
+"S_garde": false
+},
+{
+"n": 44,
+"type": "c",
+"etiquette": "economie-entreprises:entreprises",
+"E_score": -0.0439,
+"E_garde": false,
+"S_score": 0.6906,
+"S_garde": false
+},
+{
+"n": 44,
+"type": "c",
+"etiquette": "transports-villes:aerien",
+"E_score": 0.2988,
+"E_garde": false,
+"S_score": 0.7346,
+"S_garde": false
+},
+{
+"n": 45,
+"type": "c",
+"etiquette": "economie-entreprises:entreprises",
+"E_score": 0.0313,
+"E_garde": false,
+"S_score": 0.3219,
+"S_garde": false
+},
+{
+"n": 45,
+"type": "f",
+"etiquette": "technologie_ia",
+"E_score": 0.0555,
+"E_garde": false,
+"S_score": 0.1106,
+"S_garde": false
+},
+{
+"n": 46,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.5698,
+"E_garde": true,
+"S_score": 0.9464,
+"S_garde": false
+},
+{
+"n": 46,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.5371,
+"E_garde": true,
+"S_score": 0.9043,
+"S_garde": false
+},
+{
+"n": 47,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.5523,
+"E_garde": true,
+"S_score": 0.9109,
+"S_garde": false
+},
+{
+"n": 47,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.5372,
+"E_garde": true,
+"S_score": 0.8616,
+"S_garde": false
+},
+{
+"n": 48,
+"type": "c",
+"etiquette": "afrique-subsaharienne:deplacements",
+"E_score": 0.1712,
+"E_garde": false,
+"S_score": 0.7041,
+"S_garde": false
+},
+{
+"n": 49,
+"type": "c",
+"etiquette": "medias-diffusion:geants_mango",
+"E_score": 0.0357,
+"E_garde": false,
+"S_score": 0.7845,
+"S_garde": false
+},
+{
+"n": 50,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.4513,
+"E_garde": true,
+"S_score": 0.9605,
+"S_garde": false
+},
+{
+"n": 51,
+"type": "c",
+"etiquette": "russie-ukraine:negociations",
+"E_score": 0.1001,
+"E_garde": false,
+"S_score": 0.2392,
+"S_garde": false
+},
+{
+"n": 51,
+"type": "f",
+"etiquette": "rencontre",
+"E_score": 0.2568,
+"E_garde": false,
+"S_score": 0.2288,
+"S_garde": false
+},
+{
+"n": 52,
+"type": "c",
+"etiquette": "migrations-demographie:migrations",
+"E_score": 0.2825,
+"E_garde": false,
+"S_score": 0.9843,
+"S_garde": true
+},
+{
+"n": 53,
+"type": "c",
+"etiquette": "information-cyber:plateformes",
+"E_score": 0.3623,
+"E_garde": false,
+"S_score": 0.521,
+"S_garde": false
+},
+{
+"n": 53,
+"type": "c",
+"etiquette": "medias-diffusion:plateformes_sociales",
+"E_score": 0.2349,
+"E_garde": false,
+"S_score": 0.5283,
+"S_garde": false
+},
+{
+"n": 53,
+"type": "c",
+"etiquette": "reseaux-sociaux:plateformes",
+"E_score": 0.3198,
+"E_garde": false,
+"S_score": 0.3022,
+"S_garde": false
+},
+{
+"n": 54,
+"type": "f",
+"etiquette": "conflit_escalade",
+"E_score": 0.2718,
+"E_garde": false,
+"S_score": 0.9454,
+"S_garde": false
+},
+{
+"n": 56,
+"type": "c",
+"etiquette": "guerre-levant:israel",
+"E_score": 0.2322,
+"E_garde": false,
+"S_score": 0.7005,
+"S_garde": false
+},
+{
+"n": 57,
+"type": "c",
+"etiquette": "information-cyber:plateformes",
+"E_score": 0.1407,
+"E_garde": false,
+"S_score": 0.3146,
+"S_garde": false
+},
+{
+"n": 57,
+"type": "c",
+"etiquette": "medias-diffusion:plateformes_sociales",
+"E_score": 0.1455,
+"E_garde": false,
+"S_score": 0.3426,
+"S_garde": false
+},
+{
+"n": 57,
+"type": "c",
+"etiquette": "reseaux-sociaux:plateformes",
+"E_score": 0.1478,
+"E_garde": false,
+"S_score": 0.291,
+"S_garde": false
+},
+{
+"n": 58,
+"type": "c",
+"etiquette": "corps-humain:sante_mentale",
+"E_score": 0.2725,
+"E_garde": false,
+"S_score": 0.1397,
+"S_garde": false
+},
+{
+"n": 58,
+"type": "c",
+"etiquette": "migrations-demographie:natalite_vieillissement",
+"E_score": 0.2075,
+"E_garde": false,
+"S_score": 0.023,
+"S_garde": false
+},
+{
+"n": 58,
+"type": "f",
+"etiquette": "statistique_publiee",
+"E_score": 0.2337,
+"E_garde": false,
+"S_score": 0.026,
+"S_garde": false
+},
+{
+"n": 59,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.5391,
+"E_garde": true,
+"S_score": 0.97,
+"S_garde": false
+},
+{
+"n": 59,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.5385,
+"E_garde": true,
+"S_score": 0.9352,
+"S_garde": false
+},
+{
+"n": 60,
+"type": "c",
+"etiquette": "information-cyber:cyber",
+"E_score": 0.5399,
+"E_garde": true,
+"S_score": 0.885,
+"S_garde": false
+},
+{
+"n": 60,
+"type": "f",
+"etiquette": "technologie_ia",
+"E_score": 0.5366,
+"E_garde": true,
+"S_score": 0.7359,
+"S_garde": false
+},
+{
+"n": 61,
+"type": "f",
+"etiquette": "maintien",
+"E_score": -0.0962,
+"E_garde": false,
+"S_score": 0.8324,
+"S_garde": false
+},
+{
+"n": 63,
+"type": "f",
+"etiquette": "rencontre",
+"E_score": 0.1787,
+"E_garde": false,
+"S_score": 0.166,
+"S_garde": false
+},
+{
+"n": 64,
+"type": "c",
+"etiquette": "competitions-culture:forme",
+"E_score": 0.1519,
+"E_garde": false,
+"S_score": 0.7217,
+"S_garde": false
+},
+{
+"n": 64,
+"type": "c",
+"etiquette": "competitions-culture:public",
+"E_score": 0.197,
+"E_garde": false,
+"S_score": 0.7498,
+"S_garde": false
+},
+{
+"n": 64,
+"type": "f",
+"etiquette": "sport",
+"E_score": 0.2206,
+"E_garde": false,
+"S_score": 0.8078,
+"S_garde": false
+},
+{
+"n": 65,
+"type": "c",
+"etiquette": "economie-entreprises:entreprises",
+"E_score": 0.1793,
+"E_garde": false,
+"S_score": 0.9086,
+"S_garde": false
+},
+{
+"n": 65,
+"type": "c",
+"etiquette": "sciences-techniques:calcul",
+"E_score": 0.1539,
+"E_garde": false,
+"S_score": 0.833,
+"S_garde": false
+},
+{
+"n": 65,
+"type": "f",
+"etiquette": "accord_general",
+"E_score": 0.1661,
+"E_garde": false,
+"S_score": 0.5441,
+"S_garde": false
+},
+{
+"n": 66,
+"type": "f",
+"etiquette": "procedure_legislative",
+"E_score": 0.0527,
+"E_garde": false,
+"S_score": 0.9459,
+"S_garde": false
+},
+{
+"n": 67,
+"type": "c",
+"etiquette": "politique-americaine:executif",
+"E_score": 0.2939,
+"E_garde": false,
+"S_score": 0.7717,
+"S_garde": false
+},
+{
+"n": 68,
+"type": "c",
+"etiquette": "sciences-techniques:ia",
+"E_score": 0.2025,
+"E_garde": false,
+"S_score": 0.2241,
+"S_garde": false
+},
+{
+"n": 69,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.5884,
+"E_garde": true,
+"S_score": 0.9423,
+"S_garde": false
+},
+{
+"n": 69,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.5765,
+"E_garde": true,
+"S_score": 0.8639,
+"S_garde": false
+},
+{
+"n": 70,
+"type": "c",
+"etiquette": "militaire:forces",
+"E_score": 0.4478,
+"E_garde": false,
+"S_score": 0.8872,
+"S_garde": false
+},
+{
+"n": 70,
+"type": "f",
+"etiquette": "maintien",
+"E_score": 0.256,
+"E_garde": false,
+"S_score": 0.6898,
+"S_garde": false
+},
+{
+"n": 71,
+"type": "c",
+"etiquette": "economie-entreprises:entreprises",
+"E_score": 0.1656,
+"E_garde": false,
+"S_score": 0.8523,
+"S_garde": false
+},
+{
+"n": 71,
+"type": "c",
+"etiquette": "sciences-techniques:calcul",
+"E_score": 0.2159,
+"E_garde": false,
+"S_score": 0.7945,
+"S_garde": false
+},
+{
+"n": 71,
+"type": "f",
+"etiquette": "sport",
+"E_score": 0.0653,
+"E_garde": false,
+"S_score": 0.7829,
+"S_garde": false
+},
+{
+"n": 72,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.5796,
+"E_garde": true,
+"S_score": 0.9537,
+"S_garde": false
+},
+{
+"n": 72,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.5663,
+"E_garde": true,
+"S_score": 0.9165,
+"S_garde": false
+},
+{
+"n": 73,
+"type": "c",
+"etiquette": "dirigeants-elus:executifs",
+"E_score": 0.133,
+"E_garde": false,
+"S_score": 0.6528,
+"S_garde": false
+},
+{
+"n": 73,
+"type": "c",
+"etiquette": "russie-ukraine:negociations",
+"E_score": 0.6537,
+"E_garde": true,
+"S_score": 0.4598,
+"S_garde": false
+},
+{
+"n": 74,
+"type": "c",
+"etiquette": "guerre-levant:puissances",
+"E_score": 0.0377,
+"E_garde": false,
+"S_score": 0.5234,
+"S_garde": false
+},
+{
+"n": 74,
+"type": "c",
+"etiquette": "russie-ukraine:soutiens",
+"E_score": 0.1767,
+"E_garde": false,
+"S_score": 0.1038,
+"S_garde": false
+},
+{
+"n": 75,
+"type": "c",
+"etiquette": "guerre-levant:iran",
+"E_score": 0.5512,
+"E_garde": true,
+"S_score": 0.986,
+"S_garde": true
+},
+{
+"n": 75,
+"type": "f",
+"etiquette": "conflit_escalade",
+"E_score": 0.3115,
+"E_garde": false,
+"S_score": 0.9422,
+"S_garde": false
+},
+{
+"n": 76,
+"type": "c",
+"etiquette": "politique-americaine:congres",
+"E_score": 0.4388,
+"E_garde": false,
+"S_score": 0.722,
+"S_garde": false
+},
+{
+"n": 76,
+"type": "f",
+"etiquette": "procedure_legislative",
+"E_score": 0.2504,
+"E_garde": false,
+"S_score": 0.3561,
+"S_garde": false
+},
+{
+"n": 77,
+"type": "c",
+"etiquette": "guerre-levant:liban",
+"E_score": 0.7376,
+"E_garde": true,
+"S_score": 0.8367,
+"S_garde": false
+},
+{
+"n": 78,
+"type": "f",
+"etiquette": "accord_general",
+"E_score": -0.0405,
+"E_garde": false,
+"S_score": 0.4691,
+"S_garde": false
+},
+{
+"n": 79,
+"type": "c",
+"etiquette": "medias-diffusion:geants_mango",
+"E_score": -0.0718,
+"E_garde": false,
+"S_score": 0.4509,
+"S_garde": false
+},
+{
+"n": 79,
+"type": "f",
+"etiquette": "marche_prix",
+"E_score": 0.2032,
+"E_garde": false,
+"S_score": 0.2401,
+"S_garde": false
+},
+{
+"n": 81,
+"type": "c",
+"etiquette": "dirigeants-elus:executifs",
+"E_score": 0.1982,
+"E_garde": false,
+"S_score": 0.4135,
+"S_garde": false
+},
+{
+"n": 81,
+"type": "c",
+"etiquette": "russie-ukraine:negociations",
+"E_score": 0.7248,
+"E_garde": true,
+"S_score": 0.3458,
+"S_garde": false
+},
+{
+"n": 82,
+"type": "c",
+"etiquette": "dette-emergents:gisements",
+"E_score": -0.1291,
+"E_garde": false,
+"S_score": 0.0332,
+"S_garde": false
+},
+{
+"n": 83,
+"type": "c",
+"etiquette": "politique-americaine:executif",
+"E_score": 0.2298,
+"E_garde": false,
+"S_score": 0.9142,
+"S_garde": false
+},
+{
+"n": 84,
+"type": "f",
+"etiquette": "action_executive",
+"E_score": -0.0243,
+"E_garde": false,
+"S_score": 0.7729,
+"S_garde": false
+},
+{
+"n": 85,
+"type": "c",
+"etiquette": "guerre-levant:israel",
+"E_score": 0.6145,
+"E_garde": true,
+"S_score": 0.7905,
+"S_garde": false
+},
+{
+"n": 86,
+"type": "c",
+"etiquette": "securite-publique:polices",
+"E_score": 0.4451,
+"E_garde": false,
+"S_score": 0.8282,
+"S_garde": false
+},
+{
+"n": 87,
+"type": "c",
+"etiquette": "sciences-techniques:ia",
+"E_score": 0.0244,
+"E_garde": false,
+"S_score": 0.2596,
+"S_garde": false
+},
+{
+"n": 87,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.043,
+"E_garde": false,
+"S_score": 0.2683,
+"S_garde": false
+},
+{
+"n": 89,
+"type": "c",
+"etiquette": "corps-humain:maladies_chroniques",
+"E_score": 0.2168,
+"E_garde": false,
+"S_score": 0.6835,
+"S_garde": false
+},
+{
+"n": 90,
+"type": "c",
+"etiquette": "energie-mondiale:production",
+"E_score": 0.3,
+"E_garde": false,
+"S_score": 0.9169,
+"S_garde": false
+},
+{
+"n": 91,
+"type": "c",
+"etiquette": "calendriers-echeances:elections",
+"E_score": 0.5037,
+"E_garde": false,
+"S_score": 0.9463,
+"S_garde": false
+},
+{
+"n": 91,
+"type": "c",
+"etiquette": "dirigeants-elus:mandats_succession",
+"E_score": 0.197,
+"E_garde": false,
+"S_score": 0.958,
+"S_garde": false
+},
+{
+"n": 91,
+"type": "c",
+"etiquette": "politique-americaine:regles_electorales",
+"E_score": 0.4475,
+"E_garde": false,
+"S_score": 0.9696,
+"S_garde": false
+},
+{
+"n": 91,
+"type": "c",
+"etiquette": "politique-interieure:dirigeants",
+"E_score": 0.2865,
+"E_garde": false,
+"S_score": 0.9612,
+"S_garde": false
+},
+{
+"n": 91,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.5466,
+"E_garde": true,
+"S_score": 0.9746,
+"S_garde": true
+},
+{
+"n": 91,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.5065,
+"E_garde": true,
+"S_score": 0.9503,
+"S_garde": false
+},
+{
+"n": 92,
+"type": "c",
+"etiquette": "militaire:forces",
+"E_score": 0.2913,
+"E_garde": false,
+"S_score": 0.8063,
+"S_garde": false
+},
+{
+"n": 92,
+"type": "f",
+"etiquette": "conflit_escalade",
+"E_score": 0.1504,
+"E_garde": false,
+"S_score": 0.7709,
+"S_garde": false
+},
+{
+"n": 93,
+"type": "c",
+"etiquette": "economie-entreprises:dirigeants_entreprise",
+"E_score": 0.346,
+"E_garde": false,
+"S_score": 0.8297,
+"S_garde": false
+},
+{
+"n": 93,
+"type": "f",
+"etiquette": "entreprise",
+"E_score": 0.2614,
+"E_garde": false,
+"S_score": 0.4019,
+"S_garde": false
+},
+{
+"n": 94,
+"type": "c",
+"etiquette": "cycles-biogeochimiques:combustion",
+"E_score": 0.2809,
+"E_garde": false,
+"S_score": 0.3784,
+"S_garde": false
+},
+{
+"n": 96,
+"type": "c",
+"etiquette": "reseaux-humains:ressemblance",
+"E_score": 0.1909,
+"E_garde": false,
+"S_score": 0.1986,
+"S_garde": false
+},
+{
+"n": 97,
+"type": "c",
+"etiquette": "economie-entreprises:entreprises",
+"E_score": 0.0953,
+"E_garde": false,
+"S_score": 0.6907,
+"S_garde": false
+},
+{
+"n": 97,
+"type": "c",
+"etiquette": "reseaux-sociaux:proprietaires_ligne",
+"E_score": 0.1002,
+"E_garde": false,
+"S_score": 0.5852,
+"S_garde": false
+},
+{
+"n": 98,
+"type": "c",
+"etiquette": "politique-americaine:executif",
+"E_score": 0.3037,
+"E_garde": false,
+"S_score": 0.9007,
+"S_garde": false
+},
+{
+"n": 99,
+"type": "c",
+"etiquette": "politique-interieure:gouvernement",
+"E_score": 0.154,
+"E_garde": false,
+"S_score": 0.6173,
+"S_garde": false
+},
+{
+"n": 99,
+"type": "c",
+"etiquette": "politique-interieure:partis",
+"E_score": 0.3029,
+"E_garde": false,
+"S_score": 0.6572,
+"S_garde": false
+},
+{
+"n": 99,
+"type": "f",
+"etiquette": "rencontre",
+"E_score": 0.2796,
+"E_garde": false,
+"S_score": 0.4716,
+"S_garde": false
+},
+{
+"n": 100,
+"type": "c",
+"etiquette": "politique-americaine:elections",
+"E_score": 0.3884,
+"E_garde": false,
+"S_score": 0.2812,
+"S_garde": false
+},
+{
+"n": 100,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.382,
+"E_garde": true,
+"S_score": 0.1029,
+"S_garde": false
+},
+{
+"n": 101,
+"type": "c",
+"etiquette": "politique-americaine:executif",
+"E_score": 0.223,
+"E_garde": false,
+"S_score": 0.9057,
+"S_garde": false
+},
+{
+"n": 101,
+"type": "f",
+"etiquette": "procedure_legislative",
+"E_score": 0.3455,
+"E_garde": true,
+"S_score": 0.7197,
+"S_garde": false
+},
+{
+"n": 103,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.5765,
+"E_garde": true,
+"S_score": 0.9727,
+"S_garde": true
+},
+{
+"n": 103,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.5766,
+"E_garde": true,
+"S_score": 0.9497,
+"S_garde": false
+},
+{
+"n": 104,
+"type": "f",
+"etiquette": "marche_prix",
+"E_score": 0.0982,
+"E_garde": false,
+"S_score": 0.9235,
+"S_garde": false
+},
+{
+"n": 105,
+"type": "c",
+"etiquette": "inflation-mondiale:banques_centrales",
+"E_score": 0.6447,
+"E_garde": true,
+"S_score": 0.5468,
+"S_garde": false
+},
+{
+"n": 106,
+"type": "c",
+"etiquette": "calendriers-echeances:elections",
+"E_score": 0.0577,
+"E_garde": false,
+"S_score": 0.8399,
+"S_garde": false
+},
+{
+"n": 106,
+"type": "c",
+"etiquette": "dirigeants-elus:mandats_succession",
+"E_score": -0.0262,
+"E_garde": false,
+"S_score": 0.8867,
+"S_garde": false
+},
+{
+"n": 106,
+"type": "c",
+"etiquette": "economie-entreprises:entreprises",
+"E_score": -0.0718,
+"E_garde": false,
+"S_score": 0.8964,
+"S_garde": false
+},
+{
+"n": 106,
+"type": "c",
+"etiquette": "politique-interieure:dirigeants",
+"E_score": 0.0753,
+"E_garde": false,
+"S_score": 0.8622,
+"S_garde": false
+},
+{
+"n": 106,
+"type": "c",
+"etiquette": "sciences-techniques:calcul",
+"E_score": 0.0351,
+"E_garde": false,
+"S_score": 0.8622,
+"S_garde": false
+},
+{
+"n": 108,
+"type": "c",
+"etiquette": "competitions-culture:forme",
+"E_score": 0.1251,
+"E_garde": false,
+"S_score": 0.4262,
+"S_garde": false
+},
+{
+"n": 108,
+"type": "c",
+"etiquette": "competitions-culture:public",
+"E_score": 0.0819,
+"E_garde": false,
+"S_score": 0.4115,
+"S_garde": false
+},
+{
+"n": 108,
+"type": "f",
+"etiquette": "sport",
+"E_score": 0.2328,
+"E_garde": false,
+"S_score": 0.5204,
+"S_garde": false
+},
+{
+"n": 109,
+"type": "c",
+"etiquette": "dirigeants-elus:executifs",
+"E_score": 0.3873,
+"E_garde": false,
+"S_score": 0.3775,
+"S_garde": false
+},
+{
+"n": 109,
+"type": "c",
+"etiquette": "partis-politiques:droite_radicale_populiste",
+"E_score": 0.3944,
+"E_garde": false,
+"S_score": 0.401,
+"S_garde": false
+},
+{
+"n": 110,
+"type": "c",
+"etiquette": "militaire:alliances",
+"E_score": 0.5827,
+"E_garde": true,
+"S_score": 0.7099,
+"S_garde": false
+},
+{
+"n": 111,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.5291,
+"E_garde": true,
+"S_score": 0.9737,
+"S_garde": true
+},
+{
+"n": 111,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.5329,
+"E_garde": true,
+"S_score": 0.9467,
+"S_garde": false
+},
+{
+"n": 112,
+"type": "c",
+"etiquette": "medias-diffusion:geants_mango",
+"E_score": 0.186,
+"E_garde": false,
+"S_score": 0.257,
+"S_garde": false
+},
+{
+"n": 112,
+"type": "c",
+"etiquette": "sciences-techniques:ia",
+"E_score": -0.0428,
+"E_garde": false,
+"S_score": 0.0859,
+"S_garde": false
+},
+{
+"n": 112,
+"type": "f",
+"etiquette": "justice",
+"E_score": 0.1039,
+"E_garde": false,
+"S_score": 0.097,
+"S_garde": false
+},
+{
+"n": 114,
+"type": "c",
+"etiquette": "economie-entreprises:dirigeants_entreprise",
+"E_score": 0.1074,
+"E_garde": false,
+"S_score": 0.8427,
+"S_garde": false
+},
+{
+"n": 115,
+"type": "c",
+"etiquette": "medias-diffusion:geants_mango",
+"E_score": 0.0836,
+"E_garde": false,
+"S_score": 0.695,
+"S_garde": false
+},
+{
+"n": 116,
+"type": "c",
+"etiquette": "sciences-techniques:ia",
+"E_score": -0.119,
+"E_garde": false,
+"S_score": 0.3416,
+"S_garde": false
+},
+{
+"n": 116,
+"type": "c",
+"etiquette": "sciences-techniques:sorties_modeles",
+"E_score": -0.0667,
+"E_garde": false,
+"S_score": 0.3381,
+"S_garde": false
+},
+{
+"n": 116,
+"type": "f",
+"etiquette": "technologie_ia",
+"E_score": 0.1761,
+"E_garde": false,
+"S_score": 0.3346,
+"S_garde": false
+},
+{
+"n": 117,
+"type": "c",
+"etiquette": "dirigeants-elus:executifs",
+"E_score": 0.241,
+"E_garde": false,
+"S_score": 0.7454,
+"S_garde": false
+},
+{
+"n": 119,
+"type": "c",
+"etiquette": "economie-entreprises:entreprises",
+"E_score": -0.0011,
+"E_garde": false,
+"S_score": 0.8054,
+"S_garde": false
+},
+{
+"n": 119,
+"type": "c",
+"etiquette": "sciences-techniques:calcul",
+"E_score": 0.0621,
+"E_garde": false,
+"S_score": 0.7932,
+"S_garde": false
+},
+{
+"n": 119,
+"type": "f",
+"etiquette": "technologie_ia",
+"E_score": 0.1227,
+"E_garde": false,
+"S_score": 0.6827,
+"S_garde": false
+},
+{
+"n": 120,
+"type": "c",
+"etiquette": "economie-entreprises:dirigeants_entreprise",
+"E_score": 0.0374,
+"E_garde": false,
+"S_score": 0.553,
+"S_garde": false
+},
+{
+"n": 120,
+"type": "c",
+"etiquette": "economie-entreprises:entreprises",
+"E_score": 0.0651,
+"E_garde": false,
+"S_score": 0.5704,
+"S_garde": false
+},
+{
+"n": 120,
+"type": "c",
+"etiquette": "sciences-techniques:calcul",
+"E_score": 0.0552,
+"E_garde": false,
+"S_score": 0.597,
+"S_garde": false
+},
+{
+"n": 120,
+"type": "f",
+"etiquette": "technologie_ia",
+"E_score": -0.0341,
+"E_garde": false,
+"S_score": 0.5652,
+"S_garde": false
+},
+{
+"n": 121,
+"type": "c",
+"etiquette": "guerre-levant:liban",
+"E_score": 0.5873,
+"E_garde": true,
+"S_score": 0.8199,
+"S_garde": false
+},
+{
+"n": 122,
+"type": "c",
+"etiquette": "economie-entreprises:entreprises",
+"E_score": 0.1492,
+"E_garde": false,
+"S_score": 0.903,
+"S_garde": false
+},
+{
+"n": 122,
+"type": "c",
+"etiquette": "sciences-techniques:calcul",
+"E_score": 0.2225,
+"E_garde": false,
+"S_score": 0.8358,
+"S_garde": false
+},
+{
+"n": 122,
+"type": "f",
+"etiquette": "action_executive",
+"E_score": 0.0814,
+"E_garde": false,
+"S_score": 0.7827,
+"S_garde": false
+},
+{
+"n": 124,
+"type": "c",
+"etiquette": "elections-amerique-latine:scrutins",
+"E_score": 0.2405,
+"E_garde": false,
+"S_score": 0.5757,
+"S_garde": false
+},
+{
+"n": 124,
+"type": "c",
+"etiquette": "partis-politiques:gauche_sociale_democrate",
+"E_score": 0.072,
+"E_garde": false,
+"S_score": 0.7377,
+"S_garde": false
+},
+{
+"n": 124,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.2132,
+"E_garde": false,
+"S_score": 0.6735,
+"S_garde": false
+},
+{
+"n": 126,
+"type": "c",
+"etiquette": "politique-americaine:executif",
+"E_score": 0.3565,
+"E_garde": false,
+"S_score": 0.5587,
+"S_garde": false
+},
+{
+"n": 127,
+"type": "f",
+"etiquette": "sport",
+"E_score": 0.1842,
+"E_garde": false,
+"S_score": 0.942,
+"S_garde": false
+},
+{
+"n": 128,
+"type": "c",
+"etiquette": "epidemies:agent",
+"E_score": 0.3964,
+"E_garde": false,
+"S_score": 0.8201,
+"S_garde": false
+},
+{
+"n": 128,
+"type": "f",
+"etiquette": "sante_epidemie",
+"E_score": 0.4151,
+"E_garde": true,
+"S_score": 0.7268,
+"S_garde": false
+},
+{
+"n": 129,
+"type": "c",
+"etiquette": "competitions-culture:forme",
+"E_score": 0.2129,
+"E_garde": false,
+"S_score": 0.8378,
+"S_garde": false
+},
+{
+"n": 129,
+"type": "c",
+"etiquette": "competitions-culture:public",
+"E_score": 0.1945,
+"E_garde": false,
+"S_score": 0.8413,
+"S_garde": false
+},
+{
+"n": 130,
+"type": "c",
+"etiquette": "politique-americaine:congres",
+"E_score": 0.3101,
+"E_garde": false,
+"S_score": 0.7744,
+"S_garde": false
+},
+{
+"n": 130,
+"type": "f",
+"etiquette": "procedure_legislative",
+"E_score": 0.0421,
+"E_garde": false,
+"S_score": 0.6831,
+"S_garde": false
+},
+{
+"n": 131,
+"type": "c",
+"etiquette": "economie-entreprises:dirigeants_entreprise",
+"E_score": 0.1385,
+"E_garde": false,
+"S_score": 0.8024,
+"S_garde": false
+},
+{
+"n": 131,
+"type": "c",
+"etiquette": "economie-entreprises:entreprises",
+"E_score": 0.0735,
+"E_garde": false,
+"S_score": 0.8288,
+"S_garde": false
+},
+{
+"n": 131,
+"type": "c",
+"etiquette": "iran-nucleaire:etats_unis",
+"E_score": 0.1619,
+"E_garde": false,
+"S_score": 0.6566,
+"S_garde": false
+},
+{
+"n": 131,
+"type": "c",
+"etiquette": "sciences-techniques:calcul",
+"E_score": 0.0644,
+"E_garde": false,
+"S_score": 0.7192,
+"S_garde": false
+},
+{
+"n": 131,
+"type": "f",
+"etiquette": "procedure_legislative",
+"E_score": 0.0421,
+"E_garde": false,
+"S_score": 0.6005,
+"S_garde": false
+},
+{
+"n": 133,
+"type": "c",
+"etiquette": "inflation-mondiale:budget",
+"E_score": 0.5066,
+"E_garde": false,
+"S_score": 0.6597,
+"S_garde": false
+},
+{
+"n": 134,
+"type": "c",
+"etiquette": "militaire:arsenaux_nucleaires",
+"E_score": 0.3511,
+"E_garde": false,
+"S_score": 0.9241,
+"S_garde": false
+},
+{
+"n": 134,
+"type": "c",
+"etiquette": "non-proliferation:dissuasion",
+"E_score": 0.1177,
+"E_garde": false,
+"S_score": 0.9523,
+"S_garde": false
+},
+{
+"n": 134,
+"type": "c",
+"etiquette": "non-proliferation:etats_du_seuil",
+"E_score": -0.0156,
+"E_garde": false,
+"S_score": 0.9504,
+"S_garde": false
+},
+{
+"n": 135,
+"type": "c",
+"etiquette": "medias-diffusion:jeux_video",
+"E_score": 0.2342,
+"E_garde": false,
+"S_score": 0.0932,
+"S_garde": false
+},
+{
+"n": 136,
+"type": "c",
+"etiquette": "economie-entreprises:dirigeants_entreprise",
+"E_score": 0.1207,
+"E_garde": false,
+"S_score": 0.9048,
+"S_garde": false
+},
+{
+"n": 136,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.2169,
+"E_garde": false,
+"S_score": 0.8281,
+"S_garde": false
+},
+{
+"n": 137,
+"type": "c",
+"etiquette": "politique-interieure:regime",
+"E_score": 0.1838,
+"E_garde": false,
+"S_score": 0.4715,
+"S_garde": false
+},
+{
+"n": 138,
+"type": "c",
+"etiquette": "economie-entreprises:entreprises",
+"E_score": -0.0065,
+"E_garde": false,
+"S_score": 0.4845,
+"S_garde": false
+},
+{
+"n": 138,
+"type": "c",
+"etiquette": "sciences-techniques:calcul",
+"E_score": 0.0171,
+"E_garde": false,
+"S_score": 0.4524,
+"S_garde": false
+},
+{
+"n": 138,
+"type": "f",
+"etiquette": "technologie_ia",
+"E_score": 0.1389,
+"E_garde": false,
+"S_score": 0.1575,
+"S_garde": false
+},
+{
+"n": 139,
+"type": "c",
+"etiquette": "infrastructures-critiques:attaques",
+"E_score": 0.5144,
+"E_garde": true,
+"S_score": 0.9206,
+"S_garde": false
+},
+{
+"n": 139,
+"type": "c",
+"etiquette": "sciences-techniques:ia",
+"E_score": 0.1438,
+"E_garde": false,
+"S_score": 0.821,
+"S_garde": false
+},
+{
+"n": 139,
+"type": "f",
+"etiquette": "technologie_ia",
+"E_score": 0.2522,
+"E_garde": false,
+"S_score": 0.843,
+"S_garde": false
+},
+{
+"n": 140,
+"type": "c",
+"etiquette": "inflation-mondiale:prix_conso",
+"E_score": 0.2741,
+"E_garde": false,
+"S_score": 0.2705,
+"S_garde": false
+},
+{
+"n": 140,
+"type": "f",
+"etiquette": "marche_prix",
+"E_score": 0.2651,
+"E_garde": false,
+"S_score": 0.1842,
+"S_garde": false
+},
+{
+"n": 141,
+"type": "f",
+"etiquette": "accord_general",
+"E_score": 0.04,
+"E_garde": false,
+"S_score": 0.2892,
+"S_garde": false
+},
+{
+"n": 142,
+"type": "c",
+"etiquette": "medias-diffusion:geants_mango",
+"E_score": 0.2586,
+"E_garde": false,
+"S_score": 0.923,
+"S_garde": false
+},
+{
+"n": 142,
+"type": "c",
+"etiquette": "sciences-techniques:sorties_modeles",
+"E_score": 0.1164,
+"E_garde": false,
+"S_score": 0.8816,
+"S_garde": false
+},
+{
+"n": 142,
+"type": "f",
+"etiquette": "technologie_ia",
+"E_score": 0.2825,
+"E_garde": false,
+"S_score": 0.9309,
+"S_garde": false
+},
+{
+"n": 144,
+"type": "c",
+"etiquette": "calendriers-echeances:elections",
+"E_score": 0.2439,
+"E_garde": false,
+"S_score": 0.6976,
+"S_garde": false
+},
+{
+"n": 144,
+"type": "c",
+"etiquette": "politique-interieure:partis",
+"E_score": 0.3933,
+"E_garde": false,
+"S_score": 0.7903,
+"S_garde": false
+},
+{
+"n": 145,
+"type": "c",
+"etiquette": "transports-villes:transports_publics",
+"E_score": 0.1042,
+"E_garde": false,
+"S_score": 0.5382,
+"S_garde": false
+},
+{
+"n": 145,
+"type": "f",
+"etiquette": "justice",
+"E_score": -0.0697,
+"E_garde": false,
+"S_score": 0.6247,
+"S_garde": false
+},
+{
+"n": 146,
+"type": "c",
+"etiquette": "information-cyber:plateformes",
+"E_score": 0.1225,
+"E_garde": false,
+"S_score": 0.3237,
+"S_garde": false
+},
+{
+"n": 146,
+"type": "c",
+"etiquette": "medias-diffusion:plateformes_sociales",
+"E_score": 0.078,
+"E_garde": false,
+"S_score": 0.4541,
+"S_garde": false
+},
+{
+"n": 146,
+"type": "c",
+"etiquette": "reseaux-sociaux:plateformes",
+"E_score": 0.1567,
+"E_garde": false,
+"S_score": 0.2302,
+"S_garde": false
+},
+{
+"n": 147,
+"type": "c",
+"etiquette": "competitions-culture:forme",
+"E_score": 0.2776,
+"E_garde": false,
+"S_score": 0.5885,
+"S_garde": false
+},
+{
+"n": 147,
+"type": "c",
+"etiquette": "competitions-culture:public",
+"E_score": 0.2812,
+"E_garde": false,
+"S_score": 0.6386,
+"S_garde": false
+},
+{
+"n": 147,
+"type": "f",
+"etiquette": "sport",
+"E_score": 0.2572,
+"E_garde": false,
+"S_score": 0.6799,
+"S_garde": false
+},
+{
+"n": 148,
+"type": "c",
+"etiquette": "inflation-mondiale:budget",
+"E_score": 0.5274,
+"E_garde": true,
+"S_score": 0.5093,
+"S_garde": false
+},
+{
+"n": 149,
+"type": "c",
+"etiquette": "corps-humain:nutrition",
+"E_score": 0.4628,
+"E_garde": false,
+"S_score": 0.4633,
+"S_garde": false
+},
+{
+"n": 150,
+"type": "c",
+"etiquette": "economie-entreprises:entreprises",
+"E_score": 0.0947,
+"E_garde": false,
+"S_score": 0.9153,
+"S_garde": false
+},
+{
+"n": 150,
+"type": "c",
+"etiquette": "sciences-techniques:calcul",
+"E_score": -0.055,
+"E_garde": false,
+"S_score": 0.8526,
+"S_garde": false
+},
+{
+"n": 152,
+"type": "c",
+"etiquette": "economie-entreprises:dirigeants_entreprise",
+"E_score": 0.1967,
+"E_garde": false,
+"S_score": 0.9233,
+"S_garde": false
+},
+{
+"n": 152,
+"type": "c",
+"etiquette": "economie-entreprises:entreprises",
+"E_score": 0.1512,
+"E_garde": false,
+"S_score": 0.933,
+"S_garde": false
+},
+{
+"n": 152,
+"type": "c",
+"etiquette": "sciences-techniques:calcul",
+"E_score": -0.0017,
+"E_garde": false,
+"S_score": 0.9155,
+"S_garde": false
+},
+{
+"n": 152,
+"type": "f",
+"etiquette": "election",
+"E_score": -0.0195,
+"E_garde": false,
+"S_score": 0.833,
+"S_garde": false
+},
+{
+"n": 154,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.5425,
+"E_garde": true,
+"S_score": 0.9757,
+"S_garde": true
+},
+{
+"n": 154,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.5183,
+"E_garde": true,
+"S_score": 0.9517,
+"S_garde": false
+},
+{
+"n": 155,
+"type": "f",
+"etiquette": "autorisation_reglementaire",
+"E_score": 0.0792,
+"E_garde": false,
+"S_score": 0.2711,
+"S_garde": false
+},
+{
+"n": 157,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.5604,
+"E_garde": true,
+"S_score": 0.9896,
+"S_garde": true
+},
+{
+"n": 157,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.5788,
+"E_garde": true,
+"S_score": 0.974,
+"S_garde": false
+},
+{
+"n": 158,
+"type": "c",
+"etiquette": "medias-diffusion:geants_mango",
+"E_score": 0.0869,
+"E_garde": false,
+"S_score": 0.4865,
+"S_garde": false
+},
+{
+"n": 159,
+"type": "c",
+"etiquette": "humain:nous_eux",
+"E_score": 0.1253,
+"E_garde": false,
+"S_score": 0.403,
+"S_garde": false
+},
+{
+"n": 159,
+"type": "c",
+"etiquette": "psyche:identite_estime",
+"E_score": 0.1376,
+"E_garde": false,
+"S_score": 0.2572,
+"S_garde": false
+},
+{
+"n": 160,
+"type": "c",
+"etiquette": "asie-du-sud:pakistan_interieur",
+"E_score": 0.2926,
+"E_garde": false,
+"S_score": 0.301,
+"S_garde": false
+},
+{
+"n": 161,
+"type": "f",
+"etiquette": "accord_general",
+"E_score": 0.134,
+"E_garde": false,
+"S_score": 0.2971,
+"S_garde": false
+},
+{
+"n": 163,
+"type": "c",
+"etiquette": "economie-entreprises:dirigeants_entreprise",
+"E_score": -0.0323,
+"E_garde": false,
+"S_score": 0.9641,
+"S_garde": false
+},
+{
+"n": 164,
+"type": "f",
+"etiquette": "justice",
+"E_score": 0.2369,
+"E_garde": false,
+"S_score": 0.9548,
+"S_garde": false
+},
+{
+"n": 165,
+"type": "c",
+"etiquette": "politique-americaine:executif",
+"E_score": 0.2886,
+"E_garde": false,
+"S_score": 0.9,
+"S_garde": false
+},
+{
+"n": 166,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.5766,
+"E_garde": true,
+"S_score": 0.9438,
+"S_garde": false
+},
+{
+"n": 166,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.5453,
+"E_garde": true,
+"S_score": 0.8872,
+"S_garde": false
+},
+{
+"n": 167,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.6083,
+"E_garde": true,
+"S_score": 0.9502,
+"S_garde": false
+},
+{
+"n": 167,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.5894,
+"E_garde": true,
+"S_score": 0.8832,
+"S_garde": false
+},
+{
+"n": 168,
+"type": "c",
+"etiquette": "militaire:technologies",
+"E_score": 0.5866,
+"E_garde": true,
+"S_score": 0.1515,
+"S_garde": false
+},
+{
+"n": 169,
+"type": "c",
+"etiquette": "sciences-techniques:sorties_modeles",
+"E_score": -0.0225,
+"E_garde": false,
+"S_score": 0.3955,
+"S_garde": false
+},
+{
+"n": 169,
+"type": "f",
+"etiquette": "technologie_ia",
+"E_score": 0.1332,
+"E_garde": false,
+"S_score": 0.32,
+"S_garde": false
+},
+{
+"n": 170,
+"type": "c",
+"etiquette": "economie-entreprises:entreprises",
+"E_score": 0.0669,
+"E_garde": false,
+"S_score": 0.2785,
+"S_garde": false
+},
+{
+"n": 170,
+"type": "c",
+"etiquette": "sciences-techniques:calcul",
+"E_score": 0.0476,
+"E_garde": false,
+"S_score": 0.3624,
+"S_garde": false
+},
+{
+"n": 172,
+"type": "f",
+"etiquette": "conflit_escalade",
+"E_score": 0.1407,
+"E_garde": false,
+"S_score": 0.5914,
+"S_garde": false
+},
+{
+"n": 173,
+"type": "c",
+"etiquette": "calendriers-echeances:dates_limites",
+"E_score": 0.0721,
+"E_garde": false,
+"S_score": 0.3297,
+"S_garde": false
+},
+{
+"n": 173,
+"type": "c",
+"etiquette": "calendriers-echeances:elections",
+"E_score": 0.3285,
+"E_garde": false,
+"S_score": 0.4165,
+"S_garde": false
+},
+{
+"n": 173,
+"type": "c",
+"etiquette": "dirigeants-elus:popularite",
+"E_score": 0.166,
+"E_garde": false,
+"S_score": 0.4427,
+"S_garde": false
+},
+{
+"n": 173,
+"type": "c",
+"etiquette": "humain:opinion_publique",
+"E_score": 0.2526,
+"E_garde": false,
+"S_score": 0.4898,
+"S_garde": false
+},
+{
+"n": 173,
+"type": "c",
+"etiquette": "politique-americaine:elections",
+"E_score": 0.4749,
+"E_garde": false,
+"S_score": 0.5346,
+"S_garde": false
+},
+{
+"n": 173,
+"type": "c",
+"etiquette": "politique-americaine:tribunaux",
+"E_score": 0.4819,
+"E_garde": false,
+"S_score": 0.5421,
+"S_garde": false
+},
+{
+"n": 173,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.3639,
+"E_garde": true,
+"S_score": 0.4261,
+"S_garde": false
+},
+{
+"n": 174,
+"type": "c",
+"etiquette": "economie-entreprises:dirigeants_entreprise",
+"E_score": 0.029,
+"E_garde": false,
+"S_score": 0.8392,
+"S_garde": false
+},
+{
+"n": 175,
+"type": "c",
+"etiquette": "organisations-internationales:justice_internationale",
+"E_score": 0.3196,
+"E_garde": false,
+"S_score": 0.7602,
+"S_garde": false
+},
+{
+"n": 175,
+"type": "f",
+"etiquette": "accord_general",
+"E_score": 0.0572,
+"E_garde": false,
+"S_score": 0.5941,
+"S_garde": false
+},
+{
+"n": 176,
+"type": "f",
+"etiquette": "marche_prix",
+"E_score": 0.0711,
+"E_garde": false,
+"S_score": 0.4964,
+"S_garde": false
+},
+{
+"n": 177,
+"type": "c",
+"etiquette": "asie-du-sud:bangladesh",
+"E_score": 0.3209,
+"E_garde": false,
+"S_score": 0.8302,
+"S_garde": false
+},
+{
+"n": 178,
+"type": "c",
+"etiquette": "militaire:alliances",
+"E_score": 0.526,
+"E_garde": true,
+"S_score": 0.6765,
+"S_garde": false
+},
+{
+"n": 179,
+"type": "c",
+"etiquette": "information-cyber:plateformes",
+"E_score": 0.0821,
+"E_garde": false,
+"S_score": 0.1106,
+"S_garde": false
+},
+{
+"n": 179,
+"type": "c",
+"etiquette": "medias-diffusion:plateformes_sociales",
+"E_score": 0.1347,
+"E_garde": false,
+"S_score": 0.1007,
+"S_garde": false
+},
+{
+"n": 179,
+"type": "c",
+"etiquette": "reseaux-sociaux:plateformes",
+"E_score": 0.1619,
+"E_garde": false,
+"S_score": 0.103,
+"S_garde": false
+},
+{
+"n": 180,
+"type": "c",
+"etiquette": "politique-americaine:executif",
+"E_score": 0.1859,
+"E_garde": false,
+"S_score": 0.58,
+"S_garde": false
+},
+{
+"n": 181,
+"type": "c",
+"etiquette": "economie-entreprises:agriculture",
+"E_score": 0.3556,
+"E_garde": false,
+"S_score": 0.482,
+"S_garde": false
+},
+{
+"n": 182,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.56,
+"E_garde": true,
+"S_score": 0.1667,
+"S_garde": false
+},
+{
+"n": 183,
+"type": "c",
+"etiquette": "dette-emergents:gisements",
+"E_score": -0.0442,
+"E_garde": false,
+"S_score": 0.9947,
+"S_garde": true
+},
+{
+"n": 185,
+"type": "c",
+"etiquette": "sciences-techniques:ia",
+"E_score": 0.1637,
+"E_garde": false,
+"S_score": 0.3638,
+"S_garde": false
+},
+{
+"n": 185,
+"type": "f",
+"etiquette": "technologie_ia",
+"E_score": 0.1196,
+"E_garde": false,
+"S_score": 0.3532,
+"S_garde": false
+},
+{
+"n": 186,
+"type": "c",
+"etiquette": "politique-interieure:elections",
+"E_score": 0.5221,
+"E_garde": true,
+"S_score": 0.9828,
+"S_garde": true
+},
+{
+"n": 186,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.5552,
+"E_garde": true,
+"S_score": 0.9637,
+"S_garde": false
+},
+{
+"n": 188,
+"type": "c",
+"etiquette": "economie-entreprises:entreprises",
+"E_score": 0.2998,
+"E_garde": false,
+"S_score": 0.7727,
+"S_garde": false
+},
+{
+"n": 189,
+"type": "f",
+"etiquette": "rencontre",
+"E_score": 0.2934,
+"E_garde": false,
+"S_score": 0.2176,
+"S_garde": false
+},
+{
+"n": 190,
+"type": "c",
+"etiquette": "guerre-levant:israel",
+"E_score": 0.23,
+"E_garde": false,
+"S_score": 0.8404,
+"S_garde": false
+},
+{
+"n": 190,
+"type": "f",
+"etiquette": "accord_general",
+"E_score": 0.3418,
+"E_garde": true,
+"S_score": 0.5449,
+"S_garde": false
+},
+{
+"n": 191,
+"type": "c",
+"etiquette": "crises-bancaires:marches",
+"E_score": 0.0905,
+"E_garde": false,
+"S_score": 0.8865,
+"S_garde": false
+},
+{
+"n": 191,
+"type": "f",
+"etiquette": "marche_prix",
+"E_score": 0.0969,
+"E_garde": false,
+"S_score": 0.6213,
+"S_garde": false
+},
+{
+"n": 192,
+"type": "c",
+"etiquette": "calendriers-echeances:elections",
+"E_score": 0.4302,
+"E_garde": false,
+"S_score": 0.622,
+"S_garde": false
+},
+{
+"n": 192,
+"type": "c",
+"etiquette": "politique-interieure:partis",
+"E_score": 0.3995,
+"E_garde": false,
+"S_score": 0.6777,
+"S_garde": false
+},
+{
+"n": 192,
+"type": "f",
+"etiquette": "election",
+"E_score": 0.5046,
+"E_garde": true,
+"S_score": 0.3729,
+"S_garde": false
+},
+{
+"n": 193,
+"type": "c",
+"etiquette": "asie-du-nord-est:coree_du_nord",
+"E_score": 0.3887,
+"E_garde": false,
+"S_score": 0.1604,
+"S_garde": false
+},
+{
+"n": 194,
+"type": "c",
+"etiquette": "information-cyber:plateformes",
+"E_score": 0.0648,
+"E_garde": false,
+"S_score": 0.3018,
+"S_garde": false
+},
+{
+"n": 194,
+"type": "c",
+"etiquette": "medias-diffusion:plateformes_sociales",
+"E_score": 0.1378,
+"E_garde": false,
+"S_score": 0.4399,
+"S_garde": false
+},
+{
+"n": 194,
+"type": "c",
+"etiquette": "reseaux-sociaux:plateformes",
+"E_score": 0.001,
+"E_garde": false,
+"S_score": 0.1735,
+"S_garde": false
+},
+{
+"n": 195,
+"type": "f",
+"etiquette": "procedure_legislative",
+"E_score": 0.4383,
+"E_garde": true,
+"S_score": 0.1389,
+"S_garde": false
+},
+{
+"n": 197,
+"type": "c",
+"etiquette": "competitions-culture:forme",
+"E_score": 0.4249,
+"E_garde": false,
+"S_score": 0.6074,
+"S_garde": false
+},
+{
+"n": 197,
+"type": "c",
+"etiquette": "competitions-culture:public",
+"E_score": 0.418,
+"E_garde": false,
+"S_score": 0.666,
+"S_garde": false
+},
+{
+"n": 198,
+"type": "c",
+"etiquette": "eau-douce-potable:acces",
+"E_score": 0.3853,
+"E_garde": false,
+"S_score": 0.0484,
+"S_garde": false
+},
+{
+"n": 198,
+"type": "c",
+"etiquette": "eau-douce-potable:qualite",
+"E_score": 0.4069,
+"E_garde": false,
+"S_score": 0.0386,
+"S_garde": false
+},
+{
+"n": 199,
+"type": "c",
+"etiquette": "russie-ukraine:negociations",
+"E_score": 0.0596,
+"E_garde": false,
+"S_score": 0.0326,
+"S_garde": false
+},
+{
+"n": 199,
+"type": "f",
+"etiquette": "rencontre",
+"E_score": 0.2587,
+"E_garde": false,
+"S_score": 0.0433,
+"S_garde": false
+},
+{
+"n": 200,
+"type": "c",
+"etiquette": "russie-ukraine:negociations",
+"E_score": 0.1558,
+"E_garde": false,
+"S_score": 0.5832,
+"S_garde": false
+},
+{
+"n": 200,
+"type": "f",
+"etiquette": "rencontre",
+"E_score": 0.4119,
+"E_garde": true,
+"S_score": 0.8,
+"S_garde": false
+}
+]
+}
