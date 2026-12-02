@@ -1,0 +1,4206 @@
+{
+"seuil": [
+{
+"n": 1,
+"id": "kalshi:KXMIDTERMMOV-MISEND-P9",
+"seuil": 9,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "points de marge"
+},
+{
+"n": 2,
+"id": "polymarket:0xcd982f93bb3c9a1374d65092073433882123fce423725a01687910a86437ef43",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 3,
+"id": "polymarket:0x08f1d018dc73d4df073a64f7184ab77aff8a977c076e28383a65394668a39be9",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 4,
+"id": "polymarket:0x901069e588e30db185e9f45a2ce935083cf6123b8e265e33bc5404da98af30b2",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 5,
+"id": "polymarket:0x22940303dcf84c7f3a9b51389f6ebdc81c9bdb2e8c5dc1d86eeefd38f3040118",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 6,
+"id": "polymarket:0x0930db235e4eb0cb69f426cafb2fab3c41b686315cf498661261a6da0b8b4050",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 7,
+"id": "polymarket:0xf8ce0003ad658f06891e30bea1da4ad188884cdd933367099c8d121ea671bbd6",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 8,
+"id": "polymarket:0x05297f854d3b757d5e51a1a29c7f225a80b14b2a161d6b7f9a61677da7a80ced",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 9,
+"id": "polymarket:0xb90a585d0af393cc034eb1f506cb6630e4f98003763dcf6e97cc8031eac9cdf3",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "second-largest : rang en toutes lettres"
+},
+{
+"n": 10,
+"id": "manifold:LZAEp8dzpU",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 11,
+"id": "manifold:9qO6y9sEId",
+"seuil": 20,
+"sens": "au-dessous",
+"unite": "nombre",
+"note": "top 20"
+},
+{
+"n": 12,
+"id": "polymarket:0x777c36cb439b5a8cf54d2449c2d355f91fc50d7c076caad4deaf97c749489392",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 13,
+"id": "manifold:HxnNfufb0ENJcC3xGiIT",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "$300M dans le titre, pas un seuil d issue"
+},
+{
+"n": 14,
+"id": "manifold:p5usQPdOgZ",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "majorite absolue sans nombre"
+},
+{
+"n": 15,
+"id": "kalshi:KXSPACEXCOUNT-26NOV-7",
+"seuil": 7,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 16,
+"id": "polymarket:0x7a3227795ce17d9cc5378a9b373d6defd4b25112206531e0c7768f6092002410",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 17,
+"id": "polymarket:0x289c1823ed88a95d06330388d45ecc15997e942d273ab78aa91641fb58a81034",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 18,
+"id": "manifold:MWUDXNroXZcJFog8krls",
+"seuil": 24,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ">24 h"
+},
+{
+"n": 19,
+"id": "kalshi:KXPAYROLLS-26SEP-T125000",
+"seuil": 125000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 20,
+"id": "kalshi:KXBTCMINMON-BTC-26NOV30-6000000",
+"seuil": 60000,
+"sens": "au-dessous",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 21,
+"id": "polymarket:0xe70dc5791fd703624bdd33fbdd6c4374bf51723c4c5e2fb88ee87857dc72d762",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 22,
+"id": "kalshi:KXREDISTRICTING-26-WI",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 23,
+"id": "kalshi:KXCBDSWISS-26DEC10-H25",
+"seuil": 1,
+"sens": "egal_ou_intervalle",
+"unite": "points_de_base",
+"note": "intervalle 1-25 bps"
+},
+{
+"n": 24,
+"id": "manifold:RnhZWlGiFTTfqFPZDVu4",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 25,
+"id": "kalshi:KXARBROILER-27APR30-T8.2",
+"seuil": 8200000000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "livres"
+},
+{
+"n": 26,
+"id": "polymarket:0xcccfebac7f864e5336935b6ed4069ccebffc66a8e714151f13408e67f461d329",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 27,
+"id": "manifold:Aq0fpwzynKhRNw0Dxkld",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 28,
+"id": "polymarket:0x796f36313d1142d739eafc84298b81832a1fa0efd4d332fdc7f03a9a906ff012",
+"seuil": 800000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": "FDV"
+},
+{
+"n": 29,
+"id": "kalshi:KXGRAMMYNOMAOTY-69-DAN",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "69e edition"
+},
+{
+"n": 30,
+"id": "polymarket:0x2dcbc71a3f8108936e768b503d565fbda7a644b2a0bd9ed45f74982a2bb11fba",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 31,
+"id": "manifold:ZkT8UYLu356zdHGRjRqR",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 32,
+"id": "manifold:ZWa0ogDGqNWnRvteipxl",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 33,
+"id": "kalshi:KXWTI-26NOV03-T107.99",
+"seuil": 107.99,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 34,
+"id": "manifold:k3SOdZZ2KH9rIFjIxCQk",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 35,
+"id": "polymarket:0xdeb647fdf84101019b915355e56168e6f629e2399763b2c32f86ce63476d8252",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 36,
+"id": "manifold:Ln2Z5cdzSP",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 37,
+"id": "polymarket:0xb3b24ff2b2a904eb0904d5d31518e127c1c5c1493d75f68cb276ecb4b108395f",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 38,
+"id": "polymarket:0x375409bc5eeeff961e82b479caeccc20f33d15738e5bce1186d628aa3d9dfb1f",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 39,
+"id": "manifold:uO5l6ytI9C",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 40,
+"id": "polymarket:0x98c266979031b3ee6c87ea5b8b671be0e242e13f9be4c123ff2c21ef46ff62c3",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 41,
+"id": "manifold:ygVTjZRGDZvp0EQJ1L53",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 42,
+"id": "kalshi:KXWVCOAL-27APR01-T80",
+"seuil": 80000000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "short tons"
+},
+{
+"n": 43,
+"id": "polymarket:0xb19a95b81af946052b313b0f48318ddaba0244ee096ca4f3b0d344e0191d6a6f",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "46e edition"
+},
+{
+"n": 44,
+"id": "kalshi:KXFEDDECISION-26DEC-H25",
+"seuil": 25,
+"sens": "egal_ou_intervalle",
+"unite": "points_de_base",
+"note": "hausse de 25 bps sans +"
+},
+{
+"n": 45,
+"id": "kalshi:KXHOUSERACE-TX23-26-R",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 46,
+"id": "kalshi:HOUSEMI7-26-D",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 47,
+"id": "manifold:OOCSDoOqW0H62UtrhYST",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 48,
+"id": "kalshi:KXCTCA-27FEBCOMP-0",
+"seuil": 0,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 49,
+"id": "kalshi:KXCPIYOY-26NOV-T3.8",
+"seuil": 3.8,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 50,
+"id": "manifold:nyyupACZLR",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 51,
+"id": "manifold:tL9A58CuLS",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 52,
+"id": "polymarket:0x4089fc518d41f586ed7130a32481e974146d860d47000cd5e13bc1e9c69c3e36",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 53,
+"id": "kalshi:HOUSENC1-26-D",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 54,
+"id": "manifold:pUncsZnp2u",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 55,
+"id": "manifold:dLCR20Ic6c",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 56,
+"id": "polymarket:0x7dd03775ae64ca4da06121fd75397e3a16cd54bd02a52faee8c22799e34b8458",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "98e edition"
+},
+{
+"n": 57,
+"id": "kalshi:KXMIDTERMMOV-OHGOVD-P3",
+"seuil": 3,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "points de marge"
+},
+{
+"n": 58,
+"id": "manifold:669hZEhLlN",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 59,
+"id": "manifold:h8nzsLSnUl",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 60,
+"id": "kalshi:KXWIMFGEMP-27APR30-T447500",
+"seuil": 447500,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 61,
+"id": "manifold:REC5CnSSSz",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 62,
+"id": "polymarket:0xd9121fe8396b86e4a35fcc812f1ff2699ecf4ccfad909dfba7b269f413d7ee84",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 63,
+"id": "polymarket:0xd9fb1184af0064e5e34b129f5b79afa5a17b7e32f2953ab05efed82315fee6d4",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 64,
+"id": "polymarket:0x190ac165e768e2f4169e79874d7671edd551c4c0a6ab4d4f07f16a2cae903f3b",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "third en toutes lettres"
+},
+{
+"n": 65,
+"id": "polymarket:0xcfc6e088b78e695e831e094f7aa1197c16b2436e5984b12fb9286361804b8e1b",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 66,
+"id": "polymarket:0xcc59c2569d30b4b86993f3ff17bb900fffc56e7d98f1a5b02793fc9c133db99a",
+"seuil": 300000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": "FDV"
+},
+{
+"n": 67,
+"id": "manifold:dOtAqyLE22",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 68,
+"id": "polymarket:0xf8b730810252255fa217a2828b46b7a3c0ed63b702c817461270ce9e65b5ec25",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 69,
+"id": "manifold:EP58QE55q6",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 70,
+"id": "kalshi:KXNFLWINS-27DET-12",
+"seuil": 12,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 71,
+"id": "kalshi:KXLAGOVISITCOUNT-26NOV-4",
+"seuil": 4,
+"sens": "egal_ou_intervalle",
+"unite": "nombre",
+"note": "exactement 4"
+},
+{
+"n": 72,
+"id": "kalshi:KXNBAEAST1SEED-26-PHI",
+"seuil": 1,
+"sens": "au-dessous",
+"unite": "nombre",
+"note": "#1 seed = rang 1"
+},
+{
+"n": 73,
+"id": "polymarket:0xac6a2448a21343261722348565ddfe6432a534ac76e2011d101346f1f26ce617",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 74,
+"id": "polymarket:0x2b9931e13d436ee68b2870d31400f5bed8f5f13ad321355d0fd1048f706bba6a",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 75,
+"id": "polymarket:0x729e6b80e055d18a38a801a195a668488cc35afe00c47bf403d83718a94649b8",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 76,
+"id": "polymarket:0x57e94552876e125c4a030239d693576dac1792e956982b653ce8c9b4fbc8f23c",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 77,
+"id": "polymarket:0xe3033b163d0e0e30cb3154049f28295dada348030e5c6cdfe58ed0d4e393c7e9",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 78,
+"id": "manifold:Esycdlt2sA",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 79,
+"id": "polymarket:0x6c783a56758368cb7ebdd383a368ab39728d3475d36a561626176657faaeb564",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 80,
+"id": "manifold:9OgZp6uC95",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 81,
+"id": "polymarket:0x39037b0f4d68925a61cbc5b720f0825325d03a6d07cce28e12bd63187f1b3539",
+"seuil": 0,
+"sens": "egal_ou_intervalle",
+"unite": "nombre",
+"note": "tranche 0 problemes"
+},
+{
+"n": 82,
+"id": "polymarket:0x612126703db7fb7eaa44906b2c7de42300a6cb6e0615c1e360e96e328b6433e5",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "numero de section de loi"
+},
+{
+"n": 83,
+"id": "polymarket:0xdc00146a77dbe0f17e69b4c5d71e9358b0e9eaae4908ab993e0fff0c566abb11",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 84,
+"id": "polymarket:0xb80648ac5065ea63ccd08aea88b6c2faf5f324fa0cb9c26abb8a29c5a53e0d41",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 85,
+"id": "polymarket:0x6655cdb088b8cbaf6d4d3b8ac04fe4cf8b5ebe4a9f5e3778c4b13f4a7f1693cc",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 86,
+"id": "kalshi:KXVOTESPAIN-26NOV29PPVOX-50",
+"seuil": 50,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 87,
+"id": "kalshi:KXGOLDDIRY-26DEC31H1700-T4300",
+"seuil": 4300,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": "prix or"
+},
+{
+"n": 88,
+"id": "manifold:r9WBbcLqWc5kMOE2mLDL",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 89,
+"id": "manifold:ZQvUHx5d2tphDz1tJSMM",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 90,
+"id": "manifold:NQlELUPp5L",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 91,
+"id": "infer:1401",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 92,
+"id": "manifold:y8k7qt8yym",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 93,
+"id": "polymarket:0x26204bf09dffb4ef6f231b4da167464f4bdc1fcd5d05251e5f97678bb852bab5",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 94,
+"id": "polymarket:0x2701e5a5b751418c5c5bf0faaafdea60ac9fc893eb75fd88e902cd97458d375b",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 95,
+"id": "polymarket:0xde6e8331eaaf0b212f688a04f6c4ff5f895ab633a467cb3e9f3da48fce7c6801",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 96,
+"id": "polymarket:0xf3c9f34c4c01a62b56d4273ed22cc42580586feaa41271778787aacfd4a8d0b8",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 97,
+"id": "kalshi:KXEPLTOP-27TOP2-MCI",
+"seuil": 2,
+"sens": "au-dessous",
+"unite": "nombre",
+"note": "top 2"
+},
+{
+"n": 98,
+"id": "polymarket:0x1d1df6668334cf9430e53b6b0cad9617174abc955cb89a9e050e081b95671ab2",
+"seuil": 4000000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": "FDV"
+},
+{
+"n": 99,
+"id": "kalshi:HOUSEMI10-26-D",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 100,
+"id": "manifold:9me3qh2IBIDKFrp0WWP8",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 101,
+"id": "polymarket:0x916cbe9a8b797c7efb6e56ecdfecae4ce7f03ded74d0bd6af45a6c827cf2868f",
+"seuil": 0.8,
+"sens": "au-dessous",
+"unite": "monnaie",
+"note": "dip to"
+},
+{
+"n": 102,
+"id": "manifold:ppPhqSSddu",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 103,
+"id": "kalshi:KXBTC50VS100-BTC-26DEC31",
+"seuil": 50000,
+"sens": "au-dessous",
+"unite": "monnaie",
+"note": "50k avant 100k ; issue = toucher 50k en premier"
+},
+{
+"n": 104,
+"id": "polymarket:0x4761e83680407e28e2fe96691b4b5a00d958293d4e52b9ff0ad728710fa665b5",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 105,
+"id": "kalshi:KXRT-FOC-50",
+"seuil": 50,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "Tomatometer"
+},
+{
+"n": 106,
+"id": "kalshi:KXOSCARNOMACTR-27-IND",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 107,
+"id": "polymarket:0x3cb06270073639b93774e844b0cb35ac24d51d2fb6ced666401c817618b5c4e2",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "first round"
+},
+{
+"n": 108,
+"id": "polymarket:0xaf4c3ba4d1b1568d4309bba0874cb7eec1e5b40a648f4a26b12efa2e9b5ee8a4",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 109,
+"id": "kalshi:KXCPIYOY-26DEC-T3.3",
+"seuil": 3.3,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 110,
+"id": "kalshi:KXRT-HUN-90",
+"seuil": 90,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "Tomatometer"
+},
+{
+"n": 111,
+"id": "kalshi:KXOSCARNOMPIC-27-DIG",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 112,
+"id": "polymarket:0xb1e4027b58c6321ede3fd8e3737b2b440ccb51fc569854795f67dd407b3569d0",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 113,
+"id": "kalshi:KXHOUSERACE-MN01-26-R",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 114,
+"id": "polymarket:0x4aa32bf54db5a3b4297e8c3ad46d9c56f14cd2efdf828812a69f5fb2e64fa396",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 115,
+"id": "kalshi:KXRIVN-26OCTDELIV-13500",
+"seuil": 13500,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 116,
+"id": "manifold:eAi22XXUzipXaZa7yhOz",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 117,
+"id": "manifold:dgPNU5ICzP",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 118,
+"id": "polymarket:0x77954e0830eafc9539916c591f717fb0635f6483bc9949524cb46483cd9b9d39",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 119,
+"id": "polymarket:0xf1e634e41344ed4eeca54a99f9db6396cc7c235bccc732f98f2d035d2fc43080",
+"seuil": 80,
+"sens": "au-dessous",
+"unite": "monnaie",
+"note": "hit LOW"
+},
+{
+"n": 120,
+"id": "polymarket:0xf036481613a53faafdc7638824e5dfab03b4dda5b9bf13fbdfa2075e2d4a8bea",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 121,
+"id": "polymarket:0x818874406f27ec266316afa5c6c5ff46dbd01577925871a32f243c32c236c833",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 122,
+"id": "manifold:JOffbnZULRziuW8NokSU",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 123,
+"id": "manifold:NLPzcQ2Cy9",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 124,
+"id": "kalshi:KXMLBWINS-TEX-26-T80",
+"seuil": 80,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 125,
+"id": "polymarket:0x637ff14bf5b7e81ac906d7488d34492dc39586671e00d064ece47cdd845aa722",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 126,
+"id": "polymarket:0xed34d20a0d8a2891ff7a90303d624adde3be08f4fd2d2f140d709a8aa2e47bcd",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 127,
+"id": "polymarket:0xc381b79b37b4d34ee7b7a54c0ab5f5d3c5a2a8cc67252d3010649aff1d377bd4",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 128,
+"id": "polymarket:0x0b8382c3f8bf1a2ba7d9d37846edb54eb266a326b73d2338dc86a5959bf22ee4",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 129,
+"id": "kalshi:KXRT-JUM-70",
+"seuil": 70,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "Tomatometer"
+},
+{
+"n": 130,
+"id": "polymarket:0x64e9ae1a808b08d281c18368dd1068e6e8b0b8d9aeff46bae291377ae1e07d5f",
+"seuil": 21,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "marge"
+},
+{
+"n": 131,
+"id": "manifold:TIwLnAgLSHdYlCj1lynh",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 132,
+"id": "polymarket:0x409d7e08b28d9b828fd71478c470055da1be83e55435edc569427cd9e300e161",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 133,
+"id": "polymarket:0xf4e3ed7607fd945a06ab045076f808e9fe6488fed1d56b924b7eb6836fdf9d1f",
+"seuil": 4,
+"sens": "au-dessous",
+"unite": "nombre",
+"note": "top 4"
+},
+{
+"n": 134,
+"id": "polymarket:0x9b94d7e2e7250d156b02435f4d59634d357dc789d842eaee15c35c1158d5bca4",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 135,
+"id": "manifold:B6NVrxCrx8a8F4qcRDCy",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 136,
+"id": "kalshi:KXHOUSERACE-MO02-26-R",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 137,
+"id": "kalshi:KXRT-EBE-55",
+"seuil": 55,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "Tomatometer"
+},
+{
+"n": 138,
+"id": "polymarket:0xf44cf137562b90cf6205e0b81a03aa63001c491e4d8f04c0098bfb9233f9d04f",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 139,
+"id": "kalshi:KXVANCOUVERMAYOR-26OCT17-JCOU",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 140,
+"id": "polymarket:0x16df76a155e148ef925c2a808204d5f2e2ac68d9585363616b82a6c6df765e84",
+"seuil": 10.0,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "magnitude"
+},
+{
+"n": 141,
+"id": "kalshi:KXWTI-26NOV03-T72.99",
+"seuil": 72.99,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 142,
+"id": "polymarket:0xa9104f56e519ebd4b67445d3f1d848c731246d164667c16076ccf5cd3c2cbae7",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 143,
+"id": "polymarket:0x9c515a2aff153f5fa044daf62c1cdc5fe95140e865b1da607c85b936e082375e",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 144,
+"id": "manifold:6iAzqoLfBQrsycRFABum",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 145,
+"id": "kalshi:KXBRPRES1R-26OCT04-LSIL",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 146,
+"id": "kalshi:KXHOUSERACE-VA05-26-R",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 147,
+"id": "polymarket:0x45514e0fcd922a740e67ab064a9042d3e964006712f9540947808ae82067ed23",
+"seuil": 150000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": "FDV"
+},
+{
+"n": 148,
+"id": "kalshi:KXFOLLOWERCOUNTCLAV-27-500000",
+"seuil": 500000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 149,
+"id": "kalshi:KXRT-HEX-65",
+"seuil": 65,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "Tomatometer"
+},
+{
+"n": 150,
+"id": "kalshi:KXINXPOS-26DEC31H1900-T6845.5",
+"seuil": 6845.5,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "indice S&P 500 (points, pas un prix en devise)"
+},
+{
+"n": 151,
+"id": "manifold:ysChAStNZO",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 152,
+"id": "polymarket:0xce610556ec78cfd7894f4169d91fe70e31c2fb49f927fffd7fe7d06530f88d56",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 153,
+"id": "polymarket:0x1166388a24a3f2a9bb0a45956bdb205c70f0ecafb8539e277a57adf022e306be",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 154,
+"id": "kalshi:KXECONPATH-26-OHEAT",
+"seuil": 3.5,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "deux conditions jointes par and (chomage <5 et CPI >=3.5) ; retenu le dernier, ambigu"
+},
+{
+"n": 155,
+"id": "kalshi:KXSDCORNYIELD-27JAN31-T145",
+"seuil": 145,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "bu/acre"
+},
+{
+"n": 156,
+"id": "polymarket:0x326df6a10a6cdd74bdc1ef77906037e90b1f1d6dd1fdcbf6580aea62de094a96",
+"seuil": 1,
+"sens": "egal_ou_intervalle",
+"unite": "nombre",
+"note": "intervalle 1-100"
+},
+{
+"n": 157,
+"id": "polymarket:0x00b871a93b455337c88a929622446b708d00115366c16e8ea25cdcd96ebdb247",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 158,
+"id": "manifold:0N8CI06Shc",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 159,
+"id": "kalshi:KXMIDTERMMOV-TXGOVR-P6",
+"seuil": 6,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "points de marge"
+},
+{
+"n": 160,
+"id": "kalshi:KXATPADVANCE-26USOQUAR-SHE",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 161,
+"id": "kalshi:KXCPI-26OCT-T0.1",
+"seuil": 0.1,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 162,
+"id": "manifold:uphA9gU6z0",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "50% definit la metrique, pas un seuil"
+},
+{
+"n": 163,
+"id": "kalshi:KXPAGAS-27FEB26-T7.675792",
+"seuil": 7675792000000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "pieds cubes"
+},
+{
+"n": 164,
+"id": "manifold:Hb1ObYB1ONHzFFNLacMR",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 165,
+"id": "manifold:QBF6oIt8FdUqw9vKIESb",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 166,
+"id": "polymarket:0x33ec07ceef529f87a3a070e06d5f9b6df9d3e4e6713faec26d9510786f7cd6be",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 167,
+"id": "polymarket:0x627ed310dc3977b2d71d96a4f2fccd6050553f6f165efd6c29578f5678f3f863",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 168,
+"id": "polymarket:0x3a0c86d7d9d3e4e82d533d2b1351b5d3e63577f8e1495e2804b9ae540135a556",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 169,
+"id": "polymarket:0x2b38ba268b5236105755199984f1609572e22c933f514e70ea8350cd0f9c0bc1",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 170,
+"id": "manifold:5xvZ2ZVhzaVIEWIUkYsr",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "5 ans = horizon"
+},
+{
+"n": 171,
+"id": "polymarket:0x4abbda1f1f5b6789342919e1db7ee99cc251d153d3661580ac8d9bc3e472a070",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 172,
+"id": "polymarket:0xc45a4c5c01082f8c727add1be91ab92d6c4fb782dddc6ec0e92b7b992fa62202",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 173,
+"id": "manifold:SqCxb3Z5sDh7Np2DEMcD",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 174,
+"id": "polymarket:0x48b6208c56c2bac5c29f4c91e951c2c17d706b38168d0487860e449a0bffb01a",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 175,
+"id": "polymarket:0x534ac6a55433b47c4e9781cc185fd2f53dbde66831309628c45d8365768e7dbb",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 176,
+"id": "polymarket:0xf9eec8c6bd3bcd3effa86198cddf3283c550a52e7dc3441f3d786a08285d90cb",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 177,
+"id": "polymarket:0x52a5ce595e0f0816e17e5f40dbd5967c88beb4b9f21000bfdd9a1ff26c281fdd",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 178,
+"id": "polymarket:0x939bf902c7ba884c1310f19b6be20576f823952460f6367c9f10c08cd449ee60",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 179,
+"id": "manifold:7KWVsdps3r3d75KlqMru",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 180,
+"id": "kalshi:KXSPACEXSTARSHIP-15-26NOV27",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "numero de vol 15"
+},
+{
+"n": 181,
+"id": "manifold:H77GlKuRAgcPEnBpIWq6",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 182,
+"id": "polymarket:0xc0f076bc4d90a44df34a729277e9d1f294f0cb60d2c3b1b3800908b1e15b923b",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 183,
+"id": "manifold:PucZntcA92",
+"seuil": 5,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "acquerir 5 % : cote implicite (au moins)"
+},
+{
+"n": 184,
+"id": "polymarket:0xba2998f8288f2b245045eee70b23826aed61847f0fd19bb291655f553a97923a",
+"seuil": 100,
+"sens": "au-dessous",
+"unite": "monnaie",
+"note": "dip to"
+},
+{
+"n": 185,
+"id": "polymarket:0xf8864cc923193924f175991ede770984839c7fd8e57386e6cbd9aa32eb62f6d6",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 186,
+"id": "polymarket:0xa5d79e71e66c9fe122f8b8b3ca6ab7a0e3048bd8508f130746944e92ed79ddf3",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 187,
+"id": "polymarket:0xb120cb1c26ad4568844f8e7ee7a91487d5cf4d246fd40410c1f3d4061bfd3587",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 188,
+"id": "polymarket:0x4a467cd0e45358dfc86a1be7e9a7ecf1c0a563e3535f8cf6690bfa358a1cbf6f",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 189,
+"id": "kalshi:KXBRENTMON-26SEP3017-T71.99",
+"seuil": 71.99,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 190,
+"id": "polymarket:0x6522024c060166830e53a48b0db1cab9296601a8539ab005124db5e4bf50a303",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 191,
+"id": "manifold:zQ1e9iEqFv4BDjq2Bytg",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 192,
+"id": "polymarket:0xa32a00faf9ac4f49c0a2742341304513d6816bec08219bfc48f85d7a013c9ddf",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 193,
+"id": "polymarket:0xe73adfea937024f821ea391cda98d9817b78a9199cb90e1cb71e59d5cab9c730",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 194,
+"id": "polymarket:0x78f97eed822885c3813ab7ba0ba41a5c1bb0ca0f0f622698bfc0460931aff51a",
+"seuil": 20,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "20 navires : cote implicite (au moins)"
+},
+{
+"n": 195,
+"id": "kalshi:KXCBDECISIONJAPAN-26SEP17-H25",
+"seuil": 25,
+"sens": "egal_ou_intervalle",
+"unite": "points_de_base",
+"note": "hike 25bps sans +"
+},
+{
+"n": 196,
+"id": "polymarket:0x22776ecdacca07302e6cc578cdcf26df93b4233d5a8166cbf131cb32fec425b9",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 197,
+"id": "polymarket:0x0a2f5de6fcdacae0f56cb60cd05765e0e9998b605f6cc9c8885ee2a87ad85175",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 198,
+"id": "manifold:UytR2USdyQ",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 199,
+"id": "polymarket:0x9b609d94cd0e303bf36f68a422a93f7dad9f58a2f8e4212eef51eed93480f323",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 200,
+"id": "manifold:UynZghygcA",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "nom du referendum"
+},
+{
+"n": 201,
+"id": "manifold:fYfgW6xkIVZFhDiKpZ1m",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 202,
+"id": "polymarket:0xfa1c2ce545ca2403426e16d6385c8ef19172a0f1bc7fc7806069bd785f2c7c62",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 203,
+"id": "kalshi:KXSOLD26-27JAN0100-T99.99",
+"seuil": 100,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": "question : 100 or above ; criteres : above 99.99"
+},
+{
+"n": 204,
+"id": "kalshi:KXMIDTERMMOV-OHSENR-P4",
+"seuil": 4,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "points de marge"
+},
+{
+"n": 205,
+"id": "kalshi:KXCRITICSPROD-27-ODY",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 206,
+"id": "manifold:fQwtApflMq8H2B0X9d9s",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 207,
+"id": "polymarket:0x1f45664dbc61a1044feaa1fcb773bda82e0a936da8cdb2cf3c06125c0f2a4826",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 208,
+"id": "kalshi:KXNDKOIL-27FEB26-T421.101",
+"seuil": 421101000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "barils"
+},
+{
+"n": 209,
+"id": "kalshi:KXDANCINGWITHTHESTARS-26DEC31-EFRE",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 210,
+"id": "manifold:ANNLIPZNAS",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 211,
+"id": "manifold:hecmAv61xznMJLPPJXZh",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 212,
+"id": "polymarket:0x780fb498b1f10fe785545ab25b2129398fe8fca4fac25471f37884d02264fc09",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 213,
+"id": "manifold:uEjCMdxmbjurL0wPfvIX",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 214,
+"id": "kalshi:KXPGATOP10-BMC26-HMAT",
+"seuil": 10,
+"sens": "au-dessous",
+"unite": "nombre",
+"note": "top 10"
+},
+{
+"n": 215,
+"id": "kalshi:KXEPLTOP-27TOP4-CFC",
+"seuil": 4,
+"sens": "au-dessous",
+"unite": "nombre",
+"note": "top 4"
+},
+{
+"n": 216,
+"id": "manifold:SVNm1HHV82DVFNDNy4AG",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 217,
+"id": "polymarket:0x6160c02bc34107f6f84ad8a9f1efd42c02e607fbcc154b720949231c5558acc2",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 218,
+"id": "manifold:4jXeV1fX6R9JJEgcSMER",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 219,
+"id": "manifold:cSAh00sC2d",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 220,
+"id": "polymarket:0x34e05477a0b4936fe0caf5d14464f41ac3c7e95de08278c991fc00ed6337acfc",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "350 sieges = perimetre"
+},
+{
+"n": 221,
+"id": "kalshi:KXLLM1-26OCT31-ALI",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 222,
+"id": "polymarket:0x797d586ad45522306490b0cc9b2f21bdf957f3843476fae99f3bcc2cec83b74b",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 223,
+"id": "kalshi:KXFIRSTSUPERBOWLSONG-JAYZ27FEB15-PUB",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 224,
+"id": "manifold:lcZ8SA9CQn",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 225,
+"id": "polymarket:0xe0b6f4d40f33f456caba50434db5ea8c5ca93e84eb912054a80ca0c58ad70dd7",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 226,
+"id": "polymarket:0x2420c9a4c59ba4becc7910e52c9f71c3a28c325007fa6900e33877a03dff7432",
+"seuil": 6,
+"sens": "egal_ou_intervalle",
+"unite": "pourcentage",
+"note": "intervalle 6-9 %"
+},
+{
+"n": 227,
+"id": "polymarket:0x8db33416a2d1ebde7438c80129e898f89a5deb3852ca64b37c4bf46513204409",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 228,
+"id": "manifold:ECdCgusP8y",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 229,
+"id": "manifold:ttPRZRQOUg",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 230,
+"id": "polymarket:0xbb7bd534d9050f6d00f42fe5aed6e8a7fb0e1e633db19f4299436d11434324ee",
+"seuil": 2,
+"sens": "egal_ou_intervalle",
+"unite": "nombre",
+"note": "2e place exactement"
+},
+{
+"n": 231,
+"id": "polymarket:0x4544aa7ad41414e793201c30eee6896699f2f6e5ce8db59dd8d7a2fee7109268",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 232,
+"id": "polymarket:0x63bfc2579cb54eaad635aeccea2dab1093d316e905089969e1f149e6c26e7d74",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 233,
+"id": "polymarket:0x2cd24d17f5680dc6e7b7d67c712a223ae85550745597e81bd2d2b8d073443951",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 234,
+"id": "manifold:Bn76fB9rYXMkHsbCs9kZ",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 235,
+"id": "polymarket:0x04b6c4174ccaf58a69722fa6f699584ae5d2f84d20ea81055cdff2e464e6aaf3",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 236,
+"id": "manifold:A8PRqgUEgS",
+"seuil": 1000000000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": "worth $1T : cote implicite"
+},
+{
+"n": 237,
+"id": "kalshi:KXLAYOFFSYPBS-26-5497000",
+"seuil": 5497000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "seuil dans les criteres"
+},
+{
+"n": 238,
+"id": "kalshi:KXCPICOREYOY-26DEC-T2.7",
+"seuil": 2.7,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 239,
+"id": "polymarket:0x6d0e09d0f04572d9b1adad84703458b0297bc5603b69dccbde93147ee4443246",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 240,
+"id": "polymarket:0x2c03c41e5032364cb7166e842bdd22913f28aa2c837d8432704aa89c338875c8",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 241,
+"id": "kalshi:KXRT-WILD-90",
+"seuil": 90,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "Tomatometer"
+},
+{
+"n": 242,
+"id": "kalshi:KXOSCARNOMACTO-27-ANT",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 243,
+"id": "manifold:lXpMwVvmJliAiUKJXWUE",
+"seuil": 1000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": "$1 million or more"
+},
+{
+"n": 244,
+"id": "kalshi:KXAKSENATE-26NOV03-MPEL",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 245,
+"id": "manifold:GUDfwZKVbWvmo95OXbTo",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 246,
+"id": "manifold:ojsc11z8cq",
+"seuil": 1,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "perdre la place #1 = rang > 1 ; ambigu"
+},
+{
+"n": 247,
+"id": "manifold:OT9THV4AtcSgnFQPHh1c",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 248,
+"id": "manifold:CwCYXoj4cr07qpHDcRLo",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 249,
+"id": "manifold:Z5QA6NLz82",
+"seuil": 1000000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 250,
+"id": "kalshi:KXNCAAFWINS-26IOWA-8",
+"seuil": 8,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 251,
+"id": "kalshi:KXBULGARIAPRES-26NOV15-IYOT",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 252,
+"id": "polymarket:0xbee2cd40473495f713c69b9dfbce9fc2837fa4011568222c83c83bb773e35053",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 253,
+"id": "polymarket:0x3cd6e52603d80ddbbdac9b1a4d43f9b7faa6aae4fae4d0fdfad3bd58454da7d3",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 254,
+"id": "kalshi:KXMIDTERMMOV-GASEND-P10",
+"seuil": 10,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "points de marge"
+},
+{
+"n": 255,
+"id": "manifold:5Y59hNlaYhNNA4PGaTD2",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 256,
+"id": "kalshi:KXREDISTRICTING-26-TX",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 257,
+"id": "polymarket:0x422b44717de3606ba08c2e00503d29e8330583b00b0bed63f89772b9c384e41f",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 258,
+"id": "kalshi:HOUSEVA2-26-D",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 259,
+"id": "polymarket:0x360909b1b607eca6207dc846804e16ed5e43dbeb4242b91ecc1352ed18cc95ef",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 260,
+"id": "polymarket:0x02f0c60b4f9551c97fe67bc6f02df357de52ca969f0e9159e06a5aca69cd2bf6",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 261,
+"id": "manifold:p2wb47fvr2",
+"seuil": 3,
+"sens": "au-dessous",
+"unite": "nombre",
+"note": "top-3"
+},
+{
+"n": 262,
+"id": "manifold:I8cOuPCQ6l",
+"seuil": 1000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "1000 soldats : cote implicite"
+},
+{
+"n": 263,
+"id": "kalshi:KXSDCORNYIELD-27JAN31-T170",
+"seuil": 170,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "bu/acre"
+},
+{
+"n": 264,
+"id": "infer:1728",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "24 milles nautiques = perimetre ; issue = any exercise"
+},
+{
+"n": 265,
+"id": "manifold:y8LPchUU0h",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 266,
+"id": "kalshi:KXCPIYOY-26NOV-T3.6",
+"seuil": 3.6,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 267,
+"id": "polymarket:0x618280c029aeb0044177f58ccc15fa38be1a8db304189b935a26d5205256ee3b",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 268,
+"id": "polymarket:0x7263b71ab53522cf98045ea0745a6f61ebd36430ffd1b3ba95630cb25489d61b",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 269,
+"id": "polymarket:0x9208a65d5782c80ee0c212fc31450164f7f4339e1fb84b26f41e9ae2b3533b26",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 270,
+"id": "polymarket:0x8b542974121a934ca9dd13d11eacaebca7ce465fcc3146df90605aae897605e6",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 271,
+"id": "polymarket:0x23e817f30871533d3bd7da01e68b802c5fccb8f44f053ef4ea5789c8a28563fe",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 272,
+"id": "polymarket:0xc83347e2b7a1d1341cba0fc6d03696c3be31c783b732355a04c8f8621ef4df09",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 273,
+"id": "kalshi:KXHOUSERACE-NJ02-26-R",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 274,
+"id": "manifold:Vn56ON2GtAd65aSB4A5m",
+"seuil": 150,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "vivre jusqu a 150 ans"
+},
+{
+"n": 275,
+"id": "polymarket:0x4ab00a29b7f3d12114932a728eca136a00685176808ee001f0f375e6f0abb071",
+"seuil": 4.0,
+"sens": "egal_ou_intervalle",
+"unite": "pourcentage",
+"note": "between 4.0 and 5.0"
+},
+{
+"n": 276,
+"id": "kalshi:KXTXRAILROAD-26-BFRE",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 277,
+"id": "manifold:RRIL6C0OQ2",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 278,
+"id": "polymarket:0x9e69d69cdbccdef7f8543d02dc2a60d299121286463cc5bbaf57b0aff5693a68",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 279,
+"id": "manifold:ce39tR4lc1Ekxqe3MDMC",
+"seuil": 800000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": "deux conditions jointes par and (11M unites et $800M) ; retenu le dernier"
+},
+{
+"n": 280,
+"id": "polymarket:0x7209592f294c2b3a7230ea66a4483ecfe1a57ae79144e5e735654829e00cfc68",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 281,
+"id": "polymarket:0xb2263503942f0d018cc2ba2dacf5b9dd2a2cd875a164d1c4c81d75dc7720cf84",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 282,
+"id": "polymarket:0x1b752eca1cb98032be2d6b30c0e7cb7d7c9c960e50e7ee12b44565ae631fe7ef",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 283,
+"id": "manifold:Z9shOszgAS",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "trillionaire en toutes lettres"
+},
+{
+"n": 284,
+"id": "polymarket:0xb5464dc0eb3be267ae75a119dccc9f0504cf51e1491e25a5f02c11f132a151aa",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 285,
+"id": "polymarket:0x42ddf5ef540070c0c7a44011d7b66d252edb2162d68a72d9dd429d5b93c6736b",
+"seuil": 100000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": "FDV"
+},
+{
+"n": 286,
+"id": "polymarket:0x749d8eccbc0a99447e71fc5e40a0096842774bef4d5c8838b8adb39af068b3cb",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 287,
+"id": "kalshi:KXLEADERMLBTRIPLES-26-CCAR",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 288,
+"id": "kalshi:KXNEWTAIPEIMAYOR-26NOV28-SCHO",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 289,
+"id": "polymarket:0xfd029ab3d6d27b6e1f3480dce858c97fb12e5bebd6fb50be7520102c56ba8ce1",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "top grossing sans nombre"
+},
+{
+"n": 290,
+"id": "polymarket:0xf2e29caab03f80b2acc63c82aa4adc7077e53941b5feefd4397da4421731a2ba",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 291,
+"id": "polymarket:0x32ce78136d1617c5e669a971da7f6e57b514094cc52c1332a40f76527a4cd968",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 292,
+"id": "kalshi:KXFEDDECISION-27JAN-H0",
+"seuil": 0,
+"sens": "egal_ou_intervalle",
+"unite": "points_de_base",
+"note": "hike 0bps = maintien ; nombre ecrit, mais equivaut a no change (convention -> null possible)"
+},
+{
+"n": 293,
+"id": "kalshi:KXCPI-26NOV-T0.1",
+"seuil": 0.1,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 294,
+"id": "kalshi:KXNATLEMERGENCY-26AUG-JAN01",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 295,
+"id": "polymarket:0x94f606ee4120e4bd500ea2453de36a12fa792f3ecfba7afa37e2ae57d7fb7838",
+"seuil": 100000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 296,
+"id": "polymarket:0x2059fed5ad3788f380ce344482bb5b36b37348ec24c4c5ce000c7c54f08632ec",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 297,
+"id": "polymarket:0x1b1a75d6305f5edee255b3f368cca945bde401fea4b2a7e34f2fcca3b3e56cf0",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 298,
+"id": "polymarket:0xf2fa8de02e9e5b88231ad78a9a9f50480d220c94694d932af294280b0758d768",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 299,
+"id": "polymarket:0xaf874c80349379303164629c3962b1456f667ca1d44edf95e0474dd13483a4b3",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 300,
+"id": "kalshi:KXCPIYOY-26NOV-T3.9",
+"seuil": 3.9,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+}
+],
+"date_limite": [
+{
+"n": 1,
+"id": "polymarket:0xdd751986c995ee50b01b5fdcdc1ac5f3f017393494943f50958fff4105f2323b",
+"echeance": "2026-12-31",
+"note": "on December 31, 2026 (critères)"
+},
+{
+"n": 2,
+"id": "polymarket:0x03e12e22b76bdd21d24a3d8e03e0a8bc724c9a94705fc8f65a82ba27cdace6dc",
+"echeance": "2026-12-31",
+"note": "before 2027 / by Dec 31, 2026"
+},
+{
+"n": 3,
+"id": "kalshi:KXYOUTHUN-26DEC04-T7.5",
+"echeance": "2026-12-31",
+"note": "publications de l'année civile 2026"
+},
+{
+"n": 4,
+"id": "manifold:SimGQS6FQtDOZIA2CWvA",
+"echeance": "2028-12-31",
+"note": "in 2028"
+},
+{
+"n": 5,
+"id": "kalshi:KXFEDCOMBO-26DEC-25H-T0",
+"echeance": "2026-12-31",
+"note": "décision Dec 2026"
+},
+{
+"n": 6,
+"id": "kalshi:KXBWAYATTENDANCE-27MAY23B-13750000",
+"echeance": "2027-12-31",
+"note": "saison 2026–27 sans date écrite"
+},
+{
+"n": 7,
+"id": "infer:1725",
+"echeance": "2026-04-30",
+"note": "on 30 April 2026"
+},
+{
+"n": 8,
+"id": "manifold:6uO800d2zh",
+"echeance": "2029-01-19",
+"note": "before January 20, 2029"
+},
+{
+"n": 9,
+"id": "kalshi:KXWAAEROEMP-27APR30-T84000",
+"echeance": "2026-12-31",
+"note": "moyenne annuelle 2026"
+},
+{
+"n": 10,
+"id": "polymarket:0x8bcbc39541f2d12c9e4ec1ac4d181d6aada34852301c38d64cf5db3929b7c327",
+"echeance": null,
+"note": "1 jour après un lancement non daté"
+},
+{
+"n": 11,
+"id": "polymarket:0x0d52ce82886ba5ed34d396999b2afbb193d22cf1c5f791b5b4efdf1a094f410c",
+"echeance": "2026-06-30",
+"note": "by June 30, 2026"
+},
+{
+"n": 12,
+"id": "manifold:rM15ip6TmPMB54EUUhKy",
+"echeance": null,
+"note": "prochaine vague WVS, aucune date écrite"
+},
+{
+"n": 13,
+"id": "polymarket:0x9e2b02521ae3622a8d0b373035b7f15479f5e3990f97411c2c1846cf36f93a57",
+"echeance": "2026-12-31",
+"note": "saison 2025–26 ; délai d'annulation ignoré"
+},
+{
+"n": 14,
+"id": "manifold:hzKZve2gaJEdm6YuxOLs",
+"echeance": "2027-12-31",
+"note": "in 2027"
+},
+{
+"n": 15,
+"id": "polymarket:0x9ca9ea6bcad843f3e94c213ad978b4f21d712d90f9a28372d9248ec99bb7193a",
+"echeance": "2026-12-31",
+"note": "saison F1 2026"
+},
+{
+"n": 16,
+"id": "polymarket:0xdaafa20f645d3e955dda3af50481ee3aebca3295f1d54b01452f99e69afa6e1c",
+"echeance": "2027-12-31",
+"note": "playoffs 2027 ; délai d'annulation ignoré"
+},
+{
+"n": 17,
+"id": "kalshi:KXEMMYDSERIES-26SEP14-PIT",
+"echeance": null,
+"note": "78th Emmy Awards, aucune date écrite"
+},
+{
+"n": 18,
+"id": "polymarket:0xa1a7c37fa0c1329657b1d35b449677b05dd453ac890c7158acfbb75a60274046",
+"echeance": "2026-11-03",
+"note": "élections du 3 nov. 2026 (second tours possibles après, non datés)"
+},
+{
+"n": 19,
+"id": "manifold:pcz8RAt9lc",
+"echeance": null,
+"note": "une semaine après une sortie non datée"
+},
+{
+"n": 20,
+"id": "polymarket:0x411ad6ed9ee83fc242049758511fcd42a4e4cdac6065f055f905c86c03d09816",
+"echeance": "2026-12-31",
+"note": "December 31, 2026"
+},
+{
+"n": 21,
+"id": "kalshi:KXBERNIEENDORSE-26NOV03-CBOO",
+"echeance": "2026-11-02",
+"note": "before Nov 3, 2026"
+},
+{
+"n": 22,
+"id": "polymarket:0x5d4cf7d6906e944867c78a56c426799808eeb070826e06b2cc3079f21d387006",
+"echeance": "2026-12-31",
+"note": "saison 2025-26"
+},
+{
+"n": 23,
+"id": "kalshi:KXALBERTASEPREF-26",
+"echeance": "2026-12-31",
+"note": "référendum 2026 sans date"
+},
+{
+"n": 24,
+"id": "polymarket:0x4dc5c13eb9646b10da7d5f079f77ef2480ec5466861ce1cfbc910fabed3d7d0d",
+"echeance": null,
+"note": "by December 31 sans année écrite"
+},
+{
+"n": 25,
+"id": "kalshi:KXFLPROPERTYTAX-26NOV03",
+"echeance": null,
+"note": "aucune date écrite"
+},
+{
+"n": 26,
+"id": "polymarket:0xa998022efc89d60331ac15e78103dafd765e65eaea433405638c4e293d2b0fa6",
+"echeance": "2026-12-31",
+"note": "saison 2025-26 ; délai d'annulation ignoré"
+},
+{
+"n": 27,
+"id": "manifold:QtEL2dxr44JDWoCat2iq",
+"echeance": "2030-12-31",
+"note": "by 2030"
+},
+{
+"n": 28,
+"id": "polymarket:0x826627a9999b7cd394a6f87eda719c0cdc9ded29704cb63e3929c24b2f20240f",
+"echeance": "2026-10-25",
+"note": "second tour 25 oct. 2026 ; délai 'Other' ignoré"
+},
+{
+"n": 29,
+"id": "polymarket:0x8d2f1d7b05bdc074c2cdba4e4b51be5673953f9b22b3c0fc8e3bf5cbed13c90f",
+"echeance": "2026-12-31",
+"note": "saison 2025–2026"
+},
+{
+"n": 30,
+"id": "manifold:y8LztqQUPS",
+"echeance": "2026-06-30",
+"note": "June 2026"
+},
+{
+"n": 31,
+"id": "polymarket:0xb4431b4a10c926381c72d581ba9bec629f430feea5e72fbaff3a9e2ac87a3001",
+"echeance": "2026-12-31",
+"note": "Coupe du monde 2026 ; clause de report ignorée"
+},
+{
+"n": 32,
+"id": "polymarket:0x075d998e08b54a70b02cfbe8fab813fffae270a762e9cc1ccf810a2fefe68249",
+"echeance": "2026-12-31",
+"note": "December 31, 2026"
+},
+{
+"n": 33,
+"id": "manifold:t8dLUsqqNE",
+"echeance": "2025-12-31",
+"note": "score de l'année 2025"
+},
+{
+"n": 34,
+"id": "manifold:OgUy9yu6Zy",
+"echeance": "2026-12-31",
+"note": "before the end of 2026"
+},
+{
+"n": 35,
+"id": "manifold:CrQjN23Eck207alTqhBN",
+"echeance": "2026-12-31",
+"note": "before the end of 2026"
+},
+{
+"n": 36,
+"id": "manifold:NEPnZ9yOCg",
+"echeance": null,
+"note": "by June 30 sans année écrite"
+},
+{
+"n": 37,
+"id": "kalshi:KXCTMFPERMITS-27MAY03-T3500",
+"echeance": "2026-12-31",
+"note": "année civile 2026"
+},
+{
+"n": 38,
+"id": "kalshi:KXEMMYDACTR-26SEP14-RHE",
+"echeance": null,
+"note": "78th Emmy Awards, aucune date écrite"
+},
+{
+"n": 39,
+"id": "kalshi:KXBRASILEIRO-26-FLA",
+"echeance": "2026-12-31",
+"note": "championnat 2026"
+},
+{
+"n": 40,
+"id": "polymarket:0x950e0c243880f9cbbaf1e73e50cf14fe11e851fbb778b9ef5d2be1e9c87a3abe",
+"echeance": "2026-11-03",
+"note": "élections du 3 nov. 2026"
+},
+{
+"n": 41,
+"id": "polymarket:0x7ac70d3487c79700fbfbd16f0cb4f0e39be104985b285ed938ed3af4e10dcefb",
+"echeance": "2026-11-03",
+"note": "élection du 3 nov. 2026"
+},
+{
+"n": 42,
+"id": "manifold:1rtkalKlTIvDKRshJWEp",
+"echeance": null,
+"note": "date de clôture tronquée, aucune échéance"
+},
+{
+"n": 43,
+"id": "kalshi:KXCPICOREYOY-26SEP-T2.2",
+"echeance": "2026-09-30",
+"note": "12 mois finissant en septembre 2026"
+},
+{
+"n": 44,
+"id": "polymarket:0x44dd0d4c90d1ab8f1be6162af992787de5cbec135fe5ef3cbb38489c23e54a13",
+"echeance": "2026-11-29",
+"note": "élection du 29 nov. 2026 ; délai de résultats ignoré"
+},
+{
+"n": 45,
+"id": "polymarket:0x484d3e1f00df54f5084984da97d330cfc1a898f952d7fe87278944b459864ba9",
+"echeance": "2026-12-31",
+"note": "MLS Cup 2026"
+},
+{
+"n": 46,
+"id": "manifold:AIpzy9ZIp2",
+"echeance": "2026-12-31",
+"note": "in 2026"
+},
+{
+"n": 47,
+"id": "manifold:2lZdlsyUPh",
+"echeance": "2026-12-31",
+"note": "midterms 2026 sans date écrite"
+},
+{
+"n": 48,
+"id": "polymarket:0x0edd688013e4d08dd5367b9171bf85c6df73f2a4f561ed3c8ce004271c8278b7",
+"echeance": "2026-06-30",
+"note": "June 30, 2026"
+},
+{
+"n": 49,
+"id": "polymarket:0x73915280dbbfcd16604b793a6beeab4ef242555e3066c8f5985886ca3cf22307",
+"echeance": "2027-03-31",
+"note": "avant April 1, 2027 00:00"
+},
+{
+"n": 50,
+"id": "polymarket:0x6db92cee58b72e61b3874cce633a0457ade010ef377a0eeeaf1fcf88ad0c3fd4",
+"echeance": "2026-11-30",
+"note": "by November 30, 2026"
+},
+{
+"n": 51,
+"id": "kalshi:KXNBAEAST1SEED-26-NYK",
+"echeance": "2027-12-31",
+"note": "saison 2026-27 sans date"
+},
+{
+"n": 52,
+"id": "kalshi:KXMIDTERMMOV-AZGOVD-P5",
+"echeance": "2026-12-31",
+"note": "élection 2026 sans date"
+},
+{
+"n": 53,
+"id": "polymarket:0x71ee8e53f370ab5630f8a68f8a40d4e4cbbad222138f208de574056e80ab8473",
+"echeance": "2026-12-31",
+"note": "December 31, 2026"
+},
+{
+"n": 54,
+"id": "polymarket:0xc9615bb82d6535d630ff98e8094060bc767d8b9446516e98f84d2001a35e50e7",
+"echeance": "2026-09-30",
+"note": "élections en septembre 2026 ; délai 'Other' ignoré"
+},
+{
+"n": 55,
+"id": "manifold:I09yNs5zt9oAxMSf6ch4",
+"echeance": "2026-12-31",
+"note": "by the end of 2026"
+},
+{
+"n": 56,
+"id": "polymarket:0x502a94e5c525766d5ee7f16c6568131ba1b2cbadb69c703af05a6ef00336ed64",
+"echeance": "2026-09-30",
+"note": "élections en septembre 2026 ; délai 'Other' ignoré"
+},
+{
+"n": 57,
+"id": "kalshi:KXLEADERMLBDOUBLES-26-BREY",
+"echeance": "2026-12-31",
+"note": "saison régulière 2026"
+},
+{
+"n": 58,
+"id": "polymarket:0x45165a4a2a03b178007446496ec61a551125ec2bc56eae79d444b68b322af3cd",
+"echeance": "2026-12-31",
+"note": "élection 2026 sans date"
+},
+{
+"n": 59,
+"id": "polymarket:0x44c5931b48c0985eddbf51b6a766a7622a66045436cc9d66eda6149881f6de96",
+"echeance": "2026-09-30",
+"note": "by September 30, 2026"
+},
+{
+"n": 60,
+"id": "polymarket:0xbfc25a82b6a6476895991401059bab3a73df1a9278400d70dfad080774a981c4",
+"echeance": "2026-03-15",
+"note": "cérémonie le 15 mars 2026"
+},
+{
+"n": 61,
+"id": "polymarket:0x5409d82d3c06c5fc6588b0ab6cbf28e6a0ba31d7e8f75f586b4b5e9b4fdb8f70",
+"echeance": "2026-11-03",
+"note": "élections du 3 nov. 2026"
+},
+{
+"n": 62,
+"id": "kalshi:CONTROLS-2026-R",
+"echeance": "2027-02-01",
+"note": "critères : président pro tempore au 1er février 2027"
+},
+{
+"n": 63,
+"id": "kalshi:KXRT-WILD-85",
+"echeance": "2026-11-09",
+"note": "score au 9 nov. 2026"
+},
+{
+"n": 64,
+"id": "polymarket:0x7f3c6b9029a1a4a932509c147a2cc0762e1116b7a4568cde472908b29dd4889d",
+"echeance": "2026-01-31",
+"note": "by January 31, 2026"
+},
+{
+"n": 65,
+"id": "kalshi:KXBRENTMON-26NOV3017-T91.99",
+"echeance": "2026-11-30",
+"note": "prix au 30 nov. 2026"
+},
+{
+"n": 66,
+"id": "kalshi:KXWALLSTBONUS-27MAR31-T275000",
+"echeance": "2026-12-31",
+"note": "bonus de l'année 2026"
+},
+{
+"n": 67,
+"id": "manifold:yAA259LCdu",
+"echeance": null,
+"note": "avant une IPO non datée"
+},
+{
+"n": 68,
+"id": "kalshi:KXOSCARNOMPIC-27-DUN",
+"echeance": "2027-01-31",
+"note": "nominations attendues en janvier 2027"
+},
+{
+"n": 69,
+"id": "manifold:dtUG8FldnqFJA2QF7f5Y",
+"echeance": "2028-12-31",
+"note": "by the end of 2028"
+},
+{
+"n": 70,
+"id": "manifold:F4AeJGXDXGFbuZoH59g3",
+"echeance": null,
+"note": "aucune date écrite"
+},
+{
+"n": 71,
+"id": "manifold:0lm0vzt1ai",
+"echeance": "2026-12-31",
+"note": "by the end of 2026"
+},
+{
+"n": 72,
+"id": "polymarket:0x9f66a23ca0d5d66fd89b1b37868ef39885b0f36b6e2c8003bdd8239fd58300b6",
+"echeance": "2026-12-31",
+"note": "December 31, 2026 ; délai de publication ignoré"
+},
+{
+"n": 73,
+"id": "manifold:eZJhIer9cJphzrELz2zi",
+"echeance": null,
+"note": "aucune date écrite"
+},
+{
+"n": 74,
+"id": "polymarket:0x48fbf70c1713e71a405052bc4641e26dbba435fa557672c4040763c901cbf606",
+"echeance": "2026-04-30",
+"note": "by April 30, 2026"
+},
+{
+"n": 75,
+"id": "polymarket:0xa9978c0f6c5616ed400110c1dccac9260bdbfa09ebc96048ea8498daa9e7f39e",
+"echeance": "2026-05-31",
+"note": "IPO by May 31, 2026"
+},
+{
+"n": 76,
+"id": "polymarket:0x1952e16b70af00672e01adb96afedde27f3c919f83b29648123673756e6a2734",
+"echeance": "2026-03-15",
+"note": "cérémonie le 15 mars 2026"
+},
+{
+"n": 77,
+"id": "polymarket:0xb7d6db12a48e282585501f57871e6e482b9e2c41c68d1d5019bdbd2902209b69",
+"echeance": "2026-12-31",
+"note": "by December 31, 2026"
+},
+{
+"n": 78,
+"id": "polymarket:0x354c604439d7aa5d000d17a7afe94c3bc0bc1840b2ba92068b6978ee1f782478",
+"echeance": "2026-12-31",
+"note": "December 31, 2026"
+},
+{
+"n": 79,
+"id": "kalshi:KXRIQUAHOG-27JUN30-T280000",
+"echeance": "2026-12-31",
+"note": "débarquements 2026"
+},
+{
+"n": 80,
+"id": "manifold:YREnvVjBXi5qQFCQhzSv",
+"echeance": "2028-12-31",
+"note": "in 2028"
+},
+{
+"n": 81,
+"id": "kalshi:KXRAINNAPAM-01NOV26-31MAR27-T20",
+"echeance": "2027-03-31",
+"note": "1er nov. 2026 au 31 mars 2027"
+},
+{
+"n": 82,
+"id": "polymarket:0xd0a4cdae9e1bf187195863b172242ec3c4a9f0332b43cad2fb008753e560593d",
+"echeance": "2026-11-28",
+"note": "élections du 28 nov. 2026 ; délai 'Other' ignoré"
+},
+{
+"n": 83,
+"id": "manifold:zqzQKmNZc2v2FtzmgU9W",
+"echeance": null,
+"note": "aucune date écrite"
+},
+{
+"n": 84,
+"id": "polymarket:0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+"echeance": "2026-12-31",
+"note": "réunion de décembre 2026"
+},
+{
+"n": 85,
+"id": "kalshi:KXMOBILETEU-27JAN29-T450000",
+"echeance": "2026-12-31",
+"note": "année civile 2026"
+},
+{
+"n": 86,
+"id": "polymarket:0x19d2ff72e389d190c183e6b114817301d29eba651d67d75a38ee201a05188fd9",
+"echeance": "2026-11-03",
+"note": "élection du 3 nov. 2026 ; délai de confirmation ignoré"
+},
+{
+"n": 87,
+"id": "kalshi:KXCOWAGE-2027-T400",
+"echeance": "2027-12-31",
+"note": "croissance du salaire minimum pour 2027"
+},
+{
+"n": 88,
+"id": "polymarket:0x7e5228c4aa228752fb75ec1ffcb315a5f2fef812d746ceb6601cee285366d1a8",
+"echeance": "2026-06-30",
+"note": "by June 30, 2026"
+},
+{
+"n": 89,
+"id": "polymarket:0x9c23f0b0eaa01a8633b553e21dc7494f207a091c279cde33046c687dd03513c5",
+"echeance": "2026-11-03",
+"note": "élections du 3 nov. 2026"
+},
+{
+"n": 90,
+"id": "polymarket:0x0ea8005efbc460378340a2f28a6d97b0d1d9d9d7fba4d16f529b8a415dca77a2",
+"echeance": "2026-07-31",
+"note": "si aucun des deux d'ici le 31 juillet 2026"
+},
+{
+"n": 91,
+"id": "polymarket:0xa360ac9fbd12976ccad4ae8799598aaabeb1c28de6493e3c52a67cb592dbb7d4",
+"echeance": "2026-03-31",
+"note": "classement au 31 mars 2026"
+},
+{
+"n": 92,
+"id": "kalshi:KXRT-AVE-85",
+"echeance": null,
+"note": "lundi après une sortie non datée"
+},
+{
+"n": 93,
+"id": "polymarket:0xd2016eb15c8b61cb95fe512a0c91f43fc46793e9ac0a30595d08dcffe637fdd2",
+"echeance": "2026-12-31",
+"note": "saison 2025-2026"
+},
+{
+"n": 94,
+"id": "kalshi:KXGOVBAL-27APR20GB-T-4.5",
+"echeance": "2026-12-31",
+"note": "solde de l'année 2026 ; publication avril 2027 ignorée"
+},
+{
+"n": 95,
+"id": "kalshi:GOVPARTYWI-26-D",
+"echeance": "2026-12-31",
+"note": "élection 2026 sans date"
+},
+{
+"n": 96,
+"id": "kalshi:KX1SONGJUSTINBIEBER-DEC2726",
+"echeance": "2026-12-27",
+"note": "classement du 27 déc. 2026"
+},
+{
+"n": 97,
+"id": "polymarket:0x25a39e7692a267810b1ea79ee60a751e6cfbbee7586dba3378698103623bee80",
+"echeance": "2027-02-06",
+"note": "élection prévue le 6 fév. 2027 ; délai 'Other' ignoré"
+},
+{
+"n": 98,
+"id": "polymarket:0x48ec3524f7a9cff57d242904dab60158a7df7c5d4e945d40b1335121c2a83e02",
+"echeance": "2026-10-03",
+"note": "élection du 3 oct. 2026"
+},
+{
+"n": 99,
+"id": "kalshi:KXFEDDECISION-27APR-H0",
+"echeance": "2027-04-28",
+"note": "réunion du 28 avril 2027"
+},
+{
+"n": 100,
+"id": "polymarket:0x44dbb8bf87924f72315532b9faffc1857fa3a9a0383fd3c01aa2f38d2eac37a2",
+"echeance": null,
+"note": "septembre sans année écrite"
+},
+{
+"n": 101,
+"id": "kalshi:KXLMND-26NOVCUST-3500000",
+"echeance": "2026-09-30",
+"note": "T3 2026"
+},
+{
+"n": 102,
+"id": "manifold:QstSQqsuOu",
+"echeance": "2026-12-31",
+"note": "championnat 2026"
+},
+{
+"n": 103,
+"id": "polymarket:0x5e460d226d35c34c2922af0b4993a8ddf881332fe06039e321eaee9ae85c21f1",
+"echeance": "2026-10-04",
+"note": "élection du 4 oct. 2026"
+},
+{
+"n": 104,
+"id": "kalshi:KXRT-PRI-87",
+"echeance": "2026-09-28",
+"note": "score au 28 sept. 2026"
+},
+{
+"n": 105,
+"id": "kalshi:KXNBAWINS-27PHI-55",
+"echeance": "2027-12-31",
+"note": "saison 2026-27 sans date"
+},
+{
+"n": 106,
+"id": "manifold:NhqOACq9Pu",
+"echeance": "2026-03-31",
+"note": "chiffres de mars 2026 (critères)"
+},
+{
+"n": 107,
+"id": "manifold:BN0g0GBXFyTTyWw4ZZIg",
+"echeance": null,
+"note": "aucune date écrite"
+},
+{
+"n": 108,
+"id": "manifold:art90di34EjxhY8p8JjC",
+"echeance": "2027-01-01",
+"note": "on Jan 1, 2027"
+},
+{
+"n": 109,
+"id": "polymarket:0x6c200dae8b86d23a3e7c1a4c8e9e3b219deab1e7f28a4f3ce1797311f34ad6cd",
+"echeance": "2027-01-31",
+"note": "nomination by January 31, 2027"
+},
+{
+"n": 110,
+"id": "manifold:58Kmm0Ur83bjx5peqFoz",
+"echeance": null,
+"note": "aucune date écrite"
+},
+{
+"n": 111,
+"id": "manifold:zl9pyIShlP",
+"echeance": null,
+"note": "budget FY27, aucune date écrite"
+},
+{
+"n": 112,
+"id": "kalshi:KXRDUVISITS-27FEB28-T16.00",
+"echeance": "2026-12-31",
+"note": "année civile 2026"
+},
+{
+"n": 113,
+"id": "polymarket:0x357319ded51afc8843eb0ddcf345c2de1f7613e97357f7942e1e228961f4e723",
+"echeance": "2027-01-31",
+"note": "by January 31, 2027"
+},
+{
+"n": 114,
+"id": "manifold:L0Z26cRAUt",
+"echeance": "2026-12-31",
+"note": "World Series 2026"
+},
+{
+"n": 115,
+"id": "polymarket:0xacb0a0c474f7723d3d5431a023517990cbf47e7b655c6624f0e4f51d36981137",
+"echeance": "2026-12-31",
+"note": "saison 2025–2026"
+},
+{
+"n": 116,
+"id": "polymarket:0xb0dafd2efe994270384d6265f1c62dbfe10880bba15dfda68974898617b5cee8",
+"echeance": "2026-12-31",
+"note": "lancement by December 31, 2026"
+},
+{
+"n": 117,
+"id": "kalshi:KXLEADERSOUT-27JAN01-BNETISR",
+"echeance": "2026-12-31",
+"note": "before Jan 1, 2027"
+},
+{
+"n": 118,
+"id": "kalshi:KXOSCARNOMDIR-27-DEN",
+"echeance": "2027-01-31",
+"note": "nominations attendues en janvier 2027"
+},
+{
+"n": 119,
+"id": "polymarket:0x23969ec06514ad241fda435742187a08c1b2b2d0b5080f0c0751c9dc0f2d886b",
+"echeance": null,
+"note": "1 jour après un lancement non daté"
+},
+{
+"n": 120,
+"id": "kalshi:KXMLBWINS-DET-26-T75",
+"echeance": "2026-12-31",
+"note": "saison 2026"
+},
+{
+"n": 121,
+"id": "polymarket:0x86bfb53af7250a40928975c551d12c185b762fa4ce0b40c6a64a50c946d72587",
+"echeance": "2026-11-03",
+"note": "élections du 3 nov. 2026"
+},
+{
+"n": 122,
+"id": "kalshi:KXEMMY-GACDS26SEP14-SHA",
+"echeance": null,
+"note": "78th Emmy Awards, aucune date écrite"
+},
+{
+"n": 123,
+"id": "polymarket:0xc2b70578ae7eb69410a2308fe40baa136b070f23ea5bbdcdf68ecf163f543706",
+"echeance": "2026-09-20",
+"note": "élection du 20 sept. 2026 ; délai de résultats ignoré"
+},
+{
+"n": 124,
+"id": "manifold:7Z5OFIfoZ0mYyks4kQfH",
+"echeance": null,
+"note": "aucune date écrite"
+},
+{
+"n": 125,
+"id": "polymarket:0x2fbe9fc729efe57573097006d0be63d7e30d7db54f91b598e23d3b58374adb45",
+"echeance": "2027-04-30",
+"note": "élection attendue en avril 2027"
+},
+{
+"n": 126,
+"id": "kalshi:KXOSCARNOMPIC-27-PRO",
+"echeance": "2027-01-31",
+"note": "nominations attendues en janvier 2027"
+},
+{
+"n": 127,
+"id": "polymarket:0x50642b28be893e8752649e9ae6d687558fc5dcfeeecd10713cf59ef6ea0edce4",
+"echeance": "2027-01-27",
+"note": "réunion des 26-27 janv. 2027"
+},
+{
+"n": 128,
+"id": "kalshi:KXSPACEXCOUNT-26OCT-13",
+"echeance": "2026-10-31",
+"note": "octobre 2026"
+},
+{
+"n": 129,
+"id": "polymarket:0x3b408ff1bc692be77ce9c3b1044ca4f6a0af3c1d2f245cb096c299005c4a0d48",
+"echeance": "2026-12-31",
+"note": "primaire 2026 sans date écrite"
+},
+{
+"n": 130,
+"id": "polymarket:0x0acbe1e5050eff25014d0d6941f58db1187daeb99f9435179adeca0258b8d924",
+"echeance": "2026-11-29",
+"note": "votation du 29 nov. 2026"
+},
+{
+"n": 131,
+"id": "kalshi:KXRT-HUN-85",
+"echeance": "2026-11-23",
+"note": "score au 23 nov. 2026"
+},
+{
+"n": 132,
+"id": "kalshi:KXMIDTERMMOV-SCSENR-P9",
+"echeance": "2026-12-31",
+"note": "élection 2026 sans date écrite dans les critères"
+},
+{
+"n": 133,
+"id": "polymarket:0x58234757c9519ddfffdbc8f33bea3b172d5a55a7fedb07c6df4fed1e97ba1ca7",
+"echeance": "2026-12-31",
+"note": "saison 2025–2026"
+},
+{
+"n": 134,
+"id": "kalshi:KXOSCARNOMACTO-27-MAT",
+"echeance": "2027-01-31",
+"note": "nominations attendues en janvier 2027"
+},
+{
+"n": 135,
+"id": "polymarket:0x885eda75b1174a0d10c01d5f7b3b0275dd9bbd7afa0994433985b26e6cd74ebd",
+"echeance": "2027-02-28",
+"note": "by February 28, 2027"
+},
+{
+"n": 136,
+"id": "polymarket:0x8e22889f3cf294f483a518d61ea2aad40ee79f8be39e7a2da1858daa7b4c8e68",
+"echeance": "2026-12-31",
+"note": "playoffs 2025-26 ; délai d'annulation ignoré"
+},
+{
+"n": 137,
+"id": "polymarket:0x55b89a051932876fa44843882d933a58e935163888679b50a97e28752abb2bb8",
+"echeance": "2027-12-31",
+"note": "saison 2026-27 sans date"
+},
+{
+"n": 138,
+"id": "manifold:9AynNtnO5I",
+"echeance": "2027-12-31",
+"note": "before 2028"
+},
+{
+"n": 139,
+"id": "polymarket:0xfbcc2861e7cdb24eeaca84847552566d4b43ff921c93c544ef88304be8c984b5",
+"echeance": "2026-10-25",
+"note": "élection du 25 oct. 2026 ; délai de résultats ignoré"
+},
+{
+"n": 140,
+"id": "polymarket:0x12606fd7b38eddb909c49b7211bd2ee7eb8c86ac83c82df05e8053c9d4429288",
+"echeance": "2027-06-30",
+"note": "by June 30, 2027"
+},
+{
+"n": 141,
+"id": "polymarket:0xa4781f5d97b6fe28ca7a69353b89e3401a9483a4c7bfc2f493c6cca138bd9c82",
+"echeance": "2026-06-13",
+"note": "match du 13 juin 2026"
+},
+{
+"n": 142,
+"id": "polymarket:0x5c60f587c76b49b7b3236cdb7f2a8d796aa9566659da670407bc2181aa8499cb",
+"echeance": "2026-12-31",
+"note": "December 31, 2026"
+},
+{
+"n": 143,
+"id": "kalshi:KXRT-IPL-80",
+"echeance": "2026-11-23",
+"note": "score au 23 nov. 2026"
+},
+{
+"n": 144,
+"id": "polymarket:0x2cde05f9ccf7986b8ff404d74dfdc7d026792f6ae18a8438c8af714b19269802",
+"echeance": "2026-12-31",
+"note": "lancement by December 31, 2026"
+},
+{
+"n": 145,
+"id": "polymarket:0x707ab64115b0ca83b65bc5137aaa947a11f56885ed82ffcedc3c5b70e1210151",
+"echeance": "2026-06-30",
+"note": "by June 30, 2026"
+},
+{
+"n": 146,
+"id": "polymarket:0x9c7b2500bf511842e49dbf24b04c246773da24296c292c3c4c5d29b7569f62c6",
+"echeance": "2026-10-31",
+"note": "October 31, 2026"
+},
+{
+"n": 147,
+"id": "polymarket:0xac70999ddbe55471d25c03cfa2b8bf4fe66f28cd29973d3faac7e7c12e5942cb",
+"echeance": "2027-02-06",
+"note": "élection prévue le 6 fév. 2027 ; délai 'Other' ignoré"
+},
+{
+"n": 148,
+"id": "manifold:RZ5ZAsSL5P",
+"echeance": "2026-06-11",
+"note": "before June 12, 2026"
+},
+{
+"n": 149,
+"id": "polymarket:0xe56b65d978c8bd65b4d24a0d093929ab23711816d039d7a3ceac5b7280b61564",
+"echeance": "2026-03-15",
+"note": "cérémonie le 15 mars 2026"
+},
+{
+"n": 150,
+"id": "polymarket:0x6be3d6364e9a88a17f1fd993629de7a1a7f37ee23a9b15bf9af66834497bec0e",
+"echeance": "2026-09-30",
+"note": "by September 30, 2026"
+},
+{
+"n": 151,
+"id": "polymarket:0x6956a94cc63efdd5bccae33b4cf8a0880df301116ccf1f329cad25683392044e",
+"echeance": "2026-12-31",
+"note": "saison 2025–26 ; délai d'annulation ignoré"
+},
+{
+"n": 152,
+"id": "polymarket:0x174ea87d011bfd0b230efc45e0b4d0756d38af91f0ffbab70013a582603c2be8",
+"echeance": "2027-04-30",
+"note": "élection attendue vers avril 2027"
+},
+{
+"n": 153,
+"id": "polymarket:0x2df4a16c84f992f8406eff2e8485ba4ec066e1f28826eeb39854c7f9f2af773c",
+"echeance": "2026-09-20",
+"note": "élection du 20 sept. 2026"
+},
+{
+"n": 154,
+"id": "kalshi:KXBTCMINMON-BTC-26OCT31-7750000",
+"echeance": "2026-10-31",
+"note": "through Oct 31, 2026"
+},
+{
+"n": 155,
+"id": "manifold:5qIUdqQIOl",
+"echeance": "2026-12-31",
+"note": "Oscars 2026 sans date écrite"
+},
+{
+"n": 156,
+"id": "kalshi:KXREDDESTDHOUSE-26NOV03-AL18",
+"echeance": "2026-11-03",
+"note": "élection du 3 nov. 2026"
+},
+{
+"n": 157,
+"id": "manifold:ds2yC0gOSR",
+"echeance": "2026-06-01",
+"note": "June 1 ; année 2026 déduite de la mise à jour datée 2026-04-21"
+},
+{
+"n": 158,
+"id": "polymarket:0xf9c12aa09c5317d1cf8d26d0dc100a69ecf70e5132e81ef078d5336f63923b5e",
+"echeance": "2026-12-31",
+"note": "December 31, 2026"
+},
+{
+"n": 159,
+"id": "polymarket:0x51e241e5cdc5cd2f6ff8fa1bd444cd4751a35f1097ac3fa97711479795ae264c",
+"echeance": "2027-12-31",
+"note": "finale NFC 2027 ; clause de report ignorée"
+},
+{
+"n": 160,
+"id": "polymarket:0x15ba9c42b7b541d4acfcf44ac0c9d1e7740f4e3d320868b2eb2543596a2d2154",
+"echeance": "2026-12-31",
+"note": "saison 2025–2026"
+},
+{
+"n": 161,
+"id": "polymarket:0x4ee59d990cb82947d587bb6f9ea2fffdbf7c85ef4931c3440fbcb95bfe7c9dab",
+"echeance": "2027-02-06",
+"note": "élection prévue le 6 fév. 2027 ; délai 'Other' ignoré"
+},
+{
+"n": 162,
+"id": "infer:1699",
+"echeance": "2026-06-01",
+"note": "by 1 June 2026"
+},
+{
+"n": 163,
+"id": "kalshi:KXGOVTCUTS-26-2000",
+"echeance": "2026-12-31",
+"note": "critères : T4 2024 à T4 2026 (priment sur 'before 2026')"
+},
+{
+"n": 164,
+"id": "manifold:Ehu8pd5PLP",
+"echeance": "2026-02-28",
+"note": "by end of February 2026"
+},
+{
+"n": 165,
+"id": "polymarket:0xd35e7960997f7b783ac3048a238a9cd3edfc42fbccc6e935037a9fb9e1c00d78",
+"echeance": "2026-12-31",
+"note": "saison 2025–26 ; délai d'annulation ignoré"
+},
+{
+"n": 166,
+"id": "kalshi:KXPAMFGEMP-27APR30-T560000",
+"echeance": "2026-12-31",
+"note": "moyenne annuelle 2026"
+},
+{
+"n": 167,
+"id": "kalshi:KXPGAR1LEAD-BMC26-TKIM",
+"echeance": "2026-12-31",
+"note": "BMW Championship 2026 sans date"
+},
+{
+"n": 168,
+"id": "polymarket:0xd87ac5bb74a21061d4f223d2a83c0269607fcb6d4c74d5a3d3220209d089431a",
+"echeance": "2026-03-15",
+"note": "cérémonie le 15 mars 2026"
+},
+{
+"n": 169,
+"id": "kalshi:KXRT-HUN-75",
+"echeance": "2026-11-23",
+"note": "score au 23 nov. 2026"
+},
+{
+"n": 170,
+"id": "polymarket:0xafda84d1726c745016d74267018b34884919eb989a399a46bdd3a4968e4a6f4f",
+"echeance": "2026-08-11",
+"note": "primaire du 11 août 2026"
+},
+{
+"n": 171,
+"id": "polymarket:0xfd012b683a6e6d76c1aab0d5592de8e6e729b4441763166bb731861e95468cda",
+"echeance": "2026-12-31",
+"note": "lancement by December 31, 2026"
+},
+{
+"n": 172,
+"id": "manifold:ADS8fVRT4vhTq4lm7V12",
+"echeance": "2026-12-31",
+"note": "before the end of 2026"
+},
+{
+"n": 173,
+"id": "polymarket:0x1a84f52aa3e80491d0221f5d29cff65155eb2bf7389d0bc7b14e1ab5fe653459",
+"echeance": "2026-11-29",
+"note": "élection du 29 nov. 2026 ; délai 'Other' ignoré"
+},
+{
+"n": 174,
+"id": "manifold:ILztIIlPyl",
+"echeance": null,
+"note": "mission Artemis II non datée"
+},
+{
+"n": 175,
+"id": "kalshi:KXCABUILDPERMITS-27JAN27-T115000",
+"echeance": "2026-12-31",
+"note": "année civile 2026"
+},
+{
+"n": 176,
+"id": "polymarket:0xfed2dd1e83691ca08b8bc08d2bed09cb19003730f2be47da6a467ee37df96fbb",
+"echeance": null,
+"note": "by December 31 sans année écrite"
+},
+{
+"n": 177,
+"id": "polymarket:0xb63fbd776203cada01a13bb21b3c52c500bcf904bdfc71627022db1f891f95c5",
+"echeance": "2026-12-31",
+"note": "élection 2026 sans date"
+},
+{
+"n": 178,
+"id": "polymarket:0xd50c016598c499fceea10a1a714e48d9b4953487fe215daeaf916068fae722f1",
+"echeance": "2026-12-31",
+"note": "élection 2026 sans date"
+},
+{
+"n": 179,
+"id": "kalshi:KXOMARDENAT-26OCT",
+"echeance": "2026-12-31",
+"note": "before Jan 1, 2027"
+},
+{
+"n": 180,
+"id": "polymarket:0x780eda657742337ca48284a55e7f2103d35484f16e05c49271cf1ed4e8cac89c",
+"echeance": "2026-05-26",
+"note": "second tour du 26 mai 2026"
+},
+{
+"n": 181,
+"id": "polymarket:0x7a611b2ae4e3b871580dececcf7cf126eead47fe58ebea15b1865a7c8a881376",
+"echeance": null,
+"note": "by November 30 sans année écrite"
+},
+{
+"n": 182,
+"id": "polymarket:0xfee11055c350d06a6165f39cee89aed0614bfb8dc121cafe6ac1a9a56ce60592",
+"echeance": "2026-08-31",
+"note": "by August 31, 2026"
+},
+{
+"n": 183,
+"id": "polymarket:0x81e8f9fd1c08c597b716ea800a97c6d04d60c985a2c388bc6d77a0f85e643df8",
+"echeance": "2026-12-31",
+"note": "by December 31, 2026"
+},
+{
+"n": 184,
+"id": "infer:1775",
+"echeance": "2026-12-31",
+"note": "by 31 December 2026"
+},
+{
+"n": 185,
+"id": "manifold:nOXCmJFNsLx08PjOc4Qk",
+"echeance": "2028-12-31",
+"note": "in 2028"
+},
+{
+"n": 186,
+"id": "manifold:bs776h5yZwGXpsEf9bIU",
+"echeance": "2028-12-31",
+"note": "by the end of 2028"
+},
+{
+"n": 187,
+"id": "polymarket:0xd08f9a8c8dce572d84324956f1838a663e3f8eafac29d6619c1883ac8edea728",
+"echeance": "2026-11-04",
+"note": "élections du 4 nov. 2026 (date écrite)"
+},
+{
+"n": 188,
+"id": "polymarket:0x9194103ad3ae2c3d2a1d739358843fccea3c13ab39b1aab58a8bb87e486bbcdb",
+"echeance": "2026-12-31",
+"note": "December 31, 2026"
+},
+{
+"n": 189,
+"id": "polymarket:0xbdab12a222060b29a0238cbfff86c5108a31ee492ee67be3f292f8697eea7d31",
+"echeance": "2027-04-30",
+"note": "by April 30, 2027"
+},
+{
+"n": 190,
+"id": "polymarket:0x2bde6486e7067f48ee21344d8b5c1af458732536eb4d080932c88c3a7c2d2126",
+"echeance": "2026-12-31",
+"note": "December 31, 2026"
+},
+{
+"n": 191,
+"id": "polymarket:0x924150d8e5d4a19e390312a34f703b7898f117ede3e8832d7b245084fa53c3ee",
+"echeance": "2027-02-28",
+"note": "by February 28, 2027"
+},
+{
+"n": 192,
+"id": "manifold:IR8S8CNh8E",
+"echeance": "2026-12-31",
+"note": "Coupe du monde 2026 sans date"
+},
+{
+"n": 193,
+"id": "kalshi:KXCPICOREYOY-26NOV-T2.6",
+"echeance": "2026-11-30",
+"note": "12 mois finissant en novembre 2026"
+},
+{
+"n": 194,
+"id": "polymarket:0xd38f97117caf693a23a0b1ec6af94d172678bc826dde109534ea8019b7aca254",
+"echeance": "2026-11-03",
+"note": "élection du 3 nov. 2026"
+},
+{
+"n": 195,
+"id": "polymarket:0x7c6d624563d7efee94f7ef54da8d35fd794b3cde9ead02df0d413d6ad3886570",
+"echeance": "2026-12-31",
+"note": "World Series 2026"
+},
+{
+"n": 196,
+"id": "polymarket:0x9f94a3f64e8db20bf9d1766643b3bf4c345e3439d282d779775e171c780e9ddf",
+"echeance": "2026-12-31",
+"note": "by December 31, 2026"
+},
+{
+"n": 197,
+"id": "polymarket:0xbc6530ac376b0e2f5bc07bc1c34884295d378fd694383a36714b85350520ab12",
+"echeance": "2026-11-04",
+"note": "élections du 4 nov. 2026 (date écrite)"
+},
+{
+"n": 198,
+"id": "manifold:6PccEL6yZC",
+"echeance": "2026-12-31",
+"note": "in 2026"
+},
+{
+"n": 199,
+"id": "kalshi:KXWAAEROEMP-27APR30-T83000",
+"echeance": "2026-12-31",
+"note": "moyenne annuelle 2026"
+},
+{
+"n": 200,
+"id": "kalshi:KXMANCHINCOMBO-26NOV03-WW",
+"echeance": "2026-11-03",
+"note": "élections du 3 nov. 2026"
+},
+{
+"n": 201,
+"id": "polymarket:0x8cd80bf80e98abaf64e504363ffa8f557a9cd7b0c6cce02590bfe8025c329691",
+"echeance": "2026-12-31",
+"note": "December 31, 2026"
+},
+{
+"n": 202,
+"id": "polymarket:0xf19ced788bc5b3a74b51c9ce0341402da8b826fc7eb57d3b0b6f35b31de4cca2",
+"echeance": "2027-02-06",
+"note": "élection prévue le 6 fév. 2027 ; délai 'Other' ignoré"
+},
+{
+"n": 203,
+"id": "infer:1701",
+"echeance": "2026-12-31",
+"note": "élections 2026 sans date écrite"
+},
+{
+"n": 204,
+"id": "kalshi:KXCRYPTOSTRUCTURE-27JAN-27OCT01",
+"echeance": "2027-09-30",
+"note": "before Oct 1, 2027"
+},
+{
+"n": 205,
+"id": "polymarket:0x743b119da43128342922174f989169f9ec3904109f27bd8370f9d7d0793903a5",
+"echeance": "2026-12-31",
+"note": "playoffs 2025-26 ; délai d'annulation ignoré"
+},
+{
+"n": 206,
+"id": "manifold:R5VNv4bJN8ssGsfFzY5U",
+"echeance": null,
+"note": "aucune date écrite"
+},
+{
+"n": 207,
+"id": "infer:1612",
+"echeance": "2030-12-31",
+"note": "by 31 December 2030"
+},
+{
+"n": 208,
+"id": "kalshi:KXHOUSEMO5-26-R",
+"echeance": "2027-12-31",
+"note": "mandat commençant en 2027, aucune date écrite"
+},
+{
+"n": 209,
+"id": "polymarket:0xd59f25520a8c0ea44a9c9741a97c8c3d769e21f1479b9a14e1a9d475e91f522a",
+"echeance": "2026-12-31",
+"note": "élection 2026 sans date"
+},
+{
+"n": 210,
+"id": "polymarket:0x938e6a0a011f9534ffd2d86c65dde3aeb7c66ad06cee29ead70b832179c3b6de",
+"echeance": "2026-12-31",
+"note": "classement de l'année 2026 ; délai de publication ignoré"
+},
+{
+"n": 211,
+"id": "kalshi:KXEARNINGSMENTIONDPZ-26OCT15-STUF",
+"echeance": null,
+"note": "prochain appel de résultats non daté"
+},
+{
+"n": 212,
+"id": "polymarket:0x68beecc857017df8663fa36c0c86310dec7305aa88fe830c94651391314afc1c",
+"echeance": "2026-04-15",
+"note": "April 15 ; année 2026 déduite (opérations lancées le 28 fév. 2026)"
+},
+{
+"n": 213,
+"id": "kalshi:KXPGATOP10-BMC26-RMCI",
+"echeance": "2026-12-31",
+"note": "BMW Championship 2026 sans date"
+},
+{
+"n": 214,
+"id": "kalshi:KXHOUSERACE-OH07-26-R",
+"echeance": "2027-12-31",
+"note": "mandat commençant en 2027, aucune date écrite"
+},
+{
+"n": 215,
+"id": "manifold:SRAIlISySP",
+"echeance": null,
+"note": "exploitation en salles non datée"
+},
+{
+"n": 216,
+"id": "kalshi:KX1SONG-DEC2626-MAR",
+"echeance": "2026-12-26",
+"note": "classement du 26 déc. 2026"
+},
+{
+"n": 217,
+"id": "polymarket:0xd08544f6162283dc8d0a82f16362aab837a8537379df9bbe604960eec9cd4618",
+"echeance": "2026-04-30",
+"note": "by April 30, 2026"
+},
+{
+"n": 218,
+"id": "manifold:0tz0LsgZZI",
+"echeance": "2028-12-31",
+"note": "JO 2028 sans date écrite"
+},
+{
+"n": 219,
+"id": "manifold:dSaVvMLpLbwaLLUGfGfK",
+"echeance": "2026-12-31",
+"note": "avant les midterms 2026, date non écrite"
+},
+{
+"n": 220,
+"id": "manifold:uELA9Uhg0R",
+"echeance": "2026-12-31",
+"note": "in 2026"
+},
+{
+"n": 221,
+"id": "kalshi:KXWTI-26NOV03-T81.99",
+"echeance": "2026-11-03",
+"note": "prix au 3 nov. 2026"
+},
+{
+"n": 222,
+"id": "polymarket:0xe0fbb3e61e61b14f5fef15ffdd0e2a0c6cf4336bb5b15877fe3e3c9fdcc6bc7f",
+"echeance": "2026-11-03",
+"note": "élections du 3 nov. 2026"
+},
+{
+"n": 223,
+"id": "kalshi:KXRT-FOC-80",
+"echeance": "2026-11-30",
+"note": "score au 30 nov. 2026"
+},
+{
+"n": 224,
+"id": "manifold:xFxBgN7cjfn3cSiAdzNi",
+"echeance": "2026-12-31",
+"note": "before 2027"
+},
+{
+"n": 225,
+"id": "polymarket:0x4f1fefaa7c8d7ecedab0fd6c9a2e5959f563146335cc1c4afa0a89a02b39dd8f",
+"echeance": "2026-11-07",
+"note": "élection du 7 nov. 2026 ; délai 'Other' ignoré"
+},
+{
+"n": 226,
+"id": "polymarket:0x6f626526b2d0b10ea3e89425d6a044565a2ae4e9944331c84f1ca9e6fc1b9c5d",
+"echeance": "2026-12-05",
+"note": "élection du 5 déc. 2026 ; délai 'Other' ignoré"
+},
+{
+"n": 227,
+"id": "polymarket:0xabe05aa3efb620cf283a9a7f967eaced0aee898b14f3b170347a3392d7401f03",
+"echeance": "2026-02-28",
+"note": "by February 28, 2026"
+},
+{
+"n": 228,
+"id": "polymarket:0x95631f2ff3207bc553eae1632c54eccdecdc38554e0b3f6894e73b7f22f83028",
+"echeance": "2026-06-27",
+"note": "phase de groupes du 11 au 27 juin 2026"
+},
+{
+"n": 229,
+"id": "kalshi:KXAAAGASED-26NOV03-4.00",
+"echeance": "2026-11-03",
+"note": "prix au 3 nov. 2026"
+},
+{
+"n": 230,
+"id": "polymarket:0x1d54eb5eac2cee8f595f3097c65da7d07f8ab5dee63d7c0c6883eb70e1e9af30",
+"echeance": "2026-03-31",
+"note": "by March 31, 2026"
+},
+{
+"n": 231,
+"id": "polymarket:0x3c2c2c9af58561e93a257a8e5a62614f416d9bc4b28d67306906bc3d995a28f8",
+"echeance": "2026-11-29",
+"note": "élection du 29 nov. 2026 ; délai 'Other' ignoré"
+},
+{
+"n": 232,
+"id": "manifold:d2Npg068t5",
+"echeance": "2026-12-31",
+"note": "by December 31, 2026"
+},
+{
+"n": 233,
+"id": "manifold:bY7teJbG37L9ale1IQ4m",
+"echeance": "2030-12-31",
+"note": "by 2030"
+},
+{
+"n": 234,
+"id": "polymarket:0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+"echeance": "2026-12-31",
+"note": "réunion de décembre 2026"
+},
+{
+"n": 235,
+"id": "polymarket:0xdb4b2f370c3d0e996fbb32213c87aa5402936e3d4882432b6738e2f5661b79a6",
+"echeance": "2026-12-31",
+"note": "Coupe du monde 2026 ; délai d'annulation ignoré"
+},
+{
+"n": 236,
+"id": "kalshi:KXOSCARNOMPIC-27-BEI",
+"echeance": "2027-01-31",
+"note": "nominations attendues en janvier 2027"
+},
+{
+"n": 237,
+"id": "polymarket:0x34e779bcb09867f7a5e1a90f69e469dd18bc8e8050a50bc71a174125eec569da",
+"echeance": "2026-10-25",
+"note": "second tour du 25 oct. 2026"
+},
+{
+"n": 238,
+"id": "manifold:K6a5FaIDE1jEwvLIBoiB",
+"echeance": "2026-12-31",
+"note": "before 2027"
+},
+{
+"n": 239,
+"id": "kalshi:KXCPL-26-JAM",
+"echeance": "2026-12-31",
+"note": "championnat 2026"
+},
+{
+"n": 240,
+"id": "manifold:IzcdZu8uHQtzqNETcY6j",
+"echeance": "2030-01-01",
+"note": "by Jan 1st 2030"
+},
+{
+"n": 241,
+"id": "manifold:s1sb2v5t9m",
+"echeance": "2026-12-31",
+"note": "before the end of 2026"
+},
+{
+"n": 242,
+"id": "polymarket:0xb9caf777115e4f38eb4e2de7fab3e88052b92a78f161f91db232be31a93d1e3e",
+"echeance": "2026-12-31",
+"note": "Coupe du monde 2026 ; clause de report ignorée"
+},
+{
+"n": 243,
+"id": "manifold:hnuCnLAIsu",
+"echeance": "2026-08-31",
+"note": "fin août 2026"
+},
+{
+"n": 244,
+"id": "polymarket:0xc372e84c849b4756059daec6b37d45b4925be8363487a6db354e4c4e1841ebed",
+"echeance": "2027-04-30",
+"note": "élection attendue en avril 2027"
+},
+{
+"n": 245,
+"id": "manifold:OlQq8h8qOh",
+"echeance": null,
+"note": "by April 30 sans année écrite"
+},
+{
+"n": 246,
+"id": "polymarket:0xf6f8b2b5c8715bac1ab686147075eddbaf900b6956c20d01b14a7fbfa80bee03",
+"echeance": "2026-05-12",
+"note": "demi-finale du 12 mai 2026"
+},
+{
+"n": 247,
+"id": "manifold:OZs0tAAnsp",
+"echeance": "2025-08-31",
+"note": "été 2025, by the end of August"
+},
+{
+"n": 248,
+"id": "polymarket:0xc73321f9828303361b4e18b842c207d84864f6017f09ac50d145fd5fa8c9be2b",
+"echeance": "2026-12-31",
+"note": "by December 31, 2026"
+},
+{
+"n": 249,
+"id": "manifold:8y9hsccOnU",
+"echeance": null,
+"note": "before March 31 sans année écrite"
+},
+{
+"n": 250,
+"id": "polymarket:0x53e409b11e90081ba2cb0834a391e1208dd4c87ac817e4c76a5125cd2b647a9f",
+"echeance": null,
+"note": "by March 31 sans année écrite"
+},
+{
+"n": 251,
+"id": "kalshi:KXOSCARNOMACTR-27-OLI",
+"echeance": "2027-01-31",
+"note": "nominations attendues en janvier 2027"
+},
+{
+"n": 252,
+"id": "kalshi:KXCRYPTOSTRUCTURE-26JAN-27APR",
+"echeance": "2027-03-31",
+"note": "before Apr 1, 2027"
+},
+{
+"n": 253,
+"id": "manifold:RhECyzlsAy",
+"echeance": "2026-12-31",
+"note": "before 2027"
+},
+{
+"n": 254,
+"id": "polymarket:0x0b1d8001d3e23c14fc9e1cdac19583ab7591c628217dcfea48d7b5b0014f37d7",
+"echeance": "2027-03-27",
+"note": "élection du 27 mars 2027 ; délai 'Other' ignoré"
+},
+{
+"n": 255,
+"id": "polymarket:0xb6f26187d7459a50e69881a10ec6b08c4c0ec028ad026de8318378959aed6b50",
+"echeance": "2026-06-09",
+"note": "primaire du 9 juin 2026"
+},
+{
+"n": 256,
+"id": "polymarket:0xb3fefe9667acca5ca31a8e330219dc67a01b374331d9bf4875357655a5508815",
+"echeance": "2026-12-31",
+"note": "Nobel 2026 sans date"
+},
+{
+"n": 257,
+"id": "kalshi:KXCODINGMODEL-26DEC-ANTH",
+"echeance": "2026-12-31",
+"note": "on Dec 31, 2026"
+},
+{
+"n": 258,
+"id": "polymarket:0x46d52281bbeedf8c99ec45497fda69f9815160cf3c97c48a4f41ab4ecdd11d7e",
+"echeance": "2026-12-31",
+"note": "playoffs 2025-26 ; délai d'annulation ignoré"
+},
+{
+"n": 259,
+"id": "polymarket:0xfe1c98356a2e7fcceca548422386e07d96e281de07f31cead011d3c709853dd5",
+"echeance": "2027-02-06",
+"note": "élection prévue le 6 fév. 2027 ; délai 'Other' ignoré"
+},
+{
+"n": 260,
+"id": "manifold:SyhgEZC68s",
+"echeance": "2026-12-31",
+"note": "élection 2026 sans date"
+},
+{
+"n": 261,
+"id": "kalshi:KXCPIYOY-26NOV-T4.3",
+"echeance": "2026-11-30",
+"note": "12 mois finissant en novembre 2026"
+},
+{
+"n": 262,
+"id": "polymarket:0xa0965c6e18be3e0893f9a3f69cd77e8d998e817dfab4ad7c5388b5f718d1efeb",
+"echeance": "2026-06-30",
+"note": "saison 50 doit s'achever by June 30, 2026 (seule date écrite)"
+},
+{
+"n": 263,
+"id": "polymarket:0x7441be9aee85e1c6d85961ca75a9439c0c377f721069e0a93db018cd0220fc14",
+"echeance": "2026-06-03",
+"note": "élection du 3 juin 2026"
+},
+{
+"n": 264,
+"id": "kalshi:KXFED-26OCT-T4.50",
+"echeance": "2026-10-28",
+"note": "réunion du 28 oct. 2026"
+},
+{
+"n": 265,
+"id": "polymarket:0xc4170a15840e61b89216fcdf6368f63486b51f037e5c0546d63ae75b14fa5c2a",
+"echeance": "2026-03-31",
+"note": "through March 31, 2026"
+},
+{
+"n": 266,
+"id": "polymarket:0x182390641d3b1b47cc64274b9da290efd04221c586651ba190880713da6347d9",
+"echeance": "2026-12-31",
+"note": "by December 31, 2026"
+},
+{
+"n": 267,
+"id": "manifold:LvVDGJAlWrYyk7qmyIqq",
+"echeance": "2034-12-31",
+"note": "before 2035"
+},
+{
+"n": 268,
+"id": "polymarket:0x12dc2b61723b2a54fc1947a307389b5f32038e7a29a0e936ad1fe410b969d06a",
+"echeance": "2026-12-31",
+"note": "Ballon d'Or 2026, by December 31, 2026"
+},
+{
+"n": 269,
+"id": "polymarket:0x8db35a9d5d435b2fc5431354643361e5063375ca9df68df16f16918b8be84ae1",
+"echeance": "2026-07-12",
+"note": "tournoi du 29 juin au 12 juil. 2026"
+},
+{
+"n": 270,
+"id": "polymarket:0xb3262c65463482cf51b081fb909ccc1c7ebd158260825e6566b09a052c418156",
+"echeance": "2027-05-01",
+"note": "élection attendue by May 1, 2027 ; délai 'Other' ignoré"
+},
+{
+"n": 271,
+"id": "kalshi:KXNFLWINS-27LAR-3",
+"echeance": "2027-12-31",
+"note": "saison 2026-27 sans date"
+},
+{
+"n": 272,
+"id": "kalshi:KXGRAMBNA-69-ELL",
+"echeance": null,
+"note": "69th Grammy Awards, aucune date écrite"
+},
+{
+"n": 273,
+"id": "polymarket:0x6987d084de71031819f82051ea62b29a354628c3e4a22076a2acc197c776080a",
+"echeance": "2026-03-31",
+"note": "by March 31, 2026"
+},
+{
+"n": 274,
+"id": "polymarket:0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+"echeance": "2026-11-30",
+"note": "by November 30, 2026"
+},
+{
+"n": 275,
+"id": "manifold:vBwgv3b7Fs8L1lubE7HW",
+"echeance": "2030-12-31",
+"note": "by 2030"
+},
+{
+"n": 276,
+"id": "polymarket:0xde3d62becec90cd596e01294346786f5a9406a026e105c054d0f7e62cffdcf8f",
+"echeance": "2026-12-31",
+"note": "saison F1 2026"
+},
+{
+"n": 277,
+"id": "manifold:RqZ5ltIL2t",
+"echeance": "2026-12-31",
+"note": "in 2026"
+},
+{
+"n": 278,
+"id": "manifold:hughuOcEOl",
+"echeance": "2026-05-24",
+"note": "dernière journée le 24 mai 2026"
+},
+{
+"n": 279,
+"id": "manifold:OlHuvYpfpmCSXcIwM7OL",
+"echeance": "2033-08-15",
+"note": "end date August 15th 2033"
+},
+{
+"n": 280,
+"id": "kalshi:KXNBAWINS-27UTA-40",
+"echeance": "2027-12-31",
+"note": "saison 2026-27 sans date"
+},
+{
+"n": 281,
+"id": "polymarket:0x271e1d96693db79b42a277dc5f64b61a72bc1a0fad85586fd28c7d89b9b96231",
+"echeance": "2026-09-30",
+"note": "by September 30, 2026"
+},
+{
+"n": 282,
+"id": "manifold:k80g1g6tzq",
+"echeance": null,
+"note": "aucune date écrite"
+},
+{
+"n": 283,
+"id": "polymarket:0x5851bae96eeb26f343fa3c39602ce4d63f58629afdbc58bf409d565425f23443",
+"echeance": "2026-12-31",
+"note": "exercice FY 2026 (mesure annuelle) ; délai de publication ignoré"
+},
+{
+"n": 284,
+"id": "polymarket:0x5bf2c54fb4ca9d63427816cd88ab8f7b5ede5b2b9166c366a940f1a0d6d0a290",
+"echeance": "2026-06-27",
+"note": "phase de groupes du 11 au 27 juin 2026"
+},
+{
+"n": 285,
+"id": "manifold:pXI4QH7WTZSL83roOjkF",
+"echeance": null,
+"note": "aucune date écrite"
+},
+{
+"n": 286,
+"id": "kalshi:KXOSCARNOMACTO-27-SEB",
+"echeance": "2027-01-31",
+"note": "nominations attendues en janvier 2027"
+},
+{
+"n": 287,
+"id": "polymarket:0x52fa882beba7627c68eb13f5b917313a422fdfe3d3e75c3073d39f687b84a212",
+"echeance": null,
+"note": "by June 30 sans année écrite"
+},
+{
+"n": 288,
+"id": "manifold:gPA98L9uQS",
+"echeance": "2026-11-19",
+"note": "sortie le 19 nov. 2026"
+},
+{
+"n": 289,
+"id": "kalshi:KXNBAWINS-27CHI-25",
+"echeance": "2027-12-31",
+"note": "saison 2026-27 sans date"
+},
+{
+"n": 290,
+"id": "polymarket:0x66bbf6d55e0296278858b3147689f3df9259374f158f9f028b608baa322a639c",
+"echeance": "2026-12-31",
+"note": "élection 2026 sans date"
+},
+{
+"n": 291,
+"id": "kalshi:KXNCAAFGAME-26SEP06LOUMISS-MISS",
+"echeance": "2026-09-06",
+"note": "match prévu le 6 sept. 2026"
+},
+{
+"n": 292,
+"id": "polymarket:0x582deddec9e371ede95b6884df883ccc477204aceff7ef1a1175f3091860aff3",
+"echeance": "2026-12-31",
+"note": "Ligue des champions 2026 ; clause de report ignorée"
+},
+{
+"n": 293,
+"id": "kalshi:KXMIDTERMMOV-FLSENR-P4",
+"echeance": "2026-12-31",
+"note": "élection 2026 sans date écrite dans les critères"
+},
+{
+"n": 294,
+"id": "kalshi:KXOSCARNOMPIC-27-ADV",
+"echeance": "2027-01-31",
+"note": "nominations attendues en janvier 2027"
+},
+{
+"n": 295,
+"id": "polymarket:0x2d858f0a25a61dfde6485f3d8e75aed397bed616c3e458b66e10e642fb2f9759",
+"echeance": "2026-11-30",
+"note": "November 30 ; année 2026 déduite du lien de la série (incertain)"
+},
+{
+"n": 296,
+"id": "kalshi:KXREDDESTDHOUSE-26NOV03-AL25",
+"echeance": "2026-11-03",
+"note": "élection du 3 nov. 2026"
+},
+{
+"n": 297,
+"id": "polymarket:0x27530b14f2a2cf4e69103b658c6357d55e5068d433689d725ed8718cb61d5513",
+"echeance": "2026-11-03",
+"note": "élections du 3 nov. 2026"
+},
+{
+"n": 298,
+"id": "polymarket:0x6d7203b2161a636a6ad554a986400e29411aecfdb51f91416a0ef9f7b6685e3b",
+"echeance": "2026-12-31",
+"note": "December 31, 2026"
+},
+{
+"n": 299,
+"id": "kalshi:KXNFLCOACHOUT-27MAR01-MLAF",
+"echeance": "2027-02-28",
+"note": "before Mar 1, 2027"
+},
+{
+"n": 300,
+"id": "polymarket:0x1fcd3ae1354548976caa4e7a6185ef2be6226c33388454c6f1467a07788e5546",
+"echeance": "2027-06-30",
+"note": "chef choisi by June 30, 2027 (seule échéance écrite)"
+}
+]
+}

@@ -49,3 +49,23 @@ pour la date) :
 (exactitude / réponse). La syntaxe seule apporte peu ; le candidat « pas de seuil » apporte l'essentiel.
 **Prévision déclarée avant le test** : le critère (95 % et 90 % de réponse) a peu de chances d'être atteint ; le
 taux de réponse reste le point faible. Modèle figé : `registre/lecture-petit-modele-v2.pkl`.
+
+## Résultat du test unique (2026-12-02, 11 h 50 UTC ; `registre/banc-lecture-syntaxe.json`)
+600 questions de plateformes jamais utilisées (300 seuil, dont 82 avec un seuil ; 300 date, dont 266 avec une
+échéance), étiquetées à l'aveugle après le gel. Modèle inchangé depuis le gel (vérifié).
+| Champ | Exactitude | Réponse |
+|---|---|---|
+| seuil | 82,4 % | 51,2 % |
+| sens | 76,0 % | 51,2 % |
+| unité | 78,4 % | 51,2 % |
+| date limite | 89,5 % | 50,0 % |
+**Critère non atteint pour les quatre champs**, comme annoncé avant le test.
+Descriptif (hors critère), premier choix sans abstention : seuil juste 70 fois sur 82 (85 %), comme les règles
+seules (70) ; « pas de seuil » mal reconnu 27 fois sur 218 ; **date juste 167 fois sur 266 (63 %)**, règles 147.
+Lecture : la population a encore changé. Les marchés (Polymarket surtout) écrivent souvent des dates sans année
+(« by June 30 »), que le contrôleur date d'après le texte et que la mécanique ne propose pas ; le seuil y est presque
+toujours le seul nombre, d'où l'égalité avec les règles.
+**Conclusion** : quatrième test, quatrième échec, et chaque fois pour une raison nouvelle liée à la population de
+questions. Le plafond (98-99 % d'accord entre deux lecteurs) montre que la tâche est nette ; mais un lecteur appris
+sur une population ne tient pas sur la suivante. Piste close pour la lecture du seuil et de l'échéance par la
+mécanique et un petit modèle.
