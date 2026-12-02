@@ -47,17 +47,13 @@ from forecasting_tools import (
 dotenv.load_dotenv()
 logger = logging.getLogger(__name__)
 
-
-
-_R_PROBA_FINALE = re.compile(r"^(?:[^:]{0,30}:\s*)?\W*probability\W*:\s*\**\s*(\d{1,3}(?:\.\d+)?)\s*%\W*$", re.I)
-_R_DEJA_RESOLUE = re.compile(r"already (been )?resolved|has (already )?resolved|resolved (yes|no)\b|question (is|was) "
-                             r"(already )?(decided|settled)|already happened|already occurred", re.I)
+_R_PROBA_FINALE = re.compile(r"^\W*(?:final\s+answer\s*:\s*)?\W*probability\W*:\s*\**\s*(\d{1,3}(?:\.\d+)?)\s*%\W*$", re.I)
 
 
 def lire_probabilite_finale(texte: str) -> float | None:
     """Probabilité de la dernière ligne non vide si elle a exactement la forme « Probability: ZZ% » (0-100) ; None
-    sinon, ou si le texte traite la question comme déjà résolue (le lecteur de format garde alors la main)."""
-    if not texte or _R_DEJA_RESOLUE.search(texte):
+    sinon. Sert seulement à recouper UNE lecture du lecteur de format (qui garde seul le droit de refuser)."""
+    if not texte:
         return None
     lignes = [l.strip() for l in texte.strip().splitlines() if l.strip()]
     if not lignes:
@@ -67,6 +63,7 @@ def lire_probabilite_finale(texte: str) -> float | None:
         return None
     v = float(m.group(1))
     return v / 100 if 0 <= v <= 100 else None
+
 
 class FallTemplateBot2026(ForecastBot):
     """
@@ -260,27 +257,31 @@ class FallTemplateBot2026(ForecastBot):
     ) -> ReasonedPrediction[float]:
         reasoning = await self.get_llm("default", "llm").invoke(prompt)
         logger.info(f"Reasoning for URL {question.page_url}: {reasoning}")
-        # 2026-12-02 (décision de l'auteur, « let's go », levier 1 des coûts) : lecture mécanique de la dernière ligne
-        # « Probability: ZZ% » ; les 2 appels du lecteur de format ne servent plus que si elle échoue, ou si le texte
-        # parle d'une question déjà résolue (le lecteur doit alors refuser, comme avant).
+        # 2026-12-02 (décision de l'auteur, « let's go », levier 1 des coûts ; revue indépendante : option b) : UN seul
+        # appel au lecteur de format au lieu de deux, recoupé par la lecture mécanique de la dernière ligne
+        # « Probability: ZZ% ». Le refus du lecteur (question déjà résolue) reste garanti ; si les deux lectures
+        # divergent ou si la lecture mécanique échoue, on revient à l'ancien chemin (deux lectures concordantes).
         p_meca = lire_probabilite_finale(reasoning)
-        if p_meca is not None:
-            decimal_pred = max(0.01, min(0.99, p_meca))
-            logger.info(f"Forecasted URL {question.page_url} with prediction: {decimal_pred} (lecture mécanique).")
-            return ReasonedPrediction(prediction_value=decimal_pred, reasoning=reasoning)
         parsing_instructions = clean_indents(
             f"""
             The text given to you is trying to give a probability forecast for a binary question.
             {self._create_resolved_question_parsing_message()}
             """
         )
-        binary_prediction: BinaryPrediction = await structure_output(
-            reasoning,
-            BinaryPrediction,
-            model=self.get_llm("parser", "llm"),
-            num_validation_samples=self._structure_output_validation_samples,
-            additional_instructions=parsing_instructions,
-        )
+        binary_prediction: BinaryPrediction | None = None
+        if p_meca is not None:
+            une = await structure_output(reasoning, BinaryPrediction, model=self.get_llm("parser", "llm"),
+                                         num_validation_samples=1, additional_instructions=parsing_instructions)
+            if abs(max(0.01, min(0.99, une.prediction_in_decimal)) - max(0.01, min(0.99, p_meca))) < 1e-6:
+                binary_prediction = une
+        if binary_prediction is None:
+            binary_prediction = await structure_output(
+                reasoning,
+                BinaryPrediction,
+                model=self.get_llm("parser", "llm"),
+                num_validation_samples=self._structure_output_validation_samples,
+                additional_instructions=parsing_instructions,
+            )
         decimal_pred = max(0.01, min(0.99, binary_prediction.prediction_in_decimal))
 
         logger.info(
