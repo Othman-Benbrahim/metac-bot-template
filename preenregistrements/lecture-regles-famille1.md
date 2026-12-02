@@ -41,3 +41,14 @@ Seuil chiffré, actif ou indicateur des questions de plateformes de la famille 1
 centrale) : pas de vérité dans les métadonnées ; banc suivant avec un professeur (lecture actuelle du modèle) et un
 échantillon jugé par l'auteur.
 Aucun coût (aucun appel de modèle). Conflit d'intérêts déclaré : procédure rédigée par un modèle d'Anthropic.
+
+## Amendement 1 (2026-12-02, 2 h 50, après le développement, AVANT tout passage de test)
+- Développement (jeux 2024-07-21 à 2025-12-21 disponibles, 7 961 questions) : gabarit, série, titres, pays et type
+  d'événement ACLED à 100 % après correction d'un oubli (gabarit ACLED « fatalities », sans guillemets).
+- **La vérité choisie pour la date limite ne mesure pas la date limite** : `market_info_close_datetime` est la date de
+  fermeture des prévisions, pas l'échéance de la question (ex. « Eurozone collapse before 2030 » fermée en 2025 ;
+  « Guinea Worm eradicated by the end of 2030 » fermée en 2028 ; marchés Manifold fermés à une date choisie par leur
+  créateur). Exactitude apparente 68 %, réponse 60 %, dont une large part d'erreurs de la vérité, non de l'extracteur.
+- Décision : la **date limite sort du critère** de ce banc (rapportée à titre descriptif seulement). Elle sera mesurée
+  plus tard sur une vérité adaptée (date de résolution prévue de l'API Metaculus, ou échantillon jugé par l'auteur).
+- Les autres champs et le critère (≥ 95 % d'exactitude, ≥ 90 % de réponse) sont inchangés.
