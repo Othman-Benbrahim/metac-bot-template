@@ -1,0 +1,2559 @@
+[
+ {
+  "n": 1,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": true
+   },
+   {
+    "domaine": "sciences_technologies",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "puces: sujet commerce/audition, pas techno"
+ },
+ {
+  "n": 2,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": true
+   },
+   {
+    "domaine": "politique_americaine",
+    "juste": true
+   },
+   {
+    "domaine": "sciences_technologies",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": false
+  },
+  "note": "cours de bourse et participation, pas IA"
+ },
+ {
+  "n": 3,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": false
+   },
+   {
+    "domaine": "sciences_technologies",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  },
+  "note": "billet technique, pas économie"
+ },
+ {
+  "n": 4,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "procedure_legislative",
+   "juste": true
+  }
+ },
+ {
+  "n": 5,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "procedure_legislative",
+   "juste": true
+  }
+ },
+ {
+  "n": 6,
+  "domaines": [
+   {
+    "domaine": "finance_monnaie",
+    "juste": true
+   },
+   {
+    "domaine": "politique_americaine",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "banque_centrale",
+   "juste": false
+  },
+  "note": "marché boursier, pas spécifiquement politique US ni banque centrale"
+ },
+ {
+  "n": 7,
+  "domaines": [
+   {
+    "domaine": "energie_ressources",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "perquisition: justice, pas énergie"
+ },
+ {
+  "n": 8,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "suspension de cotation: finance/bourse"
+ },
+ {
+  "n": 9,
+  "domaines": [
+   {
+    "domaine": "societe",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "dette souveraine: finance/RI"
+ },
+ {
+  "n": 10,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": true
+   },
+   {
+    "domaine": "sciences_technologies",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": false
+  },
+  "note": "audition, relation personnelle, contrebande: pas techno/IA"
+ },
+ {
+  "n": 11,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 12,
+  "domaines": [],
+  "famille": {
+   "famille": "statistique_publiee",
+   "juste": false
+  },
+  "note": "record sportif individuel, pas statistique publiée"
+ },
+ {
+  "n": 13,
+  "domaines": [
+   {
+    "domaine": "numerique_medias",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "autorisation_reglementaire",
+   "juste": false
+  },
+  "note": "espace/astronomie (sciences), sujet = impact sur le ciel"
+ },
+ {
+  "n": 14,
+  "domaines": [
+   {
+    "domaine": "numerique_medias",
+    "juste": true
+   },
+   {
+    "domaine": "politique_americaine",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "justice",
+   "juste": true
+  }
+ },
+ {
+  "n": 15,
+  "domaines": [
+   {
+    "domaine": "finance_monnaie",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "résultats d'entreprise: économie"
+ },
+ {
+  "n": 16,
+  "domaines": [],
+  "famille": {
+   "famille": "conflit_escalade",
+   "juste": true
+  }
+ },
+ {
+  "n": 17,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 18,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "sport",
+   "juste": false
+  },
+  "note": "élection, pas sport"
+ },
+ {
+  "n": 19,
+  "domaines": [
+   {
+    "domaine": "energie_ressources",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "banque_centrale",
+   "juste": true
+  }
+ },
+ {
+  "n": 20,
+  "domaines": [
+   {
+    "domaine": "guerre_conflits",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "rencontre",
+   "juste": true
+  },
+  "note": "diplomatie OTAN, pas conflit armé"
+ },
+ {
+  "n": 21,
+  "domaines": [
+   {
+    "domaine": "numerique_medias",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": false
+  },
+  "note": "satellites militaires/Starlink, pas médias ni IA"
+ },
+ {
+  "n": 22,
+  "domaines": [],
+  "famille": {
+   "famille": "sport",
+   "juste": true
+  }
+ },
+ {
+  "n": 23,
+  "domaines": [
+   {
+    "domaine": "sante",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "action_executive",
+   "juste": false
+  },
+  "note": "étude médicale, pas action exécutive"
+ },
+ {
+  "n": 24,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": false
+   },
+   {
+    "domaine": "numerique_medias",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "marche_prix",
+   "juste": false
+  },
+  "note": "achat d'actions par un fonds: finance; pas un prix"
+ },
+ {
+  "n": 25,
+  "domaines": [
+   {
+    "domaine": "finance_monnaie",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 26,
+  "domaines": [
+   {
+    "domaine": "justice_securite",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 27,
+  "domaines": [
+   {
+    "domaine": "sante",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 28,
+  "domaines": [
+   {
+    "domaine": "guerre_conflits",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "conflit_escalade",
+   "juste": true
+  }
+ },
+ {
+  "n": 29,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 30,
+  "domaines": [
+   {
+    "domaine": "religion_culture",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "affaire pénale: justice"
+ },
+ {
+  "n": 31,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 32,
+  "domaines": [
+   {
+    "domaine": "politique_americaine",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "justice",
+   "juste": true
+  }
+ },
+ {
+  "n": 33,
+  "domaines": [
+   {
+    "domaine": "energie_ressources",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 34,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "parade militaire, cérémonie: défense, pas vie politique"
+ },
+ {
+  "n": 35,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 36,
+  "domaines": [
+   {
+    "domaine": "politique_americaine",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "autorisation_reglementaire",
+   "juste": false
+  },
+  "note": "droits de douane: action exécutive/commerce"
+ },
+ {
+  "n": 37,
+  "domaines": [],
+  "famille": {
+   "famille": "entreprise",
+   "juste": true
+  }
+ },
+ {
+  "n": 38,
+  "domaines": [
+   {
+    "domaine": "sciences_technologies",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "distinction_classement",
+   "juste": true
+  }
+ },
+ {
+  "n": 39,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": true
+   },
+   {
+    "domaine": "justice_securite",
+    "juste": true
+   },
+   {
+    "domaine": "sciences_technologies",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": false
+  },
+  "note": "enquête judiciaire, pas techno/IA"
+ },
+ {
+  "n": 40,
+  "domaines": [
+   {
+    "domaine": "societe",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 41,
+  "domaines": [
+   {
+    "domaine": "numerique_medias",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  },
+  "note": "IA, pas médias"
+ },
+ {
+  "n": 42,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "autorisation_reglementaire",
+   "juste": false
+  },
+  "note": "crise de direction de parti: maintien"
+ },
+ {
+  "n": 43,
+  "domaines": [
+   {
+    "domaine": "politique_americaine",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "politique israélienne"
+ },
+ {
+  "n": 44,
+  "domaines": [],
+  "famille": {
+   "famille": "sport",
+   "juste": false
+  },
+  "note": "festival de cinéma, pas sport"
+ },
+ {
+  "n": 45,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "président de jury (homonyme)"
+ },
+ {
+  "n": 46,
+  "domaines": [
+   {
+    "domaine": "finance_monnaie",
+    "juste": true
+   },
+   {
+    "domaine": "politique_americaine",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "banque_centrale",
+   "juste": false
+  },
+  "note": "titre non informatif sur la situation"
+ },
+ {
+  "n": 47,
+  "domaines": [
+   {
+    "domaine": "energie_ressources",
+    "juste": true
+   },
+   {
+    "domaine": "finance_monnaie",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "résultats d'entreprise: économie, pas finance"
+ },
+ {
+  "n": 48,
+  "domaines": [
+   {
+    "domaine": "guerre_conflits",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "rencontre",
+   "juste": false
+  },
+  "note": "déclaration sur la croissance, pas guerre ni rencontre"
+ },
+ {
+  "n": 49,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "rencontre",
+   "juste": false
+  },
+  "note": "réunion de revue interne, pas rencontre entre responsables"
+ },
+ {
+  "n": 50,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 51,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 52,
+  "domaines": [
+   {
+    "domaine": "finance_monnaie",
+    "juste": false
+   },
+   {
+    "domaine": "politique_interieure",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "sport",
+   "juste": true
+  },
+  "note": "cricket; 'Gold' et 'President' homonymes"
+ },
+ {
+  "n": 53,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": false
+   },
+   {
+    "domaine": "sciences_technologies",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": false
+  },
+  "note": "vie privée/espionnage du PDG, pas économie ni IA"
+ },
+ {
+  "n": 54,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 55,
+  "domaines": [
+   {
+    "domaine": "politique_americaine",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "banque_centrale",
+   "juste": false
+  },
+  "note": "enquête CFO, pas politique US ni décision de banque centrale"
+ },
+ {
+  "n": 56,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": true
+   },
+   {
+    "domaine": "finance_monnaie",
+    "juste": true
+   },
+   {
+    "domaine": "sciences_technologies",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": false
+  },
+  "note": "bourse: marche_prix, pas IA"
+ },
+ {
+  "n": 57,
+  "domaines": [
+   {
+    "domaine": "politique_americaine",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 58,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 59,
+  "domaines": [
+   {
+    "domaine": "energie_ressources",
+    "juste": true
+   },
+   {
+    "domaine": "relations_internationales",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 60,
+  "domaines": [
+   {
+    "domaine": "finance_monnaie",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 61,
+  "domaines": [
+   {
+    "domaine": "societe",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 62,
+  "domaines": [
+   {
+    "domaine": "relations_internationales",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "vote parlementaire indien: politique intérieure"
+ },
+ {
+  "n": 63,
+  "domaines": [],
+  "famille": {
+   "famille": "distinction_classement",
+   "juste": true
+  }
+ },
+ {
+  "n": 64,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 65,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "sport (second round), pas politique"
+ },
+ {
+  "n": 66,
+  "domaines": [
+   {
+    "domaine": "guerre_conflits",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 67,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 68,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   },
+   {
+    "domaine": "relations_internationales",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  },
+  "note": "élection municipale, pas RI"
+ },
+ {
+  "n": 69,
+  "domaines": [
+   {
+    "domaine": "justice_securite",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 70,
+  "domaines": [
+   {
+    "domaine": "transports_infrastructures",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "meurtre: justice, pas transports"
+ },
+ {
+  "n": 71,
+  "domaines": [
+   {
+    "domaine": "finance_monnaie",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "marche_prix",
+   "juste": true
+  }
+ },
+ {
+  "n": 72,
+  "domaines": [
+   {
+    "domaine": "finance_monnaie",
+    "juste": true
+   },
+   {
+    "domaine": "guerre_conflits",
+    "juste": false
+   },
+   {
+    "domaine": "nucleaire",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "sanctions d'une plateforme crypto, ni guerre ni nucléaire"
+ },
+ {
+  "n": 73,
+  "domaines": [
+   {
+    "domaine": "finance_monnaie",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 74,
+  "domaines": [
+   {
+    "domaine": "transports_infrastructures",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "marche_prix",
+   "juste": false
+  },
+  "note": "fermeture de frontière après sabotage: sécurité/RI, pas prix"
+ },
+ {
+  "n": 75,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": true
+   },
+   {
+    "domaine": "sciences_technologies",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  }
+ },
+ {
+  "n": 76,
+  "domaines": [
+   {
+    "domaine": "relations_internationales",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "paysage/nature, Cachemire pris comme lieu"
+ },
+ {
+  "n": 77,
+  "domaines": [
+   {
+    "domaine": "finance_monnaie",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 78,
+  "domaines": [],
+  "famille": {
+   "famille": "rencontre",
+   "juste": false
+  },
+  "note": "'Meet' = présentation d'une candidate"
+ },
+ {
+  "n": 79,
+  "domaines": [
+   {
+    "domaine": "relations_internationales",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "rencontre",
+   "juste": true
+  }
+ },
+ {
+  "n": 80,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 81,
+  "domaines": [
+   {
+    "domaine": "energie_ressources",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 82,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "entreprise",
+   "juste": false
+  },
+  "note": "sécurité personnelle du PDG, pas économie"
+ },
+ {
+  "n": 83,
+  "domaines": [
+   {
+    "domaine": "sciences_technologies",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 84,
+  "domaines": [
+   {
+    "domaine": "energie_ressources",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "niveau d'eau: environnement"
+ },
+ {
+  "n": 85,
+  "domaines": [
+   {
+    "domaine": "finance_monnaie",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 86,
+  "domaines": [],
+  "famille": {
+   "famille": "marche_prix",
+   "juste": true
+  }
+ },
+ {
+  "n": 87,
+  "domaines": [
+   {
+    "domaine": "numerique_medias",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "produit tech, pas médias"
+ },
+ {
+  "n": 88,
+  "domaines": [
+   {
+    "domaine": "guerre_conflits",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 89,
+  "domaines": [
+   {
+    "domaine": "finance_monnaie",
+    "juste": true
+   },
+   {
+    "domaine": "guerre_conflits",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "rencontre",
+   "juste": false
+  },
+  "note": "annulation d'un sommet crypto: pas guerre, pas rencontre entre responsables"
+ },
+ {
+  "n": 90,
+  "domaines": [
+   {
+    "domaine": "climat_environnement",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 91,
+  "domaines": [
+   {
+    "domaine": "politique_americaine",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "procedure_legislative",
+   "juste": true
+  }
+ },
+ {
+  "n": 92,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "suspension de cotation: finance"
+ },
+ {
+  "n": 93,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 94,
+  "domaines": [
+   {
+    "domaine": "relations_internationales",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "autorisation_reglementaire",
+   "juste": false
+  },
+  "note": "vote municipal: procédure législative locale, pas RI"
+ },
+ {
+  "n": 95,
+  "domaines": [
+   {
+    "domaine": "guerre_conflits",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "rencontre",
+   "juste": false
+  },
+  "note": "salon tourisme, pas guerre ni rencontre"
+ },
+ {
+  "n": 96,
+  "domaines": [
+   {
+    "domaine": "relations_internationales",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "rencontre",
+   "juste": true
+  },
+  "note": "cabinet de sécurité israélien: interne, pas RI"
+ },
+ {
+  "n": 97,
+  "domaines": [
+   {
+    "domaine": "politique_americaine",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "procedure_legislative",
+   "juste": true
+  },
+  "note": "politique indienne, pas américaine"
+ },
+ {
+  "n": 98,
+  "domaines": [
+   {
+    "domaine": "transports_infrastructures",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 99,
+  "domaines": [
+   {
+    "domaine": "finance_monnaie",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "marche_prix",
+   "juste": false
+  },
+  "note": "théorie monétaire, pas prix de marché"
+ },
+ {
+  "n": 100,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "histoire économique, pas vie politique actuelle"
+ },
+ {
+  "n": 101,
+  "domaines": [
+   {
+    "domaine": "climat_environnement",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "climat_catastrophe",
+   "juste": true
+  }
+ },
+ {
+  "n": 102,
+  "domaines": [
+   {
+    "domaine": "numerique_medias",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 103,
+  "domaines": [],
+  "famille": {
+   "famille": "climat_catastrophe",
+   "juste": false
+  },
+  "note": "'flood' métaphore: commerce automobile"
+ },
+ {
+  "n": 104,
+  "domaines": [],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 105,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": true
+   },
+   {
+    "domaine": "sciences_technologies",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": false
+  },
+  "note": "usine d'emballage/investissement: entreprise, pas IA"
+ },
+ {
+  "n": 106,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "économie locale, pas vie politique"
+ },
+ {
+  "n": 107,
+  "domaines": [
+   {
+    "domaine": "sport_competitions",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "sport",
+   "juste": true
+  }
+ },
+ {
+  "n": 108,
+  "domaines": [
+   {
+    "domaine": "politique_americaine",
+    "juste": true
+   },
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 109,
+  "domaines": [
+   {
+    "domaine": "guerre_conflits",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "diplomatie, pas conflit"
+ },
+ {
+  "n": 110,
+  "domaines": [
+   {
+    "domaine": "numerique_medias",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 111,
+  "domaines": [
+   {
+    "domaine": "societe",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "statistique_publiee",
+   "juste": false
+  },
+  "note": "analyse, pas publication statistique"
+ },
+ {
+  "n": 112,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": true
+   },
+   {
+    "domaine": "numerique_medias",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "entreprise",
+   "juste": true
+  },
+  "note": "recrutement de dirigeant, pas médias"
+ },
+ {
+  "n": 113,
+  "domaines": [
+   {
+    "domaine": "guerre_conflits",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 114,
+  "domaines": [
+   {
+    "domaine": "politique_americaine",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "procedure_legislative",
+   "juste": false
+  },
+  "note": "match de basket (Nebraska/Omaha)"
+ },
+ {
+  "n": 115,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": true
+   },
+   {
+    "domaine": "politique_americaine",
+    "juste": true
+   },
+   {
+    "domaine": "sciences_technologies",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "procedure_legislative",
+   "juste": false
+  },
+  "note": "audition/assignation, pas procédure législative ni techno"
+ },
+ {
+  "n": 116,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": true
+   },
+   {
+    "domaine": "politique_interieure",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "mouvement social sur les carburants, pas vie politique"
+ },
+ {
+  "n": 117,
+  "domaines": [
+   {
+    "domaine": "guerre_conflits",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "conflit_escalade",
+   "juste": false
+  },
+  "note": "menaces contre un ministre: sécurité, pas guerre"
+ },
+ {
+  "n": 118,
+  "domaines": [
+   {
+    "domaine": "guerre_conflits",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "maintien",
+   "juste": false
+  },
+  "note": "sommet ASEAN: rencontre, pas guerre ni maintien"
+ },
+ {
+  "n": 119,
+  "domaines": [
+   {
+    "domaine": "transports_infrastructures",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "cybersécurité, pas transports"
+ },
+ {
+  "n": 120,
+  "domaines": [],
+  "famille": {
+   "famille": "distinction_classement",
+   "juste": true
+  }
+ },
+ {
+  "n": 121,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": true
+   },
+   {
+    "domaine": "sciences_technologies",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": false
+  },
+  "note": "retour de PDG: maintien, pas élection"
+ },
+ {
+  "n": 122,
+  "domaines": [
+   {
+    "domaine": "politique_americaine",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "relations Chine-Corée du Nord: RI"
+ },
+ {
+  "n": 123,
+  "domaines": [
+   {
+    "domaine": "societe",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "divorce de célébrité: divertissement"
+ },
+ {
+  "n": 124,
+  "domaines": [
+   {
+    "domaine": "politique_americaine",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "banque_centrale",
+   "juste": true
+  }
+ },
+ {
+  "n": 125,
+  "domaines": [
+   {
+    "domaine": "guerre_conflits",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "conflit_escalade",
+   "juste": false
+  },
+  "note": "développement d'armement, pas escalade"
+ },
+ {
+  "n": 126,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 127,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 128,
+  "domaines": [
+   {
+    "domaine": "relations_internationales",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 129,
+  "domaines": [
+   {
+    "domaine": "justice_securite",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "jalon_projet",
+   "juste": false
+  },
+  "note": "escroquerie, pas étape de projet"
+ },
+ {
+  "n": 130,
+  "domaines": [
+   {
+    "domaine": "relations_internationales",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 131,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": false
+   },
+   {
+    "domaine": "relations_internationales",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "rencontre",
+   "juste": true
+  },
+  "note": "diplomatie, pas politique intérieure"
+ },
+ {
+  "n": 132,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "justice",
+   "juste": true
+  },
+  "note": "extradition/justice, pas vie politique"
+ },
+ {
+  "n": 133,
+  "domaines": [
+   {
+    "domaine": "guerre_conflits",
+    "juste": true
+   },
+   {
+    "domaine": "politique_interieure",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "sport",
+   "juste": false
+  },
+  "note": "réunion trilatérale: rencontre, pas sport"
+ },
+ {
+  "n": 134,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 135,
+  "domaines": [
+   {
+    "domaine": "sport_competitions",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 136,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 137,
+  "domaines": [
+   {
+    "domaine": "politique_americaine",
+    "juste": true
+   },
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 138,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "relations régionales Syrie-Golfe: RI"
+ },
+ {
+  "n": 139,
+  "domaines": [
+   {
+    "domaine": "sport_competitions",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 140,
+  "domaines": [
+   {
+    "domaine": "numerique_medias",
+    "juste": true
+   },
+   {
+    "domaine": "sciences_technologies",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  }
+ },
+ {
+  "n": 141,
+  "domaines": [
+   {
+    "domaine": "politique_americaine",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "procedure_legislative",
+   "juste": false
+  },
+  "note": "résultat d'élection, pas procédure législative"
+ },
+ {
+  "n": 142,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 143,
+  "domaines": [
+   {
+    "domaine": "nucleaire",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 144,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "témoignage sur une liaison: pas économie"
+ },
+ {
+  "n": 145,
+  "domaines": [
+   {
+    "domaine": "sante",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 146,
+  "domaines": [
+   {
+    "domaine": "sciences_technologies",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": false
+  },
+  "note": "action en bourse, pas techno/IA"
+ },
+ {
+  "n": 147,
+  "domaines": [
+   {
+    "domaine": "sport_competitions",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "sport",
+   "juste": true
+  }
+ },
+ {
+  "n": 148,
+  "domaines": [
+   {
+    "domaine": "sport_competitions",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "sport",
+   "juste": true
+  }
+ },
+ {
+  "n": 149,
+  "domaines": [
+   {
+    "domaine": "guerre_conflits",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "finance durable spatiale, pas guerre"
+ },
+ {
+  "n": 150,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 151,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "entreprise",
+   "juste": true
+  }
+ },
+ {
+  "n": 152,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": true
+   },
+   {
+    "domaine": "sciences_technologies",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  }
+ },
+ {
+  "n": 153,
+  "domaines": [
+   {
+    "domaine": "sciences_technologies",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  }
+ },
+ {
+  "n": 154,
+  "domaines": [
+   {
+    "domaine": "finance_monnaie",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "action_executive",
+   "juste": false
+  },
+  "note": "acquisition: entreprise, pas finance ni action exécutive"
+ },
+ {
+  "n": 155,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "rencontre",
+   "juste": false
+  },
+  "note": "président d'université (homonyme), pas rencontre"
+ },
+ {
+  "n": 156,
+  "domaines": [
+   {
+    "domaine": "finance_monnaie",
+    "juste": true
+   },
+   {
+    "domaine": "numerique_medias",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "marche_prix",
+   "juste": true
+  },
+  "note": "centres de données orbitaux, pas médias"
+ },
+ {
+  "n": 157,
+  "domaines": [
+   {
+    "domaine": "finance_monnaie",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "fusion/OPA: économie entreprises"
+ },
+ {
+  "n": 158,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 159,
+  "domaines": [
+   {
+    "domaine": "religion_culture",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "jalon_projet",
+   "juste": false
+  },
+  "note": "session de comité: rencontre, pas jalon"
+ },
+ {
+  "n": 160,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": true
+   },
+   {
+    "domaine": "sciences_technologies",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": false
+  },
+  "note": "pression politique sur un scandale, pas IA"
+ },
+ {
+  "n": 161,
+  "domaines": [],
+  "famille": {
+   "famille": "conflit_escalade",
+   "juste": true
+  }
+ },
+ {
+  "n": 162,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 163,
+  "domaines": [
+   {
+    "domaine": "politique_americaine",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "procedure_legislative",
+   "juste": false
+  },
+  "note": "visite d'équipe de sport, pas procédure législative"
+ },
+ {
+  "n": 164,
+  "domaines": [
+   {
+    "domaine": "politique_americaine",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "accord_general",
+   "juste": true
+  }
+ },
+ {
+  "n": 165,
+  "domaines": [
+   {
+    "domaine": "numerique_medias",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "indices boursiers: finance"
+ },
+ {
+  "n": 166,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 167,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": true
+   },
+   {
+    "domaine": "sciences_technologies",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "revue de presse; bourse/diplomatie, pas techno"
+ },
+ {
+  "n": 168,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 169,
+  "domaines": [
+   {
+    "domaine": "politique_americaine",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "sport",
+   "juste": true
+  }
+ },
+ {
+  "n": 170,
+  "domaines": [
+   {
+    "domaine": "numerique_medias",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "plan d'entreprise automobile, pas médias"
+ },
+ {
+  "n": 171,
+  "domaines": [
+   {
+    "domaine": "numerique_medias",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "marche_prix",
+   "juste": false
+  },
+  "note": "cession d'actions pour impôt, pas prix ni médias"
+ },
+ {
+  "n": 172,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 173,
+  "domaines": [
+   {
+    "domaine": "numerique_medias",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "justice",
+   "juste": true
+  }
+ },
+ {
+  "n": 174,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": false
+   },
+   {
+    "domaine": "sciences_technologies",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "sport",
+   "juste": false
+  },
+  "note": "prévision boursière: finance; pas sport"
+ },
+ {
+  "n": 175,
+  "domaines": [
+   {
+    "domaine": "sante",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "émission humoristique"
+ },
+ {
+  "n": 176,
+  "domaines": [
+   {
+    "domaine": "politique_americaine",
+    "juste": true
+   },
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 177,
+  "domaines": [
+   {
+    "domaine": "relations_internationales",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "hommage culturel, pas RI"
+ },
+ {
+  "n": 178,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 179,
+  "domaines": [
+   {
+    "domaine": "energie_ressources",
+    "juste": false
+   },
+   {
+    "domaine": "religion_culture",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "note": "Diesel = nom propre"
+ },
+ {
+  "n": 180,
+  "domaines": [
+   {
+    "domaine": "guerre_conflits",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "conflit_escalade",
+   "juste": true
+  }
+ },
+ {
+  "n": 181,
+  "domaines": [
+   {
+    "domaine": "relations_internationales",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 182,
+  "domaines": [
+   {
+    "domaine": "sciences_technologies",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "accord_general",
+   "juste": false
+  },
+  "note": "levée de fonds: entreprise/finance, pas accord ni techno"
+ },
+ {
+  "n": 183,
+  "domaines": [
+   {
+    "domaine": "climat_environnement",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 184,
+  "domaines": [
+   {
+    "domaine": "numerique_medias",
+    "juste": false
+   },
+   {
+    "domaine": "politique_americaine",
+    "juste": true
+   }
+  ],
+  "famille": null,
+  "note": "pas médias"
+ },
+ {
+  "n": 185,
+  "domaines": [
+   {
+    "domaine": "relations_internationales",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "rencontre",
+   "juste": true
+  }
+ },
+ {
+  "n": 186,
+  "domaines": [],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": true
+  }
+ },
+ {
+  "n": 187,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": true
+   },
+   {
+    "domaine": "numerique_medias",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "accord_general",
+   "juste": false
+  },
+  "note": "investissement d'entreprise, pas accord; pas médias"
+ },
+ {
+  "n": 188,
+  "domaines": [
+   {
+    "domaine": "justice_securite",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 189,
+  "domaines": [
+   {
+    "domaine": "relations_internationales",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "conflit_escalade",
+   "juste": false
+  },
+  "note": "violences intérieures au Bangladesh, pas RI ni conflit armé"
+ },
+ {
+  "n": 190,
+  "domaines": [],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 191,
+  "domaines": [
+   {
+    "domaine": "politique_americaine",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 192,
+  "domaines": [
+   {
+    "domaine": "guerre_conflits",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 193,
+  "domaines": [],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 194,
+  "domaines": [
+   {
+    "domaine": "numerique_medias",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 195,
+  "domaines": [
+   {
+    "domaine": "economie_entreprises",
+    "juste": true
+   },
+   {
+    "domaine": "sciences_technologies",
+    "juste": false
+   }
+  ],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": false
+  },
+  "note": "retour de PDG/politique, pas IA"
+ },
+ {
+  "n": 196,
+  "domaines": [
+   {
+    "domaine": "politique_interieure",
+    "juste": true
+   }
+  ],
+  "famille": {
+   "famille": "election",
+   "juste": true
+  }
+ },
+ {
+  "n": 197,
+  "domaines": [],
+  "famille": {
+   "famille": "technologie_ia",
+   "juste": false
+  },
+  "note": "lancement de voitures, pas IA"
+ },
+ {
+  "n": 198,
+  "domaines": [
+   {
+    "domaine": "finance_monnaie",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 199,
+  "domaines": [
+   {
+    "domaine": "sante",
+    "juste": true
+   }
+  ],
+  "famille": null
+ },
+ {
+  "n": 200,
+  "domaines": [
+   {
+    "domaine": "sante",
+    "juste": false
+   }
+  ],
+  "famille": null,
+  "note": "'Hunger' homonyme: box-office"
+ }
+]
