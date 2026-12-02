@@ -30,3 +30,17 @@ Bruit déclaré : environ 10 points d'un échantillon à l'autre ; la comparaiso
 la plus sûre. Conflit d'intérêts : grille, mécanique et contrôleur viennent d'un modèle d'Anthropic ; le petit
 modèle, non. Rangement : modèle seulement dans le runner GitHub (effacé à la fin) ; essai local avec un faux
 encodeur, supprimé.
+
+## Résultat du passage unique (2026-12-02, 21 h 45 ; passage 46966272325 ; `registre/index-prototype/domaines/resultat.json`)
+| | Précision | Part des justes gardée |
+|---|---|---|
+| Domaines, v2 (tout gardé) | 68,2 % (159 / 233) | 100 % |
+| **Domaines, modèle (rang ≤ 3)** | **79,7 % (122 / 153)** | **76,7 %** |
+| Familles, v2 | 60,3 % (82 / 136) | 100 % |
+| **Familles, modèle (rang ≤ 3)** | **79,2 % (76 / 96)** | **92,7 %** |
+**Critère non atteint** (85 %), mais le plus net progrès de la journée sur le même échantillon : +11,5 points pour
+les domaines, +19 points pour les familles, en gardant la plupart des étiquettes justes.
+Lecture secondaire, a posteriori (pas une mesure) :
+- familles, rang 1 seulement : 87,2 % de précision, 82,9 % des justes gardées (passerait) ;
+- domaines : aucun rang ne passe les deux conditions (rang 2 : 82,6 % et 68,6 %).
+Ces réglages ont été vus sur l'échantillon de test : ils ne valent qu'après un nouveau test préenregistré.
