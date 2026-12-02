@@ -1,9 +1,9 @@
 {
-  "calcule_le": "2026-12-01T18:16:09+00:00",
+  "calcule_le": "2026-12-02T23:35:32+00:00",
   "version_bot": "0.10.410",
   "version_skill": "0.7.77",
-  "lignes_lues": 167,
-  "empreinte_registre": "591e804d8008d0ffec0f56dbd096b161b5ffda4bedee675998ca08a1cf08b7dd",
+  "lignes_lues": 177,
+  "empreinte_registre": "9dd4d164f9d290606e0cdeb040922194d96221f648e2299e9ea53c157b020782",
   "seuils": {
     "questions": 3,
     "sources_distinctes": 2
@@ -220,6 +220,31 @@
         }
       ],
       "dans_la_matrice": "f"
+    },
+    {
+      "instruction": "bloque",
+      "de": "INC",
+      "vers": "CTR",
+      "questions": 1,
+      "sources_distinctes": 2,
+      "exemples": [
+        {
+          "question_id": "47159",
+          "extrait": "The court designated the lead justice for the case through an electronic draw but said it will keep the designation confidential, saying it was a \"decision of the justices.\"",
+          "source": "https://en.yna.co.kr/view/AEN20241216002352315"
+        },
+        {
+          "question_id": "47159",
+          "extrait": "In principle, the court does not reveal the presiding justice in constitutional trials.",
+          "source": "https://en.yna.co.kr/view/AEN20241216002352315"
+        },
+        {
+          "question_id": "47159",
+          "extrait": "It also did not officially confirm or deny the news reports that Jeong has been designated as the chief justice, adhering to its principle of confidentiality.",
+          "source": "https://koreaherald.com/article/10019125"
+        }
+      ],
+      "dans_la_matrice": "M"
     },
     {
       "instruction": "bloque",

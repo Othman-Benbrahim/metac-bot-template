@@ -1,60 +1,60 @@
 {
- "genere_le": "2026-12-01",
- "questions": 2196,
+ "genere_le": "2026-12-02",
+ "questions": 2291,
  "par_type": [
   [
    "amont sans série",
-   2332
+   2388
   ],
   [
    "aucune relation entrante",
-   1970
+   2032
   ],
   [
    "sens du oui illisible",
-   608
+   622
   ],
   [
    "série sans état récent",
-   414
+   418
   ],
   [
    "aucune relation retenue aux échelles de la question",
-   280
+   304
   ],
   [
    "aucun compartiment rattaché",
-   230
+   239
   ]
  ],
  "par_compartiment": [
   [
    "competitions-culture:psychologie → competitions-culture:forme",
-   355
+   357
   ],
   [
    "competitions-culture:milieu → competitions-culture:forme",
-   355
+   357
   ],
   [
    "competitions-culture:calendrier → competitions-culture:forme",
-   335
+   337
   ],
   [
    "competitions-culture:calendrier",
-   313
+   315
   ],
   [
    "politique-interieure:procedures → politique-interieure:partis",
-   199
+   208
   ],
   [
    "competitions-culture:medias → competitions-culture:public",
-   191
+   193
   ],
   [
    "competitions-culture:precurseurs_recompenses → competitions-culture:public",
-   177
+   179
   ],
   [
    "competitions-culture:forme → competitions-culture:forme",
@@ -65,12 +65,12 @@
    118
   ],
   [
-   "medias-diffusion:cinema_series",
+   "sciences-techniques:attentes → sciences-techniques:sorties_modeles",
    95
   ],
   [
-   "sciences-techniques:attentes → sciences-techniques:sorties_modeles",
-   86
+   "medias-diffusion:cinema_series",
+   95
   ],
   [
    "competitions-culture:argent → competitions-culture:forme",
@@ -81,36 +81,40 @@
    70
   ],
   [
-   "economie-entreprises:investissement_ia",
-   59
+   "dirigeants-elus:entourage → dirigeants-elus:executifs",
+   67
   ],
   [
-   "dirigeants-elus:entourage → dirigeants-elus:executifs",
-   59
+   "economie-entreprises:investissement_ia",
+   60
+  ],
+  [
+   "elections-amerique-latine:partis_gouverneurs",
+   55
   ],
   [
    "competitions-culture:geopolitique",
    54
   ],
   [
+   "politique-interieure:dirigeants",
+   53
+  ],
+  [
    "sciences-techniques:recherche",
    53
   ],
   [
-   "elections-amerique-latine:partis_gouverneurs",
-   53
-  ],
-  [
    "liban-institutions:exterieur",
-   52
-  ],
-  [
-   "politique-interieure:dirigeants",
-   52
+   51
   ],
   [
    "afrique-subsaharienne:puissances_exterieures",
-   49
+   48
+  ],
+  [
+   "transports-villes:gouvernance_urbaine",
+   47
   ],
   [
    "politique-interieure:procedures",
@@ -121,71 +125,79 @@
    44
   ],
   [
+   "flux-mondiaux:corridor_imec",
+   43
+  ],
+  [
    "soleil-espace:magnetosphere → soleil-espace:satellites",
    42
   ],
   [
    "antarctique:presences",
-   38
-  ],
-  [
-   "asie-centrale:partenaires",
-   38
-  ],
-  [
-   "asie-du-sud:puissances",
-   38
-  ],
-  [
-   "arctique:militarisation",
    37
   ],
   [
+   "asie-centrale:partenaires",
+   37
+  ],
+  [
+   "asie-du-sud:puissances",
+   37
+  ],
+  [
+   "arctique:militarisation",
+   36
+  ],
+  [
    "sciences-techniques:calcul → sciences-techniques:ia",
-   35
+   36
   ],
   [
    "transport-maritime:detroit_ormuz",
    34
   ],
   [
-   "transport-maritime:detroit_bering",
-   33
-  ],
-  [
    "militaire:bases_projection",
-   33
+   34
   ],
   [
    "economie-entreprises:dirigeants_entreprise → economie-entreprises:entreprises",
-   32
+   33
   ],
   [
-   "transports-villes:gouvernance_urbaine",
+   "transport-maritime:detroit_bering",
    32
-  ],
-  [
-   "ormuz:puissances",
-   31
   ],
   [
    "economie-entreprises:conjoncture → economie-entreprises:entreprises",
-   29
+   30
   ],
   [
-   "rivalite-sino-americaine:atomique",
-   28
-  ],
-  [
-   "rivalite-sino-americaine:finance",
-   28
-  ],
-  [
-   "rivalite-sino-americaine:recits",
-   28
+   "ormuz:puissances",
+   30
   ],
   [
    "economie-entreprises:defaillances → economie-entreprises:finance_entreprise",
+   29
+  ],
+  [
+   "sciences-techniques:calcul → sciences-techniques:sorties_modeles",
+   28
+  ],
+  [
+   "sciences-techniques:regulation → sciences-techniques:sorties_modeles",
+   28
+  ],
+  [
+   "rivalite-sino-americaine:atomique",
+   27
+  ],
+  [
+   "rivalite-sino-americaine:finance",
+   27
+  ],
+  [
+   "rivalite-sino-americaine:recits",
    27
   ],
   [
@@ -194,27 +206,19 @@
   ],
   [
    "politique-americaine:executif → politique-americaine:sanctions",
-   25
-  ],
-  [
-   "sciences-techniques:calcul → sciences-techniques:sorties_modeles",
-   24
-  ],
-  [
-   "sciences-techniques:regulation → sciences-techniques:sorties_modeles",
    24
   ],
   [
    "politique-americaine:climat_risques",
-   23
+   22
   ],
   [
    "politique-americaine:eau_fleuves",
-   23
+   22
   ],
   [
    "securite-europeenne:etats_unis",
-   23
+   22
   ],
   [
    "reseaux-sociaux:donnees_ciblage → reseaux-sociaux:personnalites",
@@ -222,7 +226,11 @@
   ],
   [
    "guerre-levant:convention",
-   20
+   19
+  ],
+  [
+   "iran-nucleaire:europe",
+   19
   ],
   [
    "monnaie-pouvoir:banques_centrales_puissance",
@@ -249,7 +257,7 @@
    18
   ],
   [
-   "iran-nucleaire:europe",
+   "antarctique:revendications",
    18
   ],
   [
@@ -257,11 +265,23 @@
    17
   ],
   [
-   "antarctique:revendications",
+   "epidemies:agent → epidemies:agent",
    17
   ],
   [
-   "epidemies:agent → epidemies:agent",
+   "epidemies:reservoirs → epidemies:agent",
+   16
+  ],
+  [
+   "epidemies:agent → epidemies:malades",
+   16
+  ],
+  [
+   "epidemies:malades → epidemies:malades",
+   16
+  ],
+  [
+   "transport-maritime:detroit_pas_de_calais",
    16
   ],
   [
@@ -281,19 +301,7 @@
    15
   ],
   [
-   "epidemies:reservoirs → epidemies:agent",
-   15
-  ],
-  [
-   "epidemies:agent → epidemies:malades",
-   15
-  ],
-  [
-   "epidemies:malades → epidemies:malades",
-   15
-  ],
-  [
-   "transport-maritime:detroit_pas_de_calais",
+   "epidemies:comportements → epidemies:malades",
    15
   ],
   [
@@ -305,31 +313,23 @@
    15
   ],
   [
-   "epidemies:comportements → epidemies:malades",
-   14
+   "sciences-techniques:gouvernance_labos",
+   15
   ],
   [
    "medias-diffusion:geants_mango",
-   13
+   14
   ],
   [
    "epidemies:technique → epidemies:malades",
-   13
+   14
   ],
   [
    "turquie:energie_transit",
    13
   ],
   [
-   "guerre-levant:relief",
-   12
-  ],
-  [
    "militaire:arsenaux_nucleaires",
-   12
-  ],
-  [
-   "sciences-techniques:gouvernance_labos",
    12
   ],
   [
@@ -338,6 +338,14 @@
   ],
   [
    "economie-entreprises:investissement_ia → economie-entreprises:conjoncture",
+   11
+  ],
+  [
+   "guerre-levant:relief",
+   11
+  ],
+  [
+   "inflation-mondiale:budget",
    11
   ],
   [
@@ -353,11 +361,15 @@
    11
   ],
   [
-   "asie-du-nord-est:russie_coree",
+   "politique-interieure:contestation → politique-interieure:gouvernement",
+   11
+  ],
+  [
+   "transport-maritime:detroit_gibraltar",
    10
   ],
   [
-   "politique-interieure:contestation → politique-interieure:gouvernement",
+   "asie-du-nord-est:russie_coree",
    10
   ],
   [
@@ -369,6 +381,10 @@
    10
   ],
   [
+   "information-cyber:cyber",
+   9
+  ],
+  [
    "culture-memoire:patrimoine_en_guerre",
    9
   ],
@@ -377,15 +393,15 @@
    9
   ],
   [
-   "transport-maritime:detroit_gibraltar",
+   "medias-diffusion:plateformes_sociales → medias-diffusion:createurs",
    9
   ],
   [
-   "inflation-mondiale:budget",
+   "medias-diffusion:jeux_video → medias-diffusion:createurs",
    9
   ],
   [
-   "information-cyber:cyber",
+   "infrastructures-critiques:attaques",
    8
   ],
   [
@@ -393,7 +409,15 @@
    8
   ],
   [
+   "insularite:ocean_indien_iles",
+   8
+  ],
+  [
    "climat-extremes:oceans",
+   8
+  ],
+  [
+   "politique-interieure:elections → politique-interieure:gouvernement",
    8
   ],
   [
@@ -401,31 +425,11 @@
    8
   ],
   [
-   "medias-diffusion:plateformes_sociales → medias-diffusion:createurs",
-   8
-  ],
-  [
-   "medias-diffusion:jeux_video → medias-diffusion:createurs",
-   8
-  ],
-  [
-   "infrastructures-critiques:attaques",
-   7
-  ],
-  [
    "economie-entreprises:industrie_manufacturiere → economie-entreprises:conjoncture",
    7
   ],
   [
    "sciences-techniques:recherche → sciences-techniques:ia",
-   7
-  ],
-  [
-   "insularite:ocean_indien_iles",
-   7
-  ],
-  [
-   "politique-interieure:elections → politique-interieure:gouvernement",
    7
   ],
   [
@@ -442,6 +446,10 @@
   ],
   [
    "reseaux-sociaux:proprietaires_ligne",
+   6
+  ],
+  [
+   "epidemies:convention → epidemies:autorites",
    6
   ],
   [
@@ -470,10 +478,6 @@
   ],
   [
    "russie-ukraine:capacites → russie-ukraine:front",
-   5
-  ],
-  [
-   "epidemies:convention → epidemies:autorites",
    5
   ],
   [
@@ -822,10 +826,6 @@
   ],
   [
    "dirigeants-elus:departs → dirigeants-elus:mandats_succession",
-   1
-  ],
-  [
-   "soleil-espace:debris → soleil-espace:satellites",
    1
   ]
  ],
