@@ -31,3 +31,18 @@ Le profil est **utilisable** pour l'étape 4 (table famille de question × sourc
   quelque chose au-delà).
 Sinon : on regarde où ça casse (cases, types de sites) avant d'aller plus loin. Un seul passage.
 Conflit d'intérêts : étiqueteur, profils et contrôleur viennent d'un modèle d'Anthropic ; le petit modèle, non.
+
+## Résultat du passage unique (2026-12-02, 22 h 05 ; passage 46969269832 ; `registre/index-prototype/profils/controle-resultat.json`)
+Étiquetage complet : 19 486 titres proposés, 13 469 avec un domaine gardé, 6 878 avec une famille ; 446 sites, dont
+**92 seulement** avec au moins 30 titres étiquetés ; **20 cases sur 38** ont au moins 5 sources de tête (les 18 autres
+sont écartées faute de volume). 264 paires jugées à l'aveugle.
+**Critère non atteint** : 5 cases sur 20 ont au moins 80 % de sources de tête pertinentes (il en fallait 15).
+Les têtes battent nettement les leurres (54,3 % contre 23,0 %, +31 points) : le profil porte un signal, mais trop
+faible pour être utilisé tel quel.
+- Tiennent (≥ 70 % et nettement au-dessus des leurres) : conflit-escalade 88 %, marché-prix 83 %, sport 83 %,
+  économie-entreprises 80 %, finance 70 %, politique américaine 70 %, relations internationales 70 %, guerre 70 %,
+  élections 63 %.
+- Cassent : numérique-médias 0 %, climat 17 %, santé 20 %, société 20 %, procédure législative 20 %, énergie 33 %.
+Lecture (pas une mesure) : le classement par **part** des titres d'un site favorise des sites peu fournis et
+atypiques (dépôt universitaire, site de modèles d'IA, sites de la Fed en « climat ») ; et un sixième seulement de
+l'index est étiqueté, ce qui laisse trop peu de titres par site.
