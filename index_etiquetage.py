@@ -201,6 +201,102 @@ def noter() -> int:
     return 0
 
 
+# --------------------------------------------------------------------------- version 3 (2026-12-02, 20 h 05)
+# Cooccurrence (accord de l'auteur, 20 h 00). Le lexique dit de quoi un terme PEUT parler ; le reste du titre dit de
+# quoi il parle. Un sous-compartiment thématique proposé par un terme n'est confirmé que si le titre contient aussi un
+# autre terme de ce sous-compartiment ou un « mot compagnon » de ce sous-compartiment ; sinon l'étiquette remonte au
+# compartiment général (« dirigeants-elus:executifs » → « dirigeants-elus »). Les mots compagnons sont appris sans
+# étiquette humaine sur tout l'index : titres « ancres » où au moins deux termes différents proposent le
+# sous-compartiment ; mot présent dans au moins MIN_ANCRE ancres et au moins RAPPORT fois plus fréquent dans les
+# ancres que dans l'index. Lieux (« espace: ») inchangés.
+MIN_ANCRE, RAPPORT, MIN_ANCRES_SC = 3, 5.0, 10
+
+
+def _mots(titre: str) -> set[str]:
+    from spacy.lang.en.stop_words import STOP_WORDS as EN
+    from spacy.lang.fr.stop_words import STOP_WORDS as FR
+    return {w for w in ir.normaliser(titre).split() if len(w) > 2 and w not in EN and w not in FR and not w.isdigit()}
+
+
+def _paires(e: dict, lex: dict) -> list[tuple[str, str]]:
+    """(terme, sous-compartiment) d'une étiquette v2."""
+    cs = set(e["compartiments"])
+    return [(t, c) for t in e["termes"] for c in sorted(lex.get(t, ()) & cs)]
+
+
+def compagnons(lex: dict, titres: dict, E: list[dict]):
+    """Mots compagnons de chaque (sous-compartiment, terme déclencheur), appris en laissant ce terme de côté : les titres
+    qui ne doivent leur étiquette qu'à ce terme n'entrent pas dans le calcul (sinon « OpenAI » confirmerait « OpenAI »)."""
+    total = Counter()
+    par_c, n_c = defaultdict(Counter), Counter()
+    par_cg, n_cg = defaultdict(Counter), Counter()
+    for e in E:
+        m = _mots(titres[e["url"]])
+        total.update(m)
+        par_sc = defaultdict(set)
+        for t, c in _paires(e, lex):
+            if not c.startswith("espace:"):
+                par_sc[c].add(t)
+        for c, ts in par_sc.items():
+            par_c[c].update(m); n_c[c] += 1
+            if len(ts) == 1:
+                g = next(iter(ts))
+                par_cg[(c, g)].update(m); n_cg[(c, g)] += 1
+    n_tot = len(E)
+
+    def compagnons_de(c: str, g: str) -> set[str]:
+        n = n_c[c] - n_cg[(c, g)]
+        if n < MIN_ANCRES_SC:
+            return set()
+        k = par_c[c] - par_cg[(c, g)]
+        return {w for w, x in k.items() if x >= MIN_ANCRE and (x / n) / (total[w] / n_tot) >= RAPPORT}
+    return compagnons_de
+
+
+def etiqueter_v3_un(e: dict, titre: str, lex: dict, comp: dict) -> dict:
+    mots = _mots(titre)
+    par_sc = defaultdict(set)
+    for t, c in _paires(e, lex):
+        par_sc[c].add(t)
+    garde, remonte = set(), set()
+    for c in e["compartiments"]:
+        ts = par_sc.get(c, set())
+        if c.startswith("espace:") or len(ts) >= 2:
+            garde.add(c)
+            continue
+        g = next(iter(ts)) if ts else ""
+        propres = set(g.split())
+        if (comp(c, g) & mots) - propres:
+            garde.add(c)
+        else:
+            remonte.add(c.split(":")[0])
+    cs = sorted(garde | {p for p in remonte if not any(g.startswith(p + ":") for g in garde)})
+    fam = e["famille"]
+    if fam and not cs:
+        fam = None                       # comme en v2 (la règle plus stricte perdait surtout des familles justes)
+    return {"compartiments": cs, "termes": e["termes"], "famille": fam,
+            "remontes": sorted(remonte)}
+
+
+def etiqueter_v3(chemin_lexique: str) -> int:
+    lex = lexique_v2(Path(chemin_lexique))
+    titres = {}
+    for l in (D / "titres.jsonl").read_text(encoding="utf-8").splitlines():
+        if l.strip():
+            x = json.loads(l)
+            titres.setdefault(x["url"], x["titre"])
+    E = [json.loads(l) for l in (D / "etiquettes-v2.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+    comp = compagnons(lex, titres, E)
+    n_c = n_f = n_r = 0
+    with (D / "etiquettes-v3.jsonl").open("w", encoding="utf-8") as f:
+        for e in E:
+            v = etiqueter_v3_un(e, titres[e["url"]], lex, comp)
+            f.write(json.dumps({"url": e["url"], "domaine": e["domaine"], **v}, ensure_ascii=False) + "\n")
+            n_c += bool(v["compartiments"]); n_f += bool(v["famille"]); n_r += bool(v["remontes"])
+    print(f"{len(E)} titres ; avec compartiment {n_c} ; avec famille {n_f} ; avec une étiquette remontée {n_r}")
+    return 0
+
+
 if __name__ == "__main__":
     m = sys.argv[1]
     raise SystemExit(etiqueter(sys.argv[2], sys.argv[3]) if m == "etiqueter" else echantillon() if m == "echantillon"

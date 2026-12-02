@@ -59,3 +59,30 @@ Erreurs restantes (contrôleur) : sens d'un nom propre (« Gemini » l'horoscope
 (« council », « government ») ; **le lexique attache chaque terme à tous ses sous-compartiments** (« Poutine » →
 négociations Russie-Ukraine, « OpenAI » → sorties de modèles, « maïs » → climat) ; familles mal choisies par la grille
 faite pour les questions. Le sujet principal manque souvent (pays seul).
+
+## Version 3 : cooccurrence (préenregistrement, 2026-12-02, 20 h 25 ; décision de l'auteur, 20 h 00 : « oui »)
+Remarque de l'auteur (19 h 57) : 400 titres jugés sont trop peu pour entraîner un modèle. Vérifié : 509 décisions,
+186 sous-compartiments, dont 101 vus une seule fois. Donc pas d'apprentissage sur les jugements ; apprentissage sans
+étiquette humaine sur les 117 052 titres de l'index.
+Règle (`index_etiquetage.etiqueter_v3`, à partir des étiquettes v2) :
+- un sous-compartiment thématique proposé par un terme est **confirmé** si le titre contient un autre terme de ce
+  sous-compartiment, ou un **mot compagnon** de ce sous-compartiment ; sinon l'étiquette **remonte au compartiment
+  général** (« russie-ukraine:negociations » → « russie-ukraine ») ;
+- mots compagnons de (sous-compartiment c, terme déclencheur g) : appris sur l'index en laissant de côté les titres
+  qui ne doivent c qu'à g ; mot présent dans au moins 3 de ces titres et au moins 5 fois plus fréquent qu'ailleurs ;
+  au moins 10 titres requis, sinon pas de compagnon (l'étiquette remonte) ;
+- lieux (« espace: ») inchangés ; familles : règle de la v2 inchangée (une règle plus stricte, essayée en
+  développement, perdait surtout des familles justes : 58 justes perdues pour 24 fausses écartées).
+Développement sur les 400 titres déjà jugés (pas une mesure ; réglages 3 / 5 / 10 retenus, les autres essayés à peu
+près égaux) : sous-compartiments gardés 89,6 % justes (180 / 201) ; 53 des 74 fausses étiquettes écartées ; mais 128
+étiquettes justes remontées au compartiment général (perte de précision, pas forcément une erreur).
+Couverture : 23 605 titres avec compartiment (inchangée), 12 895 avec famille, 13 652 avec au moins une étiquette remontée.
+
+**Mesure** : 200 nouveaux titres (graine 20261212) parmi les titres étiquetés, aucun des 400 déjà jugés. Même
+contrôleur à l'aveugle, même consigne : chaque étiquette proposée (sous-compartiment ou compartiment général) juste ou
+non ; famille juste ou non ; titre bien classé.
+**Critère inchangé** : compartiments ≥ 85 % (toutes étiquettes, générales comprises) et familles ≥ 85 %, séparément.
+Rapporté à part : justesse des sous-compartiments confirmés, justesse des étiquettes remontées, part des étiquettes
+remontées. Familles : rien n'a changé pour elles, on attend environ 71 % (non atteint) ; elles demandent un autre
+travail (grille faite pour des questions). Un seul passage.
+Conflit d'intérêts : étiqueteur et contrôleur viennent d'un modèle d'Anthropic.
