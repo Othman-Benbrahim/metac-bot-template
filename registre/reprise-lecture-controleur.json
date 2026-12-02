@@ -1,0 +1,3294 @@
+{
+"seuil": [
+{
+"n": 1,
+"id": "8463",
+"seuil": 7,
+"sens": "au-dessous",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 2,
+"id": "14021",
+"seuil": 5,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 3,
+"id": "1579",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 4,
+"id": "40975",
+"seuil": 20000000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 5,
+"id": "22523",
+"seuil": 50,
+"sens": "au-dessous",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 6,
+"id": "43511",
+"seuil": 200000000000,
+"sens": "au-dessous",
+"unite": "monnaie",
+"note": "ou faillite (disjonction)"
+},
+{
+"n": 7,
+"id": "21303",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 8,
+"id": "46286",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "record, pas de nombre"
+},
+{
+"n": 9,
+"id": "8103",
+"seuil": 400000000,
+"sens": "au-dessous",
+"unite": "nombre",
+"note": "400M = condition; l'issue est l'extinction sous 20 ans"
+},
+{
+"n": 10,
+"id": "15907",
+"seuil": 0,
+"sens": "au-dessous",
+"unite": "pourcentage",
+"note": "'negative' = sous 0% (critères)"
+},
+{
+"n": 11,
+"id": "44188",
+"seuil": 0.8,
+"sens": "au-dessous",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 12,
+"id": "23872",
+"seuil": 100000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 13,
+"id": "18235",
+"seuil": 5,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 14,
+"id": "8632",
+"seuil": 1000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "unité Mt (1000 Mt = 1e9 t)"
+},
+{
+"n": 15,
+"id": "30560",
+"seuil": 6,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 16,
+"id": "36872",
+"seuil": 1,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "convention VIX: durée 'at least one month' décide; sinon 5 %"
+},
+{
+"n": 17,
+"id": "46294",
+"seuil": 2500,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 18,
+"id": "14332",
+"seuil": 9,
+"sens": "au-dessous",
+"unite": "nombre",
+"note": "rang: plus bas que au plus 9 pays"
+},
+{
+"n": 19,
+"id": "35083",
+"seuil": 1.5,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 20,
+"id": "36342",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 21,
+"id": "20975",
+"seuil": 1000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 22,
+"id": "22954",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 23,
+"id": "8635",
+"seuil": 50,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "unité Mt"
+},
+{
+"n": 24,
+"id": "31193",
+"seuil": 25,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 25,
+"id": "44416",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "plus grande économie, pas de nombre"
+},
+{
+"n": 26,
+"id": "44640",
+"seuil": 10000000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 27,
+"id": "20370",
+"seuil": 1000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 28,
+"id": "8380",
+"seuil": 30,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "unité MT"
+},
+{
+"n": 29,
+"id": "5423",
+"seuil": 1000000000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": "critères écrivent $1,000,000,000 (coquille)"
+},
+{
+"n": 30,
+"id": "8383",
+"seuil": 3,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "baisse >=3 °C; >100 détonations = condition"
+},
+{
+"n": 31,
+"id": "37550",
+"seuil": 10000000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "conditions conjointes: >=2 pays, >10M personnes, >1 h; question sans nombre"
+},
+{
+"n": 32,
+"id": "17768",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 33,
+"id": "8051",
+"seuil": 100,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 34,
+"id": "489",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 35,
+"id": "7795",
+"seuil": 95,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 36,
+"id": "4229",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "'between 2010 and 2030' = années"
+},
+{
+"n": 37,
+"id": "20372",
+"seuil": 100,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 38,
+"id": "20373",
+"seuil": 100,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 39,
+"id": "6939",
+"seuil": 50,
+"sens": "au-dessous",
+"unite": "pourcentage",
+"note": "'less than half as steep'; 10^14 = conditions"
+},
+{
+"n": 40,
+"id": "10743",
+"seuil": 50,
+"sens": "au-dessous",
+"unite": "pourcentage",
+"note": "'less than half' du revenu hebdo"
+},
+{
+"n": 41,
+"id": "36000",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "'any'"
+},
+{
+"n": 42,
+"id": "12020",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 43,
+"id": "45264",
+"seuil": 5,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 44,
+"id": "44439",
+"seuil": 15,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "baisse relative >15%"
+},
+{
+"n": 45,
+"id": "19079",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 46,
+"id": "14507",
+"seuil": 20000000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 47,
+"id": "18497",
+"seuil": 1500,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 48,
+"id": "3112",
+"seuil": 10000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "course Mars vs Lune"
+},
+{
+"n": 49,
+"id": "46209",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 50,
+"id": "38372",
+"seuil": 25,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "disjonction 100000 morts OU PIB 25%; dernier nombre retenu"
+},
+{
+"n": 51,
+"id": "7207",
+"seuil": 10,
+"sens": "au-dessous",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 52,
+"id": "3124",
+"seuil": 3000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 53,
+"id": "46881",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 54,
+"id": "3361",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 55,
+"id": "31191",
+"seuil": 80,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 56,
+"id": "12731",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "note de crédit non numérique"
+},
+{
+"n": 57,
+"id": "43276",
+"seuil": 10000000000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 58,
+"id": "39045",
+"seuil": 10,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "baisse >=10%"
+},
+{
+"n": 59,
+"id": "29144",
+"seuil": 2.7,
+"sens": "au-dessous",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 60,
+"id": "27993",
+"seuil": 11,
+"sens": "au-dessous",
+"unite": "monnaie",
+"note": "en cents/kWh (0.11 $)"
+},
+{
+"n": 61,
+"id": "41497",
+"seuil": 5,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 62,
+"id": "27316",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 63,
+"id": "15372",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 64,
+"id": "7862",
+"seuil": 1000000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 65,
+"id": "7814",
+"seuil": 1000000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": "disjonction 100 morts OU $1B; dernier nombre retenu"
+},
+{
+"n": 66,
+"id": "28682",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "article 50 = nom"
+},
+{
+"n": 67,
+"id": "30563",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 68,
+"id": "43835",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 69,
+"id": "2621",
+"seuil": 8.7,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "seuil dans les critères"
+},
+{
+"n": 70,
+"id": "8629",
+"seuil": 20,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "baisse >=20%; >100 détonations = condition"
+},
+{
+"n": 71,
+"id": "45848",
+"seuil": 100,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 72,
+"id": "21965",
+"seuil": 0.05,
+"sens": "au-dessous",
+"unite": "nombre",
+"note": "Caplan gagne si hausse <=0.05 °C"
+},
+{
+"n": 73,
+"id": "40384",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 74,
+"id": "6994",
+"seuil": 50000000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 75,
+"id": "20982",
+"seuil": 1000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 76,
+"id": "37099",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 77,
+"id": "9570",
+"seuil": 2.0,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "°C"
+},
+{
+"n": 78,
+"id": "39005",
+"seuil": 20,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 79,
+"id": "8105",
+"seuil": 5000000000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "400M/20 ans = conditions"
+},
+{
+"n": 80,
+"id": "15646",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 81,
+"id": "35081",
+"seuil": 80,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 82,
+"id": "7812",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "100 morts = condition; issue = soutien militaire"
+},
+{
+"n": 83,
+"id": "43882",
+"seuil": 1000000000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 84,
+"id": "35082",
+"seuil": 45,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 85,
+"id": "38825",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 86,
+"id": "45797",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 87,
+"id": "40108",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 88,
+"id": "3834",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 89,
+"id": "8392",
+"seuil": 5,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "baisse >=5%; >100 = condition"
+},
+{
+"n": 90,
+"id": "46636",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 91,
+"id": "6604",
+"seuil": 100,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 92,
+"id": "46875",
+"seuil": 0.02,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 93,
+"id": "8397",
+"seuil": 400000000,
+"sens": "au-dessous",
+"unite": "nombre",
+"note": ">1000 détonations = condition"
+},
+{
+"n": 94,
+"id": "17366",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 95,
+"id": "46444",
+"seuil": 4.0,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "borne haute > 4.00% (critères)"
+},
+{
+"n": 96,
+"id": "38890",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 97,
+"id": "5255",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 98,
+"id": "38377",
+"seuil": 25,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "disjonction 100000 morts OU PIB 25%"
+},
+{
+"n": 99,
+"id": "40392",
+"seuil": 69000000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 100,
+"id": "15227",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "classement relatif, pas de nombre"
+},
+{
+"n": 101,
+"id": "17498",
+"seuil": 1000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 102,
+"id": "37869",
+"seuil": 3,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "convention VIX: 3 mois consécutifs; sinon 20 %"
+},
+{
+"n": 103,
+"id": "9568",
+"seuil": 20000000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 104,
+"id": "18067",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "H.R. 2435 = numéro de loi"
+},
+{
+"n": 105,
+"id": "3364",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 106,
+"id": "18194",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 107,
+"id": "39282",
+"seuil": 1,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "'>=1' écrit, proche de 'any'"
+},
+{
+"n": 108,
+"id": "4527",
+"seuil": 10000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "points d'indice"
+},
+{
+"n": 109,
+"id": "46852",
+"seuil": 540,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 110,
+"id": "38375",
+"seuil": 25,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "disjonction 100000 morts OU PIB 25%"
+},
+{
+"n": 111,
+"id": "46869",
+"seuil": 111,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 112,
+"id": "38852",
+"seuil": 700000000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 113,
+"id": "13832",
+"seuil": 100,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 114,
+"id": "39283",
+"seuil": 50,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 115,
+"id": "1052",
+"seuil": 100000000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 116,
+"id": "46207",
+"seuil": 130,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 117,
+"id": "3125",
+"seuil": 20,
+"sens": "au-dessous",
+"unite": "nombre",
+"note": "rang top 20"
+},
+{
+"n": 118,
+"id": "18561",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "1M = qualificatif de ville"
+},
+{
+"n": 119,
+"id": "38374",
+"seuil": 25,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "disjonction 100000 morts OU PIB 25%"
+},
+{
+"n": 120,
+"id": "20371",
+"seuil": 1000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 121,
+"id": "15853",
+"seuil": 20000000000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "tonnes"
+},
+{
+"n": 122,
+"id": "36398",
+"seuil": 140000000,
+"sens": "au-dessous",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 123,
+"id": "43529",
+"seuil": 30,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "convention VIX: 30 jours consécutifs; sinon 7 %"
+},
+{
+"n": 124,
+"id": "43737",
+"seuil": 3,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "convention VIX: 3 jours consécutifs; sinon 55 °C"
+},
+{
+"n": 125,
+"id": "4997",
+"seuil": 1.5,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "ratio de rendement"
+},
+{
+"n": 126,
+"id": "37345",
+"seuil": 30,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "question sans nombre; critères: >=30 jours consécutifs"
+},
+{
+"n": 127,
+"id": "36249",
+"seuil": 349.95,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "valeur du pic dans les critères"
+},
+{
+"n": 128,
+"id": "2513",
+"seuil": 95,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 129,
+"id": "8474",
+"seuil": 2500,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 130,
+"id": "15095",
+"seuil": 50000000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 131,
+"id": "31359",
+"seuil": 40,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "drawdown >=40%"
+},
+{
+"n": 132,
+"id": "2898",
+"seuil": 2,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "'at least double'; $10T = condition"
+},
+{
+"n": 133,
+"id": "39169",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "1M = qualificatif de ville"
+},
+{
+"n": 134,
+"id": "35974",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 135,
+"id": "15281",
+"seuil": 3,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "3 années sur 4"
+},
+{
+"n": 136,
+"id": "38659",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": ""
+},
+{
+"n": 137,
+"id": "46850",
+"seuil": 5.0,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 138,
+"id": "43884",
+"seuil": 70,
+"sens": "au-dessous",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 139,
+"id": "31332",
+"seuil": 50000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": "<=1M$ investi = condition"
+},
+{
+"n": 140,
+"id": "46888",
+"seuil": 400000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 141,
+"id": "31190",
+"seuil": 94,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 142,
+"id": "27035",
+"seuil": 5000,
+"sens": "au-dessous",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 143,
+"id": "46840",
+"seuil": 400,
+"sens": "au-dessus",
+"unite": "points_de_base",
+"note": ""
+},
+{
+"n": 144,
+"id": "46861",
+"seuil": 42,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 145,
+"id": "44190",
+"seuil": 0.65,
+"sens": "au-dessous",
+"unite": "nombre",
+"note": ""
+},
+{
+"n": 146,
+"id": "46483",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "nouveau plus bas, pas de nombre"
+},
+{
+"n": 147,
+"id": "14442",
+"seuil": 75,
+"sens": "au-dessous",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 148,
+"id": "11625",
+"seuil": 30000000000,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 149,
+"id": "5716",
+"seuil": null,
+"sens": null,
+"unite": null,
+"note": "comparaison 2035 vs 2015"
+},
+{
+"n": 150,
+"id": "9051",
+"seuil": 95,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 151,
+"id": "22524",
+"seuil": 30,
+"sens": "au-dessous",
+"unite": "pourcentage",
+"note": ""
+},
+{
+"n": 152,
+"id": "43861",
+"seuil": 0.4,
+"sens": "au-dessus",
+"unite": "monnaie",
+"note": ""
+},
+{
+"n": 153,
+"id": "7155",
+"seuil": 50,
+"sens": "au-dessus",
+"unite": "pourcentage",
+"note": "'halved' = baisse de 50% (ampleur)"
+},
+{
+"n": 154,
+"id": "17746",
+"seuil": 20000000000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "tonnes"
+},
+{
+"n": 155,
+"id": "22554",
+"seuil": 1,
+"sens": "au-dessous",
+"unite": "monnaie",
+"note": "parité 1:1, 'or less' (critères)"
+},
+{
+"n": 156,
+"id": "15407",
+"seuil": 3000,
+"sens": "au-dessus",
+"unite": "nombre",
+"note": "tonnes"
+}
+],
+"date_limite": [
+{
+"n": 1,
+"id": "46064",
+"echeance": "2026-11-30",
+"note": ""
+},
+{
+"n": 2,
+"id": "4969",
+"echeance": "2099-12-31",
+"note": ""
+},
+{
+"n": 3,
+"id": "1576",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 4,
+"id": "46286",
+"echeance": "2026-11-30",
+"note": ""
+},
+{
+"n": 5,
+"id": "7314",
+"echeance": "2040-12-31",
+"note": ""
+},
+{
+"n": 6,
+"id": "13702",
+"echeance": "2034-12-31",
+"note": ""
+},
+{
+"n": 7,
+"id": "10682",
+"echeance": "2040-01-01",
+"note": "by January 1, 2040"
+},
+{
+"n": 8,
+"id": "13672",
+"echeance": "2099-12-31",
+"note": ""
+},
+{
+"n": 9,
+"id": "3600",
+"echeance": "2028-12-31",
+"note": ""
+},
+{
+"n": 10,
+"id": "31525",
+"echeance": "2034-12-31",
+"note": ""
+},
+{
+"n": 11,
+"id": "46895",
+"echeance": "2026-12-11",
+"note": ""
+},
+{
+"n": 12,
+"id": "18496",
+"echeance": "2070-12-31",
+"note": ""
+},
+{
+"n": 13,
+"id": "5320",
+"echeance": "2049-12-31",
+"note": ""
+},
+{
+"n": 14,
+"id": "45797",
+"echeance": "2027-12-31",
+"note": ""
+},
+{
+"n": 15,
+"id": "3665",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 16,
+"id": "37550",
+"echeance": "2027-12-31",
+"note": ""
+},
+{
+"n": 17,
+"id": "31332",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 18,
+"id": "22524",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 19,
+"id": "46444",
+"echeance": "2026-12-09",
+"note": ""
+},
+{
+"n": 20,
+"id": "25387",
+"echeance": "2032-12-31",
+"note": ""
+},
+{
+"n": 21,
+"id": "39162",
+"echeance": "2028-08-31",
+"note": "début de l'année scolaire 2028-29, pas de date écrite ; fin août retenue par défaut"
+},
+{
+"n": 22,
+"id": "40873",
+"echeance": "2044-12-31",
+"note": "élection 2044 sans date écrite"
+},
+{
+"n": 23,
+"id": "39075",
+"echeance": "2028-12-31",
+"note": "prochaine élection, 2028 au plus tard (contexte)"
+},
+{
+"n": 24,
+"id": "6604",
+"echeance": "2049-12-31",
+"note": ""
+},
+{
+"n": 25,
+"id": "40975",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 26,
+"id": "22389",
+"echeance": "2027-12-31",
+"note": ""
+},
+{
+"n": 27,
+"id": "12731",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 28,
+"id": "46894",
+"echeance": "2026-12-11",
+"note": ""
+},
+{
+"n": 29,
+"id": "31572",
+"echeance": "2150-12-31",
+"note": "aucune date écrite ; déduit : né avant 2001 + 150 ans"
+},
+{
+"n": 30,
+"id": "10459",
+"echeance": "2049-12-31",
+"note": "résolu Non le 1er janvier 2050"
+},
+{
+"n": 31,
+"id": "31591",
+"echeance": "2099-12-31",
+"note": ""
+},
+{
+"n": 32,
+"id": "46854",
+"echeance": "2026-12-10",
+"note": ""
+},
+{
+"n": 33,
+"id": "31294",
+"echeance": "2034-12-31",
+"note": ""
+},
+{
+"n": 34,
+"id": "5344",
+"echeance": "2049-12-31",
+"note": ""
+},
+{
+"n": 35,
+"id": "38164",
+"echeance": "2028-12-31",
+"note": ""
+},
+{
+"n": 36,
+"id": "20370",
+"echeance": "2069-12-31",
+"note": ""
+},
+{
+"n": 37,
+"id": "1394",
+"echeance": null,
+"note": "dépend de la date de clôture d'une autre question (384), non écrite"
+},
+{
+"n": 38,
+"id": "46734",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 39,
+"id": "41685",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 40,
+"id": "31192",
+"echeance": null,
+"note": "aucune échéance écrite"
+},
+{
+"n": 41,
+"id": "27353",
+"echeance": "2029-01-19",
+"note": "before January 20, 2029 (le cessez-le-feu doit tenir 30 jours après)"
+},
+{
+"n": 42,
+"id": "1433",
+"echeance": "2025-12-31",
+"note": ""
+},
+{
+"n": 43,
+"id": "26521",
+"echeance": "2099-12-31",
+"note": ""
+},
+{
+"n": 44,
+"id": "236",
+"echeance": "2027-12-31",
+"note": ""
+},
+{
+"n": 45,
+"id": "46550",
+"echeance": "2028-12-31",
+"note": "élection 2028, aucune date écrite (vote des grands électeurs)"
+},
+{
+"n": 46,
+"id": "46055",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 47,
+"id": "31711",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 48,
+"id": "25386",
+"echeance": "2032-12-31",
+"note": ""
+},
+{
+"n": 49,
+"id": "7054",
+"echeance": "2028-01-01",
+"note": "by January 1, 2028"
+},
+{
+"n": 50,
+"id": "12020",
+"echeance": "2039-12-31",
+"note": ""
+},
+{
+"n": 51,
+"id": "11810",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 52,
+"id": "43327",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 53,
+"id": "31713",
+"echeance": "2039-12-31",
+"note": ""
+},
+{
+"n": 54,
+"id": "9050",
+"echeance": "2099-12-31",
+"note": ""
+},
+{
+"n": 55,
+"id": "10834",
+"echeance": "2034-12-31",
+"note": ""
+},
+{
+"n": 56,
+"id": "45888",
+"echeance": "2035-12-31",
+"note": ""
+},
+{
+"n": 57,
+"id": "15294",
+"echeance": "2031-12-31",
+"note": "critères tronqués, échéance du titre"
+},
+{
+"n": 58,
+"id": "9752",
+"echeance": "2100-12-31",
+"note": ""
+},
+{
+"n": 59,
+"id": "21927",
+"echeance": "2028-07-04",
+"note": ""
+},
+{
+"n": 60,
+"id": "3111",
+"echeance": null,
+"note": "aucune échéance écrite"
+},
+{
+"n": 61,
+"id": "4872",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 62,
+"id": "45810",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 63,
+"id": "23450",
+"echeance": "2049-12-31",
+"note": ""
+},
+{
+"n": 64,
+"id": "7453",
+"echeance": "2050-12-31",
+"note": "critères tronqués, échéance du titre"
+},
+{
+"n": 65,
+"id": "4334",
+"echeance": "2079-12-31",
+"note": ""
+},
+{
+"n": 66,
+"id": "46840",
+"echeance": "2026-12-10",
+"note": ""
+},
+{
+"n": 67,
+"id": "46497",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 68,
+"id": "41178",
+"echeance": "2035-12-31",
+"note": "lancement avant 2036, date d'atterrissage indifférente"
+},
+{
+"n": 69,
+"id": "3657",
+"echeance": "2049-12-31",
+"note": "adoption avant 2050 ; la mesure porte ensuite sur 5 ans"
+},
+{
+"n": 70,
+"id": "35354",
+"echeance": "2034-12-31",
+"note": ""
+},
+{
+"n": 71,
+"id": "15246",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 72,
+"id": "6939",
+"echeance": "2050-12-31",
+"note": "« by 2050 » pour l'expérience ; conditionnel"
+},
+{
+"n": 73,
+"id": "11610",
+"echeance": "2031-12-31",
+"note": "gouvernement de coalition élu avant le 1er janvier 2032"
+},
+{
+"n": 74,
+"id": "40441",
+"echeance": "2029-01-19",
+"note": ""
+},
+{
+"n": 75,
+"id": "11129",
+"echeance": "2033-12-31",
+"note": "période 2025-2033, pas de date précise écrite"
+},
+{
+"n": 76,
+"id": "42367",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 77,
+"id": "46277",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 78,
+"id": "27714",
+"echeance": null,
+"note": "déclenché 10 ans après une croissance >15 %, sans date"
+},
+{
+"n": 79,
+"id": "36012",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 80,
+"id": "1497",
+"echeance": null,
+"note": "clôture ouverte"
+},
+{
+"n": 81,
+"id": "3215",
+"echeance": null,
+"note": "aucune échéance écrite"
+},
+{
+"n": 82,
+"id": "31602",
+"echeance": "2150-12-31",
+"note": "aucune date écrite ; déduit : né avant 2001 + 150 ans"
+},
+{
+"n": 83,
+"id": "44190",
+"echeance": "2027-12-31",
+"note": ""
+},
+{
+"n": 84,
+"id": "665",
+"echeance": "2049-12-31",
+"note": ""
+},
+{
+"n": 85,
+"id": "28868",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 86,
+"id": "21928",
+"echeance": "2030-12-31",
+"note": "pari jusqu'au 1er janvier 2031 (« before January 1, 2031 »)"
+},
+{
+"n": 87,
+"id": "4349",
+"echeance": "2119-06-30",
+"note": ""
+},
+{
+"n": 88,
+"id": "3386",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 89,
+"id": "38417",
+"echeance": "2027-12-31",
+"note": ""
+},
+{
+"n": 90,
+"id": "280",
+"echeance": null,
+"note": "aucune échéance écrite"
+},
+{
+"n": 91,
+"id": "8382",
+"echeance": "2099-12-31",
+"note": "conflit commencé avant 2100, décès comptés sur 10 ans ensuite"
+},
+{
+"n": 92,
+"id": "35108",
+"echeance": "2029-01-01",
+"note": ""
+},
+{
+"n": 93,
+"id": "46717",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 94,
+"id": "29333",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 95,
+"id": "43883",
+"echeance": "2035-12-31",
+"note": ""
+},
+{
+"n": 96,
+"id": "5587",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 97,
+"id": "8395",
+"echeance": "2099-12-31",
+"note": "conflit commencé avant 2100, décès comptés ensuite"
+},
+{
+"n": 98,
+"id": "21871",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 99,
+"id": "20118",
+"echeance": "2035-12-31",
+"note": ""
+},
+{
+"n": 100,
+"id": "36372",
+"echeance": "2030-06-30",
+"note": ""
+},
+{
+"n": 101,
+"id": "35363",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 102,
+"id": "6870",
+"echeance": "2045-12-31",
+"note": ""
+},
+{
+"n": 103,
+"id": "30337",
+"echeance": "2028-12-31",
+"note": ""
+},
+{
+"n": 104,
+"id": "39174",
+"echeance": "2027-07-01",
+"note": ""
+},
+{
+"n": 105,
+"id": "40397",
+"echeance": "2025-12-31",
+"note": ""
+},
+{
+"n": 106,
+"id": "12000",
+"echeance": "2037-01-01",
+"note": "by January 1st 2037"
+},
+{
+"n": 107,
+"id": "46760",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 108,
+"id": "8103",
+"echeance": "2100-12-31",
+"note": "conditionnel : population <400M d'ici 2100, extinction possible jusqu'à 20 ans après"
+},
+{
+"n": 109,
+"id": "46067",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 110,
+"id": "7063",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 111,
+"id": "1476",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 112,
+"id": "31552",
+"echeance": "2150-12-31",
+"note": "aucune date écrite ; déduit : né avant 2001 + 150 ans"
+},
+{
+"n": 113,
+"id": "5255",
+"echeance": "2034-12-31",
+"note": ""
+},
+{
+"n": 114,
+"id": "45820",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 115,
+"id": "46843",
+"echeance": "2026-12-10",
+"note": ""
+},
+{
+"n": 116,
+"id": "46442",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 117,
+"id": "40013",
+"echeance": null,
+"note": "« à vie » : pas d'échéance (annulée si décès avant 2035)"
+},
+{
+"n": 118,
+"id": "45848",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 119,
+"id": "12046",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 120,
+"id": "44416",
+"echeance": "2100-12-31",
+"note": ""
+},
+{
+"n": 121,
+"id": "39160",
+"echeance": "2028-11-07",
+"note": ""
+},
+{
+"n": 122,
+"id": "7736",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 123,
+"id": "8074",
+"echeance": "2200-12-31",
+"note": "conditionnel, horizon « by 2200 »"
+},
+{
+"n": 124,
+"id": "41677",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 125,
+"id": "40026",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 126,
+"id": "34850",
+"echeance": "2025-12-15",
+"note": ""
+},
+{
+"n": 127,
+"id": "4118",
+"echeance": "2299-12-31",
+"note": "horizon « before 2300 » (sinon ambiguë)"
+},
+{
+"n": 128,
+"id": "7599",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 129,
+"id": "624",
+"echeance": null,
+"note": "aucune échéance écrite"
+},
+{
+"n": 130,
+"id": "34495",
+"echeance": "2035-12-31",
+"note": ""
+},
+{
+"n": 131,
+"id": "4979",
+"echeance": null,
+"note": "cycle solaire 25, pas de date écrite"
+},
+{
+"n": 132,
+"id": "14507",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 133,
+"id": "45065",
+"echeance": "2049-12-31",
+"note": ""
+},
+{
+"n": 134,
+"id": "8360",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 135,
+"id": "15372",
+"echeance": "2030-12-31",
+"note": "critères « before December 31, 2030 » mais mesure annuelle jusqu'à 2030 inclus"
+},
+{
+"n": 136,
+"id": "9117",
+"echeance": "2099-12-31",
+"note": ""
+},
+{
+"n": 137,
+"id": "35973",
+"echeance": "2029-01-19",
+"note": ""
+},
+{
+"n": 138,
+"id": "31329",
+"echeance": null,
+"note": "question retirée, pas de texte"
+},
+{
+"n": 139,
+"id": "20146",
+"echeance": "2032-12-31",
+"note": ""
+},
+{
+"n": 140,
+"id": "39165",
+"echeance": "2029-12-31",
+"note": "années mesurées 2025-2029 ; rapport avant 2031"
+},
+{
+"n": 141,
+"id": "30562",
+"echeance": "2025-12-31",
+"note": "championnat NBA 2025 sans date écrite"
+},
+{
+"n": 142,
+"id": "46869",
+"echeance": "2026-12-11",
+"note": ""
+},
+{
+"n": 143,
+"id": "29284",
+"echeance": null,
+"note": "avant la retraite de Ronaldo, pas de date"
+},
+{
+"n": 144,
+"id": "14021",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 145,
+"id": "7408",
+"echeance": "2050-01-01",
+"note": "ambiguë si aucune détonation « by January 1, 2050 »"
+},
+{
+"n": 146,
+"id": "41577",
+"echeance": "2028-01-30",
+"note": ""
+},
+{
+"n": 147,
+"id": "18107",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 148,
+"id": "17764",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 149,
+"id": "8635",
+"echeance": "2050-12-31",
+"note": "« by 2050 » (le texte dit aussi « before 2050 »)"
+},
+{
+"n": 150,
+"id": "45671",
+"echeance": "2027-12-31",
+"note": ""
+},
+{
+"n": 151,
+"id": "36363",
+"echeance": "2034-12-31",
+"note": ""
+},
+{
+"n": 152,
+"id": "35974",
+"echeance": "2028-12-31",
+"note": ""
+},
+{
+"n": 153,
+"id": "46632",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 154,
+"id": "3150",
+"echeance": "2034-12-31",
+"note": ""
+},
+{
+"n": 155,
+"id": "40392",
+"echeance": "2025-12-31",
+"note": ""
+},
+{
+"n": 156,
+"id": "35971",
+"echeance": "2029-01-19",
+"note": ""
+},
+{
+"n": 157,
+"id": "31190",
+"echeance": null,
+"note": "aucune échéance écrite"
+},
+{
+"n": 158,
+"id": "28747",
+"echeance": "2025-12-31",
+"note": ""
+},
+{
+"n": 159,
+"id": "1538",
+"echeance": "2040-12-31",
+"note": "critères tronqués, échéance du titre"
+},
+{
+"n": 160,
+"id": "6602",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 161,
+"id": "3749",
+"echeance": "2030-01-01",
+"note": "clé publique « on January 1, 2030 »"
+},
+{
+"n": 162,
+"id": "17752",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 163,
+"id": "2803",
+"echeance": "2520-06-20",
+"note": "« before June 21, 2520 » (sinon ambiguë)"
+},
+{
+"n": 164,
+"id": "42738",
+"echeance": "2034-12-31",
+"note": ""
+},
+{
+"n": 165,
+"id": "27799",
+"echeance": "2069-12-31",
+"note": ""
+},
+{
+"n": 166,
+"id": "38956",
+"echeance": "2025-12-31",
+"note": ""
+},
+{
+"n": 167,
+"id": "2513",
+"echeance": "2100-12-31",
+"note": "conditionnel : catastrophe d'ici 2100, baisse mesurée sur 25 ans ensuite"
+},
+{
+"n": 168,
+"id": "5413",
+"echeance": "2030-01-01",
+"note": ""
+},
+{
+"n": 169,
+"id": "35019",
+"echeance": "2050-12-31",
+"note": ""
+},
+{
+"n": 170,
+"id": "2605",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 171,
+"id": "30563",
+"echeance": "2025-12-31",
+"note": ""
+},
+{
+"n": 172,
+"id": "12461",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 173,
+"id": "29213",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 174,
+"id": "22388",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 175,
+"id": "18550",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 176,
+"id": "8740",
+"echeance": "2031-12-31",
+"note": "« by January 1, 2032 » mais entrée en vigueur « before January 1, 2032 »"
+},
+{
+"n": 177,
+"id": "31331",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 178,
+"id": "608",
+"echeance": "2025-12-31",
+"note": ""
+},
+{
+"n": 179,
+"id": "46505",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 180,
+"id": "43238",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 181,
+"id": "31292",
+"echeance": "2025-12-31",
+"note": ""
+},
+{
+"n": 182,
+"id": "38730",
+"echeance": "2029-12-31",
+"note": "années éligibles 2025-2029 (2029 seulement si la législature dure au-delà du 2 juillet 2029)"
+},
+{
+"n": 183,
+"id": "803",
+"echeance": null,
+"note": "aucune échéance écrite"
+},
+{
+"n": 184,
+"id": "6356",
+"echeance": "2039-12-31",
+"note": "avant 00:01 GMT le 1er janvier 2040"
+},
+{
+"n": 185,
+"id": "6984",
+"echeance": null,
+"note": "aucune échéance écrite"
+},
+{
+"n": 186,
+"id": "15098",
+"echeance": null,
+"note": "5 ans après le départ de Putin, date non fixée"
+},
+{
+"n": 187,
+"id": "4319",
+"echeance": "2040-12-31",
+"note": ""
+},
+{
+"n": 188,
+"id": "28847",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 189,
+"id": "35054",
+"echeance": null,
+"note": "question d'opinion, aucune échéance"
+},
+{
+"n": 190,
+"id": "43364",
+"echeance": "2039-12-31",
+"note": ""
+},
+{
+"n": 191,
+"id": "42911",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 192,
+"id": "36000",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 193,
+"id": "8315",
+"echeance": null,
+"note": "aucune échéance écrite"
+},
+{
+"n": 194,
+"id": "31542",
+"echeance": "2150-12-31",
+"note": "aucune date écrite ; déduit : né avant 2001 + 150 ans"
+},
+{
+"n": 195,
+"id": "46262",
+"echeance": "2031-12-31",
+"note": ""
+},
+{
+"n": 196,
+"id": "35364",
+"echeance": "2029-01-19",
+"note": ""
+},
+{
+"n": 197,
+"id": "30559",
+"echeance": "2025-12-31",
+"note": ""
+},
+{
+"n": 198,
+"id": "39149",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 199,
+"id": "480",
+"echeance": "2079-12-31",
+"note": ""
+},
+{
+"n": 200,
+"id": "6721",
+"echeance": "2034-12-31",
+"note": ""
+},
+{
+"n": 201,
+"id": "1591",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 202,
+"id": "4865",
+"echeance": "2030-07-01",
+"note": ""
+},
+{
+"n": 203,
+"id": "29081",
+"echeance": "2025-07-31",
+"note": ""
+},
+{
+"n": 204,
+"id": "20257",
+"echeance": "2031-10-21",
+"note": ""
+},
+{
+"n": 205,
+"id": "31191",
+"echeance": "2035-12-31",
+"note": ""
+},
+{
+"n": 206,
+"id": "42487",
+"echeance": null,
+"note": "question hypothétique résolue par avis d'experts, pas d'échéance"
+},
+{
+"n": 207,
+"id": "2751",
+"echeance": "2050-12-31",
+"note": ""
+},
+{
+"n": 208,
+"id": "44677",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 209,
+"id": "11324",
+"echeance": "2034-12-31",
+"note": ""
+},
+{
+"n": 210,
+"id": "41153",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 211,
+"id": "39166",
+"echeance": "2027-12-31",
+"note": ""
+},
+{
+"n": 212,
+"id": "45812",
+"echeance": "2099-12-31",
+"note": ""
+},
+{
+"n": 213,
+"id": "7300",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 214,
+"id": "31176",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 215,
+"id": "14505",
+"echeance": "2028-12-31",
+"note": "élection 2028, aucune date écrite"
+},
+{
+"n": 216,
+"id": "24812",
+"echeance": "2029-02-28",
+"note": "avant 2029, mais un service lancé fin 2028 compte si 3 mois d'exploitation avant le 1er mars 2029"
+},
+{
+"n": 217,
+"id": "46890",
+"echeance": "2026-12-11",
+"note": ""
+},
+{
+"n": 218,
+"id": "3112",
+"echeance": "2100-12-31",
+"note": "course Mars/Lune, ambiguë si rien « by 2100 »"
+},
+{
+"n": 219,
+"id": "14060",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 220,
+"id": "36327",
+"echeance": "2027-12-31",
+"note": ""
+},
+{
+"n": 221,
+"id": "30342",
+"echeance": "2035-12-31",
+"note": ""
+},
+{
+"n": 222,
+"id": "523",
+"echeance": null,
+"note": "aucune échéance écrite"
+},
+{
+"n": 223,
+"id": "11667",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 224,
+"id": "28822",
+"echeance": null,
+"note": "« série Q4 » sans année"
+},
+{
+"n": 225,
+"id": "36197",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 226,
+"id": "4864",
+"echeance": "2030-07-01",
+"note": ""
+},
+{
+"n": 227,
+"id": "29144",
+"echeance": "2024-12-31",
+"note": ""
+},
+{
+"n": 228,
+"id": "4034",
+"echeance": "2029-12-31",
+"note": "titre « before 2030 » ; sondage envoyé en janvier 2030"
+},
+{
+"n": 229,
+"id": "9911",
+"echeance": "2041-12-31",
+"note": ""
+},
+{
+"n": 230,
+"id": "27316",
+"echeance": "2035-12-31",
+"note": ""
+},
+{
+"n": 231,
+"id": "38981",
+"echeance": "2025-12-31",
+"note": ""
+},
+{
+"n": 232,
+"id": "38374",
+"echeance": "2075-12-31",
+"note": ""
+},
+{
+"n": 233,
+"id": "7818",
+"echeance": "2069-12-31",
+"note": ""
+},
+{
+"n": 234,
+"id": "28722",
+"echeance": null,
+"note": "« week of Oct 28 » sans année"
+},
+{
+"n": 235,
+"id": "41562",
+"echeance": "2028-12-31",
+"note": "cycle électoral 2028, date de dépôt non écrite"
+},
+{
+"n": 236,
+"id": "43882",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 237,
+"id": "45622",
+"echeance": "2029-03-31",
+"note": "score avant le 1er avril 2029 (modèle sorti avant 2029)"
+},
+{
+"n": 238,
+"id": "39760",
+"echeance": "2028-12-31",
+"note": ""
+},
+{
+"n": 239,
+"id": "40555",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 240,
+"id": "39157",
+"echeance": "2030-06-30",
+"note": "« fin de l'année scolaire 2029-30 », date non écrite ; 30 juin retenu"
+},
+{
+"n": 241,
+"id": "10952",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 242,
+"id": "40564",
+"echeance": "2032-12-31",
+"note": ""
+},
+{
+"n": 243,
+"id": "28329",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 244,
+"id": "22116",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 245,
+"id": "2898",
+"echeance": null,
+"note": "aucune échéance écrite"
+},
+{
+"n": 246,
+"id": "600",
+"echeance": "2100-12-31",
+"note": ""
+},
+{
+"n": 247,
+"id": "41497",
+"echeance": "2033-12-31",
+"note": ""
+},
+{
+"n": 248,
+"id": "8326",
+"echeance": null,
+"note": "dépend de la date de la première AGI, non écrite"
+},
+{
+"n": 249,
+"id": "9587",
+"echeance": "2030-12-31",
+"note": "Art Basel 2030 (repli possible sur 2031 si aucune foire en 2030)"
+},
+{
+"n": 250,
+"id": "3777",
+"echeance": "2199-12-31",
+"note": ""
+},
+{
+"n": 251,
+"id": "15227",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 252,
+"id": "18677",
+"echeance": "2034-12-31",
+"note": ""
+},
+{
+"n": 253,
+"id": "38949",
+"echeance": null,
+"note": "aucune échéance écrite"
+},
+{
+"n": 254,
+"id": "30558",
+"echeance": "2025-12-31",
+"note": ""
+},
+{
+"n": 255,
+"id": "1644",
+"echeance": "2049-12-31",
+"note": ""
+},
+{
+"n": 256,
+"id": "397",
+"echeance": "2049-12-31",
+"note": ""
+},
+{
+"n": 257,
+"id": "35083",
+"echeance": null,
+"note": "aucune échéance écrite"
+},
+{
+"n": 258,
+"id": "30564",
+"echeance": "2025-12-31",
+"note": ""
+},
+{
+"n": 259,
+"id": "40033",
+"echeance": "2064-12-31",
+"note": ""
+},
+{
+"n": 260,
+"id": "46771",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 261,
+"id": "30583",
+"echeance": "2049-12-31",
+"note": ""
+},
+{
+"n": 262,
+"id": "44429",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 263,
+"id": "35358",
+"echeance": "2030-01-01",
+"note": "by January 1, 2030"
+},
+{
+"n": 264,
+"id": "31089",
+"echeance": "2028-12-31",
+"note": ""
+},
+{
+"n": 265,
+"id": "4527",
+"echeance": "2029-12-31",
+"note": "fin de la décennie, référence au 1er janvier 2030"
+},
+{
+"n": 266,
+"id": "15095",
+"echeance": "2027-12-31",
+"note": ""
+},
+{
+"n": 267,
+"id": "21915",
+"echeance": "2040-06-09",
+"note": "titre « by June 10, 2040 », critères « before June 10, 2040 »"
+},
+{
+"n": 268,
+"id": "18549",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 269,
+"id": "43256",
+"echeance": "2034-12-31",
+"note": ""
+},
+{
+"n": 270,
+"id": "40944",
+"echeance": "2031-12-31",
+"note": ""
+},
+{
+"n": 271,
+"id": "37867",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 272,
+"id": "39314",
+"echeance": "2030-12-31",
+"note": "automne 2030, pas de date précise"
+},
+{
+"n": 273,
+"id": "40884",
+"echeance": "2029-01-19",
+"note": ""
+},
+{
+"n": 274,
+"id": "2817",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 275,
+"id": "38372",
+"echeance": "2075-12-31",
+"note": ""
+},
+{
+"n": 276,
+"id": "31612",
+"echeance": "2150-12-31",
+"note": "aucune date écrite ; déduit : né avant 2001 + 150 ans"
+},
+{
+"n": 277,
+"id": "40267",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 278,
+"id": "39152",
+"echeance": "2027-12-31",
+"note": ""
+},
+{
+"n": 279,
+"id": "20373",
+"echeance": "2049-12-31",
+"note": ""
+},
+{
+"n": 280,
+"id": "37099",
+"echeance": "2025-12-31",
+"note": ""
+},
+{
+"n": 281,
+"id": "46339",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 282,
+"id": "7882",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 283,
+"id": "20372",
+"echeance": "2049-12-31",
+"note": ""
+},
+{
+"n": 284,
+"id": "4924",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 285,
+"id": "8475",
+"echeance": null,
+"note": "pari déclenché quand le taux d'activité US < 10 %, sans date"
+},
+{
+"n": 286,
+"id": "8573",
+"echeance": "2050-12-31",
+"note": ""
+},
+{
+"n": 287,
+"id": "41340",
+"echeance": "2027-12-31",
+"note": ""
+},
+{
+"n": 288,
+"id": "6663",
+"echeance": "2030-01-01",
+"note": ""
+},
+{
+"n": 289,
+"id": "25458",
+"echeance": "2032-12-31",
+"note": ""
+},
+{
+"n": 290,
+"id": "7384",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 291,
+"id": "824",
+"echeance": "2049-12-31",
+"note": "ambiguë si aucun réacteur avant 2050 ; pas d'échéance propre au Oui"
+},
+{
+"n": 292,
+"id": "18110",
+"echeance": "2072-12-31",
+"note": ""
+},
+{
+"n": 293,
+"id": "3608",
+"echeance": "2030-01-31",
+"note": "sondage en janvier 2030, réponses publiées avant fin janvier 2030"
+},
+{
+"n": 294,
+"id": "25385",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 295,
+"id": "44640",
+"echeance": "2100-12-31",
+"note": ""
+},
+{
+"n": 296,
+"id": "7334",
+"echeance": "2040-12-30",
+"note": "« before December 31, 2040 »"
+},
+{
+"n": 297,
+"id": "45257",
+"echeance": "2399-12-31",
+"note": ""
+},
+{
+"n": 298,
+"id": "7547",
+"echeance": "2040-12-30",
+"note": "« before December 31, 2040 »"
+},
+{
+"n": 299,
+"id": "8555",
+"echeance": "2050-12-31",
+"note": ""
+},
+{
+"n": 300,
+"id": "43267",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 301,
+"id": "25523",
+"echeance": "2034-12-31",
+"note": ""
+},
+{
+"n": 302,
+"id": "35081",
+"echeance": null,
+"note": "aucune échéance écrite"
+},
+{
+"n": 303,
+"id": "4055",
+"echeance": null,
+"note": "dépend de la date de la première AGI, non écrite"
+},
+{
+"n": 304,
+"id": "19071",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 305,
+"id": "31522",
+"echeance": "2150-12-31",
+"note": "aucune date écrite ; déduit : né avant 2001 + 150 ans"
+},
+{
+"n": 306,
+"id": "25526",
+"echeance": "2044-12-31",
+"note": ""
+},
+{
+"n": 307,
+"id": "3645",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 308,
+"id": "38964",
+"echeance": "2025-12-31",
+"note": ""
+},
+{
+"n": 309,
+"id": "28867",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 310,
+"id": "27035",
+"echeance": "2099-12-31",
+"note": ""
+},
+{
+"n": 311,
+"id": "6967",
+"echeance": "2029-12-31",
+"note": ""
+},
+{
+"n": 312,
+"id": "8632",
+"echeance": "2050-12-31",
+"note": "« by 2050 » (le texte dit aussi « before 2050 »)"
+},
+{
+"n": 313,
+"id": "18560",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 314,
+"id": "43269",
+"echeance": "2030-12-31",
+"note": "annonce avant 2031 (la vérification des dépenses peut suivre)"
+},
+{
+"n": 315,
+"id": "35039",
+"echeance": "2025-12-31",
+"note": ""
+},
+{
+"n": 316,
+"id": "21471",
+"echeance": "2099-12-31",
+"note": "à vie, sinon Non « before the year 2100 »"
+},
+{
+"n": 317,
+"id": "31555",
+"echeance": "2034-12-31",
+"note": ""
+},
+{
+"n": 318,
+"id": "28268",
+"echeance": "2028-12-31",
+"note": ""
+},
+{
+"n": 319,
+"id": "45858",
+"echeance": "2026-11-30",
+"note": ""
+},
+{
+"n": 320,
+"id": "17777",
+"echeance": "2043-12-31",
+"note": ""
+},
+{
+"n": 321,
+"id": "45890",
+"echeance": "2035-05-31",
+"note": ""
+},
+{
+"n": 322,
+"id": "35359",
+"echeance": "2031-12-31",
+"note": ""
+},
+{
+"n": 323,
+"id": "20371",
+"echeance": "2069-12-31",
+"note": ""
+},
+{
+"n": 324,
+"id": "39264",
+"echeance": "2028-12-31",
+"note": ""
+},
+{
+"n": 325,
+"id": "3330",
+"echeance": "2199-12-31",
+"note": ""
+},
+{
+"n": 326,
+"id": "31501",
+"echeance": "2099-12-31",
+"note": ""
+},
+{
+"n": 327,
+"id": "34851",
+"echeance": "2025-12-15",
+"note": ""
+},
+{
+"n": 328,
+"id": "17824",
+"echeance": "2041-12-31",
+"note": "titre « in 2041 », critères « 2042 model year »"
+},
+{
+"n": 329,
+"id": "39164",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 330,
+"id": "38731",
+"echeance": "2029-12-31",
+"note": "années éligibles 2025-2029 (2029 seulement si la législature dure au-delà du 2 juillet 2029)"
+},
+{
+"n": 331,
+"id": "31630",
+"echeance": "2040-12-31",
+"note": ""
+},
+{
+"n": 332,
+"id": "4628",
+"echeance": "2031-12-31",
+"note": ""
+},
+{
+"n": 333,
+"id": "513",
+"echeance": null,
+"note": "aucune échéance écrite"
+},
+{
+"n": 334,
+"id": "39282",
+"echeance": "2030-12-31",
+"note": ""
+},
+{
+"n": 335,
+"id": "38968",
+"echeance": "2026-02-28",
+"note": ""
+},
+{
+"n": 336,
+"id": "45844",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 337,
+"id": "46852",
+"echeance": "2026-12-11",
+"note": ""
+},
+{
+"n": 338,
+"id": "39173",
+"echeance": "2034-12-31",
+"note": ""
+},
+{
+"n": 339,
+"id": "46294",
+"echeance": "2026-12-31",
+"note": ""
+},
+{
+"n": 340,
+"id": "44450",
+"echeance": "2029-12-31",
+"note": ""
+}
+]
+}

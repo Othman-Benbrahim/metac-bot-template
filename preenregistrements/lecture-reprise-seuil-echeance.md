@@ -64,3 +64,22 @@ Mesures de développement (vérité du contrôleur, anciennes conventions) :
   l'ancien contrôleur avait mises de mémoire (Mondial, Oscars, élections) : environ 20 cas sur l'ancien test.
 **Risque déclaré** : l'exactitude de la date limite est sous 95 % en développement sur les questions conditionnelles
 (« if X before 2035, will Y within 3 years ») et les séries ; le nouveau test peut échouer pour cette raison.
+
+## Résultat du test unique (2026-12-02, 8 h 03 UTC ; `registre/banc-reprise-lecture.json`)
+Tirage : vivier de 985 questions Metaculus binaires jamais vues ; 340 pour la date limite, 156 pour le seuil (tout le
+vivier de la famille 1). Étiquettes du contrôleur : `registre/reprise-lecture-controleur.json`.
+| Champ | Exactitude | Réponse | Développement (rappel) |
+|---|---|---|---|
+| seuil | 79,0 % | 88,5 % | 98,6 % / 93,9 % |
+| sens | 96,7 % | 77,9 % | 100 % / 93,1 % |
+| unité | 83,8 % | 88,5 % | 97,9 % / 93,9 % |
+| date limite | 90,3 % | 91,9 % | 90,8 % / 97,0 % |
+**Critère non atteint pour les quatre champs.** Aucune règle modifiée.
+Lecture : la chute du seuil vient d'un **changement de population**. L'ancien test mêlait des marchés (Polymarket,
+Kalshi, Manifold : « Bitcoin above $X by D »), le nouveau ne contient que des questions Metaculus, souvent
+conditionnelles et à long terme (« If >100 nuclear detonations occur by 2030, will … decline by 3%? », « a disruption
+… that causes more than 100,000 deaths or 25 % of GDP »). La règle prend le premier nombre marqué, qui est la
+condition ; le contrôleur prend celui de l'issue. Même cause pour une partie des dates (déclencheur contre issue).
+**Conclusion** : les corrections ont amélioré la lecture des questions de marché, pas celle des questions rédigées
+librement. La lecture du seuil et de la date limite reste au modèle ; la piste « règles » est close pour ces champs
+selon le préenregistrement. Les règles restent utilisables comme contrôle de cohérence sur les questions de marché.

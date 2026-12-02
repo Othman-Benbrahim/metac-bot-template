@@ -1,0 +1,45 @@
+{
+ "champs": {
+  "seuil": {
+   "n_avec_valeur": 113,
+   "rendus": 100,
+   "justes": 83,
+   "faux_positifs": 5,
+   "exactitude": 0.7905,
+   "taux_reponse": 0.885,
+   "atteint": false
+  },
+  "sens": {
+   "n_avec_valeur": 113,
+   "rendus": 88,
+   "justes": 87,
+   "faux_positifs": 2,
+   "exactitude": 0.9667,
+   "taux_reponse": 0.7788,
+   "atteint": false
+  },
+  "unite": {
+   "n_avec_valeur": 113,
+   "rendus": 100,
+   "justes": 88,
+   "faux_positifs": 5,
+   "exactitude": 0.8381,
+   "taux_reponse": 0.885,
+   "atteint": false
+  },
+  "date_limite": {
+   "n_avec_valeur": 310,
+   "rendus": 285,
+   "justes": 260,
+   "faux_positifs": 3,
+   "exactitude": 0.9028,
+   "taux_reponse": 0.9194,
+   "atteint": false
+  }
+ },
+ "meta": {
+  "passe_le": "2026-12-02T08:03+00:00",
+  "n_seuil": 156,
+  "n_date": 340
+ }
+}
