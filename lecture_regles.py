@@ -140,7 +140,7 @@ def _apres_before(d: date, avant: str, jour_precis: bool) -> date:
     return d
 
 
-def _echeance_marquee(t: str, strict: bool) -> date | None:
+def _echeance_marquee(t: str, strict: bool, tous: bool = False):
     """Date la plus tardive précédée d'un mot d'échéance. strict : n'accepter que les marques fortes (critères)."""
     if not t:
         return None
@@ -214,6 +214,8 @@ def _echeance_marquee(t: str, strict: bool) -> date | None:
             cands.append((m.start(), date(a - 1, 12, 31)))
         elif re.search(rf"\b{marque}\s*(the\s*)?(year\s*)?$", avant):
             cands.append((m.start(), date(a, 12, 31)))
+    if tous:                                              # petit modèle : tous les candidats, avec leur position
+        return cands
     if not cands:
         return None
     garde = []

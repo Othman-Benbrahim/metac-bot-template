@@ -37,3 +37,7 @@ seuil d'abstention figés par un commit avant. Un champ qui passe est poussé au
 d'abord, revue indépendante) ; sinon la piste est close pour ce champ.
 Conflit d'intérêts déclaré : règles, petit modèle et contrôleur viennent d'un modèle d'Anthropic ; le contrôleur ne
 voit ni les règles ni le petit modèle.
+
+Précision (9 h 50, avant tout étiquetage reçu) : convention transmise aux contrôleurs pour les questions
+conditionnelles — l'échéance est celle du déclencheur écrite, sauf si une date finale de l'issue est écrite ; pour le
+seuil, la condition n'est pas l'issue (« if >100 detonations, will yields decline by 3%? » → 3).

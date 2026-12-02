@@ -1,0 +1,288 @@
+"""Lecture du seuil et de l'échéance : la mécanique propose, un petit modèle choisit
+(preenregistrements/lecture-mecanique-distillation.md, 2026-12-02).
+
+Candidats : `lecture_regles` (chaque nombre avec sa valeur ; chaque échéance possible déjà convertie).
+Choix : régression logistique sur n-grammes de la fenêtre du candidat et marques mécaniques. Aucun modèle de langue.
+
+    python lecture_petit_modele.py entrainer     # écrit registre/lecture-petit-modele.pkl (+ seuils d'abstention)
+"""
+from __future__ import annotations
+
+import json
+import pickle
+import re
+from datetime import date, timedelta
+from pathlib import Path
+
+import lecture_regles as lr
+
+MODELE = Path("registre/lecture-petit-modele.pkl")
+EXACTITUDE_CIBLE = 0.96          # seuil d'abstention : le plus bas qui garde 96 % d'exactitude en validation croisée
+UNITES = {"pourcentage", "monnaie", "points_de_base", "nombre"}
+SENS = {"au-dessus", "au-dessous", "egal_ou_intervalle"}
+
+
+# --------------------------------------------------------------------------- candidats
+def _pretraiter(t: str) -> str:
+    t = re.sub(r"\b(at least|more than|fewer than|less than|over|under|exactly)\s+(one|two|three|four|five|six|seven|"
+               r"eight|nine|ten)\b", lambda m: f"{m.group(1)} {lr.MOTS_NOMBRES[m.group(2).lower()]}", t,
+               flags=re.I)
+    return re.sub(r"\bmore than (one )?half\b", "more than 50%", t, flags=re.I)
+
+
+class _Faux:
+    """Correspondance de forme minimale pour les candidats écrits en mots (« three months », « halved »)."""
+    def __init__(self, m):
+        self._m = m
+
+    def start(self):
+        return self._m.start()
+
+    def end(self):
+        return self._m.end()
+
+    def group(self, k=0):
+        return None if k in ("avant", "apres", "ech") else self._m.group(0)
+
+
+def candidats_seuil(q: dict) -> list[dict]:
+    """Chaque nombre du titre (sinon des critères) qui n'est ni une année ni une date, avec sa valeur."""
+    out = []
+    for source, t in (("titre", q.get("question") or ""), ("criteres", (q.get("resolution_criteria") or "")[:800])):
+        t = _pretraiter(t)
+        for m in lr.R_NOMBRE.finditer(t):
+            if lr._est_annee_ou_date(t, m) or lr._regle_resolution(t, m):
+                continue
+            v = lr._valeur(m)
+            if v is None:
+                continue
+            plage = re.match(r"^\s*(?:-|–|to)\s*[$€£¥]?\d+(?:\.\d+)?\s*(k|m|mn|b|bn|t|tn|thousand|millions?|billions?|"
+                             r"trillions?)\b", t[m.end():m.end() + 24], re.I)
+            if plage and not m.group("ech"):
+                v *= lr.ECHELLE.get(plage.group(1).lower(), 1)
+            out.append({"source": source, "t": t, "m": m, "valeur": v})
+        tl = t.lower()
+        for m in re.finditer(r"\b(one|two|three|four|five|six|seven|eight|nine|ten)\b(?=\s+(or more\s+)?(consecutive\s+)?"
+                             r"(trading days?|days?|weeks?|months?|years?|quarters?|times|countries|cities|states))", tl):
+            out.append({"source": source, "t": t, "m": _Faux(m), "valeur": float(lr.MOTS_NOMBRES[m.group(1)]),
+                        "genre": "mot"})
+        for m in re.finditer(r"\b(halved|half|double[ds]?|doubling|triple[ds]?)\b", tl):
+            v = {"h": 50.0, "d": 2.0, "t": 3.0}[m.group(1)[0]]
+            out.append({"source": source, "t": t, "m": _Faux(m), "valeur": v, "genre": "mot"})
+        for c in list(out):                           # échelles physiques : « 20 gigatons » → aussi 2e10
+            if c.get("genre") is None and re.match(r"^\s*(gigatons?|gt|billion tons?)\b", tl[c["m"].end():c["m"].end() + 14]):
+                out.append({**c, "valeur": c["valeur"] * 1e9, "genre": "echelle"})
+        if out and source == "titre":
+            break
+    for i, c in enumerate(out):
+        c["rang"], c["n"] = i, len(out)
+    return out
+
+
+def candidats_date(q: dict) -> list[dict]:
+    out = []
+    crit = lr._texte(q, "market_info_resolution_criteria", "resolution_criteria")
+    for source, t, strict in (("criteres", crit, True), ("titre", (q.get("question") or "").strip(), False)):
+        for pos, d in (lr._echeance_marquee(t, strict=strict, tous=True) or []):
+            out.append({"source": source, "t": t, "pos": pos, "date": d, "genre": "marque"})
+    for source, t in (("criteres", crit), ("titre", (q.get("question") or "").strip())):
+        if not t:
+            continue
+        for d, pos, _ in lr._dates_explicites(t):
+            out.append({"source": source, "t": t, "pos": pos, "date": d, "genre": "date"})
+            out.append({"source": source, "t": t, "pos": pos, "date": d - timedelta(days=1), "genre": "veille"})
+        for m in re.finditer(r"\b(\d{1,2})\s+(" + lr.NOM_MOIS + r"),?\s+(2[0-9]\d\d)\b", t, re.I):
+            mo = lr.MOIS.get(m[2].lower()) or lr.MOIS_FR.get(m[2].lower())
+            try:
+                out.append({"source": source, "t": t, "pos": m.start(), "date": date(int(m[3]), mo, int(m[1])), "genre": "date"})
+            except (TypeError, ValueError):
+                pass
+        for m in re.finditer(rf"\b({lr.NOM_MOIS})\.?,?\s+(?:of\s+)?(2[0-9]\d\d)\b", t, re.I):
+            mo = lr.MOIS.get(m[1].lower()) or lr.MOIS_FR.get(m[1].lower())
+            if mo:
+                a_ = int(m[2])
+                out.append({"source": source, "t": t, "pos": m.start(), "date": lr._fin_mois(a_, mo), "genre": "mois"})
+                out.append({"source": source, "t": t, "pos": m.start(), "date": lr._fin_mois(a_, mo - 1) if mo > 1
+                            else date(a_ - 1, 12, 31), "genre": "mois_avant"})
+                out.append({"source": source, "t": t, "pos": m.start(), "date": date(a_, mo, 1), "genre": "mois_debut"})
+        for m in re.finditer(r"(?<![\d.])(2[0-9]\d\d)(?![\d.])", t):
+            a_ = int(m[1])
+            if not 2000 <= a_ <= 2999:
+                continue
+            for d, g in ((date(a_, 12, 31), "fin_annee"), (date(a_ - 1, 12, 31), "fin_annee_avant"),
+                         (date(a_, 6, 30), "mi_annee"), (date(a_, 1, 1), "debut_annee")):
+                out.append({"source": source, "t": t, "pos": m.start(), "date": d, "genre": g})
+    vus, uniques = set(), []
+    for c in out:                                   # une date par jour et par source, la première occurrence
+        k = (c["source"], c["date"])
+        if k not in vus:
+            vus.add(k)
+            uniques.append(c)
+    for i, c in enumerate(uniques):
+        c["rang"], c["n"] = i, len(uniques)
+    regle = lr.date_limite(q)
+    for c in uniques:
+        c["regle"] = regle is not None and abs((date.fromisoformat(regle) - c["date"]).days) <= 1
+    return uniques
+
+
+# --------------------------------------------------------------------------- traits
+def _mots(s: str) -> list[str]:
+    return re.findall(r"[a-zà-ÿ]+|[$€£%<>≥≤+]|\d+", s.lower())
+
+
+def traits_seuil(c: dict) -> str:
+    t, m = c["t"], c["m"]
+    av, ap = _mots(t[:m.start()])[-8:], _mots(t[m.end():])[:6]
+    tl = t.lower()
+    f = [f"B_{w}" for w in av] + [f"A_{w}" for w in ap] + [f"B2_{a}_{b}" for a, b in zip(av, av[1:])]
+    f += [f"src_{c['source']}", f"rang_{min(c['rang'], 3)}", f"dernier_{c['rang'] == c['n'] - 1}", f"n_{min(c['n'], 4)}"]
+    f += [f"unite_{(m.group('apres') or '').lower() or 'aucune'}", f"monnaie_{bool(m.group('avant'))}",
+          f"ech_{bool(m.group('ech'))}", f"plus_{'+' in t[m.start():m.end()]}", f"genre_{c.get('genre') or 'chiffre'}"]
+    cond = bool(re.search(r"\b(if|conditional|given|assuming|should)\b", tl[:m.start()]))
+    ou = bool(re.search(r"\bor\b", tl[max(0, m.start() - 40):m.start()]))
+    duree = bool(re.match(r"^\s*(consecutive\s+)?(trading days?|days?|weeks?|months?|years?|times|quarters?)",
+                          tl[m.end():m.end() + 25]))
+    f += [f"cond_{cond}", f"ou_{ou}", f"duree_{duree}"]
+    return " ".join(f)
+
+
+def traits_date(c: dict) -> str:
+    t, pos = c["t"], c["pos"]
+    av, ap = _mots(t[max(0, pos - 80):pos])[-8:], _mots(t[pos:pos + 60])[:6]
+    tl = t.lower()
+    debut = max(tl.rfind(".", 0, pos), tl.rfind("\n", 0, pos)) + 1
+    phrase = tl[debut:pos]
+    annul = bool(re.search(r"ambigu|annul|delay|postpon|negatively|does not|not be awarded", phrase))
+    cond = bool(re.search(r"\b(if|conditional|given|assuming)\b", phrase))
+    f = [f"B_{w}" for w in av] + [f"A_{w}" for w in ap] + [f"B2_{a}_{b}" for a, b in zip(av, av[1:])]
+    f += [f"src_{c['source']}", f"rang_{min(c['rang'], 3)}", f"dernier_{c['rang'] == c['n'] - 1}", f"n_{min(c['n'], 4)}",
+          f"regle_{c['regle']}", f"genre_{c.get('genre')}", f"fin_annee_{(c['date'].month, c['date'].day) == (12, 31)}",
+          f"premier_jour_{c['date'].day == 1}",
+          f"annul_{annul}", f"cond_{cond}"]
+    return " ".join(f)
+
+
+# --------------------------------------------------------------------------- apprentissage
+def _vectoriseur():
+    from sklearn.feature_extraction.text import HashingVectorizer
+    return HashingVectorizer(n_features=2 ** 16, token_pattern=r"\S+", lowercase=False, alternate_sign=False,
+                             norm="l2")
+
+
+def _lr():
+    from sklearn.linear_model import LogisticRegression
+    return LogisticRegression(C=2.0, max_iter=2000, class_weight="balanced")
+
+
+def _juste_seuil(v, vrai) -> bool:
+    try:
+        return abs(float(v) - float(vrai)) <= 0.005 * max(abs(float(vrai)), 1e-9)
+    except (TypeError, ValueError):
+        return False
+
+
+def _choisir(scores: list[float], tau: float):
+    if not scores:
+        return None
+    i = max(range(len(scores)), key=lambda k: scores[k])
+    return i if scores[i] >= tau else None
+
+
+def _tau(resultats: list[tuple[list[float], list[bool], bool]]) -> float:
+    """resultats : (scores des candidats, justesse de chaque candidat, la vérité a une valeur).
+    Le seuil le plus bas dont l'exactitude en validation croisée atteint EXACTITUDE_CIBLE."""
+    for tau in [k / 100 for k in range(0, 100)]:
+        rendus = justes = 0
+        for sc, ok, a_valeur in resultats:
+            i = _choisir(sc, tau)
+            if i is None:
+                continue
+            rendus += 1
+            justes += bool(a_valeur and ok[i])
+        if rendus and justes / rendus >= EXACTITUDE_CIBLE:
+            return tau
+    return 1.0
+
+
+def entrainer(exemples_seuil: list[dict], exemples_date: list[dict]) -> dict:
+    """exemples_seuil : {q, seuil, sens, unite} ; exemples_date : {q, echeance}. Validation croisée 5 plis pour tau."""
+    import numpy as np
+    from sklearn.model_selection import KFold
+    vec = _vectoriseur()
+    out = {}
+    for champ, exemples, gen, tr, juste in (
+            ("seuil", exemples_seuil, candidats_seuil, traits_seuil, lambda c, e: _juste_seuil(c["valeur"], e["seuil"])),
+            ("date", exemples_date, candidats_date, traits_date,
+             lambda c, e: e["echeance"] is not None and abs((c["date"] - date.fromisoformat(e["echeance"])).days) <= 1)):
+        cands = [gen(e["q"]) for e in exemples]
+        oks = [[bool(juste(c, e)) if e.get("seuil" if champ == "seuil" else "echeance") is not None else False
+                for c in cs] for cs, e in zip(cands, exemples)]
+        a_val = [e.get("seuil" if champ == "seuil" else "echeance") is not None for e in exemples]
+        resultats = []
+        for app, val in KFold(5, shuffle=True, random_state=20261202).split(exemples):
+            X = [tr(c) for i in app for c in cands[i]]
+            y = [ok for i in app for ok in oks[i]]
+            if len(set(y)) < 2:
+                continue
+            m = _lr().fit(vec.transform(X), y)
+            for i in val:
+                sc = list(m.predict_proba(vec.transform([tr(c) for c in cands[i]]))[:, 1]) if cands[i] else []
+                resultats.append((sc, oks[i], a_val[i]))
+        tau = _tau(resultats)
+        def _vc(t):
+            r = j = 0
+            for sc, ok, av in resultats:
+                i = _choisir(sc, t)
+                if i is not None:
+                    r += 1; j += bool(av and ok[i])
+            n = sum(av for _, _, av in resultats)
+            return {"exactitude": round(j / r, 4) if r else None, "reponse": round(sum(
+                1 for sc, ok, av in resultats if av and _choisir(sc, t) is not None) / n, 4) if n else None}
+        vc = {"au_tau": _vc(tau), "sans_abstention": _vc(0.0)}
+        m = _lr().fit(vec.transform([tr(c) for cs in cands for c in cs]), [o for os in oks for o in os])
+        out[champ] = {"modele": m, "tau": tau, "n_exemples": len(exemples), "validation_croisee": vc,
+                      "couverture_candidats": round(sum(any(o) for o in oks) / max(1, sum(a_val)), 4)}
+    # sens et unité : sur le candidat juste de chaque exemple de seuil
+    Xs, ys, yu = [], [], []
+    for e in exemples_seuil:
+        for c in candidats_seuil(e["q"]):
+            if e.get("seuil") is not None and _juste_seuil(c["valeur"], e["seuil"]):
+                Xs.append(traits_seuil(c)); ys.append(e.get("sens") or "aucun"); yu.append(e.get("unite") or "aucune")
+                break
+    out["sens"] = {"modele": _lr().fit(vec.transform(Xs), ys)}
+    out["unite"] = {"modele": _lr().fit(vec.transform(Xs), yu)}
+    return out
+
+
+def lire(q: dict, modele: dict) -> dict:
+    vec = _vectoriseur()
+    res = {}
+    cs = candidats_seuil(q)
+    if cs:
+        sc = list(modele["seuil"]["modele"].predict_proba(vec.transform([traits_seuil(c) for c in cs]))[:, 1])
+        i = _choisir(sc, modele["seuil"]["tau"])
+        if i is not None:
+            x = vec.transform([traits_seuil(cs[i])])
+            res["seuil"] = cs[i]["valeur"]
+            s = modele["sens"]["modele"].predict(x)[0]
+            u = modele["unite"]["modele"].predict(x)[0]
+            if s in SENS:
+                res["sens"] = s
+            if u in UNITES:
+                res["unite"] = u
+    cd = candidats_date(q)
+    if cd:
+        sc = list(modele["date"]["modele"].predict_proba(vec.transform([traits_date(c) for c in cd]))[:, 1])
+        i = _choisir(sc, modele["date"]["tau"])
+        if i is not None:
+            res["date_limite"] = cd[i]["date"].isoformat()
+    return res
+
+
+def sauver(modele: dict) -> None:
+    MODELE.write_bytes(pickle.dumps(modele))
+
+
+def charger() -> dict:
+    return pickle.loads(MODELE.read_bytes())
