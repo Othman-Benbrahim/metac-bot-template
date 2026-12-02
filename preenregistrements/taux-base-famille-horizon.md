@@ -52,3 +52,11 @@ tranches, le rétrécissement (K = 20) et le critère sont **inchangés**. Seule
   2026-11-01 (un mois avant l'extraction du corpus, le 2026-12-01) : pour elles, oui et non sont tous résolus ;
 - même séparation (jeux 2025 et avant / jeux 2026).
 Les résultats par famille du passage 1 ont été vus ; rien n'est réglé sur eux (aucun paramètre libre).
+
+## Passage 2, unique après amendement (2026-12-02, 8 h 17 UTC ; `registre/banc-taux-famille-horizon.json`)
+Mise au point 990 questions (14,5 % de oui), test 942 (29,7 % de oui).
+- Famille 2 (358) : procédure 0,672 contre référence 0,695 ; écart −0,023, IC [−0,052 ; +0,006] : **non significatif**.
+- Tout le test : 0,701 contre 0,695 (+0,006) : la procédure ne fait pas mieux.
+**Critère non atteint.** La procédure ne fait guère mieux qu'une pièce (0,693). Même en cohortes complètes, la part
+de oui double entre les jeux 2025 et 2026 : le biais des rédacteurs bouge plus que ce que la famille et l'horizon
+expliquent. Un taux de base appris sur le passé ne suffit pas de point de départ. Rien n'entre dans le bot.
