@@ -76,6 +76,9 @@ def candidats_seuil(q: dict) -> list[dict]:
             break
     for i, c in enumerate(out):
         c["rang"], c["n"] = i, len(out)
+    regle = lr.lire_seuil(q).get("seuil")
+    for c in out:
+        c["regle"] = regle is not None and _juste_seuil(c["valeur"], regle)
     return out
 
 
@@ -121,8 +124,16 @@ def candidats_date(q: dict) -> list[dict]:
     for i, c in enumerate(uniques):
         c["rang"], c["n"] = i, len(uniques)
     regle = lr.date_limite(q)
+    titre = (q.get("question") or "")
+    annees_titre = {int(a) for a in re.findall(r"(?<!\d)(2[0-9]\d\d)(?!\d)", titre)}
+    par_source = {}
+    for c in uniques:
+        par_source.setdefault(c["date"], set()).add(c["source"])
     for c in uniques:
         c["regle"] = regle is not None and abs((date.fromisoformat(regle) - c["date"]).days) <= 1
+        c["deux_sources"] = len(par_source[c["date"]]) == 2
+        c["annee_titre"] = c["date"].year in annees_titre
+        c["annee_titre_plus1"] = (c["date"].year + 1) in annees_titre
     return uniques
 
 
@@ -138,7 +149,8 @@ def traits_seuil(c: dict) -> str:
     f = [f"B_{w}" for w in av] + [f"A_{w}" for w in ap] + [f"B2_{a}_{b}" for a, b in zip(av, av[1:])]
     f += [f"src_{c['source']}", f"rang_{min(c['rang'], 3)}", f"dernier_{c['rang'] == c['n'] - 1}", f"n_{min(c['n'], 4)}"]
     f += [f"unite_{(m.group('apres') or '').lower() or 'aucune'}", f"monnaie_{bool(m.group('avant'))}",
-          f"ech_{bool(m.group('ech'))}", f"plus_{'+' in t[m.start():m.end()]}", f"genre_{c.get('genre') or 'chiffre'}"]
+          f"ech_{bool(m.group('ech'))}", f"plus_{'+' in t[m.start():m.end()]}", f"genre_{c.get('genre') or 'chiffre'}",
+          f"regle_{c.get('regle')}"]
     cond = bool(re.search(r"\b(if|conditional|given|assuming|should)\b", tl[:m.start()]))
     ou = bool(re.search(r"\bor\b", tl[max(0, m.start() - 40):m.start()]))
     duree = bool(re.match(r"^\s*(consecutive\s+)?(trading days?|days?|weeks?|months?|years?|times|quarters?)",
@@ -157,7 +169,9 @@ def traits_date(c: dict) -> str:
     cond = bool(re.search(r"\b(if|conditional|given|assuming)\b", phrase))
     f = [f"B_{w}" for w in av] + [f"A_{w}" for w in ap] + [f"B2_{a}_{b}" for a, b in zip(av, av[1:])]
     f += [f"src_{c['source']}", f"rang_{min(c['rang'], 3)}", f"dernier_{c['rang'] == c['n'] - 1}", f"n_{min(c['n'], 4)}",
-          f"regle_{c['regle']}", f"genre_{c.get('genre')}", f"fin_annee_{(c['date'].month, c['date'].day) == (12, 31)}",
+          f"regle_{c['regle']}", f"genre_{c.get('genre')}", f"deux_{c['deux_sources']}",
+          f"an_titre_{c['annee_titre']}", f"an_titre_p1_{c['annee_titre_plus1']}",
+          f"regle_genre_{c['regle']}_{c.get('genre')}", f"src_genre_{c['source']}_{c.get('genre')}", f"fin_annee_{(c['date'].month, c['date'].day) == (12, 31)}",
           f"premier_jour_{c['date'].day == 1}",
           f"annul_{annul}", f"cond_{cond}"]
     return " ".join(f)

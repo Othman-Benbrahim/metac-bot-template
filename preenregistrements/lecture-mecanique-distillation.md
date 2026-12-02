@@ -41,3 +41,12 @@ voit ni les règles ni le petit modèle.
 Précision (9 h 50, avant tout étiquetage reçu) : convention transmise aux contrôleurs pour les questions
 conditionnelles — l'échéance est celle du déclencheur écrite, sauf si une date finale de l'issue est écrite ; pour le
 seuil, la condition n'est pas l'issue (« if >100 detonations, will yields decline by 3%? » → 3).
+
+## Gel du petit modèle (2026-12-02, avant le tirage du test)
+Entraînement : 730 questions pour le seuil, 640 pour la date (étiquettes du contrôleur). Candidats : la bonne réponse
+figure parmi eux dans 97,7 % (seuil) et 98,0 % (date) des cas. Validation croisée (5 plis), sur les questions qui ont
+une valeur : **le bon candidat est classé premier dans 93,0 % des cas pour le seuil (règles seules : 81,8 %) et
+91,0 % pour la date (règles seules : 88,7 %)**. Avec le seuil d'abstention fixé (exactitude visée 96 %) : seuil
+96,5 % d'exactitude pour 72 % de réponse ; date : le seuil d'abstention retenu (0,99) ne répond presque plus.
+**Prévision déclarée avant le test** : le critère (95 % et 90 %) a peu de chances d'être atteint ; le gain sur les
+règles est réel pour le seuil. Modèle figé : `registre/lecture-petit-modele.pkl` (commit de ce texte).
