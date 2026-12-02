@@ -62,3 +62,11 @@ Jeux 2026 (19 jeux disponibles), 3 752 questions jamais vues en développement (
 **Portée.** Ces champs sont ceux des questions produites par gabarit : leur lecture par règles est sûre et peut
 remplacer le modèle pour ces questions (en ombre d'abord, revue indépendante). La partie difficile reste les questions
 de plateformes rédigées librement (échéance, seuil, actif, acteur) : bancs suivants, avec une vérité adaptée.
+
+## Amendement 2 (2026-12-02, 3 h 05, avant toute mesure sur cette vérité) : date limite, vérité adaptée
+- Vérité : date de résolution prévue (`scheduled_resolve_time`) de l'API Metaculus, pour les seules questions
+  Metaculus des jeux ForecastBench (`collecte_echeances_metaculus.py`). Juste si l'écart est d'au plus 1 jour.
+- Même séparation : développement = questions dont le premier jeu est antérieur à 2026 (règles ajustables) ; test =
+  questions apparues en 2026 seulement, un passage unique. Même critère (≥ 95 % d'exactitude, ≥ 90 % de réponse).
+- Limite connue : la date prévue peut être déplacée par les administrateurs ; elle reste plus proche de l'échéance
+  que la date de fermeture.
