@@ -70,3 +70,22 @@ de plateformes rédigées librement (échéance, seuil, actif, acteur) : bancs s
   questions apparues en 2026 seulement, un passage unique. Même critère (≥ 95 % d'exactitude, ≥ 90 % de réponse).
 - Limite connue : la date prévue peut être déplacée par les administrateurs ; elle reste plus proche de l'échéance
   que la date de fermeture.
+
+## Amendement 3 (2026-12-02, 9 h, après un premier regard sur le développement, AVANT tout passage de test)
+Collecte faite (860 questions Metaculus : 520 de développement, 340 de test, aucune erreur). Sur le développement,
+l'écart entre la lecture des règles actuelles et la date de résolution prévue de Metaculus se répartit ainsi
+(435 questions lues) : 254 à un jour près ; 65 à un an près (« by 2030 » lu fin 2030, Metaculus fixe le 1er janvier
+2030) ; 98 où la date prévue tombe de 2 jours à plusieurs années **après** l'échéance de l'événement (délai de
+publication des données : « China's CO2 emissions peak before 2030 » prévue en 2042, « exports in 2025 » prévue fin
+2026) ; 18 erreurs de lecture.
+**La date de résolution prévue ne mesure pas non plus l'échéance** : elle ajoute le délai de vérification. Elle sort
+de la vérité, comme la date de fermeture avant elle.
+- Nouvelle vérité du **test** : un contrôleur indépendant (instance de Claude qui n'a écrit ni les règles ni ce
+  texte, ne les lit pas, et ne voit pas la date Metaculus) lit chaque question de test (titre, critères, contexte) et
+  rend l'échéance : **le dernier jour où l'événement peut se produire et compter pour OUI**. Si les critères donnent
+  une date, elle prime sur le titre ; « before 1er janvier AAAA » → 31 décembre AAAA−1 ; « by AAAA » ou « in AAAA »
+  sans autre précision → 31 décembre AAAA ; un mois → son dernier jour. « Pas d'échéance » est une réponse admise.
+- Critère inchangé (≥ 95 % d'exactitude à un jour près, ≥ 90 % de réponse, sur les questions où le contrôleur donne
+  une date ; une date rendue là où il n'en donne pas compte comme fausse). Un seul passage.
+- Les règles s'ajustent sur le développement seul. Conflit déclaré : le contrôleur et l'auteur des règles sont des
+  modèles d'Anthropic.
