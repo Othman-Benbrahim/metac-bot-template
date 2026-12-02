@@ -1,0 +1,33 @@
+# Banc de lecture par règles : seuil et sens des questions de marché et de statistiques (préenregistrement,
+2026-12-02, 3 h 15)
+
+Suite du plan des fiches de procédure (décision de l'auteur, 2 h 23 : « let's go »). Palier 1, famille 1, questions
+rédigées librement sur les plateformes. Écrit avant toute règle de seuil et avant tout appel au professeur.
+
+## Questions
+Questions binaires de plateformes (metaculus, polymarket, kalshi, manifold, infer) des jeux ForecastBench, dont le titre
+relève de la famille 1 selon `familles_situation.familles` (marche_prix, statistique_publiee ou banque_centrale) ET
+contient au moins un nombre. Une question par (source, id). Développement : premier jeu antérieur à 2026 ; test :
+questions apparues en 2026.
+
+## Champs
+- **seuil** : le nombre qui décide l'issue (ex. 100 000 pour « Bitcoin above $100,000 »), en valeur numérique
+  (« 1.5 trillion » → 1,5e12 ; « 4% » → 4).
+- **sens** : au-dessus (« above, over, exceed, at least, more than, reach, higher than ») / au-dessous (« below, under,
+  less than, fewer than, lower than ») / égal ou intervalle (« exactly, between ») .
+- **unite** : pourcentage, monnaie, points de base, nombre (autre).
+
+## Vérité
+- **Professeur** : gpt-5-mini (température 0,2) lit chaque question (titre et critères) et rend les trois champs en
+  JSON ; il ne voit jamais la prévision de la foule. Plafond 0,50 $.
+- **Contrôle du professeur par l'auteur** : 30 questions du TEST tirées au hasard (graine 20261202), présentées à
+  l'auteur avec la réponse du professeur ; l'auteur dit juste ou faux par champ. Si le professeur se trompe sur plus
+  de 2 des 30 pour un champ, la vérité de ce champ est jugée non fiable : ce champ n'est noté que sur les 30 questions
+  jugées (l'auteur donnant la bonne réponse).
+
+## Critère
+Comme le banc précédent : exactitude ≥ 95 % (seuil : égalité à 0,5 % près ; sens et unité : égalité) et taux de
+réponse ≥ 90 %, sur le test, un seul passage, règles figées avant. Un champ qui passe peut être confié aux règles
+(ombre d'abord, revue indépendante).
+Aucun coût hors professeur. Conflit d'intérêts déclaré : procédure rédigée par un modèle d'Anthropic ; le professeur
+est un modèle d'OpenAI.
