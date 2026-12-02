@@ -92,6 +92,9 @@ def collecter(vus: set[str]) -> list[dict]:
 
 
 def main() -> int:
+    if SORTIE.exists():                              # 2026-12-02 : ne jamais écraser un échantillon de test déjà tiré
+        print(f"{SORTIE} existe déjà : rien n'est retiré (choisir l'autre valeur de « suite »).")
+        return 1
     vus = asyncio.run(deja_vus())
     tout = collecter(vus)
     hasard = random.Random(GRAINE)
