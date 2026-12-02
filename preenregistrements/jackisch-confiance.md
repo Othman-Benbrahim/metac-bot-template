@@ -46,3 +46,22 @@ Probabilités bornées à [0,01 ; 0,99] avant tout calcul.
 Un seul passage par essai ; relance seulement sur erreur de mesure prouvée, consignée ici avant.
 Conflit d'intérêts déclaré : procédure rédigée par un modèle d'Anthropic ; le noteur et le juge sont des modèles
 d'OpenAI (gpt-5-mini, Azure).
+
+## Résultats (2026-12-02)
+**Essai 1, rapide (exploratoire)** — 131 questions ACLED, 0,13 $. Perte log : B 0,516 ; I 0,510 ; FIXE_log 0,505 ;
+VAR_log 0,504. VAR_log − FIXE_log = −0,0016, IC [−0,011 ; 0,001]. C noté après coup presque constant (médiane 0,31,
+écart-type 0,07) et sans lien avec l'erreur de I (corrélation −0,01).
+
+**Essai 2, neuf (décisionnel)** — run 46775327032, 0,69 $. **Dispositif non tenu** : 148 questions candidates jamais
+lues (les autres jeux avaient déjà servi à d'autres bancs ; le jeu du 2026-11-22 était indisponible), dont 98 sans taux
+de base calculable ; restent **50 questions ACLED d'un seul jeu** (2026-11-08), au lieu de 300 sur trois familles.
+L'intervalle par blocs de jeu est dégénéré (un seul bloc). Ce n'est pas une erreur de mesure : pas de relance.
+- Perte log : B 0,639 ; FIXE_lin 0,645 ; FIXE_log 0,657 ; VAR_lin 0,663 ; VAR_log 0,680 ; I 0,722.
+- **Critère non atteint** (VAR_log pire que FIXE_log de +0,023, et pire que B de +0,042).
+- Corrélation entre C et l'erreur de I : **+0,52** : plus le modèle se dit confiant, plus il se trompe ; la confiance
+  qu'il déclare va dans le mauvais sens pour servir de poids.
+**Lecture commune.** Sur ces données, la confiance notée par gpt-5-mini (après coup ou en même temps que le jugement)
+n'aide pas à doser l'écart au taux de base : nulle au premier essai, à rebours au second. La règle de Jackisch n'est pas
+réfutée en soi (elle suppose une confiance fondée sur des preuves, évaluée selon une procédure) ; c'est la confiance
+auto-déclarée du modèle qui échoue. Pas de nouvel essai sur ces données. Une confiance calculée (quantité de sources
+datées, qualité selon le registre des sources, historique de la famille) reste une piste, à soumettre à l'auteur.
