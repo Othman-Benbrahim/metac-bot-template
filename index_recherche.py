@@ -66,7 +66,13 @@ def preparer(chemin_lexique: str) -> int:
     Q = json.loads((D / "requetes.json").read_text(encoding="utf-8"))["requetes"]
     K = json.loads((D / "keenable.json").read_text(encoding="utf-8"))
     t2c, c2t = lexique(Path(chemin_lexique))
-    corpus = [jetons(x["titre"], x.get("langue") or "en") for x in T]
+    corpus = [None] * len(T)                       # annotation par lots (spaCy, analyseur de dépendances coupé)
+    for cle in ("en", "fr"):
+        idx = [i for i, x in enumerate(T) if ("fr" if (x.get("langue") or "").lower().startswith("fr") else "en") == cle]
+        for i, d in zip(idx, nlp(cle).pipe((T[i]["titre"][:400] for i in idx), batch_size=512,
+                                             disable=["parser"])):
+            corpus[i] = ([t.lemma_.lower() for t in d if t.is_alpha and not t.is_stop and len(t) > 1]
+                         + ["ENT:" + e.text.lower().replace(" ", "_") for e in d.ents] + [t.text for t in d if t.like_num])
     bm = BM25Okapi(corpus)
     h = random.Random(GRAINE)
     aveugle, cles = [], {}
