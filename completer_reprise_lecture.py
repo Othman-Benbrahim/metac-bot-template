@@ -20,7 +20,7 @@ F = Path("registre/reprise3-lecture-echantillon.json")
 def main() -> int:
     E = json.loads(F.read_text(encoding="utf-8"))
     tete = {"Authorization": f"Token {os.environ.get('METACULUS_TOKEN', '')}", "Accept": "application/json"}
-    faits = erreurs = 0
+    faits = erreurs = diag = 0
     with httpx.Client(timeout=40, headers=tete) as c:
         for champ in ("date_limite", "seuil"):
             for x in E[champ]:
@@ -32,11 +32,25 @@ def main() -> int:
                         if r.status_code == 429:
                             time.sleep(30); continue
                         r.raise_for_status()
-                        q = r.json().get("question") or {}
-                        x["resolution_criteria"] = q.get("resolution_criteria") or ""
-                        x["fine_print"] = q.get("fine_print") or ""
-                        x["background"] = (q.get("description") or "")[:1500]
-                        faits += 1
+                        j = r.json()
+                        q = j.get("question") or {}
+                        crit = q.get("resolution_criteria") or j.get("resolution_criteria") or ""
+                        fp = q.get("fine_print") or j.get("fine_print") or ""
+                        desc = q.get("description") or j.get("description") or ""
+                        if not (crit or desc):              # 2026-12-02 : repli sur l'ancienne API
+                            r2 = c.get(f"https://www.metaculus.com/api2/questions/{x['id']}/")
+                            if r2.status_code == 200:
+                                j2 = r2.json()
+                                q2 = j2.get("question") or j2
+                                crit = q2.get("resolution_criteria") or ""
+                                fp = q2.get("fine_print") or ""
+                                desc = q2.get("description") or ""
+                        if diag < 3:                        # diagnostic : structure des premières réponses
+                            print(f"{x['id']} : clés {sorted(j)[:25]} ; question {sorted(q)[:30]} ; "
+                                  f"critères {len(crit)} ; contexte {len(desc)}", flush=True)
+                            diag += 1
+                        x["resolution_criteria"], x["fine_print"], x["background"] = crit, fp, desc[:1500]
+                        faits += bool(crit or desc)
                         break
                     except Exception as e:
                         if essai == 2:
@@ -45,7 +59,7 @@ def main() -> int:
                 time.sleep(0.5)
     E["complete_le"] = time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime())
     F.write_text(json.dumps(E, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"{faits} fiches complétées ; {erreurs} erreurs")
+    print(f"{faits} fiches avec texte ; {erreurs} erreurs")
     return 0
 
 
