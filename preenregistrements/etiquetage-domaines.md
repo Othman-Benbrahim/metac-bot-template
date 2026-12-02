@@ -1,0 +1,32 @@
+# Étiquetage par grands domaines (préenregistrement, 2026-12-02, 21 h 50)
+
+Voie 1 choisie par l'auteur (21 h 39 : « d'accord, la voie 1 ») : simplifier la grille plutôt que l'outil.
+Raison (`etiquetage-contexte.md`) : le modèle de plongements sépare nettement mieux les 20 familles décrites par une
+phrase (AUC 0,78) que les centaines de sous-compartiments décrits par leur seul nom (0,61).
+Écrit avant tout calcul de modèle et avant le jugement de l'échantillon.
+
+## Grille (`etiquetage_domaines.DOMAINES`)
+Les 71 compartiments de premier niveau du lexique sont regroupés en **18 grands domaines**, chacun décrit par une
+phrase. Hors domaines : « calendriers-echeances » (une échéance n'est pas un sujet), compartiments vides ou techniques ;
+les lieux restent à part (97 % justes, inchangés). Familles : les 20 descriptions déjà écrites (`etiquetage_contexte`).
+
+## Méthode
+La mécanique propose : domaines des compartiments proposés par l'étiqueteur v2, et sa famille. Le modèle
+(`paraphrase-multilingual-MiniLM-L12-v2`, plongements, aucun apprentissage) lit le titre entier et classe les
+18 domaines (et les 20 familles) par proximité de sens. **Une proposition est gardée si elle est parmi les 3 plus
+proches.** Aucun seuil réglé sur des données : le rang 3 est fixé ici.
+
+## Mesure
+200 nouveaux titres (graine 20261214) parmi les titres qui ont un domaine ou une famille, aucun des 800 déjà jugés
+(`registre/index-prototype/domaines/test.json`) : 233 domaines proposés, 136 familles. Un contrôleur indépendant juge
+toutes les propositions (domaine juste si le titre relève vraiment de ce domaine décrit ; famille de même), **avant
+que le modèle ait tourné**.
+
+## Critère (domaines et familles séparément)
+Précision des propositions gardées ≥ 85 % **et** part des propositions justes gardée ≥ 70 %. Référence rapportée :
+la v2 telle quelle (tout gardé) sur le même échantillon. Si le critère est atteint, les domaines servent aux profils
+de sources (étape 3). Un seul passage.
+Bruit déclaré : environ 10 points d'un échantillon à l'autre ; la comparaison avec la v2 sur le même échantillon est
+la plus sûre. Conflit d'intérêts : grille, mécanique et contrôleur viennent d'un modèle d'Anthropic ; le petit
+modèle, non. Rangement : modèle seulement dans le runner GitHub (effacé à la fin) ; essai local avec un faux
+encodeur, supprimé.

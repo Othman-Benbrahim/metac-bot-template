@@ -1,0 +1,32 @@
+name: "Banc : étiquetage par grands domaines"
+
+# preenregistrements/etiquetage-domaines.md (2026-12-02). Plongements de phrase seulement (pas d'apprentissage) :
+# quelques minutes. Modèle téléchargé dans le runner, effacé à la fin ; paquets hors du projet.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  banc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Paquets du modèle (processeur seulement)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install "sentence-transformers==6.3.0" "transformers==5.25.1"
+      - name: Décisions
+        run: python -u etiquetage_domaines.py calculer
+      - name: Enregistrer
+        run: |
+          git config user.name "alphabet-bot"
+          git config user.email "alphabet-bot@users.noreply.github.com"
+          git add -f registre/index-prototype/domaines/decisions.json
+          git commit -m "Banc étiquetage par grands domaines : décisions" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
