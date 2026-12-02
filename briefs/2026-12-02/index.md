@@ -1,0 +1,18 @@
+# Briefs du 2026-12-02
+
+- [hezbollahs-unprecedented-legal-challenge-fuelling-supporter](hezbollahs-unprecedented-legal-challenge-fuelling-supporter.md) (openrouter/openai/gpt-oss-120b)
+- [fort-hood-gunman-nidal-hasans-execution-can-proceed-us-appea](fort-hood-gunman-nidal-hasans-execution-can-proceed-us-appea.md) (openrouter/openai/gpt-oss-120b)
+- [france-expels-two-russians-who-flew-a-drone-over-les-invalid](france-expels-two-russians-who-flew-a-drone-over-les-invalid.md) (openrouter/openai/gpt-oss-120b)
+- [michael-caine-two-time-oscar-winning-british-actor-dies-at-9](michael-caine-two-time-oscar-winning-british-actor-dies-at-9.md) (openrouter/openai/gpt-oss-120b)
+- [pakistan-passe-de-faible-a-moyen-developpement-humain-selon](pakistan-passe-de-faible-a-moyen-developpement-humain-selon.md) (openrouter/openai/gpt-oss-120b)
+- [u-s-appeals-court-allows-execution-of-fort-hood-shooter-to-p](u-s-appeals-court-allows-execution-of-fort-hood-shooter-to-p.md) (openrouter/openai/gpt-oss-120b)
+- [espagne-sanchez-quitte-la-tete-du-psoe-droite-et-extreme-dro](espagne-sanchez-quitte-la-tete-du-psoe-droite-et-extreme-dro.md) (openrouter/openai/gpt-oss-120b)
+- [poutine-propose-un-entretien-prive-a-pachinian-apres-des-neg](poutine-propose-un-entretien-prive-a-pachinian-apres-des-neg.md) (mistral/mistral-small-latest)
+- [mort-suspecte-d-un-americain-de-25-ans-dans-les-montagnes-du](mort-suspecte-d-un-americain-de-25-ans-dans-les-montagnes-du.md) (mistral/mistral-small-latest)
+- [vulnerabilites-critiques-dans-nextgen-healthcare-mirth-conne](vulnerabilites-critiques-dans-nextgen-healthcare-mirth-conne.md) (mistral/mistral-small-latest)
+- [impact-des-sanctions-contre-la-russie-sur-l-economie-du-kirg](impact-des-sanctions-contre-la-russie-sur-l-economie-du-kirg.md) (mistral/mistral-small-latest)
+- [venezuela-role-cle-du-pouvoir-judiciaire-dans-la-transition](venezuela-role-cle-du-pouvoir-judiciaire-dans-la-transition.md) (mistral/mistral-small-latest)
+- [la-loi-baaja-sur-les-permis-accelere-les-projets-energetique](la-loi-baaja-sur-les-permis-accelere-les-projets-energetique.md) (mistral/mistral-small-latest)
+- [nsa-recommande-une-acceleration-du-passage-a-la-cryptographi](nsa-recommande-une-acceleration-du-passage-a-la-cryptographi.md) (mistral/mistral-small-latest)
+- [pertes-americaines-sous-estimees-dans-le-detroit-d-ormuz-sel](pertes-americaines-sous-estimees-dans-le-detroit-d-ormuz-sel.md) (mistral/mistral-small-latest)
+- [menace-de-sanctions-americaines-contre-une-banque-pakistanai](menace-de-sanctions-americaines-contre-une-banque-pakistanai.md) (gemini/gemini-flash-latest)

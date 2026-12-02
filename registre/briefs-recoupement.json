@@ -336,10 +336,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-11-01",
-"valeur": 8887.0,
+"valeur": 9440.0,
 "age_jours": 25,
-"variation": -3472.0,
-"z": -0.88,
+"variation": -2919.0,
+"z": -0.72,
 "anormal": false
 }
 ],
@@ -992,10 +992,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-11-01",
-"valeur": 8887.0,
+"valeur": 9440.0,
 "age_jours": 26,
-"variation": -3472.0,
-"z": -0.88,
+"variation": -2919.0,
+"z": -0.72,
 "anormal": false
 }
 ],
@@ -1272,11 +1272,11 @@
 {
 "adaptateur": "federal_register",
 "source": "textes déposés en inspection publique au Federal Register par jour",
-"date": "2026-11-27",
-"valeur": 140.0,
-"age_jours": 1,
-"variation": 140.0,
-"z": 1.03,
+"date": "2026-11-28",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": -140.0,
+"z": -1.03,
 "anormal": false
 }
 ],
@@ -1386,11 +1386,11 @@
 {
 "adaptateur": "portwatch:ormuz:navires",
 "source": "IMF PortWatch (navires par jour)",
-"date": "2026-11-22",
-"valeur": 1.0,
-"age_jours": 6,
-"variation": -3.0,
-"z": -1.01,
+"date": "2026-11-28",
+"valeur": 2.0,
+"age_jours": 0,
+"variation": -1.0,
+"z": -0.34,
 "anormal": false
 }
 ],
@@ -1455,11 +1455,11 @@
 {
 "adaptateur": "federal_register",
 "source": "textes déposés en inspection publique au Federal Register par jour",
-"date": "2026-11-27",
-"valeur": 140.0,
-"age_jours": 1,
-"variation": 140.0,
-"z": 1.03,
+"date": "2026-11-28",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": -140.0,
+"z": -1.03,
 "anormal": false
 }
 ],
@@ -1650,11 +1650,11 @@
 {
 "adaptateur": "federal_register",
 "source": "textes déposés en inspection publique au Federal Register par jour",
-"date": "2026-11-27",
-"valeur": 140.0,
-"age_jours": 1,
-"variation": 140.0,
-"z": 1.03,
+"date": "2026-11-28",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": -140.0,
+"z": -1.03,
 "anormal": false
 }
 ],
@@ -1678,32 +1678,32 @@
 {
 "adaptateur": "portwatch:suez:porte_conteneurs",
 "source": "IMF PortWatch, porte-conteneurs à Suez",
-"date": "2026-11-22",
-"valeur": 15.0,
-"age_jours": 6,
-"variation": 5.0,
-"z": 1.12,
+"date": "2026-11-28",
+"valeur": 19.0,
+"age_jours": 0,
+"variation": 6.0,
+"z": 1.35,
 "anormal": false
 },
 {
 "adaptateur": "portwatch:bab_el_mandeb:navires",
 "source": "IMF PortWatch, navires à Bab-el-Mandeb",
-"date": "2026-11-22",
+"date": "2026-11-28",
 "valeur": 20.0,
-"age_jours": 6,
-"variation": -12.0,
-"z": -1.62,
+"age_jours": 0,
+"variation": -3.0,
+"z": -0.4,
 "anormal": false
 },
 {
 "adaptateur": "portwatch:panama:navires",
 "source": "IMF PortWatch, navires à Panama",
-"date": "2026-11-22",
-"valeur": 25.0,
-"age_jours": 6,
-"variation": -6.0,
-"z": -2.02,
-"anormal": true
+"date": "2026-11-28",
+"valeur": 30.0,
+"age_jours": 0,
+"variation": 2.0,
+"z": 0.67,
+"anormal": false
 }
 ],
 "attention": []
@@ -1795,11 +1795,11 @@
 {
 "adaptateur": "federal_register",
 "source": "textes déposés en inspection publique au Federal Register par jour",
-"date": "2026-11-27",
-"valeur": 140.0,
-"age_jours": 2,
-"variation": 140.0,
-"z": 1.03,
+"date": "2026-11-29",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0,
+"z": 0.0,
 "anormal": false
 }
 ],
@@ -1849,31 +1849,31 @@
 {
 "adaptateur": "manifestations:US",
 "source": "manifestations aux États-Unis (GDELT)",
-"date": "2026-11-28",
-"valeur": 55.0,
-"age_jours": 1,
-"variation": -8.0,
-"z": -0.13,
+"date": "2026-11-29",
+"valeur": 57.0,
+"age_jours": 0,
+"variation": 2.0,
+"z": 0.01,
 "anormal": false
 },
 {
 "adaptateur": "manifestations:IL",
 "source": "manifestations en Israël (GDELT)",
-"date": "2026-11-28",
-"valeur": 11.0,
-"age_jours": 1,
-"variation": -22.0,
-"z": -0.82,
+"date": "2026-11-29",
+"valeur": 24.0,
+"age_jours": 0,
+"variation": 13.0,
+"z": 0.49,
 "anormal": false
 },
 {
 "adaptateur": "hostilites:UA",
 "source": "hostilités en Ukraine (GDELT)",
-"date": "2026-11-28",
-"valeur": 55.0,
-"age_jours": 1,
-"variation": 13.0,
-"z": 0.63,
+"date": "2026-11-29",
+"valeur": 67.0,
+"age_jours": 0,
+"variation": 12.0,
+"z": 0.55,
 "anormal": false
 }
 ],
@@ -1946,10 +1946,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-11-01",
-"valeur": 8887.0,
+"valeur": 9440.0,
 "age_jours": 28,
-"variation": -3472.0,
-"z": -0.88,
+"variation": -2919.0,
+"z": -0.72,
 "anormal": false
 }
 ],
@@ -2155,31 +2155,31 @@
 {
 "adaptateur": "manifestations:US",
 "source": "manifestations aux États-Unis (GDELT)",
-"date": "2026-11-28",
-"valeur": 55.0,
-"age_jours": 1,
-"variation": -8.0,
-"z": -0.13,
+"date": "2026-11-29",
+"valeur": 57.0,
+"age_jours": 0,
+"variation": 2.0,
+"z": 0.01,
 "anormal": false
 },
 {
 "adaptateur": "manifestations:IL",
 "source": "manifestations en Israël (GDELT)",
-"date": "2026-11-28",
-"valeur": 11.0,
-"age_jours": 1,
-"variation": -22.0,
-"z": -0.82,
+"date": "2026-11-29",
+"valeur": 24.0,
+"age_jours": 0,
+"variation": 13.0,
+"z": 0.49,
 "anormal": false
 },
 {
 "adaptateur": "hostilites:UA",
 "source": "hostilités en Ukraine (GDELT)",
-"date": "2026-11-28",
-"valeur": 55.0,
-"age_jours": 1,
-"variation": 13.0,
-"z": 0.63,
+"date": "2026-11-29",
+"valeur": 67.0,
+"age_jours": 0,
+"variation": 12.0,
+"z": 0.55,
 "anormal": false
 }
 ],
@@ -2252,10 +2252,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-11-01",
-"valeur": 8887.0,
+"valeur": 9440.0,
 "age_jours": 29,
-"variation": -3472.0,
-"z": -0.88,
+"variation": -2919.0,
+"z": -0.72,
 "anormal": false
 }
 ],
@@ -2514,10 +2514,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-11-01",
-"valeur": 8887.0,
+"valeur": 9440.0,
 "age_jours": 29,
-"variation": -3472.0,
-"z": -0.88,
+"variation": -2919.0,
+"z": -0.72,
 "anormal": false
 }
 ],
@@ -2792,10 +2792,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-11-01",
-"valeur": 8887.0,
+"valeur": 9440.0,
 "age_jours": 30,
-"variation": -3472.0,
-"z": -0.88,
+"variation": -2919.0,
+"z": -0.72,
 "anormal": false
 }
 ],
@@ -2928,9 +2928,9 @@
 {
 "adaptateur": "tfr:SECURITY",
 "source": "interdictions de survol de sécurité créées par jour (FAA)",
-"date": "2026-11-30",
+"date": "2026-12-01",
 "valeur": 0.0,
-"age_jours": 1,
+"age_jours": 0,
 "variation": -1.0,
 "z": -0.67,
 "anormal": false
@@ -2938,11 +2938,11 @@
 {
 "adaptateur": "federal_register",
 "source": "textes déposés en inspection publique au Federal Register par jour",
-"date": "2026-11-27",
-"valeur": 140.0,
-"age_jours": 4,
-"variation": 140.0,
-"z": 1.03,
+"date": "2026-12-01",
+"valeur": 66.0,
+"age_jours": 0,
+"variation": 61.0,
+"z": 0.45,
 "anormal": false
 }
 ],
@@ -3022,9 +3022,9 @@
 {
 "adaptateur": "tfr:SECURITY",
 "source": "interdictions de survol de sécurité créées par jour (FAA)",
-"date": "2026-11-30",
+"date": "2026-12-01",
 "valeur": 0.0,
-"age_jours": 1,
+"age_jours": 0,
 "variation": -1.0,
 "z": -0.67,
 "anormal": false
@@ -3032,11 +3032,11 @@
 {
 "adaptateur": "federal_register",
 "source": "textes déposés en inspection publique au Federal Register par jour",
-"date": "2026-11-27",
-"valeur": 140.0,
-"age_jours": 4,
-"variation": 140.0,
-"z": 1.03,
+"date": "2026-12-01",
+"valeur": 66.0,
+"age_jours": 0,
+"variation": 61.0,
+"z": 0.45,
 "anormal": false
 }
 ],
@@ -3044,5 +3044,399 @@
 }
 ],
 "chiffres": []
+},
+"2026-12-02/hezbollahs-unprecedented-legal-challenge-fuelling-supporter.md": {
+"jour": "2026-12-02",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/hezbollahs-unprecedented-legal-challenge-fuelling-supporter-protests?traffic_source=rss",
+"compartiments": [
+{
+"compartiment": "guerre-levant:liban",
+"series": [
+{
+"adaptateur": "feux:LB",
+"source": "feux actifs au Liban (FIRMS)",
+"date": "2026-11-30",
+"valeur": 0.0,
+"age_jours": 2,
+"variation": 0.0,
+"z": 0.0,
+"anormal": false
+},
+{
+"adaptateur": "paire:IL:LB:force",
+"source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
+"date": "2026-11-30",
+"valeur": 0.0,
+"age_jours": 2,
+"variation": 0.0,
+"z": 0.0,
+"anormal": false
+}
+],
+"attention": []
+},
+{
+"compartiment": "politique-interieure:contestation",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "13",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-02/fort-hood-gunman-nidal-hasans-execution-can-proceed-us-appea.md": {
+"jour": "2026-12-02",
+"url": "https://www.scmp.com/news/world/united-states-canada/article/3376636/fort-hood-gunman-nidal-hasans-execution-can-proceed-us-appeal-court-rules",
+"compartiments": [
+{
+"compartiment": "militaire:forces",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "politique-americaine:tribunaux",
+"series": [
+{
+"adaptateur": "tribunaux:scotus",
+"source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
+"date": "2026-12-01",
+"valeur": 1.0,
+"age_jours": 1,
+"variation": 1.0
+},
+{
+"adaptateur": "tribunaux:cadc",
+"source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
+"date": "2026-11-30",
+"valeur": 2.0,
+"age_jours": 2,
+"variation": 2.0
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "2009",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-02/france-expels-two-russians-who-flew-a-drone-over-les-invalid.md": {
+"jour": "2026-12-02",
+"url": "https://meduza.io/en/news/2026/12/02/france-expels-two-russians-who-flew-a-drone-over-les-invalides-in-paris-home-to-military-and-government-institutions",
+"compartiments": [
+{
+"compartiment": "militaire:forces",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "militaire:technologies",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-02/michael-caine-two-time-oscar-winning-british-actor-dies-at-9.md": {
+"jour": "2026-12-02",
+"url": "https://en.mercopress.com/2026/12/02/michael-caine-two-time-oscar-winning-british-actor-dies-at-93?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+"compartiments": [
+{
+"compartiment": "medias-diffusion:cinema_series",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "93",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "130",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-02/pakistan-passe-de-faible-a-moyen-developpement-humain-selon.md": {
+"jour": "2026-12-02",
+"url": "https://www.dawn.com/news/2048527/pakistan-promoted-to-medium-human-development-category-from-low-in-undps-hdi-ranking",
+"compartiments": [
+{
+"compartiment": "plancher-social:inegalites",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "organisations-internationales:onu",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "0,560",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "166",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "33,9 % ; 0,370",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-02/u-s-appeals-court-allows-execution-of-fort-hood-shooter-to-p.md": {
+"jour": "2026-12-02",
+"url": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
+"compartiments": [
+{
+"compartiment": "politique-americaine:tribunaux",
+"series": [
+{
+"adaptateur": "tribunaux:scotus",
+"source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
+"date": "2026-12-01",
+"valeur": 1.0,
+"age_jours": 1,
+"variation": 1.0
+},
+{
+"adaptateur": "tribunaux:cadc",
+"source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
+"date": "2026-11-30",
+"valeur": 2.0,
+"age_jours": 2,
+"variation": 2.0
+}
+],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-02/espagne-sanchez-quitte-la-tete-du-psoe-droite-et-extreme-dro.md": {
+"jour": "2026-12-02",
+"url": "https://fr.hespress.com/498647-espagne-sanchez-quitte-la-tete-du-psoe-droite-et-extreme-droite-se-preparent-au-pouvoir.html",
+"compartiments": [
+{
+"compartiment": "politique-interieure:partis",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "dirigeants-elus:departs",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-02/poutine-propose-un-entretien-prive-a-pachinian-apres-des-neg.md": {
+"jour": "2026-12-02",
+"url": "https://tass.com/politics/2228505",
+"compartiments": [
+{
+"compartiment": "dirigeants-elus:executifs",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-02/mort-suspecte-d-un-americain-de-25-ans-dans-les-montagnes-du.md": {
+"jour": "2026-12-02",
+"url": "https://www.occrp.org/en/investigation/the-mysterious-death-of-a-young-american-in-iraqi-kurdistan",
+"compartiments": [],
+"chiffres": [
+{
+"chiffre": "25",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-02/vulnerabilites-critiques-dans-nextgen-healthcare-mirth-conne.md": {
+"jour": "2026-12-02",
+"url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+"compartiments": [
+{
+"compartiment": "information-cyber:cyber",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "9,8",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-02/impact-des-sanctions-contre-la-russie-sur-l-economie-du-kirg.md": {
+"jour": "2026-12-02",
+"url": "https://legrandcontinent.eu/fr/2026/12/02/en-asie-centrale-les-sanctions-contre-la-russie-transforment-leconomie/",
+"compartiments": [
+{
+"compartiment": "monnaie-pouvoir:sanctions_financieres",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-02/venezuela-role-cle-du-pouvoir-judiciaire-dans-la-transition.md": {
+"jour": "2026-12-02",
+"url": "https://globalvoices.org/2026/11/30/venezuelas-transition-journey-a-narrative-on-the-crucial-role-of-the-judiciary/",
+"compartiments": [],
+"chiffres": [
+{
+"chiffre": "12",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "1 300",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-02/la-loi-baaja-sur-les-permis-accelere-les-projets-energetique.md": {
+"jour": "2026-12-02",
+"url": "https://www.atlanticcouncil.org/dispatches/experts-react-how-the-just-passed-baaja-permitting-bill-will-change-us-energy/",
+"compartiments": [
+{
+"compartiment": "politique-americaine:congres",
+"series": [
+{
+"adaptateur": "congres",
+"source": "réunions de commission du Congrès par date prévue",
+"date": "2026-12-02",
+"valeur": 20.0,
+"age_jours": 0,
+"variation": -6.0
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "150 jours",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-02/nsa-recommande-une-acceleration-du-passage-a-la-cryptographi.md": {
+"jour": "2026-12-02",
+"url": "https://www.defenseone.com/threats/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption/417520/",
+"compartiments": [
+{
+"compartiment": "information-cyber:cyber",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "2027",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-02/pertes-americaines-sous-estimees-dans-le-detroit-d-ormuz-sel.md": {
+"jour": "2026-12-02",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/report-us-suffered-more-losses-iran-disclosed",
+"compartiments": [
+{
+"compartiment": "ormuz:navigation",
+"series": [
+{
+"adaptateur": "portwatch:ormuz:navires",
+"source": "IMF PortWatch (navires par jour)",
+"date": "2026-11-29",
+"valeur": 3.0,
+"age_jours": 3,
+"variation": 1.0,
+"z": 0.34,
+"anormal": false
+}
+],
+"attention": []
+},
+{
+"compartiment": "militaire:bases_projection",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "15",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "12",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-02/menace-de-sanctions-americaines-contre-une-banque-pakistanai.md": {
+"jour": "2026-12-02",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-moves-sanction-one-pakistans-largest-banks-uae-citing-ties-iran",
+"compartiments": [
+{
+"compartiment": "politique-americaine:sanctions",
+"series": [
+{
+"adaptateur": "sanctions:IR",
+"source": "listes de sanctions (désignations visant l'Iran)",
+"date": "2026-11-23",
+"valeur": 30.0,
+"age_jours": 9,
+"variation": 26.0,
+"z": 2.92,
+"anormal": true
+},
+{
+"adaptateur": "sanctions:RU",
+"source": "listes de sanctions (désignations visant la Russie)",
+"date": "2026-11-12",
+"valeur": 11.0,
+"age_jours": 20,
+"variation": 10.0,
+"z": 0.34,
+"anormal": false
+},
+{
+"adaptateur": "federal_register:tous:Treasury",
+"source": "textes du Trésor déposés au Federal Register",
+"date": "2026-11-27",
+"valeur": 3.0,
+"age_jours": 5,
+"variation": 3.0
+}
+],
+"attention": []
+},
+{
+"compartiment": "monnaie-pouvoir:sanctions_financieres",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "$775m",
+"verdict": "non recoupable"
+}
+]
 }
 }
