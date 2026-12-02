@@ -4,6 +4,10 @@ name: "Banc : étiquetage par grands domaines"
 # quelques minutes. Modèle téléchargé dans le runner, effacé à la fin ; paquets hors du projet.
 on:
   workflow_dispatch:
+    inputs:
+      version:
+        description: "Version du banc (2 = descriptions réécrites, familles au rang 1)"
+        default: "2"
 
 permissions:
   contents: write
@@ -22,11 +26,12 @@ jobs:
           pip install torch --index-url https://download.pytorch.org/whl/cpu
           pip install "sentence-transformers==6.3.0" "transformers==5.25.1"
       - name: Décisions
-        run: python -u etiquetage_domaines.py calculer
+        run: |
+          if [ "${{ inputs.version }}" = "1" ]; then python -u etiquetage_domaines.py calculer; else python -u etiquetage_domaines.py calculer_v2; fi
       - name: Enregistrer
         run: |
           git config user.name "alphabet-bot"
           git config user.email "alphabet-bot@users.noreply.github.com"
-          git add -f registre/index-prototype/domaines/decisions.json
+          git add -f registre/index-prototype/domaines/decisions.json registre/index-prototype/domaines-v2/decisions.json || true
           git commit -m "Banc étiquetage par grands domaines : décisions" || exit 0
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done

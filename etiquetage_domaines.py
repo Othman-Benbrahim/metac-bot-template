@@ -128,7 +128,7 @@ def calculer() -> int:
     return 0
 
 
-def noter() -> int:
+def noter(C: Path = C) -> int:
     J = {j["n"]: j for j in json.loads((C / "jugements.json").read_text(encoding="utf-8"))}
     R = json.loads((C / "decisions.json").read_text(encoding="utf-8"))
     ju = {}
@@ -155,5 +155,130 @@ def noter() -> int:
     return 0
 
 
+# --------------------------------------------------------------------------- version 2 (2026-12-02, 21 h 55)
+# preenregistrements/etiquetage-domaines.md, « version 2 ». D'après les erreurs du premier passage (développement) :
+# descriptions concrètes, en français et en anglais (la plupart des titres sont en anglais), plusieurs formulations
+# par domaine ; score d'un domaine = meilleure similarité parmi ses formulations. Domaines : rang ≤ 3 (inchangé).
+# Familles : rang 1 seulement.
+DESCRIPTIONS_V2 = {
+    "politique_interieure": [
+        "vie politique d'un pays : gouvernement, ministres, partis, parlement, élections, opposition",
+        "national politics: government, prime minister, parties, parliament, elections, opposition",
+        "un dirigeant politique, un parti ou un gouvernement prend une décision ou fait face à une crise politique"],
+    "politique_americaine": [
+        "politique des États-Unis : Trump, Maison-Blanche, Congrès, Sénat, républicains, démocrates",
+        "US politics: the White House, Congress, the Senate, Republicans, Democrats, US elections"],
+    "guerre_conflits": [
+        "guerre, conflit armé, combats, frappes, drones, missiles, armée, cessez-le-feu",
+        "war and armed conflict: strikes, attacks, troops, drones, missiles, military, ceasefire, Gaza, Ukraine"],
+    "nucleaire": [
+        "armes nucléaires, programme nucléaire militaire, enrichissement d'uranium, centrales nucléaires",
+        "nuclear weapons, nuclear programme, uranium enrichment, nuclear power plants"],
+    "relations_internationales": [
+        "relations entre pays : diplomatie, sommets, accords, sanctions, ambassadeurs, ONU, Union européenne",
+        "international relations: diplomacy, summits, foreign ministers, treaties, sanctions, United Nations, EU"],
+    "economie_entreprises": [
+        "entreprises : une société, ses produits, ses résultats, son patron, ses ventes, ses usines, ses contrats",
+        "a company and its business: Nvidia, Meta, Volkswagen, earnings, revenue, CEO, products, deals, layoffs",
+        "économie : croissance, emploi, salaires, commerce, industrie, consommation"],
+    "finance_monnaie": [
+        "finance : bourse, actions, cours, investisseurs, banques, taux d'intérêt, inflation, dette, monnaies",
+        "markets and finance: stocks, shares, investors, banks, interest rates, the Fed, bonds, bitcoin, currencies"],
+    "energie_ressources": [
+        "énergie et matières premières : pétrole, gaz, électricité, batteries, mines, lithium, détroit d'Ormuz",
+        "energy and commodities: oil, gas, power grid, electricity, batteries, mining, lithium, tankers"],
+    "alimentation_agriculture": [
+        "agriculture et alimentation : récoltes, blé, maïs, riz, prix alimentaires, faim, élevage",
+        "agriculture and food: crops, grain, wheat, corn, food prices, hunger, farmers, livestock"],
+    "climat_environnement": [
+        "climat, météo extrême, tempêtes, inondations, sécheresse, séismes, pollution, nature, réchauffement",
+        "climate and environment: extreme weather, storms, floods, drought, earthquakes, pollution, global warming"],
+    "sante": [
+        "santé : maladies, épidémies, virus, hôpitaux, médicaments, vaccins, médecine",
+        "health: disease, outbreak, virus, hospitals, drugs, vaccines, medicine, patients"],
+    "sciences_technologies": [
+        "intelligence artificielle, puces électroniques, logiciels, recherche scientifique, espace, fusées",
+        "AI, artificial intelligence models, chips, software, science research, space, rockets, satellites"],
+    "numerique_medias": [
+        "médias et réseaux sociaux : télévision, journalistes, presse, plateformes, désinformation, piratage",
+        "media and social networks: TV, journalists, press, social media platforms, disinformation, cyberattack"],
+    "justice_securite": [
+        "justice et police : procès, tribunal, enquête, arrestation, inculpation, crime, corruption, fraude",
+        "justice and crime: court, trial, investigation, police, arrest, indictment, fraud, corruption"],
+    "societe": [
+        "société : droits, inégalités, pauvreté, logement, migrations, femmes, minorités, éducation",
+        "society: rights, inequality, poverty, housing, migrants, women, minorities, education, protests"],
+    "religion_culture": [
+        "religion, culture, livres, cinéma, musique, histoire, patrimoine, mémoire",
+        "religion and culture: church, faith, books, films, music, history, heritage"],
+    "sport_competitions": [
+        "sport et compétitions : football, Coupe du monde, matchs, tournois, équipes, joueurs",
+        "sports: football, World Cup, FIFA, match, tournament, team, players, league"],
+    "transports_infrastructures": [
+        "transports et infrastructures : voitures, trains, avions, navires, routes, ports, voitures électriques",
+        "transport and infrastructure: cars, electric vehicles, trains, airlines, ships, shipping, roads, ports"],
+}
+RANG_DOMAINES, RANG_FAMILLES = 3, 1
+GRAINE_V2 = 20261215
+C2 = D / "domaines-v2"
+
+
+def preparer_v2() -> int:
+    sys.path.insert(0, ".")
+    from etiquetage_contexte import FAMILLES
+    titres = {}
+    for l in (D / "titres.jsonl").read_text(encoding="utf-8").splitlines():
+        if l.strip():
+            x = json.loads(l)
+            titres.setdefault(x["url"], x["titre"])
+    deja = set()
+    for f in ("etiquetage-echantillon.json", "etiquetage-echantillon-v2.json", "etiquetage-echantillon-v3.json",
+              "contexte/test.json", "domaines/test.json"):
+        deja |= {a["titre"] for a in json.loads((D / f).read_text(encoding="utf-8"))}
+    E = [json.loads(l) for l in (D / "etiquettes-v2.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+    for e in E:
+        e["domaines"] = sorted({VERS_DOMAINE[c.split(":")[0]] for c in e["compartiments"]
+                                if c.split(":")[0] in VERS_DOMAINE})
+    cand = [e for e in E if (e["domaines"] or e["famille"]) and titres[e["url"]] not in deja]
+    tir = random.Random(GRAINE_V2).sample(cand, 200)
+    test = [{"n": i, "titre": titres[e["url"]], "domaine_site": e["domaine"], "domaines_proposes": e["domaines"],
+             "famille_proposee": e["famille"]} for i, e in enumerate(tir, 1)]
+    C2.mkdir(parents=True, exist_ok=True)
+    (C2 / "test.json").write_text(json.dumps(test, ensure_ascii=False, indent=0), encoding="utf-8")
+    (C2 / "descriptions.json").write_text(json.dumps({"domaines": DESCRIPTIONS_V2,
+                                                      "familles": {k: [v] for k, v in FAMILLES.items()}},
+                                                     ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"test v2 : 200 titres, {sum(len(t['domaines_proposes']) for t in test)} domaines proposés, "
+          f"{sum(1 for t in test if t['famille_proposee'])} familles")
+    return 0
+
+
+def calculer_v2() -> int:
+    import numpy as np
+    from sentence_transformers import SentenceTransformer
+    test = json.loads((C2 / "test.json").read_text(encoding="utf-8"))
+    desc = json.loads((C2 / "descriptions.json").read_text(encoding="utf-8"))
+    m = SentenceTransformer(MODELE, device="cpu")
+    t = m.encode([x["titre"] for x in test], normalize_embeddings=True, batch_size=64)
+    out = {"modele": MODELE, "rang": {"domaines": RANG_DOMAINES, "familles": RANG_FAMILLES},
+           "calcule_le": datetime.now(timezone.utc).isoformat(timespec="minutes"), "decisions": []}
+    for cle, prop, rang in (("domaines", lambda x: x["domaines_proposes"], RANG_DOMAINES),
+                            ("familles", lambda x: [x["famille_proposee"]] if x["famille_proposee"] else [],
+                             RANG_FAMILLES)):
+        noms = list(desc[cle])
+        S = np.stack([(t @ m.encode(desc[cle][k], normalize_embeddings=True).T).max(1) for k in noms], 1)
+        for i, x in enumerate(test):
+            ordre = [noms[j] for j in np.argsort(-S[i])]
+            for p in prop(x):
+                r = ordre.index(p) + 1
+                out["decisions"].append({"n": x["n"], "type": cle, "etiquette": p, "rang": r,
+                                         "score": round(float(S[i][noms.index(p)]), 4), "garde": r <= rang,
+                                         "trois_premiers": ordre[:3]})
+    (C2 / "decisions.json").write_text(json.dumps(out, ensure_ascii=False, indent=0), encoding="utf-8")
+    print(len(out["decisions"]), "décisions")
+    return 0
+
+
 if __name__ == "__main__":
-    raise SystemExit({"preparer": preparer, "calculer": calculer, "noter": noter}[sys.argv[1]]())
+    raise SystemExit({"preparer": preparer, "calculer": calculer, "noter": noter, "preparer_v2": preparer_v2,
+                     "calculer_v2": calculer_v2, "noter_v2": lambda: noter(C2)}[sys.argv[1]]())

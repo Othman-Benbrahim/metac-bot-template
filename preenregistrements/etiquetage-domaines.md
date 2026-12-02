@@ -44,3 +44,19 @@ Lecture secondaire, a posteriori (pas une mesure) :
 - familles, rang 1 seulement : 87,2 % de précision, 82,9 % des justes gardées (passerait) ;
 - domaines : aucun rang ne passe les deux conditions (rang 2 : 82,6 % et 68,6 %).
 Ces réglages ont été vus sur l'échantillon de test : ils ne valent qu'après un nouveau test préenregistré.
+
+## Version 2 (préenregistrement, 2026-12-02, 22 h ; décision de l'auteur, 21 h 45 : « oui, prépare les »)
+Écrit avant tout calcul sur le nouvel échantillon et avant son jugement.
+- **Familles : rang 1 seulement** (la famille proposée est gardée si elle est la plus proche du titre parmi les 20).
+  Réglage repéré a posteriori sur le premier test (87 % / 83 %) : ce passage est sa vraie mesure.
+- **Domaines : descriptions réécrites** (`DESCRIPTIONS_V2`) d'après les erreurs du premier test (développement) :
+  plus concrètes, en français et en anglais (la plupart des titres sont en anglais), deux ou trois formulations par
+  domaine, score = meilleure formulation. Le domaine le plus souvent écarté à tort était « économie et entreprises »
+  (17 fois : titres sur Nvidia, Volkswagen, Meta) ; sa description dit maintenant « une société, ses produits, ses
+  résultats, son patron ». Déclaré : certaines descriptions citent des exemples tirés de ces erreurs (Nvidia, Meta,
+  Volkswagen, Gaza, Ukraine, Trump) ; c'est un ajustement sur le développement, d'où la mesure sur titres neufs.
+  Rang ≤ 3 inchangé. Pas de vérification possible avant le passage (le modèle ne se télécharge que dans le runner).
+- Échantillon : 200 nouveaux titres (graine 20261215), aucun des 1 000 déjà jugés
+  (`registre/index-prototype/domaines-v2/test.json`) : 227 domaines proposés, 122 familles ; contrôleur à l'aveugle,
+  même consigne, avant le passage du modèle.
+- Critère inchangé : précision ≥ 85 % et part des justes gardée ≥ 70 %, domaines et familles séparément. Un seul passage.
