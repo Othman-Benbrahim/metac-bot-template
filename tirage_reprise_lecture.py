@@ -22,8 +22,9 @@ import httpx
 import familles_situation as fs
 
 API = "https://www.metaculus.com/api/posts/"
-SORTIE = Path("registre/reprise-lecture-echantillon.json")
-GRAINE = 20261203
+SUITE = os.environ.get("TIRAGE_SUITE") == "1"   # 2026-12-02 : test de lecture-mecanique-distillation.md
+SORTIE = Path("registre/reprise2-lecture-echantillon.json" if SUITE else "registre/reprise-lecture-echantillon.json")
+GRAINE = 20261204 if SUITE else 20261203
 N_DATE, N_SEUIL = 340, 300
 FAMILLE1 = {"marche_prix", "statistique_publiee", "banque_centrale"}
 
@@ -40,6 +41,10 @@ async def deja_vus() -> set[str]:
     p = Path("registre/metaculus-echeances.json")
     if p.exists():
         vus |= set(json.loads(p.read_text(encoding="utf-8"))["questions"])
+    e = Path("registre/reprise-lecture-echantillon.json")
+    if SUITE and e.exists():
+        E = json.loads(e.read_text(encoding="utf-8"))
+        vus |= {x["id"] for x in E["date_limite"] + E["seuil"]}
     return vus
 
 
@@ -83,7 +88,12 @@ def main() -> int:
     tout = collecter(vus)
     hasard = random.Random(GRAINE)
     date_lim = hasard.sample(tout, min(N_DATE, len(tout)))
-    f1 = [x for x in tout if re.search(r"\d", x["question"]) and set(fs.familles(x["question"])) & FAMILLE1]
+    if SUITE:                                    # deux tests disjoints : le seuil se tire hors de l'échantillon de date
+        pris = {x["id"] for x in date_lim}
+        tout_seuil = [x for x in tout if x["id"] not in pris]
+    else:
+        tout_seuil = tout
+    f1 = [x for x in tout_seuil if re.search(r"\d", x["question"]) and (SUITE or set(fs.familles(x["question"])) & FAMILLE1)]
     seuil = hasard.sample(f1, min(N_SEUIL, len(f1)))
     SORTIE.write_text(json.dumps({"tire_le": datetime.now(timezone.utc).isoformat(timespec="minutes"),
                                   "graine": GRAINE, "vivier": len(tout), "vivier_famille1": len(f1),

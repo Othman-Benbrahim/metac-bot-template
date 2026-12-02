@@ -4,6 +4,10 @@ name: "Tirage du nouveau test de lecture (seuil, date limite)"
 # communauté. Lancé à la main ; aucun coût.
 on:
   workflow_dispatch:
+    inputs:
+      suite:
+        description: "1 = second tirage (test du petit modèle)"
+        default: "1"
 
 permissions:
   contents: write
@@ -25,11 +29,12 @@ jobs:
         run: uv run python -u tirage_reprise_lecture.py
         env:
           METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
+          TIRAGE_SUITE: ${{ inputs.suite }}
       - name: Enregistrer
         if: always()
         run: |
           git config user.name "alphabet-bot"
           git config user.email "alphabet-bot@users.noreply.github.com"
-          git add -f registre/reprise-lecture-echantillon.json || true
+          git add -f registre/reprise-lecture-echantillon.json registre/reprise2-lecture-echantillon.json || true
           git commit -m "Tirage du nouveau test de lecture" || exit 0
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done

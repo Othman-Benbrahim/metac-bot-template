@@ -1,0 +1,39 @@
+# Lecture du seuil et de l'échéance : mécanique + petit modèle (préenregistrement, 2026-12-02, 9 h 40)
+
+Décision de l'auteur (9 h 30 : « pour le reste, je valide »). Suite de `lecture-reprise-seuil-echeance.md` (règles
+seules : seuil 79 %, date 90 % sur des questions Metaculus jamais vues). Écrit avant tout étiquetage d'entraînement,
+avant le tirage du test et avant tout code de modèle.
+
+## Principe (auteur, 2 décembre)
+1. **Prévoir les formes en amont** plutôt qu'apprendre seulement du passé : inventaire des structures d'une question
+   (condition puis issue ; valeur puis durée ; deux nombres reliés par « ou » ; intervalle ; rang ; échéance d'un
+   événement ; série mensuelle), chacune avec la convention de ce qui décide.
+2. **La mécanique propose, le petit modèle choisit** : les règles extraient tous les candidats avec leur valeur exacte
+   (chaque nombre avec son unité ; chaque échéance possible, déjà convertie selon les conventions) ; un petit modèle
+   distillé choisit le bon candidat (ou « aucun »), le sens et l'unité.
+3. **Aider l'IA, pas la remplacer** (auteur, 9 h 30) : les champs lus sont poussés au modèle du bot comme éléments de
+   correspondance ; ils ne décident pas seuls de la prévision.
+
+## Petit modèle
+Régression logistique (scikit-learn) sur, pour chaque candidat : n-grammes de mots de sa fenêtre de contexte (8 mots
+avant, 6 après), position (premier, dernier, rang), marques mécaniques (comparateur avant, « or more » après, signe
+monétaire ou %, nom de durée après, mot de condition « if / conditional » avant, « or » entre deux nombres), source du
+texte (titre ou critères). Choix = candidat au plus haut score ; « aucun » si le score maximal est sous un seuil fixé
+sur l'entraînement (validation croisée, 5 plis). Sens : régression logistique à 3 classes sur la fenêtre du candidat
+choisi. Unité : idem à 4 classes. Aucun modèle de langue à l'exécution, aucun coût ; tourne sur un processeur ordinaire.
+
+## Données
+- **Entraînement** (vérité : contrôleur indépendant, conventions de la reprise) : les 156 + 340 questions du test de
+  la reprise ; les 274 questions de l'ancien test des seuils (étiquettes du contrôleur) ; et une nouvelle série
+  étiquetée par un contrôleur à l'aveugle : 300 questions Metaculus des jeux ForecastBench pour la date (textes déjà
+  collectés), 300 questions avec un nombre pour le seuil.
+- **Test** : nouveau tirage de questions Metaculus binaires jamais vues (ni ForecastBench, ni tirage précédent), graine
+  20261204 : 340 pour la date ; jusqu'à 300 dont le titre contient un nombre, toutes familles, pour le seuil.
+  Étiquetées par un contrôleur à l'aveugle après le gel du modèle ; jamais lues avant le passage.
+
+## Critère (inchangé)
+Par champ (seuil, sens, unité, date) : exactitude ≥ 95 % et taux de réponse ≥ 90 %, un seul passage, modèle et
+seuil d'abstention figés par un commit avant. Un champ qui passe est poussé au modèle du bot comme indice (ombre
+d'abord, revue indépendante) ; sinon la piste est close pour ce champ.
+Conflit d'intérêts déclaré : règles, petit modèle et contrôleur viennent d'un modèle d'Anthropic ; le contrôleur ne
+voit ni les règles ni le petit modèle.
