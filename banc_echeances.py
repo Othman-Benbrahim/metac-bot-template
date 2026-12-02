@@ -19,6 +19,8 @@ import lecture_regles as lr
 
 VERITE = Path("registre/metaculus-echeances.json")
 SORTIE = Path("registre/banc-echeances.json")
+CONTROLEUR = {"test": Path("registre/banc-echeances-controleur.json"),        # amendement 3 : vérité du contrôleur
+              "dev": Path("registre/banc-echeances-controleur-dev.json")}
 VISIBLE = ("question", "resolution_criteria", "background", "market_info_resolution_criteria")
 
 
@@ -63,12 +65,26 @@ def juste(lu: str, vrai: str) -> bool:
     return abs((date.fromisoformat(lu) - jour_vrai(vrai)).days) <= 1
 
 
+def avec_controleur(L: list[dict], partie: str) -> list[dict]:
+    """Remplace la date Metaculus par l'échéance du contrôleur (null = pas d'échéance) ; garde les seules questions
+    étiquetées."""
+    C = {c["id"]: c.get("echeance") for c in json.loads(CONTROLEUR[partie].read_text(encoding="utf-8"))}
+    return [{**x, "vrai": C[x["id"]]} for x in L if x["id"] in C]
+
+
 def evaluer(L: list[dict], exemples: int = 0) -> dict:
     n = rendus = justes = 0
     err, abst = [], []
+    faux_positifs = 0
     for x in L:
-        n += 1
         lu = lr.date_limite({k: x.get(k) for k in VISIBLE})
+        if x["vrai"] is None:                       # pas d'échéance selon la vérité : une date rendue est fausse
+            if lu is not None:
+                faux_positifs += 1
+                if len(err) < exemples:
+                    err.append({"q": (x["question"] or "")[:160], "lu": lu, "vrai": None})
+            continue
+        n += 1
         if lu is None:
             if len(abst) < exemples:
                 abst.append({"q": (x["question"] or "")[:160], "vrai": x["vrai"][:10]})
@@ -78,8 +94,8 @@ def evaluer(L: list[dict], exemples: int = 0) -> dict:
             justes += 1
         elif len(err) < exemples:
             err.append({"q": (x["question"] or "")[:160], "lu": lu, "vrai": x["vrai"][:10]})
-    exa = justes / rendus if rendus else None
-    r = {"n": n, "rendus": rendus, "justes": justes, "exactitude": round(exa, 4) if exa is not None else None,
+    exa = justes / (rendus + faux_positifs) if (rendus + faux_positifs) else None
+    r = {"n": n, "rendus": rendus, "justes": justes, "faux_positifs": faux_positifs, "exactitude": round(exa, 4) if exa is not None else None,
          "taux_reponse": round(rendus / n, 4) if n else None}
     r["atteint"] = bool(exa is not None and exa >= 0.95 and rendus / n >= 0.90)
     if exemples:
@@ -94,6 +110,10 @@ if __name__ == "__main__":
     a.add_argument("--exemples", type=int, default=40)
     o = a.parse_args()
     L = [x for x in charger(o.cache) if x["partie"] == o.mode]
+    if CONTROLEUR[o.mode].exists():
+        L = avec_controleur(L, o.mode)
+    elif o.mode == "test":
+        raise SystemExit("vérité du contrôleur absente (amendement 3)")
     if o.mode == "dev":
         print(json.dumps(evaluer(L, o.exemples), ensure_ascii=False, indent=1))
     else:

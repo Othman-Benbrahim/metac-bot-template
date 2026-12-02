@@ -102,45 +102,84 @@ def _dates_explicites(t: str):
     return out
 
 
+MOT_ECHEANCE = r"(before|by|prior to|no later than|on or before|until|till|through|thru|by the end of|end of|" \
+               r"before the end of|ending|ends?|and|to|in|during|on|as of|at|for|for the year|antes del?|para|en|a finales de)"
+R_AN = r"(2[0-9]\d\d)"
+
+
 def date_limite(q: dict) -> str | None:
-    """Date à laquelle la question se ferme, d'après le titre d'abord, puis les critères de la plateforme."""
+    """Échéance : dernier jour où l'événement peut compter pour OUI (amendement 3, 2026-12-02).
+    Les critères priment sur le titre quand ils donnent une échéance marquée (« before », « by », « no later than »)."""
     titre = (q.get("question") or "").strip()
-    for t in (titre, _texte(q, "market_info_resolution_criteria", "resolution_criteria")):
-        d = _limite_dans(t)
+    crit = _texte(q, "market_info_resolution_criteria", "resolution_criteria")
+    for t in (crit, titre):
+        d = _echeance_marquee(t, strict=(t is crit))
         if d:
             return d.isoformat()
     return None
 
 
-def _limite_dans(t: str) -> date | None:
+def _apres_before(d: date, avant: str, jour_precis: bool) -> date:
+    """« before DATE » → la veille ; « before AAAA » → 31 décembre AAAA−1 (géré par l'appelant)."""
+    if re.search(r"(before|prior to|antes del?)\s*(the\s*)?(end of\s*)?$", avant) and \
+       not re.search(r"(end of|on or before)\s*$", avant) and jour_precis:
+        return d - timedelta(days=1)
+    return d
+
+
+def _echeance_marquee(t: str, strict: bool) -> date | None:
+    """Date la plus tardive précédée d'un mot d'échéance. strict : n'accepter que les marques fortes (critères)."""
     if not t:
         return None
     tl = t.lower()
-    # « before January 1, 2027 » → la veille ; « by/on/before DATE » → DATE
-    expl = _dates_explicites(t)
-    for d, pos, _ in expl:
-        avant = tl[max(0, pos - 12):pos]
-        if re.search(r"before\s*$|avant( le)?\s*$|prior to\s*$", avant):
-            return d - timedelta(days=1) if d.month == 1 and d.day == 1 else d
-    if expl:
-        return max(d for d, _, _ in expl)
-    m = re.search(rf"\b(?:by|before|in|through|until|end of|by the end of)\s+({NOM_MOIS})\s+(20\d\d)\b", t, re.I)
-    if m:
+    forts = r"(before|by|prior to|no later than|on or before|until|till|through|by the end of|before the end of|" \
+            r"end of|on|as of|antes del?|a finales de|between [^.]{0,40}? and)"
+    marque = forts if strict else MOT_ECHEANCE
+    cands: list[date] = []
+    for d, pos, _ in _dates_explicites(t):                  # dates complètes
+        avant = tl[max(0, pos - 40):pos]
+        if re.search(rf"\b{marque}\s*(the\s*)?$", avant) or (not strict and False):
+            cands.append(_apres_before(d, avant, True))
+    for m in re.finditer(rf"\b({NOM_MOIS})\.?,?\s+{R_AN}\b", t, re.I):   # mois et année
+        if re.match(r"\s*\d", t[m.end(1):m.end(1) + 3]) and re.match(r"\s*\d{1,2}\b(?!\d)", t[m.end(1):m.end(1) + 4]):
+            continue                                         # « March 3, 2027 » : déjà vu comme date complète
         mo = MOIS.get(m[1].lower()) or MOIS_FR.get(m[1].lower())
         a = int(m[2])
-        if re.search(r"before\s+$", tl[:m.start(1)][-8:]):
-            return _fin_mois(a, mo - 1) if mo > 1 else date(a - 1, 12, 31)
-        return _fin_mois(a, mo)
-    m = re.search(r"\bQ([1-4])\s+(20\d\d)\b", t)
-    if m:
-        return _fin_mois(int(m[2]), int(m[1]) * 3)
-    m = re.search(r"\b(?:before)\s+(20\d\d)\b", t, re.I)
-    if m:
-        return date(int(m[1]) - 1, 12, 31)
-    m = re.search(r"\b(?:by|in|during|through|end of|by the end of|until)\s+(20\d\d)\b", t, re.I)
-    if m:
-        return date(int(m[1]), 12, 31)
-    return None
+        avant = tl[max(0, m.start() - 40):m.start()]
+        if not mo or not re.search(rf"\b{marque}\s*(the\s*)?$", avant):
+            continue
+        if re.search(r"(before|prior to|antes del?)\s*(the\s*)?$", avant) and not re.search(r"end of\s*$", avant):
+            cands.append(_fin_mois(a, mo - 1) if mo > 1 else date(a - 1, 12, 31))
+        else:
+            cands.append(_fin_mois(a, mo))
+    for m in re.finditer(rf"\bQ([1-4])\s+{R_AN}\b", t):
+        avant = tl[max(0, m.start() - 40):m.start()]
+        if re.search(rf"\b{marque}\s*(the\s*)?$", avant) or not strict:
+            q_, a = int(m[1]), int(m[2])
+            if re.search(r"before\s*(the\s*)?$", avant):
+                cands.append(_fin_mois(a, 3 * q_ - 3) if q_ > 1 else date(a - 1, 12, 31))
+            else:
+                cands.append(_fin_mois(a, 3 * q_))
+    for m in re.finditer(rf"\b{R_AN}\b", t):                  # année seule
+        debut, fin = t[max(0, m.start() - 1):m.start()], t[m.end():m.end() + 1]
+        if debut in ("-", "/", "–") or fin in ("-", "/", "–") or re.match(r"\s*(usd|dollars|\$|rates?|levels?|baseline)", tl[m.end():m.end() + 10]):
+            continue                                         # plage d'années, année de référence
+        avant = tl[max(0, m.start() - 40):m.start()]
+        if re.search(rf"({NOM_MOIS})\.?\s*(\d{{1,2}}(st|nd|rd|th)?,?\s*)?$", avant) or re.search(r"\bq[1-4]\s*$", avant):
+            continue                                         # déjà lue avec son mois
+        if re.search(r"(compared (with|to)|than( in)?|since|from|those in|relative to|in \d{4} usd|(?<!end )of|born before|born in)\s*$", avant):
+            continue
+        if re.match(r"\s+(the\s+)?([A-Z][a-z]+|us |u\.s\.|presidential|general|federal|olympics?|elections?|world cup|cup|season|"
+                    r"census|games|survey|budget|fiscal)", t[m.end():m.end() + 16]) and not re.match(r"\s+(AD|CE)\b", t[m.end():m.end() + 4]):
+            continue                                         # « the 2026 Melbourne Cup », « 2028 election » : année d'un événement
+        a = int(m[1])
+        if re.search(r"(before|prior to|antes del?)\s*(the\s*)?(start of\s*)?$", avant) and not re.search(r"end of\s*$", avant):
+            cands.append(date(a - 1, 12, 31))
+        elif re.search(rf"\b{marque}\s*(the\s*)?(year\s*)?$", avant):
+            cands.append(date(a, 12, 31))
+    if not cands:
+        return None
+    return max(cands)
 
 
 def lire(q: dict) -> dict:
