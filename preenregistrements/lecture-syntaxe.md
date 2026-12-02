@@ -69,3 +69,8 @@ toujours le seul nombre, d'où l'égalité avec les règles.
 questions. Le plafond (98-99 % d'accord entre deux lecteurs) montre que la tâche est nette ; mais un lecteur appris
 sur une population ne tient pas sur la suivante. Piste close pour la lecture du seuil et de l'échéance par la
 mécanique et un petit modèle.
+
+Correction (2026-12-02, 12 h 45, remarque de l'auteur) : la conclusion ci-dessus est trop large. Le test portait sur
+des marchés, alors que le bot ne lit que des questions Metaculus ; la piste n'est close que **pour les marchés**. Le
+vivier Metaculus n'était pas épuisé : le tirage n'avait demandé que les statuts « open » et « closed », pas
+« resolved ». Suite : `lecture-v3.md`.

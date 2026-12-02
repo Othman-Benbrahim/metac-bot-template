@@ -22,9 +22,12 @@ import httpx
 import familles_situation as fs
 
 API = "https://www.metaculus.com/api/posts/"
-SUITE = os.environ.get("TIRAGE_SUITE") == "1"   # 2026-12-02 : test de lecture-mecanique-distillation.md
-SORTIE = Path("registre/reprise2-lecture-echantillon.json" if SUITE else "registre/reprise-lecture-echantillon.json")
-GRAINE = 20261204 if SUITE else 20261203
+NIVEAU = os.environ.get("TIRAGE_SUITE") or "0"   # 1 : lecture-mecanique-distillation.md ; 3 : lecture-v3.md
+SUITE = NIVEAU in ("1", "3")
+SORTIE = Path({"1": "registre/reprise2-lecture-echantillon.json", "3": "registre/reprise3-lecture-echantillon.json"}
+              .get(NIVEAU, "registre/reprise-lecture-echantillon.json"))
+GRAINE = {"1": 20261204, "3": 20261208}.get(NIVEAU, 20261203)
+STATUTS = ("resolved",) if NIVEAU == "3" else ("open", "closed")
 N_DATE, N_SEUIL = 340, 300
 FAMILLE1 = {"marche_prix", "statistique_publiee", "banque_centrale"}
 
@@ -41,10 +44,15 @@ async def deja_vus() -> set[str]:
     p = Path("registre/metaculus-echeances.json")
     if p.exists():
         vus |= set(json.loads(p.read_text(encoding="utf-8"))["questions"])
-    e = Path("registre/reprise-lecture-echantillon.json")
-    if SUITE and e.exists():
-        E = json.loads(e.read_text(encoding="utf-8"))
-        vus |= {x["id"] for x in E["date_limite"] + E["seuil"]}
+    for nom in ("reprise-lecture-echantillon.json", "reprise2-lecture-echantillon.json"):
+        e = Path("registre") / nom
+        if SUITE and e.exists():
+            E = json.loads(e.read_text(encoding="utf-8"))
+            vus |= {x["id"] for x in E["date_limite"] + E["seuil"]}
+    ent = Path("registre/lecture-petit-modele-entrainement.json")
+    if NIVEAU == "3" and ent.exists():                 # par prudence : aucune question déjà étiquetée
+        D = json.loads(ent.read_text(encoding="utf-8"))
+        vus |= {re.sub(r"^\w+:", "", str(x.get("id", ""))) for x in D.get("seuil", []) + D.get("date", [])}
     return vus
 
 
@@ -52,9 +60,9 @@ def collecter(vus: set[str]) -> list[dict]:
     tete = {"Authorization": f"Token {os.environ.get('METACULUS_TOKEN', '')}", "Accept": "application/json"}
     out, offset = [], 0
     with httpx.Client(timeout=40, headers=tete) as c:
-        for statut in ("open", "closed"):
+        for statut in STATUTS:
             offset = 0
-            while offset < 6000:
+            while offset < (9000 if NIVEAU == "3" else 6000):
                 try:
                     r = c.get(API, params={"statuses": statut, "forecast_type": "binary", "limit": 100,
                                            "offset": offset, "order_by": "-published_at"})

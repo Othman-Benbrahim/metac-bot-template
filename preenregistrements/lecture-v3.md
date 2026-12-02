@@ -1,0 +1,29 @@
+# Lecture du seuil et de l'échéance, version 3, test sur des questions Metaculus résolues jamais vues
+(préenregistrement, 2026-12-02, 12 h 50)
+
+Décision de l'auteur (12 h 45 : « Oui »). Suite de `lecture-syntaxe.md` (test sur des marchés : non atteint ; la
+population ne correspondait pas à celle du bot). Écrit avant tout entraînement de la version 3 et avant le tirage.
+
+## Version 3 (développement sur les données déjà étiquetées seulement)
+Même principe (la mécanique propose, une régression logistique choisit), avec :
+1. **toutes les étiquettes existantes** (environ 2 000 questions : entraînements, reprises, test des marchés,
+   ancien test des seuils) ;
+2. **accord règles × modèle comme signal** : trait « la règle figée choisit ce candidat » déjà présent ; en plus, la
+   décision de répondre tient compte de l'accord (seuil d'abstention distinct quand la règle et le modèle s'accordent
+   et quand ils divergent, chacun fixé en validation croisée) ;
+3. **dates sans année** (« by June 30 ») : la mécanique propose ce jour dans l'année courante et la suivante, l'année
+   courante étant la plus récente année écrite dans la question ou les critères, à défaut la date du jeu ;
+4. **candidat « pas d'échéance »** appris pour la date, comme « pas de seuil » pour le seuil.
+Seuils d'abstention fixés en validation croisée (5 plis) pour viser 96 % d'exactitude. Modèle figé par un commit avant
+l'étiquetage du test.
+
+## Test
+Questions Metaculus binaires au statut **résolu**, jamais utilisées (absentes de tous les fichiers de lecture,
+d'échéances et de ForecastBench), tirées au hasard (graine 20261208) par le workflow de tirage (lancé par l'auteur),
+sans lecture : 300 pour la date ; 300 dont le titre contient un nombre pour le seuil. Étiquetage par un contrôleur
+indépendant à l'aveugle, après le gel, avec les conventions des bancs précédents. Un seul passage.
+
+## Critère (inchangé)
+Par champ (seuil, sens, unité, date) : exactitude ≥ 95 % et taux de réponse ≥ 90 %. (Plafond mesuré entre deux
+contrôleurs : 98,4 % à 99,4 %.) Un champ qui passe peut servir aux briques (ombre, revue indépendante).
+Conflit d'intérêts : règles, modèle et contrôleur viennent d'un modèle d'Anthropic.
