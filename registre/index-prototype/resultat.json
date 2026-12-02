@@ -1,0 +1,23 @@
+{
+ "n_questions": 33,
+ "moteurs": {
+  "A": {
+   "succes_a_5": 0.4848,
+   "precision_a_5": 0.2788,
+   "resultats_rendus": 165
+  },
+  "B": {
+   "succes_a_5": 0.4545,
+   "precision_a_5": 0.2727,
+   "resultats_rendus": 165
+  },
+  "K": {
+   "succes_a_5": 1.0,
+   "precision_a_5": 0.7879,
+   "resultats_rendus": 165
+  }
+ },
+ "complementarite": 0.4545,
+ "apporte": true,
+ "passe_le": "2026-12-02T18:25+00:00"
+}

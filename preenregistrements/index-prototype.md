@@ -42,3 +42,24 @@ viennent**, et dit pour chacun : « utile pour prévoir cette question » oui ou
 Un seul passage de jugement. Limite déclarée : un index fait de flux RSS ne couvre que l'actualité récente (quelques
 jours à quelques semaines) ; les questions du bot sont à horizon court, ce qui va dans le même sens.
 Conflit d'intérêts : index, requêtes et contrôleur viennent d'un modèle d'Anthropic.
+
+## Résultat du passage unique (2026-12-02, 18 h 25 UTC ; `registre/index-prototype/resultat.json`)
+Index : 124 078 titres (2 096 flux et plans lus ; 44 refusés par robots.txt, respectés ; 91 erreurs). 33 questions ;
+336 résultats jugés à l'aveugle (175 utiles).
+| Moteur | Succès@5 | Précision@5 |
+|---|---|---|
+| A (index, requête seule) | 48,5 % | 27,9 % |
+| B (index, élargi par le lexique) | 45,5 % | 27,3 % |
+| Keenable | 100 % | 78,8 % |
+**Complémentarité : 45,5 %** (questions où l'index donne un résultat utile d'un domaine absent des 5 premiers de
+Keenable). **Critère atteint par la complémentarité** ; le volume et la précision sont loin derrière Keenable, comme
+attendu (remarque de l'auteur, 16 h 54 : le premier banc n'est pas significatif sur ce point).
+Lecture :
+- l'élargissement par le lexique (B) n'aide pas sous cette forme ;
+- bruit principal (contrôleur) : correspondances sur une date ou un nombre de la question (« January 1, 2027 »,
+  « 540 ») et homonymes ; pages génériques et titres sans contenu ;
+- l'index sert sur les sujets très couverts, presque pas sur les sujets pointus.
+Réserve : le critère de complémentarité (un domaine différent) est indulgent ; il dit que nos sources ne doublonnent
+pas Keenable, pas qu'elles le valent.
+Pistes pour la suite (développement, nouveau test préenregistré) : ne pas chercher sur les dates et nombres de la
+question ; écarter pages génériques et titres sans contenu ; mesurer la justesse de l'étiquetage par compartiment.
