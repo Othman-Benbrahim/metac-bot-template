@@ -87,13 +87,13 @@ def _dates_explicites(t: str):
             out.append((date(int(m[1]), int(m[2]), int(m[3])), m.start(), "iso"))
         except ValueError:
             pass
-    for m in re.finditer(rf"\b({NOM_MOIS})\.? (\d{{1,2}})(?:st|nd|rd|th)?,? (20\d\d)\b", t, re.I):
+    for m in re.finditer(rf"\b({NOM_MOIS})\.? (\d{{1,2}})(?:st|nd|rd|th)?,? (2[0-9]\d\d)\b", t, re.I):
         mo = MOIS.get(m[1].lower()) or MOIS_FR.get(m[1].lower())
         try:
             out.append((date(int(m[3]), mo, int(m[2])), m.start(), "mjA"))
         except (ValueError, TypeError):
             pass
-    for m in re.finditer(rf"\b(\d{{1,2}})(?:er)? ({NOM_MOIS}) (20\d\d)\b", t, re.I):
+    for m in re.finditer(rf"\b(\d{{1,2}})(?:er)? ({NOM_MOIS}) (2[0-9]\d\d)\b", t, re.I):
         mo = MOIS.get(m[2].lower()) or MOIS_FR.get(m[2].lower())
         try:
             out.append((date(int(m[3]), mo, int(m[1])), m.start(), "jmA"))
@@ -133,13 +133,17 @@ def _echeance_marquee(t: str, strict: bool) -> date | None:
         return None
     tl = t.lower()
     forts = r"(before|by|prior to|no later than|on or before|until|till|through|by the end of|before the end of|" \
-            r"end of|on|as of|antes del?|a finales de|between [^.]{0,40}? and)"
+            r"end of|on|antes del?|a finales de|between [^.]{0,40}? and)"
     marque = forts if strict else MOT_ECHEANCE
-    cands: list[date] = []
+    cands: list[tuple[int, date]] = []
     for d, pos, _ in _dates_explicites(t):                  # dates complètes
         avant = tl[max(0, pos - 40):pos]
-        if re.search(rf"\b{marque}\s*(the\s*)?$", avant) or (not strict and False):
-            cands.append(_apres_before(d, avant, True))
+        if re.search(r"between\s*(the\s*)?$|from\s*$", avant):
+            continue                                         # borne basse d'un intervalle
+        if re.search(r"between [^.]{0,60}?\b(and|to)\s*(the\s*)?$|\bto\s*$", avant) and (d.month, d.day) == (1, 1):
+            cands.append((pos, d - timedelta(days=1)))       # « between 2021 and January 1, 2030 » : borne exclue
+        elif re.search(rf"\b{marque}\s*(the\s*)?$", avant):
+            cands.append((pos, _apres_before(d, avant, True)))
     for m in re.finditer(rf"\b({NOM_MOIS})\.?,?\s+{R_AN}\b", t, re.I):   # mois et année
         if re.match(r"\s*\d", t[m.end(1):m.end(1) + 3]) and re.match(r"\s*\d{1,2}\b(?!\d)", t[m.end(1):m.end(1) + 4]):
             continue                                         # « March 3, 2027 » : déjà vu comme date complète
@@ -149,17 +153,17 @@ def _echeance_marquee(t: str, strict: bool) -> date | None:
         if not mo or not re.search(rf"\b{marque}\s*(the\s*)?$", avant):
             continue
         if re.search(r"(before|prior to|antes del?)\s*(the\s*)?$", avant) and not re.search(r"end of\s*$", avant):
-            cands.append(_fin_mois(a, mo - 1) if mo > 1 else date(a - 1, 12, 31))
+            cands.append((m.start(), _fin_mois(a, mo - 1) if mo > 1 else date(a - 1, 12, 31)))
         else:
-            cands.append(_fin_mois(a, mo))
+            cands.append((m.start(), _fin_mois(a, mo)))
     for m in re.finditer(rf"\bQ([1-4])\s+{R_AN}\b", t):
         avant = tl[max(0, m.start() - 40):m.start()]
         if re.search(rf"\b{marque}\s*(the\s*)?$", avant) or not strict:
             q_, a = int(m[1]), int(m[2])
             if re.search(r"before\s*(the\s*)?$", avant):
-                cands.append(_fin_mois(a, 3 * q_ - 3) if q_ > 1 else date(a - 1, 12, 31))
+                cands.append((m.start(), _fin_mois(a, 3 * q_ - 3) if q_ > 1 else date(a - 1, 12, 31)))
             else:
-                cands.append(_fin_mois(a, 3 * q_))
+                cands.append((m.start(), _fin_mois(a, 3 * q_)))
     for m in re.finditer(rf"\b{R_AN}\b", t):                  # année seule
         debut, fin = t[max(0, m.start() - 1):m.start()], t[m.end():m.end() + 1]
         if debut in ("-", "/", "–") or fin in ("-", "/", "–") or re.match(r"\s*(usd|dollars|\$|rates?|levels?|baseline)", tl[m.end():m.end() + 10]):
@@ -174,12 +178,22 @@ def _echeance_marquee(t: str, strict: bool) -> date | None:
             continue                                         # « the 2026 Melbourne Cup », « 2028 election » : année d'un événement
         a = int(m[1])
         if re.search(r"(before|prior to|antes del?)\s*(the\s*)?(start of\s*)?$", avant) and not re.search(r"end of\s*$", avant):
-            cands.append(date(a - 1, 12, 31))
+            cands.append((m.start(), date(a - 1, 12, 31)))
         elif re.search(rf"\b{marque}\s*(the\s*)?(year\s*)?$", avant):
-            cands.append(date(a, 12, 31))
+            cands.append((m.start(), date(a, 12, 31)))
     if not cands:
         return None
-    return max(cands)
+    garde = []
+    for pos, d in cands:                                  # écarter les clauses d'annulation ou de délai de résolution
+        debut = max(t.rfind(".", 0, pos), t.rfind("\n", 0, pos)) + 1
+        phrase = tl[debut:pos]
+        if re.search(r"ambigu|annul|delay|postpon|negatively|\bno\b\W*$|does not|do not|did not|not be awarded|"
+                     r"will not|isn't|is not|fails? to|classification|published|issued|reported", phrase):
+            continue
+        garde.append((pos, d))
+    if not garde:
+        return None
+    return garde[0][1]                                   # la première échéance marquée : la condition principale
 
 
 def lire(q: dict) -> dict:

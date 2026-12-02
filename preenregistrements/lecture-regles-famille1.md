@@ -89,3 +89,9 @@ de la vérité, comme la date de fermeture avant elle.
   une date ; une date rendue là où il n'en donne pas compte comme fausse). Un seul passage.
 - Les règles s'ajustent sur le développement seul. Conflit déclaré : le contrôleur et l'auteur des règles sont des
   modèles d'Anthropic.
+- Gel des règles de date limite (2026-12-02, avant le test) : écrites sur le développement seul (critères d'abord,
+  première échéance marquée, clauses d'annulation ou de délai écartées, borne « to January 1 » exclue). Mesure sur
+  120 questions de développement étiquetées à l'aveugle par un contrôleur (`registre/banc-echeances-controleur-dev.json`) :
+  92,3 % d'exactitude, 91,1 % de réponse. Les étiquettes de test (`registre/banc-echeances-controleur.json`, 340
+  questions, 4 sans échéance) ont été rendues avant le gel ; leurs notes ont été reçues à ce moment et aucune règle
+  n'a été changée ensuite. Limite déclarée : le contrôleur a daté quelques événements de mémoire (finales, élections).
