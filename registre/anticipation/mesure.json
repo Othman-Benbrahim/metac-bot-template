@@ -1,8 +1,8 @@
 {
- "questions": 14,
+ "questions": 16,
  "reussites": 3,
- "reussites_calendrier": 2,
- "reussites_totales": 5,
+ "reussites_calendrier": 3,
+ "reussites_totales": 6,
  "lignes": [
   {
    "question_id": "46884",
@@ -225,6 +225,34 @@
    "reussite_calendrier": false,
    "reussite_totale": false,
    "taille_moyenne_listes": 33.142857142857146
+  },
+  {
+   "question_id": "47025",
+   "titre": "Will any North American country have a CDC travel advisory issued in December 2026?",
+   "jour": "2026-12-02",
+   "noms": [
+    "north american"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 36.857142857142854
+  },
+  {
+   "question_id": "47026",
+   "titre": "Will the Fed raise its median projection for the year-end 2027 federal funds rate above 4.3% before December 10, 2026?",
+   "jour": "2026-12-02",
+   "noms": [],
+   "trouves": [],
+   "calendrier": [
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 36.857142857142854
   }
  ]
 }
