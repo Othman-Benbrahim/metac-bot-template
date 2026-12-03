@@ -9,22 +9,32 @@
    }
   },
   "version": "1.0",
-  "verifie": "2026-12-03T22:22Z"
+  "verifie": "2026-12-03T22:28Z",
+  "depot": 21068580
  },
  "24097295": {
   "nom": "contrôles d'internet en Asie centrale (OONI, 2020-2026)",
   "licence": "CC BY-NC-SA 4.0 (données)",
   "fichiers": {
    "README.md": {
-    "taille": 7478,
-    "sha256": "f8dc5ea75aa9ac8169097af0f2b1e0d9c2f9f15043d960d184693e30afac2e8a"
+    "taille": 8405,
+    "sha256": "ad5e60fd522f052f9afbfa9829dca6430f3d449e31a789153dade673ca81c92b"
    },
    "processed_data_part3.zip": {
     "taille": 15520,
     "sha256": "14d8d8d9daa97dd12b2ef231ec11961d1fc77c31201fddf00ea3b53b9bf63dbe"
+   },
+   "code_and_results.zip/05_Tahlil/blocking_country_month.csv": {
+    "taille": 9251,
+    "sha256": "0330ebea4c430605746344cc2919dc80d0f3be30803af5f3f8b414dfce5a7112"
+   },
+   "code_and_results.zip/05_Tahlil/S1_sensitivity_monthly.csv": {
+    "taille": 4328,
+    "sha256": "84c4f18eb8a81500c03f65afa7b5ea66a0073336c0264009e4bd8b8b4a7f6888"
    }
   },
-  "version": "v4",
-  "verifie": "2026-12-03T22:23Z"
+  "version": "v5",
+  "verifie": "2026-12-03T22:28Z",
+  "depot": 24778508
  }
 }
