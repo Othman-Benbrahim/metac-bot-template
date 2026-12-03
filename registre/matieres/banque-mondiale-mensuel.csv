@@ -50360,6 +50360,7 @@ mois,serie,unite,valeur
 2026-08,"Sugar, EU",($/kg),0.38
 2026-08,"Sugar, US",($/kg),0.82
 2026-08,"Sugar, world",($/kg),0.38
+2026-08,"Tobacco, US import u.v.",($/mt),6716
 2026-08,"Logs, Cameroon",($/cubic meter),405.7
 2026-08,"Logs, Malaysian",($/cubic meter),187.4
 2026-08,"Sawnwood, Cameroon",($/cubic meter),648.7
@@ -50427,6 +50428,7 @@ mois,serie,unite,valeur
 2026-09,"Sugar, EU",($/kg),0.38
 2026-09,"Sugar, US",($/kg),0.85
 2026-09,"Sugar, world",($/kg),0.41
+2026-09,"Tobacco, US import u.v.",($/mt),6823
 2026-09,"Logs, Cameroon",($/cubic meter),402.9
 2026-09,"Logs, Malaysian",($/cubic meter),190.3
 2026-09,"Sawnwood, Cameroon",($/cubic meter),642.9
@@ -50458,8 +50460,8 @@ mois,serie,unite,valeur
 2026-10,"Coal, South African **",($/mt),100
 2026-10,"Natural gas, US",($/mmbtu),2.96
 2026-10,"Natural gas, Europe",($/mmbtu),28.5
-2026-10,"Liquefied natural gas, Japan",($/mmbtu),16.59
-2026-10,Natural gas index,(2010=100),182.7
+2026-10,"Liquefied natural gas, Japan",($/mmbtu),16.2
+2026-10,Natural gas index,(2010=100),182.4
 2026-10,Cocoa,($/kg),5.75
 2026-10,"Coffee, Arabica",($/kg),7.4
 2026-10,"Coffee, Robusta",($/kg),3.63
@@ -50471,14 +50473,14 @@ mois,serie,unite,valeur
 2026-10,Groundnuts,($/mt),1600
 2026-10,Fish meal,($/mt),2840
 2026-10,Groundnut oil **,($/mt),1850
-2026-10,Palm oil,($/mt),1120
+2026-10,Palm oil,($/mt),1125
 2026-10,Palm kernel oil,($/mt),2287
 2026-10,Soybeans,($/mt),515
 2026-10,Soybean oil,($/mt),1546
 2026-10,Soybean meal,($/mt),453
-2026-10,Rapeseed oil,($/mt),1405
-2026-10,Sunflower oil,($/mt),1413
-2026-10,Maize,($/mt),226.5
+2026-10,Rapeseed oil,($/mt),1422
+2026-10,Sunflower oil,($/mt),1428
+2026-10,Maize,($/mt),220.3
 2026-10,"Rice, Thai 5%",($/mt),489
 2026-10,"Rice, Thai 25%",($/mt),472
 2026-10,"Rice, Thai A.1",($/mt),467.4
@@ -50490,7 +50492,7 @@ mois,serie,unite,valeur
 2026-10,Orange,($/kg),0.75
 2026-10,Beef **,($/kg),6.83
 2026-10,Chicken **,($/kg),1.84
-2026-10,Lamb **,($/kg),7.48
+2026-10,Lamb **,($/kg),7.49
 2026-10,"Sugar, EU",($/kg),0.37
 2026-10,"Sugar, US",($/kg),0.92
 2026-10,"Sugar, world",($/kg),0.43
@@ -50517,3 +50519,70 @@ mois,serie,unite,valeur
 2026-10,Gold,($/troy oz),4105
 2026-10,Platinum,($/troy oz),1621
 2026-10,Silver,($/troy oz),57
+2026-11,"Crude oil, average",($/bbl),90.8
+2026-11,"Crude oil, Brent",($/bbl),95.3
+2026-11,"Crude oil, Dubai",($/bbl),90.2
+2026-11,"Crude oil, WTI",($/bbl),86.9
+2026-11,"Coal, Australian",($/mt),146.4
+2026-11,"Coal, South African **",($/mt),100.8
+2026-11,"Natural gas, US",($/mmbtu),2.94
+2026-11,"Natural gas, Europe",($/mmbtu),28.37
+2026-11,"Liquefied natural gas, Japan",($/mmbtu),16.66
+2026-11,Natural gas index,(2010=100),181.9
+2026-11,Cocoa,($/kg),5.34
+2026-11,"Coffee, Arabica",($/kg),7.05
+2026-11,"Coffee, Robusta",($/kg),3.32
+2026-11,"Tea, avg 3 auctions",($/kg),2.93
+2026-11,"Tea, Colombo",($/kg),3.65
+2026-11,"Tea, Kolkata",($/kg),2.66
+2026-11,"Tea, Mombasa",($/kg),2.48
+2026-11,Coconut oil,($/mt),2134
+2026-11,Groundnuts,($/mt),1638
+2026-11,Fish meal,($/mt),2800
+2026-11,Groundnut oil **,($/mt),1848
+2026-11,Palm oil,($/mt),1086
+2026-11,Palm kernel oil,($/mt),2630
+2026-11,Soybeans,($/mt),508
+2026-11,Soybean oil,($/mt),1420
+2026-11,Soybean meal,($/mt),450
+2026-11,Rapeseed oil,($/mt),1433
+2026-11,Sunflower oil,($/mt),1463
+2026-11,Maize,($/mt),211.8
+2026-11,"Rice, Thai 5%",($/mt),512
+2026-11,"Rice, Thai 25%",($/mt),496
+2026-11,"Rice, Thai A.1",($/mt),495.1
+2026-11,"Rice, Viet Namese 5%",($/mt),437.1
+2026-11,"Wheat, US SRW",($/mt),239.4
+2026-11,"Wheat, US HRW",($/mt),281
+2026-11,"Banana, Europe",($/kg),1.08
+2026-11,"Banana, US",($/kg),1.21
+2026-11,Orange,($/kg),0.72
+2026-11,Beef **,($/kg),7.02
+2026-11,Chicken **,($/kg),1.69
+2026-11,Lamb **,($/kg),7.5
+2026-11,"Sugar, EU",($/kg),0.36
+2026-11,"Sugar, US",($/kg),0.9
+2026-11,"Sugar, world",($/kg),0.39
+2026-11,"Logs, Cameroon",($/cubic meter),387.3
+2026-11,"Logs, Malaysian",($/cubic meter),187.2
+2026-11,"Sawnwood, Cameroon",($/cubic meter),634.7
+2026-11,"Sawnwood, Malaysian",($/cubic meter),722
+2026-11,Plywood,(cents/sheet),343.4
+2026-11,"Cotton, A Index",($/kg),1.99
+2026-11,"Rubber, TSR20 **",($/kg),2.42
+2026-11,"Rubber, RSS3",($/kg),2.68
+2026-11,Phosphate rock,($/mt),130
+2026-11,DAP,($/mt),779.8
+2026-11,TSP,($/mt),675.6
+2026-11,Urea,($/mt),414.4
+2026-11,Potassium chloride **,($/mt),354.3
+2026-11,Aluminum,($/mt),3093
+2026-11,"Iron ore, cfr spot",($/dmtu),90.6
+2026-11,Copper,($/mt),13109
+2026-11,Lead,($/mt),1837
+2026-11,Tin,($/mt),44151
+2026-11,Nickel,($/mt),15646
+2026-11,Zinc,($/mt),3735
+2026-11,Gold,($/troy oz),3821
+2026-11,Platinum,($/troy oz),1421
+2026-11,Silver,($/troy oz),47.4
