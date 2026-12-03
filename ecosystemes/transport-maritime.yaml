@@ -116,7 +116,7 @@ compartiments:
     statut: collecte
     fichier: collecte_portwatch.py
     adaptateur: portwatch:malacca:petroliers
-  - source: actions d'États occidentaux contre la flotte fantôme russe par mois (jeu Bischoff, Discuss Data)
+  - source: actions d'États occidentaux contre la flotte fantôme russe par mois (relevé juridique européen et jeu Bischoff réunis)
     statut: collecte
     fichier: collecte_zenodo.py
     adaptateur: flotte_fantome

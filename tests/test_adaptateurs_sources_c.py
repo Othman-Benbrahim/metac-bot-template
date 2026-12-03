@@ -56,3 +56,18 @@ def test_flotte_fantome_jusqu_a_la_mise_a_jour(tmp_path):
         "1,14.01.2026,A,Still seized,yes\n2,20.01.2026,B,Allowed to continue,no\nLegend: x,\n", encoding="utf-8")
     assert ad.lire("flotte_fantome", tmp_path) == [("2026-01-01", 2.0), ("2026-02-01", 0.0), ("2026-03-01", 0.0)]
     assert ad.lire("flotte_fantome:saisis", tmp_path)[0] == ("2026-01-01", 1.0)
+
+
+def test_flotte_fantome_reunit_les_deux_releves_sans_double_compte(tmp_path):
+    (tmp_path / "zenodo" / "21068580").mkdir(parents=True)
+    (tmp_path / "zenodo" / "24800401").mkdir(parents=True)
+    (tmp_path / "zenodo" / "21068580" / "b.csv").write_text(
+        "Actions,\nLast updated on: 22.02.2026.,\nNo.,Date,Name,result,sanctioned by EU\n"
+        "1,14.01.2026,Eagle S,Still seized,yes\n2,20.02.2026,Kiwala,Allowed to continue,no\n", encoding="utf-8")
+    (tmp_path / "zenodo" / "24800401" / "t.csv").write_text(
+        "Case ID,Date,Vessel,Status,Outcome type (coded),Sanctions at time of event (coded),Outcome (as of 3 Mar 2026)\n"
+        "SF-1,2025-12-30,Eagle S,Ongoing,Pending,Listed only after the event,x\n"
+        "SF-2,2026-03-02,Sun,Closed,Fine and release,Listed before the event,y\n", encoding="utf-8")
+    s = dict(ad.lire("flotte_fantome", tmp_path))
+    assert s == {"2025-12-01": 1.0, "2026-01-01": 0.0, "2026-02-01": 1.0, "2026-03-01": 1.0}
+    assert dict(ad.lire("flotte_fantome:sanctionnes", tmp_path)) == {"2026-03-01": 1.0}

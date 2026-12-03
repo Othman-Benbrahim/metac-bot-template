@@ -85,44 +85,93 @@ def proces(reg: Path, famille: str = TOUS) -> list[tuple[str, float]]:
     return out
 
 
-def flotte_fantome(reg: Path, filtre: str = TOUS) -> list[tuple[str, float]]:
-    """Actions d'États occidentaux contre des navires de la flotte fantôme russe (arraisonnements, détentions, saisies,
-    procès…), par mois ; jeu d'I. Bischoff (Discuss Data, Zenodo 21068580, ODC-By), collecte_zenodo.py.
-    filtre : « saisis » (navire encore saisi), « sanctionnes » (navire sanctionné par l'UE) ou tous. Les mois sont
-    continus jusqu'au mois de la dernière mise à jour du jeu (pas au-delà : un mois non couvert n'est pas un zéro)."""
+def _mois_suivant(m: str) -> str:
+    a, mm = int(m[:4]), int(m[5:7]) + 1
+    return f"{a + (mm > 12)}-{(mm - 1) % 12 + 1:02d}"
+
+
+def _nom_navire(s: str) -> str:
+    import re as _re
+    return _re.sub(r"[^a-z0-9]", "", _re.sub(r"\(.*?\)", "", (s or "").lower()))
+
+
+def _cas_bischoff(reg: Path) -> tuple[list[dict], str | None]:
+    """Jeu d'I. Bischoff (Discuss Data, Zenodo 21068580, ODC-By) : actions d'États occidentaux, jusqu'à juin 2026."""
+    import re as _re
     fichiers = sorted((reg / "zenodo" / "21068580").glob("*.csv"))
     if not fichiers:
-        return []
+        return [], None
     with fichiers[0].open(encoding="utf-8", newline="") as fo:
         lignes = list(csv.reader(fo))
     maj = next((l[0] for l in lignes[:3] if l and "updated" in l[0].lower()), "")
+    m_maj = _re.search(r"(\d{2})\.(\d{2})\.(\d{4})", maj)
     entete = next((i for i, l in enumerate(lignes) if l and l[0].strip().lower().startswith("no")), None)
     if entete is None:
-        return []
+        return [], None
     noms = [x.strip().lower() for x in lignes[entete]]
-    ix = {k: noms.index(k) for k in ("date", "result", "sanctioned by eu") if k in noms}
-    c = Counter()
+    ix = {k: noms.index(k) for k in ("date", "name", "result", "sanctioned by eu") if k in noms}
+    cas = []
     for l in lignes[entete + 1:]:
-        if len(l) <= ix.get("date", 99):
-            continue
-        j = l[ix["date"]].strip()                           # « 14.06.2026 »
+        j = l[ix["date"]].strip() if len(l) > ix.get("date", 99) else ""
         if len(j) != 10 or j[2] != ".":
             continue
-        if filtre == "saisis" and "seized" not in (l[ix["result"]] if "result" in ix else "").lower():
-            continue
-        if filtre == "sanctionnes" and (l[ix["sanctioned by eu"]] if "sanctioned by eu" in ix else "").strip().lower() != "yes":
-            continue
-        c[f"{j[6:10]}-{j[3:5]}"] += 1
-    if not c:
-        return []
+        cas.append({"mois": f"{j[6:10]}-{j[3:5]}", "navire": _nom_navire(l[ix["name"]] if "name" in ix else ""),
+                    "saisi": "seized" in (l[ix["result"]] if "result" in ix else "").lower(),
+                    "sanctionne": (l[ix["sanctioned by eu"]] if "sanctioned by eu" in ix else "").strip().lower() == "yes"})
+    return cas, (f"{m_maj.group(3)}-{m_maj.group(2)}" if m_maj else None)
+
+
+def _cas_releve_juridique(reg: Path) -> tuple[list[dict], str | None]:
+    """Relevé juridique des arraisonnements et détentions en Europe (Zenodo 24800401, CC BY 4.0), jusqu'au 3 déc. 2026."""
     import re as _re
-    m_maj = _re.search(r"(\d{2})\.(\d{2})\.(\d{4})", maj)
-    fin = f"{m_maj.group(3)}-{m_maj.group(2)}" if m_maj else max(c)
+    fichiers = sorted((reg / "zenodo" / "24800401").glob("*.csv"))
+    if not fichiers:
+        return [], None
+    with fichiers[-1].open(encoding="utf-8", newline="") as fo:
+        lignes = list(csv.DictReader(fo))
+    cas = []
+    for r in lignes:
+        j = sa._jour(r.get("Date"))
+        if not j:
+            continue
+        issue = (r.get("Outcome type (coded)") or "").lower()
+        cas.append({"mois": j[:7], "navire": _nom_navire(r.get("Vessel")),
+                    "saisi": (r.get("Status") or "").strip().lower() == "ongoing" or issue in ("pending", "confiscated"),
+                    "sanctionne": (r.get("Sanctions at time of event (coded)") or "").lower().startswith("listed before")})
+    fin = None
+    for k in (lignes[0].keys() if lignes else []):
+        m = _re.search(r"as of (\d{1,2}) (\w{3}) (\d{4})", k)
+        if m:
+            mois = {"jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6, "jul": 7, "aug": 8, "sep": 9, "oct": 10,
+                    "nov": 11, "dec": 12}.get(m.group(2).lower())
+            fin = f"{m.group(3)}-{mois:02d}" if mois else None
+    return cas, fin or (max(c["mois"] for c in cas) if cas else None)
+
+
+def flotte_fantome(reg: Path, filtre: str = TOUS) -> list[tuple[str, float]]:
+    """Arraisonnements, détentions, saisies et autres actions d'États occidentaux contre des navires de la flotte fantôme
+    russe, par mois. Deux relevés réunis (collecte_zenodo.py) : le relevé juridique européen (Zenodo 24800401, CC BY 4.0,
+    jusqu'au 3 déc. 2026) et le jeu d'I. Bischoff (Zenodo 21068580, ODC-By, jusqu'en juin 2026). Un cas du jeu Bischoff
+    déjà présent dans le relevé juridique (même navire, à un mois près) n'est compté qu'une fois.
+    filtre : « saisis » (navire encore retenu ou affaire en cours), « sanctionnes » (navire sanctionné avant les faits)
+    ou tous. Mois continus jusqu'à la date de mise à jour la plus récente des deux relevés."""
+    cas_j, fin_j = _cas_releve_juridique(reg)
+    cas_b, fin_b = _cas_bischoff(reg)
+
+    def ecart(a: str, b: str) -> int:
+        return abs((int(a[:4]) * 12 + int(a[5:7])) - (int(b[:4]) * 12 + int(b[5:7])))
+    tous = list(cas_j) + [b for b in cas_b
+                          if not any(b["navire"] == j["navire"] and ecart(b["mois"], j["mois"]) <= 1 for j in cas_j)]
+    tous = [x for x in tous if filtre == TOUS or (filtre == "saisis" and x["saisi"])
+            or (filtre == "sanctionnes" and x["sanctionne"])]
+    if not tous:
+        return []
+    c = Counter(x["mois"] for x in tous)
+    fin = max(f for f in (fin_j, fin_b, max(c)) if f)
     out, m = [], min(c)
     while m <= fin:
         out.append((m + "-01", float(c.get(m, 0))))
-        a, mm = int(m[:4]), int(m[5:7]) + 1
-        m = f"{a + (mm > 12)}-{(mm - 1) % 12 + 1:02d}"
+        m = _mois_suivant(m)
     return out
 
 
