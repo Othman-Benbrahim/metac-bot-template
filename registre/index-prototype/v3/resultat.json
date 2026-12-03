@@ -1,0 +1,30 @@
+{
+ "n_questions": 22,
+ "moteurs": {
+  "A2": {
+   "succes_a_5": 0.4545,
+   "precision_a_5": 0.25,
+   "resultats_rendus": 104,
+   "complementarite": 0.4545
+  },
+  "A3": {
+   "succes_a_5": 0.5,
+   "precision_a_5": 0.2596,
+   "resultats_rendus": 104,
+   "complementarite": 0.4545
+  },
+  "A4": {
+   "succes_a_5": 0.5,
+   "precision_a_5": 0.2596,
+   "resultats_rendus": 104,
+   "complementarite": 0.4091
+  },
+  "K": {
+   "succes_a_5": 1.0,
+   "precision_a_5": 0.844,
+   "resultats_rendus": 109
+  }
+ },
+ "apporte": true,
+ "passe_le": "2026-12-03T09:10+00:00"
+}
