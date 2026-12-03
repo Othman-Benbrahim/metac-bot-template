@@ -173,6 +173,14 @@ compartiments:
   - source: mesures de sanction chinoises visant l'Ukraine (GDELT)
     statut: collecte
     adaptateur: sanctions_chine:UA
+  - source: actions d'États occidentaux contre la flotte fantôme russe par mois (arraisonnements, détentions, saisies ; jeu Bischoff, Discuss Data)
+    statut: collecte
+    fichier: collecte_zenodo.py
+    adaptateur: flotte_fantome
+  - source: navires de la flotte fantôme encore saisis, par mois de l'action (jeu Bischoff)
+    statut: collecte
+    fichier: collecte_zenodo.py
+    adaptateur: flotte_fantome:saisis
 - id: economie_russe
   geopolitique:
     pays: [RUS]

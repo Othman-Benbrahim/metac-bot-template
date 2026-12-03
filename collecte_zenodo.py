@@ -27,21 +27,59 @@ import politesse
 
 REG = Path("registre") / "zenodo"
 ETAT = REG / "etat.json"
-API = "https://zenodo.org/api/records/{id}"
+API = "https://zenodo.org/api/records/{id}/versions/latest"   # toujours la dernière version du dépôt
 PAUSE = 10                              # exception documentée (politesse.API_OFFICIELLES) : requêtes espacées
 
 JEUX = {
     # Actions occidentales contre la flotte fantôme russe (I. Bischoff, Discuss Data ; ODC-By 1.0) : arraisonnements,
     # détentions, saisies, procès, amendes ; 26/12/2024 → 14/06/2026.
     "21068580": {"nom": "flotte fantôme (actions occidentales, Bischoff)", "licence": "ODC-By 1.0",
-                 "garder": (".xlsx",), "inspecter": ()},
+                 "garder": (".xlsx",), "inspecter": (), "extraire": {}},
     # Contrôles d'internet en Asie centrale, 2020-2026 (Univ. d'État de Termez) : données OONI agrégées par mois.
     # Données dérivées d'OONI : CC BY-NC-SA 4.0 (usage non commercial) ; code : CC BY 4.0.
     "24097295": {"nom": "contrôles d'internet en Asie centrale (OONI, 2020-2026)", "licence": "CC BY-NC-SA 4.0 (données)",
-                 "garder": ("README.md", "processed_data_part3.zip"),
-                 "inspecter": ("processed_data_part1.zip", "processed_data_part2.zip", "code_and_results.zip")},
+                 "garder": ("README.md",), "inspecter": (),
+                 # le tableau pays-mois des auteurs (part mensuelle de domaines bloqués), seul fichier utile à la carte
+                 "extraire": {"code_and_results.zip": ("05_Tahlil/blocking_country_month.csv",
+                                                       "05_Tahlil/S1_sensitivity_monthly.csv")}},
 }
 TAILLE_MAX_GARDEE = 2_000_000          # au-delà, le fichier est seulement inspecté
+
+
+def xlsx_vers_csv(contenu: bytes) -> str:
+    """Première feuille d'un classeur Excel → CSV, sans dépendance (zip + XML) ; cellules vides gardées."""
+    import csv
+    import re
+    import xml.etree.ElementTree as ET
+    ns = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
+    with zipfile.ZipFile(io.BytesIO(contenu)) as z:
+        partages = []
+        if "xl/sharedStrings.xml" in z.namelist():
+            for si in ET.fromstring(z.read("xl/sharedStrings.xml")).findall("m:si", ns):
+                partages.append("".join(t.text or "" for t in si.iter(f"{{{ns['m']}}}t")))
+        feuille = sorted(n for n in z.namelist() if n.startswith("xl/worksheets/sheet"))[0]
+        lignes = []
+        for row in ET.fromstring(z.read(feuille)).iter(f"{{{ns['m']}}}row"):
+            vals = {}
+            for c in row.findall("m:c", ns):
+                col = re.match(r"[A-Z]+", c.get("r", "A")).group(0)
+                idx = 0
+                for ch in col:
+                    idx = idx * 26 + ord(ch) - 64
+                v = c.find("m:v", ns)
+                t = c.get("t")
+                if t == "s" and v is not None:
+                    val = partages[int(v.text)]
+                elif t == "inlineStr":
+                    val = "".join(x.text or "" for x in c.iter(f"{{{ns['m']}}}t"))
+                else:
+                    val = v.text if v is not None else ""
+                vals[idx - 1] = (val or "").strip()
+            if vals:
+                lignes.append([vals.get(i, "") for i in range(max(vals) + 1)])
+    sortie = io.StringIO()
+    csv.writer(sortie).writerows(lignes)
+    return sortie.getvalue()
 
 
 def _retenu(nom: str, motifs: tuple[str, ...]) -> bool:
@@ -73,7 +111,8 @@ def principal() -> int:
                 lien = (f.get("links") or {}).get("self") or ""
                 taille = int(f.get("size") or 0)
                 garder, inspecter = _retenu(nom, jeu["garder"]), _retenu(nom, jeu["inspecter"])
-                if not (garder or inspecter) or not lien:
+                extraire = jeu.get("extraire", {}).get(nom, ())
+                if not (garder or inspecter or extraire) or not lien:
                     continue
                 if not politesse.autorise(c, lien):
                     print(f"::warning::{nom} : robots.txt refuse le téléchargement ; non forcé.")
@@ -90,12 +129,31 @@ def principal() -> int:
                         noms = z.namelist()
                         print(f"  {nom} ({taille / 1e6:.1f} Mo) : {len(noms)} fichiers ; "
                               + ", ".join(f"{n} ({z.getinfo(n).file_size // 1000} ko)" for n in noms[:40]))
+                etat.setdefault(num, {"nom": jeu["nom"], "licence": jeu["licence"], "fichiers": {}})
+                etat[num].update(version=version, depot=meta.get("id"),
+                                 verifie=datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"))
+                if extraire:
+                    with zipfile.ZipFile(io.BytesIO(contenu)) as z:
+                        for membre in extraire:
+                            if membre not in z.namelist():
+                                print(f"::warning::{nom} : {membre} absent de l'archive")
+                                continue
+                            octets = z.read(membre)
+                            dest = REG / num / Path(membre).name
+                            dest.parent.mkdir(parents=True, exist_ok=True)
+                            dest.write_bytes(octets)
+                            etat[num]["fichiers"][f"{nom}/{membre}"] = {"taille": len(octets),
+                                                                       "sha256": hashlib.sha256(octets).hexdigest()}
+                            print(f"  extrait : {dest} ({len(octets) // 1000} ko)")
+                if garder and nom.endswith(".xlsx"):
+                    dest = REG / num / (Path(nom).stem + ".csv")
+                    dest.parent.mkdir(parents=True, exist_ok=True)
+                    dest.write_text(xlsx_vers_csv(contenu), encoding="utf-8")
+                    print(f"  converti : {dest}")
                 if garder and len(contenu) <= TAILLE_MAX_GARDEE:
                     dest = REG / num / nom
                     dest.parent.mkdir(parents=True, exist_ok=True)
                     dest.write_bytes(contenu)
-                    etat.setdefault(num, {"nom": jeu["nom"], "licence": jeu["licence"], "fichiers": {}})
-                    etat[num].update(version=version, verifie=datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"))
                     etat[num]["fichiers"][nom] = {"taille": len(contenu), "sha256": hashlib.sha256(contenu).hexdigest()}
                     print(f"  gardé : {dest} ({len(contenu) // 1000} ko)")
     REG.mkdir(parents=True, exist_ok=True)

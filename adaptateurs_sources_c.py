@@ -85,7 +85,48 @@ def proces(reg: Path, famille: str = TOUS) -> list[tuple[str, float]]:
     return out
 
 
+def flotte_fantome(reg: Path, filtre: str = TOUS) -> list[tuple[str, float]]:
+    """Actions d'États occidentaux contre des navires de la flotte fantôme russe (arraisonnements, détentions, saisies,
+    procès…), par mois ; jeu d'I. Bischoff (Discuss Data, Zenodo 21068580, ODC-By), collecte_zenodo.py.
+    filtre : « saisis » (navire encore saisi), « sanctionnes » (navire sanctionné par l'UE) ou tous. Les mois sont
+    continus jusqu'au mois de la dernière mise à jour du jeu (pas au-delà : un mois non couvert n'est pas un zéro)."""
+    fichiers = sorted((reg / "zenodo" / "21068580").glob("*.csv"))
+    if not fichiers:
+        return []
+    with fichiers[0].open(encoding="utf-8", newline="") as fo:
+        lignes = list(csv.reader(fo))
+    maj = next((l[0] for l in lignes[:3] if l and "updated" in l[0].lower()), "")
+    entete = next((i for i, l in enumerate(lignes) if l and l[0].strip().lower().startswith("no")), None)
+    if entete is None:
+        return []
+    noms = [x.strip().lower() for x in lignes[entete]]
+    ix = {k: noms.index(k) for k in ("date", "result", "sanctioned by eu") if k in noms}
+    c = Counter()
+    for l in lignes[entete + 1:]:
+        if len(l) <= ix.get("date", 99):
+            continue
+        j = l[ix["date"]].strip()                           # « 14.06.2026 »
+        if len(j) != 10 or j[2] != ".":
+            continue
+        if filtre == "saisis" and "seized" not in (l[ix["result"]] if "result" in ix else "").lower():
+            continue
+        if filtre == "sanctionnes" and (l[ix["sanctioned by eu"]] if "sanctioned by eu" in ix else "").strip().lower() != "yes":
+            continue
+        c[f"{j[6:10]}-{j[3:5]}"] += 1
+    if not c:
+        return []
+    import re as _re
+    m_maj = _re.search(r"(\d{2})\.(\d{2})\.(\d{4})", maj)
+    fin = f"{m_maj.group(3)}-{m_maj.group(2)}" if m_maj else max(c)
+    out, m = [], min(c)
+    while m <= fin:
+        out.append((m + "-01", float(c.get(m, 0))))
+        a, mm = int(m[:4]), int(m[5:7]) + 1
+        m = f"{a + (mm > 12)}-{(mm - 1) % 12 + 1:02d}"
+    return out
+
+
 ad.ADAPTATEURS.update({
-    "cyber_kev": cyber_kev, "cyber_nvd": cyber_nvd, "rougeole": rougeole, "era5": era5,
+    "flotte_fantome": flotte_fantome, "cyber_kev": cyber_kev, "cyber_nvd": cyber_nvd, "rougeole": rougeole, "era5": era5,
     "proces": proces,
 })
