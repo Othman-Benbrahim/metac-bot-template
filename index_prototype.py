@@ -91,6 +91,8 @@ def collecter() -> int:
         if s.get("plan_actualite"):
             for u in s.get("plans_de_site") or []:
                 cibles.append((s["domaine"], u))
+    import random
+    random.shuffle(cibles)          # passage limité dans le temps : ordre tiré au hasard pour ne pas lire toujours les mêmes
     D.mkdir(parents=True, exist_ok=True)
     vus = set()
     if TITRES.exists():
@@ -101,7 +103,7 @@ def collecter() -> int:
     with httpx.Client(timeout=20, headers={"User-Agent": AGENT}, follow_redirects=True) as c, \
             TITRES.open("a", encoding="utf-8") as f:
         for domaine, u in cibles:
-            if time.time() - debut > 100 * 60:
+            if time.time() - debut > int(os.environ.get("COLLECTE_MINUTES") or 100) * 60:
                 print("Temps écoulé : arrêt propre (le reste au prochain passage)."); break
             hote = f"{urlparse(u).scheme}://{urlparse(u).netloc}"
             if hote not in robots:
@@ -140,9 +142,9 @@ def collecter() -> int:
     return 0
 
 
-async def keenable_tout() -> int:
+async def keenable_tout(requetes: str = "requetes.json", sortie: str = "keenable.json") -> int:
     import alphabet_recherche as ar
-    Q = json.loads((D / "requetes.json").read_text(encoding="utf-8"))["requetes"]
+    Q = json.loads((D / requetes).read_text(encoding="utf-8"))["requetes"]
     out = {}
     for q in Q:
         try:
@@ -158,11 +160,15 @@ async def keenable_tout() -> int:
                 res.append({"ligne": tete[:400], "url": m.group(0).rstrip(").,")})
         out[q["id"]] = {"resultats": res[:5]}
         await asyncio.sleep(1)
-    (D / "keenable.json").write_text(json.dumps(out, ensure_ascii=False, indent=0), encoding="utf-8")
+    (D / sortie).write_text(json.dumps(out, ensure_ascii=False, indent=0), encoding="utf-8")
     print(f"{len(out)} requêtes Keenable")
     return 0
 
 
 if __name__ == "__main__":
     mode = sys.argv[1]
-    raise SystemExit(collecter() if mode == "collecter" else asyncio.run(keenable_tout()))
+    if mode == "collecter":
+        raise SystemExit(collecter())
+    if mode == "keenable_v3":                       # banc index v3 (preenregistrements/index-v3.md)
+        raise SystemExit(asyncio.run(keenable_tout("v3/requetes.json", "v3/keenable.json")))
+    raise SystemExit(asyncio.run(keenable_tout()))

@@ -1,0 +1,50 @@
+name: "Banc : index propre contre Keenable"
+
+# preenregistrements/index-v3.md (2026-12-03). Tire les requêtes, rafraîchit l'index (45 min au plus, robots.txt
+# respecté), récupère les 5 premiers résultats Keenable, puis étiquette titres et requêtes avec le petit modèle
+# (domaine, note hors sujet). Aucun coût d'appel de modèle ; Keenable : 1 requête par question.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  banc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+      - run: uv sync --locked
+      - name: Requêtes
+        run: uv run python -u index_v3.py tirer
+        env:
+          METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
+      - name: Rafraîchir l'index
+        run: uv run python -u index_prototype.py collecter
+        env:
+          COLLECTE_MINUTES: "45"
+      - name: Keenable
+        run: uv run python -u index_prototype.py keenable_v3
+        env:
+          KEENABLE_API_KEY: ${{ secrets.KEENABLE_API_KEY }}
+      - name: Paquets du modèle (processeur seulement)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install "sentence-transformers==6.3.0" "transformers==5.25.1" httpx
+      - name: Étiquetage
+        run: python -u index_v3.py etiqueter
+      - name: Enregistrer
+        if: always()
+        run: |
+          git config user.name "alphabet-bot"
+          git config user.email "alphabet-bot@users.noreply.github.com"
+          git add -f registre/index-prototype/titres.jsonl registre/index-prototype/v3/ || true
+          git commit -m "Banc index v3 : requêtes, index rafraîchi, Keenable, étiquettes" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
