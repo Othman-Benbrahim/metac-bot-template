@@ -2,9 +2,10 @@ name: "Relevé airplanes.live (militaires et codes d'urgence, ombre)"
 
 # 0.10.354 : quatre requêtes toutes les 6 heures à l'API d'airplanes.live (usage non commercial, sans clé) : militaires
 # (contrôle de couverture avec adsb.fi) et codes d'urgence 7700, 7600, 7500 ; comptes par pays. Rien de posté.
+# 2026-12-03 (décision de l'auteur) : airplanes.live refuse l'accès (403) à chaque passage depuis le 26 nov.
+# (13 refus, aucune donnée), sur GitHub comme sur le serveur Oracle. Refus respecté : horaire retiré, non transféré.
+# Workflow gardé en archive (lancement à la main seulement).
 on:
-  schedule:
-    - cron: "17 */6 * * *"
   workflow_dispatch:
 
 concurrency:
