@@ -29,7 +29,7 @@ echo "== Essai d'accès en écriture :"
 REPONSE=$(ssh -o BatchMode=yes -T github-depot 2>&1 || true)
 if printf '%s' "$REPONSE" | grep -q "successfully authenticated"; then
   echo "ACCÈS OK"
-  if git -C "$DEPOT" push --dry-run origin HEAD:main >/dev/null 2>&1; then echo "ÉCRITURE OK"
+  if git -C "$DEPOT" push --dry-run origin HEAD:refs/heads/essai-ecriture-serveur >/dev/null 2>&1; then echo "ÉCRITURE OK"
   else echo "ÉCRITURE REFUSÉE : vérifier la case « Allow write access »"; fi
 else
   echo "pas encore autorisée (normal tant que la clé n'est pas collée dans GitHub)"
