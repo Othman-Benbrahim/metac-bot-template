@@ -35,6 +35,11 @@ JEUX = {
     # détentions, saisies, procès, amendes ; 26/12/2024 → 14/06/2026.
     "21068580": {"nom": "flotte fantôme (actions occidentales, Bischoff)", "licence": "ODC-By 1.0",
                  "garder": (".xlsx",), "inspecter": (), "extraire": {}},
+    # Arraisonnements et détentions en mer par des États européens et les opérations navales de l'UE (IRINI, Atalanta),
+    # déc. 2024 → 3 déc. 2026 : 25 cas, base légale invoquée, réponse de l'État du pavillon, statut de sanction
+    # (veille du 3 déc., veille/semaine-2026-12-03.md). Licence lue dans les métadonnées au premier passage.
+    "24800401": {"nom": "flotte fantôme (arraisonnements et détentions en Europe, relevé juridique)", "licence": "voir métadonnées",
+                 "garder": (".csv", ".xlsx", ".json", ".md", ".txt"), "inspecter": (".zip",), "extraire": {}},
     # Contrôles d'internet en Asie centrale, 2020-2026 (Univ. d'État de Termez) : données OONI agrégées par mois.
     # Données dérivées d'OONI : CC BY-NC-SA 4.0 (usage non commercial) ; code : CC BY 4.0.
     "24097295": {"nom": "contrôles d'internet en Asie centrale (OONI, 2020-2026)", "licence": "CC BY-NC-SA 4.0 (données)",
@@ -104,7 +109,10 @@ def principal() -> int:
             time.sleep(PAUSE)
             version = (meta.get("metadata") or {}).get("version") or meta.get("revision")
             recent = (meta.get("links") or {}).get("latest")
-            print(f"Zenodo {num} — {jeu['nom']} : version {version}, publié {meta.get('created', '')[:10]}"
+            lic = ((meta.get("metadata") or {}).get("license") or {}).get("id") or "?"
+            if jeu["licence"] == "voir métadonnées":
+                jeu = {**jeu, "licence": lic}
+            print(f"Zenodo {num} — {jeu['nom']} : licence {lic}, version {version}, publié {meta.get('created', '')[:10]}"
                   + (f", dernière version : {recent}" if recent else ""))
             for f in meta.get("files") or []:
                 nom = f.get("key") or ""
