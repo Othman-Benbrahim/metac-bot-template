@@ -1,0 +1,258 @@
+{
+ "candidats": [
+  "HIE@5",
+  "RES@5",
+  "PRO@5"
+ ],
+ "contre_candidate": [
+  "RES@5"
+ ],
+ "mots": [
+  {
+   "carte": "HIE",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "2025-07-30 : reportage Reuters note que, historiquement depuis 2006 la majorité des dissidences du FOMC ont été exprimées par des présidents de banques fédérales régionales ; en juillet 2025 deux membres du Board des gouverneurs ont cependant formellement dissenti (Reuters, 2025-07-30).",
+   "objet": "rôle institutionnel (Governors vs Reserve Bank presidents) dans l'identité des dissidents FOMC",
+   "source": "Reuters (2025-07-30) ; Thornton & Wheelock (étude, DOI)",
+   "source_url": "https://www.reuters.com/world/us/fed-policy-decision-generates-most-governor-dissents-since-1993-2025-07-30/",
+   "date_consultation": "2026-12-03",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "article Reuters, ¶1",
+     "relation": "soutient",
+     "extrait": "since 2006, all dissents were cast by Reserve Bank presidents until July 2025 when two members of the Board of Governors formally dissented"
+    },
+    {
+     "localisation": "Thornton & Wheelock (étude), abstract",
+     "relation": "soutient",
+     "extrait": "Reserve Bank presidents accounted for a large share of dissents relative to Governors"
+    }
+   ],
+   "test": "pistolet",
+   "contre_observation": "Des épisodes récents (p.ex. juillet 2025) montrent que des gouverneurs peuvent aussi dissenter, ce qui atténue l'absolutisme d'une séparation stricte des rôles.",
+   "portee": "marginale",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un grand média d'information (Reuters) et une étude académique (Thornton & Wheelock) : origines et méthodes distinctes"
+   },
+   "source_urls": [
+    "https://www.reuters.com/world/us/fed-policy-decision-generates-most-governor-dissents-since-1993-2025-07-30/",
+    "https://doi.org/10.20955/r.96.213-227"
+   ]
+  },
+  {
+   "carte": "RES",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "2025-06 (FRBSF economic letter) : analyses empiriques montrent que des conditions économiques locales (p.ex. chômage régional) influencent les votes des présidents de Reserve Banks ; des analyses de réseau identifient asymétries et interactions entre membres influençant les dissidences.",
+   "objet": "topologie des liens et coalitions informelles au sein du FOMC (ponts, asymétries, effets d'apprentissage)",
+   "source": "FRBSF Economic Letter (2025-06) ; analyse de réseau (working paper, DOI)",
+   "source_url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2025/06/do-local-economic-conditions-influence-fomc-votes/",
+   "date_consultation": "2026-12-03",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "FRBSF Economic Letter, §2",
+     "relation": "soutient",
+     "extrait": "regional unemployment rates significantly influenced voting behavior"
+    },
+    {
+     "localisation": "working paper (network analysis), ¶2",
+     "relation": "soutient",
+     "extrait": "network analysis revealed strong asymmetries and both positive and negative interactions between members"
+    }
+   ],
+   "test": "pistolet",
+   "contre_observation": "Un résultat (mentionné dans les recherches) affirme l'absence d'exemples où un signal public de consensus a précédé précisément un unique dissident (affirmation négative sur la formation visible de coalitions).",
+   "portee": "marginale",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "un centre de recherche bancaire (FRBSF) et un working paper académique : producteurs distincts et méthodes différentes"
+   },
+   "source_urls": [
+    "https://www.frbsf.org/research-and-insights/publications/economic-letter/2025/06/do-local-economic-conditions-influence-fomc-votes/",
+    "https://doi.org/10.17863/cam.114228"
+   ]
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "La déclaration FOMC publiée le 2026-12-09 (14h EST) rapporte-t-elle exactement un vote dissident, et si oui, le dissident nommé est-il un président de Reserve Bank (présence d'un signal explicite d'identité dans l'annonce ou le communiqué de presse) ?",
+   "si_oui": "HIE@5",
+   "si_non": "RES@5",
+   "resolution": "consulter la déclaration officielle du FOMC du 2026-12-09 (communiqué à 14h EST) ou le compte rendu officiel publié 9–10 décembre 2026 ; la mention nominative du dissident dans ces documents déterminera si l'explication privilégiée relève du rôle institutionnel (HIE@5) ou d'un motif de réseau/local (RES@5).",
+   "justification": {
+    "oui": "la nomination explicite d'un président de Reserve Bank confirmerait directement le marqueur observable d'une hiérarchie de rôles expliquant la dissidence (HIE@5).",
+    "non": "l'absence d'un président nommé (p.ex. si le dissident est un governor ou si le communiqué signale une dissidence sans identité locale) or si le contexte met en avant divergences locales/coalitions, cela ferait pencher l'explication vers des mécanismes de réseau/coalition (RES@5)."
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "PRO@5": "[contredit] A7 : contre-observation substantielle sur une lecture f"
+ },
+ "etat": "[2026-12-03 | 7 jours] HIÉRARCHIE@5[f] + RÉSEAU@5[f]",
+ "disponible_le": "2026-12-03",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "Which FOMC voting positions (Federal Reserve Board governors versus Federal Reserve Bank presidents) cast single dissenting votes in FOMC policy decisions from 1990 through 2026?",
+   "executee": true,
+   "date_execution": "2026-12-03"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "In FOMC decisions 1990–2026, are single dissenting votes more often issued by regional Reserve Bank presidents than by Board governors?",
+   "executee": true,
+   "date_execution": "2026-12-03"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "Instances 1990–2026 where senior Fed officials publicly signaled consensus before a meeting but the final vote included exactly one dissent.",
+   "executee": true,
+   "date_execution": "2026-12-03"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@5"
+   ],
+   "requete": "Were single dissent votes in FOMC decisions 1990–2026 clustered by particular Reserve Banks or by identifiable affiliation/coalition patterns among voters?",
+   "executee": true,
+   "date_execution": "2026-12-03"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RES@5"
+   ],
+   "requete": "For FOMC votes with one dissenter between 1990 and 2026, do patterns suggest repeated dissents coming from the same regional banks or do dissents rotate across different banks?",
+   "executee": true,
+   "date_execution": "2026-12-03"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "RES@5"
+   ],
+   "requete": "Examples 1990–2026 where visible coalition lines or public factional statements existed but the final vote recorded only one dissenter.",
+   "executee": true,
+   "date_execution": "2026-12-03"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PRO@5"
+   ],
+   "requete": "What proportion of FOMC policy decisions between 1990 and 2026 recorded exactly one dissenting vote?",
+   "executee": true,
+   "date_execution": "2026-12-03"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PRO@5"
+   ],
+   "requete": "Is the incidence of exactly-one-dissent FOMC decisions higher during periods of small policy adjustments (e.g., ±25 bp) compared with periods of large changes, 1990–2026?",
+   "executee": true,
+   "date_execution": "2026-12-03"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PRO@5"
+   ],
+   "requete": "Instances 1990–2026 where economic indicators suggested a close policy choice yet the FOMC vote was unanimous rather than showing a single dissent.",
+   "executee": true,
+   "date_execution": "2026-12-03"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@5",
+    "RES@5"
+   ],
+   "requete": "For FOMC decisions with one dissenter from 1990–2026, is the identity of the dissenter better predicted by institutional role (governor vs regional president) or by affiliation patterns among Reserve Banks?",
+   "executee": true,
+   "date_execution": "2026-12-03"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@5",
+    "PRO@5"
+   ],
+   "requete": "Are single-dissenter outcomes 1990–2026 better explained by institution-level factors (which position cast the dissent) or by the baseline probability (proportion) of one-dissent outcomes in the policy regime?",
+   "executee": true,
+   "date_execution": "2026-12-03"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RES@5",
+    "PRO@5"
+   ],
+   "requete": "Does the occurrence of exactly one dissenter in FOMC votes 1990–2026 correspond more closely to network/coalition patterns among voters or to the historical baseline frequency of one-dissent decisions?",
+   "executee": true,
+   "date_execution": "2026-12-03"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "POLARITÉ@5 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "La réponse sera 'OUI' si et seulement si le communiqué officiel du FOMC publié le 9 décembre 2026 (14:00 EST) indique exactement un membre ayant voté contre la directive annoncée ; sinon 'NON'.",
+   "source_resolution": {
+    "emetteur": "Federal Reserve Board / FOMC",
+    "document": "FOMC statement and attached vote tally released 2026-12-09 (14:00 EST); minutes/procès‑verbaux officiels ou fiche de vote si disponible",
+    "regle_ambiguite": "utiliser le communiqué officiel et le tableau de répartition des voix joint ; en cas d'absence de vote avant 2026-12-10 la question se résout comme Zéro (selon le critère donné)."
+   },
+   "vue_exterieure": {
+    "frequence": 0.25236593059936907,
+    "classe_de_reference": "décisions du FOMC comptées selon le nombre de membres votant contre la directive de politique monétaire annoncée (nombre de dissidents), exprimées dans le vocabulaire officiel des procès‑verbaux/communiqués",
+    "source": "Register of FOMC decisions (Reuters compilation / historical register of FOMC vote tallies, Feb 1990–Oct 2026)",
+    "periode": "1990-2026",
+    "disponible_le": "2026-12-03",
+    "classe_alternative": null,
+    "motif_sans_alternative": "les autres extraits fournis ([R1],[R2]) donnent des comptages contradictoires ou partiels (ex. R2 liste 49 cas jusqu'en 2025 sans fournir le total comparable) ; aucun autre registre complet et vérifiable fourni ici pour recalculer proprement, donc je n'ai pas retenu d'alternative chiffrée.",
+    "ecart_critere": "identique : la classe compte précisément le même événement que le critère de résolution (nombre de membres votant contre, tel que rapporté dans les communiqués/procès‑verbaux officiels)."
+   }
+  }
+ ],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "RES@5",
+   "vers": "cible",
+   "extrait": "Single dissenting votes are more often issued by regional Reserve Bank presidents than by Board governors between 1990–2026.",
+   "source": ""
+  },
+  {
+   "instruction": "bloque",
+   "de": "HIE@5",
+   "extrait": "There are no instances where senior Fed officials publicly signaled consensus before a meeting but the final vote included exactly one dissent between 1990–2026.",
+   "source": ""
+  },
+  {
+   "instruction": "bloque",
+   "de": "PRO@5",
+   "extrait": "The trend continued in October 2026 with two dissenting votes from Governor Lisa Cook and Cleveland District Bank President Beth Hammack who preferred to raise the federal funds target range by 25 bps [6](https://sterlingcapital.com/cdn/An-Update-on-FOMC-Dissenting-Votes-Warsh-Edition-final.pdf#:~:text=%23%23%20The%20Sterling%20Capital%20VAULT,by%20current%20FRBKC%20President%20Schmid.).",
+   "source": "https://sterlingcapital.com/cdn/An-Update-on-FOMC-Dissenting-Votes-Warsh-Edition-final.pdf#:~:text=%23%23%20The%20Sterling%20Capital%20VAULT,by%20current%20FRBKC%20President%20Schmid."
+  }
+ ]
+}
