@@ -316,9 +316,8 @@ compartiments:
   - source: incidents recensés au Soudan (ViolationsWatch)
     statut: collecte
     adaptateur: violations:Sudan
-  - source: inflation alimentaire mensuelle en Égypte (PAM)
+  - source: "inflation alimentaire mensuelle en Égypte (PAM) — non branché : l'Égypte n'est pas couverte par la source des prix alimentaires (2026-12-03)"
     statut: fermee
-    note: "non branché : l'Égypte n'est pas couverte par la source des prix alimentaires (2026-12-03)"
   - source: sévérité de la crise humanitaire au Soudan (ACAPS, INFORM)
     statut: collecte
     adaptateur: acaps:SD

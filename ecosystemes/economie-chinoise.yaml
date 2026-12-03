@@ -364,10 +364,9 @@ compartiments:
     statut: collecte
     fichier: gdelt_bq.py
     adaptateur: gestes:USA:CHN
-  - source: listes de sanctions visant la Chine
+  - source: "listes de sanctions visant la Chine — non branché : les listes de sanctions collectées (UE, ONU) ne désignent pas la Chine (2026-12-03)"
     statut: fermee
     fichier: collecte_sanctions.py
-    note: "non branché : les listes de sanctions collectées (UE, ONU) ne désignent pas la Chine (2026-12-03)"
 - id: eau_fleuves
   geopolitique:
     pays: [CHN]

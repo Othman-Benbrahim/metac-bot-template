@@ -339,10 +339,9 @@ compartiments:
     vitesse: années à décennies
     taille: macro
   traces:
-  - source: étendue quotidienne de la banquise arctique (NSIDC)
+  - source: "étendue quotidienne de la banquise arctique (NSIDC) — non branché : robots.txt de la NSIDC refuse la collecte (2026-12-03)"
     statut: fermee
     fichier: collecte_series_publiques.py
-    note: "non branché : robots.txt de la NSIDC refuse la collecte (2026-12-03)"
   - source: nombre quotidien de taches solaires (GFZ Potsdam)
     statut: collecte
     fichier: collecte_series_publiques.py

@@ -19,7 +19,7 @@ compartiments:
       - {nom: "le stock de carbone de l'atmosphère", taille: "macro", espace: "planète", vitesse: "décennie", organisation: "chimique", facette: "non_humain"}
     niveau: {espace: "planète", temps: "décennies à millénaires", vitesse: "décennie", taille: "micro à macro"}
     traces:
-      - {source: "concentrations mensuelles de dioxyde de carbone (NOAA GML, Mauna Loa), variation sur un an", statut: "fermee", note: "non branché : robots.txt de la NOAA GML refuse la collecte (2026-12-03)"}
+      - {source: "concentrations mensuelles de dioxyde de carbone (NOAA GML, Mauna Loa), variation sur un an — non branché : robots.txt de la NOAA GML refuse la collecte (2026-12-03)", statut: "fermee"}
   - id: "azote"
     nom: "Azote (air, sols, engrais, eaux)"
     organisation: "chimique"
