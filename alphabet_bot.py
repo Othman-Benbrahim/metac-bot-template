@@ -1287,7 +1287,7 @@ def depense_depuis(depuis: str | None) -> float:
     return tot
 
 
-def noter_couts_etapes(mode: str, rapports: list) -> None:
+def noter_couts_etapes(mode: str, rapports: list, controle: dict | None = None) -> None:
     """2026-12-01 (demande de l'auteur) : une ligne par passage dans registre/couts-etapes.jsonl, avec appels, jetons
     et coût estimé par étape et par modèle (traceur litellm). Comptabilité seule ; les moteurs de recherche hors
     litellm n'y sont pas (leur usage est dans le journal des passages, « recherche_usage »)."""
@@ -1297,9 +1297,13 @@ def noter_couts_etapes(mode: str, rapports: list) -> None:
             return
         maintenant = datetime.now(timezone.utc)
         with open(ap.registre_ecrivable() / "couts-etapes.jsonl", "a", encoding="utf-8", newline="\n") as f:
+            with am._VERROU:                      # 2026-12-03 : ajouts en double de forecasting_tools écartés
+                doublons = {k: round(v, 5) for k, v in am.DOUBLONS_EVITES.items()}
+                am.DOUBLONS_EVITES.update({"appels": 0, "cout_usd": 0.0})
             f.write(json.dumps({"date": maintenant.date().isoformat(), "horodatage": maintenant.isoformat(timespec="seconds"),
                                 "mode": mode, "questions": sum(not isinstance(r, BaseException) for r in rapports),
-                                "version_bot": ap.VERSION_BOT, "etapes": etapes}, ensure_ascii=False) + "\n")
+                                "version_bot": ap.VERSION_BOT, "etapes": etapes, "doublons_evites": doublons,
+                                "controle_budget": controle}, ensure_ascii=False) + "\n")
         for e in etapes[:8]:
             print(f"    {e['cout_usd']:.4f} $  {e['appels']:>3} appels  {e['etape']}  ({e['modele']})")
     except Exception as e_:
@@ -1523,18 +1527,30 @@ if __name__ == "__main__":
     if reste_budget is not None:
         from forecasting_tools import MonetaryCostManager
 
+        gestion = {}
+
         async def _tout():
-            with MonetaryCostManager(reste_budget):
-                return await bot.forecast_questions(lot, return_exceptions=True)
+            with MonetaryCostManager(reste_budget) as cm_:
+                gestion["cm"] = cm_
+                r_ = await bot.forecast_questions(lot, return_exceptions=True)
+                await asyncio.sleep(1)           # 2026-12-03 : laisser arriver les derniers rappels de coût
+                return r_
         rapports = asyncio.run(_tout())
     else:
+        gestion = {}
         rapports = asyncio.run(bot.forecast_questions(lot, return_exceptions=True))
+    controle = None
+    if gestion.get("cm") is not None:            # 2026-12-03 : un rappel perdu ou en retard se verrait ici
+        s_q = sum(float(getattr(r, "price_estimate", 0) or 0) for r in rapports if not isinstance(r, BaseException))
+        controle = {"somme_questions": round(s_q, 5), "compteur_passage": round(float(gestion["cm"].current_usage or 0), 5)}
+        if controle["compteur_passage"] > 0 and abs(controle["compteur_passage"] - s_q) > 0.1 * controle["compteur_passage"]:
+            print(f"⚠️  coûts : somme des questions {s_q:.4f} $ ≠ compteur du passage {controle['compteur_passage']:.4f} $")
     bot.log_report_summary(rapports, raise_errors=False)
     for a_ in echecs_noter(lot, rapports):
         print(a_)
     cout_passage = noter_couts(args.mode, rapports, lot)
     print(f"💶  Coût estimé du passage : {cout_passage} $")
-    noter_couts_etapes(args.mode, rapports)
+    noter_couts_etapes(args.mode, rapports, controle)
     texte, code = bilan(rapports, lignes_registre()[avant:], not args.sans_publier, lignes_autres()[avant_autres:])
     print(texte)
     ch = getattr(bot, "_chaine_", None)
