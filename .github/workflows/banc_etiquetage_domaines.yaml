@@ -6,8 +6,8 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: "2 = banc v2 ; tout = étiqueter tout l'index (étape 3)"
-        default: "tout"
+        description: "2 = banc v2 ; tout = étape 3 (titres proposés) ; couverture = le modèle lit tous les titres"
+        default: "couverture"
 
 permissions:
   contents: write
@@ -30,12 +30,13 @@ jobs:
           case "${{ inputs.version }}" in
             1) python -u etiquetage_domaines.py calculer ;;
             tout) python -u etiquetage_domaines.py calculer_tout ;;
+            couverture) python -u etiquetage_domaines.py calculer_couverture ;;
             *) python -u etiquetage_domaines.py calculer_v2 ;;
           esac
       - name: Enregistrer
         run: |
           git config user.name "alphabet-bot"
           git config user.email "alphabet-bot@users.noreply.github.com"
-          git add -f registre/index-prototype/domaines/decisions.json registre/index-prototype/domaines-v2/decisions.json registre/index-prototype/profils/ || true
+          git add -f registre/index-prototype/domaines/decisions.json registre/index-prototype/domaines-v2/decisions.json registre/index-prototype/profils/ registre/index-prototype/profils-v2/ || true
           git commit -m "Banc étiquetage par grands domaines : décisions" || exit 0
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done

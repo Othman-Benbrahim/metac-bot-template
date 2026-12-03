@@ -46,3 +46,17 @@ faible pour être utilisé tel quel.
 Lecture (pas une mesure) : le classement par **part** des titres d'un site favorise des sites peu fournis et
 atypiques (dépôt universitaire, site de modèles d'IA, sites de la Fed en « climat ») ; et un sixième seulement de
 l'index est étiqueté, ce qui laisse trop peu de titres par site.
+
+## Version 2 : couverture complète (préenregistrement, 2026-12-03, 7 h 40 ; décision de l'auteur, 7 h 22 : « tu peux continuer »)
+Écrit avant l'étiquetage et tout calcul de profil. Deux changements, tirés du premier contrôle :
+- **Couverture** (`calculer_couverture`) : le modèle lit **tous** les titres de l'index nettoyé (117 052, même
+  nettoyage que l'index v2), y compris ceux où la mécanique ne propose rien, et donne à chacun son domaine le plus
+  proche (parmi 18) et sa famille la plus proche (parmi 20), avec les descriptions v2. Plus de proposition par la
+  mécanique. Déclaré : la justesse titre par titre de cette règle n'est **pas mesurée** (elle devrait être plus faible
+  que le tri des propositions, environ 80 %) ; on mesure directement ce qui sert, les profils.
+- **Volume** : un site n'a un profil que s'il a au moins 100 titres ; une source de tête doit avoir au moins 30
+  titres dans la case (au lieu de 30 et 10). Classement inchangé : part des titres du site dans la case.
+Contrôle identique (10 sources de tête + 5 leurres par case ayant au moins 5 sources, graine 20261217, nouveau
+contrôleur à l'aveugle, même consigne) ; **critère identique** (au moins 75 % des cases avec ≥ 80 % de têtes
+pertinentes, et têtes ≥ leurres + 30 points). Un seul passage. Workflow « Banc : étiquetage par grands domaines »,
+valeur « couverture ».

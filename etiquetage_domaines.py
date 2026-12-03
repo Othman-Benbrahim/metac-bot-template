@@ -327,9 +327,11 @@ MIN_TITRES_SITE, MIN_TITRES_CASE, TOP, LEURRES = 30, 10, 10, 5
 GRAINE_PROFILS = 20261216
 
 
-def profils() -> int:
+def profils(P: Path = P, fichier: str = "etiquettes-domaines.jsonl", min_site: int = None, min_case: int = None) -> int:
     from collections import Counter, defaultdict
-    L = [json.loads(l) for l in (P / "etiquettes-domaines.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+    min_site = min_site or MIN_TITRES_SITE
+    min_case = min_case or MIN_TITRES_CASE
+    L = [json.loads(l) for l in (P / fichier).read_text(encoding="utf-8").splitlines() if l.strip()]
     n_site = Counter(x["site"] for x in L if x["domaines"] or x["famille"])
     cases = defaultdict(Counter)
     for x in L:
@@ -339,20 +341,20 @@ def profils() -> int:
             cases[("famille", x["famille"])][x["site"]] += 1
     out = {}
     for (ty, k), c in sorted(cases.items()):
-        elig = [s for s in n_site if n_site[s] >= MIN_TITRES_SITE]
+        elig = [s for s in n_site if n_site[s] >= min_site]
         part = {s: c[s] / n_site[s] for s in elig}
-        top = sorted([s for s in elig if c[s] >= MIN_TITRES_CASE], key=lambda s: (-part[s], s))[:TOP]
+        top = sorted([s for s in elig if c[s] >= min_case], key=lambda s: (-part[s], s))[:TOP]
         out[f"{ty}:{k}"] = {"top": [{"site": s, "part": round(part[s], 3), "titres": c[s]} for s in top],
                             "sites_eligibles": len(elig)}
     (P / "profils.json").write_text(json.dumps({"sites": dict(n_site.most_common()), "cases": out},
                                                ensure_ascii=False, indent=0), encoding="utf-8")
-    print(f"{len(n_site)} sites ; {sum(1 for v in n_site.values() if v >= MIN_TITRES_SITE)} avec au moins "
-          f"{MIN_TITRES_SITE} titres étiquetés ; cases avec au moins 5 sources : "
+    print(f"{len(n_site)} sites ; {sum(1 for v in n_site.values() if v >= min_site)} avec au moins "
+          f"{min_site} titres étiquetés ; cases avec au moins 5 sources : "
           f"{sum(1 for v in out.values() if len(v['top']) >= 5)} / {len(out)}")
     return 0
 
 
-def controle() -> int:
+def controle(P: Path = P, graine: int = GRAINE_PROFILS, min_site: int = None) -> int:
     """Fichier aveugle : pour chaque case (domaine ou famille) ayant au moins 5 sources, ses sources de tête mêlées à
     LEURRES sources tirées au hasard parmi les sites éligibles ; 3 titres du site tirés au hasard (sans regarder les
     étiquettes) pour aider à le reconnaître."""
@@ -362,8 +364,8 @@ def controle() -> int:
         if l.strip():
             x = json.loads(l)
             titres_site.setdefault(x["domaine"], []).append(x["titre"])
-    elig = sorted(s for s, n in R["sites"].items() if n >= MIN_TITRES_SITE)
-    h = random.Random(GRAINE_PROFILS)
+    elig = sorted(s for s, n in R["sites"].items() if n >= (min_site or MIN_TITRES_SITE))
+    h = random.Random(graine)
     av, cles = [], []
     for case, v in sorted(R["cases"].items()):
         top = [x["site"] for x in v["top"]]
@@ -382,7 +384,7 @@ def controle() -> int:
     return 0
 
 
-def noter_profils() -> int:
+def noter_profils(P: Path = P) -> int:
     from collections import defaultdict
     J = {j["i"]: j for j in json.loads((P / "controle-jugements.json").read_text(encoding="utf-8"))}
     K = {k["i"]: k["role"] for k in json.loads((P / "controle-cles.json").read_text(encoding="utf-8"))}
@@ -404,7 +406,55 @@ def noter_profils() -> int:
     return 0
 
 
+# --------------------------------------------------------------------------- couverture (2026-12-03, 7 h 30)
+# preenregistrements/profils-sources.md, « version 2 ». Le modèle lit TOUS les titres de l'index (même ceux où la
+# mécanique ne propose rien) et donne à chacun son domaine le plus proche et sa famille la plus proche. Profils plus
+# exigeants sur le volume : site d'au moins 100 titres, au moins 30 titres dans la case.
+P3 = D / "profils-v2"
+MIN_SITE_V2, MIN_CASE_V2, GRAINE_PROFILS_V2 = 100, 30, 20261217
+
+
+def calculer_couverture() -> int:
+    import numpy as np
+    from sentence_transformers import SentenceTransformer
+    sys.path.insert(0, ".")
+    from index_recherche import normaliser, titre_valable
+    vus, T, vus_t = set(), [], set()
+    for l in (D / "titres.jsonl").read_text(encoding="utf-8").splitlines():
+        if l.strip():
+            x = json.loads(l)
+            cle = normaliser(x["titre"])
+            if x["url"] not in vus and cle not in vus_t and titre_valable(x["titre"]):   # même nettoyage que l'index v2
+                vus_t.add(cle)
+                vus.add(x["url"])
+                T.append(x)
+    desc = json.loads((C2 / "descriptions.json").read_text(encoding="utf-8"))
+    m = SentenceTransformer(MODELE, device="cpu")
+    V = {cle: (list(desc[cle]), [m.encode(desc[cle][k], normalize_embeddings=True) for k in desc[cle]])
+         for cle in ("domaines", "familles")}
+    P3.mkdir(parents=True, exist_ok=True)
+    with (P3 / "etiquettes.jsonl").open("w", encoding="utf-8") as f:
+        for a in range(0, len(T), 4096):
+            lot = T[a:a + 4096]
+            t = m.encode([x["titre"][:300] for x in lot], normalize_embeddings=True, batch_size=128,
+                         show_progress_bar=False)
+            res = {}
+            for cle, (noms, vs) in V.items():
+                S = np.stack([(t @ v.T).max(1) for v in vs], 1)
+                res[cle] = ([noms[j] for j in S.argmax(1)], S.max(1))
+            for i, x in enumerate(lot):
+                f.write(json.dumps({"url": x["url"], "site": x["domaine"], "domaines": [res["domaines"][0][i]],
+                                    "famille": res["familles"][0][i], "sim": round(float(res["domaines"][1][i]), 3)},
+                                   ensure_ascii=False) + "\n")
+            print(f"{a + len(lot)} / {len(T)}", flush=True)
+    return 0
+
+
 if __name__ == "__main__":
     raise SystemExit({"preparer": preparer, "calculer": calculer, "noter": noter, "preparer_v2": preparer_v2,
                      "calculer_v2": calculer_v2, "noter_v2": lambda: noter(C2), "calculer_tout": calculer_tout,
-                     "profils": profils, "controle": controle, "noter_profils": noter_profils}[sys.argv[1]]())
+                     "profils": profils, "controle": controle, "noter_profils": noter_profils,
+                     "calculer_couverture": calculer_couverture,
+                     "profils_v2": lambda: profils(P3, "etiquettes.jsonl", MIN_SITE_V2, MIN_CASE_V2),
+                     "controle_v2": lambda: controle(P3, GRAINE_PROFILS_V2, MIN_SITE_V2),
+                     "noter_profils_v2": lambda: noter_profils(P3)}[sys.argv[1]]())
