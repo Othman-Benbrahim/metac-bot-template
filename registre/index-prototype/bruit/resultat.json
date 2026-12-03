@@ -1,0 +1,28 @@
+{
+ "passe_le": "2026-12-03T07:20+00:00",
+ "n": 300,
+ "bruit": 107,
+ "utiles": 193,
+ "L": {
+  "bruit_retire": 0.0187,
+  "utiles_retires": 0.0,
+  "utiles_retires_n": 0,
+  "proprete_apres": 0.6477,
+  "atteint": false
+ },
+ "M": {
+  "bruit_retire": 0.5047,
+  "utiles_retires": 0.1192,
+  "utiles_retires_n": 23,
+  "proprete_apres": 0.7623,
+  "atteint": false
+ },
+ "L+M": {
+  "bruit_retire": 0.514,
+  "utiles_retires": 0.1192,
+  "utiles_retires_n": 23,
+  "proprete_apres": 0.7658,
+  "atteint": false
+ },
+ "proprete_avant": 0.6433
+}
