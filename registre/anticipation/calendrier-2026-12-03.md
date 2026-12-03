@@ -4,6 +4,7 @@
 |---|---|---|
 | 2026-12-05 | élection | 2026 Gambian presidential election |
 | 2026-12-06 | élection | Referendum on the Act on Intervention Measures for the Development of Slovenia |
+| 2026-12-09 | élection | Q142365550 |
 | 2026-12-09 | banque centrale | réunion du FOMC (Réserve fédérale) |
 | 2026-12-09 | statistique | China CPI inflation |
 | 2026-12-09 | statistique | China PPI producer prices |
@@ -15,7 +16,9 @@
 | 2026-12-15 | statistique | prix_logements |
 | 2026-12-15 | statistique | production_industrielle |
 | 2026-12-15 | statistique | ventes_detail |
+| 2026-12-16 | élection | 2026 Dominican general election |
 | 2026-12-20 | élection | Q141795924 |
+| 2026-12-27 | élection | Next Serbian presidential election |
 | 2026-12-27 | statistique | profits_industriels |
 | 2026-12-31 | élection | Next Fijian general election |
 | 2026-12-31 | statistique | pmi |
@@ -41,6 +44,7 @@
 | 2027-01-01 | élection | 2027 Colombian regional and municipal elections |
 | 2027-01-01 | élection | 2027 Salvadoran presidential election |
 | 2027-01-01 | élection | Q141648615 |
+| 2027-01-01 | élection | Q142338199 |
 | 2027-01-01 | élection | 2027 Angolan parliamentary election |
 | 2027-01-01 | élection | next Andorran parliamentary election |
 | 2027-01-16 | élection | 2027 Nigerian general election |
