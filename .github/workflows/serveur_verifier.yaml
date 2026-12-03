@@ -1,0 +1,40 @@
+name: "Serveur Oracle : vérifier l'accès"
+
+# Plan de délocalisation (claude/moteur-recherche-decisions-2026-12-03.md, projet). Premier contact : se connecte à la
+# machine Oracle par SSH, affiche système, mémoire, disque et processeur, puis se déconnecte. N'installe rien.
+# Secrets : ORACLE_HOTE (adresse IP publique), ORACLE_CLE_SSH (clé privée de la machine). Utilisateur : ubuntu.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Clé d'accès (jamais affichée)
+        env:
+          CLE: ${{ secrets.ORACLE_CLE_SSH }}
+          HOTE: ${{ secrets.ORACLE_HOTE }}
+        run: |
+          test -n "$CLE" || { echo "Secret ORACLE_CLE_SSH absent"; exit 1; }
+          test -n "$HOTE" || { echo "Secret ORACLE_HOTE absent"; exit 1; }
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$CLE" | tr -d '\r' > ~/.ssh/oracle && chmod 600 ~/.ssh/oracle
+          ssh-keyscan -T 15 "$HOTE" >> ~/.ssh/known_hosts 2>/dev/null || true
+      - name: Connexion et état de la machine
+        env:
+          HOTE: ${{ secrets.ORACLE_HOTE }}
+        run: |
+          ssh -i ~/.ssh/oracle -o StrictHostKeyChecking=accept-new -o ConnectTimeout=20 ubuntu@"$HOTE" '
+            echo "== système"; lsb_release -ds 2>/dev/null || cat /etc/os-release | head -2; uname -m
+            echo "== processeur"; nproc
+            echo "== mémoire"; free -h | head -2
+            echo "== disque"; df -h / | tail -1
+            echo "== en route depuis"; uptime -p
+          '
+      - name: Effacer la clé du runner
+        if: always()
+        run: rm -f ~/.ssh/oracle
