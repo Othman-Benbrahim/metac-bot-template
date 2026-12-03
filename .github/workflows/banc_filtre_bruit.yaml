@@ -1,0 +1,32 @@
+name: "Banc : filtre anti-bruit de l'index"
+
+# preenregistrements/filtre-bruit.md (2026-12-03). Catégorie « hors sujet » lue par le modèle de plongements, sur
+# l'échantillon de mesure et sur tout l'index. Aucun coût d'appel ; modèle seulement dans le runner (effacé à la fin).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  banc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Paquets du modèle (processeur seulement)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install "sentence-transformers==6.3.0" "transformers==5.25.1"
+      - name: Décisions
+        run: python -u filtre_bruit.py calculer
+      - name: Enregistrer
+        run: |
+          git config user.name "alphabet-bot"
+          git config user.email "alphabet-bot@users.noreply.github.com"
+          git add -f registre/index-prototype/bruit/decisions-M.json registre/index-prototype/bruit/index-decisions.jsonl
+          git commit -m "Banc filtre anti-bruit : décisions du modèle" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
