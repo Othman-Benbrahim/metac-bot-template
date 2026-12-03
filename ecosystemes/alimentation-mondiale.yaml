@@ -263,6 +263,26 @@ compartiments:
     statut: collecte
     fichier: collecte_meteo.py
     adaptateur: meteo:shanghai
+  - source: température maximale dans l'Iowa, ceinture du maïs (ERA5-Land, Copernicus)
+    statut: collecte
+    fichier: collecte_agro.py
+    adaptateur: era5:iowa
+  - source: température maximale au centre de l'Ukraine, grenier à blé (ERA5-Land)
+    statut: collecte
+    fichier: collecte_agro.py
+    adaptateur: era5:ukraine_centre
+  - source: température maximale dans la Pampa argentine (ERA5-Land)
+    statut: collecte
+    fichier: collecte_agro.py
+    adaptateur: era5:pampa
+  - source: pluie quotidienne au Mato Grosso, soja brésilien (ERA5-Land)
+    statut: collecte
+    fichier: collecte_agro.py
+    adaptateur: era5:mato_grosso:pluie_mm
+  - source: pluie quotidienne au Pendjab, blé et riz indiens (ERA5-Land)
+    statut: collecte
+    fichier: collecte_agro.py
+    adaptateur: era5:pendjab:pluie_mm
 - id: importateurs
   organisation: societe
   nom: Pays importateurs et ménages

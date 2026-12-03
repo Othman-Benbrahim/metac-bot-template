@@ -174,12 +174,22 @@ compartiments:
   - source: avis publics des agences de cybersécurité (CERT-FR et autres)
     statut: collecte
     fichier: collecte_rss.py
-  - source: failles réellement exploitées, date d'ajout et usage par des rançongiciels (catalogue KEV de la CISA)
+  - source: failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)
     statut: collecte
     fichier: collecte_cyber.py
-  - source: failles publiées par mois, dont critiques (NVD du NIST, API 2.0)
+    adaptateur: cyber_kev
+  - source: failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)
     statut: collecte
     fichier: collecte_cyber.py
+    adaptateur: cyber_kev:rancongiciel
+  - source: failles publiées par mois (NVD du NIST, API 2.0)
+    statut: collecte
+    fichier: collecte_cyber.py
+    adaptateur: cyber_nvd
+  - source: failles critiques publiées par mois (NVD du NIST ; note CVSS attribuée avec retard, derniers mois sous-comptés)
+    statut: collecte
+    fichier: collecte_cyber.py
+    adaptateur: cyber_nvd:critiques
 - id: plateformes
   nom: Plateformes et réseaux sociaux
   organisation: economie

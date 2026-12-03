@@ -104,6 +104,10 @@ compartiments:
   traces:
   - source: tableaux de bord publics de l'OMS et des agences nationales
     statut: a_brancher
+  - source: cas de rougeole cumulés de l'année aux États-Unis (CDC, relevé hebdomadaire)
+    statut: collecte
+    fichier: collecte_fred.py
+    adaptateur: rougeole
 - id: comportements
   nom: Comportements et confiance
   organisation: societe

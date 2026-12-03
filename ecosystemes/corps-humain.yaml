@@ -109,8 +109,10 @@ compartiments:
     vitesse: jours
     taille: micro à méso
   traces:
-  - source: ERA5-Land, températures maximales aux points suivis (collecte_agro.py)
-    statut: a_brancher
+  - source: température maximale au Pendjab, chaleur extrême (ERA5-Land, collecte_agro.py)
+    statut: collecte
+    fichier: collecte_agro.py
+    adaptateur: era5:pendjab
   - *id001
 - id: pollution
   nom: Pollution et corps (air, eau, substances chimiques)

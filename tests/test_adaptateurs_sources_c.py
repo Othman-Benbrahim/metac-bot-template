@@ -1,0 +1,41 @@
+"""Adaptateurs du lot C (2026-12-03) : séries lues dans un registre fabriqué, sans réseau."""
+from pathlib import Path
+
+import adaptateurs as ad
+import adaptateurs_sources_c  # noqa: F401  (inscrit ses adaptateurs)
+
+
+def _reg(tmp_path: Path) -> Path:
+    (tmp_path / "justsecurity").mkdir()
+    (tmp_path / "cyber-kev.csv").write_text("cve,date_ajout,editeur,rancongiciel\nA,2026-11-01,X,oui\nB,2026-11-01,Y,non\nC,2026-11-03,Z,non\n", encoding="utf-8")
+    (tmp_path / "cyber-nvd-mois.csv").write_text("mois,publiees,critiques\n2026-01,10,2\n2026-02,12,\n2999-01,99,9\n", encoding="utf-8")
+    (tmp_path / "rougeole-cdc.csv").write_text("jour,total\n2026-11-12,5412\n2026-11-19,5838\n", encoding="utf-8")
+    (tmp_path / "era5land-points.csv").write_text("point,jour,tmax,sol_0_7,sol_7_28,pluie_mm\niowa,2026-01-01,1.5,,,0.2\npampa,2026-01-01,30,,,0\n", encoding="utf-8")
+    (tmp_path / "justsecurity" / "proces.csv").write_text("affaire,depot,famille\na,2026-01-05,bloque\nb,2026-01-20,clos\nc,2026-03-02,bloque\n", encoding="utf-8")
+    return tmp_path
+
+
+def test_cyber_kev(tmp_path):
+    s = dict(ad.lire("cyber_kev", _reg(tmp_path)))
+    assert s["2026-11-01"] == 2 and s["2026-11-02"] == 0 and s["2026-11-03"] == 1
+    assert dict(ad.lire("cyber_kev:rancongiciel", tmp_path))["2026-11-01"] == 1
+
+
+def test_cyber_nvd_omet_le_mois_en_cours_et_les_vides(tmp_path):
+    _reg(tmp_path)
+    assert ad.lire("cyber_nvd", tmp_path) == [("2026-01-01", 10.0), ("2026-02-01", 12.0)]
+    assert ad.lire("cyber_nvd:critiques", tmp_path) == [("2026-01-01", 2.0)]
+
+
+def test_rougeole_et_era5(tmp_path):
+    _reg(tmp_path)
+    assert ad.lire("rougeole", tmp_path)[-1] == ("2026-11-19", 5838.0)
+    assert ad.lire("era5:iowa", tmp_path) == [("2026-01-01", 1.5)]
+    assert ad.lire("era5:iowa:pluie_mm", tmp_path) == [("2026-01-01", 0.2)]
+    assert ad.lire("era5:iowa:sol_0_7", tmp_path) == []
+
+
+def test_proces_mois_continus(tmp_path):
+    s = ad.lire("proces", _reg(tmp_path))
+    assert s[:3] == [("2026-01-01", 2.0), ("2026-02-01", 0.0), ("2026-03-01", 1.0)]
+    assert ad.lire("proces:bloque", tmp_path)[:3] == [("2026-01-01", 1.0), ("2026-02-01", 0.0), ("2026-03-01", 1.0)]

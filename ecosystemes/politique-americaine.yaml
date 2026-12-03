@@ -162,6 +162,14 @@ compartiments:
   - source: dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)
     statut: collecte
     adaptateur: tribunaux:cadc
+  - source: procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)
+    statut: collecte
+    fichier: collecte_justsecurity.py
+    adaptateur: proces
+  - source: procès où l'action du gouvernement est bloquée, par mois de dépôt (Just Security)
+    statut: collecte
+    fichier: collecte_justsecurity.py
+    adaptateur: proces:bloque
 - id: elections
   geopolitique:
     pays: [USA]
