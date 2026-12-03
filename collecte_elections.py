@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import json
 import os
 import sys
 import time
@@ -54,7 +55,7 @@ def lignes(corps: dict) -> list[dict]:
         iso, d = v("iso").upper(), v("date")[:10]
         if len(iso) != 2 or len(d) != 10:
             continue
-        out.append({"qid": v("e").rsplit("/", 1)[-1], "pays": iso, "date": d, "type": v("type"), "nom": v("eLabel")[:120]})
+        out.append({"qid": v("e").rsplit("/", 1)[-1], "pays": iso, "date": d, "type": v("type"), "nom": "".join(ch if ch >= " " else " " for ch in v("eLabel"))[:120]})
     return out
 
 
@@ -66,7 +67,11 @@ def interroger(c: httpx.Client, debut: date, fin: date) -> list[dict] | None:
                 time.sleep(20 * 2 ** essai)
                 continue
             r.raise_for_status()
-            return lignes(r.json())
+            # 2026-12-03 : Wikidata renvoie parfois un libellé contenant un caractère de contrôle brut, que le
+            # lecteur JSON strict refuse (« Invalid control character ») ; vu sur GitHub (1er déc.) et sur le serveur
+            # (3 déc.). Le nouvel essai finissait par passer, mais coûtait 20 s et pouvait tout faire échouer.
+            # strict=False accepte ces caractères à l'intérieur des chaînes ; le contenu n'est pas modifié.
+            return lignes(json.loads(r.text, strict=False))
         except (httpx.HTTPError, ValueError) as e:
             print(f"  {debut} → {fin} : {type(e).__name__}: {str(e)[:100]}")
             time.sleep(20 * 2 ** essai)
