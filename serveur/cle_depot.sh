@@ -25,9 +25,13 @@ git -C "$DEPOT" config user.email "alphabet-bot@users.noreply.github.com"
 echo "== CLÉ PUBLIQUE À COLLER DANS GITHUB (une seule ligne) :"
 cat "$CLE.pub"
 echo "== Essai d'accès en écriture :"
-if ssh -o BatchMode=yes -T github-depot 2>&1 | grep -q "successfully authenticated"; then
+# GitHub répond toujours avec un code d'erreur à « ssh -T » ; on lit donc le message, pas le code.
+REPONSE=$(ssh -o BatchMode=yes -T github-depot 2>&1 || true)
+if printf '%s' "$REPONSE" | grep -q "successfully authenticated"; then
   echo "ACCÈS OK"
-  git -C "$DEPOT" push --dry-run origin HEAD:main 2>&1 | tail -2 || true
+  if git -C "$DEPOT" push --dry-run origin HEAD:main >/dev/null 2>&1; then echo "ÉCRITURE OK"
+  else echo "ÉCRITURE REFUSÉE : vérifier la case « Allow write access »"; fi
 else
   echo "pas encore autorisée (normal tant que la clé n'est pas collée dans GitHub)"
+  printf '%s\n' "$REPONSE" | grep -v "^Warning" | head -2
 fi
