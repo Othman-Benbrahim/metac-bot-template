@@ -42,3 +42,27 @@ class Tests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestDoubleComptage(unittest.TestCase):
+    """2026-12-03 : forecasting_tools 0.3.5 compte deux fois chaque appel asynchrone (general_llm + rappel litellm).
+    Avec le traceur du bot installé, le compteur doit valoir le coût d'un seul appel. Hors ligne (réponse simulée)."""
+
+    def test_un_appel_compte_une_fois(self):
+        import asyncio
+        os.environ.setdefault("OPENAI_API_KEY", "sk-faux")
+        from forecasting_tools import GeneralLlm, MonetaryCostManager
+        import alphabet_modeles as am
+        am.installer_traceur()
+        am.etapes_et_vider()
+
+        async def _un():
+            llm = GeneralLlm(model="openai/gpt-4o", mock_response="Réponse simulée assez longue pour coûter. " * 40)
+            with MonetaryCostManager(10) as cm:
+                await llm.invoke("Dis bonjour")
+                await asyncio.sleep(0.5)
+                return cm.current_usage
+        compteur = asyncio.run(_un())
+        traces = sum(e["cout_usd"] for e in am.etapes_et_vider() if not e["etape"].startswith("coût direct"))
+        self.assertGreater(compteur, 0)
+        self.assertAlmostEqual(compteur, traces, delta=max(1e-6, 0.05 * compteur))

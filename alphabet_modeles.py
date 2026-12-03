@@ -175,6 +175,16 @@ def installer_traceur() -> None:
                 import sys as _sys
                 f = _sys._getframe(1)
                 fichier = f.f_code.co_filename.replace("\\", "/")
+                if fichier.endswith("general_llm.py"):
+                    # 2026-12-03 (décision de l'auteur, 10 h 26) : double comptage de forecasting_tools 0.3.5. Après un
+                    # appel asynchrone, general_llm ne voit pas encore le coût du rappel litellm (il arrive un instant
+                    # plus tard) et ajoute le coût lui-même ; le rappel l'ajoute ensuite une seconde fois. Mesuré :
+                    # compteur = 2,00 × la somme des appels (passages du 2 déc., 15 h 14 et 18 h 18) ; reproduit hors
+                    # ligne avec une réponse simulée. Cet ajout n'est donc pas compté (le rappel compte l'appel).
+                    with _VERROU:
+                        DOUBLONS_EVITES["appels"] += 1
+                        DOUBLONS_EVITES["cout_usd"] += float(cout or 0)
+                    return None
                 if fichier.endswith("exa_searcher.py"):
                     origine, modele = "recherche Exa (prix catalogue)", "exa"
                 elif fichier.endswith("monetary_cost_manager.py"):
@@ -196,6 +206,9 @@ def installer_traceur() -> None:
         _MCM.increase_current_usage_in_parent_managers = classmethod(_augmenter)
     except Exception:
         pass
+
+
+DOUBLONS_EVITES = {"appels": 0, "cout_usd": 0.0}     # ajouts en double de general_llm écartés (contrôle)
 
 
 def etapes_et_vider() -> list[dict]:
