@@ -54,6 +54,9 @@ POINTS = {
     "nouvelle_galles_du_sud": (-33.40, 147.50, "blé (Australie)"),
 }
 ETATS_USDM = {"CA": "Californie", "IA": "Iowa", "KS": "Kansas", "TX": "Texas", "NE": "Nebraska", "IL": "Illinois"}
+# 2026-12-03 : l'API des statistiques par État attend le code FIPS à deux chiffres (documentation du service web du
+# Drought Monitor) ; avec l'abréviation, elle répondait sans erreur mais vide : 0 semaine depuis la création.
+FIPS_USDM = {"CA": "06", "IA": "19", "KS": "20", "TX": "48", "NE": "31", "IL": "17"}
 
 
 # ------------------------------------------------------------------------------------------------------- ERA5-Land
@@ -97,6 +100,7 @@ def lire_sortie_cds(contenu: bytes) -> list[dict]:
     else:
         fichiers = [contenu.decode("utf-8")]
     par_temps: dict[str, dict] = {}
+    entetes: set[str] = set()
     for f in fichiers:
         for r in csv.DictReader(io.StringIO(f)):
             t = r.get("valid_time") or r.get("time") or r.get("date")
@@ -104,12 +108,20 @@ def lire_sortie_cds(contenu: bytes) -> list[dict]:
                 continue
             t = t.replace("T", " ")
             ligne = par_temps.setdefault(t, {"temps": t})
-            for court in VARIABLES.values():
-                if r.get(court) not in (None, ""):
+            for long_, court in VARIABLES.items():
+                # 2026-12-03 : l'humidité du sol n'a jamais été lue (colonnes vides au registre) ; on accepte aussi le
+                # nom long de la variable, et on montre les colonnes reçues si une variable demandée manque.
+                v = r.get(court) if r.get(court) not in (None, "") else r.get(long_)
+                if v not in (None, ""):
                     try:
-                        ligne[court] = float(r[court])
+                        ligne[court] = float(v)
                     except ValueError:
                         pass
+        entetes |= set(csv.DictReader(io.StringIO(f)).fieldnames or [])
+    manquent = [court for long_, court in VARIABLES.items() if court not in entetes and long_ not in entetes]
+    if manquent and entetes:
+        print(f"ERA5-Land : colonnes {sorted(manquent)} absentes de la sortie ({len(fichiers)} fichier(s), "
+              f"colonnes reçues : {sorted(entetes)[:15]})", flush=True)
     return [par_temps[t] for t in sorted(par_temps)]
 
 
@@ -191,17 +203,20 @@ def lire_usdm(js: list[dict], etat: str) -> list[list]:
 
 def collecter_usdm(c) -> int:
     import politesse
-    if not politesse.autorise(c, USDM_API.format(etat="CA", debut="1/1/2026", fin="1/2/2026")):
+    if not politesse.autorise(c, USDM_API.format(etat="06", debut="1/1/2026", fin="1/2/2026")):
         print("US Drought Monitor : robots.txt refuse, rien collecté")
         return 0
     lignes = []
     fin = date.today()
     for etat in ETATS_USDM:
-        url = USDM_API.format(etat=etat, debut="1/1/2005", fin=f"{fin.month}/{fin.day}/{fin.year}")
+        url = USDM_API.format(etat=FIPS_USDM[etat], debut="1/1/2005", fin=f"{fin.month}/{fin.day}/{fin.year}")
         try:
             r = c.get(url, headers={"Accept": "application/json"})
             r.raise_for_status()
-            lu = lire_usdm(r.json(), etat)
+            js = r.json()
+            lu = lire_usdm(js, etat)
+            if js and not lu:                                  # réponse non vide mais illisible : montrer ses champs
+                print(f"US Drought Monitor {etat} : {len(js)} lignes illisibles, champs {sorted(js[0])[:12]}", flush=True)
         except Exception as e:
             print(f"US Drought Monitor {etat} : {type(e).__name__}: {e}"[:300], flush=True)
             continue

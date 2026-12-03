@@ -34,6 +34,11 @@ AEROPORTS = "https://davidmegginson.github.io/ourairports-data/airports.csv"
 JETON_URL = "https://auth.opensky-network.org/auth/realms/opensky-network/protocol/openid-connect/token"
 VOLS = "https://opensky-network.org/api/flights/aircraft"
 CATEGORIES = {"Dictator Alert"}
+# 2026-12-03 : les crédits OpenSky s'épuisaient chaque jour vers la 133e lecture (sur 315 avions) ; le jour n'était
+# jamais marqué comme lu et rien n'était écrit depuis la création de la collecte. On lit désormais un sous-ensemble FIXE :
+# les PLAFOND premiers avions de la liste triée par code (le même chaque jour, donc des comptes comparables d'un jour à
+# l'autre). Les comptes portent sur ce sous-ensemble seulement.
+PLAFOND = 120
 SORTIE = Path("registre") / "avions-etat.csv"
 JOURS = Path("registre") / "avions-etat-jours.txt"
 UA = {"User-Agent": "alphabet-situationnel-bot/1.0 (recherche ; GitHub Othman-Benbrahim)"}
@@ -85,7 +90,8 @@ def principal() -> int:
         entete = {"Authorization": f"Bearer {r.json()['access_token']}"}
         debut = int(datetime(hier.year, hier.month, hier.day, tzinfo=timezone.utc).timestamp())
         vols, lus, coupe = [], 0, False
-        for h in liste:
+        print(f"Sous-ensemble fixe lu : {min(PLAFOND, len(liste))} avions sur {len(liste)} (crédits OpenSky).")
+        for h in liste[:PLAFOND]:
             rr = c.get(VOLS, params={"icao24": h, "begin": debut, "end": debut + 86399}, headers=entete)
             if rr.status_code == 429:
                 print(f"Crédits OpenSky épuisés après {lus} avions (attente demandée : "
