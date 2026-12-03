@@ -14,7 +14,11 @@ _ROBOTS: dict[str, RobotFileParser | None] = {}
 # refuse les robots d'exploration dans son robots.txt, mais sa politique d'accès (wikidata.org/wiki/Wikidata:Data_access)
 # le présente comme une interface pour les programmes : identité claire (UA ci-dessus), requêtes étroites, pas de rafale,
 # respect des réponses 429 (Retry-After). Condition de l'auteur : « dans la mesure, petit à petit » → `pause_api`.
-API_OFFICIELLES = {"https://query.wikidata.org": "Wikidata:Data_access (interface prévue pour les programmes)"}
+# 2026-12-03, 23 h 2x (décision de l'auteur, « exception documentée ») : même raisonnement pour Zenodo. Son robots.txt
+# refuse /api/ aux robots d'exploration, mais l'API REST est documentée pour les programmes (developers.zenodo.org).
+# Conditions : identité claire, quelques dépôts nommés à la main (collecte_zenodo.py), requêtes espacées, aucune rafale.
+API_OFFICIELLES = {"https://query.wikidata.org": "Wikidata:Data_access (interface prévue pour les programmes)",
+                   "https://zenodo.org": "API REST de Zenodo (developers.zenodo.org), dépôts nommés à la main seulement"}
 PAUSE_API = 10   # secondes entre deux requêtes à une interface officielle
 
 

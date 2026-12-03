@@ -3,7 +3,7 @@ l'auteur : « on exploite ces trois là »).
 
 Chaque jeu : numéro de dépôt Zenodo, fichiers à garder (petits), fichiers seulement à INSPECTER (archives trop lourdes
 pour le dépôt : on affiche leur contenu dans le journal, sans les enregistrer), licence notée. Rien n'entre dans le bot.
-robots.txt de Zenodo respecté (politesse.autorise) ; une requête toutes les 3 secondes.
+API de Zenodo : exception documentée dans politesse.py (décision de l'auteur, 2026-12-03) ; une requête toutes les 10 secondes.
 
 Registre : registre/zenodo/<numéro>/<fichier> et registre/zenodo/etat.json (date, taille et empreinte SHA-256 de chaque
 fichier gardé, version du dépôt).
@@ -28,7 +28,7 @@ import politesse
 REG = Path("registre") / "zenodo"
 ETAT = REG / "etat.json"
 API = "https://zenodo.org/api/records/{id}"
-PAUSE = 3
+PAUSE = 10                              # exception documentée (politesse.API_OFFICIELLES) : requêtes espacées
 
 JEUX = {
     # Actions occidentales contre la flotte fantôme russe (I. Bischoff, Discuss Data ; ODC-By 1.0) : arraisonnements,
