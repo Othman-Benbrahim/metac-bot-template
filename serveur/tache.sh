@@ -15,7 +15,7 @@ export PATH="$HOME/.local/bin:$PATH"
 exec 9>/tmp/alphabet-registre.lock
 flock 9
 
-{
+(
   echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) début de $NOM"
   cd "$DEPOT" || exit 1
   git fetch -q origin main && git reset -q --hard origin/main
@@ -45,7 +45,7 @@ flock 9
   fi
   echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) fin de $NOM (code $CODE)"
   exit $CODE
-} >> "$JOURNAL" 2>&1
+) >> "$JOURNAL" 2>&1
 CODE=$?
 tail -n 3000 "$JOURNAL" > "$JOURNAL.tmp" && mv "$JOURNAL.tmp" "$JOURNAL"
 exit $CODE
