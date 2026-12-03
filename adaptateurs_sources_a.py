@@ -96,8 +96,9 @@ def avions_al(reg: Path, pays: str = TOUS) -> list[tuple[str, float]]:
 
 
 def urgences(reg: Path, code: str = "7700", pays: str = TOUS) -> list[tuple[str, float]]:
-    """Aéronefs affichant un code d'urgence (7700 urgence, 7600 panne radio, 7500 détournement), moyenne par jour."""
-    return _par_jour_releves(ad._csv(reg, "urgences-airplaneslive.csv"), "airplaneslive-releves.txt", reg,
+    """Aéronefs affichant un code d'urgence (7700 urgence, 7600 panne radio, 7500 détournement), moyenne par jour.
+    2026-12-03 : source adsb.fi (/v2/sqk, relevé avec les militaires) ; airplanes.live refuse l'accès depuis le 26 nov."""
+    return _par_jour_releves(ad._csv(reg, "urgences-adsbfi.csv"), "urgences-adsbfi-releves.txt", reg,
                              lambda r: r["code"] == code and (pays == TOUS or r["pays"] == pays))
 
 

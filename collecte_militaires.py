@@ -18,6 +18,12 @@ Réserves : couverture inégale (récepteurs bénévoles, rares en Afrique et en
 militaires coupent leur transpondeur ; l'indicateur mesure ce qui est VISIBLE, et une hausse peut venir d'un nouveau
 récepteur. À lire en relatif (un pays contre lui-même), jamais en absolu.
 
+2026-12-03 (décision de l'auteur) : codes d'urgence du transpondeur, repris d'airplanes.live (refus 403 depuis le
+26 nov., respecté) : même source adsb.fi, point /v2/sqk/<code> pour 7700 (urgence), 7600 (panne radio), 7500
+(détournement) ; trois requêtes de plus, espacées d'au moins une seconde. Registre : registre/urgences-adsbfi.csv
+(releve, code, pays, appareils) et registre/urgences-adsbfi-releves.txt (relevés où les trois requêtes ont réussi).
+Un échec sur les codes d'urgence ne fait pas échouer le relevé des militaires.
+
     python collecte_militaires.py
 """
 from __future__ import annotations
@@ -26,6 +32,7 @@ import csv
 import json
 import os
 import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -36,6 +43,10 @@ FRONTIERES = ("https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ma
               "ne_50m_admin_0_countries.geojson")
 SORTIE = Path("registre") / "militaires-adsbfi.csv"
 RELEVES = Path("registre") / "militaires-adsbfi-releves.txt"
+API_SQK = "https://opendata.adsb.fi/api/v2/sqk/{}"
+CODES_URGENCE = ("7700", "7600", "7500")
+SORTIE_URG = Path("registre") / "urgences-adsbfi.csv"
+RELEVES_URG = Path("registre") / "urgences-adsbfi-releves.txt"
 UA = {"User-Agent": "alphabet-situationnel-bot/1.0 (recherche non commerciale ; GitHub Othman-Benbrahim ; donnees adsb.fi)"}
 
 
@@ -86,6 +97,23 @@ def compter(donnees: dict, polys: list) -> dict[str, int]:
     return {k: len(v) for k, v in vus.items()}
 
 
+def enregistrer_urgences(releve: str, urgences: dict[str, dict[str, int]]) -> None:
+    """Ajoute un relevé des codes d'urgence ; le relevé est noté réussi même s'il ne compte aucun appareil."""
+    SORTIE_URG.parent.mkdir(exist_ok=True)
+    neuf = not SORTIE_URG.exists()
+    with SORTIE_URG.open("a", encoding="utf-8", newline="") as fo:
+        w = csv.writer(fo)
+        if neuf:
+            w.writerow(["releve", "code", "pays", "appareils"])
+        for code in CODES_URGENCE:
+            for pays in sorted(urgences.get(code, {})):
+                w.writerow([releve, code, pays, urgences[code][pays]])
+    with RELEVES_URG.open("a", encoding="utf-8") as fo:
+        fo.write(releve + "\n")
+    print(f"{releve} : codes d'urgence " + ", ".join(f"{k} {sum(urgences.get(k, {}).values())}" for k in CODES_URGENCE)
+          + " (adsb.fi).")
+
+
 def principal() -> int:
     releve = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     with httpx.Client(headers=UA, timeout=60, follow_redirects=True) as c:
@@ -99,6 +127,19 @@ def principal() -> int:
         except Exception as e:
             print(f"Relevé impossible : {type(e).__name__}: {str(e)[:150]}")
             return 1
+        urgences: dict[str, dict[str, int]] | None = {}
+        for code in CODES_URGENCE:
+            time.sleep(1.2)                              # 1 requête par seconde au plus (conditions d'adsb.fi)
+            try:
+                ru = c.get(API_SQK.format(code))
+                ru.raise_for_status()
+                urgences[code] = compter(ru.json(), polys)
+            except Exception as e:
+                print(f"Codes d'urgence : relevé {code} impossible ({type(e).__name__}: {str(e)[:120]}) ; noté, non forcé.")
+                urgences = None
+                break
+    if urgences is not None:
+        enregistrer_urgences(releve, urgences)
     comptes = compter(donnees, polys)
     SORTIE.parent.mkdir(exist_ok=True)
     neuf = not SORTIE.exists()
