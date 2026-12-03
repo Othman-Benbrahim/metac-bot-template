@@ -39,3 +39,20 @@ def test_proces_mois_continus(tmp_path):
     s = ad.lire("proces", _reg(tmp_path))
     assert s[:3] == [("2026-01-01", 2.0), ("2026-02-01", 0.0), ("2026-03-01", 1.0)]
     assert ad.lire("proces:bloque", tmp_path)[:3] == [("2026-01-01", 1.0), ("2026-02-01", 0.0), ("2026-03-01", 1.0)]
+
+
+def test_ooni_asie_centrale_omet_les_mois_peu_mesures(tmp_path):
+    (tmp_path / "zenodo" / "24097295").mkdir(parents=True)
+    (tmp_path / "zenodo" / "24097295" / "blocking_country_month.csv").write_text(
+        "country,month,tested,confirmed,probable,unverifiable,blocked_share\n"
+        "KZ,2026-01,7,0,0,0,0.5\nKZ,2026-02,600,3,0,0,0.05\nUZ,2026-02,600,0,0,0,0.0\n", encoding="utf-8")
+    assert ad.lire("ooni_asie_centrale:KZ", tmp_path) == [("2026-02-01", 5.0)]
+
+
+def test_flotte_fantome_jusqu_a_la_mise_a_jour(tmp_path):
+    (tmp_path / "zenodo" / "21068580").mkdir(parents=True)
+    (tmp_path / "zenodo" / "21068580" / "jeu.csv").write_text(
+        "Actions,\nLast updated on: 22.03.2026.,\nNo.,Date,Name,result,sanctioned by EU\n"
+        "1,14.01.2026,A,Still seized,yes\n2,20.01.2026,B,Allowed to continue,no\nLegend: x,\n", encoding="utf-8")
+    assert ad.lire("flotte_fantome", tmp_path) == [("2026-01-01", 2.0), ("2026-02-01", 0.0), ("2026-03-01", 0.0)]
+    assert ad.lire("flotte_fantome:saisis", tmp_path)[0] == ("2026-01-01", 1.0)

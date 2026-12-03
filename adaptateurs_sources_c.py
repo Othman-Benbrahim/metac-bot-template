@@ -126,7 +126,25 @@ def flotte_fantome(reg: Path, filtre: str = TOUS) -> list[tuple[str, float]]:
     return out
 
 
+MIN_TESTS_OONI_AC = 50     # en dessous, la part mensuelle repose sur trop peu de mesures
+
+
+def ooni_asie_centrale(reg: Path, pays: str) -> list[tuple[str, float]]:
+    """Part mensuelle (en %) des domaines testés jugés bloqués (confirmés ou probables) dans un pays d'Asie centrale
+    (KZ, KG, TJ, TM, UZ), calculée par les auteurs de l'étude de l'Université d'État de Termez à partir des mesures
+    OONI (Zenodo 24097295, données CC BY-NC-SA 4.0), collecte_zenodo.py. Mois de moins de MIN_TESTS_OONI_AC domaines
+    testés omis. Sert aussi de contrôle croisé de notre série « ooni »."""
+    out = []
+    for r in _lignes(reg, "zenodo/24097295/blocking_country_month.csv"):
+        try:
+            if r.get("country") == pays.upper() and int(r.get("tested") or 0) >= MIN_TESTS_OONI_AC:
+                out.append((r["month"] + "-01", round(100 * float(r["blocked_share"]), 3)))
+        except (KeyError, ValueError):
+            continue
+    return sorted(out)
+
+
 ad.ADAPTATEURS.update({
-    "flotte_fantome": flotte_fantome, "cyber_kev": cyber_kev, "cyber_nvd": cyber_nvd, "rougeole": rougeole, "era5": era5,
+    "flotte_fantome": flotte_fantome, "ooni_asie_centrale": ooni_asie_centrale, "cyber_kev": cyber_kev, "cyber_nvd": cyber_nvd, "rougeole": rougeole, "era5": era5,
     "proces": proces,
 })

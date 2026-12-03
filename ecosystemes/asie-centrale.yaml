@@ -37,6 +37,27 @@ compartiments:
     temps: années
     vitesse: mois
     taille: macro
+  traces:
+  - source: part mensuelle de sites bloqués au Kazakhstan (mesures OONI, étude de l'Université d'État de Termez, 2020-2026)
+    statut: collecte
+    fichier: collecte_zenodo.py
+    adaptateur: ooni_asie_centrale:KZ
+  - source: part mensuelle de sites bloqués au Ouzbékistan (mesures OONI, étude de l'Université d'État de Termez, 2020-2026)
+    statut: collecte
+    fichier: collecte_zenodo.py
+    adaptateur: ooni_asie_centrale:UZ
+  - source: part mensuelle de sites bloqués au Kirghizistan (mesures OONI, étude de l'Université d'État de Termez, 2020-2026)
+    statut: collecte
+    fichier: collecte_zenodo.py
+    adaptateur: ooni_asie_centrale:KG
+  - source: part mensuelle de sites bloqués au Turkménistan (mesures OONI, étude de l'Université d'État de Termez, 2020-2026)
+    statut: collecte
+    fichier: collecte_zenodo.py
+    adaptateur: ooni_asie_centrale:TM
+  - source: part mensuelle de sites bloqués au Tadjikistan (mesures OONI, étude de l'Université d'État de Termez, 2020-2026)
+    statut: collecte
+    fichier: collecte_zenodo.py
+    adaptateur: ooni_asie_centrale:TJ
 - id: partenaires
   nom: Partenaires concurrents (Russie, Chine, États-Unis)
   organisation: geopolitique
