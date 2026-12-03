@@ -88,9 +88,9 @@ compartiments:
     taille: méso à macro
   traces:
   - source: listes de sanctions et d'entités visant la Chine
-    statut: collecte
+    statut: fermee
     fichier: collecte_sanctions.py
-    adaptateur: sanctions:CN
+    note: "non branché : les listes de sanctions collectées (UE, ONU) ne désignent pas la Chine (2026-12-03)"
   - source: nouveaux certificats des laboratoires d'IA (Cert Spotter)
     statut: collecte
     adaptateur: certificats
@@ -358,9 +358,9 @@ compartiments:
   - source: annonces publiques de contrôles d'exportation (ministère chinois du Commerce)
     statut: a_brancher
   - source: sanctions et listes visant la Chine
-    statut: collecte
+    statut: fermee
     fichier: collecte_sanctions.py
-    adaptateur: sanctions:CN
+    note: "non branché : les listes de sanctions collectées (UE, ONU) ne désignent pas la Chine (2026-12-03)"
 - id: detroit_relief
   geopolitique:
     pays: [CHN, TWN]

@@ -44,7 +44,7 @@ compartiments:
     elements: ["publications", "universités", "financements publics"]
     niveau: {espace: "mondial", temps: "années", vitesse: "mois à décennies", taille: "micro à macro"}
     traces:
-      - {source: "prépublications en apprentissage automatique par jour (arXiv cs.LG)", statut: "collecte", fichier: "collecte_series_publiques.py", adaptateur: "pub:arxiv_cs_lg"}
+      - {source: "prépublications en apprentissage automatique par jour (arXiv cs.LG)", statut: "fermee", fichier: "collecte_series_publiques.py", note: "non branché : robots.txt d'export.arxiv.org refuse la collecte (2026-12-03)"}
   - id: "developpement"
     nom: "Développement, essais et autorisation (de la découverte au produit)"
     organisation: "technique"

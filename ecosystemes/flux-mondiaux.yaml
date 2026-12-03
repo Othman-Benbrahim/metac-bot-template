@@ -98,9 +98,9 @@ compartiments:
     taille: méso à macro
   traces:
   - source: inflation alimentaire en Égypte, mensuelle
-    statut: collecte
+    statut: fermee
     fichier: collecte_prix_alimentaires.py
-    adaptateur: prix_alimentaires:EG
+    note: "non branché : l'Égypte n'est pas couverte par la source des prix alimentaires (2026-12-03)"
   - source: indice mondial des prix alimentaires, variation sur 12 mois (FRED)
     statut: collecte
     fichier: collecte_fred.py

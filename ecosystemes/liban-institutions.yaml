@@ -74,7 +74,7 @@ compartiments:
       - {nom: "la Banque du Liban", taille: "macro", espace: "pays", vitesse: "mois", organisation: "statut", facette: "collectif"}
     niveau: {espace: "pays", temps: "années de crise", vitesse: "mois", taille: "macro"}
     traces:
-      - {source: "sanctions visant des personnes et entités libanaises (listes publiques)", statut: "collecte", fichier: "collecte_sanctions.py", adaptateur: "sanctions:LB"}
+      - {source: "sanctions visant des personnes et entités libanaises (listes publiques)", statut: "fermee", fichier: "collecte_sanctions.py", note: "non branché : les listes de sanctions collectées ne désignent pas d'entités libanaises (2026-12-03)"}
   - id: "opinion_colere"
     geopolitique:
       pays: [LBN]

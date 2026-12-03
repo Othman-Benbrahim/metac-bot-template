@@ -140,11 +140,7 @@ branchements:
   compartiment: reserve_federale
   source: pages vues de l'article Fed (relevées pour les bancs)
   raison: l'attention du public sur la Réserve fédérale
-- adaptateur: prix_alimentaires:EG
-  fiche: alimentation-mondiale
-  compartiment: importateurs
-  source: inflation alimentaire mensuelle en Égypte (PAM)
-  raison: un grand importateur de céréales sous tension
+# 2026-12-03 : prix_alimentaires:EG retiré (l'Égypte n'est pas couverte par la source) ; trace fermée dans la fiche.
 - adaptateur: prix_alimentaires:NG
   fiche: dette-emergents
   compartiment: inflation_locale
