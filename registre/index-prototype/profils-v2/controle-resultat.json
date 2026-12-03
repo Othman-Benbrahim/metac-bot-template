@@ -1,0 +1,200 @@
+{
+ "cases": {
+  "domaine:alimentation_agriculture": {
+   "tete": 0.1,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "domaine:climat_environnement": {
+   "tete": 0.1,
+   "leurres": 0.4,
+   "n_tete": 10
+  },
+  "domaine:economie_entreprises": {
+   "tete": 0.8,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "domaine:energie_ressources": {
+   "tete": 0.5,
+   "leurres": 0.2,
+   "n_tete": 10
+  },
+  "domaine:finance_monnaie": {
+   "tete": 0.9,
+   "leurres": 0.2,
+   "n_tete": 10
+  },
+  "domaine:guerre_conflits": {
+   "tete": 0.8,
+   "leurres": 0.2,
+   "n_tete": 10
+  },
+  "domaine:justice_securite": {
+   "tete": 0.4,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "domaine:nucleaire": {
+   "tete": 0.0,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "domaine:numerique_medias": {
+   "tete": 0.2,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "domaine:politique_americaine": {
+   "tete": 0.6,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "domaine:politique_interieure": {
+   "tete": 0.9,
+   "leurres": 0.4,
+   "n_tete": 10
+  },
+  "domaine:relations_internationales": {
+   "tete": 0.5,
+   "leurres": 0.4,
+   "n_tete": 10
+  },
+  "domaine:religion_culture": {
+   "tete": 0.3,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "domaine:sante": {
+   "tete": 0.2,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "domaine:sciences_technologies": {
+   "tete": 0.8,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "domaine:societe": {
+   "tete": 0.4,
+   "leurres": 0.2,
+   "n_tete": 10
+  },
+  "domaine:sport_competitions": {
+   "tete": 0.7,
+   "leurres": 0.2,
+   "n_tete": 10
+  },
+  "domaine:transports_infrastructures": {
+   "tete": 0.1,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "famille:accord_conflit": {
+   "tete": 0.5,
+   "leurres": 0.2,
+   "n_tete": 10
+  },
+  "famille:accord_general": {
+   "tete": 0.0,
+   "leurres": 0.2,
+   "n_tete": 10
+  },
+  "famille:action_executive": {
+   "tete": 0.7,
+   "leurres": 0.2,
+   "n_tete": 10
+  },
+  "famille:autorisation_reglementaire": {
+   "tete": 0.5,
+   "leurres": 0.2,
+   "n_tete": 10
+  },
+  "famille:banque_centrale": {
+   "tete": 0.9,
+   "leurres": 0.2,
+   "n_tete": 10
+  },
+  "famille:climat_catastrophe": {
+   "tete": 0.2,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "famille:conflit_escalade": {
+   "tete": 0.8,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "famille:distinction_classement": {
+   "tete": 0.1,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "famille:election": {
+   "tete": 0.8,
+   "leurres": 0.4,
+   "n_tete": 10
+  },
+  "famille:entreprise": {
+   "tete": 0.5,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "famille:jalon_projet": {
+   "tete": 0.3,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "famille:justice": {
+   "tete": 0.4,
+   "leurres": 0.2,
+   "n_tete": 10
+  },
+  "famille:maintien": {
+   "tete": 0.0,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "famille:marche_prix": {
+   "tete": 1.0,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "famille:procedure_legislative": {
+   "tete": 0.7,
+   "leurres": 0.2,
+   "n_tete": 10
+  },
+  "famille:rencontre": {
+   "tete": 0.1,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "famille:sante_epidemie": {
+   "tete": 0.1,
+   "leurres": 0.2,
+   "n_tete": 10
+  },
+  "famille:sport": {
+   "tete": 0.7,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "famille:statistique_publiee": {
+   "tete": 0.1,
+   "leurres": 0.0,
+   "n_tete": 10
+  },
+  "famille:technologie_ia": {
+   "tete": 0.7,
+   "leurres": 0.0,
+   "n_tete": 10
+  }
+ },
+ "cases_tete_80": 9,
+ "n_cases": 38,
+ "tete_global": 0.4579,
+ "leurres_global": 0.1105,
+ "passe_le": "2026-12-03T06:45+00:00",
+ "atteint": false
+}

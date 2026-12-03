@@ -60,3 +60,17 @@ Contrôle identique (10 sources de tête + 5 leurres par case ayant au moins 5 s
 contrôleur à l'aveugle, même consigne) ; **critère identique** (au moins 75 % des cases avec ≥ 80 % de têtes
 pertinentes, et têtes ≥ leurres + 30 points). Un seul passage. Workflow « Banc : étiquetage par grands domaines »,
 valeur « couverture ».
+
+## Résultat de la version 2 (2026-12-03, 8 h 10 ; passage 47049888918 ; `registre/index-prototype/profils-v2/controle-resultat.json`)
+117 052 titres étiquetés ; 176 sites avec au moins 100 titres ; 38 cases sur 38 avec 10 sources de tête ; 570 paires
+jugées à l'aveugle. **Critère non atteint** : 9 cases sur 38 ont au moins 80 % de têtes pertinentes (il en fallait
+29). Têtes 45,8 % contre leurres 11,1 % (+35 points ; v1 : +31).
+- Utilisables (≥ 80 %) : marché-prix 100 %, finance 90 %, politique intérieure 90 %, banque centrale 90 %, économie-
+  entreprises 80 %, guerre 80 %, sciences-technologies 80 %, conflit-escalade 80 %, élections 80 % ; proches (70 %) :
+  sport (domaine et famille), décision de l'exécutif, procédure législative, technologie-IA.
+- Échouent nettement (≤ 20 %) : nucléaire 0 %, maintien 0 %, accord général 0 %, alimentation, climat, transports,
+  distinctions, rencontres, épidémies, statistiques 10 %, numérique-médias, santé, catastrophes 20 %.
+Lecture (pas une mesure) : les cases qui échouent sont surtout des sujets **où le registre n'a pas, ou presque pas, de
+source spécialisée** (nucléaire, santé, agriculture, climat) : le classement remonte alors des sites généralistes
+ou atypiques. Les cases qui tiennent sont celles où des sites spécialisés existent dans le registre (marchés, Fed,
+conflits, sport). La limite tient donc d'abord **aux sources disponibles**, plus qu'à l'étiquetage.
