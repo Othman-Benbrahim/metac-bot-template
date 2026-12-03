@@ -1,0 +1,11 @@
+# Planification des tâches transférées sur le serveur Oracle. SEULE source : ce fichier dans le dépôt.
+# Installé par serveur/planifier.sh, qui se relance lui-même chaque heure : modifier ce fichier sur GitHub suffit.
+# Heures en temps universel (UTC), comme les « cron » des workflows GitHub (le serveur est réglé en UTC).
+SHELL=/bin/bash
+PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
+
+# Mise à jour de cette planification depuis le dépôt (chaque heure)
+3 * * * *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/planifier.sh >/dev/null 2>&1
+
+# Failles logicielles (KEV de la CISA, NVD) — transférée le 2026-12-03 depuis collecte_cyber.yaml
+53 5 * * *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_cyber

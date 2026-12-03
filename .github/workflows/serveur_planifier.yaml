@@ -1,0 +1,33 @@
+name: "Serveur Oracle : planifier"
+
+# Installe sur le serveur la planification décrite dans serveur/crontab (script serveur/planifier.sh).
+# À lancer une fois : ensuite le serveur se remet à jour tout seul chaque heure depuis le dépôt.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  planifier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Accès au serveur (jamais affiché)
+        env:
+          CLE: ${{ secrets.ORACLE_CLE_SSH }}
+          HOTE: ${{ secrets.ORACLE_HOTE }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$CLE" | tr -d '\r' > ~/.ssh/oracle && chmod 600 ~/.ssh/oracle
+          ssh-keyscan -T 15 "$HOTE" >> ~/.ssh/known_hosts 2>/dev/null || true
+      - name: Planifier
+        env:
+          HOTE: ${{ secrets.ORACLE_HOTE }}
+        run: |
+          ssh -n -i ~/.ssh/oracle -o StrictHostKeyChecking=accept-new ubuntu@"$HOTE" '
+            cd ~/alphabet/metac-bot-template && git fetch -q origin main && git reset -q --hard origin/main
+            bash serveur/planifier.sh'
+      - name: Effacer l'accès du runner
+        if: always()
+        run: rm -f ~/.ssh/oracle

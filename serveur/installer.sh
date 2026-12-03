@@ -11,7 +11,7 @@ echo "== 1. Système : mises à jour et outils de base"
 sudo apt-get update -qq
 sudo apt-get -y -qq -o Dpkg::Options::=--force-confold upgrade
 sudo apt-get -y -qq install git curl jq build-essential ca-certificates >/dev/null
-sudo timedatectl set-timezone Europe/Paris || true
+sudo timedatectl set-timezone Etc/UTC || true   # même fuseau que les cron de GitHub
 
 echo "== 2. Outil uv et Python 3.11"
 if ! command -v uv >/dev/null 2>&1 && [ ! -x "$HOME/.local/bin/uv" ]; then
