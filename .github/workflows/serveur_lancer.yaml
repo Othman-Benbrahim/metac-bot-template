@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       tache:
-        description: "Nom de la tâche (fichier serveur/taches/<nom>.sh)"
+        description: "Nom de la tâche (fichier serveur/taches/<nom>.sh) ; plusieurs noms séparés par des espaces"
         required: true
         default: "collecte_cyber"
 
@@ -16,7 +16,7 @@ permissions:
 jobs:
   lancer:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 330
     steps:
       - name: Accès au serveur (jamais affiché)
         env:
@@ -31,12 +31,18 @@ jobs:
           HOTE: ${{ secrets.ORACLE_HOTE }}
           TACHE: ${{ github.event.inputs.tache }}
         run: |
-          case "$TACHE" in *[!a-z0-9_]*|"") echo "nom de tâche invalide"; exit 1;; esac
+          for t in $TACHE; do case "$t" in *[!a-z0-9_]*) echo "nom de tâche invalide : $t"; exit 1;; esac; done
+          [ -n "$TACHE" ] || exit 1
           ssh -n -i ~/.ssh/oracle -o StrictHostKeyChecking=accept-new -o ServerAliveInterval=30 ubuntu@"$HOTE" "
             cd ~/alphabet/metac-bot-template && git fetch -q origin main && git reset -q --hard origin/main
-            bash serveur/tache.sh $TACHE; code=\$?
-            echo '--- fin du journal ---'; tail -n 40 ~/alphabet/journaux/$TACHE.log
-            exit \$code"
+            bilan=''; echecs=0
+            for t in $TACHE; do
+              bash serveur/tache.sh \$t; c=\$?
+              echo; echo \"##### \$t (code \$c) : fin du journal\"; tail -n 25 ~/alphabet/journaux/\$t.log
+              bilan=\"\$bilan\n\$t : \$( [ \$c = 0 ] && echo réussie || echo ÉCHEC )\"; [ \$c = 0 ] || echecs=1
+            done
+            echo; echo '##### BILAN'; printf \"\$bilan\n\"
+            exit \$echecs"
       - name: Effacer l'accès du runner
         if: always()
         run: rm -f ~/.ssh/oracle
