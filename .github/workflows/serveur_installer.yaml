@@ -1,0 +1,52 @@
+name: "Serveur Oracle : installer"
+
+# Installe (ou remet à niveau) le serveur Oracle : système, Python 3.11, uv, code du dépôt, dépendances, clés.
+# Sans risque à relancer. Ne lance aucune automatisation. Script : serveur/installer.sh.
+# Les clés passent des secrets GitHub à ~/alphabet/secrets/env (droits 600, lisible par le seul utilisateur
+# ubuntu), par la connexion SSH chiffrée ; elles ne sont jamais écrites dans le dépôt ni affichées.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  installer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Clé d'accès (jamais affichée)
+        env:
+          CLE: ${{ secrets.ORACLE_CLE_SSH }}
+          HOTE: ${{ secrets.ORACLE_HOTE }}
+        run: |
+          test -n "$CLE" && test -n "$HOTE"
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$CLE" | tr -d '\r' > ~/.ssh/oracle && chmod 600 ~/.ssh/oracle
+          ssh-keyscan -T 15 "$HOTE" >> ~/.ssh/known_hosts 2>/dev/null || true
+      - name: Copier les clés sur le serveur (jamais affichées)
+        env:
+          HOTE: ${{ secrets.ORACLE_HOTE }}
+          TOUS: ${{ toJSON(secrets) }}
+        run: |
+          # Toutes les clés d'API, sauf l'accès au serveur lui-même et le jeton temporaire de GitHub.
+          python3 - > ~/env_serveur <<'PY'
+          import json, os, shlex
+          exclus = {"ORACLE_CLE_SSH", "ORACLE_HOTE", "github_token", "GITHUB_TOKEN"}
+          s = json.loads(os.environ["TOUS"])
+          for k in sorted(s):
+              if k not in exclus and s[k]:
+                  print(f"export {k}={shlex.quote(s[k])}")
+          PY
+          echo "clés préparées : $(grep -c '^export ' ~/env_serveur)"
+          ssh -i ~/.ssh/oracle -o StrictHostKeyChecking=accept-new ubuntu@"$HOTE" \
+            'umask 077; mkdir -p ~/alphabet/secrets; chmod 700 ~/alphabet/secrets; cat > ~/alphabet/secrets/env; chmod 600 ~/alphabet/secrets/env' < ~/env_serveur
+          rm -f ~/env_serveur
+      - name: Installer
+        env:
+          HOTE: ${{ secrets.ORACLE_HOTE }}
+        run: ssh -i ~/.ssh/oracle -o StrictHostKeyChecking=accept-new -o ServerAliveInterval=30 ubuntu@"$HOTE" 'bash -s' < serveur/installer.sh
+      - name: Effacer les clés du runner
+        if: always()
+        run: rm -f ~/.ssh/oracle ~/env_serveur
