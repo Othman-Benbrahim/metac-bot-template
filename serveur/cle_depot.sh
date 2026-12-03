@@ -16,7 +16,7 @@ Host github-depot
 CONF
   chmod 600 ~/.ssh/config
 fi
-ssh-keyscan -T 15 github.com >> ~/.ssh/known_hosts 2>/dev/null
+ssh-keyscan -T 15 github.com </dev/null >> ~/.ssh/known_hosts 2>/dev/null
 sort -u ~/.ssh/known_hosts -o ~/.ssh/known_hosts
 # Lecture par https (toujours possible), écriture par la clé de déploiement.
 git -C "$DEPOT" remote set-url --push origin git@github-depot:Othman-Benbrahim/metac-bot-template.git
@@ -26,10 +26,10 @@ echo "== CLÉ PUBLIQUE À COLLER DANS GITHUB (une seule ligne) :"
 cat "$CLE.pub"
 echo "== Essai d'accès en écriture :"
 # GitHub répond toujours avec un code d'erreur à « ssh -T » ; on lit donc le message, pas le code.
-REPONSE=$(ssh -o BatchMode=yes -T github-depot 2>&1 || true)
+REPONSE=$(ssh -n -o BatchMode=yes -T github-depot 2>&1 || true)   # -n : ne pas avaler la suite du script (lu sur l'entrée)
 if printf '%s' "$REPONSE" | grep -q "successfully authenticated"; then
   echo "ACCÈS OK"
-  if git -C "$DEPOT" push --dry-run origin HEAD:refs/heads/essai-ecriture-serveur >/dev/null 2>&1; then echo "ÉCRITURE OK"
+  if git -C "$DEPOT" push --dry-run origin HEAD:refs/heads/essai-ecriture-serveur </dev/null >/dev/null 2>&1; then echo "ÉCRITURE OK"
   else echo "ÉCRITURE REFUSÉE : vérifier la case « Allow write access »"; fi
 else
   echo "pas encore autorisée (normal tant que la clé n'est pas collée dans GitHub)"
