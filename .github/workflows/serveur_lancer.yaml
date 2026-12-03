@@ -1,0 +1,42 @@
+name: "Serveur Oracle : lancer une tâche"
+
+# Lance à la main, sur le serveur, une tâche transférée (serveur/taches/<nom>.sh) et affiche la fin de son journal.
+# Sert à tester une tâche avant de la planifier sur le serveur. Script : serveur/tache.sh.
+on:
+  workflow_dispatch:
+    inputs:
+      tache:
+        description: "Nom de la tâche (fichier serveur/taches/<nom>.sh)"
+        required: true
+        default: "collecte_cyber"
+
+permissions:
+  contents: read
+
+jobs:
+  lancer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Accès au serveur (jamais affiché)
+        env:
+          CLE: ${{ secrets.ORACLE_CLE_SSH }}
+          HOTE: ${{ secrets.ORACLE_HOTE }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$CLE" | tr -d '\r' > ~/.ssh/oracle && chmod 600 ~/.ssh/oracle
+          ssh-keyscan -T 15 "$HOTE" >> ~/.ssh/known_hosts 2>/dev/null || true
+      - name: Lancer la tâche sur le serveur
+        env:
+          HOTE: ${{ secrets.ORACLE_HOTE }}
+          TACHE: ${{ github.event.inputs.tache }}
+        run: |
+          case "$TACHE" in *[!a-z0-9_]*|"") echo "nom de tâche invalide"; exit 1;; esac
+          ssh -n -i ~/.ssh/oracle -o StrictHostKeyChecking=accept-new -o ServerAliveInterval=30 ubuntu@"$HOTE" "
+            cd ~/alphabet/metac-bot-template && git fetch -q origin main && git reset -q --hard origin/main
+            bash serveur/tache.sh $TACHE; code=\$?
+            echo '--- fin du journal ---'; tail -n 40 ~/alphabet/journaux/$TACHE.log
+            exit \$code"
+      - name: Effacer l'accès du runner
+        if: always()
+        run: rm -f ~/.ssh/oracle
