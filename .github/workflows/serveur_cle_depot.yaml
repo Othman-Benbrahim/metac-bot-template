@@ -1,0 +1,32 @@
+name: "Serveur Oracle : clé de déploiement"
+
+# 1er passage : crée sur le serveur la clé qui lui permettra d'écrire dans CE dépôt, et affiche sa partie publique
+# (à coller dans Settings → Deploy keys, case « Allow write access »). 2e passage : vérifie l'accès.
+# La partie privée ne quitte jamais le serveur. Sans risque à relancer. Script : serveur/cle_depot.sh.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Accès au serveur (jamais affiché)
+        env:
+          CLE: ${{ secrets.ORACLE_CLE_SSH }}
+          HOTE: ${{ secrets.ORACLE_HOTE }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$CLE" | tr -d '\r' > ~/.ssh/oracle && chmod 600 ~/.ssh/oracle
+          ssh-keyscan -T 15 "$HOTE" >> ~/.ssh/known_hosts 2>/dev/null || true
+      - name: Clé de déploiement
+        env:
+          HOTE: ${{ secrets.ORACLE_HOTE }}
+        run: ssh -i ~/.ssh/oracle -o StrictHostKeyChecking=accept-new ubuntu@"$HOTE" 'bash -s' < serveur/cle_depot.sh
+      - name: Effacer l'accès du runner
+        if: always()
+        run: rm -f ~/.ssh/oracle
