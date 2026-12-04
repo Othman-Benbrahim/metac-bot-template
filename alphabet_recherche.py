@@ -445,3 +445,81 @@ def moteur_de(texte: str) -> str | None:
 
 
 _exclure_foule_chez_exa()
+
+
+# ------------------------------------------------------------------------------------------------------------------
+# 2026-12-04 (décision de l'auteur, 21 h 49, après la question Palisades ; preenregistrements/recherche-sans-verdict.md)
+# 1. La synthèse de recherche donne des faits, jamais un verdict : la phrase « the question would resolve No » du
+#    rédacteur (un petit modèle) arrivait au prévisionniste comme une conclusion toute faite. Retrait par le code,
+#    phrase par phrase, comme pour les cotes.
+# 2. Ancienneté des faits : chaque date complète du texte reçoit « [N days before today] » ; le prévisionniste voit
+#    qu'une reprise annoncée il y a 36 jours n'est plus une éventualité. Calcul mécanique, aucun modèle.
+# verdict seulement : « resolves YES if … » (rappel des critères) n'est pas retiré
+_OUI_NON = r"\*{0,2}[\"'“]?(?:yes|no)[\"'”]?\*{0,2}(?![\w])(?!\s+(?:if|when|unless|only|provided|once)\b)"
+_VERDICT = re.compile(
+    rf"(?i)\b(?:question|it|this|which)\b[^.!?\n]{{0,50}}\bresol(?:ve|ves|ved|ving|ution)\b\s+(?:(?:as|to|in|with)\s+(?:a\s+)?)?{_OUI_NON}"
+    rf"|\bresol(?:ve|ves|ved|ving)\s+(?:as|to)\s+{_OUI_NON}"
+    rf"|\b(?:the answer|the outcome|the resolution)\b[^.!?\n]{{0,30}}\b(?:is|would be|will be|appears to be|should be)\s+{_OUI_NON}")
+
+
+def sans_verdict(texte: str) -> tuple[str, int]:
+    """Retire d'une synthèse toute phrase qui dit comment la question se résoudra (« would resolve No », « the
+    answer is Yes »). Rend (texte, nombre de phrases retirées). Les faits voisins restent."""
+    retirees, lignes = 0, []
+    for ligne in (texte or "").split("\n"):
+        if not _VERDICT.search(ligne):
+            lignes.append(ligne)
+            continue
+        garde = []
+        for ph in _PHRASE.split(ligne):
+            if _VERDICT.search(ph):
+                retirees += 1
+            else:
+                garde.append(ph)
+        if garde:
+            lignes.append(" ".join(garde))
+    return "\n".join(lignes), retirees
+
+
+_MOIS = {m: i + 1 for i, m in enumerate(
+    ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november",
+     "december"])}
+_MOIS.update({m[:3]: v for m, v in list(_MOIS.items())})
+_MOIS["sept"] = 9
+_N_MOIS = "|".join(sorted(_MOIS, key=len, reverse=True))
+_DATES = re.compile(
+    rf"\b(?:(?P<m1>{_N_MOIS})\.?\s+(?P<j1>\d{{1,2}})(?:st|nd|rd|th)?,?\s+(?P<a1>(?:19|20)\d\d)"
+    rf"|(?P<j2>\d{{1,2}})(?:st|nd|rd|th)?\s+(?P<m2>{_N_MOIS})\.?,?\s+(?P<a2>(?:19|20)\d\d)"
+    rf"|(?P<a3>(?:19|20)\d\d)-(?P<m3>[01]\d)-(?P<j3>[0-3]\d))\b(?!\s*\[\d+ days? )", re.I)
+ANCIENNETE_ENTETE = ("[Elapsed time: each full date below is followed by the number of days between it and today "
+                     "({auj}). The situation to forecast from is today's, not the one on the date of the latest "
+                     "article: ask what has most likely happened since each dated fact.]")
+
+
+def dater(texte: str, aujourdhui) -> str:
+    """Ajoute « [N days before today] » (ou « [in N days] ») après chaque date complète d'un texte anglais (« October
+    21, 2026 », « 21 Oct 2026 », « 2026-10-21 »), hors adresses web. Rend le texte avec une ligne d'en-tête si au moins
+    une date a été annotée ; sinon le texte inchangé."""
+    from datetime import date as _date
+    n = 0
+
+    def rep(m):
+        nonlocal n
+        debut = texte.rfind(" ", 0, m.start())
+        if "http" in texte[debut + 1:m.start()] or texte[max(0, m.start() - 1):m.start()] in ("/", "=", "-"):
+            return m.group(0)                                   # date dans une adresse : intacte
+        try:
+            if m.group("a3"):
+                d = _date(int(m.group("a3")), int(m.group("m3")), int(m.group("j3")))
+            else:
+                mois = _MOIS[(m.group("m1") or m.group("m2")).lower()]
+                d = _date(int(m.group("a1") or m.group("a2")), mois, int(m.group("j1") or m.group("j2")))
+        except (ValueError, KeyError):
+            return m.group(0)
+        e = (aujourdhui - d).days
+        n += 1
+        quand = "today" if e == 0 else f"{e} day{'s' if abs(e) != 1 else ''} before today" if e > 0 else f"in {-e} days"
+        return f"{m.group(0)} [{quand}]"
+
+    out = _DATES.sub(rep, texte or "")
+    return (ANCIENNETE_ENTETE.format(auj=aujourdhui.isoformat()) + "\n" + out) if n else out
