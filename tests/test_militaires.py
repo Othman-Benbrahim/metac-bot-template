@@ -50,3 +50,39 @@ class TestMilitaires(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_serie_parallele_adsblol(tmp_path, monkeypatch):
+    """2026-12-04 : série adsb.lol à part (mêmes points /v2/mil et /v2/sqk), sans toucher à la série adsb.fi."""
+    import collecte_militaires as cm
+    import politesse
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(cm.time, "sleep", lambda s: None)
+    monkeypatch.setattr(politesse, "autorise", lambda c, u: True)
+    poly = [("FR", (0.0, 40.0, 10.0, 52.0), [[[0, 40], [10, 40], [10, 52], [0, 52], [0, 40]]])]
+
+    class R:
+        def __init__(self, code=200, d=None):
+            self.status_code, self.d = code, d or {"ac": [{"lon": 2.3, "lat": 48.8}]}
+
+        def raise_for_status(self):
+            if self.status_code >= 400:
+                raise RuntimeError(self.status_code)
+
+        def json(self):
+            return self.d
+
+    class C:
+        def __init__(self, code=200):
+            self.code, self.vus = code, []
+
+        def get(self, url):
+            self.vus.append(url)
+            return R(self.code)
+    c = C()
+    bilan = cm.releve_adsblol(c, poly, "2026-12-04T20:00Z")
+    assert "adsb.lol" in bilan and all("api.adsb.lol" in u for u in c.vus) and len(c.vus) == 4
+    assert (tmp_path / "registre" / "militaires-adsblol.csv").exists()
+    assert (tmp_path / "registre" / "urgences-adsblol-releves.txt").read_text().strip() == "2026-12-04T20:00Z"
+    assert not (tmp_path / "registre" / "militaires-adsbfi.csv").exists()
+    assert "quota" in cm.releve_adsblol(C(429), poly, "x")

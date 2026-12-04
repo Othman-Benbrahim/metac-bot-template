@@ -24,6 +24,14 @@ récepteur. À lire en relatif (un pays contre lui-même), jamais en absolu.
 (releve, code, pays, appareils) et registre/urgences-adsbfi-releves.txt (relevés où les trois requêtes ont réussi).
 Un échec sur les codes d'urgence ne fait pas échouer le relevé des militaires.
 
+2026-12-04 (décision de l'auteur, 20 h 55) : SÉRIE PARALLÈLE adsb.lol (https://adsb.lol, réseau bénévole ouvert ;
+API https://api.adsb.lol, mêmes points /v2/mil et /v2/sqk/<code> ; sans clé : 500 requêtes par jour et par adresse, un
+relevé = 4 requêtes, 8 relevés par jour). Pas mélangée à la série adsb.fi (réseaux de récepteurs différents, comptes non
+comparables) : fichiers à part, pour garder une source de secours déjà calibrée si adsb.fi tombe (après la fin
+d'airplanes.live). robots.txt vérifié ; un refus ou une panne d'adsb.lol n'empêche pas le relevé adsb.fi.
+Registre : registre/militaires-adsblol.csv, registre/militaires-adsblol-releves.txt, registre/urgences-adsblol.csv,
+registre/urgences-adsblol-releves.txt.
+
     python collecte_militaires.py
 """
 from __future__ import annotations
@@ -48,6 +56,9 @@ CODES_URGENCE = ("7700", "7600", "7500")
 SORTIE_URG = Path("registre") / "urgences-adsbfi.csv"
 RELEVES_URG = Path("registre") / "urgences-adsbfi-releves.txt"
 UA = {"User-Agent": "alphabet-situationnel-bot/1.0 (recherche non commerciale ; GitHub Othman-Benbrahim ; donnees adsb.fi)"}
+LOL = {"nom": "adsb.lol", "mil": "https://api.adsb.lol/v2/mil", "sqk": "https://api.adsb.lol/v2/sqk/{}",
+       "sortie": Path("registre") / "militaires-adsblol.csv", "releves": Path("registre") / "militaires-adsblol-releves.txt",
+       "sortie_urg": Path("registre") / "urgences-adsblol.csv", "releves_urg": Path("registre") / "urgences-adsblol-releves.txt"}
 
 
 def polygones(geojson: dict) -> list[tuple[str, tuple[float, float, float, float], list[list[list[float]]]]]:
@@ -97,21 +108,67 @@ def compter(donnees: dict, polys: list) -> dict[str, int]:
     return {k: len(v) for k, v in vus.items()}
 
 
-def enregistrer_urgences(releve: str, urgences: dict[str, dict[str, int]]) -> None:
+def enregistrer_urgences(releve: str, urgences: dict[str, dict[str, int]], sortie: Path | None = None,
+                         releves: Path | None = None, nom: str = "adsb.fi") -> None:
     """Ajoute un relevé des codes d'urgence ; le relevé est noté réussi même s'il ne compte aucun appareil."""
-    SORTIE_URG.parent.mkdir(exist_ok=True)
-    neuf = not SORTIE_URG.exists()
-    with SORTIE_URG.open("a", encoding="utf-8", newline="") as fo:
+    SORTIE_URG_ = sortie or SORTIE_URG
+    RELEVES_URG_ = releves or RELEVES_URG
+    SORTIE_URG_.parent.mkdir(exist_ok=True)
+    neuf = not SORTIE_URG_.exists()
+    with SORTIE_URG_.open("a", encoding="utf-8", newline="") as fo:
         w = csv.writer(fo)
         if neuf:
             w.writerow(["releve", "code", "pays", "appareils"])
         for code in CODES_URGENCE:
             for pays in sorted(urgences.get(code, {})):
                 w.writerow([releve, code, pays, urgences[code][pays]])
-    with RELEVES_URG.open("a", encoding="utf-8") as fo:
+    with RELEVES_URG_.open("a", encoding="utf-8") as fo:
         fo.write(releve + "\n")
     print(f"{releve} : codes d'urgence " + ", ".join(f"{k} {sum(urgences.get(k, {}).values())}" for k in CODES_URGENCE)
-          + " (adsb.fi).")
+          + f" ({nom}).")
+
+
+def enregistrer_comptes(releve: str, comptes: dict[str, int], sortie: Path, releves: Path) -> None:
+    sortie.parent.mkdir(exist_ok=True)
+    neuf = not sortie.exists()
+    with sortie.open("a", encoding="utf-8", newline="") as fo:
+        w = csv.writer(fo)
+        if neuf:
+            w.writerow(["releve", "pays", "appareils"])
+        for code in sorted(comptes):
+            w.writerow([releve, code, comptes[code]])
+    with releves.open("a", encoding="utf-8") as fo:
+        fo.write(releve + "\n")
+
+
+def releve_adsblol(c, polys: list, releve: str) -> str:
+    """Série parallèle adsb.lol (voir l'en-tête) ; ne lève jamais d'erreur ; rend une ligne de bilan."""
+    import politesse
+    try:
+        if not politesse.autorise(c, LOL["mil"]):
+            return "adsb.lol : robots.txt refuse l'API ; rien relevé."
+        time.sleep(1.2)
+        r = c.get(LOL["mil"])
+        if r.status_code == 429:
+            return "adsb.lol : quota atteint (429) ; rien relevé."
+        r.raise_for_status()
+        comptes = compter(r.json(), polys)
+    except Exception as e:
+        return f"adsb.lol : relevé impossible ({type(e).__name__}: {str(e)[:120]})."
+    enregistrer_comptes(releve, comptes, LOL["sortie"], LOL["releves"])
+    urgences: dict[str, dict[str, int]] | None = {}
+    for code in CODES_URGENCE:
+        time.sleep(1.2)
+        try:
+            ru = c.get(LOL["sqk"].format(code))
+            ru.raise_for_status()
+            urgences[code] = compter(ru.json(), polys)
+        except Exception:
+            urgences = None
+            break
+    if urgences is not None:
+        enregistrer_urgences(releve, urgences, LOL["sortie_urg"], LOL["releves_urg"], "adsb.lol")
+    return f"adsb.lol : {sum(comptes.values())} aéronefs militaires visibles (série parallèle, https://adsb.lol)."
 
 
 def principal() -> int:
@@ -121,11 +178,16 @@ def principal() -> int:
             g = c.get(FRONTIERES)
             g.raise_for_status()
             polys = polygones(g.json())
+        except Exception as e:
+            print(f"Frontières illisibles : {type(e).__name__}: {str(e)[:150]}")
+            return 1
+        try:
             r = c.get(API)
             r.raise_for_status()
             donnees = r.json()
         except Exception as e:
-            print(f"Relevé impossible : {type(e).__name__}: {str(e)[:150]}")
+            print(f"Relevé adsb.fi impossible : {type(e).__name__}: {str(e)[:150]}")
+            print(releve_adsblol(c, polys, releve))          # la série parallèle continue même si adsb.fi tombe
             return 1
         urgences: dict[str, dict[str, int]] | None = {}
         for code in CODES_URGENCE:
@@ -138,6 +200,7 @@ def principal() -> int:
                 print(f"Codes d'urgence : relevé {code} impossible ({type(e).__name__}: {str(e)[:120]}) ; noté, non forcé.")
                 urgences = None
                 break
+        print(releve_adsblol(c, polys, releve))
     if urgences is not None:
         enregistrer_urgences(releve, urgences)
     comptes = compter(donnees, polys)

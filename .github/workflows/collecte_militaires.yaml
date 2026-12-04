@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name "alphabet-bot"
           git config user.email "alphabet-bot@users.noreply.github.com"
-          for f in registre/militaires-adsbfi.csv registre/militaires-adsbfi-releves.txt registre/urgences-adsbfi.csv registre/urgences-adsbfi-releves.txt; do if [ -e "$f" ]; then git add -f "$f"; fi; done
+          for f in registre/militaires-adsbfi.csv registre/militaires-adsbfi-releves.txt registre/urgences-adsbfi.csv registre/urgences-adsbfi-releves.txt registre/militaires-adsblol.csv registre/militaires-adsblol-releves.txt registre/urgences-adsblol.csv registre/urgences-adsblol-releves.txt; do if [ -e "$f" ]; then git add -f "$f"; fi; done
           if ! git diff --cached --quiet; then
             git commit -m "registre : aéronefs militaires (adsb.fi) du $(date -u +%Y-%m-%dT%H:%MZ)"
             git pull --rebase || (sleep 20 && git pull --rebase)
