@@ -16,7 +16,7 @@ def test_lecture_cds_et_journalier():
     assert len(lignes) == 4 and max(l.get("t2m", 0) for l in lignes) == 306.15
     j = ca.journalier(lignes)
     assert j["2026-07-01"]["tmax"] == 33.0
-    assert j["2026-07-01"]["sol_0_7"] == 0.25
+    assert "sol_0_7" not in j["2026-07-01"]          # 2026-12-04 : humidité du sol plus demandée (jamais rendue par le CDS)
     assert j["2026-07-01"]["pluie_mm"] == 6.0          # cumul de 24 h lu à 0 h du lendemain
 
 

@@ -36,8 +36,9 @@ USDM = REG / "secheresse-usdm.csv"
 CDS = "https://cds.climate.copernicus.eu/api/retrieve/v1"
 JEU_ERA5 = "reanalysis-era5-land-timeseries"
 DEBUT = date(2005, 1, 1)                       # vingt ans de référence pour les anomalies saisonnières
-VARIABLES = {"2m_temperature": "t2m", "volumetric_soil_water_layer_1": "swvl1",
-             "volumetric_soil_water_layer_2": "swvl2", "total_precipitation": "tp"}
+# 2026-12-04 : l'humidité du sol (swvl1, swvl2) n'est jamais rendue par le service de séries temporelles d'ERA5-Land
+# (passage 47294435433 : seules t2m et tp reviennent) ; on ne la demande plus. Les colonnes sol_* restent vides.
+VARIABLES = {"2m_temperature": "t2m", "total_precipitation": "tp"}
 
 # Grands bassins de production (culture principale) ; coordonnées d'une zone de culture, pas d'une ville.
 POINTS = {
@@ -55,7 +56,9 @@ POINTS = {
     # 2026-12-04 (décision de l'auteur) : mousson indienne ; remplace les stations GHCN de collecte_meteo, sans relevé
     # récent à moins de 300 km de ces villes
     # 2026-12-04 (décision de l'auteur) : villes de l'adaptateur meteo (stations GHCN en retard de semaines ou de mois)
-    "bandar_abbas": (27.18, 56.27, "ormuz : chaleur sur le détroit"),
+    # Bandar Abbas et Chennai : la ville est sur la côte, la maille ERA5-Land (terres seulement) y est vide ; point
+    # déplacé de 10 à 15 km dans les terres (passage 47294435433 : 0 jour lu)
+    "bandar_abbas": (27.30, 56.40, "ormuz : chaleur sur le détroit (point à l'intérieur des terres)"),
     "teheran": (35.69, 51.39, "ormuz : intérieur iranien"),
     "houston": (29.76, -95.37, "énergie : golfe du Mexique, raffinage"),
     "berlin": (52.52, 13.41, "énergie : chauffage européen"),
@@ -66,7 +69,7 @@ POINTS = {
     "mumbai": (19.08, 72.88, "mousson (côte ouest de l'Inde)"),
     "nagpur": (21.15, 79.09, "mousson (centre de l'Inde)"),
     "kolkata": (22.57, 88.36, "mousson (est de l'Inde)"),
-    "chennai": (13.08, 80.27, "mousson du nord-est (sud-est de l'Inde)"),
+    "chennai": (13.05, 80.10, "mousson du nord-est (sud-est de l'Inde ; point à l'intérieur des terres)"),
 }
 ETATS_USDM = {"CA": "Californie", "IA": "Iowa", "KS": "Kansas", "TX": "Texas", "NE": "Nebraska", "IL": "Illinois"}
 # 2026-12-03 : l'API des statistiques par État attend le code FIPS à deux chiffres (documentation du service web du
