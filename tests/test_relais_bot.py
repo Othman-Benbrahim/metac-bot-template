@@ -28,8 +28,11 @@ def test_decider():
 def test_marqueur(tmp_path, monkeypatch):
     monkeypatch.setattr(rb, "MARQUEUR", tmp_path / "relais-bot.json")
     m = rb.marquer("debut", "minibench", T)
-    assert rb.marqueur_actif(m, T + timedelta(minutes=30))
-    assert not rb.marqueur_actif(m, T + timedelta(minutes=181))               # relais planté : GitHub reprend la main
+    assert rb.marqueur_actif(m, T + timedelta(minutes=20))
+    assert not rb.marqueur_actif(m, T + timedelta(minutes=31))                # sans battement : expire en 30 min
+    m = rb.marquer("vu", t=T + timedelta(minutes=25))
+    assert rb.marqueur_actif(m, T + timedelta(minutes=50))                    # battement : prolongé
+    assert m["mode"] == "minibench" and m["debut"] == T.isoformat(timespec="seconds")
     m = rb.marquer("fin", t=T + timedelta(minutes=40))
     assert not rb.marqueur_actif(m, T + timedelta(minutes=41))
     assert not rb.marqueur_actif(rb.lire_marqueur("illisible"), T)
@@ -63,7 +66,7 @@ def test_github_bot_actif():
     assert rb.github_bot_actif(C({"queued": [run(5)]}), T) is True
     assert rb.github_bot_actif(C({"queued": [run(45)]}), T) is False                  # file bloquée : ignorée
     assert rb.github_bot_actif(C({"in_progress": [run(100, 90)]}), T) is True
-    assert rb.github_bot_actif(C({"in_progress": [run(300, 200)]}), T) is False       # passage bloqué au-delà du job
+    assert rb.github_bot_actif(C({"in_progress": [run(300, 200)]}), T) is True        # en cours : toujours actif
     assert rb.github_bot_actif(C({}), T) is False
     assert rb.github_bot_actif(C(erreur=True), T) is None
     assert not rb.marqueur_actif({"debut": (T + timedelta(minutes=30)).isoformat(), "fin": None}, T)   # date future

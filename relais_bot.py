@@ -19,8 +19,10 @@ reprendre la main ensuite).
 
 Usage (serveur/relais_bot.sh) :
     python relais_bot.py decider          # imprime le mode à lancer (minibench / tournament) ou rien
-    python relais_bot.py github           # code 0 si un passage GitHub du bot est en cours ou en attente, 1 sinon, 2 si inconnu
-    python relais_bot.py marquer debut <mode> | marquer fin
+    python relais_bot.py github           # code 0 SEULEMENT si GitHub répond et n'a aucun passage du bot ; 1 = passage
+                                          # en cours ou en attente ; 2 = GitHub injoignable
+    python relais_bot.py marquer debut <mode> | marquer vu [<mode>] | marquer fin
+    python relais_bot.py lancer <mode>    # le bot, avec l'environnement exact du workflow GitHub
     python relais_bot.py actif            # code 0 si le marqueur du dépôt local est actif (workflow GitHub)
 """
 from __future__ import annotations
@@ -35,7 +37,10 @@ DEPOT = os.environ.get("GITHUB_REPOSITORY", "Othman-Benbrahim/metac-bot-template
 BOT = "run_alphabet_bot.yaml"
 MARQUEUR = Path("registre") / "relais-bot.json"
 DELAI = timedelta(minutes=int(os.environ.get("ALPHABET_RELAIS_DELAI_MIN") or 45))   # attente laissée à GitHub
-VALIDITE = timedelta(minutes=180)          # durée maximale d'un passage (120 min) + GDELT, archivage et envois
+# Validité du marqueur depuis son DERNIER battement (« vu », publié toutes les 5 minutes pendant le bot du serveur ;
+# serveur/relais_bot.sh arrête le bot si le battement échoue 15 minutes) : un serveur éteint en plein relais ne bloque
+# GitHub que 30 minutes au plus (relecture du 4 déc.).
+VALIDITE = timedelta(minutes=30)
 # GitHub injoignable (API sans jeton : limite horaire, incident) : on ne sait pas si un passage GitHub tourne, donc le
 # relais NE PART PAS (relectures du 4 déc. : un « inconnu » pouvait doubler un passage GitHub en cours ; la règle
 # « jamais de double prévision » passe avant la couverture d'une panne).
@@ -58,11 +63,11 @@ def lire_marqueur(texte: str | None) -> dict:
 def marqueur_actif(m: dict, t: datetime | None = None) -> bool:
     t = t or maintenant()
     try:
-        debut = datetime.fromisoformat(m["debut"])
+        debut = max(datetime.fromisoformat(x) if datetime.fromisoformat(x).tzinfo
+                    else datetime.fromisoformat(x).replace(tzinfo=timezone.utc)
+                    for x in (m["debut"], m.get("vu") or m["debut"]))
     except Exception:
         return False
-    if debut.tzinfo is None:
-        debut = debut.replace(tzinfo=timezone.utc)
     if debut - t > timedelta(minutes=5):          # daté dans le futur (horloge décalée) : non valable
         return False
     return not m.get("fin") and t - debut < VALIDITE
@@ -72,8 +77,14 @@ def marquer(etat: str, mode: str = "", t: datetime | None = None) -> dict:
     t = t or maintenant()
     m = lire_marqueur(MARQUEUR.read_text(encoding="utf-8")) if MARQUEUR.exists() else {}
     if etat == "debut":
-        m = {"debut": t.isoformat(timespec="seconds"), "mode": mode, "fin": None,
+        m = {"debut": t.isoformat(timespec="seconds"), "vu": t.isoformat(timespec="seconds"), "mode": mode, "fin": None,
              "note": "relais du bot par le serveur Oracle (relais_bot.py) ; GitHub ne lance pas le bot pendant ce temps"}
+    elif etat == "vu":
+        m["vu"] = t.isoformat(timespec="seconds")
+        m.setdefault("debut", m["vu"])
+        m["fin"] = None
+        if mode:
+            m["mode"] = mode
     else:
         m["fin"] = t.isoformat(timespec="seconds")
     MARQUEUR.parent.mkdir(parents=True, exist_ok=True)
@@ -84,7 +95,6 @@ def marquer(etat: str, mode: str = "", t: datetime | None = None) -> dict:
 # ---------- GitHub (API publique, sans jeton : dépôt public) ----------
 
 FILE_BLOQUEE = timedelta(minutes=30)      # un passage en file depuis plus longtemps : file d'Actions bloquée
-EN_COURS_MAX = timedelta(minutes=190)     # le job du bot est limité à 180 min (timeout-minutes) : au-delà, bloqué
 
 
 def _date(x: str | None) -> datetime | None:
@@ -96,8 +106,9 @@ def _date(x: str | None) -> datetime | None:
 
 def github_bot_actif(client=None, t: datetime | None = None) -> bool | None:
     """True si un passage GitHub du bot est en cours ou en attente ; None si GitHub ne répond pas.
-    Relecture du 4 déc. : un passage resté en file plus de FILE_BLOQUEE (incident d'Actions) ou « en cours » au-delà de
-    la durée maximale du job ne compte plus ; s'il démarre plus tard, il lit le marqueur et ne prévoit pas."""
+    Relecture du 4 déc. : un passage resté en file plus de FILE_BLOQUEE (incident d'Actions) ne compte plus ; s'il
+    démarre plus tard, il lit le marqueur et ne prévoit pas. Un passage « en cours » compte toujours, quel que soit son
+    âge (le job est limité à 180 min par GitHub ; son temps de file n'est pas mesurable sans jeton)."""
     import httpx
     t = t or maintenant()
     c = client or httpx.Client(timeout=30, headers={"Accept": "application/vnd.github+json",
@@ -109,10 +120,8 @@ def github_bot_actif(client=None, t: datetime | None = None) -> bool | None:
             r.raise_for_status()
             for x in r.json().get("workflow_runs") or []:
                 cree = _date(x.get("created_at")) or t
-                debut = _date(x.get("run_started_at")) or cree
                 if s == "in_progress":
-                    if t - debut < EN_COURS_MAX:
-                        return True
+                    return True
                 elif t - cree < FILE_BLOQUEE:
                     return True
         return False
@@ -208,9 +217,10 @@ def environnement_du_bot(env: dict) -> dict:
 
 
 def lancer_bot(mode: str) -> int:
-    import subprocess
+    """Remplace ce processus par le bot (os.execve) : les signaux d'arrêt lui arrivent directement."""
     e = environnement_du_bot(dict(os.environ))
-    return subprocess.call([sys.executable, "alphabet_bot.py", "--mode", mode], env=e)
+    os.execve(sys.executable, [sys.executable, "alphabet_bot.py", "--mode", mode], e)
+    return 1
 
 
 def principal(argv: list[str]) -> int:
