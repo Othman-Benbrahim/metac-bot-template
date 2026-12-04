@@ -213,7 +213,12 @@ FLUX = {
     # en ombre, non lues par le bot ; elles alimentent le puits (lien, titre, métadonnées, jamais le texte).
     "primaires": ["https://www.securitycouncilreport.org/whatsinblue/feed/",       # Security Council Report : What's in Blue
                   "https://www.crisisgroup.org/rss",                               # International Crisis Group
-                  "https://ec.europa.eu/commission/presscorner/api/rss?language=en"],  # Commission européenne : presse
+                  "https://ec.europa.eu/commission/presscorner/api/rss?language=en",  # Commission européenne : presse
+                  # 2026-12-04 (décision de l'auteur) : Banque européenne d'investissement, bras financier de l'UE
+                  # (Ukraine, défense, énergie, élargissement) ; les projets À FINANCER sont un signal avancé (ils
+                  # paraissent avant l'approbation et la signature)
+                  "https://www.eib.org/en/press/all/index.rss",                    # BEI : communiqués de presse
+                  "https://www.eib.org/en/projects/pipelines/all/index.rss"],      # BEI : projets à financer
     # 2026-11-27, 21 h 34 (décision de l'auteur : « ratisser large ») : flux vérifiés lisibles depuis GitHub (run
     # 46063994555) ; presse des OPML awesome-RSS-feeds triée par Claude, sources primaires des niches trouvées par l'auteur.
     # En ombre, non lus par le bot ; ils alimentent le puits (lien, titre, métadonnées, jamais le texte).
