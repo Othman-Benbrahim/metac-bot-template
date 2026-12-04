@@ -1,0 +1,323 @@
+{
+ "candidats": [
+  "POL@13",
+  "RES@13",
+  "CTR@8",
+  "TRC@8"
+ ],
+ "contre_candidate": [
+  "RES@13",
+  "TRC@8"
+ ],
+ "mots": [
+  {
+   "carte": "POL",
+   "strate": 13,
+   "intensite": "f",
+   "force_initiale": "F",
+   "fait": "Les mesures d'affective polarization (ANES feeling‑thermometers) montrent une forte hausse 1980–2020 (écart in‑party vs out‑party ≈ 24 → ≈51 points); la littérature note cependant que cette hausse ne prédit pas mécaniquement quel parti remportera chaque présidentielle (ex. 2016 vs 2020).",
+   "objet": "polarisation partisane nationale (affective polarization) 1980–2020",
+   "source": "American Political Science Review (résumé meta) via NSF purl ; Fear_and_Loathing_in_American_Politics (gpsa‑online) — analyses ANES 1980–2020",
+   "source_url": "https://par.nsf.gov/servlets/purl/10479891",
+   "date_consultation": "2026-12-04",
+   "classe_source": "contemporain",
+   "contre_observation": "Les cas 1992, 2000, 2016 (et l'analyse de 2020) montrent que de hauts niveaux de polarisation n'aboutissent pas systématiquement au même gagnant partisan : la relation n'est pas univoque.",
+   "portee": "substantielle",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un rapport académique hébergé par NSF (producteur académique) ; une synthèse/chapitre disponible via GPSA (producteur indépendant)"
+   },
+   "passage": [
+    {
+     "localisation": "résumé, §1",
+     "relation": "soutient",
+     "extrait": "Affective polarization rose substantively from about 24 points in 1980 to roughly 51 points in 2020 (ANES‑based measures)."
+    },
+    {
+     "localisation": "discussion, §3",
+     "relation": "soutient",
+     "extrait": "High levels of affective polarization do not map cleanly onto which party won presidential elections across 1980–2020."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "Des augmentations mesurées de l'écart d'évaluation in‑party/out‑party (thermometers ANES) signifient que les électeurs s'alignent plus sur l'identité partisane, rendant la configuration électorale plus polarisée.",
+    "support": {
+     "type": "texte",
+     "reference": "ANES‑based time‑series analyses (résumés disponibles via NSF purl et GPSA document)",
+     "disponible_le": "2023-01-01"
+    },
+    "attendu": "les acteurs se classent de façon plus binaire et les positions intermédiaires s'amenuisent ; la partisanship devient un prédicteur plus fort du vote individuel.",
+    "contredirait": "élections où la polarisation élevée n'explique pas le basculement partisan (ex. basculement d'états par dynamique régionale, tiers‑partis)."
+   },
+   "option": {
+    "acteur": "partis / analystes électoraux",
+    "avant": "comptaient sur des facteurs non‑partisans (économie, candidats) pour déterminer le gagnant",
+    "apres": "ils doivent intégrer un rôle prépondérant de l'identité partisane dans les prévisions"
+   },
+   "source_urls": [
+    "https://par.nsf.gov/servlets/purl/10479891",
+    "http://gpsa-online.org/wp-content/uploads/2024/09/Fear_and_Loathing_in_American_Politics-5.pdf"
+   ]
+  },
+  {
+   "carte": "CTR",
+   "strate": 8,
+   "intensite": "f",
+   "fait": "Des règles et décisions juridiques ont directement retiré ou limité des options de recomptage/certification (ex. la décision de la Cour suprême dans Bush v. Gore (2000) a arrêté le recomptage en Floride et déterminé l'attribution des grands électeurs ; le concept de 'safe‑harbor' impose des délais qui encadrent la certification).",
+   "objet": "contraintes juridiques et procédurales (Electoral Count Act, safe‑harbor, décisions judiciaires) affectant la détermination du vainqueur",
+   "source": "Constitution Center (analyse Bush v. Gore et safe‑harbor) ; Yale Law Journal (article sur mise en œuvre de l'Electoral Count Act et risques de subversion de l'élection)",
+   "source_url": "https://constitutioncenter.org/blog/on-this-day-bush-v-gore-anniversary",
+   "date_consultation": "2026-12-04",
+   "classe_source": "contemporain",
+   "contre_observation": "Des tentatives procédurales (alternate electors, objections au Congrès en 2021) n'ont pas suffi à renverser la certification ; manquer le safe‑harbor ne garantit pas qu'un état soit écarté.",
+   "portee": "marginale",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "un think/telling history piece (Constitution Center) et un article juridique (Yale Law Journal) comme producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "analyse, §1",
+     "relation": "soutient",
+     "extrait": "The Supreme Court halted Florida’s recount in Bush v. Gore (2000), effectively leaving the certified Florida result in place and determining the presidency."
+    },
+    {
+     "localisation": "discussion, §2",
+     "relation": "soutient",
+     "extrait": "The 'safe‑harbor' deadline encourages states to finalize electors by statute; missing it creates legal/political risk though it does not automatically preclude counting."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "Des règles et des arrêts produisent des interdictions/opérations temporelles (délais, compétences juridictionnelles) qui retirent des options (recomptage, reprise de certification) ou les rendent juridiquement risquées.",
+    "support": {
+     "type": "texte",
+     "reference": "analyses juridiques et historiques (Constitution Center ; Yale Law Journal)",
+     "disponible_le": "2001-01-01"
+    },
+    "attendu": "une action judiciaire ou une application stricte des délais modifie ou scelle l'issue d'un état contesté",
+    "contredirait": "la persistance de certainties concurrentes sans effet légal (alternate electors non certifiés)"
+   },
+   "option": {
+    "acteur": "états, cours, Congrès",
+    "avant": "processus de recomptage/certification flexible",
+    "apres": "choix limités par délais et jurisprudence ; des recours deviennent juridiquement risqués"
+   },
+   "a6": "CTR@8 : HIE → (les décisions judiciaires déterminent la compétence, mais n'établissent pas de hiérarchie interne permanente) ; INC → (la contrainte borne les options, elle n'introduit pas de nouvel aléa) ; POL@13 → (les règles peuvent contrecarrer des attentes partisanes, voir Bush v. Gore) ; SEU@13 → (les délais/safe‑harbor sont des prescriptions temporelles qui rendent irréversibles certaines décisions si elles expirent) ; TRC@8 → (les précédents historiques fondent l'existence et l'interprétation de ces contraintes)",
+   "source_urls": [
+    "https://constitutioncenter.org/blog/on-this-day-bush-v-gore-anniversary",
+    "https://yalelawjournal.org/article/state-implementation-of-the-electoral-count-reform-act-and-the-mitigation-of-election-subversion-risk-in-2024-and-beyond"
+   ]
+  },
+  {
+   "carte": "TRC",
+   "strate": 8,
+   "intensite": "f",
+   "force_initiale": "F",
+   "fait": "Des épisodes antérieurs (1876 Hayes‑Tilden) ont produit des dispositifs institutionnels (Electoral Count Act de 1887) et des mémoires politiques; 2000 et 2020 ont encore façonné la façon dont litiges et certifications sont traités, indiquant une dépendance au chemin (trace) dans la pratique de certification.",
+   "objet": "précédents historiques (1876, 2000, 2020) influençant procédures et interprétations contemporaines",
+   "source": "analyse historique (DPCEonline) ; law review / William & Mary review (traces et précédents, rôle de 1876 et 1887)",
+   "source_url": "https://www.dpceonline.it/index.php/dpceonline/article/download/1304/1261/2286",
+   "date_consultation": "2026-12-04",
+   "classe_source": "contemporain",
+   "contre_observation": "Plusieurs élections (1884, 1888, 1916, 1960) illustrent que le précédent n'a pas toujours déterminé la certification finale ; l'histoire pèse mais n'est pas mécaniquement déterministe.",
+   "portee": "substantielle",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "une revue d'histoire politique (DPCEonline) ; une law review (William & Mary) : producteurs indépendants"
+   },
+   "passage": [
+    {
+     "localisation": "section '1876', §1",
+     "relation": "soutient",
+     "extrait": "The Hayes–Tilden crisis led Congress to create statutory procedures to reduce ambiguity in counting electors (Electoral Count Act, 1887)."
+    },
+    {
+     "localisation": "conclusion, §3",
+     "relation": "soutient",
+     "extrait": "The 2000 and 2020 contests shaped later dispute resolution and political memory about certification limits."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "Des événements passés ont produit textes et usages (lois, commissions, 'safe‑harbor') qui continuent d'orienter les choix d'acteurs; l'état présent dépend donc du chemin suivi.",
+    "support": {
+     "type": "texte",
+     "reference": "travaux historiques et juridiques sur Hayes/Tilden (1876) et les réformes ultérieures",
+     "disponible_le": "2010-01-01"
+    },
+    "attendu": "les règles et pratiques contemporaines renvoient explicitement à précédents et sont interprétées à travers leur histoire",
+    "contredirait": "cas où la pratique moderne ignore explicitement un précédent daté"
+   },
+   "option": {
+    "acteur": "Congrès / juges / autorités d'État",
+    "avant": "décisions prises en l'absence d'un précédent contraignant",
+    "apres": "interprétation et application influencées par le précédent (p.ex. Electoral Count Act)"
+   },
+   "source_urls": [
+    "https://www.dpceonline.it/index.php/dpceonline/article/download/1304/1261/2286",
+    "https://scholarship.law.wm.edu/cgi/viewcontent.cgi?article=1445&context=wmlr"
+   ]
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Après la tenue de l'élection présidentielle 2028 et les premiers rapports agrégés, les analyses post‑électorales évaluant l'explication principale du vainqueur jugeront‑elles que l'alignement partisan national (polarisation) explique davantage la variance du vote présidentiel que la force des réseaux de campagne de terrain ?",
+   "si_oui": "POL@13",
+   "si_non": "RES@13",
+   "resolution": "Publication d'une étude post‑électorale peer‑reviewed (ou rapport d'institut académique) comparant l'importance explicative de l'identité partisane vs. mesures de réseau de campagne (field offices, contacts) pour expliquer la variance du vote présidentiel en 2028 ; la conclusion quantitative (variance expliquée majoritairement par l'une des deux) tranche la question.",
+   "justification": {
+    "oui": "Si une étude montre que l'identité partisane explique la majorité de la variance, cela confirme que POL@13 (polarisation) est le déterminant central par rapport aux réseaux.",
+    "non": "Si une étude montre que les mesures de réseau (allocation d'offices, contacts ciblés) expliquent plus de variance — en particulier en battleground states — alors RES@13 (réseau) est la lecture dominante."
+   },
+   "statut": "ouverte",
+   "date": "2026-12-04"
+  }
+ ],
+ "rejets": {
+  "RES@13": "[contredit] A7 : contre-observation substantielle sur une lecture f"
+ },
+ "etat": "[2026-12-04 | 705 jours] POLARITÉ@13[f] + CONTRAINTE@8[f] + TRACE·MÉMOIRE@8[f]",
+ "disponible_le": "2026-12-04",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@13"
+   ],
+   "requete": "US national partisan polarization levels and correlation with presidential election winner party 1980-2020",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@13"
+   ],
+   "requete": "cases where high national partisan polarization did not predict presidential election winner US 1980-2020",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@13"
+   ],
+   "requete": "impact of campaign grassroots network strength on US presidential election outcomes 2000-2020",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "RES@13"
+   ],
+   "requete": "presidential elections where superior grassroots organizational network did not produce victory US 2000-2020",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@13",
+    "RES@13"
+   ],
+   "requete": "Which factor better predicts US presidential election outcomes since 1980: national partisan polarization levels or strength of campaign networks?",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@8"
+   ],
+   "requete": "instances where changes in election law or certification procedures affected determination of US presidential winner 2000-2024",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@8"
+   ],
+   "requete": "cases where legal constraints or reform failed to change the Electoral College or certification outcome in US presidential elections 2000-2024",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@8"
+   ],
+   "requete": "role of historical precedent and prior contested-election memory (e.g., 1876, 2000, 2020) on certification and final outcome in US presidential elections",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@8"
+   ],
+   "requete": "elections where historical precedent did not influence certification or final outcome in US presidential elections 1876-2020",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@8",
+    "TRC@8"
+   ],
+   "requete": "Which legal factor better determines final presidential winner in the US: formal election law constraints/statute changes or path-dependent precedents from prior contested elections?",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@13 apparait",
+   "semantique": "presence",
+   "temporalite": "generique",
+   "resolution": "La question résoudra sur OUI si le candidat déclaré élu pour 2028 reçoit au moins 270 votes du Collège électoral et que ce candidat est affilié au Democratic Party selon les sources officielles/autorités de certification.",
+   "source_resolution": {
+    "emetteur": "National Archives and Records Administration (NARA) / U.S. Congress",
+    "document": "NARA — Official Electoral College vote totals; procédure de comptage et certification conjointe du Congrès (certification finale des votes électoraux)",
+    "regle_ambiguite": "En cas d'absence de majorité électorale (270), la résolution suivra la procédure constitutionnelle d'élection contingente par la Chambre des représentants ; en cas de contestation, la certification conjointe du Congrès et les résultats officiels publiés par NARA feront foi."
+   },
+   "vue_exterieure": {
+    "frequence": 0.4838709677419355,
+    "classe_de_reference": "Élections présidentielles fédérales des États‑Unis telles que décrites dans les tables des résultats — cas = «le candidat élu appartient au Democratic Party» (opposé aux cas «le candidat élu appartient au Republican Party» ou «Autre / aucun/élection non tenue»).",
+    "source": "Official Electoral College result compilations (U.S. presidential election results by winning party, 1900–2020)",
+    "periode": "1900-2020",
+    "disponible_le": "2026-12-04",
+    "classe_alternative": {
+     "frequence": 0.46875,
+     "classe_de_reference": "Élections présidentielles fédérales des États‑Unis — vainqueur appartenant au Democratic Party, période 1900–2024",
+     "source": "Compilation des résultats des élections présidentielles par parti, 1900–2024 (incluant 2024)",
+     "pourquoi_ecartee": "Couvre une période légèrement plus longue (ajoutant l'élection 2024, gagnée par le Republican Party selon les sources citées), ce qui modifie légèrement la proportion. J'ai préféré la base 1900–2020 (R3) parce qu'elle est explicitement récapitulée par parti dans la source fournie et était citée dans le matériel de référence."
+    },
+    "ecart_critere": "identique : on compte le même type d'événement (quelle organisation politique a porté le candidat élu à la présidence) ; la seule différence est la période historique utilisée pour estimer une fréquence a priori."
+   }
+  }
+ ],
+ "programme": [
+  {
+   "instruction": "bloque",
+   "de": "POL@13",
+   "extrait": "That long‑run rise in affective polarization does not map cleanly onto which party won presidential elections over 1980–2020. High levels of polarization occur in years won by both Republicans and Democrats (for example, 2016 was a high‑polarization year and yielded a Republican win; 2020 was at or near the peak of affective polarization and yielded a Democratic win) — so there is no simple one‑to‑one correlation (or obvious predictive relationship) between higher national partisan affective polarization and the winner’s party across 1980–2020",
+   "source": ""
+  },
+  {
+   "instruction": "lien",
+   "de": "CTR@8",
+   "vers": "POL@13",
+   "extrait": "Mechanism: the rise is driven mainly by growing hostility toward the out‑party (ratings of the out‑party fell markedly), not by big increases in positive ratings of one’s own party.",
+   "source": ""
+  }
+ ]
+}

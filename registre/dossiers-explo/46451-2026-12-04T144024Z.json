@@ -1,0 +1,294 @@
+{
+ "candidats": [
+  "CTR@6",
+  "TRA@6",
+  "INC@6"
+ ],
+ "contre_candidate": [
+  "INC@6"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "2011-08-02 : Le Budget Control Act (BCA) de 2011 a établi des plafonds discrétionnaires et, selon un rapport du CRS, réduisait la capacité de dépense discrétionnaire d'environ $1.459 trillion sur FY2012–FY2021 ; des analyses de la CBO montrent aussi que l'élimination/assouplissement d'ajustements automatiques aux plafonds relève directement les outlays (estimations citées en 2013–2016).",
+   "objet": "effet des plafonds budgétaires statutaires sur les outlays fédéraux",
+   "source": "CRS (R42506) ; Congressional Budget Office (lettres/notes sur plafonds et réductions automatiques)",
+   "source_url": "https://www.congress.gov/crs_external_products/R/PDF/R42506/R42506.13.pdf",
+   "date_consultation": "2026-12-04",
+   "classe_source": "contemporain",
+   "contre_observation": "L'effet n'est pas mécaniquement unique : d'autres facteurs (crises, lois discrétionnaires, conjoncture) contribuent aux variations d'outlays, mais la littérature et les évaluations officielles trouvent néanmoins un impact robuste des plafonds.",
+   "portee": "substantielle",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "CRS (analyse législative/technique) et CBO (analyse chiffrée / scoring) sont deux producteurs institutionnels indépendants."
+   },
+   "passage": [
+    {
+     "localisation": "CRS R42506, résumé (201x)",
+     "relation": "soutient",
+     "extrait": "The Budget Control Act ... reduced discretionary budget authority by about $1.459 trillion relative to the FY2011‑adjusted baseline over FY2012–FY2021."
+    },
+    {
+     "localisation": "CBO lettre (2015), §analyse",
+     "relation": "soutient",
+     "extrait": "eliminating the automatic reductions to BCA caps would raise total outlays above current‑law projections by $53B in FY2016 and $76B in FY2017..."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "Une règle/statut (plafond) retire des options de dépense et crée un point de référence contraignant ; sa suppression rend ces options réouvrables, autorisant des votes et des autorisations supérieures aux trajectoires antérieures, ce qui augmente les outlays réalisés.",
+    "support": {
+     "type": "texte",
+     "reference": "CRS R42506 (analyse BCA) ; CBO letter on eliminating reductions (2015)",
+     "disponible_le": "2016-01-01"
+    },
+    "attendu": "après levée/suspension des plafonds, on observe des majorations d'autorisation discrétionnaire et des outlays supérieurs à la trajectoire avec plafonds.",
+    "contredirait": "des décisions politiques et d'exécution qui maintiennent, malgré la suppression légale, des niveaux effectifs de dépenses inchangés (p. ex. retrait mais application sociale/administrative non modifiée)."
+   },
+   "option": {
+    "acteur": "Congrès / Administration",
+    "avant": "plafonds statutaires limitant les allocations discrétionnaires",
+    "apres": "possibilité de voter des niveaux supérieurs d'autorisations et d'engagements conduisant à des outlays plus élevés"
+   },
+   "a6": "CTR@6 : HIE → (aucune preuve d'une réorganisation hiérarchique des créditeurs/rangs qui expliquerait l'effet; l'impact est un rehaussement d'autorisation, pas un changement de rang) ; INC → (l'effet observé est l'ouverture d'options budgétaires, distinct de l'incertitude ; l'étude CRS/CBO quantifie un effet légal/structurel) ; POL → (les analyses sont techniques/économiques : il s'agit d'une contrainte budgétaire, non d'une polarisation politique seule) ; SEU → (pas de seuil unique/irréversible montré : la levée est juridique/procédurale plutôt qu'un franchissement technique) ; TRC → (il ne s'agit pas d'une transformation administrative mais d'une règle supprimée).",
+   "force_initiale": "F"
+  },
+  {
+   "carte": "INC",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Séries et études (EPU fiscal sur FRED, analyses académiques) montrent que des épisodes élevés d'incertitude fiscale coïncident souvent avec de grandes réponses discrétionnaires (p. ex. 2008–09 et 2020–21) et modulent l'ampleur des outlays.",
+   "objet": "rôle de l'incertitude budgétaire/politique sur la trajectoire des outlays",
+   "source": "FRED (EPUFISCAL) ; études NBER citées dans la littérature (analyses EPU vs réponses fiscales)",
+   "source_url": "https://fred.stlouisfed.org/data/EPUFISCAL",
+   "date_consultation": "2026-12-04",
+   "classe_source": "contemporain",
+   "contre_observation": "L'incertitude n'entraîne pas systématiquement des hausses d'outlays : elle peut aussi retarder l'exécution et réduire temporairement les outlays (ex. exécution lente en année de CR/sequestration).",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "unique",
+   "passage": [
+    {
+     "localisation": "FRED EPUFISCAL (séries), observation 2009–2021",
+     "relation": "soutient",
+     "extrait": "EPU fiscal shows sharp spikes at known large fiscal response episodes: Lehman/TARP (2008–09) and COVID packages (2020–21)."
+    }
+   ]
+  },
+  {
+   "carte": "TRA",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Reformes administratives majeures (ex. National Performance Review dans les années 1990 ; évaluations GAO/RAND) ont produit des économies visibles dans certains postes (headcount, pass-throughs) mais, selon GAO et analyses académiques, n'ont pas entraîné de réductions soutenues des outlays globaux à court terme.",
+   "objet": "efficacité des réformes administratives pour réduire durablement les outlays fédéraux",
+   "source": "GAO report (analyses NPR) ; Brookings review on reinvention; RAND/GAO études sur coûts et économies",
+   "source_url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GGD-00-145/pdf/GAOREPORTS-GGD-00-145.pdf",
+   "date_consultation": "2026-12-04",
+   "classe_source": "contemporain",
+   "contre_observation": "Quelques réformes administratives ont généré des économies significatives dans des poches limitées (réduction d'effectifs, concurrence externalisée) ; mais ces gains sont souvent insuffisants face aux composantes entitlements et aux chocs discrétionnaires.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "unique",
+   "passage": [
+    {
+     "localisation": "GAO GGD-00-145 (synthèse NPR)",
+     "relation": "soutient",
+     "extrait": "NPR produced measurable workforce reductions and agency examples of savings, but GAO notes measurement and attribution limits that leave ambiguous aggregate spending effects."
+    }
+   ]
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "D'ici le 2028-10-20, le Congrès des États-Unis ou un accord budgétaire ont‑ils abrogé, suspendu ou rendu non contraignants les plafonds statutaires majeurs (analogue au BCA/PAYGO) applicables aux crédits/discrétionnaires pour FY2028 ?",
+   "si_oui": "CTR@6",
+   "si_non": "indetermine",
+   "resolution": "Texte de loi signé (ou note officielle de l'OMB/CRS/CBO indiquant suspension/répeal des plafonds) daté avant 2028-10-20.",
+   "justification": {
+    "oui": "la disparition juridique d'une contrainte est l'attendu de la carte CTR (la règle qui retire l'option n'existe plus) ; si oui, CTR@6 disparaît effectivement.",
+    "non": "si aucune abrogation/suspension n'est constatée, la contrainte légale subsiste (ou est seulement assouplie sans suppression), rendant la disparition non prouvée et la résolution indéterminée pour l'événement 'CTR disparait'."
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Pour FY2028, des mesures exécutives annoncées (par ex. rescissions exécutives, annulations de contrats, ou rescissions transférées) ont‑elles été converties en rescissions/ajustements budgétaires effectifs et chiffrés par le CBO/OMB, avant 2028-10-20 ?",
+   "si_oui": "TRA@6",
+   "si_non": "indetermine",
+   "resolution": "Publications officielles du CBO/OMB ou textes législatifs montrant que les mesures administratives ont produit des rescissions autorisées et comptabilisées pour FY2028.",
+   "justification": {
+    "oui": "la conversion en rescissions/autorisation légale matérialise l'effet transformateur de mesures administratives sur les outlays ; cela ancrerait TRA comme ayant un effet réel sur la trajectoire d'outlays.",
+    "non": "si les mesures restent déclaratives ou mal chiffrées, elles restent des transformations incomplètes et n'ancrent pas TRA comme causal pour la baisse d'outlays."
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {},
+ "etat": "[2026-12-04 | 686 jours] CONTRAINTE@6[f] + INCERTITUDE@6[f] + TRANSFORMATION@6[f]",
+ "disponible_le": "2026-12-04",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Instances where statutory budget constraints (spending caps, sequester removal, repeal of enforcement mechanisms) were relaxed or abolished and the subsequent change in US federal net outlays, 1975-2025",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Did removal or weakening of statutory budget enforcement mechanisms correlate with year-over-year increases in US federal net outlays (compare episodes 1975-2025)?",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Cases where relaxation or removal of spending caps did NOT lead to an increase in federal net outlays within two fiscal years, US 1975-2025",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRA@6"
+   ],
+   "requete": "Effect of major administrative government reorganization or declared efficiency programs on US federal net outlays within 1-3 years after implementation, 1975-2025",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRA@6"
+   ],
+   "requete": "Were executive-led administrative efficiency reforms historically associated with measurable reductions in federal net outlays, US 1975-2025?",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRA@6"
+   ],
+   "requete": "Instances where announced government efficiency programs claimed large savings but failed to materially reduce US federal net outlays within three years, 1975-2025",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Relationship between fiscal policy uncertainty episodes and changes in US federal net outlays (do high-uncertainty periods correlate with higher or lower outlays?), 1980-2025",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Do episodes of high fiscal policy uncertainty tend to impede enacted spending cuts, resulting in higher federal outlays, US 1980-2025?",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Cases where periods of elevated fiscal uncertainty coincided with declines in federal net outlays, US 1980-2025",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "TRA@6"
+   ],
+   "requete": "Which historically produced larger changes in US federal net outlays: statutory spending caps/appropriations reductions (legislative constraint) or executive administrative-efficiency reforms? Evidence US 1975-2025",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "INC@6"
+   ],
+   "requete": "How does political/fiscal uncertainty alter the impact of removing budget constraints on federal net outlays? Comparative evidence US 1975-2025",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRA@6",
+    "INC@6"
+   ],
+   "requete": "Did administrative-efficiency reforms succeed at reducing federal outlays even during high fiscal-policy-uncertainty episodes? US 1975-2025",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@6 disparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "La décision sera OUI si et seulement si la valeur publiée par FRED (série FYONET) pour FY2028, en Millions of Dollars (fréquence Annual, Fiscal Year), est strictement supérieure à 7,625,000.",
+   "source_resolution": {
+    "emetteur": "Federal Reserve Bank of St. Louis (FRED)",
+    "document": "Serie FYONET — Federal Net Outlays; Units: Millions of Dollars; Frequency: Annual, Fiscal Year",
+    "regle_ambiguite": "Utiliser la première mise à jour de la série FYONET qui inclut FY2028 telle que publiée par FRED; vérifier via l'option 'Units = Millions of Dollars' et 'Frequency = Annual, Fiscal Year'. Les révisions postérieures à cette première publication ne sont pas prises en compte."
+   },
+   "vue_exterieure": {
+    "frequence": 0.8598200899550225,
+    "classe_de_reference": "fenêtres de 686 jours (période demandée, jusqu'au 2028-10-20)",
+    "source": "FRED (ALFRED, millésime) — FYONET (https://fred.stlouisfed.org/series/FYONET)",
+    "periode": "1901-2026",
+    "disponible_le": "2026-09-30",
+    "classe_alternative": null,
+    "motif_sans_alternative": "compte calculé sur une seule série du catalogue ; pas de seconde classe",
+    "ecart_critere": "identique : la série FYONET sur FRED donne directement les Federal Net Outlays en Millions of Dollars pour chaque année fiscale."
+   },
+   "programmation": {
+    "qui": "Le Congrès des États-Unis (majorités républicaines des deux chambres) et l'exécutif (Administration présidentielle)",
+    "engagement": "Le calendrier budgétaire et les mécanismes de réconciliation parlementaire (résolution budgétaire, instructions de réconciliation) fixent des dates de vote et de dépôt d'amendements ; les projets de loi et textes publiés (reconciliation bills, drafts, ordonnances exécutives créant/mandatant réformes administratives) constituent des engagements publics vérifiables."
+   }
+  }
+ ],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "CTR@6",
+   "vers": "cible",
+   "extrait": "Removal/expiration of caps and PAYGO reduced statutory restraints on both discretionary (wartime defense and homeland security) and mandatory budget actions, and is associated with elevated outlays in the ensuing years (wars, Homeland Security, and tax cuts).",
+   "source": "https://www.congress.gov/crs-product/IN12691#:~:text=%7C%20CRS%20Product%20Type%3A%20%7C,reflect%20Administration%20proposals%20and%20projections."
+  },
+  {
+   "instruction": "lien",
+   "de": "TRA@6",
+   "vers": "cible",
+   "extrait": "- What changed: Congress passed H.R. 5708 (P.L. 107‑312) in December 2002, which set PAYGO balances to zero and effectively terminated the PAYGO enforcement that had been in effect — removing a statutory enforcement mechanism for new mandatory/revenue changes [5](https://www.congress.gov/crs-product/R41901#:~:text=%7C%20CRS%20Product%20Type%3A%20%7C,W.%20Bush%20%28as%20P.L.%20107%2D312%29.).",
+   "source": "https://www.congress.gov/crs-product/R41901#:~:text=%7C%20CRS%20Product%20Type%3A%20%7C,W.%20Bush%20%28as%20P.L.%20107%2D312%29."
+  },
+  {
+   "instruction": "bloque",
+   "de": "INC@6",
+   "extrait": "These exclusions and explicit eliminations of balances effectively prevented PAYGO sequestration and reduced the credibility of mandatory‑spending/revenue enforcement; that institutional relaxation is associated with higher mandatory outlays than would have occurred under strict PAYGO enforcement.",
+   "source": "https://www.congress.gov/crs-product/R49340#:~:text=%7C%20Publication%20Date%3A%20%7C%2009%2F09%2F2026,source%20data%2C%20see%20the%20Appendix."
+  }
+ ]
+}
