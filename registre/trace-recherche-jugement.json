@@ -1,25 +1,32 @@
 {
   "haiku_dit_connaitre": {
     "questions": 30,
-    "sources_par_question": 3.37,
-    "questions_avec_source_suspecte": 0,
+    "sources_par_question": 3.3,
+    "questions_avec_source_suspecte": 1,
     "sans_recherche": 0,
-    "motifs": {},
+    "motifs": {
+      "sans date": 6
+    },
     "moteurs": {
-      "exa2": 27,
-      "tinyfish": 3
+      "exa": 29,
+      "gdelt": 1
     }
   },
   "autres": {
     "questions": 279,
-    "sources_par_question": 2.53,
-    "questions_avec_source_suspecte": 0,
-    "sans_recherche": 40,
-    "motifs": {},
+    "sources_par_question": 3.7,
+    "questions_avec_source_suspecte": 30,
+    "sans_recherche": 15,
+    "motifs": {
+      "sans date": 349,
+      "adresse datée après la question": 1
+    },
     "moteurs": {
-      "exa2": 220,
-      "panne": 40,
-      "tinyfish": 19
+      "gdelt": 31,
+      "tinyfish": 4,
+      "aucun résultat": 3,
+      "exa": 229,
+      "panne": 12
     }
   }
 }
