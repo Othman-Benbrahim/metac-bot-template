@@ -84,4 +84,4 @@ def test_workflow_et_crontab():
     etapes = {e.get("name"): e for e in w["jobs"]["prevoir"]["steps"]}
     assert "relais_bot.py actif" in etapes["Relais du serveur en cours ?"]["run"]
     assert etapes["Prévoir"]["if"] == "steps.relais.outputs.actif != '1'"
-    assert "serveur/relais_bot.sh" in Path("serveur/crontab").read_text()
+    assert "serveur/relais_bot.sh" in Path("serveur/crontab").read_text()   # (ligne commentée tant que la relecture n est pas faite)
