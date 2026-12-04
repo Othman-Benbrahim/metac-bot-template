@@ -56,7 +56,8 @@ RYTHME_FICHIER = {
     "registre/portwatch-reference.csv": 365, "registre/sanctions-couverture.txt": 31,
     "registre/radar-couverture.txt": 31, "registre/mise-au-point/resultats-entreprises.json": 31,
     "registre/gdelt-manifestations-semaines.csv": 7,
-    "registre/radar-coupures.csv": 31,      # annotations de coupures : écrites seulement quand il y en a de nouvelles
+    "registre/radar-coupures.csv": 31,
+    "registre/calendrier-consilium.csv": 7,  # flux RSS des réunions : nouvelles réunions annoncées chaque semaine      # annotations de coupures : écrites seulement quand il y en a de nouvelles
 }
 # Fichiers écrits seulement par un mode lancé à la main (bancs) ou abandonnés : pas suivis.
 NON_SUIVIS = {
@@ -64,7 +65,6 @@ NON_SUIVIS = {
     "registre/gdelt-bq-comptes-metaculus-2025.json", "registre/gdelt-dyades.json",   # figé pour le banc de réciprocité
     "registre/meteo-pluie.csv",          # remplacé par ERA5-Land (era5_pluie30) le 2026-12-04
     "registre/mecanique-issues.csv",     # vide tant qu'aucune question suivie n'est résolue
-    "registre/calendrier-consilium.csv", # consilium.europa.eu refuse (403) ; refus respecté, flux RSS du Conseil gardé
 }
 
 
