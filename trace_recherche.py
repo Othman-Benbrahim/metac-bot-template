@@ -160,7 +160,10 @@ async def principal(n: int) -> int:
     haiku = {x["question_id"]: bool(x["haiku"].get("exclue")) for x in bv.lignes()}
     # 0.10.260 : une recherche en échec (« aucun » ou « panne ») est retentée ; la dernière ligne d'une question fait foi
     anciennes = [json.loads(l) for l in TRACES.read_text(encoding="utf-8").splitlines() if l.strip()] if TRACES.exists() else []
-    deja = {x["question_id"] for x in anciennes if x["trace"]["moteur"] not in ("aucun", "panne")}
+    # 2026-12-05 : une question tracée mais dont le texte gelé n'est plus dans le cache (effacé par GitHub après 7 jours
+    # sans usage, avant la mise à l'abri sur Hugging Face) est recherchée et gelée de nouveau
+    deja = {x["question_id"] for x in anciennes if x["trace"]["moteur"] not in ("aucun", "panne")
+            and lire_cache(x["question_id"]) is not None}
     faites = 0
     with TRACES.open("a", encoding="utf-8") as f:
         for x in bja.candidates():
