@@ -48,10 +48,16 @@ _FOULE = re.compile(
     r"implied probability|traders? (?:are )?pric(?:e|ing)|march[ée]s? de pr[ée]diction|cotes? des? (?:paris|bookmakers?)|"
     # 2026-12-04 (relecture indépendante, retour d'Exa) : formulations de cotes qui passaient le filtre
     r"\bbookies?\b|oddsmakers?|bookmakers?|fedwatch|hypermind|paddy ?power|william ?hill|draftkings|fanduel|bet365|"
-    r"ladbrokes|\bmarkets? (?:are |is )?pricing|\bpriced in\b|contracts?\b.{0,60}\btrad(?:e|es|ed|ing) at|"
+    r"ladbrokes|\bmarkets? (?:are |is )?pricing|\bpriced in\b|"
+    # contrats de prédiction cotés en cents (pas les contrats à terme sur matières, cotés au baril, au boisseau…)
+    r"contracts?\b.{0,60}\btrad(?:e|es|ed|ing) at \d+(?:[.,]\d+)? ?(?:cents?\b|¢)(?! *(?:a|per|/) *(?:bushel|pound|lb|gallon))|"
+    r"shares? of [\"'“]?(?:yes|no)\b|\bbettors?\b|odds-on|\bodds:|\d+/\d+ to win|\bfrom \d+/\d+ to \d+/\d+|"
+    r"(?<!\w)[+-]\d{3} to win\b|(?:rate|fed funds|interest[- ]rate) futures (?:show|imply|point|price)|"
+    r"(?:investors|traders) (?:see|put|assign) (?:an? )?\d+ ?% (?:chance|probability|odds)|\bCME (?:tool|data)\b|"
+    r"selon les cotes|le march[ée] (?:donne|accorde) \d+ ?% de chances|"
     r"impl(?:y|ies|ied|ying) (?:an? )?\d+(?:[.,]\d+)? ?(?:%|per ?cent|percent) (?:chance|probability|likelihood)|"
     r"\bparieurs?\b|cotes? (?:de|des|à) (?:paris|parieurs|bookmakers?)|\bbetting favou?rite\b|"
-    r"\b\d+/\d+ (?:favou?rite|shot|on)\b",
+    r"\b\d+/\d+ (?:favou?rite|shot)\b",
     re.I)
 _PHRASE = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9«\"(\[])")
 
@@ -413,7 +419,9 @@ class Chaine:
         raise RuntimeError("aucun moteur de recherche n'a répondu (" + " ; ".join(erreurs) + ")")
 
 
-CLE_EXA = re.compile(r"\b40[123]\b|unauthori[sz]ed|invalid api key|api[_ ]key|credits?|quota|payment|exa", re.I)
+# 2026-12-04 : plus de « exa » seul (l'adresse api.exa.ai figure dans TOUTE erreur HTTP d'Exa, y compris une requête
+# refusée pour une autre raison) : seule une erreur de clé, de crédits ou de quota fait passer à la seconde clé.
+CLE_EXA = re.compile(r"\b40[123]\b|unauthori[sz]ed|invalid api key|api[_ ]key|credits?|quota|payment", re.I)
 
 
 def erreur_de_cle_exa(e: BaseException) -> bool:

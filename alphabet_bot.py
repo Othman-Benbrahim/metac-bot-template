@@ -184,8 +184,10 @@ class AlphabetBot(FallTemplateBot2026):
         try:
             t = await super().run_research(question)
             import alphabet_recherche as _ar0
-            if _ar0.sans_resultat(t):                       # 2026-12-04 : Exa sans résultat → secours, comme un échec
-                raise RuntimeError("exa : aucun résultat")
+            # 2026-12-04 : moteur web sans résultat → secours, comme un échec (message sans « exa » : ce n'est pas une
+            # erreur de clé). Seulement pour un chercheur web : « no_research » rend légitimement un texte vide.
+            if _ar0.sans_resultat(t) and self._genre_chercheur()[0] == "smart_searcher":
+                raise RuntimeError("recherche générale : aucun résultat")
             return t
         except Exception as e:
             ch = self._chaine()
@@ -194,7 +196,9 @@ class AlphabetBot(FallTemplateBot2026):
             import alphabet_recherche as _ar
             if _ar.erreur_de_cle_exa(e) and ch._passer_seconde_cle():
                 try:
-                    return await super().run_research(question)
+                    t = await super().run_research(question)
+                    if not _ar.sans_resultat(t):
+                        return t
                 except Exception:
                     pass
             secours = type(ch)(None, ch.env)

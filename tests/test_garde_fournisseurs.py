@@ -159,3 +159,19 @@ def test_exa_exclut_la_foule_et_filtre_elargi():
         assert ar.sans_foule(ph)[1] == 0, ph
     assert ar.sans_resultat("No search results found for the query: x") and not ar.sans_resultat("Texte réel.")
     assert not ar.erreur_de_cle_exa(Exception("429 Too Many Requests api.exa.ai"))
+
+
+def test_filtre_foule_troisieme_relecture():
+    import alphabet_recherche as ar
+    for ph in ("Bettors give him a 70% chance.", "He is 1/5 to win.", "Odds were slashed from 10/1 to 4/1.",
+               "He is +150 to win the title.", "Odds: Sinner 1.45.", "He is the odds-on favourite.",
+               "Rate futures show a 90% probability of a December cut.", "Investors see a 70% chance of a hike.",
+               "Le marché donne 60 % de chances au oui.", "Selon les cotes, il est favori à 1,50.",
+               "Shares of 'Yes' were trading at 41 cents."):
+        assert ar.sans_foule(ph)[1] == 1, ph
+    for ph in ("Brent crude futures contracts traded at $78 a barrel.", "Wheat contracts traded at 540 cents a bushel.",
+               "The court ruled 5/4 on the case.", "He won the match 6/4 6/3 on Sunday.", "Exa found 3 results."):
+        assert ar.sans_foule(ph)[1] == 0, ph
+    assert not ar.erreur_de_cle_exa(RuntimeError("recherche générale : aucun résultat"))
+    assert not ar.erreur_de_cle_exa(Exception("400 Bad Request https://api.exa.ai/search"))
+    assert ar.erreur_de_cle_exa(Exception("402 Payment Required api.exa.ai"))
