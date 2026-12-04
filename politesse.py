@@ -18,7 +18,11 @@ _ROBOTS: dict[str, RobotFileParser | None] = {}
 # refuse /api/ aux robots d'exploration, mais l'API REST est documentée pour les programmes (developers.zenodo.org).
 # Conditions : identité claire, quelques dépôts nommés à la main (collecte_zenodo.py), requêtes espacées, aucune rafale.
 API_OFFICIELLES = {"https://query.wikidata.org": "Wikidata:Data_access (interface prévue pour les programmes)",
-                   "https://zenodo.org": "API REST de Zenodo (developers.zenodo.org), dépôts nommés à la main seulement"}
+                   "https://zenodo.org": "API REST de Zenodo (developers.zenodo.org), dépôts nommés à la main seulement",
+                   # 2026-12-04 (décision de l'auteur) : API en lecture seule de 4chan, documentée pour les programmes
+                   # (github.com/4chan/4chan-API) ; robots.txt de a.4cdn.org refuse les robots d'exploration. Règles de
+                   # l'API tenues dans collecte_pol.py : 1 requête/s au plus, If-Modified-Since, source citée.
+                   "https://a.4cdn.org": "API officielle de 4chan (github.com/4chan/4chan-API), règles de l'API respectées"}
 PAUSE_API = 10   # secondes entre deux requêtes à une interface officielle
 
 
