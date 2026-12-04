@@ -65,6 +65,8 @@ NON_SUIVIS = {
     "registre/gdelt-bq-comptes-metaculus-2025.json", "registre/gdelt-dyades.json",   # figé pour le banc de réciprocité
     "registre/meteo-pluie.csv",          # remplacé par ERA5-Land (era5_pluie30) le 2026-12-04
     "registre/mecanique-issues.csv",     # vide tant qu'aucune question suivie n'est résolue
+    "registre/meteo-points.csv",         # GHCN, simple repli : températures sur ERA5-Land depuis le 2026-12-04
+    "registre/webamon.csv",              # recherche par date refusée par l'index ; série = webamon-totaux.csv
 }
 
 
