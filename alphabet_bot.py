@@ -122,7 +122,8 @@ class AlphabetBot(FallTemplateBot2026):
             import alphabet_recherche as ar_
             genre = self._genre_chercheur()
             exa = (lambda q: self._chercher_avec(genre, q)) if genre[0] == "smart_searcher" else None
-            self._chaine_ = ar_.Chaine(exa)
+            # 2026-12-04 : Keenable d'abord pour les requêtes du plan (ar_.ORDRE_PLAN) ; Exa reste la recherche générale.
+            self._chaine_ = ar_.Chaine(exa, ordre=os.environ.get("ALPHABET_RECHERCHE_ORDRE_PLAN") or ar_.ORDRE_PLAN)
         return self._chaine_
 
     async def run_research(self, question) -> str:

@@ -20,6 +20,12 @@ import httpx
 
 # 2026-12-01 (décision de l'auteur) : Keenable remplace Tavily, dont les conditions interdisent de garder les résultats.
 ORDRE_DEFAUT = "exa,keenable,tinyfish,gdelt"
+# 2026-12-04 (décision de l'auteur, 16 h 01) : Keenable en priorité pour les requêtes du plan, faits demandés et
+# exploratoire (liste brute datée, sans modèle de synthèse, quota de 100 000 requêtes par mois) ; Exa gardé là où il
+# apporte le plus, la recherche générale du bras A (main.run_research), et en secours de Keenable. Mesuré le 4 déc.
+# (test, 2 questions) : Exa partout = 0,77 $, dont 0,57 $ de recherche et de synthèse. Provisoire, jusqu'au moteur de
+# recherche autonome. Réglable par ALPHABET_RECHERCHE_ORDRE_PLAN.
+ORDRE_PLAN = "keenable,exa,tinyfish,gdelt"
 DELAI = 40
 
 # 0.10.260 (trace du 2026-11-18, run 44291087818) : la recherche ramenait des pages de marchés de prédiction

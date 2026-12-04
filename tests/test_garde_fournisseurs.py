@@ -190,3 +190,15 @@ def test_filtre_foule_quatrieme_relecture():
     debut = time.monotonic()
     ar.sans_foule("1" * 50_000)
     assert time.monotonic() - debut < 2                    # pas de motif quadratique sur une longue suite de chiffres
+
+
+def test_plan_keenable_d_abord(monkeypatch):
+    import alphabet_bot as ab
+    import alphabet_recherche as ar
+    monkeypatch.setenv("ALPHABET_RECHERCHE_ORDRE", "exa,keenable,tinyfish,gdelt")   # variable du dépôt éventuelle
+    monkeypatch.delenv("ALPHABET_RECHERCHE_ORDRE_PLAN", raising=False)
+    b = ab.AlphabetBot.__new__(ab.AlphabetBot)
+    b._chaine_ = None
+    monkeypatch.setattr(ab.AlphabetBot, "_genre_chercheur", lambda self: ("smart_searcher", "smart-searcher/x"))
+    assert b._chaine().ordre()[0] == "keenable" and "exa" in b._chaine().ordre()
+    assert ar.ORDRE_PLAN.startswith("keenable,exa")
