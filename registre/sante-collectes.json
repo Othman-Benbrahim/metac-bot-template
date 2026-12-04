@@ -1,11 +1,12 @@
 {
- "date": "2026-12-04T18:47Z",
+ "date": "2026-12-04T20:36Z",
  "compte": {
-  "absent": 1,
+  "absent": 0,
   "vide": 0,
-  "retard": 1,
-  "partiel": 1,
-  "ok": 50
+  "retard": 0,
+  "partiel": 0,
+  "attente": 2,
+  "ok": 53
  },
  "alertes_bot": [],
  "collectes": [
@@ -13,11 +14,12 @@
    "nom": "collecte_elections",
    "lieu": "serveur",
    "rythme_jours": 7.0,
+   "definition": "serveur/taches/collecte_elections.sh",
    "fichiers": [
     {
      "fichier": "registre/elections.csv",
      "etat": "ok",
-     "age_jours": 1.0
+     "age_jours": 1.1
     }
    ],
    "etat": "ok",
@@ -30,21 +32,22 @@
    "nom": "collecte_elo",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_elo.sh",
    "fichiers": [
     {
      "fichier": "registre/elo",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/football",
      "etat": "ok",
-     "age_jours": 0.7
+     "age_jours": 0.8
     },
     {
      "fichier": "registre/tennis-wiki",
      "etat": "ok",
-     "age_jours": 8.3
+     "age_jours": 1.9
     }
    ],
    "etat": "ok",
@@ -58,21 +61,22 @@
    "nom": "collecte_estat",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_estat.sh",
    "fichiers": [
     {
      "fichier": "registre/estat-meta-tokyo.json",
      "etat": "ok",
-     "age_jours": 7.1
+     "age_jours": 1.9
     },
     {
      "fichier": "registre/estat-tableaux-tokyo.json",
      "etat": "ok",
-     "age_jours": 13.9
+     "age_jours": 1.9
     },
     {
      "fichier": "registre/estat-tokyo-cpi.csv",
      "etat": "ok",
-     "age_jours": 7.1
+     "age_jours": 1.9
     }
    ],
    "etat": "ok",
@@ -85,16 +89,17 @@
    "nom": "collecte_fred",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_fred.sh",
    "fichiers": [
     {
      "fichier": "registre/fred.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/rougeole-cdc.csv",
      "etat": "ok",
-     "age_jours": 8.6
+     "age_jours": 1.9
     }
    ],
    "etat": "ok",
@@ -108,11 +113,12 @@
    "nom": "collecte_series_publiques",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_series_publiques.sh",
    "fichiers": [
     {
      "fichier": "registre/series-publiques.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     }
    ],
    "etat": "ok",
@@ -125,11 +131,12 @@
    "nom": "collecte_sondages",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_sondages.sh",
    "fichiers": [
     {
      "fichier": "registre/sondages-questions.json",
      "etat": "ok",
-     "age_jours": 0.5
+     "age_jours": 0.6
     }
    ],
    "etat": "ok",
@@ -142,16 +149,17 @@
    "nom": "gdelt_bigquery",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/gdelt_bigquery.sh",
    "fichiers": [
     {
      "fichier": "registre/bigquery-compteur.json",
      "etat": "ok",
-     "age_jours": 0.1
+     "age_jours": 0.2
     },
     {
      "fichier": "registre/gdelt-bq-tournoi.json",
      "etat": "ok",
-     "age_jours": 0.1
+     "age_jours": 0.2
     },
     {
      "fichier": "registre/gdelt-dyades-carte.json",
@@ -166,109 +174,92 @@
    ]
   },
   {
+   "nom": "collecte_brouillage_gps",
+   "lieu": "serveur",
+   "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_brouillage_gps.sh",
+   "fichiers": [
+    {
+     "fichier": "registre/brouillage-gps-jours.txt",
+     "etat": "attente",
+     "age_jours": null
+    },
+    {
+     "fichier": "registre/brouillage-gps.csv",
+     "etat": "attente",
+     "age_jours": null
+    }
+   ],
+   "etat": "attente",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
    "nom": "collecte_webamon",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_webamon.sh",
    "fichiers": [
     {
      "fichier": "registre/webamon-totaux.csv",
-     "etat": "absent",
-     "age_jours": null
-    },
-    {
-     "fichier": "registre/webamon.csv",
-     "etat": "absent",
+     "etat": "attente",
      "age_jours": null
     }
    ],
-   "etat": "absent",
+   "etat": "attente",
    "marge_jours": 3.0,
-   "alimente_le_bot": []
-  },
-  {
-   "nom": "collecte_meteo",
-   "lieu": "serveur",
-   "rythme_jours": 1.0,
-   "fichiers": [
-    {
-     "fichier": "registre/meteo-points.csv",
-     "etat": "retard",
-     "age_jours": 9.6
-    }
-   ],
-   "etat": "retard",
-   "marge_jours": 3.0,
-   "alimente_le_bot": []
-  },
-  {
-   "nom": "collecte_acaps",
-   "lieu": "serveur",
-   "rythme_jours": 7.0,
-   "fichiers": [
-    {
-     "fichier": "registre/acaps-inform.csv",
-     "etat": "ok",
-     "age_jours": 0.3
-    },
-    {
-     "fichier": "registre/acaps-risques.csv",
-     "etat": "vide",
-     "age_jours": null
-    }
-   ],
-   "etat": "partiel",
-   "marge_jours": 17.5,
    "alimente_le_bot": []
   },
   {
    "nom": "briefs",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/briefs.sh",
    "fichiers": [
     {
      "fichier": "briefs",
      "etat": "ok",
-     "age_jours": 0.1
+     "age_jours": 0.2
     },
     {
      "fichier": "registre/bigquery-compteur.json",
      "etat": "ok",
-     "age_jours": 0.1
+     "age_jours": 0.2
     },
     {
      "fichier": "registre/briefs-questions.json",
      "etat": "ok",
-     "age_jours": 0.1
+     "age_jours": 0.2
     },
     {
      "fichier": "registre/briefs-recoupement-inventaire.json",
      "etat": "ok",
-     "age_jours": 0.1
+     "age_jours": 0.2
     },
     {
      "fichier": "registre/briefs-recoupement.json",
      "etat": "ok",
-     "age_jours": 0.1
+     "age_jours": 0.2
     },
     {
      "fichier": "registre/classement-ombre.jsonl",
      "etat": "ok",
-     "age_jours": 0.1
+     "age_jours": 0.2
     },
     {
      "fichier": "registre/couche-invisible.json",
      "etat": "ok",
-     "age_jours": 0.1
+     "age_jours": 0.2
     },
     {
      "fichier": "registre/mistral-depense.jsonl",
      "etat": "ok",
-     "age_jours": 0.1
+     "age_jours": 0.2
     },
     {
      "fichier": "registre/signaux-faibles.jsonl",
      "etat": "ok",
-     "age_jours": 0.1
+     "age_jours": 0.2
     },
     {
      "fichier": "registre/treves-alertes.json",
@@ -278,7 +269,7 @@
     {
      "fichier": "registre/treves-journal.jsonl",
      "etat": "ok",
-     "age_jours": 1.8
+     "age_jours": 1.9
     }
    ],
    "etat": "ok",
@@ -286,19 +277,41 @@
    "alimente_le_bot": []
   },
   {
+   "nom": "collecte_acaps",
+   "lieu": "serveur",
+   "rythme_jours": 7.0,
+   "definition": "serveur/taches/collecte_acaps.sh",
+   "fichiers": [
+    {
+     "fichier": "registre/acaps-inform.csv",
+     "etat": "ok",
+     "age_jours": 0.4
+    },
+    {
+     "fichier": "registre/acaps-risques.csv",
+     "etat": "ok",
+     "age_jours": 0.0
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 17.5,
+   "alimente_le_bot": []
+  },
+  {
    "nom": "collecte_agro",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_agro.sh",
    "fichiers": [
     {
      "fichier": "registre/era5land-points.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/secheresse-usdm.csv",
      "etat": "ok",
-     "age_jours": 0.4
+     "age_jours": 0.5
     }
    ],
    "etat": "ok",
@@ -309,6 +322,7 @@
    "nom": "collecte_annonces_tarifs",
    "lieu": "serveur",
    "rythme_jours": 7.0,
+   "definition": "serveur/taches/collecte_annonces_tarifs.sh",
    "fichiers": [
     {
      "fichier": "registre/annonces",
@@ -324,6 +338,7 @@
    "nom": "collecte_avions_etat",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_avions_etat.sh",
    "fichiers": [
     {
      "fichier": "registre/avions-etat-jours.txt",
@@ -344,16 +359,17 @@
    "nom": "collecte_cadrage",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_cadrage.sh",
    "fichiers": [
     {
      "fichier": "registre/cadrage-vus.txt",
      "etat": "ok",
-     "age_jours": 0.1
+     "age_jours": 0.2
     },
     {
      "fichier": "registre/cadrage.csv",
      "etat": "ok",
-     "age_jours": 0.1
+     "age_jours": 0.2
     }
    ],
    "etat": "ok",
@@ -364,6 +380,7 @@
    "nom": "collecte_calendrier_nbs",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_calendrier_nbs.sh",
    "fichiers": [
     {
      "fichier": "registre/publications-nbs-jours.txt",
@@ -373,7 +390,7 @@
     {
      "fichier": "registre/publications-nbs.csv",
      "etat": "ok",
-     "age_jours": 2.8
+     "age_jours": 1.9
     }
    ],
    "etat": "ok",
@@ -384,16 +401,17 @@
    "nom": "collecte_certificats",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_certificats.sh",
    "fichiers": [
     {
      "fichier": "registre/certificats-etat.json",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/certificats.jsonl",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     }
    ],
    "etat": "ok",
@@ -404,16 +422,17 @@
    "nom": "collecte_conflictforecast",
    "lieu": "serveur",
    "rythme_jours": 30.0,
+   "definition": "serveur/taches/collecte_conflictforecast.sh",
    "fichiers": [
     {
      "fichier": "registre/banc-conflictforecast.json",
      "etat": "ok",
-     "age_jours": 9.1
+     "age_jours": 1.9
     },
     {
      "fichier": "registre/conflictforecast.csv",
      "etat": "ok",
-     "age_jours": 17.0
+     "age_jours": 1.9
     }
    ],
    "etat": "ok",
@@ -424,6 +443,7 @@
    "nom": "collecte_congres",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_congres.sh",
    "fichiers": [
     {
      "fichier": "registre/congres-nominations.jsonl",
@@ -433,7 +453,7 @@
     {
      "fichier": "registre/congres-reunions.jsonl",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     }
    ],
    "etat": "ok",
@@ -444,16 +464,17 @@
    "nom": "collecte_cyber",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_cyber.sh",
    "fichiers": [
     {
      "fichier": "registre/cyber-kev.csv",
      "etat": "ok",
-     "age_jours": 0.5
+     "age_jours": 0.6
     },
     {
      "fichier": "registre/cyber-nvd-mois.csv",
      "etat": "ok",
-     "age_jours": 0.5
+     "age_jours": 0.6
     }
    ],
    "etat": "ok",
@@ -464,21 +485,22 @@
    "nom": "collecte_edgar",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_edgar.sh",
    "fichiers": [
     {
      "fichier": "registre/edgar-trimestres.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/mise-au-point/resultats-entreprises-v2.json",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/mise-au-point/resultats-entreprises.json",
      "etat": "ok",
-     "age_jours": 13.9
+     "age_jours": 1.9
     }
    ],
    "etat": "ok",
@@ -489,11 +511,12 @@
    "nom": "collecte_eia",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_eia.sh",
    "fichiers": [
     {
      "fichier": "registre/eia.csv",
      "etat": "ok",
-     "age_jours": 1.7
+     "age_jours": 1.8
     }
    ],
    "etat": "ok",
@@ -504,16 +527,17 @@
    "nom": "collecte_entites",
    "lieu": "serveur",
    "rythme_jours": 7.0,
+   "definition": "serveur/taches/collecte_entites.sh",
    "fichiers": [
     {
      "fichier": "registre/entites",
      "etat": "ok",
-     "age_jours": 1.0
+     "age_jours": 1.1
     },
     {
      "fichier": "registre/successions",
      "etat": "ok",
-     "age_jours": 1.0
+     "age_jours": 1.1
     }
    ],
    "etat": "ok",
@@ -524,11 +548,12 @@
    "nom": "collecte_federal_register",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_federal_register.sh",
    "fichiers": [
     {
      "fichier": "registre/federal-register.jsonl",
      "etat": "ok",
-     "age_jours": 0.8
+     "age_jours": 0.9
     }
    ],
    "etat": "ok",
@@ -539,16 +564,17 @@
    "nom": "collecte_feux",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_feux.sh",
    "fichiers": [
     {
      "fichier": "registre/feux-jours.txt",
      "etat": "ok",
-     "age_jours": 0.7
+     "age_jours": 0.8
     },
     {
      "fichier": "registre/feux.csv",
      "etat": "ok",
-     "age_jours": 0.7
+     "age_jours": 0.8
     }
    ],
    "etat": "ok",
@@ -559,11 +585,12 @@
    "nom": "collecte_fts",
    "lieu": "serveur",
    "rythme_jours": 7.0,
+   "definition": "serveur/taches/collecte_fts.sh",
    "fichiers": [
     {
      "fichier": "registre/fts",
      "etat": "ok",
-     "age_jours": 1.0
+     "age_jours": 1.1
     }
    ],
    "etat": "ok",
@@ -574,6 +601,7 @@
    "nom": "collecte_gdelt",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_gdelt.sh",
    "fichiers": [
     {
      "fichier": "registre/gdelt-chine-jours.txt",
@@ -629,6 +657,7 @@
    "nom": "collecte_gfs",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_gfs.sh",
    "fichiers": [
     {
      "fichier": "registre/gfs-previsions.csv",
@@ -644,11 +673,12 @@
    "nom": "collecte_matieres",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_matieres.sh",
    "fichiers": [
     {
      "fichier": "registre/matieres",
      "etat": "ok",
-     "age_jours": 1.7
+     "age_jours": 1.8
     }
    ],
    "etat": "ok",
@@ -659,26 +689,47 @@
    "nom": "collecte_militaires",
    "lieu": "serveur",
    "rythme_jours": 0.125,
+   "definition": "serveur/taches/collecte_militaires.sh",
    "fichiers": [
     {
      "fichier": "registre/militaires-adsbfi-releves.txt",
      "etat": "ok",
-     "age_jours": 0.0
+     "age_jours": 0.1
     },
     {
      "fichier": "registre/militaires-adsbfi.csv",
      "etat": "ok",
-     "age_jours": 0.0
+     "age_jours": 0.1
+    },
+    {
+     "fichier": "registre/militaires-adsblol-releves.txt",
+     "etat": "attente",
+     "age_jours": null
+    },
+    {
+     "fichier": "registre/militaires-adsblol.csv",
+     "etat": "attente",
+     "age_jours": null
     },
     {
      "fichier": "registre/urgences-adsbfi-releves.txt",
      "etat": "ok",
-     "age_jours": 0.0
+     "age_jours": 0.1
     },
     {
      "fichier": "registre/urgences-adsbfi.csv",
      "etat": "ok",
-     "age_jours": 0.0
+     "age_jours": 0.1
+    },
+    {
+     "fichier": "registre/urgences-adsblol-releves.txt",
+     "etat": "attente",
+     "age_jours": null
+    },
+    {
+     "fichier": "registre/urgences-adsblol.csv",
+     "etat": "attente",
+     "age_jours": null
     }
    ],
    "etat": "ok",
@@ -689,11 +740,12 @@
    "nom": "collecte_nowcast_inflation",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_nowcast_inflation.sh",
    "fichiers": [
     {
      "fichier": "registre/nowcast-inflation.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     }
    ],
    "etat": "ok",
@@ -704,16 +756,17 @@
    "nom": "collecte_ooni",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_ooni.sh",
    "fichiers": [
     {
      "fichier": "registre/ooni-censure.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/ooni-jours.txt",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     }
    ],
    "etat": "ok",
@@ -724,11 +777,12 @@
    "nom": "collecte_ouvertes",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_ouvertes.sh",
    "fichiers": [
     {
      "fichier": "registre/ouvertes.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     }
    ],
    "etat": "ok",
@@ -739,31 +793,32 @@
    "nom": "collecte_owid",
    "lieu": "serveur",
    "rythme_jours": 7.0,
+   "definition": "serveur/taches/collecte_owid.sh",
    "fichiers": [
     {
      "fichier": "registre/bis",
      "etat": "ok",
-     "age_jours": 1.0
+     "age_jours": 1.1
     },
     {
      "fichier": "registre/elections-ifes",
      "etat": "ok",
-     "age_jours": 1.0
+     "age_jours": 1.1
     },
     {
      "fichier": "registre/justsecurity",
      "etat": "ok",
-     "age_jours": 1.0
+     "age_jours": 1.1
     },
     {
      "fichier": "registre/lobbying",
      "etat": "ok",
-     "age_jours": 1.0
+     "age_jours": 1.1
     },
     {
      "fichier": "registre/owid",
      "etat": "ok",
-     "age_jours": 1.0
+     "age_jours": 1.1
     }
    ],
    "etat": "ok",
@@ -774,16 +829,17 @@
    "nom": "collecte_pol",
    "lieu": "serveur",
    "rythme_jours": 0.25,
+   "definition": "serveur/taches/collecte_pol.sh",
    "fichiers": [
     {
      "fichier": "registre/pol-comptes.csv",
      "etat": "ok",
-     "age_jours": 0.0
+     "age_jours": 0.1
     },
     {
      "fichier": "registre/pol-etat.json",
      "etat": "ok",
-     "age_jours": 0.0
+     "age_jours": 0.1
     }
    ],
    "etat": "ok",
@@ -794,26 +850,27 @@
    "nom": "collecte_portwatch",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_portwatch.sh",
    "fichiers": [
     {
      "fichier": "registre/portwatch-detroits.csv",
      "etat": "ok",
-     "age_jours": 2.8
+     "age_jours": 1.9
     },
     {
      "fichier": "registre/portwatch-historique.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/portwatch-ports.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/portwatch-reference.csv",
      "etat": "ok",
-     "age_jours": 15.2
+     "age_jours": 1.9
     }
    ],
    "etat": "ok",
@@ -824,11 +881,12 @@
    "nom": "collecte_prix_alimentaires",
    "lieu": "serveur",
    "rythme_jours": 7.0,
+   "definition": "serveur/taches/collecte_prix_alimentaires.sh",
    "fichiers": [
     {
      "fichier": "registre/prix-alimentaires.csv",
      "etat": "ok",
-     "age_jours": 14.1
+     "age_jours": 1.9
     }
    ],
    "etat": "ok",
@@ -839,16 +897,17 @@
    "nom": "collecte_radar",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_radar.sh",
    "fichiers": [
     {
      "fichier": "registre/radar-coupures.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/radar-couverture.txt",
      "etat": "ok",
-     "age_jours": 18.2
+     "age_jours": 1.9
     }
    ],
    "etat": "ok",
@@ -859,11 +918,12 @@
    "nom": "collecte_recit_russe",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_recit_russe.sh",
    "fichiers": [
     {
      "fichier": "registre/recit-russe.csv",
      "etat": "ok",
-     "age_jours": 0.7
+     "age_jours": 0.8
     }
    ],
    "etat": "ok",
@@ -874,21 +934,22 @@
    "nom": "collecte_routines",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_routines.sh",
    "fichiers": [
     {
      "fichier": "registre/routines-comptes.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/routines-sante.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/routines-vus.txt",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     }
    ],
    "etat": "ok",
@@ -899,71 +960,72 @@
    "nom": "collecte_rss",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_rss.sh",
    "fichiers": [
     {
      "fichier": "registre/anticipation",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/calendrier-consilium.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/puits",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/rss-accord.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/rss-comptes.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/rss-familles-vus.txt",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/rss-familles.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/rss-matieres.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/rss-regions.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/rss-sante.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/rss-titres.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/rss-trois-codeurs.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/rss-vus.txt",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     }
    ],
    "etat": "ok",
@@ -974,16 +1036,17 @@
    "nom": "collecte_sanctions",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_sanctions.sh",
    "fichiers": [
     {
      "fichier": "registre/sanctions-couverture.txt",
      "etat": "ok",
-     "age_jours": 17.8
+     "age_jours": 1.9
     },
     {
      "fichier": "registre/sanctions.csv",
      "etat": "ok",
-     "age_jours": 1.7
+     "age_jours": 1.8
     }
    ],
    "etat": "ok",
@@ -994,11 +1057,12 @@
    "nom": "collecte_seismes",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_seismes.sh",
    "fichiers": [
     {
      "fichier": "registre/seismes-usgs.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     }
    ],
    "etat": "ok",
@@ -1009,26 +1073,27 @@
    "nom": "collecte_telegram",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_telegram.sh",
    "fichiers": [
     {
      "fichier": "registre/telegram-chaines.csv",
      "etat": "ok",
-     "age_jours": 2.8
+     "age_jours": 1.9
     },
     {
      "fichier": "registre/telegram-liste-journal.csv",
      "etat": "ok",
-     "age_jours": 2.8
+     "age_jours": 1.9
     },
     {
      "fichier": "registre/telegram-messages.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     },
     {
      "fichier": "registre/telegram-releves.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     }
    ],
    "etat": "ok",
@@ -1039,11 +1104,12 @@
    "nom": "collecte_tfr",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_tfr.sh",
    "fichiers": [
     {
      "fichier": "registre/faa-tfr.jsonl",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     }
    ],
    "etat": "ok",
@@ -1054,11 +1120,12 @@
    "nom": "collecte_tribunaux",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_tribunaux.sh",
    "fichiers": [
     {
      "fichier": "registre/tribunaux-dossiers.jsonl",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     }
    ],
    "etat": "ok",
@@ -1069,11 +1136,12 @@
    "nom": "collecte_ucdb",
    "lieu": "serveur",
    "rythme_jours": 30.0,
+   "definition": "serveur/taches/collecte_ucdb.sh",
    "fichiers": [
     {
      "fichier": "registre/ucdb",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     }
    ],
    "etat": "ok",
@@ -1084,11 +1152,12 @@
    "nom": "collecte_veille",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_veille.sh",
    "fichiers": [
     {
      "fichier": "registre/veille-flux.json",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     }
    ],
    "etat": "ok",
@@ -1099,11 +1168,12 @@
    "nom": "collecte_violationswatch",
    "lieu": "serveur",
    "rythme_jours": 1.0,
+   "definition": "serveur/taches/collecte_violationswatch.sh",
    "fichiers": [
     {
      "fichier": "registre/violationswatch-comptes.csv",
      "etat": "ok",
-     "age_jours": 0.3
+     "age_jours": 0.4
     }
    ],
    "etat": "ok",
@@ -1114,11 +1184,12 @@
    "nom": "lecture_cartes",
    "lieu": "serveur",
    "rythme_jours": 7.0,
+   "definition": "serveur/taches/lecture_cartes.sh",
    "fichiers": [
     {
      "fichier": "registre/cartes",
      "etat": "ok",
-     "age_jours": 10.2
+     "age_jours": 1.9
     }
    ],
    "etat": "ok",
@@ -1129,31 +1200,32 @@
    "nom": "mecanique",
    "lieu": "serveur",
    "rythme_jours": 7.0,
+   "definition": "serveur/taches/mecanique.sh",
    "fichiers": [
     {
      "fichier": "registre/bigquery-compteur.json",
      "etat": "ok",
-     "age_jours": 0.1
+     "age_jours": 0.2
     },
     {
      "fichier": "registre/gdelt-manifestations-recentes.csv",
      "etat": "ok",
-     "age_jours": 4.7
+     "age_jours": 1.9
     },
     {
      "fichier": "registre/mecanique-journal.csv",
      "etat": "ok",
-     "age_jours": 4.7
+     "age_jours": 1.9
     },
     {
      "fichier": "registre/mecanique-poids.json",
      "etat": "ok",
-     "age_jours": 4.7
+     "age_jours": 1.9
     },
     {
      "fichier": "registre/mecanique-score.json",
      "etat": "ok",
-     "age_jours": 4.7
+     "age_jours": 1.9
     }
    ],
    "etat": "ok",
@@ -1161,24 +1233,41 @@
    "alimente_le_bot": []
   },
   {
+   "nom": "nettoyage_serveur",
+   "lieu": "serveur",
+   "rythme_jours": 30.0,
+   "definition": "serveur/taches/nettoyage_serveur.sh",
+   "fichiers": [
+    {
+     "fichier": "registre/serveur-disque.json",
+     "etat": "ok",
+     "age_jours": 0.0
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 75.0,
+   "alimente_le_bot": []
+  },
+  {
    "nom": "publier_hugging_face",
    "lieu": "serveur",
    "rythme_jours": 30.0,
+   "definition": "serveur/taches/publier_hugging_face.sh",
    "fichiers": [
     {
      "fichier": "donnees/jeu-jugement",
      "etat": "ok",
-     "age_jours": 3.0
+     "age_jours": 1.9
     },
     {
      "fichier": "registre/banc-jugement.json",
      "etat": "ok",
-     "age_jours": 3.0
+     "age_jours": 1.9
     },
     {
      "fichier": "registre/jugement-questions.jsonl",
      "etat": "ok",
-     "age_jours": 3.0
+     "age_jours": 1.9
     }
    ],
    "etat": "ok",
@@ -1189,11 +1278,12 @@
    "nom": "sante_modeles",
    "lieu": "serveur",
    "rythme_jours": 0.125,
+   "definition": "serveur/taches/sante_modeles.sh",
    "fichiers": [
     {
      "fichier": "registre/mistral-depense.jsonl",
      "etat": "ok",
-     "age_jours": 0.1
+     "age_jours": 0.2
     },
     {
      "fichier": "registre/sante-modeles.jsonl",
@@ -1204,6 +1294,62 @@
    "etat": "ok",
    "marge_jours": 3.0,
    "alimente_le_bot": []
+  },
+  {
+   "nom": "sauvegarde_hf",
+   "lieu": "serveur",
+   "rythme_jours": 1.0,
+   "definition": "serveur/taches/sauvegarde_hf.sh",
+   "fichiers": [
+    {
+     "fichier": "registre/sauvegarde-hf.json",
+     "etat": "ok",
+     "age_jours": 0.0
+    },
+    {
+     "fichier": "registre/serveur-disque.json",
+     "etat": "ok",
+     "age_jours": 0.0
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
   }
- ]
+ ],
+ "serveur": {
+  "disque": {
+   "date": "2026-12-04T19:26Z",
+   "total_octets": 102888095744,
+   "utilise_octets": 7538868224,
+   "libre_octets": 95332450304,
+   "part_utilisee": 0.073,
+   "alerte": false,
+   "dossiers": {
+    "~/alphabet/metac-bot-template": 1476260959,
+    "~/alphabet/bot-relais": 1088481415,
+    "~/alphabet/bot-relais-marqueur": 505790996,
+    "~/alphabet/emo": 451984529,
+    "~/alphabet/lecteur-local": 57292359,
+    "~/alphabet/journaux": 233571,
+    "~/.cache": 1261750663,
+    "~/.local/share/uv": 90775677
+   }
+  },
+  "sauvegarde": {
+   "date": "2026-12-04T19:26Z",
+   "etat": "ok",
+   "fichiers": 1234,
+   "octets": 487775287,
+   "dossiers": [
+    "registre",
+    "briefs",
+    "ecosystemes",
+    "donnees",
+    "veille"
+   ]
+  },
+  "sauvegarde_age_jours": 0.0,
+  "alerte": false
+ }
 }
