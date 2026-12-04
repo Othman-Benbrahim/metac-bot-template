@@ -455,11 +455,15 @@ _exclure_foule_chez_exa()
 # 2. Ancienneté des faits : chaque date complète du texte reçoit « [N days before today] » ; le prévisionniste voit
 #    qu'une reprise annoncée il y a 36 jours n'est plus une éventualité. Calcul mécanique, aucun modèle.
 # verdict seulement : « resolves YES if … » (rappel des critères) n'est pas retiré
-_OUI_NON = r"\*{0,2}[\"'“]?(?:yes|no)[\"'”]?\*{0,2}(?![\w])(?!\s+(?:if|when|unless|only|provided|once)\b)"
+_OUI_NON = (r"\*{0,2}[\"'“]?(?:yes|no)[\"'”]?\*{0,2}(?![\w])"
+            r"(?!\s+(?:if|when|unless|only|provided|once|on|by|before|after|later|earlier|sooner|more|less|"
+            r"longer|doubt|surprise|matter|than)\b)")
 _VERDICT = re.compile(
     rf"(?i)\b(?:question|it|this|which)\b[^.!?\n]{{0,50}}\bresol(?:ve|ves|ved|ving|ution)\b\s+(?:(?:as|to|in|with)\s+(?:a\s+)?)?{_OUI_NON}"
     rf"|\bresol(?:ve|ves|ved|ving)\s+(?:as|to)\s+{_OUI_NON}"
-    rf"|\b(?:the answer|the outcome|the resolution)\b[^.!?\n]{{0,30}}\b(?:is|would be|will be|appears to be|should be)\s+{_OUI_NON}")
+    rf"|\b(?:the answer|the outcome|the resolution)\b[^.!?\n]{{0,30}}\b(?:is|would be|will be|appears to be|should be)\s+(?:likely\s+|probably\s+)?{_OUI_NON}"
+    rf"|^\W*(?:the\s+)?(?:resolution|answer|verdict|outcome)\s*:\s*{_OUI_NON}"
+    rf"|\banswer\s+(?:is|would be|will be)\s+(?:likely\s+|probably\s+)?{_OUI_NON}")
 
 
 def sans_verdict(texte: str) -> tuple[str, int]:
@@ -490,7 +494,8 @@ _N_MOIS = "|".join(sorted(_MOIS, key=len, reverse=True))
 _DATES = re.compile(
     rf"\b(?:(?P<m1>{_N_MOIS})\.?\s+(?P<j1>\d{{1,2}})(?:st|nd|rd|th)?,?\s+(?P<a1>(?:19|20)\d\d)"
     rf"|(?P<j2>\d{{1,2}})(?:st|nd|rd|th)?\s+(?P<m2>{_N_MOIS})\.?,?\s+(?P<a2>(?:19|20)\d\d)"
-    rf"|(?P<a3>(?:19|20)\d\d)-(?P<m3>[01]\d)-(?P<j3>[0-3]\d))\b(?!\s*\[\d+ days? )", re.I)
+    rf"|(?P<a3>(?:19|20)\d\d)-(?P<m3>[01]\d)-(?P<j3>[0-3]\d))\b(?!\s*\[(?:\d+ days? before today|in \d+ days?|today)\])", re.I)
+ANNOTATION = re.compile(r" \[(?:\d+ days? before today|in \d+ days?|today)\]")
 ANCIENNETE_ENTETE = ("[Elapsed time: each full date below is followed by the number of days between it and today "
                      "({auj}). The situation to forecast from is today's, not the one on the date of the latest "
                      "article: ask what has most likely happened since each dated fact.]")
@@ -522,4 +527,18 @@ def dater(texte: str, aujourdhui) -> str:
         return f"{m.group(0)} [{quand}]"
 
     out = _DATES.sub(rep, texte or "")
-    return (ANCIENNETE_ENTETE.format(auj=aujourdhui.isoformat()) + "\n" + out) if n else out
+    if not n or "[Elapsed time:" in out[:600]:
+        return out
+    entete = ANCIENNETE_ENTETE.format(auj=aujourdhui.strftime("%Y/%m/%d"))    # forme que dater ne relit pas
+    # l'en-tête vient APRÈS la ligne « [moteur : …] » : les lecteurs qui la cherchent en tête (recherche_vide, trace)
+    # la trouvent toujours
+    if out.startswith("[moteur :") and "\n" in out:
+        tete, reste = out.split("\n", 1)
+        return f"{tete}\n{entete}\n{reste}"
+    return f"{entete}\n{out}"
+
+
+def sans_anciennete(texte: str) -> str:
+    """Texte daté → texte d'origine (en-tête et « [N days before today] » retirés), pour les mesures de longueur."""
+    t = ANNOTATION.sub("", texte or "")
+    return "\n".join(l for l in t.split("\n") if not l.startswith("[Elapsed time:"))

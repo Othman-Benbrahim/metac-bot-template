@@ -32,3 +32,25 @@ def test_dates_des_adresses_intactes_et_pas_de_double_annotation():
     assert ar.dater(t, date(2026, 11, 26)) == t
     once = ar.dater("On 2026-11-20 talks failed.", date(2026, 11, 26))
     assert ar.dater(once, date(2026, 11, 26)).count("days before today]") == 1
+
+
+def test_relecture_faits_et_criteres_gardes():
+    for x in ["It is resolved no later than June 2026.", "which resolved no earlier than 2025",
+              "It resolved as no surprise to analysts.", "The question resolves No on December 31 unless a deal is signed."]:
+        assert ar.sans_verdict(x)[1] == 0, x
+    for x in ["Resolution: No.", "The answer: No.", "Answer is likely No."]:
+        assert ar.sans_verdict(x)[1] == 1, x
+
+
+def test_entete_apres_la_ligne_moteur_et_recherche_vide_inchangee():
+    import bras_m
+    t = "[moteur : keenable]\n[2026-11-01] Titre — https://ex.org/a"
+    d = ar.dater(t, date(2026, 11, 26))
+    assert d.startswith("[moteur : keenable]\n[Elapsed time")
+    assert bras_m.recherche_vide(t) == bras_m.recherche_vide(d) is True
+    assert ar.sans_anciennete(d) == t
+
+
+def test_pas_de_double_annotation_future():
+    once = ar.dater("Deadline December 31, 2026.", date(2026, 12, 4))
+    assert ar.dater(once, date(2026, 12, 4)) == once

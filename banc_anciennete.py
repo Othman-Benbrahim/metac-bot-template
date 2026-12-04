@@ -22,7 +22,6 @@ from pathlib import Path
 
 import alphabet_pipeline as ap
 import alphabet_recherche as arch
-import alphabet_retro as ar
 import banc_forecastbench as fb
 import banc_jugement_alphabet as bja
 import banc_jugement_variantes as bv
@@ -60,6 +59,8 @@ def resumer(ls: list[dict]) -> dict:
              verdicts_retires=sum(int(x.get("verdicts_retires") or 0) for x in ok), oui=sum(x["issue"] for x in ok))
     c = sr.critere_ombre_b([dict(x, p_B=x["p_avant"], o={"p": x["p_apres"]}) for x in ok], "o", "abstention",
                            exclure_vus=False, bloc_par="question", tout_juger=True)
+    # le « verdict » interne de critere_ombre_b est rédigé pour une adoption : renommé pour ne pas tromper
+    c = {("verdict_interne_adoption" if k == "verdict" else k): v for k, v in c.items()}
     r["critere"] = c
     iv = c.get("intervalle_90_par_blocs")
     r["verdict"] = ("changement RETIRÉ : la recherche transformée nuit (intervalle entièrement au-dessus de zéro)"
@@ -79,9 +80,12 @@ async def principal(budget: float) -> int:
             qid = f'{x["source"]}:{x["id"]}:{x["jeu"]}'
             if qid not in base or qid in deja:
                 continue
-            info = datetime.fromisoformat(x["jeu"]).replace(tzinfo=timezone.utc)
-            rech, venait = await tr.chercher_fige(qid, x["titre"], info, ar.chercher_avant)
-            if not venait or bras_m.recherche_vide(rech):
+            # cache SEUL (relecture du 4 déc.) : jamais de recherche neuve, payante et hors plafond, pour ce banc
+            brut = tr.lire_cache(qid)
+            if brut is None:
+                continue
+            rech = arch.sans_foule(arch.filtrer(brut, retro=True))[0]     # même lecture que tr.chercher_fige
+            if bras_m.recherche_vide(rech):
                 continue                        # seulement la recherche gelée d'origine, non vide
             if fb.depasse(cumul, pire, budget):
                 print(f"Plafond atteint ({cumul:.2f} $). Arrêt.")
