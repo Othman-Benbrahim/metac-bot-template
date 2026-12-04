@@ -116,3 +116,18 @@ def test_secours_quand_plafond_atteint():
         assert asyncio.run(llm.invoke("x")) == "réponse du secours" and vus == ["x"]
     finally:
         am.llm = orig
+
+
+def test_synthese_exa_adaptee_azure(monkeypatch):
+    """2026-12-04 : le modèle de la synthèse Exa passe par l'adaptation (sinon 404 chez Azure)."""
+    from forecasting_tools import SmartSearcher
+    monkeypatch.setenv("AZURE_AI_API_BASE", "https://x.services.ai.azure.com/openai/v1")
+    monkeypatch.setenv("AZURE_AI_API_KEY", "k")
+    monkeypatch.setenv("EXA_API_KEY", "e")
+    s = SmartSearcher(model=am.llm("azure_ai/gpt-5-mini", temperature=0), num_searches_to_run=1,
+                      num_sites_per_search=6, use_advanced_filters=False)
+    assert s.llm.model == "openai/gpt-5-mini"
+    assert "x.services.ai.azure.com/openai/v1" in str(s.llm.litellm_kwargs)
+    import inspect
+    import alphabet_bot as ab
+    assert "SmartSearcher(model=am.llm(m" in inspect.getsource(ab)

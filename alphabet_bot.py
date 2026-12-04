@@ -242,7 +242,10 @@ class AlphabetBot(FallTemplateBot2026):
                 if not ok_garde:
                     derniere = PermissionError(f"{m} : {raison}")
                     continue
-                s = SmartSearcher(model=m, temperature=0, num_searches_to_run=1, num_sites_per_search=6,
+                # 2026-12-04 : le modèle passe par am.llm (adaptation du fournisseur). Donné brut, « azure_ai/gpt-5-mini »
+                # partait à litellm sans l'adresse Foundry : 404 à chaque synthèse (passage du 4 déc., 12 h 46), Exa
+                # inutilisé et recherche retombée sur Keenable.
+                s = SmartSearcher(model=am.llm(m, temperature=0), num_searches_to_run=1, num_sites_per_search=6,
                                   use_advanced_filters=False)
                 try:
                     texte = await s.invoke(requete)
