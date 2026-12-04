@@ -1,8 +1,8 @@
 {
- "questions": 16,
- "reussites": 3,
- "reussites_calendrier": 4,
- "reussites_totales": 6,
+ "questions": 18,
+ "reussites": 5,
+ "reussites_calendrier": 5,
+ "reussites_totales": 8,
  "lignes": [
   {
    "question_id": "46884",
@@ -282,6 +282,43 @@
    "reussite_calendrier": true,
    "reussite_totale": true,
    "taille_moyenne_listes": 37.0
+  },
+  {
+   "question_id": "47075",
+   "titre": "Will the price of regular unleaded gas in the U.S. fall below $3.40 a gallon before Christmas 2026, according to AAA?",
+   "jour": "2026-12-04",
+   "noms": [
+    "christmas"
+   ],
+   "trouves": [
+    "christmas"
+   ],
+   "calendrier": [],
+   "reussite": true,
+   "reussite_calendrier": false,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 40.0
+  },
+  {
+   "question_id": "47063",
+   "titre": "Will Gadi Eisenkot be serving as Prime Minister of Israel on December 31, 2026?",
+   "jour": "2026-12-04",
+   "noms": [
+    "gadi eisenkot",
+    "israel",
+    "prime minister"
+   ],
+   "trouves": [
+    "gadi eisenkot",
+    "israel"
+   ],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": true,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 40.0
   }
  ]
 }
