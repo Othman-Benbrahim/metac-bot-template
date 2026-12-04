@@ -4,9 +4,15 @@ import unittest
 import veilleur as v
 
 
+class _Rep404:
+    status_code, text = 404, ""
+
+
 class FauxGH:
+    """Faux client GitHub. c.get : le marqueur du relais du serveur est absent (404), donc relais inactif."""
     def __init__(self, en_cours=None):
         self._en_cours, self.lances = en_cours or [], []
+        self.c = type("C", (), {"get": staticmethod(lambda *a, **k: _Rep404())})()
 
     def en_cours(self):
         return self._en_cours
