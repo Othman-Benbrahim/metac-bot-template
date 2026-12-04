@@ -20,3 +20,6 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 
 # Contrôle de santé des collectes (2026-12-04) : deux fois par jour, après les collectes du matin et du soir
 47 6,18 * * *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh sante_collectes
+
+# /pol/ de 4chan (API officielle), toutes les 6 heures : remplace Open Measures (2026-12-04)
+23 */6 * * *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_pol

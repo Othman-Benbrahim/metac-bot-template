@@ -2,6 +2,9 @@ name: "Collecte Open Measures (récits de complot sur Telegram, comptes ; ombre)
 
 # 0.10.351 : croyance au complot, comptes seulement (source proposée par l auteur le 2026-11-19) ; hors cadre (décision d'auteur du 2026-11-18, 22 h 35). Lancée la nuit par le planificateur ;
 # rien n'entre dans le bot. preenregistrements/sources-hors-cadre.md
+# 2026-12-04 (décision de l'auteur) : retirée du planificateur ; l'offre gratuite d'Open Measures refuse nos demandes
+# (403, « not authorized to request data from this time period »). Refus respecté ; remplacée par collecte_pol.py
+# (4chan /pol/, serveur Oracle). Workflow gardé en archive.
 on:
   workflow_dispatch:
 

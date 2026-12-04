@@ -203,6 +203,28 @@ def era5_pluie30(reg: Path, point: str) -> list[tuple[str, float]]:
     return sorted(out)
 
 
+MIN_MESSAGES_POL = 5000    # en dessous, journée mal couverte (premier relevé, panne) : omise
+
+
+def pol_complot(reg: Path, mesure: str = "part") -> list[tuple[str, float]]:
+    """Vocabulaire de la superconspiration (Barkun : new world order, deep state, illuminati, great reset, globalists)
+    sur /pol/ de 4chan, par jour (collecte_pol.py, API officielle ; source : 4chan, https://boards.4chan.org/pol/).
+    mesure : « part » (pour mille messages, défaut), « complot » (messages avec le vocabulaire), « messages » (total).
+    Le jour en cours (incomplet) et les jours de moins de MIN_MESSAGES_POL messages lus sont omis."""
+    from datetime import date
+    aujourd_hui = date.today().isoformat()
+    out = []
+    for r in _lignes(reg, "pol-comptes.csv"):
+        try:
+            j, n, k = r["jour"], int(r["messages"]), int(r["complot"])
+        except (KeyError, ValueError):
+            continue
+        if j >= aujourd_hui or n < MIN_MESSAGES_POL:
+            continue
+        out.append((j, round(1000 * k / n, 3) if mesure == "part" else float(k if mesure == "complot" else n)))
+    return sorted(out)
+
+
 MIN_TESTS_OONI_AC = 50     # en dessous, la part mensuelle repose sur trop peu de mesures
 
 
@@ -222,6 +244,6 @@ def ooni_asie_centrale(reg: Path, pays: str) -> list[tuple[str, float]]:
 
 
 ad.ADAPTATEURS.update({
-    "flotte_fantome": flotte_fantome, "ooni_asie_centrale": ooni_asie_centrale, "era5_pluie30": era5_pluie30, "cyber_kev": cyber_kev, "cyber_nvd": cyber_nvd, "rougeole": rougeole, "era5": era5,
+    "flotte_fantome": flotte_fantome, "ooni_asie_centrale": ooni_asie_centrale, "era5_pluie30": era5_pluie30, "pol_complot": pol_complot, "cyber_kev": cyber_kev, "cyber_nvd": cyber_nvd, "rougeole": rougeole, "era5": era5,
     "proces": proces,
 })
