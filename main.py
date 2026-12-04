@@ -168,9 +168,12 @@ class FallTemplateBot2026(ForecastBot):
                 )
             elif researcher.startswith("smart-searcher"):
                 model_name = researcher.removeprefix("smart-searcher/")
+                # 2026-12-04 : le modèle passe par l'adaptation du fournisseur (alphabet_modeles.llm) ; donné brut,
+                # « azure_ai/gpt-5-mini » partait sans l'adresse Azure Foundry (404 à chaque synthèse, recherche
+                # générale retombée sur Keenable).
+                import alphabet_modeles as _am
                 searcher = SmartSearcher(
-                    model=model_name,
-                    temperature=0,
+                    model=_am.llm(model_name, temperature=0),
                     num_searches_to_run=2,
                     num_sites_per_search=10,
                     use_advanced_filters=False,

@@ -184,7 +184,10 @@ class AlphabetBot(FallTemplateBot2026):
             return await super().run_research(question)
         except Exception as e:
             ch = self._chaine()
-            if ch._passer_seconde_cle():
+            # 2026-12-04 : seconde clé Exa seulement si l'erreur vient d'Exa (clé, crédits) ; une erreur du modèle de
+            # synthèse (ex. 404 Azure) basculait la clé pour tout le passage et consommait la seconde pour rien.
+            import alphabet_recherche as _ar
+            if _ar.erreur_de_cle_exa(e) and ch._passer_seconde_cle():
                 try:
                     return await super().run_research(question)
                 except Exception:

@@ -131,3 +131,15 @@ def test_synthese_exa_adaptee_azure(monkeypatch):
     import inspect
     import alphabet_bot as ab
     assert "SmartSearcher(model=am.llm(m" in inspect.getsource(ab)
+
+
+def test_recherche_generale_adaptee():
+    import inspect
+    import main
+    import alphabet_bot as ab
+    import alphabet_recherche as ar
+    src = inspect.getsource(main)
+    assert "model=_am.llm(model_name, temperature=0)" in src and "model=model_name," not in src
+    assert "_ar.erreur_de_cle_exa(e) and ch._passer_seconde_cle()" in inspect.getsource(ab.AlphabetBot._run_research_brut)
+    # un 404 du modèle de synthèse n'est pas une erreur de clé Exa : pas de bascule vers la seconde clé
+    assert not ar.erreur_de_cle_exa(Exception("litellm.NotFoundError: NotFoundError: Azure_aiException - 404"))
