@@ -92,7 +92,10 @@ def principal() -> int:
                     s = seaux(r.json())
                 except Exception as e:
                     s = []
-                    print(f"::warning::Open Measures {site} {nom} : {type(e).__name__}")
+                    # 2026-12-04 : code et début de réponse affichés, pour savoir POURQUOI l'API refuse (vide depuis le début)
+                    rep = getattr(e, "response", None)
+                    detail = f" {rep.status_code} {rep.text[:200]!r}" if rep is not None else f" {str(e)[:150]}"
+                    print(f"::warning::Open Measures {site} {nom} : {type(e).__name__}{detail}")
                 for j, n in s:
                     if debut.isoformat() <= j <= fin.isoformat():
                         deja[(site, nom, j)] = n

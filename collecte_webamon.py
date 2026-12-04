@@ -41,7 +41,11 @@ def total(c: httpx.Client, index: str, requete: str) -> int | None:
             return -1
         r.raise_for_status()
         return int(r.json().get("total_hits"))
-    except Exception:
+    except Exception as e:
+        # 2026-12-04 : diagnostic (rien n'a jamais été écrit) : code HTTP et début de réponse
+        rep = getattr(e, "response", None)
+        print(f"  Webamon {index} « {requete[:60]} » : {type(e).__name__}"
+              + (f" {rep.status_code} {rep.text[:200]!r}" if rep is not None else f" {str(e)[:150]}"), flush=True)
         return None
 
 
@@ -70,6 +74,7 @@ def principal() -> int:
             if t is not None and t > 0 and (tout["new_domains"] is None or t < tout["new_domains"]):
                 forme = f
                 break
+        print(f"  totaux sans filtre : {tout}", flush=True)
         if not forme:
             print("::warning::Webamon : aucune syntaxe de date ne rend un compte plausible ; rien écrit.")
             return 0
