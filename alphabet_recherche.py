@@ -51,10 +51,10 @@ _FOULE = re.compile(
     r"ladbrokes|\bmarkets? (?:are |is )?pricing|\bpriced in\b|"
     # contrats de prédiction cotés en cents (pas les contrats à terme sur matières, cotés au baril, au boisseau…)
     r"contracts?\b.{0,60}\btrad(?:e|es|ed|ing) at \d+(?:[.,]\d+)? ?(?:cents?\b|¢)(?! *(?:a|per|/) *(?:bushel|pound|lb|gallon))|"
-    r"shares? of [\"'“]?(?:yes|no)\b|\bbettors?\b|odds-on|\bodds:|\d+/\d+ to win|\bfrom \d+/\d+ to \d+/\d+|"
+    r"shares? of [\"'“]?(?:yes|no)\b(?! bank)|\bbettors? (?:give|see|make|have|are backing|back|favou?r)|odds-on|\bodds:|\b\d+/\d+ to win|\bodds (?:were |have been |had been )?(?:slashed|cut|shortened|lengthened|drifted)|"
     r"(?<!\w)[+-]\d{3} to win\b|(?:rate|fed funds|interest[- ]rate) futures (?:show|imply|point|price)|"
-    r"(?:investors|traders) (?:see|put|assign) (?:an? )?\d+ ?% (?:chance|probability|odds)|\bCME (?:tool|data)\b|"
-    r"selon les cotes|le march[ée] (?:donne|accorde) \d+ ?% de chances|"
+    r"(?:investors|traders) (?:now |\w+ly )?(?:see|put|assign) (?:an? )?(?:roughly |about |around )?\d+ ?(?:%|per ?cent|percent) (?:chance|probability|odds)|\bCME (?:tool|FedWatch)\b|"
+    r"selon les cotes(?! de popularit)|le march[ée] (?:donne|accorde) \d+ ?% de chances|"
     r"impl(?:y|ies|ied|ying) (?:an? )?\d+(?:[.,]\d+)? ?(?:%|per ?cent|percent) (?:chance|probability|likelihood)|"
     r"\bparieurs?\b|cotes? (?:de|des|à) (?:paris|parieurs|bookmakers?)|\bbetting favou?rite\b|"
     r"\b\d+/\d+ (?:favou?rite|shot)\b",

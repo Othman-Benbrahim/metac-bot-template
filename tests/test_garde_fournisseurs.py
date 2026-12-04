@@ -175,3 +175,18 @@ def test_filtre_foule_troisieme_relecture():
     assert not ar.erreur_de_cle_exa(RuntimeError("recherche générale : aucun résultat"))
     assert not ar.erreur_de_cle_exa(Exception("400 Bad Request https://api.exa.ai/search"))
     assert ar.erreur_de_cle_exa(Exception("402 Payment Required api.exa.ai"))
+
+
+def test_filtre_foule_quatrieme_relecture():
+    import time
+    import alphabet_recherche as ar
+    for ph in ("Traders now see an 80% chance of a cut.", "Investors see roughly 70 percent odds of a hike.",
+               "Bettors give him a 70% chance.", "Odds were slashed from 10/1 to 4/1."):
+        assert ar.sans_foule(ph)[1] == 1, ph
+    for ph in ("Selon les cotes de popularité, le président recule.", "Shares of Yes Bank rose 5%.",
+               "Sports bettors wagered $1bn in Ohio last year.", "CME data showed open interest rising.",
+               "His save rate went from 3/10 to 7/10."):
+        assert ar.sans_foule(ph)[1] == 0, ph
+    debut = time.monotonic()
+    ar.sans_foule("1" * 50_000)
+    assert time.monotonic() - debut < 2                    # pas de motif quadratique sur une longue suite de chiffres
