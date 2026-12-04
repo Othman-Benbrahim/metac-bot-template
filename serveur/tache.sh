@@ -18,6 +18,8 @@ flock 9
 (
   echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) début de $NOM"
   cd "$DEPOT" || exit 1
+  # 2026-12-04 : un envoi raté peut laisser un « rebase » en cours ; on le défait avant de repartir du dépôt
+  git rebase --abort 2>/dev/null || true
   git fetch -q origin main && git reset -q --hard origin/main
   echo "code : $(git log --oneline -1)"
   DEF="serveur/taches/$NOM.sh"
@@ -38,7 +40,11 @@ flock 9
     git commit -q -m "registre : $MESSAGE du $(date -u +%Y-%m-%dT%H:%MZ) (serveur)"
     ENVOYE=0
     for essai in 1 2 3; do
-      if git pull -q --rebase origin main </dev/null && git push -q origin HEAD:main </dev/null; then ENVOYE=1; break; fi
+      # 2026-12-04 (briefs : conflit sur registre/bigquery-compteur.json, écrit aussi par le bot sur GitHub) : en cas de
+      # conflit sur un même fichier, la version de CETTE tâche l'emporte (-X theirs, sens du rebase) ; sinon on défait
+      # le rebase avant de réessayer
+      if git pull -q --rebase -X theirs origin main </dev/null && git push -q origin HEAD:main </dev/null; then ENVOYE=1; break; fi
+      git rebase --abort 2>/dev/null || true
       sleep 20
     done
     [ $ENVOYE = 1 ] && echo "enregistré : $(git log --oneline -1)" || { echo "ÉCHEC de l'envoi au dépôt"; CODE=1; }
