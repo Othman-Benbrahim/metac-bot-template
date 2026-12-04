@@ -218,8 +218,8 @@ compartiments:
     statut: collecte
     fichier: collecte_portwatch.py
     adaptateur: portwatch:suez:porte_conteneurs
-  - source: avis aux navigateurs (NGA)
-    statut: collecte
+  - source: avis aux navigateurs (NGA) — fermé le 2026-12-04, site de la NGA introuvable depuis l'extérieur
+    statut: fermee
     fichier: collecte_avis_navigation.py
   - source: incidents recensés au Yémen (ViolationsWatch)
     statut: collecte

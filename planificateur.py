@@ -49,7 +49,9 @@ COLLECTES = (
     ("collecte_gdelt.yaml", None), ("collecte_ooni.yaml", None), ("collecte_radar.yaml", None),
     ("collecte_sanctions.yaml", None), ("collecte_rss.yaml", None), ("collecte_feux.yaml", None),
     ("collecte_violationswatch.yaml", None), ("collecte_calendrier_nbs.yaml", None),
-    ("collecte_avis_navigation.yaml", None), ("collecte_portwatch.yaml", None),
+    # 2026-12-04 (décision de l'auteur) : collecte_avis_navigation retirée ; msi.nga.mil introuvable (DNS) depuis
+    # GitHub ET depuis le serveur Oracle, jamais rien écrit ; relais : force_chinoise (GDELT). Workflow en archive.
+    ("collecte_portwatch.yaml", None),
     ("collecte_recit_russe.yaml", None), ("collecte_avions_etat.yaml", "apres_minuit"),
     ("collecte_nowcast_inflation.yaml", "jours_ouvres"), ("veille_articles.yaml", "groupe_bancs"),
     ("collecte_telegram.yaml", None),

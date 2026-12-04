@@ -90,8 +90,8 @@ compartiments:
     fichier: collecte_portwatch.py
     adaptateur: portwatch:ormuz:navires
     habitude: portwatch_ref:ormuz:navires
-  - source: avis aux navigateurs (NGA)
-    statut: collecte
+  - source: avis aux navigateurs (NGA) — fermé le 2026-12-04, site de la NGA introuvable depuis l'extérieur
+    statut: fermee
     fichier: collecte_avis_navigation.py
   - source: primes d'assurance risques de guerre
     statut: fermee
@@ -231,8 +231,8 @@ compartiments:
   - source: avions d'État (vols militaires visibles)
     statut: collecte
     fichier: collecte_avions_etat.py
-  - source: avis aux navigateurs (zones d'exercice)
-    statut: collecte
+  - source: avis aux navigateurs (zones d'exercice) — fermé le 2026-12-04, site de la NGA introuvable depuis l'extérieur
+    statut: fermee
     fichier: collecte_avis_navigation.py
   - source: avions militaires visibles au-dessus des Émirats (adsb.fi)
     statut: collecte

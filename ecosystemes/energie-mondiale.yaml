@@ -126,8 +126,8 @@ compartiments:
     statut: collecte
     fichier: collecte_portwatch.py
     adaptateur: portwatch:bab_el_mandeb:petroliers
-  - source: avis aux navigateurs
-    statut: collecte
+  - source: avis aux navigateurs — fermé le 2026-12-04, site de la NGA introuvable depuis l'extérieur
+    statut: fermee
     fichier: collecte_avis_navigation.py
 - id: raffinage
   nom: Raffinage
