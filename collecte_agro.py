@@ -13,7 +13,7 @@ Deux sources, collectées automatiquement, aucun modèle de langue :
 2. US Drought Monitor (université du Nebraska, USDA, NOAA ; domaine public, sans clé) : part de la surface de chaque
    État concerné dans chaque classe de sécheresse (D0 à D4), chaque semaine.
 
-Registres : registre/era5land-points.csv (point, jour, tmax, sol_0_7, sol_7_28, pluie_mm) et
+Registres : registre/era5land-points.csv (point, jour, tmax, sol_0_7, sol_7_28, pluie_mm, tmoy) et
 registre/secheresse-usdm.csv (etat, semaine, aucune, d0, d1, d2, d3, d4). Rien n'entre dans le bot.
 
     python collecte_agro.py
@@ -32,6 +32,7 @@ from pathlib import Path
 
 REG = Path("registre")
 ERA5 = REG / "era5land-points.csv"
+COLONNES_ERA5 = ("tmax", "sol_0_7", "sol_7_28", "pluie_mm", "tmoy")   # tmoy ajoutée le 2026-12-04, en dernier
 USDM = REG / "secheresse-usdm.csv"
 CDS = "https://cds.climate.copernicus.eu/api/retrieve/v1"
 JEU_ERA5 = "reanalysis-era5-land-timeseries"
@@ -95,6 +96,11 @@ def journalier(lignes_horaires: list[dict]) -> dict[str, dict]:
         r = {}
         if d.get("t2m"):
             r["tmax"] = round(max(v for _, v in d["t2m"]) - 273.15, 2)
+            # 2026-12-04 (décision de l'auteur : températures sur ERA5, GHCN ne publiant plus depuis le 9 novembre) :
+            # moyenne du jour, comparable à la moyenne journalière annoncée par GFS (meteo_prevue). Jour incomplet
+            # (moins de 24 heures, bord de la fenêtre demandée) : pas de moyenne.
+            if len(d["t2m"]) >= 24:
+                r["tmoy"] = round(sum(v for _, v in d["t2m"]) / len(d["t2m"]) - 273.15, 2)
         for k, nom in (("swvl1", "sol_0_7"), ("swvl2", "sol_7_28")):
             if d.get(k):
                 r[nom] = round(sum(v for _, v in d[k]) / len(d[k]), 4)
@@ -174,30 +180,41 @@ def collecter_era5(c, cle: str) -> int:
     anciennes = lire_registre(ERA5)
     par_point: dict[str, dict[str, dict]] = {}
     for l in anciennes:
-        par_point.setdefault(l["point"], {})[l["jour"]] = {k: l[k] for k in ("tmax", "sol_0_7", "sol_7_28", "pluie_mm")}
+        par_point.setdefault(l["point"], {})[l["jour"]] = {k: l.get(k) or "" for k in COLONNES_ERA5}
     fin = date.today() - timedelta(days=5)                    # ERA5-Land-T : environ 5 jours de retard
     nouveaux = 0
     for nom, (lat, lon, _) in POINTS.items():
         connus = par_point.get(nom, {})
         debut = (date.fromisoformat(max(connus)) - timedelta(days=10)) if connus else DEBUT
+        if connus and not any(r.get("tmoy") for r in connus.values()):
+            debut = DEBUT                                      # 2026-12-04 : une fois, tout l'historique pour tmoy
         try:
             j = journalier(lire_sortie_cds(demander_cds(c, cle, lat, lon, debut, fin)))
         except Exception as e:                                 # un point en panne n'arrête pas les autres
             print(f"ERA5-Land {nom} : {type(e).__name__}: {e}"[:400], flush=True)
             continue
         for jour, r in j.items():
-            connus[jour] = {k: r.get(k, "") for k in ("tmax", "sol_0_7", "sol_7_28", "pluie_mm")}
+            connus[jour] = {k: r.get(k, "") for k in COLONNES_ERA5}
             nouveaux += 1
         par_point[nom] = connus
         print(f"ERA5-Land {nom} : {len(j)} jours lus, {len(connus)} au registre", flush=True)
-    with ERA5.open("w", encoding="utf-8", newline="") as f:
+        # 2026-12-04 : écrit après CHAQUE point (rattrapage de tmoy, long) : un passage coupé par la limite de durée
+        # garde les points déjà relus, le suivant reprend aux autres.
+        ecrire_era5(par_point)
+    ecrire_era5(par_point)
+    return nouveaux
+
+
+def ecrire_era5(par_point: dict[str, dict[str, dict]]) -> None:
+    tmp = ERA5.with_suffix(".csv.tmp")
+    with tmp.open("w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["point", "jour", "tmax", "sol_0_7", "sol_7_28", "pluie_mm"])
+        w.writerow(["point", "jour", *COLONNES_ERA5])
         for p in sorted(par_point):
             for j in sorted(par_point[p]):
                 r = par_point[p][j]
-                w.writerow([p, j, r["tmax"], r["sol_0_7"], r["sol_7_28"], r["pluie_mm"]])
-    return nouveaux
+                w.writerow([p, j, *(r.get(k, "") for k in COLONNES_ERA5)])
+    tmp.replace(ERA5)
 
 
 # ---------------------------------------------------------------------------------------------- US Drought Monitor

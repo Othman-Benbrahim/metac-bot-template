@@ -296,12 +296,18 @@ def seismes(reg: Path, colonne: str = "m6") -> list[tuple[str, float]]:
 
 def meteo_prevue(reg: Path, point: str, echeance: str = "") -> list[tuple[str, float]]:
     """Chaleur ANNONCÉE (GFS, collecte_gfs.py), datée du jour du run : anomalie de la température prévue par rapport
-    aux mêmes jours de l'année des années précédentes à la station GHCN du point (même référence que meteo:).
+    aux mêmes jours de l'année des années précédentes (moyenne ERA5-Land du point, ou station GHCN à défaut).
     Sans échéance : moyenne des anomalies de J+1 à J+7 ; « meteo_prevue:delhi:3 » : J+3 seulement.
-    Biais grille/station : retranché quand au moins 10 paires (prévision à J+1, observation du même jour) existent
+    Biais grille GFS / observation (ERA5 ou station) : retranché quand au moins 10 paires (prévision à J+1, observation du même jour) existent
     dans les 60 jours qui précèdent le run."""
     from datetime import date, timedelta
-    obs = {j: t for j, t in ((r["jour"], float(r["t_moy"])) for r in _csv(reg, "meteo-points.csv") if r["point"] == point)}
+    # 2026-12-04 (décision de l'auteur) : GHCN-Daily ne publie plus depuis le 9 novembre ; référence et biais pris sur
+    # la température MOYENNE du jour d'ERA5-Land (collecte_agro.py, colonne tmoy) quand le point y a deux ans
+    # d'histoire, sinon, comme avant, sur la station GHCN.
+    era = {r["jour"]: float(r["tmoy"]) for r in _csv(reg, "era5land-points.csv")
+           if r.get("point") == point and (r.get("tmoy") or "").strip()}
+    obs = era if len(era) >= 730 else {
+        j: t for j, t in ((r["jour"], float(r["t_moy"])) for r in _csv(reg, "meteo-points.csv") if r["point"] == point)}
     par_doy: dict[int, list[tuple[int, float]]] = {}
     for j, t in obs.items():
         d = date.fromisoformat(j)

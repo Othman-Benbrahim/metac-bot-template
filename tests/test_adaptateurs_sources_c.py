@@ -82,3 +82,19 @@ def test_uscinski(tmp_path):
     assert ad.lire("uscinski:pensee", tmp_path) == [("2012-07-01", 3.18), ("2020-07-01", 3.1)]
     assert ad.lire("uscinski:groupes:Freemasons", tmp_path)[-1] == ("2016-07-01", 21.9)
     assert ad.lire("uscinski:europe:Control World:Poland", tmp_path) == [("2016-07-01", 27.0)]
+
+
+def test_meteo_prevue_prend_la_moyenne_era5(tmp_path):
+    """2026-12-04 : GHCN ne publie plus ; la référence de meteo_prevue vient d'ERA5-Land (tmoy) s'il y a 2 ans."""
+    from datetime import date, timedelta
+    import adaptateurs as ad
+    d0 = date(2024, 1, 1)
+    lignes = ["point,jour,tmax,sol_0_7,sol_7_28,pluie_mm,tmoy"]
+    lignes += [f"delhi,{d0 + timedelta(days=i)},,,,,20" for i in range(800)]
+    (tmp_path / "era5land-points.csv").write_text("\n".join(lignes) + "\n", encoding="utf-8")
+    (tmp_path / "meteo-points.csv").write_text("point,jour,t_moy\n", encoding="utf-8")
+    run = str(d0 + timedelta(days=799))
+    j = str(d0 + timedelta(days=800))
+    (tmp_path / "gfs-previsions.csv").write_text(f"run,point,jour,echeance,t_moy\n{run},delhi,{j},1,23\n", encoding="utf-8")
+    s = ad.meteo_prevue(tmp_path, "delhi")
+    assert s and abs(s[-1][1] - 3.0) < 1e-6

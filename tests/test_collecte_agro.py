@@ -24,3 +24,12 @@ def test_usdm():
     js = [{"MapDate": "20260715", "StateAbbreviation": "CA", "None": 10.5, "D0": 89.5, "D1": 60.0, "D2": 30.0,
            "D3": 5.0, "D4": 0.0}]
     assert ca.lire_usdm(js, "CA") == [["CA", "2026-07-15", 10.5, 89.5, 60.0, 30.0, 5.0, 0.0]]
+
+
+def test_moyenne_du_jour_seulement_sur_24_heures():
+    import collecte_agro as ca
+    h = [{"temps": f"2026-07-01 {i:02d}:00:00", "t2m": 273.15 + i} for i in range(24)]
+    h += [{"temps": "2026-07-02 00:00:00", "t2m": 300.0}]
+    j = ca.journalier(h)
+    assert j["2026-07-01"]["tmoy"] == 11.5
+    assert "tmoy" not in j["2026-07-02"]
