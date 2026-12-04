@@ -17,6 +17,6 @@ def poster_ab(monkeypatch):
 
 @pytest.fixture(autouse=True)
 def _compteur_mistral_temporaire(tmp_path, monkeypatch):
-    """2026-12-04 : aucun test n'écrit dans le vrai compteur de dépense Mistral (registre/mistral-depense.json)."""
+    """2026-12-04 : aucun test n'écrit dans le vrai compteur de dépense Mistral (registre/mistral-depense.jsonl)."""
     import garde_fournisseurs
-    monkeypatch.setattr(garde_fournisseurs, "DEPENSE", tmp_path / "mistral-depense.json")
+    monkeypatch.setattr(garde_fournisseurs, "DEPENSE", tmp_path / "mistral-depense.jsonl")

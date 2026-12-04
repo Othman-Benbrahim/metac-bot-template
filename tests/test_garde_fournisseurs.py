@@ -9,7 +9,7 @@ import garde_fournisseurs as gf
 
 @pytest.fixture(autouse=True)
 def registre_temporaire(tmp_path, monkeypatch):
-    monkeypatch.setattr(gf, "DEPENSE", tmp_path / "mistral-depense.json")
+    monkeypatch.setattr(gf, "DEPENSE", tmp_path / "mistral-depense.jsonl")
 
 
 def test_bedrock_et_openrouter_coupes_par_defaut():
@@ -86,3 +86,32 @@ def test_tenace_reverifie_a_chaque_appel(monkeypatch):
     gf.noter_mistral(7.2)                                 # plafond atteint après la construction
     with pytest.raises(PermissionError):
         asyncio.run(llm.invoke("x"))
+
+
+def test_compteur_lignes_ajoutees_et_doublons():
+    gf.noter_mistral(1.0)
+    gf.noter_mistral(2.0)
+    lignes = gf.DEPENSE.read_text().splitlines()
+    assert len(lignes) == 2
+    gf.DEPENSE.write_text("\n".join(lignes + [lignes[0], "illisible"]) + "\n")   # ligne dupliquée par une fusion
+    assert gf.depense_mistral() == 3.0
+
+
+def test_secours_quand_plafond_atteint():
+    import asyncio
+    import alphabet_bot as ab
+    gf.noter_mistral(7.2)
+    llm = ab.LlmTenace("mistral/mistral-small-latest", secours=["azure_ai/x"])   # construction : pas de plantage
+    vus = []
+
+    class Faux:
+        async def invoke(self, p, s=None):
+            vus.append(p)
+            return "réponse du secours"
+    import alphabet_modeles as am
+    orig = am.llm
+    am.llm = lambda m, **k: Faux()
+    try:
+        assert asyncio.run(llm.invoke("x")) == "réponse du secours" and vus == ["x"]
+    finally:
+        am.llm = orig

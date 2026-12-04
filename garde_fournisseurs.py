@@ -7,7 +7,9 @@
 - API Mistral (modèles « mistral/… ») : crédit gratuit de 8 € par MOIS (précision de l'auteur, 14 h 07), à ne jamais
   dépasser. Plafond de garde : 7 € par mois civil (UTC), réglable par MISTRAL_PLAFOND_MOIS. La dépense est relevée après chaque
   appel réussi (coût calculé par litellm, en dollars, compté tel quel en euros : le dollar valant moins que l'euro,
-  l'erreur va dans le sens prudent) dans registre/mistral-depense.json, une ligne par mois. Le fichier est envoyé au
+  l'erreur va dans le sens prudent) dans registre/mistral-depense.jsonl : une ligne AJOUTÉE par appel (mois, coût,
+  identifiant aléatoire), jamais de ligne modifiée ; le fichier se fusionne par union (.gitattributes), donc deux tâches
+  qui envoient en même temps ne s'effacent pas leurs dépenses. Le total du mois est la somme à la lecture. Le fichier est envoyé au
   dépôt par les tâches qui appellent Mistral (bot, briefs, santé des modèles), pour que GitHub et le serveur voient le
   même compte. Le bot revérifie le plafond avant chaque appel (LlmTenace) ; les appels lancés en même temps peuvent
   encore le dépasser de quelques centimes (marge de 1 €). Les bancs lancés à la main ne sont pas comptés. Les modèles Mistral servis par d'autres fournisseurs (Azure, passerelle) ne sont pas concernés.
@@ -17,10 +19,11 @@ from __future__ import annotations
 import json
 import os
 import threading
+import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
-DEPENSE = Path("registre") / "mistral-depense.json"
+DEPENSE = Path("registre") / "mistral-depense.jsonl"
 _VRAI = DEPENSE
 PLAFOND_DEFAUT = 7.0
 _VERROU = threading.Lock()
@@ -31,10 +34,23 @@ def _periode(maintenant: datetime | None = None) -> str:
 
 
 def _lire() -> dict:
+    """Total par mois ; les lignes en double (même identifiant, après une fusion) ne comptent qu'une fois."""
+    totaux: dict[str, float] = {}
+    vus: set[str] = set()
     try:
-        return json.loads(DEPENSE.read_text(encoding="utf-8"))
+        lignes = DEPENSE.read_text(encoding="utf-8").splitlines()
     except Exception:
         return {}
+    for l in lignes:
+        try:
+            x = json.loads(l)
+            if x.get("id") in vus:
+                continue
+            vus.add(x.get("id"))
+            totaux[x["mois"]] = totaux.get(x["mois"], 0.0) + float(x["cout"])
+        except Exception:
+            continue
+    return totaux
 
 
 def depense_mistral(maintenant: datetime | None = None) -> float:
@@ -94,12 +110,11 @@ def noter_mistral(cout_usd: float, maintenant: datetime | None = None) -> None:
             return
         if os.environ.get("PYTEST_CURRENT_TEST") and DEPENSE == _VRAI:
             return                                      # un rappel tardif d'un test n'écrit jamais le vrai compteur
+        ligne = {"mois": _periode(maintenant), "cout": round(cout, 6), "id": uuid.uuid4().hex[:12],
+                 "quand": datetime.now(timezone.utc).isoformat(timespec="seconds")}
         with _VERROU:
-            d = _lire()
-            k = _periode(maintenant)
-            d[k] = round(float(d.get(k, 0.0)) + cout, 6)
-            d = dict(sorted(d.items())[-12:])           # douze mois suffisent
             DEPENSE.parent.mkdir(parents=True, exist_ok=True)
-            DEPENSE.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            with DEPENSE.open("a", encoding="utf-8") as f:
+                f.write(json.dumps(ligne, ensure_ascii=False) + "\n")
     except Exception:
         pass

@@ -232,7 +232,7 @@ def servis_et_vider() -> dict:
     return out
 
 
-def adapter(modele: str, kw: dict | None = None, env=os.environ) -> tuple[str, dict]:
+def adapter(modele: str, kw: dict | None = None, env=os.environ, garde: bool = True) -> tuple[str, dict]:
     """0.10.101 : nom de modèle et paramètres litellm selon le fournisseur.
 
     « azure_ai/<déploiement> » avec un point d'accès Foundry de la forme « …/openai/v1[/responses] » (API OpenAI v1 de
@@ -241,7 +241,8 @@ def adapter(modele: str, kw: dict | None = None, env=os.environ) -> tuple[str, d
     o1/o3/o4) n'acceptent que leur température par défaut : `drop_params` retire ce qu'ils refusent."""
     kw = dict(kw or {})
     m = str(modele)
-    garde_fournisseurs.verifier(m, env)                    # 2026-12-04 : Bedrock et OpenRouter coupés, Mistral plafonné
+    if garde:                                              # 2026-12-04 : Bedrock et OpenRouter coupés, Mistral plafonné
+        garde_fournisseurs.verifier(m, env)
     if m.startswith("azure_ai/") and not (env.get("AZURE_AI_API_BASE") or "").strip():
         raise ValueError("AZURE_AI_API_BASE vide : créer le secret (ou la variable) du dépôt, "
                          "de la forme https://<ressource>.services.ai.azure.com/openai/v1")

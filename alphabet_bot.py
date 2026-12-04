@@ -233,10 +233,15 @@ class AlphabetBot(FallTemplateBot2026):
             # 15 échecs comptés à Exa venaient du petit modèle saturé. Sur une saturation, on reprend la synthèse avec
             # les secours des rôles légers, sans toucher à Exa.
             import alphabet_modeles as am
+            import garde_fournisseurs
             premier = r.removeprefix("smart-searcher/")
             secours = [m for m in (os.environ.get("ALPHABET_PETIT_SECOURS") or "").split(",") if m.strip() and m != premier]
             derniere = None
             for m in [premier] + secours:
+                ok_garde, raison = garde_fournisseurs.autorise(m)      # 2026-12-04 : fournisseur coupé ou plafond
+                if not ok_garde:
+                    derniere = PermissionError(f"{m} : {raison}")
+                    continue
                 s = SmartSearcher(model=m, temperature=0, num_searches_to_run=1, num_sites_per_search=6,
                                   use_advanced_filters=False)
                 try:
@@ -1118,7 +1123,9 @@ class LlmTenace(GeneralLlm):
 
     def __init__(self, model: str, *, secours=(), attentes=(), **kwargs) -> None:
         import alphabet_modeles as am
-        m_, k_ = am.adapter(model, kwargs)                # 0.10.101 : fournisseur (Azure Foundry, raisonnement)
+        # 0.10.101 : fournisseur (Azure Foundry, raisonnement). 2026-12-04 : la garde des fournisseurs est appliquée à
+        # chaque appel (invoke), pas ici : un plafond atteint entre les sondes et la construction ne plante pas le passage.
+        m_, k_ = am.adapter(model, kwargs, garde=False)
         super().__init__(model=m_, **k_)
         self._secours, self._attentes, self._kw = list(secours), list(attentes), dict(kwargs)
         self._demande = model
@@ -1126,9 +1133,12 @@ class LlmTenace(GeneralLlm):
     async def invoke(self, prompt, system_prompt: str | None = None) -> str:
         import alphabet_modeles as am
         import garde_fournisseurs
-        # 2026-12-04 : garde revérifiée à CHAQUE appel (le plafond Mistral peut être atteint en cours de passage) ;
-        # un refus n'est pas passager : l'appel échoue plutôt que de dépasser le crédit gratuit.
-        garde_fournisseurs.verifier(self._demande)
+        # 2026-12-04 : garde revérifiée à CHAQUE appel (le plafond Mistral peut être atteint en cours de passage). Refusé :
+        # le modèle n'est pas appelé ; les rôles légers passent à leurs secours, le principal (sans secours) échoue
+        # plutôt que de dépasser le crédit gratuit.
+        ok_garde, raison = garde_fournisseurs.autorise(self._demande)
+        if not ok_garde:
+            return await self._secourir(PermissionError(f"{self._demande} : {raison}"), prompt, system_prompt)
         try:
             return await super().invoke(prompt, system_prompt)
         except Exception as e:
@@ -1154,6 +1164,10 @@ class LlmTenace(GeneralLlm):
                 if not am.PASSAGERE.search(f"{type(e).__name__}: {e}"):
                     raise
                 derniere = e
+        return await self._secourir(derniere, prompt, system_prompt)
+
+    async def _secourir(self, derniere, prompt, system_prompt):
+        import alphabet_modeles as am
         for m in self._secours:
             try:
                 r = await am.llm(m, **self._kw).invoke(prompt, system_prompt)
@@ -1161,7 +1175,7 @@ class LlmTenace(GeneralLlm):
                 derniere = e
                 continue
             BASCULES.append({"de": self.model, "vers": m})
-            logger.warning("modèle %s saturé : remplacé par %s pour cet appel", self.model, m)
+            logger.warning("modèle %s indisponible : remplacé par %s pour cet appel", self.model, m)
             return r
         raise derniere
 
