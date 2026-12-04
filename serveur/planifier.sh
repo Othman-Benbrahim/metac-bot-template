@@ -6,6 +6,7 @@ DEPOT="$HOME/alphabet/metac-bot-template"
 exec 9>/tmp/alphabet-registre.lock
 flock 9   # ne pas changer le code sous les pieds d'une tâche en cours
 cd "$DEPOT"
+git rebase --abort 2>/dev/null || true          # 2026-12-04 : état laissé par un envoi raté
 git fetch -q origin main </dev/null && git reset -q --hard origin/main
 exec 9>&-
 if [ "$(timedatectl show -p Timezone --value 2>/dev/null)" != "Etc/UTC" ] && [ "$(timedatectl show -p Timezone --value 2>/dev/null)" != "UTC" ]; then
