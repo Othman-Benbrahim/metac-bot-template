@@ -5,7 +5,8 @@ sauté. Quand la première clé Exa échoue (quota épuisé, erreur), le bot pas
 Chaque résultat commence par « [moteur : …] » : le registre sait quel moteur a servi chaque requête.
 
 Ordre modifiable par la variable ALPHABET_RECHERCHE_ORDRE (par défaut « exa,keenable,tinyfish,gdelt » depuis le
-2026-12-01 ; Tavily reste disponible mais hors de l'ordre par défaut).
+2026-12-01 ; Tavily reste disponible mais hors de l'ordre par défaut). 2026-12-04 : les requêtes du plan du bot suivent
+ORDRE_PLAN (Keenable d'abord, variable ALPHABET_RECHERCHE_ORDRE_PLAN) ; la recherche générale du bras A reste Exa.
 Secrets : EXA_API_KEY, EXA_API_KEY_2, KEENABLE_API_KEY, TINYFISH_API_KEY (TAVILY_API_KEY si Tavily est remis dans l'ordre) ; GDELT n'a pas de clé. (Brave Search, qui exige une carte
 bancaire même en offre gratuite, a été retiré en 0.6.2.)
 """

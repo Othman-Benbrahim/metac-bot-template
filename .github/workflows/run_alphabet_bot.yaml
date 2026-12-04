@@ -106,6 +106,7 @@ jobs:
           CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
           ALPHABET_PUITS: ${{ vars.ALPHABET_PUITS }}
           ALPHABET_RECHERCHE_ORDRE: ${{ vars.ALPHABET_RECHERCHE_ORDRE }}
+          ALPHABET_RECHERCHE_ORDRE_PLAN: ${{ vars.ALPHABET_RECHERCHE_ORDRE_PLAN }}   # 2026-12-04 : vide = Keenable d'abord
           PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
           ALPHABET_LLM: ${{ vars.ALPHABET_LLM }}
           ALPHABET_CHERCHEUR: ${{ vars.ALPHABET_CHERCHEUR }}

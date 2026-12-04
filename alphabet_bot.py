@@ -117,7 +117,8 @@ class AlphabetBot(FallTemplateBot2026):
         return g if g[0] != "memoire" else None
 
     def _chaine(self):
-        """0.6.1 : chaîne de recherche du passage (Exa, seconde clé Exa, Keenable, TinyFish, GDELT ; Tavily hors de l ordre par défaut depuis le 2026-12-01)."""
+        """0.6.1 : chaîne de recherche du passage (requêtes du plan). 2026-12-04 : Keenable, puis Exa (seconde clé
+        comprise), TinyFish, GDELT (alphabet_recherche.ORDRE_PLAN)."""
         if getattr(self, "_chaine_", None) is None:
             import alphabet_recherche as ar_
             genre = self._genre_chercheur()
