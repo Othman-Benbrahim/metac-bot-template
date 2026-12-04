@@ -54,6 +54,15 @@ POINTS = {
     "nouvelle_galles_du_sud": (-33.40, 147.50, "blé (Australie)"),
     # 2026-12-04 (décision de l'auteur) : mousson indienne ; remplace les stations GHCN de collecte_meteo, sans relevé
     # récent à moins de 300 km de ces villes
+    # 2026-12-04 (décision de l'auteur) : villes de l'adaptateur meteo (stations GHCN en retard de semaines ou de mois)
+    "bandar_abbas": (27.18, 56.27, "ormuz : chaleur sur le détroit"),
+    "teheran": (35.69, 51.39, "ormuz : intérieur iranien"),
+    "houston": (29.76, -95.37, "énergie : golfe du Mexique, raffinage"),
+    "berlin": (52.52, 13.41, "énergie : chauffage européen"),
+    "shanghai": (31.23, 121.47, "énergie : demande chinoise"),
+    "delhi": (28.61, 77.21, "énergie : chaleur et électricité en Inde"),
+    "kyiv": (50.45, 30.52, "russie-ukraine : hiver, boue, gel"),
+    "moscou": (55.76, 37.62, "russie-ukraine : hiver ; demande de gaz"),
     "mumbai": (19.08, 72.88, "mousson (côte ouest de l'Inde)"),
     "nagpur": (21.15, 79.09, "mousson (centre de l'Inde)"),
     "kolkata": (22.57, 88.36, "mousson (est de l'Inde)"),

@@ -40,6 +40,12 @@ def principal() -> int:
                 continue
             r = c.get(u)
             print(f"{u} : HTTP {r.status_code}, {len(r.text)} caractères")
+            if r.status_code == 403:
+                # 2026-12-04 : le site refuse (403) depuis la création de la collecte ; refus respecté : on s'arrête à
+                # la première page refusée au lieu de les demander toutes (une requête par passage pour voir si
+                # l'accès revient)
+                print("::warning::consilium.europa.eu refuse l'accès (403) ; refus respecté, arrêt.")
+                break
             if r.status_code != 200:
                 continue
             # 1) liens de réunion datés dans l'adresse (/en/meetings/<formation>/AAAA/MM/JJ/)

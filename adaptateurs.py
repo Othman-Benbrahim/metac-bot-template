@@ -153,7 +153,14 @@ def meteo(reg: Path, point: str) -> list[tuple[str, float]]:
     """ANOMALIE de température du jour (°C) par rapport aux mêmes jours de l'année (± 7 jours) des années
     précédentes, pour un point (collecte_meteo.py). Jours sans référence (première année) : écartés."""
     from datetime import date
-    serie = sorted((r["jour"], float(r["t_moy"])) for r in _csv(reg, "meteo-points.csv") if r["point"] == point)
+    # 2026-12-04 (décision de l'auteur) : les stations GHCN-Daily arrivent avec des semaines, voire des mois de retard
+    # (Téhéran : dernier relevé en février, Berlin et Shanghai en septembre) ; quand le point existe dans ERA5-Land
+    # (collecte_agro.py, quelques jours de retard) avec deux ans d'histoire, l'anomalie porte sur la température
+    # MAXIMALE ERA5 ; sinon, comme avant, sur la moyenne de la station GHCN.
+    era = sorted((r["jour"], float(r["tmax"])) for r in _csv(reg, "era5land-points.csv")
+                 if r.get("point") == point and (r.get("tmax") or "").strip())
+    serie = era if len(era) >= 730 else sorted((r["jour"], float(r["t_moy"])) for r in _csv(reg, "meteo-points.csv")
+                                               if r["point"] == point)
     par_jour: dict[int, list[tuple[int, float]]] = {}
     for j, t in serie:
         d = date.fromisoformat(j)
