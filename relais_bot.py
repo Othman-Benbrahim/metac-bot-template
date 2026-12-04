@@ -33,6 +33,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+INACTIF = 10          # code de sortie de « actif » pour un marqueur inactif (distinct du 1 d'un plantage de Python)
 DEPOT = os.environ.get("GITHUB_REPOSITORY", "Othman-Benbrahim/metac-bot-template")
 BOT = "run_alphabet_bot.yaml"
 MARQUEUR = Path("registre") / "relais-bot.json"
@@ -58,6 +59,22 @@ def lire_marqueur(texte: str | None) -> dict:
         return json.loads(texte or "{}") or {}
     except Exception:
         return {}
+
+
+def etat_marqueur(texte: str, t: datetime | None = None) -> str:
+    """« actif », « inactif » ou « illisible » (contenu qui n'est pas un objet avec « debut ») — relecture du 4 déc. :
+    un contenu inattendu ne doit jamais valoir « inactif » côté GitHub."""
+    try:
+        m = json.loads(texte)
+    except Exception:
+        return "illisible"
+    if not isinstance(m, dict) or "debut" not in m:
+        return "illisible"
+    try:
+        datetime.fromisoformat(m["debut"])
+    except Exception:
+        return "illisible"
+    return "actif" if marqueur_actif(m, t) else "inactif"
 
 
 def marqueur_actif(m: dict, t: datetime | None = None) -> bool:
@@ -247,9 +264,9 @@ def lancer_bot(mode: str) -> int:
             pass
         if os.getppid() != lanceur:         # lanceur mort avant prctl : ne pas démarrer
             os._exit(1)
-    # Le bot NE garde PAS le verrou du relais : si toute la chaîne de lancement mourait sans lui, le tour suivant
-    # (au plus 15 min) le trouverait et l'arrêterait avant de clore le marqueur (serveur/relais_bot.sh, étape 1),
-    # donc avant que le marqueur (30 min) n'expire.
+    # Le bot ne garde pas le verrou du relais (timeout, uv et ce lanceur le gardent) ; il meurt avec ce lanceur
+    # (PR_SET_PDEATHSIG), et la garde ci-dessous l'arrête si les battements cessent. Si toute la chaîne mourait sans
+    # lui, le tour suivant le trouverait et l'arrêterait avant de clore le marqueur (serveur/relais_bot.sh, étape 1).
     p = subprocess.Popen([sys.executable, "alphabet_bot.py", "--mode", mode], env=e,
                          preexec_fn=mourir_avec_le_lanceur)
     for s in (signal.SIGTERM, signal.SIGINT, signal.SIGHUP):
@@ -299,13 +316,16 @@ def principal(argv: list[str]) -> int:
     if cmd == "lancer":
         return lancer_bot(argv[1])
     if cmd == "actif":
-        # code 0 = actif, 1 = inactif, 3 = erreur (traitée comme « actif » par le workflow GitHub)
+        # code 0 = actif, INACTIF (10) = inactif, tout autre code (plantage de Python compris, qui rend 1) = illisible,
+        # traité comme « actif » par le workflow GitHub. Fichier absent : inactif.
         try:
             f = Path(argv[2]) if len(argv) > 2 and argv[1] == "--fichier" else MARQUEUR
-            m = lire_marqueur(f.read_text(encoding="utf-8")) if f.exists() else {}
-            actif = marqueur_actif(m)
-            print(f"relais du serveur {'ACTIF' if actif else 'inactif'} : {m or 'aucun marqueur'}")
-            return 0 if actif else 1
+            if not f.exists():
+                print("relais du serveur inactif : aucun marqueur")
+                return INACTIF
+            e = etat_marqueur(f.read_text(encoding="utf-8"))
+            print(f"relais du serveur : {e}")
+            return {"actif": 0, "inactif": INACTIF}.get(e, 3)
         except Exception as e:
             print(f"marqueur illisible ({type(e).__name__})")
             return 3

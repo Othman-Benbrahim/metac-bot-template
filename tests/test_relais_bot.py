@@ -84,7 +84,7 @@ def test_veilleur_respecte_le_marqueur(monkeypatch):
             if self.status_code >= 400:
                 raise OSError(self.status_code)
     actif = json.dumps({"debut": datetime.now(timezone.utc).isoformat(), "mode": "minibench", "fin": None})
-    for reponse, attendu in ((R(200, actif), True), (R(404), False), (R(500), True),
+    for reponse, attendu in ((R(200, actif), True), (R(404), False), (R(500), True), (R(200, "[]"), True),
                              (R(200, json.dumps({"debut": "2026-01-01T00:00:00+00:00", "fin": None})), False)):
         gh = Q(c=Q(get=lambda *a, r=reponse, **k: r))
         assert veilleur.relais_serveur_actif(gh) is attendu
@@ -121,8 +121,12 @@ def test_actif_lit_un_fichier(tmp_path):
     f = tmp_path / "m.json"
     f.write_text(json.dumps({"debut": datetime.now(timezone.utc).isoformat(), "fin": None}))
     assert rb.principal(["actif", "--fichier", str(f)]) == 0
-    f.write_text("{}")
-    assert rb.principal(["actif", "--fichier", str(f)]) == 1
+    f.write_text(json.dumps({"debut": "2026-01-01T00:00:00+00:00", "fin": "2026-01-01T00:10:00+00:00"}))
+    assert rb.principal(["actif", "--fichier", str(f)]) == rb.INACTIF == 10
+    for illisible in ("{}", "[1, 2]", "pas du json", '{"debut": "pas une date"}'):
+        f.write_text(illisible)
+        assert rb.principal(["actif", "--fichier", str(f)]) == 3, illisible       # illisible : traité comme actif
+    assert rb.principal(["actif", "--fichier", str(tmp_path / "absent")]) == 10
 
 
 def test_codes_github(monkeypatch):

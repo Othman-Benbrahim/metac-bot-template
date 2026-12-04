@@ -57,8 +57,10 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          f=$(ls -t veille/semaine-*.md | head -1)
-          if grep -q "Rien de retenu" "$f"; then
+          f=$(ls -t veille/semaine-*.md 2>/dev/null | head -1)
+          if [ -z "$f" ]; then
+            echo "aucun fichier de veille : pas de ticket"
+          elif grep -q "Rien de retenu" "$f"; then
             echo "Rien de retenu : pas de ticket."
           else
             # 2026-11-25 : un ticket est limité à 65 536 caractères ; au-delà, début de la liste et lien vers le fichier

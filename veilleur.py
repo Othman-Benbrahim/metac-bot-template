@@ -57,7 +57,7 @@ def relais_serveur_actif(gh: Github) -> bool:
         if r.status_code == 404:
             return False
         r.raise_for_status()
-        return relais_bot.marqueur_actif(relais_bot.lire_marqueur(r.text))
+        return relais_bot.etat_marqueur(r.text) != "inactif"     # actif ou illisible : pas de lancement
     except Exception as e:
         print(f"::warning::marqueur du relais illisible ({type(e).__name__}) : pas de lancement à ce tour", flush=True)
         return True
