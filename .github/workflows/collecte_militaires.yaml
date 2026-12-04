@@ -2,9 +2,9 @@ name: Relevé des aéronefs militaires visibles (adsb.fi, ombre)
 
 # 0.10.229 : une requête toutes les 3 heures au point /v2/mil de l'API ouverte d'adsb.fi (usage non commercial, citation
 # d'adsb.fi : https://adsb.fi) ; comptes d'aéronefs militaires visibles par pays. Rien de posté.
+# 2026-12-04 : TRANSFÉRÉE sur le serveur Oracle (serveur/crontab, serveur/taches/collecte_militaires.sh), même horaire.
+# L'horaire GitHub est retiré ; ce workflow reste en archive et en secours (lancement à la main).
 on:
-  schedule:
-    - cron: "41 */3 * * *"
   workflow_dispatch:
 
 concurrency:

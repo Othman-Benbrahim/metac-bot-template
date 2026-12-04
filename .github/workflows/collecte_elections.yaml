@@ -2,9 +2,9 @@ name: Calendrier des élections (Wikidata, ombre)
 
 # 0.10.179 : élections nationales et référendums par pays (Wikidata, CC0) ; rien de posté. Une fois par semaine : les
 # dates changent rarement.
+# 2026-12-04 : TRANSFÉRÉE sur le serveur Oracle (serveur/crontab, serveur/taches/collecte_elections.sh), même horaire.
+# L'horaire GitHub est retiré ; ce workflow reste en archive et en secours (lancement à la main).
 on:
-  schedule:
-    - cron: "17 13 * * 1"
   workflow_dispatch:
     inputs:
       depuis:

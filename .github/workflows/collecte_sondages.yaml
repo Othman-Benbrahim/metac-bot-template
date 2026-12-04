@@ -1,10 +1,10 @@
 name: "Collecte des sondages électoraux (Wikipédia, nombres seulement)"
 
 # 2026-11-21 : collecte_sondages.py ; robots.txt vérifié ; licence CC BY-SA 4.0, seuls des nombres sont gardés.
+# 2026-12-04 : TRANSFÉRÉE sur le serveur Oracle (serveur/crontab, serveur/taches/collecte_sondages.sh), même horaire.
+# L'horaire GitHub est retiré ; ce workflow reste en archive et en secours (lancement à la main).
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "17 5 * * *"   # chaque jour
 
 concurrency:
   group: bot-alphabet-registre

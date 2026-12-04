@@ -2,10 +2,10 @@ name: "Collecte FTS (financement des appels humanitaires)"
 
 # 2026-11-25 (source validée par l'auteur à 5 h 57) : OCHA Financial Tracking Service via le Humanitarian Data Exchange.
 # Une fois par semaine (les chiffres de l'année bougent lentement) ; aussi à la main.
+# 2026-12-04 : TRANSFÉRÉE sur le serveur Oracle (serveur/crontab, serveur/taches/collecte_fts.sh), même horaire.
+# L'horaire GitHub est retiré ; ce workflow reste en archive et en secours (lancement à la main).
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "29 1 * * 1"
 
 permissions:
   contents: write
