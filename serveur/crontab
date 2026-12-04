@@ -83,6 +83,8 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 # 2026-12-04 : place disque et sauvegarde des données sur Hugging Face (chaque nuit), nettoyage (le 2 du mois).
 23 4 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh sauvegarde_hf
 41 4 2 * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh nettoyage_serveur
+# 2026-12-05 : copie sur le disque du serveur des recherches archivées sur Hugging Face (chaque nuit).
+13 5 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh copie_recherches
 
 # 2026-12-04 : brouillage GPS (gpsjam.org, publié après minuit UTC).
 41 5 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_brouillage_gps

@@ -41,6 +41,12 @@ jobs:
           path: cache/recherche-jugement
           key: recherche-jugement-${{ github.run_id }}
           restore-keys: recherche-jugement-
+      - name: Compléter la recherche gelée depuis Hugging Face
+        # 2026-12-05 : le cache de GitHub s'efface après 7 jours sans usage ; l'archive privée fait foi
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_CAPTURES: ${{ vars.HF_CAPTURES }}
+        run: uv run --with "huggingface_hub==0.26.2" python archiver_captures.py --dossier cache/recherche-jugement --sous-dossier jugement --restaurer
       - name: "Figures composées"
         run: uv run python -u banc_figures_composees.py --n "${{ github.event.inputs.n || '150' }}" --budget "${{ github.event.inputs.budget || '5' }}" --budget-bedrock "${{ github.event.inputs.budget_bedrock || '1' }}"
         env:
