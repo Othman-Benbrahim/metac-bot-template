@@ -58,9 +58,10 @@ jobs:
               { [ "$code" = 200 ] || [ "$code" = 404 ]; } && break
               sleep 10
             done
-            if [ "$code" = 200 ] && python relais_bot.py actif --fichier /tmp/relais-bot.json; then
+            etat=1; [ "$code" = 200 ] && { python relais_bot.py actif --fichier /tmp/relais-bot.json; etat=$?; }
+            if [ "$code" = 200 ] && [ "$etat" != 1 ]; then      # actif (0) ou illisible (autre) : on ne prévoit pas
               echo "actif=1" >> "$GITHUB_OUTPUT"
-              echo "::notice::Relais du serveur Oracle en cours : ce passage ne prévoit pas."
+              echo "::notice::Relais du serveur Oracle en cours (ou marqueur illisible) : ce passage ne prévoit pas."
             elif [ "$code" != 200 ] && [ "$code" != 404 ]; then
               echo "actif=1" >> "$GITHUB_OUTPUT"
               echo "::warning::Marqueur du relais illisible (code $code) : ce passage ne prévoit pas."

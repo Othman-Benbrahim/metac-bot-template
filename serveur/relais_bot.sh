@@ -64,7 +64,7 @@ marqueur() {  # $1 : debut | vu | fin ; $2 : mode ; publie le marqueur depuis l'
     git diff --cached --quiet && { echo "marqueur inchangé ($1)"; exit 1; }
     git commit -q -m "registre : relais du bot : $1 du $(date -u +%Y-%m-%dT%H:%MZ) (serveur, relais)"
     pousser ) || return 1
-  case "$1" in debut|vu) echo "$T" > "$VU" ;; esac
+  case "$1" in debut|vu) echo "$T" > "$VU.tmp" && mv "$VU.tmp" "$VU" ;; esac
   return 0
 }
 
@@ -79,6 +79,12 @@ vu_age() { local v; v=$(cat "$VU" 2>/dev/null); case "$v" in ''|*[!0-9]*) v=0;; 
 
   # 1. Verrou obtenu : aucun relais ne tourne ici. Un marqueur encore actif sur main est donc orphelin (serveur
   #    redémarré, envoi raté) : on le clôt AVANT tout le reste (interrupteurs compris), pour rendre la main à GitHub.
+  #    Un bot du relais encore vivant sans lanceur (ne devrait pas arriver : il meurt avec lui) est d'abord arrêté.
+  if pgrep -f "alphabet_bot.py --mode" >/dev/null 2>&1; then
+    echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) bot du relais orphelin : arrêt"
+    pkill -TERM -f "alphabet_bot.py --mode"; sleep 30; pkill -KILL -f "alphabet_bot.py --mode"; sleep 5
+    pgrep -f "alphabet_bot.py --mode" >/dev/null 2>&1 && { echo "bot orphelin impossible à arrêter : marqueur laissé"; exit 1; }
+  fi
   ( cd "$MARQ" && git rebase --abort 2>/dev/null; cd "$MARQ" && lire_main && git reset -q --hard FETCH_HEAD \
     && python3 relais_bot.py actif >/dev/null ) && { echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) marqueur orphelin clos"; marqueur fin; }
 
@@ -161,13 +167,13 @@ vu_age() { local v; v=$(cat "$VU" 2>/dev/null); case "$v" in ''|*[!0-9]*) v=0;; 
     echo "le groupe du bot ne s'arrête pas : « fin » NON publiée (le marqueur expirera seul)"; exit 1
   fi
   echo "bot terminé, code $CODE"
+  marqueur fin || CODE=1                       # tout de suite : GitHub retrouve la main sans attendre l'archivage
   timeout -k 1m 15m uv run --with huggingface_hub==0.26.2 python archiver_captures.py </dev/null || true
   git add registre
   if ! git diff --cached --quiet; then
     git commit -q -m "registre : prévisions du $(date -u +%Y-%m-%dT%H:%MZ) (serveur, relais)"
     pousser || CODE=1
   fi
-  marqueur fin || CODE=1
   date +%s > "$DERNIER"
   echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) fin du relais (code $CODE)"
   exit $CODE

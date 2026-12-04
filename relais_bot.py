@@ -237,7 +237,17 @@ def lancer_bot(mode: str) -> int:
     import time
     chemin = os.environ.get("RELAIS_VU")
     e = environnement_du_bot(dict(os.environ))
-    p = subprocess.Popen([sys.executable, "alphabet_bot.py", "--mode", mode], env=e)
+    def mourir_avec_le_lanceur():           # relecture du 4 déc. : le bot ne survit jamais à son lanceur (Linux)
+        try:
+            import ctypes
+            ctypes.CDLL("libc.so.6", use_errno=True).prctl(1, signal.SIGKILL)   # PR_SET_PDEATHSIG
+        except Exception:
+            pass
+    # Le bot NE garde PAS le verrou du relais : si toute la chaîne de lancement mourait sans lui, le tour suivant
+    # (au plus 15 min) le trouverait et l'arrêterait avant de clore le marqueur (serveur/relais_bot.sh, étape 1),
+    # donc avant que le marqueur (30 min) n'expire.
+    p = subprocess.Popen([sys.executable, "alphabet_bot.py", "--mode", mode], env=e,
+                         preexec_fn=mourir_avec_le_lanceur)
     for s in (signal.SIGTERM, signal.SIGINT, signal.SIGHUP):
         signal.signal(s, lambda num, _f: p.send_signal(num))
     try:
@@ -285,11 +295,16 @@ def principal(argv: list[str]) -> int:
     if cmd == "lancer":
         return lancer_bot(argv[1])
     if cmd == "actif":
-        f = Path(argv[2]) if len(argv) > 2 and argv[1] == "--fichier" else MARQUEUR
-        m = lire_marqueur(f.read_text(encoding="utf-8")) if f.exists() else {}
-        actif = marqueur_actif(m)
-        print(f"relais du serveur {'ACTIF' if actif else 'inactif'} : {m or 'aucun marqueur'}")
-        return 0 if actif else 1
+        # code 0 = actif, 1 = inactif, 3 = erreur (traitée comme « actif » par le workflow GitHub)
+        try:
+            f = Path(argv[2]) if len(argv) > 2 and argv[1] == "--fichier" else MARQUEUR
+            m = lire_marqueur(f.read_text(encoding="utf-8")) if f.exists() else {}
+            actif = marqueur_actif(m)
+            print(f"relais du serveur {'ACTIF' if actif else 'inactif'} : {m or 'aucun marqueur'}")
+            return 0 if actif else 1
+        except Exception as e:
+            print(f"marqueur illisible ({type(e).__name__})")
+            return 3
     print(__doc__)
     return 2
 
