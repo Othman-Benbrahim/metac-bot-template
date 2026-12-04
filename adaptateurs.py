@@ -122,8 +122,20 @@ def ouvert(reg: Path, serie: str) -> list[tuple[str, float]]:
 
 
 def webamon(reg: Path, index: str = "new_domains") -> list[tuple[str, float]]:
-    """Comptes quotidiens Webamon (collecte_webamon.py) : new_domains (nouveaux domaines), scans (analyses d'URL)."""
-    return sorted((r["jour"], float(r["total"])) for r in _csv(reg, "webamon.csv") if r["index"] == index)
+    """Comptes quotidiens Webamon (collecte_webamon.py) : new_domains (nouveaux domaines), scans (analyses d'URL).
+    2026-12-04 : repli sur webamon-totaux.csv (un total par jour) quand la recherche par date ne marche pas : compte
+    d'un jour = (total − total du relevé précédent) / jours écoulés ; une baisse (index purgé) n'est pas comptée."""
+    direct = sorted((r["jour"], float(r["total"])) for r in _csv(reg, "webamon.csv") if r["index"] == index)
+    if direct:
+        return direct
+    from datetime import date as _d
+    t = sorted((r["jour"], float(r["total"])) for r in _csv(reg, "webamon-totaux.csv") if r["index"] == index)
+    out = []
+    for (j0, v0), (j1, v1) in zip(t, t[1:]):
+        n = (_d.fromisoformat(j1) - _d.fromisoformat(j0)).days
+        if n > 0 and v1 >= v0:
+            out.append((j1, (v1 - v0) / n))
+    return out
 
 
 def openmeasures(reg: Path, site: str = "telegram", serie: str = "complot") -> list[tuple[str, float]]:

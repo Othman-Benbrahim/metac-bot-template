@@ -32,7 +32,7 @@ jobs:
         run: |
           git config user.name "alphabet-bot"
           git config user.email "alphabet-bot@users.noreply.github.com"
-          for f in registre/webamon.csv; do if [ -e "$f" ]; then git add "$f"; fi; done
+          for f in registre/webamon.csv registre/webamon-totaux.csv; do if [ -e "$f" ]; then git add -f "$f"; fi; done
           if ! git diff --cached --quiet; then
             git commit -m "registre : Webamon du $(date -u +%Y-%m-%dT%H:%MZ)"
             git pull --rebase

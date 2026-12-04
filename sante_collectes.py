@@ -48,6 +48,24 @@ ALIMENTE_LE_BOT = {
 }
 
 
+# Fichiers dont les DONNÉES changent plus lentement que la collecte ne passe (une collecte quotidienne d'une série
+# mensuelle ne fait de commit qu'une fois par mois) : rythme propre, en jours (premier bilan du serveur, 2026-12-04).
+RYTHME_FICHIER = {
+    "registre/estat-tokyo-cpi.csv": 31, "registre/estat-meta-tokyo.json": 31, "registre/estat-tableaux-tokyo.json": 31,
+    "registre/rougeole-cdc.csv": 7, "registre/tennis-wiki": 7, "registre/acaps-risques.csv": 31,
+    "registre/portwatch-reference.csv": 365, "registre/sanctions-couverture.txt": 31,
+    "registre/radar-couverture.txt": 31, "registre/mise-au-point/resultats-entreprises.json": 31,
+    "registre/gdelt-manifestations-semaines.csv": 7,
+}
+# Fichiers écrits seulement par un mode lancé à la main (bancs) ou abandonnés : pas suivis.
+NON_SUIVIS = {
+    "registre/gdelt-bq-bancs.json", "registre/gdelt-bq-comptes.json", "registre/gdelt-bq-comptes-jeu.json",
+    "registre/gdelt-bq-comptes-metaculus-2025.json", "registre/gdelt-dyades.json",   # figé pour le banc de réciprocité
+    "registre/meteo-pluie.csv",          # remplacé par ERA5-Land (era5_pluie30) le 2026-12-04
+    "registre/mecanique-issues.csv",     # vide tant qu'aucune question suivie n'est résolue
+}
+
+
 def _rythme_cron(expr: str) -> float:
     """Jours entre deux passages, à peu près, d'après une expression cron à 5 champs."""
     mi, h, jm, mo, js = (expr.split() + ["*"] * 5)[:5]
@@ -136,6 +154,9 @@ def evaluer(maintenant: datetime | None = None) -> dict:
     maintenant = maintenant or datetime.now(timezone.utc)
     resultat = []
     for c in collectes():
+        c = {**c, "fichiers": [f for f in c["fichiers"] if f not in NON_SUIVIS]}
+        if not c["fichiers"]:
+            continue
         marge = max(3.0, 2.5 * c["rythme_jours"])
         details, pire = [], "ok"
         rang = {"ok": 0, "retard": 1, "vide": 2, "absent": 3}
@@ -153,7 +174,8 @@ def evaluer(maintenant: datetime | None = None) -> dict:
             else:
                 d = dernier_commit(chemin)
                 age = round((maintenant - d).total_seconds() / 86400, 1) if d else None
-                etat = "ok" if age is not None and age <= marge else "retard"
+                marge_f = max(marge, 2.5 * RYTHME_FICHIER[chemin]) if chemin in RYTHME_FICHIER else marge
+                etat = "ok" if age is not None and age <= marge_f else "retard"
             details.append({"fichier": chemin, "etat": etat, "age_jours": age})
             if rang[etat] > rang[pire]:
                 pire = etat

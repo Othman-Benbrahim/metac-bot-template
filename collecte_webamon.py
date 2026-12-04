@@ -27,6 +27,10 @@ import politesse
 
 BASE = "https://search.webamon.com"
 SORTIE = Path("registre") / "webamon.csv"
+# 2026-12-04 : la recherche par date est refusée par l'index (OpenSearch « parse_exception ») depuis le début, sur
+# GitHub comme sur le serveur. Repli : le TOTAL sans filtre de chaque index est relevé une fois par jour ; le nombre
+# de nouveaux domaines (ou d'analyses) d'un jour = différence entre deux relevés (adaptateur webamon).
+TOTAUX = Path("registre") / "webamon-totaux.csv"
 INDEX = ("new_domains", "scans")
 JOURS = 90
 MAX_REQUETES = 20          # règlement Webamon : 25 au plus (rappel de l'auteur, 2026-11-19, 15 h 22) ; marge de 5
@@ -49,6 +53,25 @@ def total(c: httpx.Client, index: str, requete: str) -> int | None:
         return None
 
 
+def releve_totaux(tout: dict[str, int | None]) -> None:
+    """Un relevé par jour (UTC) du total de chaque index ; un second passage le même jour remplace le premier."""
+    from datetime import datetime, timezone
+    maintenant = datetime.now(timezone.utc)
+    jour = maintenant.date().isoformat()
+    lignes = []
+    if TOTAUX.exists():
+        lignes = [r for r in csv.DictReader(TOTAUX.open(encoding="utf-8")) if r["jour"] != jour]
+    for i, t in tout.items():
+        if t is not None and t > 0:
+            lignes.append({"index": i, "jour": jour, "heure": maintenant.strftime("%H:%MZ"), "total": t})
+    TOTAUX.parent.mkdir(parents=True, exist_ok=True)
+    with TOTAUX.open("w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["index", "jour", "heure", "total"])
+        w.writeheader()
+        w.writerows(sorted(lignes, key=lambda r: (r["jour"], r["index"])))
+    print(f"totaux relevés ({jour}) : {tout}", flush=True)
+
+
 def lire() -> dict[tuple[str, str], int]:
     if not SORTIE.exists():
         return {}
@@ -65,6 +88,7 @@ def principal() -> int:
         n_req = 0
         tout = {i: total(c, i, "*") for i in INDEX}
         n_req += len(INDEX)
+        releve_totaux(tout)
         test = (hier - timedelta(days=1)).isoformat()
         forme = None
         for f in FORMES:
