@@ -17,3 +17,6 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 29 1 * * 1    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_fts
 7 1 * * 1     bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_entites
 41 2 * * 2    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_owid
+
+# Contrôle de santé des collectes (2026-12-04) : deux fois par jour, après les collectes du matin et du soir
+47 6,18 * * *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh sante_collectes
