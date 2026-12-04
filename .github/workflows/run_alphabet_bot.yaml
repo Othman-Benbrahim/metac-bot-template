@@ -41,13 +41,17 @@ jobs:
           python-version: "3.11"
       - name: Relais du serveur en cours ?
         # 2026-12-04 (harnais) : si le serveur Oracle a pris le relais du bot (registre/relais-bot.json actif SUR MAIN, lu
-        # maintenant et non dans la copie extraite au déclenchement), ce passage ne prévoit pas (jamais de double
-        # prévision). Le mode test_questions (espace de test) n'est pas concerné.
+        # maintenant par l'API et non dans la copie extraite au déclenchement), ce passage ne prévoit pas (jamais de
+        # double prévision). Le mode test_questions (espace de test) n'est pas concerné. API injoignable ou fichier
+        # absent : inactif (GitHub reste prioritaire ; le serveur, lui, ne part jamais sans réponse de GitHub).
         id: relais
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ "${{ github.event.inputs.mode }}" != "test_questions" ]; then
-            git fetch -q --depth 1 origin main
-            git show origin/main:registre/relais-bot.json > /tmp/relais-bot.json 2>/dev/null || echo '{}' > /tmp/relais-bot.json
+            curl -sf --max-time 30 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw+json" \
+              "https://api.github.com/repos/${{ github.repository }}/contents/registre/relais-bot.json?ref=main" \
+              > /tmp/relais-bot.json || echo '{}' > /tmp/relais-bot.json
             if python relais_bot.py actif --fichier /tmp/relais-bot.json; then
               echo "actif=1" >> "$GITHUB_OUTPUT"
               echo "::notice::Relais du serveur Oracle en cours : ce passage ne prévoit pas."

@@ -1,1 +1,13 @@
 registre/mistral-depense.jsonl merge=union
+# 2026-12-04 : journaux du bot en ajout seul (lignes scellées une à une, pas de chaîne) : fusion par union, pour qu'un
+# envoi concurrent (GitHub / relais du serveur, « -X theirs ») n'efface pas les lignes de l'autre.
+registre/passages.jsonl merge=union
+registre/couts.jsonl merge=union
+registre/couts-etapes.jsonl merge=union
+registre/capture-tournoi.jsonl merge=union
+registre/journal-autres.jsonl merge=union
+registre/trace-questions.jsonl merge=union
+registre/journal-sondes.jsonl merge=union
+registre/journal-juge.jsonl merge=union
+registre/journal-cotes.jsonl merge=union
+registre/journal-bot.jsonl merge=union

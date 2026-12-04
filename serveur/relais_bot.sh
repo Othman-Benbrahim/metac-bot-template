@@ -21,7 +21,7 @@ envoyer() {   # $1 : message du commit (vide : seulement renvoyer ce qui est dé
     git commit -q -m "registre : $1 du $(date -u +%Y-%m-%dT%H:%MZ) (serveur, relais)"
   fi
   for essai in 1 2 3 4 5; do
-    if git pull -q --rebase -X theirs origin main </dev/null && git push -q origin HEAD:main </dev/null; then
+    if timeout 2m git pull -q --rebase -X theirs origin main </dev/null && timeout 2m git push -q origin HEAD:main </dev/null; then
       echo "enregistré : $(git log --oneline -1)"; return 0
     fi
     git rebase --abort 2>/dev/null || true
@@ -41,34 +41,46 @@ envoyer() {   # $1 : message du commit (vide : seulement renvoyer ce qui est dé
   cd "$ARBRE" || { echo "arbre de travail du relais introuvable ($ARBRE)"; exit 1; }
   git rebase --abort 2>/dev/null || true
   # Un enregistrement resté local après un envoi raté (prévisions déjà postées) : on le renvoie avant de repartir du dépôt.
-  if git fetch -q origin main </dev/null && [ -n "$(git log --oneline origin/main..HEAD 2>/dev/null)" ]; then
-    echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) renvoi d'un enregistrement resté local"; envoyer "" || exit 1
+  # Jamais un marqueur « début » ou « lancement » isolé (il bloquerait GitHub sans relais en cours) : on le jette.
+  if timeout 2m git fetch -q origin main </dev/null && [ -n "$(git log --oneline origin/main..HEAD 2>/dev/null)" ]; then
+    if git log -1 --format=%s | grep -q "relais du bot : \(début\|lancement\)"; then
+      echo "marqueur local non publié jeté"; git reset -q --hard origin/main
+    else
+      echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) renvoi d'un enregistrement resté local"; envoyer "" || exit 1
+    fi
   fi
   # Relecture du 4 déc. : un « fetch » raté ne doit pas laisser tourner du code ancien.
-  git fetch -q origin main </dev/null && git reset -q --hard origin/main || { echo "mise à jour du code impossible"; exit 1; }
+  timeout 2m git fetch -q origin main </dev/null && git reset -q --hard origin/main || { echo "mise à jour du code impossible"; exit 1; }
   uv sync --locked -q </dev/null || exit 1
 
+  export LITELLM_LOCAL_MODEL_COST_MAP=True
   MODE=$(timeout 5m uv run python relais_bot.py decider </dev/null 2>>"$JOURNAL.decisions" | tail -1)
   tail -n 2000 "$JOURNAL.decisions" > "$JOURNAL.decisions.tmp" 2>/dev/null && mv "$JOURNAL.decisions.tmp" "$JOURNAL.decisions"
-  case "$MODE" in minibench|tournament|minibench!|tournament!) ;; *) exit 0 ;; esac
-  INCONNU=0; case "$MODE" in *!) INCONNU=1; MODE="${MODE%!}";; esac
+  case "$MODE" in minibench|tournament) ;; *) exit 0 ;; esac
 
-  echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) relais du bot, mode $MODE (GitHub injoignable : $INCONNU) ; code : $(git log --oneline -1)"
+  echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) relais du bot, mode $MODE ; code : $(git log --oneline -1)"
   uv run python relais_bot.py marquer debut "$MODE" </dev/null
   git add -f registre/relais-bot.json
   envoyer "relais du bot : début" || exit 1      # git injoignable : pas de relais (un marqueur non publié ne protège rien)
   # Un passage GitHub lancé juste avant le marqueur ? On laisse à GitHub le temps d'apparaître, puis on revérifie.
-  # Code 0 = passage GitHub en cours ou en attente → on s'efface ; 2 = GitHub injoignable → on s'efface aussi, sauf si la
-  # décision venait déjà d'une attente longue avec GitHub injoignable.
+  # Le relais ne continue que si GitHub RÉPOND et n'a aucun passage du bot (code 0) ; sinon il s'efface.
   sleep 90
-  uv run python relais_bot.py github </dev/null; G=$?
-  if [ $G = 0 ] || { [ $G = 2 ] && [ $INCONNU = 0 ]; }; then
-    echo "passage GitHub en cours ou GitHub injoignable (code $G) : le relais s'efface"
+  timeout 3m uv run python relais_bot.py github </dev/null; G=$?
+  if [ $G != 0 ]; then
+    echo "passage GitHub en cours, GitHub injoignable ou erreur (code $G) : le relais s'efface"
     uv run python relais_bot.py marquer fin </dev/null; git add -f registre/relais-bot.json; envoyer "relais du bot : annulé"
     exit 0
   fi
-  bash serveur/lecteur.sh
+  timeout -k 30s 5m bash serveur/lecteur.sh </dev/null
   timeout -k 1m 10m uv run --with google-cloud-bigquery==3.27.0 python gdelt_bq.py --mode court </dev/null || true
+  # Marqueur rafraîchi juste avant le bot : sa validité (180 min) couvre le bot (125 min au plus) et l'enregistrement,
+  # quels qu'aient été les délais avant. Échec de l'envoi → pas de bot.
+  uv run python relais_bot.py marquer debut "$MODE" </dev/null; git add -f registre/relais-bot.json
+  if ! envoyer "relais du bot : lancement"; then
+    git reset -q --hard origin/main
+    uv run python relais_bot.py marquer fin </dev/null; git add -f registre/relais-bot.json; envoyer "relais du bot : annulé"
+    exit 1
+  fi
   # Environnement du bot = exactement celui du pas « Prévoir » du workflow GitHub (relais_bot.environnement_du_bot).
   timeout -k 5m 120m uv run python relais_bot.py lancer "$MODE" </dev/null
   CODE=$?

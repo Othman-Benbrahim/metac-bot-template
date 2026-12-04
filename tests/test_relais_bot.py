@@ -21,9 +21,8 @@ def test_decider():
     assert rb.decider({"minibench": 0, "tournament": 0}, False) == ""
     assert rb.decider({"minibench": 2, "tournament": 1}, True) == ""           # GitHub s'en charge
     assert rb.decider({"minibench": 2, "tournament": 1}, False) == "minibench"
-    # GitHub injoignable : pas de relais, sauf attente longue (3 fois le délai) — suffixe « ! »
-    assert rb.decider({"minibench": 0, "tournament": 3}, None) == ""
-    assert rb.decider({"minibench": 0, "tournament": 3}, None, {"tournament": 1}) == "tournament!"
+    assert rb.decider({"minibench": 0, "tournament": 3}, None) == ""              # GitHub injoignable : jamais de relais
+    assert rb.decider({"minibench": 0, "tournament": 3}, False) == "tournament"
 
 
 def test_marqueur(tmp_path, monkeypatch):
@@ -85,7 +84,7 @@ def test_workflow_et_crontab():
     import yaml
     w = yaml.safe_load(Path(".github/workflows/run_alphabet_bot.yaml").read_text())
     etapes = {e.get("name"): e for e in w["jobs"]["prevoir"]["steps"]}
-    assert "git show origin/main:registre/relais-bot.json" in etapes["Relais du serveur en cours ?"]["run"]
+    assert "contents/registre/relais-bot.json?ref=main" in etapes["Relais du serveur en cours ?"]["run"]
     assert etapes["GDELT par BigQuery, mise à jour courte (48 h)"]["if"] == "steps.relais.outputs.actif != '1'"
     assert etapes["Prévoir"]["if"] == "steps.relais.outputs.actif != '1'"
     assert "serveur/relais_bot.sh" in Path("serveur/crontab").read_text()   # (ligne commentée tant que la relecture n est pas faite)
@@ -97,7 +96,8 @@ def test_environnement_identique_au_workflow():
     e = rb.environnement_du_bot(env)
     assert e["OPENAI_API_KEY"] == "f" and e["OPENAI_API_BASE"] == "b" and e["METACULUS_TOKEN"] == "t"
     assert "ALPHABET_JUGE" not in e and "FEC_API_KEY" not in e                    # absentes du workflow
-    assert e["ALPHABET_TRADUCTION"] == "1" and e["AWS_REGION_NAME"] == "us-east-1" and e["ALPHABET_MAX_QUESTIONS"] == "5"
+    assert e["ALPHABET_TRADUCTION"] == "1" and e["AWS_REGION_NAME"] == "us-east-1"
+    assert e["ALPHABET_MAX_QUESTIONS"] == "0"                                     # comme le veilleur
     assert "ALPHABET_REPREVOIR" not in e and e["PATH"] == "/p"
 
 
@@ -108,3 +108,10 @@ def test_actif_lit_un_fichier(tmp_path):
     assert rb.principal(["actif", "--fichier", str(f)]) == 0
     f.write_text("{}")
     assert rb.principal(["actif", "--fichier", str(f)]) == 1
+
+
+def test_codes_github(monkeypatch):
+    for g, code in ((False, 0), (True, 1), (None, 2)):
+        monkeypatch.setattr(rb, "github_bot_actif", lambda g=g: g)
+        assert rb.principal(["github"]) == code
+    assert rb.marqueur_actif({"debut": "2026-12-04T12:00:00", "fin": None}, T + timedelta(minutes=10))   # sans fuseau

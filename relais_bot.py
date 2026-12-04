@@ -10,7 +10,9 @@ Jamais de double prévision :
 2. avant de lancer le bot, le serveur publie un marqueur dans le dépôt (registre/relais-bot.json), attend, puis revérifie
    GitHub ; un passage GitHub apparu entre-temps → le relais s'efface ;
 3. côté GitHub, le veilleur ne lance pas le bot tant que le marqueur est actif, et le workflow du bot s'arrête avant
-   « Prévoir » s'il le trouve actif (sauf le mode test_questions, qui ne poste que dans l'espace de test) ;
+   « Prévoir » s'il le trouve actif sur main (lu par l'API au démarrage ; sauf le mode test_questions, qui ne poste que
+   dans l'espace de test) ; le marqueur est rafraîchi juste avant le lancement du bot du serveur ;
+GitHub injoignable : pas de relais.
 4. en dernier recours, le bot saute toujours les questions déjà prévues (already_forecasted).
 Un marqueur est actif s'il a un début sans fin depuis moins de VALIDITE (un relais planté n'empêche pas GitHub de
 reprendre la main ensuite).
@@ -34,10 +36,9 @@ BOT = "run_alphabet_bot.yaml"
 MARQUEUR = Path("registre") / "relais-bot.json"
 DELAI = timedelta(minutes=int(os.environ.get("ALPHABET_RELAIS_DELAI_MIN") or 45))   # attente laissée à GitHub
 VALIDITE = timedelta(minutes=180)          # durée maximale d'un passage (120 min) + GDELT, archivage et envois
-# GitHub injoignable (API sans jeton : limite horaire, incident) : on ne sait pas si un passage GitHub tourne. Le relais
-# ne part alors que pour une question en attente depuis bien plus longtemps (relecture du 4 déc. : un « inconnu » traité
-# comme une panne pouvait doubler un passage GitHub en cours).
-DELAI_INCONNU = 3 * DELAI
+# GitHub injoignable (API sans jeton : limite horaire, incident) : on ne sait pas si un passage GitHub tourne, donc le
+# relais NE PART PAS (relectures du 4 déc. : un « inconnu » pouvait doubler un passage GitHub en cours ; la règle
+# « jamais de double prévision » passe avant la couverture d'une panne).
 STATUTS_ACTIFS = ("in_progress", "queued", "waiting", "requested", "pending")
 
 
@@ -60,6 +61,8 @@ def marqueur_actif(m: dict, t: datetime | None = None) -> bool:
         debut = datetime.fromisoformat(m["debut"])
     except Exception:
         return False
+    if debut.tzinfo is None:
+        debut = debut.replace(tzinfo=timezone.utc)
     return not m.get("fin") and t - debut < VALIDITE
 
 
@@ -116,33 +119,26 @@ def en_attente(questions, t: datetime | None = None, delai: timedelta = DELAI, e
     return n
 
 
-def questions_en_attente() -> tuple[dict[str, int], dict[str, int]]:
-    """({mode : questions en attente depuis DELAI}, {mode : en attente depuis DELAI_INCONNU})."""
+def questions_en_attente() -> dict[str, int]:
+    """{mode : questions en attente depuis DELAI}."""
     from forecasting_tools import MetaculusClient
     from alphabet_bot import en_quarantaine
     c = MetaculusClient()
-    out, long_ = {}, {}
+    out = {}
     for mode, cible in (("minibench", c.CURRENT_MINIBENCH_ID), ("tournament", c.CURRENT_AI_COMPETITION_ID)):
         try:
-            qs = c.get_all_open_questions_from_tournament(cible)
-            out[mode] = en_attente(qs, ecartee=en_quarantaine)
-            long_[mode] = en_attente(qs, delai=DELAI_INCONNU, ecartee=en_quarantaine)
+            out[mode] = en_attente(c.get_all_open_questions_from_tournament(cible), ecartee=en_quarantaine)
         except Exception as e:
             print(f"{mode} : liste indisponible ({type(e).__name__}: {str(e)[:120]})", file=sys.stderr)
-            out[mode] = long_[mode] = 0
-    return out, long_
+            out[mode] = 0
+    return out
 
 
-def decider(attente: dict[str, int], github: bool | None, attente_longue: dict[str, int] | None = None) -> str:
-    """Mode à lancer par le serveur, ou "" (rien à faire / GitHub s'en charge). Suffixe « ! » : GitHub injoignable,
-    relais autorisé par une attente longue (la revérification ne doit alors pas exiger une réponse de GitHub)."""
+def decider(attente: dict[str, int], github: bool | None) -> str:
+    """Mode à lancer par le serveur, ou "" : seulement si GitHub RÉPOND et n'a aucun passage du bot en cours ou en
+    attente ; GitHub actif ou injoignable → rien."""
     modes = [m for m in ("minibench", "tournament") if attente.get(m)]
-    if not modes or github is True:
-        return ""          # rien en attente, ou GitHub a un passage en cours ou en attente : il s'en charge
-    if github is False:
-        return modes[0]    # GitHub répond et n'a aucun passage : le serveur prend le relais
-    longs = [m for m in ("minibench", "tournament") if (attente_longue or {}).get(m)]
-    return longs[0] + "!" if longs else ""      # GitHub injoignable : seulement pour une attente longue
+    return modes[0] if modes and github is False else ""
 
 
 # ---------- environnement du bot : exactement celui du workflow GitHub ----------
@@ -182,6 +178,7 @@ def environnement_du_bot(env: dict) -> dict:
     out = {k: valeur(v, env) for k, v in pas["env"].items()}
     out = {k: v for k, v in out.items() if v != ""}
     out["FASTEMBED_CACHE_PATH"] = str(Path.home() / ".cache" / "fastembed")
+    out["ALPHABET_MAX_QUESTIONS"] = "0"        # comme les passages lancés par le veilleur (max_questions = 0)
     for k in ("HOME", "PATH", "LANG", "LC_ALL", "TZ", "UV_CACHE_DIR", "VIRTUAL_ENV", "SSL_CERT_FILE"):
         if env.get(k):
             out[k] = env[k]
@@ -201,17 +198,18 @@ def principal(argv: list[str]) -> int:
         if en_pause():
             print("ALPHABET_PAUSE : aucun relais", file=sys.stderr)
             return 0
-        attente, longue = questions_en_attente()
-        g = github_bot_actif() if any(attente.values()) else False
-        mode = decider(attente, g, longue)
+        attente = questions_en_attente()
+        g = github_bot_actif() if any(attente.values()) else None
+        mode = decider(attente, g)
         print(f"{maintenant():%Y-%m-%dT%H:%MZ} en attente depuis {int(DELAI.total_seconds() // 60)} min ou plus : "
               f"{attente} ; GitHub actif : {g} ; relais : {mode or 'non'}", file=sys.stderr)
         if mode:
             print(mode)
         return 0
     if cmd == "github":
+        # code 0 SEULEMENT si GitHub répond et n'a aucun passage du bot (toute autre issue, plantage compris : non 0)
         g = github_bot_actif()
-        return 0 if g else (2 if g is None else 1)
+        return 0 if g is False else (1 if g else 2)
     if cmd == "marquer":
         m = marquer(argv[1], argv[2] if len(argv) > 2 else "")
         print(json.dumps(m, ensure_ascii=False))
