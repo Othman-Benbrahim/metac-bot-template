@@ -47,7 +47,9 @@ def bot_occupe(gh: Github) -> bool:
 
 def relais_serveur_actif(gh: Github) -> bool:
     """2026-12-04 : le serveur Oracle a pris le relais du bot (marqueur registre/relais-bot.json sur main, relais_bot.py) ;
-    le veilleur ne lance pas le bot pendant ce temps (jamais de double prévision). Marqueur illisible : inactif."""
+    le veilleur ne lance pas le bot pendant ce temps (jamais de double prévision). Seule une absence avérée du fichier
+    (404) vaut « inactif » ; une erreur de lecture vaut « actif » pour ce tour (relecture du 4 déc.), nouvel examen
+    15 minutes plus tard."""
     import relais_bot
     try:
         r = gh.c.get(f"https://api.github.com/repos/{relais_bot.DEPOT}/contents/{relais_bot.MARQUEUR.as_posix()}",
@@ -57,8 +59,8 @@ def relais_serveur_actif(gh: Github) -> bool:
         r.raise_for_status()
         return relais_bot.marqueur_actif(relais_bot.lire_marqueur(r.text))
     except Exception as e:
-        print(f"::warning::marqueur du relais illisible ({type(e).__name__}) : considéré inactif", flush=True)
-        return False
+        print(f"::warning::marqueur du relais illisible ({type(e).__name__}) : pas de lancement à ce tour", flush=True)
+        return True
 
 
 def principal(essai: bool) -> int:

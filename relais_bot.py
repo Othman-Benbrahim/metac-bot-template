@@ -63,6 +63,8 @@ def marqueur_actif(m: dict, t: datetime | None = None) -> bool:
         return False
     if debut.tzinfo is None:
         debut = debut.replace(tzinfo=timezone.utc)
+    if debut - t > timedelta(minutes=5):          # daté dans le futur (horloge décalée) : non valable
+        return False
     return not m.get("fin") and t - debut < VALIDITE
 
 
@@ -81,18 +83,38 @@ def marquer(etat: str, mode: str = "", t: datetime | None = None) -> dict:
 
 # ---------- GitHub (API publique, sans jeton : dépôt public) ----------
 
-def github_bot_actif(client=None) -> bool | None:
-    """True si un passage GitHub du bot est en cours ou en attente ; None si GitHub ne répond pas."""
+FILE_BLOQUEE = timedelta(minutes=30)      # un passage en file depuis plus longtemps : file d'Actions bloquée
+EN_COURS_MAX = timedelta(minutes=190)     # le job du bot est limité à 180 min (timeout-minutes) : au-delà, bloqué
+
+
+def _date(x: str | None) -> datetime | None:
+    try:
+        return datetime.fromisoformat(str(x).replace("Z", "+00:00"))
+    except Exception:
+        return None
+
+
+def github_bot_actif(client=None, t: datetime | None = None) -> bool | None:
+    """True si un passage GitHub du bot est en cours ou en attente ; None si GitHub ne répond pas.
+    Relecture du 4 déc. : un passage resté en file plus de FILE_BLOQUEE (incident d'Actions) ou « en cours » au-delà de
+    la durée maximale du job ne compte plus ; s'il démarre plus tard, il lit le marqueur et ne prévoit pas."""
     import httpx
+    t = t or maintenant()
     c = client or httpx.Client(timeout=30, headers={"Accept": "application/vnd.github+json",
                                                      "User-Agent": "alphabet-relais-serveur"})
     try:
         for s in STATUTS_ACTIFS:
             r = c.get(f"https://api.github.com/repos/{DEPOT}/actions/workflows/{BOT}/runs",
-                      params={"status": s, "per_page": 5})
+                      params={"status": s, "per_page": 20})
             r.raise_for_status()
-            if r.json().get("total_count", 0) or r.json().get("workflow_runs"):
-                return True
+            for x in r.json().get("workflow_runs") or []:
+                cree = _date(x.get("created_at")) or t
+                debut = _date(x.get("run_started_at")) or cree
+                if s == "in_progress":
+                    if t - debut < EN_COURS_MAX:
+                        return True
+                elif t - cree < FILE_BLOQUEE:
+                    return True
         return False
     except Exception as e:
         print(f"GitHub injoignable ({type(e).__name__}: {str(e)[:120]})", file=sys.stderr)

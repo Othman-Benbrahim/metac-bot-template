@@ -37,28 +37,36 @@ def test_marqueur(tmp_path, monkeypatch):
 
 
 def test_github_bot_actif():
+    def run(minutes, demarre=None):
+        d = (T - timedelta(minutes=minutes)).isoformat().replace("+00:00", "Z")
+        return {"created_at": d, "run_started_at": (T - timedelta(minutes=demarre)).isoformat() if demarre else d}
+
     class R:
-        def __init__(self, n):
-            self.n = n
+        def __init__(self, runs):
+            self.runs = runs
 
         def raise_for_status(self):
             pass
 
         def json(self):
-            return {"total_count": self.n, "workflow_runs": [{}] * self.n}
+            return {"total_count": len(self.runs), "workflow_runs": self.runs}
 
     class C:
-        def __init__(self, statut_actif=None, erreur=False):
-            self.s, self.e = statut_actif, erreur
+        def __init__(self, par_statut=None, erreur=False):
+            self.p, self.e = par_statut or {}, erreur
 
         def get(self, url, params):
             if self.e:
                 raise OSError("réseau")
             assert url.endswith("/actions/workflows/run_alphabet_bot.yaml/runs")
-            return R(1 if params["status"] == self.s else 0)
-    assert rb.github_bot_actif(C("queued")) is True
-    assert rb.github_bot_actif(C(None)) is False
-    assert rb.github_bot_actif(C(erreur=True)) is None
+            return R(self.p.get(params["status"], []))
+    assert rb.github_bot_actif(C({"queued": [run(5)]}), T) is True
+    assert rb.github_bot_actif(C({"queued": [run(45)]}), T) is False                  # file bloquée : ignorée
+    assert rb.github_bot_actif(C({"in_progress": [run(100, 90)]}), T) is True
+    assert rb.github_bot_actif(C({"in_progress": [run(300, 200)]}), T) is False       # passage bloqué au-delà du job
+    assert rb.github_bot_actif(C({}), T) is False
+    assert rb.github_bot_actif(C(erreur=True), T) is None
+    assert not rb.marqueur_actif({"debut": (T + timedelta(minutes=30)).isoformat(), "fin": None}, T)   # date future
 
 
 def test_veilleur_respecte_le_marqueur(monkeypatch):
@@ -73,7 +81,7 @@ def test_veilleur_respecte_le_marqueur(monkeypatch):
             if self.status_code >= 400:
                 raise OSError(self.status_code)
     actif = json.dumps({"debut": datetime.now(timezone.utc).isoformat(), "mode": "minibench", "fin": None})
-    for reponse, attendu in ((R(200, actif), True), (R(404), False), (R(500), False),
+    for reponse, attendu in ((R(200, actif), True), (R(404), False), (R(500), True),
                              (R(200, json.dumps({"debut": "2026-01-01T00:00:00+00:00", "fin": None})), False)):
         gh = Q(c=Q(get=lambda *a, r=reponse, **k: r))
         assert veilleur.relais_serveur_actif(gh) is attendu

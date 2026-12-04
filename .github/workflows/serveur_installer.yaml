@@ -5,6 +5,10 @@ name: "Serveur Oracle : installer"
 # Les clés passent des secrets GitHub à ~/alphabet/secrets/env (droits 600, lisible par le seul utilisateur
 # ubuntu), par la connexion SSH chiffrée ; elles ne sont jamais écrites dans le dépôt ni affichées.
 on:
+  # 2026-12-04 (relecture du harnais) : toutes les 3 heures, SEULEMENT la copie des secrets et variables (ALPHABET_PAUSE,
+  # ALPHABET_RELAIS, suites de modèles… à jour sur le serveur) ; l'installation complète reste manuelle.
+  schedule:
+    - cron: "29 */3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -44,9 +48,10 @@ jobs:
           PY
           echo "clés et variables préparées : $(grep -c '^export ' ~/env_serveur)"
           ssh -i ~/.ssh/oracle -o StrictHostKeyChecking=accept-new ubuntu@"$HOTE" \
-            'umask 077; mkdir -p ~/alphabet/secrets; chmod 700 ~/alphabet/secrets; cat > ~/alphabet/secrets/env; chmod 600 ~/alphabet/secrets/env' < ~/env_serveur
+            'umask 077; mkdir -p ~/alphabet/secrets; chmod 700 ~/alphabet/secrets; cat > ~/alphabet/secrets/env.tmp && chmod 600 ~/alphabet/secrets/env.tmp && mv ~/alphabet/secrets/env.tmp ~/alphabet/secrets/env' < ~/env_serveur
           rm -f ~/env_serveur
       - name: Installer
+        if: github.event_name != 'schedule'
         env:
           HOTE: ${{ secrets.ORACLE_HOTE }}
         run: ssh -i ~/.ssh/oracle -o StrictHostKeyChecking=accept-new -o ServerAliveInterval=30 ubuntu@"$HOTE" 'bash -s' < serveur/installer.sh

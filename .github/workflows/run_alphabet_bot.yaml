@@ -29,6 +29,7 @@ permissions:
 jobs:
   prevoir:
     runs-on: ubuntu-latest
+    timeout-minutes: 180     # 2026-12-04 (harnais) : un passage bloqué ne compte plus comme « en cours » au-delà
     steps:
       - uses: actions/checkout@v4
       - name: Listes validées et carte de lecteur-local (dépôt public, lecture seule ; dossier interne et sondes)
@@ -42,19 +43,27 @@ jobs:
       - name: Relais du serveur en cours ?
         # 2026-12-04 (harnais) : si le serveur Oracle a pris le relais du bot (registre/relais-bot.json actif SUR MAIN, lu
         # maintenant par l'API et non dans la copie extraite au déclenchement), ce passage ne prévoit pas (jamais de
-        # double prévision). Le mode test_questions (espace de test) n'est pas concerné. API injoignable ou fichier
-        # absent : inactif (GitHub reste prioritaire ; le serveur, lui, ne part jamais sans réponse de GitHub).
+        # double prévision). Le mode test_questions (espace de test) n'est pas concerné. Fichier absent (404) : inactif ;
+        # marqueur illisible après 3 essais : ce passage ne prévoit pas (le veilleur relance 15 minutes plus tard).
         id: relais
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ "${{ github.event.inputs.mode }}" != "test_questions" ]; then
-            curl -sf --max-time 30 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw+json" \
-              "https://api.github.com/repos/${{ github.repository }}/contents/registre/relais-bot.json?ref=main" \
-              > /tmp/relais-bot.json || echo '{}' > /tmp/relais-bot.json
-            if python relais_bot.py actif --fichier /tmp/relais-bot.json; then
+            code=000
+            for i in 1 2 3; do
+              code=$(curl -s -o /tmp/relais-bot.json -w '%{http_code}' --max-time 30 \
+                -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw+json" \
+                "https://api.github.com/repos/${{ github.repository }}/contents/registre/relais-bot.json?ref=main") || code=000
+              { [ "$code" = 200 ] || [ "$code" = 404 ]; } && break
+              sleep 10
+            done
+            if [ "$code" = 200 ] && python relais_bot.py actif --fichier /tmp/relais-bot.json; then
               echo "actif=1" >> "$GITHUB_OUTPUT"
               echo "::notice::Relais du serveur Oracle en cours : ce passage ne prévoit pas."
+            elif [ "$code" != 200 ] && [ "$code" != 404 ]; then
+              echo "actif=1" >> "$GITHUB_OUTPUT"
+              echo "::warning::Marqueur du relais illisible (code $code) : ce passage ne prévoit pas."
             fi
           fi
       - uses: astral-sh/setup-uv@v10.3.0
@@ -176,9 +185,11 @@ jobs:
             git add registre
             git commit -m "registre : prévisions du $(date -u +%Y-%m-%dT%H:%MZ)"
             # 0.10.278 : la file du bot n'est plus celle des bancs : un envoi peut croiser le leur ; on retente
+            ok=0
             for i in 1 2 3 4 5; do
-              git pull --rebase -X theirs && git push && break
+              git pull --rebase -X theirs && git push && { ok=1; break; }
               git rebase --abort 2>/dev/null || true      # 2026-12-04 : un rebase interrompu bloquait les essais suivants
               echo "envoi refusé (essai $i), nouvel essai"; sleep $((i * 10))
             done
+            [ $ok = 1 ] || { echo "::error::registre non envoyé après 5 essais"; exit 1; }
           fi
