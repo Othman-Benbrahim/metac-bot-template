@@ -72,6 +72,10 @@ def etat_marqueur(texte: str, t: datetime | None = None) -> str:
         return "illisible"
     try:
         datetime.fromisoformat(m["debut"])
+        if m.get("vu"):
+            datetime.fromisoformat(m["vu"])
+        if m.get("fin"):
+            datetime.fromisoformat(m["fin"])
     except Exception:
         return "illisible"
     return "actif" if marqueur_actif(m, t) else "inactif"
