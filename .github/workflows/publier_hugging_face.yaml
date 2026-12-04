@@ -6,9 +6,9 @@ name: "Publier le jeu de données sur Hugging Face"
 #   (ForecastBench, aucun modèle), le jeu « AAAA-MM » est construit, commité, puis publié ; une étiquette AAAA-MM est
 #   posée sur Hugging Face pour retrouver chaque version.
 # Prérequis : secret HF_TOKEN (jeton en écriture) ; variable HF_DATASET (« nom » ou « compte/nom »).
+# 2026-12-04 : TRANSFÉRÉE sur le serveur Oracle (serveur/crontab, serveur/taches/publier_hugging_face.sh). L'horaire GitHub est retiré ;
+# ce workflow reste en archive et en secours (lancement à la main).
 on:
-  schedule:
-    - cron: "17 2 1 * *"      # le 1er de chaque mois, 2 h 17 UTC (la nuit)
   workflow_dispatch:
     inputs:
       version:

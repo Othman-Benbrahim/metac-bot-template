@@ -3,10 +3,10 @@ name: Santé des modèles
 # 0.6.0 : toutes les 3 heures, sonde chaque modèle des suites ALPHABET_LLM, ALPHABET_PETIT_LLM et
 # ALPHABET_CONTRADICTEUR (un appel minuscule chacun). Le registre n'est écrit que si l'état change. Si aucun modèle
 # principal ne répond, le workflow passe en rouge : GitHub envoie un e-mail.
+# 2026-12-04 : TRANSFÉRÉE sur le serveur Oracle (serveur/crontab, serveur/taches/sante_modeles.sh). L'horaire GitHub est retiré ;
+# ce workflow reste en archive et en secours (lancement à la main).
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "41 */3 * * *"
 
 concurrency:
   group: bot-alphabet-registre

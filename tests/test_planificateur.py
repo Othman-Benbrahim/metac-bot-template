@@ -14,21 +14,16 @@ class T(unittest.TestCase):
         self.assertFalse(pl.de_nuit(datetime(2026, 11, 18, 12, 0, tzinfo=UTC)))
 
     def test_dues(self):
-        # 2026-12-04 : les collectes sont passées sur le serveur Oracle ; restent l'orchestration et quelques travaux
+        # 2026-12-04 : collectes et orchestration passées sur le serveur Oracle ; reste la veille d'articles
         t = datetime(2026, 11, 18, 1, 0, tzinfo=UTC)          # mercredi, après minuit
-        p = {f: [{"cree": t - timedelta(hours=20), "conclusion": "success"}] for f, _ in pl.COLLECTES}
-        p["gdelt_bigquery.yaml"] = [{"cree": t - timedelta(hours=3), "conclusion": "success"}]          # fait
-        p["collecte_cadrage.yaml"] = []                                                                 # jamais : premier
-        d = pl.dues(p, t, bancs_actifs=True)
-        self.assertEqual(d[0], "collecte_cadrage.yaml")
-        for f in ("gdelt_bigquery.yaml", "veille_articles.yaml", "mecanique.yaml"):
-            self.assertNotIn(f, d)                             # fait ; bancs actifs ; pas lundi
-        lundi = datetime(2026, 11, 23, 1, 0, tzinfo=UTC)
-        self.assertIn("mecanique.yaml", pl.dues({}, lundi, False))
-        noms = {f for f, _ in pl.COLLECTES}
-        for f in ("collecte_rss.yaml", "collecte_gdelt.yaml", "collecte_avions_etat.yaml", "collecte_telegram.yaml"):
-            self.assertNotIn(f, noms)                          # transférées sur le serveur
-
+        self.assertEqual([f for f, _ in pl.COLLECTES], ["veille_articles.yaml"])
+        self.assertNotIn("veille_articles.yaml", pl.dues({}, t, bancs_actifs=True))      # bancs actifs : attend
+        self.assertIn("veille_articles.yaml", pl.dues({}, t, bancs_actifs=False))
+        from pathlib import Path
+        crontab = Path("serveur/crontab").read_text()
+        for tache in ("briefs", "gdelt_bigquery", "collecte_cadrage", "mecanique", "lecture_cartes", "sante_modeles",
+                      "publier_hugging_face", "collecte_rss", "collecte_gdelt"):
+            self.assertIn(f"tache.sh {tache}\n", crontab)
 
 if __name__ == "__main__":
     unittest.main()

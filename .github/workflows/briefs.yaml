@@ -3,14 +3,14 @@ name: "Briefs standardisés"
 # 2026-11-25 (demande de l'auteur à 12 h 38) : flux choisis → filtre mécanique (termes validés de la carte) → brief court
 # rempli par un modèle (relais OpenRouter, Gemini, Mistral, Cerebras), chiffres contrôlés par le code. Chaque nuit avant le
 # comptage de lecteur-local (2 h 41 UTC), qui publie les briefs sur la page « briefs » de la carte ; aussi à la main.
+# 2026-12-04 : TRANSFÉRÉE sur le serveur Oracle (serveur/crontab, serveur/taches/briefs.sh). L'horaire GitHub est retiré ;
+# ce workflow reste en archive et en secours (lancement à la main).
 on:
   workflow_dispatch:
     inputs:
       max:
         description: "nombre maximal de briefs"
         default: "16"
-  schedule:
-    - cron: "53 1 * * *"
 
 permissions:
   contents: write
