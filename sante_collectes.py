@@ -85,6 +85,8 @@ def collectes() -> list[dict]:
             if not m:
                 continue
             nom, expr = m.group(2), m.group(1).strip()
+            if nom == "sante_collectes":          # le contrôle ne se contrôle pas lui-même
+                continue
             defn = TACHES / f"{nom}.sh"
             fic = re.search(r'^FICHIERS="([^"]*)"', defn.read_text(encoding="utf-8"), re.M) if defn.exists() else None
             vues[nom] = {"nom": nom, "lieu": "serveur", "rythme_jours": _rythme_cron(expr),
