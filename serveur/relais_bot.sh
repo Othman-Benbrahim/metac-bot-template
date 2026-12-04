@@ -29,8 +29,9 @@ exec 8>/tmp/alphabet-bot.lock
 flock -n 8 || exit 0                       # un relais est déjà en cours
 
 # Relecture du 4 déc. : les arbres de travail partagent refs/remotes/origin/main avec le dépôt principal ; des « fetch »
-# simultanés se disputent ce verrou. Ici on lit main par FETCH_HEAD (propre à chaque arbre), sans toucher la référence
-# partagée (--refmap= vide).
+# simultanés se disputent ce verrou. Dans les arbres du relais, on lit main par FETCH_HEAD (propre à chaque arbre), sans
+# toucher la référence partagée (--refmap= vide). Seul le « fetch » initial du dépôt principal (création des arbres)
+# la met à jour ; une collision y fait seulement sauter le tour.
 lire_main() { timeout 2m git fetch -q --refmap= origin main </dev/null; }
 
 pousser() {   # dans le dossier courant : rebase sur main puis push, ${ESSAIS:-5} essais (règles de serveur/tache.sh)
@@ -149,6 +150,16 @@ vu_age() { local v; v=$(cat "$VU" 2>/dev/null); case "$v" in ''|*[!0-9]*) v=0;; 
     fi
   done
   wait "$BOT"; CODE=$?
+  # Relecture du 4 déc. : « timeout » peut sortir alors que le bot vit encore (uv ou le lanceur mort seul). On arrête tout
+  # le groupe, et on ne publie « fin » qu'une fois le groupe vide ; sinon le marqueur expire de lui-même (30 min) et la
+  # garde du lanceur arrête le bot avant.
+  if pgrep -g "$BOT" >/dev/null 2>&1; then
+    echo "processus du bot encore vivants après la fin de « timeout » : arrêt du groupe"
+    kill -TERM -- -"$BOT" 2>/dev/null; sleep 30; kill -KILL -- -"$BOT" 2>/dev/null; sleep 5
+  fi
+  if pgrep -g "$BOT" >/dev/null 2>&1; then
+    echo "le groupe du bot ne s'arrête pas : « fin » NON publiée (le marqueur expirera seul)"; exit 1
+  fi
   echo "bot terminé, code $CODE"
   timeout -k 1m 15m uv run --with huggingface_hub==0.26.2 python archiver_captures.py </dev/null || true
   git add registre

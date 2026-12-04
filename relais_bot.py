@@ -240,16 +240,23 @@ def lancer_bot(mode: str) -> int:
     p = subprocess.Popen([sys.executable, "alphabet_bot.py", "--mode", mode], env=e)
     for s in (signal.SIGTERM, signal.SIGINT, signal.SIGHUP):
         signal.signal(s, lambda num, _f: p.send_signal(num))
-    while p.poll() is None:
-        time.sleep(10)
-        if chemin and age_vu(chemin) >= GARDE and p.poll() is None:
-            print("relais : plus de marqueur publié depuis 15 minutes, bot arrêté", file=sys.stderr, flush=True)
-            p.terminate()
-            try:
-                p.wait(timeout=30)
-            except subprocess.TimeoutExpired:
-                p.kill()
-    return p.wait()
+    try:
+        while p.poll() is None:
+            time.sleep(10)
+            if chemin and age_vu(chemin) >= GARDE and p.poll() is None:
+                p.terminate()                     # d'abord l'arrêt, ensuite le message (qui pourrait échouer)
+                try:
+                    print("relais : plus de marqueur publié depuis 15 minutes, bot arrêté", file=sys.stderr, flush=True)
+                except Exception:
+                    pass
+                try:
+                    p.wait(timeout=30)
+                except subprocess.TimeoutExpired:
+                    p.kill()
+        return p.wait()
+    finally:
+        if p.poll() is None:                      # sortie anormale du lanceur : le bot ne lui survit pas
+            p.kill()
 
 
 def principal(argv: list[str]) -> int:
