@@ -82,11 +82,15 @@ def gestes(reg: Path, a: str, b: str, categorie: str = "n") -> list[tuple[str, f
     coop_materielle, conflit_verbal, conflit_materiel. 0.10.360 (décision d'auteur du 2026-11-19, 18 h 23) : remplace
     dyade: dans les fiches ; une note donnée à la qualité d'un échange (échelle de Goldstein) n'a pas de valeur de
     mesure, un compte en a une."""
-    f = reg / "gdelt-dyades.json"
-    if not f.exists():
-        return []
-    s = json.loads(f.read_text(encoding="utf-8"))["sens"].get(f"{a}>{b}", {})
-    return sorted((k, float(v.get(categorie, 0))) for k, v in s.items())
+    # 2026-12-04 : le fichier de la carte (paires des fiches, deux ans glissants, mis à jour chaque semaine) d'abord ;
+    # à défaut, le fichier figé du banc de réciprocité (40 paires les plus actives, jusqu'au 31/10/2026).
+    for nom in ("gdelt-dyades-carte.json", "gdelt-dyades.json"):
+        f = reg / nom
+        if f.exists():
+            s = json.loads(f.read_text(encoding="utf-8"))["sens"].get(f"{a}>{b}")
+            if s:
+                return sorted((k, float(v.get(categorie, 0))) for k, v in s.items())
+    return []
 
 
 def fred(reg: Path, serie: str) -> list[tuple[str, float]]:

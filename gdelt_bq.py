@@ -45,6 +45,10 @@ COMPTES_META_2025 = Path("registre/gdelt-bq-comptes-metaculus-2025.json")
 DYADES = Path("registre/gdelt-dyades.json")          # 0.10.312 : réciprocité entre États (preenregistrements/reciprocite-dyades.md)
 TABLE_EVENEMENTS = "gdelt-bq.gdeltv2.events_partitioned"
 DYADES_DEBUT, DYADES_FIN, DYADES_N = "2023-01-01", "2026-10-31", 40
+# 2026-12-04 (décision de l'auteur) : gestes de la CARTE tenus à jour chaque semaine, à part du banc de réciprocité
+# (gdelt-dyades.json reste figé pour lui) : les paires citées dans les fiches (« gestes:A:B »), deux ans glissants.
+DYADES_CARTE = Path("registre/gdelt-dyades-carte.json")
+DYADES_CARTE_SEMAINES = 104
 # 0.10.463 (décision de l'auteur, 2026-11-22, 19 h 41) : observation de l'état avant pour H2 (signal × terrain).
 # Manifestations (CAMEO, code racine 14) par pays du lieu de l'action (codes FIPS 10-4) et par semaine, avec le total
 # des événements du même pays et de la même semaine (dénominateur : volume de couverture). Observation 2015-2021,
@@ -55,7 +59,7 @@ MANIFS_DEBUT, MANIFS_FIN = "2015-02-19", "2026-11-21"
 MANIFS_RECENTES = Path("registre/gdelt-manifestations-recentes.csv")
 MANIFS_COURT_SEMAINES = 62
 PLAFOND_REQUETE_GO = {"nuit": 25.0, "court": 5.0, "bancs": 120.0, "comptes": 120.0, "comptes_jeu": 120.0,
-                     "comptes_metaculus_2025": 120.0, "dyades": 120.0, "manifestations": 150.0,
+                     "comptes_metaculus_2025": 120.0, "dyades": 120.0, "dyades_carte": 90.0, "manifestations": 150.0,
                      "manifestations_court": 10.0}
 PLAFOND_MOIS_GO = 800.0
 PAR_QUESTION = 15
@@ -339,24 +343,53 @@ FROM e JOIN paires ON LEAST(e.a, e.b) = paires.p1 AND GREATEST(e.a, e.b) = paire
 GROUP BY e.a, e.b, semaine"""
 
 
-def mode_dyades(client=None) -> int:
+def paires_carte() -> list[tuple[str, str]]:
+    """Paires (non orientées, codes ISO3 de GDELT) citées par les fiches de la carte sous la forme « gestes:A:B »."""
+    import re
+    vues = set()
+    for f in sorted(Path("ecosystemes").glob("*.yaml")):
+        for a, b in re.findall(r"gestes:([A-Z]{3}):([A-Z]{3})", f.read_text(encoding="utf-8")):
+            vues.add(tuple(sorted((a, b))))
+    return sorted(vues)
+
+
+def sql_dyades_carte(paires: list[tuple[str, str]]) -> str:
+    """Comme sql_dyades, mais pour une liste FIXE de paires (celles de la carte) au lieu des plus actives."""
+    liste = ", ".join(f"STRUCT('{a}' AS p1, '{b}' AS p2)" for a, b in paires)
+    return sql_dyades().replace(
+        f"""paires AS (
+  SELECT LEAST(a, b) AS p1, GREATEST(a, b) AS p2, COUNT(*) AS n FROM e GROUP BY p1, p2
+  ORDER BY n DESC LIMIT {DYADES_N})""", f"""paires AS (SELECT * FROM UNNEST([{liste}]))""")
+
+
+def mode_dyades(client=None, carte: bool = False) -> int:
     from google.cloud import bigquery
     if client is None:
         from google.oauth2 import service_account
         cred = service_account.Credentials.from_service_account_info(json.loads(os.environ["GCP_SA_KEY"]))
         client = bigquery.Client(project=os.environ["GCP_PROJET"], credentials=cred)
-    params = [bigquery.ScalarQueryParameter("d0", "STRING", DYADES_DEBUT),
-              bigquery.ScalarQueryParameter("d1", "STRING", DYADES_FIN)]
+    d0, d1, sortie, cle = DYADES_DEBUT, DYADES_FIN, DYADES, "dyades"
     texte = sql_dyades()
+    if carte:
+        hier = datetime.now(timezone.utc).date() - timedelta(days=1)
+        d0, d1, sortie, cle = (hier - timedelta(weeks=DYADES_CARTE_SEMAINES)).isoformat(), hier.isoformat(), DYADES_CARTE, "dyades_carte"
+        paires = paires_carte()
+        if not paires:
+            print("Aucune paire « gestes » dans les fiches : rien à faire.")
+            return 0
+        texte = sql_dyades_carte(paires)
+        assert "UNNEST" in texte, "remplacement de la clause des paires raté"
+    params = [bigquery.ScalarQueryParameter("d0", "STRING", d0),
+              bigquery.ScalarQueryParameter("d1", "STRING", d1)]
     essai = client.query(texte, job_config=bigquery.QueryJobConfig(dry_run=True, use_query_cache=False,
                                                                   query_parameters=params))
     go = essai.total_bytes_processed / 1e9
     mois = datetime.now(timezone.utc).strftime("%Y-%m")
     cpt = compteur()
     deja = float(cpt.get(mois, 0.0))
-    print(f"BigQuery (dyades) : {DYADES_DEBUT} → {DYADES_FIN}, essai à blanc {go:.2f} Go ; mois {mois} : {deja:.1f} Go", flush=True)
-    if go > PLAFOND_REQUETE_GO["dyades"]:
-        raise RuntimeError(f"requête refusée : {go:.1f} Go > plafond {PLAFOND_REQUETE_GO['dyades']} Go (dyades)")
+    print(f"BigQuery ({cle}) : {d0} → {d1}, essai à blanc {go:.2f} Go ; mois {mois} : {deja:.1f} Go", flush=True)
+    if go > PLAFOND_REQUETE_GO[cle]:
+        raise RuntimeError(f"requête refusée : {go:.1f} Go > plafond {PLAFOND_REQUETE_GO[cle]} Go ({cle})")
     if deja + go > PLAFOND_MOIS_GO:
         raise RuntimeError(f"requête refusée : le mois atteindrait {deja + go:.0f} Go (> {PLAFOND_MOIS_GO:.0f} Go)")
     lignes = list(client.query(texte, job_config=bigquery.QueryJobConfig(query_parameters=params)).result())
@@ -368,7 +401,7 @@ def mode_dyades(client=None) -> int:
             "n": int(r["n"]), "somme_g": round(float(r["somme_g"] or 0), 2), "coop_verbale": int(r["coop_verbale"]),
             "coop_materielle": int(r["coop_materielle"]), "conflit_verbal": int(r["conflit_verbal"]),
             "conflit_materiel": int(r["conflit_materiel"])}
-    DYADES.write_text(json.dumps({"debut": DYADES_DEBUT, "fin": DYADES_FIN, "sens": out}, ensure_ascii=False), encoding="utf-8")
+    sortie.write_text(json.dumps({"debut": d0, "fin": d1, "sens": out}, ensure_ascii=False), encoding="utf-8")
     print(f"{len(out)} sens de paires ; {sum(len(v) for v in out.values())} semaines-sens.")
     return 0
 
@@ -443,7 +476,7 @@ def principal(mode: str) -> int:
         print("::warning::GCP_SA_KEY ou GCP_PROJET absent : GDELT par BigQuery sauté.")
         return 0
     try:
-        return (mode_manifestations() if mode == "manifestations" else mode_manifestations(court=True) if mode == "manifestations_court" else mode_dyades() if mode == "dyades" else mode_bancs() if mode == "bancs" else mode_comptes() if mode == "comptes"
+        return (mode_manifestations() if mode == "manifestations" else mode_manifestations(court=True) if mode == "manifestations_court" else mode_dyades() if mode == "dyades" else mode_dyades(carte=True) if mode == "dyades_carte" else mode_bancs() if mode == "bancs" else mode_comptes() if mode == "comptes"
                 else mode_comptes_jeu() if mode == "comptes_jeu"
                 else mode_comptes_jeu(True, "metaculus", COMPTES_META_2025, mode) if mode == "comptes_metaculus_2025"
                 else mode_tournoi(mode))
@@ -455,5 +488,6 @@ def principal(mode: str) -> int:
 if __name__ == "__main__":
     a = argparse.ArgumentParser()
     a.add_argument("--mode", choices=["nuit", "court", "bancs", "comptes", "comptes_jeu",
-                                           "comptes_metaculus_2025", "dyades", "manifestations", "manifestations_court"], default="nuit")
+                                           "comptes_metaculus_2025", "dyades", "dyades_carte", "manifestations", "manifestations_court"],
+                   default="nuit")
     sys.exit(principal(a.parse_args().mode))
