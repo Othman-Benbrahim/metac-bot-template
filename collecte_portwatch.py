@@ -123,6 +123,12 @@ def ports(c: httpx.Client, annee: int) -> None:
     for nom, motif in PORTS.items():
         lignes = requete(c, motif, annee, SERVICE_PORTS, "*")
         noms = {str(a.get("portname")) for a in lignes}
+        if len(noms) > 1 and motif in noms:
+            # 2026-12-04 : « Singapore » et « Shanghai » ramènent aussi un terminal voisin (« Singapore - Offshore Oil
+            # Terminal 1 », « Shanghai (Yangshan) ») ; ces deux ports étaient ignorés depuis le début. On garde le port
+            # dont le nom est exactement celui demandé.
+            lignes = [a for a in lignes if str(a.get("portname")) == motif]
+            noms = {motif}
         if len(noms) > 1:
             print(f"  port {nom} : plusieurs ports correspondent ({sorted(noms)}) : ignoré, table à préciser")
             time.sleep(15)
