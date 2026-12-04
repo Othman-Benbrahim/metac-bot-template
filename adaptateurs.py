@@ -84,12 +84,25 @@ def gestes(reg: Path, a: str, b: str, categorie: str = "n") -> list[tuple[str, f
     mesure, un compte en a une."""
     # 2026-12-04 : le fichier de la carte (paires des fiches, deux ans glissants, mis à jour chaque semaine) d'abord ;
     # à défaut, le fichier figé du banc de réciprocité (40 paires les plus actives, jusqu'au 31/10/2026).
+    from datetime import date as _d, timedelta as _td
     for nom in ("gdelt-dyades-carte.json", "gdelt-dyades.json"):
         f = reg / nom
         if f.exists():
-            s = json.loads(f.read_text(encoding="utf-8"))["sens"].get(f"{a}>{b}")
-            if s:
-                return sorted((k, float(v.get(categorie, 0))) for k, v in s.items())
+            js = json.loads(f.read_text(encoding="utf-8"))
+            s = js["sens"].get(f"{a}>{b}")
+            if not s:
+                continue
+            serie = {k: float(v.get(categorie, 0)) for k, v in s.items()}
+            if nom == "gdelt-dyades-carte.json" and js.get("debut") and js.get("fin"):
+                # semaines sans aucun événement : 0 (absentes du résultat de BigQuery, pas manquantes), du premier lundi
+                # de la période à la dernière semaine complète
+                j = _d.fromisoformat(js["debut"])
+                j += _td(days=(7 - j.weekday()) % 7)
+                fin = _d.fromisoformat(js["fin"])
+                while j + _td(days=6) <= fin:
+                    serie.setdefault(j.isoformat(), 0.0)
+                    j += _td(days=7)
+            return sorted(serie.items())
     return []
 
 

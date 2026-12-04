@@ -102,5 +102,5 @@ def test_dyades_carte_paires_fixes_et_lecture_prioritaire(tmp_path):
     assert "UNNEST" in t and "STRUCT('EGY' AS p1, 'ETH' AS p2)" in t and "LIMIT" not in t
     (tmp_path / "gdelt-dyades.json").write_text(json.dumps({"sens": {"RUS>UKR": {"2026-10-26": {"n": 5}}}}))
     (tmp_path / "gdelt-dyades-carte.json").write_text(json.dumps({"sens": {"EGY>ETH": {"2026-11-30": {"n": 2}}}}))
-    assert adaptateurs.gestes(tmp_path, "EGY", "ETH") == [("2026-11-30", 2.0)]
+    assert adaptateurs.gestes(tmp_path, "EGY", "ETH") == [("2026-11-30", 2.0)]   # sans debut/fin : pas de zéros ajoutés
     assert adaptateurs.gestes(tmp_path, "RUS", "UKR") == [("2026-10-26", 5.0)]     # repli sur le fichier du banc
