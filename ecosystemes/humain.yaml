@@ -502,7 +502,7 @@ compartiments:
 - id: "croyance_complot"
   nom: "Croyance en des forces cachées (complots, pouvoirs occultes mondiaux)"
   organisation: "psychologique"
-  elements: ["croire qu'un groupe secret dirige le monde (les « Illuminati », dissous en 1785, en sont le cas d'école) est un fait psychologique mesurable, quelle que soit la réalité du groupe", "monte avec l'incertitude, la perte de contrôle et la défiance", "elle durcit la frontière de groupe et la contestation des autorités", "elle se nourrit du secret réel des réseaux discrets, qui lui donne prise", "trois principes : rien n'arrive par hasard, rien n'est ce qu'il paraît, tout est lié (Barkun)", "trois tailles : complot d'un événement, complot systémique (une organisation qui infiltre), superconspiration (complots emboîtés sous une force invisible) ; plus elle explique, moins elle est réfutable, car le sceptique devient complice", "savoir stigmatisé : ce que les institutions rejettent passe pour vrai parce que rejeté", "boucs émissaires récurrents : juifs, francs-maçons, catholiques ; la croyance désigne des minorités", "la plupart des croyants n'agissent pas ; la violence, rare, vient surtout d'individus isolés"]
+  elements: ["croire qu'un groupe secret dirige le monde (les « Illuminati », dissous en 1785, en sont le cas d'école) est un fait psychologique mesurable, quelle que soit la réalité du groupe", "monte avec l'incertitude, la perte de contrôle et la défiance", "elle durcit la frontière de groupe et la contestation des autorités", "elle se nourrit du secret réel des réseaux discrets, qui lui donne prise", "trois principes : rien n'arrive par hasard, rien n'est ce qu'il paraît, tout est lié (Barkun)", "trois tailles : complot d'un événement, complot systémique (une organisation qui infiltre), superconspiration (complots emboîtés sous une force invisible) ; plus elle explique, moins elle est réfutable, car le sceptique devient complice", "savoir stigmatisé : ce que les institutions rejettent passe pour vrai parce que rejeté", "boucs émissaires récurrents : juifs, francs-maçons, catholiques ; la croyance désigne des minorités", "la plupart des croyants n'agissent pas ; la violence, rare, vient surtout d'individus isolés", "la croyance au complot ne monte pas avec le temps : sur 46 croyances sondées aux États-Unis de 1966 à 2021, 7 montent, 17 baissent, 22 stables ; idem en Europe 2016-2018 (Uscinski et al., PLOS ONE, 2022) ; ce qui varie vite est l'expression des récits, pas la croyance"]
   niveau:
     espace: "pays à monde"
     temps: "semaines à années"
@@ -515,6 +515,9 @@ compartiments:
     statut: "collecte"
     fichier: "collecte_pol.py"
     adaptateur: "pol_complot"
+  - source: "sondages répétés de croyance au complot, États-Unis 1966-2021 et six pays européens 2016-2018 (Uscinski et al., PLOS ONE 2022, données OSF kys8z) ; repère de fond, bouge sur des années"
+    statut: "a_brancher"
+    fichier: "collecte_zenodo.py"
   - source: "attention publique aux récits de complot (pages vues Wikipédia d'une liste fixe d'articles)"
     statut: "collecte"
     fichier: "collecte_ouvertes.py"

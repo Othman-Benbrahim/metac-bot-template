@@ -166,7 +166,72 @@ def principal() -> int:
                     print(f"  gardé : {dest} ({len(contenu) // 1000} ko)")
     REG.mkdir(parents=True, exist_ok=True)
     ETAT.write_text(json.dumps(etat, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    erreurs += collecte_osf()
     return 1 if erreurs else 0
+
+
+# 2026-12-04 (décision de l'auteur) : projets de l'Open Science Framework, même principe (petits fichiers gardés tels
+# quels, liste complète affichée). kys8z : Uscinski et al., « Have beliefs in conspiracy theories increased over
+# time? », PLOS ONE 2022 (sondages répétés 1966-2021) ; repère de fond du compartiment humain:croyance_complot.
+OSF = {"kys8z": "croyances au complot dans le temps (Uscinski et al., PLOS ONE 2022)"}
+OSF_API = "https://api.osf.io/v2/nodes/{id}/files/osfstorage/"
+OSF_TYPES = (".csv", ".xlsx", ".xls", ".dta", ".sav", ".rds", ".rdata", ".txt", ".md", ".pdf", ".docx")
+
+
+def collecte_osf() -> int:
+    erreurs = 0
+    etat = json.loads(ETAT.read_text(encoding="utf-8")) if ETAT.exists() else {}
+    with httpx.Client(headers={"User-Agent": politesse.UA}, timeout=120, follow_redirects=True) as c:
+        for num, nom in OSF.items():
+            a_voir, vus = [OSF_API.format(id=num)], 0
+            while a_voir and vus < 60:
+                url = a_voir.pop(0)
+                if not politesse.autorise(c, url):
+                    print(f"::warning::OSF {num} : robots.txt refuse {url} ; non forcé.")
+                    break
+                try:
+                    js = c.get(url).raise_for_status().json()
+                except Exception as e:
+                    print(f"::warning::OSF {num} : liste illisible ({type(e).__name__})")
+                    erreurs += 1
+                    break
+                time.sleep(PAUSE)
+                for f in js.get("data", []):
+                    a = f.get("attributes", {})
+                    vus += 1
+                    if a.get("kind") == "folder":
+                        lien = ((f.get("relationships") or {}).get("files") or {}).get("links", {}).get("related", {})
+                        if isinstance(lien, dict) and lien.get("href"):
+                            a_voir.append(lien["href"])
+                        continue
+                    chemin, taille = a.get("materialized_path") or a.get("name") or "", int(a.get("size") or 0)
+                    print(f"  OSF {num} : {chemin} ({taille // 1000} ko)")
+                    telecharger = (f.get("links") or {}).get("download")
+                    if (not telecharger or taille > TAILLE_MAX_GARDEE
+                            or not chemin.lower().endswith(OSF_TYPES) or chemin.lower().endswith(".pdf")):
+                        continue
+                    try:
+                        contenu = c.get(telecharger).raise_for_status().content
+                    except Exception as e:
+                        print(f"::warning::OSF {num} {chemin} : téléchargement impossible ({type(e).__name__})")
+                        erreurs += 1
+                        continue
+                    time.sleep(PAUSE)
+                    dest = REG / f"osf-{num}" / chemin.strip("/")
+                    dest.parent.mkdir(parents=True, exist_ok=True)
+                    dest.write_bytes(contenu)
+                    etat.setdefault(f"osf-{num}", {"nom": nom, "licence": "voir le projet OSF", "fichiers": {}})
+                    etat[f"osf-{num}"]["fichiers"][chemin] = {"taille": len(contenu),
+                                                             "sha256": hashlib.sha256(contenu).hexdigest()}
+                    etat[f"osf-{num}"]["verifie"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+                    print(f"  gardé : {dest}")
+                    if chemin.lower().endswith(".xlsx"):
+                        dest.with_suffix(".csv").write_text(xlsx_vers_csv(contenu), encoding="utf-8")
+                nxt = (js.get("links") or {}).get("next")
+                if nxt:
+                    a_voir.append(nxt)
+    ETAT.write_text(json.dumps(etat, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return erreurs
 
 
 if __name__ == "__main__":
