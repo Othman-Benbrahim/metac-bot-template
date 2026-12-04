@@ -33,7 +33,11 @@ DEPOT = os.environ.get("GITHUB_REPOSITORY", "Othman-Benbrahim/metac-bot-template
 BOT = "run_alphabet_bot.yaml"
 MARQUEUR = Path("registre") / "relais-bot.json"
 DELAI = timedelta(minutes=int(os.environ.get("ALPHABET_RELAIS_DELAI_MIN") or 45))   # attente laissée à GitHub
-VALIDITE = timedelta(minutes=150)          # durée maximale d'un passage (120 min) + marge
+VALIDITE = timedelta(minutes=180)          # durée maximale d'un passage (120 min) + GDELT, archivage et envois
+# GitHub injoignable (API sans jeton : limite horaire, incident) : on ne sait pas si un passage GitHub tourne. Le relais
+# ne part alors que pour une question en attente depuis bien plus longtemps (relecture du 4 déc. : un « inconnu » traité
+# comme une panne pouvait doubler un passage GitHub en cours).
+DELAI_INCONNU = 3 * DELAI
 STATUTS_ACTIFS = ("in_progress", "queued", "waiting", "requested", "pending")
 
 
@@ -94,12 +98,13 @@ def github_bot_actif(client=None) -> bool | None:
 
 # ---------- questions en attente ----------
 
-def en_attente(questions, t: datetime | None = None, delai: timedelta = DELAI) -> int:
-    """Questions ouvertes, pas encore prévues, ouvertes depuis au moins `delai` (le temps laissé à GitHub)."""
+def en_attente(questions, t: datetime | None = None, delai: timedelta = DELAI, ecartee=lambda q: False) -> int:
+    """Questions ouvertes, pas encore prévues, ouvertes depuis au moins `delai` (le temps laissé à GitHub), hors
+    questions mises à l'écart par le bot après des échecs répétés (il ne les traiterait pas)."""
     t = t or maintenant()
     n = 0
     for q in questions:
-        if getattr(q, "already_forecasted", False):
+        if getattr(q, "already_forecasted", False) or ecartee(q):
             continue
         ouv = getattr(q, "open_time", None)
         if ouv is None:
@@ -111,37 +116,96 @@ def en_attente(questions, t: datetime | None = None, delai: timedelta = DELAI) -
     return n
 
 
-def questions_en_attente() -> dict[str, int]:
+def questions_en_attente() -> tuple[dict[str, int], dict[str, int]]:
+    """({mode : questions en attente depuis DELAI}, {mode : en attente depuis DELAI_INCONNU})."""
     from forecasting_tools import MetaculusClient
+    from alphabet_bot import en_quarantaine
     c = MetaculusClient()
-    out = {}
+    out, long_ = {}, {}
     for mode, cible in (("minibench", c.CURRENT_MINIBENCH_ID), ("tournament", c.CURRENT_AI_COMPETITION_ID)):
         try:
-            out[mode] = en_attente(c.get_all_open_questions_from_tournament(cible))
+            qs = c.get_all_open_questions_from_tournament(cible)
+            out[mode] = en_attente(qs, ecartee=en_quarantaine)
+            long_[mode] = en_attente(qs, delai=DELAI_INCONNU, ecartee=en_quarantaine)
         except Exception as e:
             print(f"{mode} : liste indisponible ({type(e).__name__}: {str(e)[:120]})", file=sys.stderr)
-            out[mode] = 0
+            out[mode] = long_[mode] = 0
+    return out, long_
+
+
+def decider(attente: dict[str, int], github: bool | None, attente_longue: dict[str, int] | None = None) -> str:
+    """Mode à lancer par le serveur, ou "" (rien à faire / GitHub s'en charge). Suffixe « ! » : GitHub injoignable,
+    relais autorisé par une attente longue (la revérification ne doit alors pas exiger une réponse de GitHub)."""
+    modes = [m for m in ("minibench", "tournament") if attente.get(m)]
+    if not modes or github is True:
+        return ""          # rien en attente, ou GitHub a un passage en cours ou en attente : il s'en charge
+    if github is False:
+        return modes[0]    # GitHub répond et n'a aucun passage : le serveur prend le relais
+    longs = [m for m in ("minibench", "tournament") if (attente_longue or {}).get(m)]
+    return longs[0] + "!" if longs else ""      # GitHub injoignable : seulement pour une attente longue
+
+
+# ---------- environnement du bot : exactement celui du workflow GitHub ----------
+
+WORKFLOW = Path(".github/workflows/run_alphabet_bot.yaml")
+
+
+def valeur(expr, env: dict) -> str:
+    """Évalue une valeur d'environnement du workflow (« ${{ secrets.X || vars.Y || 'défaut' }} ») avec les secrets et
+    variables du dépôt recopiés sous leur propre nom (serveur/installer.sh). Les entrées manuelles valent vide."""
+    import re
+    s = str(expr)
+    m = re.fullmatch(r"\s*\$\{\{(.*)\}\}\s*", s)
+    if not m:
+        return s
+    for terme in m.group(1).split("||"):
+        terme = terme.strip()
+        if terme.startswith(("secrets.", "vars.")):
+            v = env.get(terme.split(".", 1)[1], "")
+        elif terme.startswith("github."):
+            v = ""
+        elif len(terme) >= 2 and terme[0] == terme[-1] == "'":
+            v = terme[1:-1]
+        else:
+            v = ""
+        if v:
+            return v
+    return ""
+
+
+def environnement_du_bot(env: dict) -> dict:
+    """Variables du pas « Prévoir » du workflow, évaluées ; plus le strict nécessaire au système (relecture du 4 déc. :
+    le fichier de secrets du serveur contient aussi des variables que le bot ne reçoit pas sur GitHub)."""
+    import yaml
+    w = yaml.safe_load(WORKFLOW.read_text(encoding="utf-8"))
+    pas = next(e for e in w["jobs"]["prevoir"]["steps"] if e.get("name") == "Prévoir")
+    out = {k: valeur(v, env) for k, v in pas["env"].items()}
+    out = {k: v for k, v in out.items() if v != ""}
+    out["FASTEMBED_CACHE_PATH"] = str(Path.home() / ".cache" / "fastembed")
+    for k in ("HOME", "PATH", "LANG", "LC_ALL", "TZ", "UV_CACHE_DIR", "VIRTUAL_ENV", "SSL_CERT_FILE"):
+        if env.get(k):
+            out[k] = env[k]
     return out
 
 
-def decider(attente: dict[str, int], github: bool | None) -> str:
-    """Mode à lancer par le serveur, ou "" (rien à faire / GitHub s'en charge)."""
-    modes = [m for m in ("minibench", "tournament") if attente.get(m)]
-    if not modes:
-        return ""
-    if github is True:
-        return ""          # GitHub a un passage en cours ou en attente : il s'en charge
-    return modes[0]        # GitHub inactif, ou injoignable (panne possible) : le serveur prend le relais
+def lancer_bot(mode: str) -> int:
+    import subprocess
+    e = environnement_du_bot(dict(os.environ))
+    return subprocess.call([sys.executable, "alphabet_bot.py", "--mode", mode], env=e)
 
 
 def principal(argv: list[str]) -> int:
     cmd = argv[0] if argv else ""
     if cmd == "decider":
-        attente = questions_en_attente()
+        from alphabet_bot import en_pause
+        if en_pause():
+            print("ALPHABET_PAUSE : aucun relais", file=sys.stderr)
+            return 0
+        attente, longue = questions_en_attente()
         g = github_bot_actif() if any(attente.values()) else False
-        mode = decider(attente, g)
-        print(f"en attente depuis {int(DELAI.total_seconds() // 60)} min ou plus : {attente} ; GitHub actif : {g} ; "
-              f"relais : {mode or 'non'}", file=sys.stderr)
+        mode = decider(attente, g, longue)
+        print(f"{maintenant():%Y-%m-%dT%H:%MZ} en attente depuis {int(DELAI.total_seconds() // 60)} min ou plus : "
+              f"{attente} ; GitHub actif : {g} ; relais : {mode or 'non'}", file=sys.stderr)
         if mode:
             print(mode)
         return 0
@@ -152,8 +216,11 @@ def principal(argv: list[str]) -> int:
         m = marquer(argv[1], argv[2] if len(argv) > 2 else "")
         print(json.dumps(m, ensure_ascii=False))
         return 0
+    if cmd == "lancer":
+        return lancer_bot(argv[1])
     if cmd == "actif":
-        m = lire_marqueur(MARQUEUR.read_text(encoding="utf-8")) if MARQUEUR.exists() else {}
+        f = Path(argv[2]) if len(argv) > 2 and argv[1] == "--fichier" else MARQUEUR
+        m = lire_marqueur(f.read_text(encoding="utf-8")) if f.exists() else {}
         actif = marqueur_actif(m)
         print(f"relais du serveur {'ACTIF' if actif else 'inactif'} : {m or 'aucun marqueur'}")
         return 0 if actif else 1

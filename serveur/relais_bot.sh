@@ -4,7 +4,8 @@
 # Le bot tourne dans un arbre de travail à part (~/alphabet/bot-relais, « git worktree » du dépôt principal) avec son
 # propre verrou : les collectes (verrou commun, « git reset » du dépôt principal) ne le gênent pas, et lui ne les bloque
 # pas pendant ses deux heures possibles. Variable ALPHABET_RELAIS=0 (variables du dépôt, recopiées par l'installateur)
-# pour couper le relais.
+# pour couper le relais. Limite déclarée : une panne complète de GitHub (git compris) empêche aussi le relais, puisque
+# le marqueur ne peut pas être publié ; le relais couvre les pannes et retards de GitHub Actions et du veilleur.
 set -uo pipefail
 BASE="$HOME/alphabet"; PRINCIPAL="$BASE/metac-bot-template"; ARBRE="$BASE/bot-relais"
 JOURNAL="$BASE/journaux/relais_bot.log"
@@ -14,9 +15,11 @@ export PATH="$HOME/.local/bin:$PATH"
 exec 8>/tmp/alphabet-bot.lock
 flock -n 8 || exit 0                       # un relais est déjà en cours
 
-envoyer() {   # $1 : message du commit ; mêmes règles que serveur/tache.sh
-  if git diff --cached --quiet; then return 0; fi
-  git commit -q -m "registre : $1 du $(date -u +%Y-%m-%dT%H:%MZ) (serveur, relais)"
+envoyer() {   # $1 : message du commit (vide : seulement renvoyer ce qui est déjà commité) ; règles de serveur/tache.sh
+  if [ -n "$1" ]; then
+    if git diff --cached --quiet; then return 0; fi
+    git commit -q -m "registre : $1 du $(date -u +%Y-%m-%dT%H:%MZ) (serveur, relais)"
+  fi
   for essai in 1 2 3 4 5; do
     if git pull -q --rebase -X theirs origin main </dev/null && git push -q origin HEAD:main </dev/null; then
       echo "enregistré : $(git log --oneline -1)"; return 0
@@ -35,39 +38,42 @@ envoyer() {   # $1 : message du commit ; mêmes règles que serveur/tache.sh
     git -C "$PRINCIPAL" fetch -q origin main </dev/null
     git -C "$PRINCIPAL" worktree add -q --detach "$ARBRE" origin/main </dev/null || exit 1
   fi
-  cd "$ARBRE" || exit 1
+  cd "$ARBRE" || { echo "arbre de travail du relais introuvable ($ARBRE)"; exit 1; }
   git rebase --abort 2>/dev/null || true
-  git fetch -q origin main </dev/null && git reset -q --hard origin/main
+  # Un enregistrement resté local après un envoi raté (prévisions déjà postées) : on le renvoie avant de repartir du dépôt.
+  if git fetch -q origin main </dev/null && [ -n "$(git log --oneline origin/main..HEAD 2>/dev/null)" ]; then
+    echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) renvoi d'un enregistrement resté local"; envoyer "" || exit 1
+  fi
+  # Relecture du 4 déc. : un « fetch » raté ne doit pas laisser tourner du code ancien.
+  git fetch -q origin main </dev/null && git reset -q --hard origin/main || { echo "mise à jour du code impossible"; exit 1; }
   uv sync --locked -q </dev/null || exit 1
-  # Mêmes correspondances de noms que le workflow du bot (run_alphabet_bot.yaml)
-  export OPENAI_API_KEY="${FANTASY_API_KEY:-${OPENAI_API_KEY:-}}" NVIDIA_NIM_API_KEY="${NVIDIA_API_KEY:-}" \
-         AWS_REGION_NAME="${AWS_REGION_NAME:-us-east-1}" OPENAI_API_BASE="${ALPHABET_API_BASE:-}" \
-         ALPHABET_TRADUCTION="${ALPHABET_TRADUCTION:-1}" ALPHABET_PRESELECTION="${ALPHABET_PRESELECTION:-1}" \
-         ALPHABET_INVARIANCE_TAUX="${ALPHABET_INVARIANCE_TAUX:-0.2}" ALPHABET_NEGATION_TAUX="${ALPHABET_NEGATION_TAUX:-0.2}" \
-         ALPHABET_FIDELITE="${ALPHABET_FIDELITE:-1}" ALPHABET_MAX_QUESTIONS="${ALPHABET_MAX_QUESTIONS:-0}" ALPHABET_REPREVOIR="" \
-         FASTEMBED_CACHE_PATH="$HOME/.cache/fastembed"
 
   MODE=$(timeout 5m uv run python relais_bot.py decider </dev/null 2>>"$JOURNAL.decisions" | tail -1)
   tail -n 2000 "$JOURNAL.decisions" > "$JOURNAL.decisions.tmp" 2>/dev/null && mv "$JOURNAL.decisions.tmp" "$JOURNAL.decisions"
-  case "$MODE" in minibench|tournament) ;; *) exit 0 ;; esac
+  case "$MODE" in minibench|tournament|minibench!|tournament!) ;; *) exit 0 ;; esac
+  INCONNU=0; case "$MODE" in *!) INCONNU=1; MODE="${MODE%!}";; esac
 
-  echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) relais du bot, mode $MODE ; code : $(git log --oneline -1)"
+  echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) relais du bot, mode $MODE (GitHub injoignable : $INCONNU) ; code : $(git log --oneline -1)"
   uv run python relais_bot.py marquer debut "$MODE" </dev/null
   git add -f registre/relais-bot.json
-  envoyer "relais du bot : début" || exit 1
+  envoyer "relais du bot : début" || exit 1      # git injoignable : pas de relais (un marqueur non publié ne protège rien)
   # Un passage GitHub lancé juste avant le marqueur ? On laisse à GitHub le temps d'apparaître, puis on revérifie.
+  # Code 0 = passage GitHub en cours ou en attente → on s'efface ; 2 = GitHub injoignable → on s'efface aussi, sauf si la
+  # décision venait déjà d'une attente longue avec GitHub injoignable.
   sleep 90
-  if uv run python relais_bot.py github </dev/null; then
-    echo "un passage GitHub du bot est apparu : le relais s'efface"
+  uv run python relais_bot.py github </dev/null; G=$?
+  if [ $G = 0 ] || { [ $G = 2 ] && [ $INCONNU = 0 ]; }; then
+    echo "passage GitHub en cours ou GitHub injoignable (code $G) : le relais s'efface"
     uv run python relais_bot.py marquer fin </dev/null; git add -f registre/relais-bot.json; envoyer "relais du bot : annulé"
     exit 0
   fi
   bash serveur/lecteur.sh
-  timeout 10m uv run --with google-cloud-bigquery==3.27.0 python gdelt_bq.py --mode court </dev/null || true
-  timeout 120m uv run python alphabet_bot.py --mode "$MODE" </dev/null
+  timeout -k 1m 10m uv run --with google-cloud-bigquery==3.27.0 python gdelt_bq.py --mode court </dev/null || true
+  # Environnement du bot = exactement celui du pas « Prévoir » du workflow GitHub (relais_bot.environnement_du_bot).
+  timeout -k 5m 120m uv run python relais_bot.py lancer "$MODE" </dev/null
   CODE=$?
   echo "bot terminé, code $CODE"
-  uv run --with huggingface_hub==0.26.2 python archiver_captures.py </dev/null || true
+  timeout -k 1m 15m uv run --with huggingface_hub==0.26.2 python archiver_captures.py </dev/null || true
   uv run python relais_bot.py marquer fin </dev/null
   git add registre; git add -f registre/relais-bot.json
   envoyer "prévisions" || CODE=1

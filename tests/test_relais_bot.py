@@ -14,20 +14,23 @@ def test_en_attente_laisse_le_temps_a_github():
           Q(already_forecasted=False, open_time=None),
           Q(already_forecasted=False, open_time=(T - timedelta(hours=1)).replace(tzinfo=None))]
     assert rb.en_attente(qs, T) == 2
+    assert rb.en_attente(qs, T, ecartee=lambda q: q is qs[0]) == 1                # mise à l'écart par le bot
 
 
 def test_decider():
     assert rb.decider({"minibench": 0, "tournament": 0}, False) == ""
     assert rb.decider({"minibench": 2, "tournament": 1}, True) == ""           # GitHub s'en charge
     assert rb.decider({"minibench": 2, "tournament": 1}, False) == "minibench"
-    assert rb.decider({"minibench": 0, "tournament": 3}, None) == "tournament"  # GitHub injoignable : relais
+    # GitHub injoignable : pas de relais, sauf attente longue (3 fois le délai) — suffixe « ! »
+    assert rb.decider({"minibench": 0, "tournament": 3}, None) == ""
+    assert rb.decider({"minibench": 0, "tournament": 3}, None, {"tournament": 1}) == "tournament!"
 
 
 def test_marqueur(tmp_path, monkeypatch):
     monkeypatch.setattr(rb, "MARQUEUR", tmp_path / "relais-bot.json")
     m = rb.marquer("debut", "minibench", T)
     assert rb.marqueur_actif(m, T + timedelta(minutes=30))
-    assert not rb.marqueur_actif(m, T + timedelta(minutes=151))               # relais planté : GitHub reprend la main
+    assert not rb.marqueur_actif(m, T + timedelta(minutes=181))               # relais planté : GitHub reprend la main
     m = rb.marquer("fin", t=T + timedelta(minutes=40))
     assert not rb.marqueur_actif(m, T + timedelta(minutes=41))
     assert not rb.marqueur_actif(rb.lire_marqueur("illisible"), T)
@@ -82,6 +85,26 @@ def test_workflow_et_crontab():
     import yaml
     w = yaml.safe_load(Path(".github/workflows/run_alphabet_bot.yaml").read_text())
     etapes = {e.get("name"): e for e in w["jobs"]["prevoir"]["steps"]}
-    assert "relais_bot.py actif" in etapes["Relais du serveur en cours ?"]["run"]
+    assert "git show origin/main:registre/relais-bot.json" in etapes["Relais du serveur en cours ?"]["run"]
+    assert etapes["GDELT par BigQuery, mise à jour courte (48 h)"]["if"] == "steps.relais.outputs.actif != '1'"
     assert etapes["Prévoir"]["if"] == "steps.relais.outputs.actif != '1'"
     assert "serveur/relais_bot.sh" in Path("serveur/crontab").read_text()   # (ligne commentée tant que la relecture n est pas faite)
+
+
+def test_environnement_identique_au_workflow():
+    env = {"METACULUS_TOKEN": "t", "FANTASY_API_KEY": "f", "ALPHABET_API_BASE": "b", "ALPHABET_JUGE": "x",
+           "FEC_API_KEY": "y", "HOME": "/h", "PATH": "/p", "ALPHABET_MAX_QUESTIONS": "5"}
+    e = rb.environnement_du_bot(env)
+    assert e["OPENAI_API_KEY"] == "f" and e["OPENAI_API_BASE"] == "b" and e["METACULUS_TOKEN"] == "t"
+    assert "ALPHABET_JUGE" not in e and "FEC_API_KEY" not in e                    # absentes du workflow
+    assert e["ALPHABET_TRADUCTION"] == "1" and e["AWS_REGION_NAME"] == "us-east-1" and e["ALPHABET_MAX_QUESTIONS"] == "5"
+    assert "ALPHABET_REPREVOIR" not in e and e["PATH"] == "/p"
+
+
+def test_actif_lit_un_fichier(tmp_path):
+    import json
+    f = tmp_path / "m.json"
+    f.write_text(json.dumps({"debut": datetime.now(timezone.utc).isoformat(), "fin": None}))
+    assert rb.principal(["actif", "--fichier", str(f)]) == 0
+    f.write_text("{}")
+    assert rb.principal(["actif", "--fichier", str(f)]) == 1

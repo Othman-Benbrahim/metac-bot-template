@@ -34,13 +34,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 50
+          fetch-depth: 400     # ~4 jours de commits : la dernière veille y figure (sinon on relance, sans risque)
       - name: Déjà faite dans les 12 dernières heures ?
         id: deja
         if: github.event_name == 'schedule'
         run: |
-          d=$(git log -1 --format=%ct -- veille 2>/dev/null || echo 0)
-          if [ $(( $(date +%s) - ${d:-0} )) -lt 43200 ]; then echo "oui=1" >> "$GITHUB_OUTPUT"; echo "veille déjà faite : rien à faire"; fi
+          # relecture du 4 déc. : chercher le commit de veille par son message et sa date (un « git log -- veille » sur
+          # une copie partielle renvoie le commit limite, faussement récent)
+          if [ -n "$(git log --since='12 hours ago' --grep='^veille : ' --format=%H -1)" ]; then
+            echo "oui=1" >> "$GITHUB_OUTPUT"; echo "veille déjà faite dans les 12 dernières heures : rien à faire"
+          fi
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -76,6 +79,9 @@ jobs:
             git config user.email "alphabet-bot@users.noreply.github.com"
             git add veille
             git commit -m "veille : semaine du $(date -u +%Y-%m-%d)"
-            git pull --rebase
-            git push
+            for i in 1 2 3 4 5; do
+              git pull --rebase -X theirs && git push && break
+              git rebase --abort 2>/dev/null || true
+              sleep $((i * 10))
+            done
           fi
