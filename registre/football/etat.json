@@ -1,10 +1,10 @@
 {
- "calcule_le": "2026-12-02",
+ "calcule_le": "2026-12-04",
  "saison": 2026,
  "ligues": {
   "en.1": {
    "titre": "2026–27 Premier League",
-   "mise_a_jour": "2026-12-02",
+   "mise_a_jour": "2026-12-03",
    "complete": false,
    "equipes": {
     "ARS": {
@@ -72,9 +72,9 @@
     },
     "FUL": {
      "nom": "Fulham",
-     "joues": 12,
-     "points": 11,
-     "elo": 1513.8,
+     "joues": 13,
+     "points": 12,
+     "elo": 1514.8,
      "cle": "fulham"
     },
     "HUL": {
@@ -142,9 +142,9 @@
     },
     "TOT": {
      "nom": "Tottenham Hotspur",
-     "joues": 12,
-     "points": 18,
-     "elo": 1495.9,
+     "joues": 13,
+     "points": 19,
+     "elo": 1494.9,
      "cle": "tottenham"
     }
    },
@@ -1123,10 +1123,6 @@
     ],
     [
      "TOT",
-     "FUL"
-    ],
-    [
-     "TOT",
      "HUL"
     ],
     [
@@ -1157,11 +1153,11 @@
    "H": 60.0,
    "p_nul": 0.2375,
    "controle": {
-    "matchs_classement": 129,
-    "resultats_lus": 129,
-    "restants": 251,
+    "matchs_classement": 130,
+    "resultats_lus": 130,
+    "restants": 250,
     "attendu_total": 380,
-    "resultats_ajoutes_elo": 79
+    "resultats_ajoutes_elo": 80
    }
   },
   "es.1": {
