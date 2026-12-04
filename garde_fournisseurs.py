@@ -21,6 +21,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 DEPENSE = Path("registre") / "mistral-depense.json"
+_VRAI = DEPENSE
 PLAFOND_DEFAUT = 7.0
 _VERROU = threading.Lock()
 
@@ -91,6 +92,8 @@ def noter_mistral(cout_usd: float, maintenant: datetime | None = None) -> None:
         cout = float(cout_usd or 0)
         if cout <= 0:
             return
+        if os.environ.get("PYTEST_CURRENT_TEST") and DEPENSE == _VRAI:
+            return                                      # un rappel tardif d'un test n'écrit jamais le vrai compteur
         with _VERROU:
             d = _lire()
             k = _periode(maintenant)
