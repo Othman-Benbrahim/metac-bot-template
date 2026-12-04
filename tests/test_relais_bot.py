@@ -126,3 +126,13 @@ def test_codes_github(monkeypatch):
         monkeypatch.setattr(rb, "github_bot_actif", lambda g=g: g)
         assert rb.principal(["github"]) == code
     assert rb.marqueur_actif({"debut": "2026-12-04T12:00:00", "fin": None}, T + timedelta(minutes=10))   # sans fuseau
+
+
+def test_garde_du_bot(tmp_path, monkeypatch):
+    import time
+    f = tmp_path / "vu"
+    f.write_text(str(time.time() - 100))
+    assert 90 < rb.age_vu(str(f)) < 200
+    assert rb.age_vu(str(tmp_path / "absent")) == float("inf")
+    f.write_text("illisible")
+    assert rb.age_vu(str(f)) == float("inf")

@@ -20,15 +20,22 @@ set -uo pipefail
 BASE="$HOME/alphabet"; PRINCIPAL="$BASE/metac-bot-template"
 ARBRE="$BASE/bot-relais"; MARQ="$BASE/bot-relais-marqueur"
 JOURNAL="$BASE/journaux/relais_bot.log"; DERNIER="$BASE/relais-dernier"; RENVOIS="$BASE/relais-renvois"
+VU="$BASE/relais-vu"        # heure (secondes) écrite dans le dernier marqueur publié avec succès ; lue par la garde
+export RELAIS_VU="$VU"
 mkdir -p "$BASE/journaux"
 export PATH="$HOME/.local/bin:$PATH"
 
 exec 8>/tmp/alphabet-bot.lock
 flock -n 8 || exit 0                       # un relais est déjà en cours
 
-pousser() {   # dans le dossier courant : pull --rebase puis push, ${ESSAIS:-5} essais (règles de serveur/tache.sh)
+# Relecture du 4 déc. : les arbres de travail partagent refs/remotes/origin/main avec le dépôt principal ; des « fetch »
+# simultanés se disputent ce verrou. Ici on lit main par FETCH_HEAD (propre à chaque arbre), sans toucher la référence
+# partagée (--refmap= vide).
+lire_main() { timeout 2m git fetch -q --refmap= origin main </dev/null; }
+
+pousser() {   # dans le dossier courant : rebase sur main puis push, ${ESSAIS:-5} essais (règles de serveur/tache.sh)
   for essai in $(seq "${ESSAIS:-5}"); do
-    if timeout 2m git pull -q --rebase -X theirs origin main </dev/null && timeout 2m git push -q origin HEAD:main </dev/null; then
+    if lire_main && git rebase -q -X theirs FETCH_HEAD </dev/null && timeout 2m git push -q origin HEAD:main </dev/null; then
       echo "enregistré : $(git log --oneline -1)"; return 0
     fi
     git rebase --abort 2>/dev/null || true
@@ -45,15 +52,22 @@ arbre() {     # $1 : dossier ; crée l'arbre de travail détaché s'il manque
 }
 
 marqueur() {  # $1 : debut | vu | fin ; $2 : mode ; publie le marqueur depuis l'arbre du marqueur. Échec → code 1.
+  # Succès d'un « debut » ou « vu » : l'heure prise AVANT d'écrire le marqueur (donc au plus tôt que celle qu'il porte)
+  # est notée dans $VU ; la garde des 15 minutes part de cette heure-là.
+  local T; T=$(date +%s)
   ( cd "$MARQ" || exit 1
     git rebase --abort 2>/dev/null || true
-    timeout 2m git fetch -q origin main </dev/null && git reset -q --hard origin/main || exit 1
+    lire_main && git reset -q --hard FETCH_HEAD || exit 1
     python3 relais_bot.py marquer "$1" "${2:-}" >/dev/null || exit 1
     git add -f registre/relais-bot.json
     git diff --cached --quiet && { echo "marqueur inchangé ($1)"; exit 1; }
     git commit -q -m "registre : relais du bot : $1 du $(date -u +%Y-%m-%dT%H:%MZ) (serveur, relais)"
-    pousser )
+    pousser ) || return 1
+  case "$1" in debut|vu) echo "$T" > "$VU" ;; esac
+  return 0
 }
+
+vu_age() { local v; v=$(cat "$VU" 2>/dev/null); case "$v" in ''|*[!0-9]*) v=0;; esac; echo $(( $(date +%s) - v )); }
 
 (
   # shellcheck disable=SC1091
@@ -64,7 +78,7 @@ marqueur() {  # $1 : debut | vu | fin ; $2 : mode ; publie le marqueur depuis l'
 
   # 1. Verrou obtenu : aucun relais ne tourne ici. Un marqueur encore actif sur main est donc orphelin (serveur
   #    redémarré, envoi raté) : on le clôt AVANT tout le reste (interrupteurs compris), pour rendre la main à GitHub.
-  ( cd "$MARQ" && timeout 2m git fetch -q origin main </dev/null && git reset -q --hard origin/main \
+  ( cd "$MARQ" && git rebase --abort 2>/dev/null; cd "$MARQ" && lire_main && git reset -q --hard FETCH_HEAD \
     && python3 relais_bot.py actif >/dev/null ) && { echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) marqueur orphelin clos"; marqueur fin; }
 
   # 2. Interrupteurs
@@ -75,21 +89,23 @@ marqueur() {  # $1 : debut | vu | fin ; $2 : mode ; publie le marqueur depuis l'
   git rebase --abort 2>/dev/null || true
   # 3. Un enregistrement resté local après un envoi raté (prévisions déjà postées) : on le renvoie ; après 4 échecs de
   #    suite, il est abandonné (signalé dans le journal) pour ne pas bloquer le relais indéfiniment.
-  if [ -n "$(git log --oneline origin/main..HEAD 2>/dev/null)" ]; then
+  lire_main || { echo "dépôt injoignable"; exit 1; }
+  if [ -n "$(git log --oneline FETCH_HEAD..HEAD 2>/dev/null)" ]; then
     echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) renvoi d'un enregistrement resté local"
     if pousser; then rm -f "$RENVOIS"
     else
-      n=$(( $(cat "$RENVOIS" 2>/dev/null || echo 0) + 1 )); echo $n > "$RENVOIS"
+      n=$(cat "$RENVOIS" 2>/dev/null); case "$n" in ''|*[!0-9]*) n=0;; esac; n=$((n + 1)); echo $n > "$RENVOIS"
       [ $n -lt 4 ] && exit 1
-      echo "ABANDON de l'enregistrement local après 4 échecs : $(git log --oneline origin/main..HEAD | tr '\n' ' ')"; rm -f "$RENVOIS"
+      echo "ABANDON de l'enregistrement local après 4 échecs : $(git log --oneline FETCH_HEAD..HEAD | tr '\n' ' ')"; rm -f "$RENVOIS"
     fi
   fi
-  timeout 2m git fetch -q origin main </dev/null && git reset -q --hard origin/main || { echo "mise à jour du code impossible"; exit 1; }
+  lire_main && git reset -q --hard FETCH_HEAD || { echo "mise à jour du code impossible"; exit 1; }
   uv sync --locked -q </dev/null || exit 1
   export LITELLM_LOCAL_MODEL_COST_MAP=True
 
   # 4. Pas deux relais à moins d'une heure d'intervalle (si le bot du serveur n'a pas pu prévoir, GitHub reprend la main).
-  if [ -f "$DERNIER" ] && [ $(( $(date +%s) - $(cat "$DERNIER" 2>/dev/null || echo 0) )) -lt 3600 ]; then exit 0; fi
+  d=$(cat "$DERNIER" 2>/dev/null); case "$d" in ''|*[!0-9]*) d=0;; esac
+  [ $(( $(date +%s) - d )) -lt 3600 ] && exit 0
   # 5. Horloge synchronisée exigée (le marqueur est daté par le serveur et lu par GitHub).
   [ "$(timedatectl show -p NTPSynchronized --value 2>/dev/null)" = "yes" ] || { echo "horloge non synchronisée : pas de relais"; exit 1; }
 
@@ -98,7 +114,6 @@ marqueur() {  # $1 : debut | vu | fin ; $2 : mode ; publie le marqueur depuis l'
   case "$MODE" in minibench|tournament) ;; *) exit 0 ;; esac
 
   echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) relais du bot, mode $MODE ; code : $(git log --oneline -1)"
-  date +%s > "$DERNIER"
   marqueur debut "$MODE" || exit 1             # marqueur non publié : pas de relais (il ne protège rien)
   # 6. Un passage GitHub lancé juste avant le marqueur ? On laisse à GitHub le temps d'apparaître, puis on revérifie :
   #    on ne continue que si GitHub RÉPOND et n'a aucun passage du bot (code 0).
@@ -110,21 +125,27 @@ marqueur() {  # $1 : debut | vu | fin ; $2 : mode ; publie le marqueur depuis l'
   timeout -k 30s 5m bash serveur/lecteur.sh </dev/null
   timeout -k 1m 10m uv run --with google-cloud-bigquery==3.27.0 python gdelt_bq.py --mode court </dev/null || true
   # 7. Battement juste avant le bot, puis dernière vérification de GitHub.
-  if ! { marqueur vu "$MODE" && timeout 3m uv run python relais_bot.py github </dev/null; }; then
+  if ! { ESSAIS=1 marqueur vu "$MODE" && timeout 3m uv run python relais_bot.py github </dev/null && [ "$(vu_age)" -lt 600 ]; }; then
     echo "lancement annulé (marqueur non publié, ou passage GitHub apparu / GitHub injoignable)"; marqueur fin; exit 1
   fi
   # 8. Le bot, dans son propre groupe de processus (arrêt complet possible), environnement identique au workflow GitHub.
+  #    Deux gardes indépendantes arrêtent le bot si le dernier marqueur publié a plus de 15 minutes (il en vaut 30) :
+  #    celle de ce script (contrôle toutes les 10 s) et celle de relais_bot.lancer_bot, dans l'arbre du bot, qui tient
+  #    même si ce script meurt (plus aucun battement → le bot s'arrête de lui-même).
+  date +%s > "$DERNIER"
   setsid timeout -k 2m 120m uv run python relais_bot.py lancer "$MODE" </dev/null &
   BOT=$!
-  OK=$(date +%s)
+  PROCHAIN=$(( $(date +%s) + 300 ))
   while kill -0 "$BOT" 2>/dev/null; do
-    for _ in $(seq 30); do kill -0 "$BOT" 2>/dev/null || break; sleep 10; done     # 5 minutes
+    sleep 10
     kill -0 "$BOT" 2>/dev/null || break
-    # un seul essai par battement (au plus ~6 min) : le contrôle des 15 minutes reste tenu avant les 30 de validité
-    if ESSAIS=1 marqueur vu "$MODE" >/dev/null; then OK=$(date +%s)
-    elif [ $(( $(date +%s) - OK )) -ge 900 ]; then
-      echo "battement impossible depuis 15 minutes : bot ARRÊTÉ avant l'expiration du marqueur"
-      kill -TERM -- -"$BOT" 2>/dev/null; sleep 30; kill -KILL -- -"$BOT" 2>/dev/null
+    if [ "$(vu_age)" -ge 900 ]; then
+      echo "dernier marqueur publié il y a plus de 15 minutes : bot ARRÊTÉ avant son expiration"
+      kill -TERM -- -"$BOT" 2>/dev/null; sleep 20; kill -KILL -- -"$BOT" 2>/dev/null; break
+    fi
+    if [ "$(date +%s)" -ge "$PROCHAIN" ]; then
+      ESSAIS=1 marqueur vu "$MODE" >/dev/null || echo "battement raté ($(date -u +%H:%M))"
+      PROCHAIN=$(( $(date +%s) + 300 ))
     fi
   done
   wait "$BOT"; CODE=$?

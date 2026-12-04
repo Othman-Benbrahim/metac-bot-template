@@ -216,11 +216,40 @@ def environnement_du_bot(env: dict) -> dict:
     return out
 
 
+GARDE = 900          # secondes : âge maximal du dernier marqueur publié avant l'arrêt du bot (il vaut 30 min)
+
+
+def age_vu(chemin: str | None, t: float | None = None) -> float:
+    """Secondes depuis le dernier marqueur publié avec succès (fichier écrit par serveur/relais_bot.sh) ; illisible :
+    très vieux (le bot s'arrête)."""
+    import time
+    try:
+        return (t or time.time()) - float(Path(chemin).read_text().strip())
+    except Exception:
+        return float("inf")
+
+
 def lancer_bot(mode: str) -> int:
-    """Remplace ce processus par le bot (os.execve) : les signaux d'arrêt lui arrivent directement."""
+    """Lance le bot et le surveille : s'il n'y a plus de marqueur publié depuis GARDE secondes (script de relais mort,
+    dépôt injoignable), le bot est arrêté avant que le marqueur n'expire. Les signaux reçus lui sont transmis."""
+    import signal
+    import subprocess
+    import time
+    chemin = os.environ.get("RELAIS_VU")
     e = environnement_du_bot(dict(os.environ))
-    os.execve(sys.executable, [sys.executable, "alphabet_bot.py", "--mode", mode], e)
-    return 1
+    p = subprocess.Popen([sys.executable, "alphabet_bot.py", "--mode", mode], env=e)
+    for s in (signal.SIGTERM, signal.SIGINT, signal.SIGHUP):
+        signal.signal(s, lambda num, _f: p.send_signal(num))
+    while p.poll() is None:
+        time.sleep(10)
+        if chemin and age_vu(chemin) >= GARDE and p.poll() is None:
+            print("relais : plus de marqueur publié depuis 15 minutes, bot arrêté", file=sys.stderr, flush=True)
+            p.terminate()
+            try:
+                p.wait(timeout=30)
+            except subprocess.TimeoutExpired:
+                p.kill()
+    return p.wait()
 
 
 def principal(argv: list[str]) -> int:
