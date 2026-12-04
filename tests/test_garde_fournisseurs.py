@@ -1,4 +1,4 @@
-"""Garde des fournisseurs (2026-12-04) : Bedrock et OpenRouter coupés par défaut, API Mistral plafonnée à la semaine."""
+"""Garde des fournisseurs (2026-12-04) : Bedrock et OpenRouter coupés par défaut, API Mistral plafonnée au mois."""
 from datetime import datetime, timezone
 
 import pytest
@@ -31,15 +31,15 @@ def test_adapter_refuse():
         am.adapter("bedrock/b", env={})
 
 
-def test_plafond_mistral_hebdomadaire():
-    lundi = datetime(2026, 12, 7, 8, tzinfo=timezone.utc)
+def test_plafond_mistral_mensuel():
+    mois_suivant = datetime(2027, 1, 2, 8, tzinfo=timezone.utc)
     gf.noter_mistral(6.5)
     assert gf.autorise("mistral/mistral-small-latest", {})[0]
     gf.noter_mistral(0.6)
     ok, raison = gf.autorise("mistral/mistral-small-latest", {})
     assert not ok and "plafond" in raison
-    assert gf.autorise("mistral/mistral-small-latest", {"MISTRAL_PLAFOND_SEMAINE": "7.5"})[0]
-    assert gf.depense_mistral(lundi) == 0.0                              # nouvelle semaine : compteur à zéro
+    assert gf.autorise("mistral/mistral-small-latest", {"MISTRAL_PLAFOND_MOIS": "7.5"})[0]
+    assert gf.depense_mistral(mois_suivant) == 0.0                       # nouveau mois : compteur à zéro
     gf.noter_mistral(-1)
     gf.noter_mistral(None)
     assert round(gf.depense_mistral(), 2) == 7.1
