@@ -62,7 +62,9 @@ POINTS = {
     "chennai": (13.08, 80.27, "inde : mousson et pluies du nord-est (sud-est)"),
 }
 # 0.10.476 : points où l'on relève aussi la pluie (fiche Inde, mousson)
-POINTS_PLUIE = ("delhi", "nagpur", "mumbai", "kolkata", "chennai")
+# 2026-12-04 : pluies de l'Inde passées à ERA5-Land (collecte_agro.py, adaptateur era5_pluie30) : aucune station GHCN
+# récente à moins de 300 km ; on ne les cherche plus.
+POINTS_PLUIE: tuple[str, ...] = ()
 
 
 def distance_km(a: tuple[float, float], b: tuple[float, float]) -> float:

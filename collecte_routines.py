@@ -35,7 +35,19 @@ SANTE = REG / "routines-sante.csv"
 
 def elements(xml: bytes) -> list[tuple[str, str]]:
     """(identifiant, jour de publication AAAA-MM-JJ) de chaque élément RSS ou Atom."""
-    racine = ET.fromstring(xml)
+    try:
+        racine = ET.fromstring(xml)
+    except ET.ParseError:
+        # 2026-12-04 : flux mal formé (ministère chinois des Affaires étrangères : balise non fermée) ; on lit les
+        # éléments un par un et on garde ceux qui sont bien formés
+        import re as _re
+        morceaux = _re.findall(rb"<item\b.*?</item>|<entry\b.*?</entry>", xml, _re.S)
+        racine = ET.Element("flux")
+        for m in morceaux:
+            try:
+                racine.append(ET.fromstring(m))
+            except ET.ParseError:
+                continue
     out = []
     for it in racine.iter():
         tag = it.tag.split("}")[-1]

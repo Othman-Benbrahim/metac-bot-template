@@ -268,7 +268,9 @@ FLUX = {
         "https://nation.com.pk/rss/top-stories",   # Pakistan | The Nation - Top Stories
         "https://jang.com.pk/rss/1/1",   # Pakistan | قومی خبریں
         "https://www.inquirer.net/fullfeed",   # Philippines | INQUIRER.net
-        "https://www.philstar.com/rss/headlines",   # Philippines | philstar.com - RSS Headlines
+        # 2026-12-04 : philstar.com refuse (403) ; refus respecté, remplacé par le Philippine Daily Inquirer
+        "https://newsinfo.inquirer.net/feed",       # Philippines | Inquirer, actualités nationales
+        "https://globalnation.inquirer.net/feed",   # Philippines | Inquirer, relations extérieures
         "https://www.bworldonline.com/feed/",   # Philippines | BusinessWorld
         "https://www.newsweek.pl/rss.xml",   # Poland | Newsweek Polska
         "http://rss.gazetaprawna.pl/GazetaPrawna",   # Poland | GazetaPrawna.pl - biznes, podatki, prawo, fin
@@ -346,7 +348,9 @@ FLUX = {
 # dépôt (une adresse publique laisserait n'importe qui écrire dans le flux). Titres seuls ; en ombre.
 # 2026-11-30, 15 h 10 : second secret LETTRES_FLUX_2 pour ajouter des lettres sans ressaisir le premier (illisible
 # une fois enregistré).
-_LETTRES = [u.strip() for v in ("LETTRES_FLUX", "LETTRES_FLUX_2") for u in os.environ.get(v, "").split(",")
+# 2026-12-04 : troisième secret LETTRES_FLUX_3 (lettres de l'Élysée et du Département d'État, dont les flux RSS ont
+# disparu ou refusent l'accès).
+_LETTRES = [u.strip() for v in ("LETTRES_FLUX", "LETTRES_FLUX_2", "LETTRES_FLUX_3") for u in os.environ.get(v, "").split(",")
             if u.strip().startswith("https://")]
 if _LETTRES:
     FLUX["lettres_info"] = _LETTRES

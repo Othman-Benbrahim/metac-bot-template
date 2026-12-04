@@ -90,7 +90,12 @@ def usgs(c: httpx.Client) -> int:
     if not politesse.autorise(c, api):
         print("::warning::ScienceBase : refusé par robots.txt")
         return 0
-    d = c.get(api).json()
+    try:
+        d = c.get(api).json()
+    except ValueError:
+        # 2026-12-04 : ScienceBase rend parfois autre chose que du JSON ; données annuelles (MCS) déjà au registre
+        print("::warning::ScienceBase : réponse illisible ce passage ; fichiers USGS déjà au registre gardés")
+        return 0
     fichiers = [(x.get("name"), x.get("url")) for x in (d.get("files") or []) + (d.get("attachments") or []) if x.get("url")]
     dest = DOSSIER / "usgs-mcs2026"
     dest.mkdir(parents=True, exist_ok=True)
