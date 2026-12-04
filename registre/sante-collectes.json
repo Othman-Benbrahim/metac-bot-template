@@ -1,0 +1,1206 @@
+{
+ "date": "2026-12-04T07:36Z",
+ "compte": {
+  "absent": 3,
+  "vide": 0,
+  "retard": 2,
+  "partiel": 10,
+  "ok": 37
+ },
+ "alertes_bot": [
+  "collecte_estat"
+ ],
+ "collectes": [
+  {
+   "nom": "collecte_estat",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/estat-meta-tokyo.json",
+     "etat": "retard",
+     "age_jours": 6.7
+    },
+    {
+     "fichier": "registre/estat-tableaux-tokyo.json",
+     "etat": "retard",
+     "age_jours": 13.5
+    },
+    {
+     "fichier": "registre/estat-tokyo-cpi.csv",
+     "etat": "retard",
+     "age_jours": 6.7
+    }
+   ],
+   "etat": "retard",
+   "marge_jours": 3.0,
+   "alimente_le_bot": [
+    "inflation de Tokyo (indicateurs_lents)"
+   ]
+  },
+  {
+   "nom": "collecte_elo",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/elo",
+     "etat": "ok",
+     "age_jours": 0.0
+    },
+    {
+     "fichier": "registre/football",
+     "etat": "ok",
+     "age_jours": 0.2
+    },
+    {
+     "fichier": "registre/tennis-wiki",
+     "etat": "retard",
+     "age_jours": 7.8
+    }
+   ],
+   "etat": "partiel",
+   "marge_jours": 3.0,
+   "alimente_le_bot": [
+    "Elo des sélections (football_elo_regle)",
+    "Elo du tennis (tennis_elo_regle)"
+   ]
+  },
+  {
+   "nom": "collecte_fred",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/fred.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/rougeole-cdc.csv",
+     "etat": "retard",
+     "age_jours": 8.1
+    }
+   ],
+   "etat": "partiel",
+   "marge_jours": 3.0,
+   "alimente_le_bot": [
+    "FRED (indicateurs_lents, banque_centrale_regle, seuils_prix, traduction_regles)",
+    "rougeole (comptes_cumules)"
+   ]
+  },
+  {
+   "nom": "gdelt_bigquery",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/bigquery-compteur.json",
+     "etat": "ok",
+     "age_jours": 0.0
+    },
+    {
+     "fichier": "registre/gdelt-bq-bancs.json",
+     "etat": "retard",
+     "age_jours": 15.6
+    },
+    {
+     "fichier": "registre/gdelt-bq-comptes-jeu.json",
+     "etat": "retard",
+     "age_jours": 15.5
+    },
+    {
+     "fichier": "registre/gdelt-bq-comptes-metaculus-2025.json",
+     "etat": "retard",
+     "age_jours": 15.3
+    },
+    {
+     "fichier": "registre/gdelt-bq-comptes.json",
+     "etat": "retard",
+     "age_jours": 15.5
+    },
+    {
+     "fichier": "registre/gdelt-bq-tournoi.json",
+     "etat": "ok",
+     "age_jours": 0.2
+    },
+    {
+     "fichier": "registre/gdelt-dyades-carte.json",
+     "etat": "ok",
+     "age_jours": 0.0
+    },
+    {
+     "fichier": "registre/gdelt-dyades.json",
+     "etat": "retard",
+     "age_jours": 14.9
+    },
+    {
+     "fichier": "registre/gdelt-manifestations-semaines.csv",
+     "etat": "retard",
+     "age_jours": 11.5
+    }
+   ],
+   "etat": "partiel",
+   "marge_jours": 3.0,
+   "alimente_le_bot": [
+    "GDELT des questions ouvertes (recherche)"
+   ]
+  },
+  {
+   "nom": "collecte_elections",
+   "lieu": "serveur",
+   "rythme_jours": 7.0,
+   "fichiers": [
+    {
+     "fichier": "registre/elections.csv",
+     "etat": "ok",
+     "age_jours": 0.5
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 17.5,
+   "alimente_le_bot": [
+    "élections (maintien_regle)"
+   ]
+  },
+  {
+   "nom": "collecte_series_publiques",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/series-publiques.csv",
+     "etat": "ok",
+     "age_jours": 0.4
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": [
+    "séries publiques (series_date)"
+   ]
+  },
+  {
+   "nom": "collecte_sondages",
+   "lieu": "serveur",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/sondages-questions.json",
+     "etat": "ok",
+     "age_jours": 0.1
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": [
+    "sondages (traduction_regles, bras M)"
+   ]
+  },
+  {
+   "nom": "collecte_meteo",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/meteo-pluie.csv",
+     "etat": "absent",
+     "age_jours": null
+    },
+    {
+     "fichier": "registre/meteo-points.csv",
+     "etat": "retard",
+     "age_jours": 9.1
+    }
+   ],
+   "etat": "absent",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_openmeasures",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/openmeasures.csv",
+     "etat": "absent",
+     "age_jours": null
+    }
+   ],
+   "etat": "absent",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_webamon",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/webamon.csv",
+     "etat": "absent",
+     "age_jours": null
+    }
+   ],
+   "etat": "absent",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_radar",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/radar-coupures.csv",
+     "etat": "retard",
+     "age_jours": 9.2
+    },
+    {
+     "fichier": "registre/radar-couverture.txt",
+     "etat": "retard",
+     "age_jours": 17.7
+    }
+   ],
+   "etat": "retard",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_acaps",
+   "lieu": "github",
+   "rythme_jours": 7.0,
+   "fichiers": [
+    {
+     "fichier": "registre/acaps-inform.csv",
+     "etat": "ok",
+     "age_jours": 3.5
+    },
+    {
+     "fichier": "registre/acaps-risques.csv",
+     "etat": "retard",
+     "age_jours": 17.6
+    }
+   ],
+   "etat": "partiel",
+   "marge_jours": 17.5,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_agro",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/era5land-points.csv",
+     "etat": "ok",
+     "age_jours": 1.0
+    },
+    {
+     "fichier": "registre/secheresse-usdm.csv",
+     "etat": "absent",
+     "age_jours": null
+    }
+   ],
+   "etat": "partiel",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_edgar",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/edgar-trimestres.csv",
+     "etat": "ok",
+     "age_jours": 2.2
+    },
+    {
+     "fichier": "registre/mise-au-point/resultats-entreprises-v2.json",
+     "etat": "ok",
+     "age_jours": 2.2
+    },
+    {
+     "fichier": "registre/mise-au-point/resultats-entreprises.json",
+     "etat": "retard",
+     "age_jours": 13.5
+    }
+   ],
+   "etat": "partiel",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_portwatch",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/portwatch-detroits.csv",
+     "etat": "ok",
+     "age_jours": 2.3
+    },
+    {
+     "fichier": "registre/portwatch-historique.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/portwatch-ports.csv",
+     "etat": "ok",
+     "age_jours": 2.3
+    },
+    {
+     "fichier": "registre/portwatch-reference.csv",
+     "etat": "retard",
+     "age_jours": 14.7
+    }
+   ],
+   "etat": "partiel",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_rss",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/anticipation",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/calendrier-consilium.csv",
+     "etat": "absent",
+     "age_jours": null
+    },
+    {
+     "fichier": "registre/puits",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/rss-accord.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/rss-comptes.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/rss-familles-vus.txt",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/rss-familles.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/rss-matieres.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/rss-regions.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/rss-sante.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/rss-titres.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/rss-trois-codeurs.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/rss-vus.txt",
+     "etat": "ok",
+     "age_jours": 0.3
+    }
+   ],
+   "etat": "partiel",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_sanctions",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/sanctions-couverture.txt",
+     "etat": "retard",
+     "age_jours": 17.4
+    },
+    {
+     "fichier": "registre/sanctions.csv",
+     "etat": "ok",
+     "age_jours": 1.3
+    }
+   ],
+   "etat": "partiel",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "mecanique",
+   "lieu": "github",
+   "rythme_jours": 7.0,
+   "fichiers": [
+    {
+     "fichier": "registre/bigquery-compteur.json",
+     "etat": "ok",
+     "age_jours": 0.0
+    },
+    {
+     "fichier": "registre/gdelt-manifestations-recentes.csv",
+     "etat": "ok",
+     "age_jours": 4.2
+    },
+    {
+     "fichier": "registre/mecanique-issues.csv",
+     "etat": "vide",
+     "age_jours": null
+    },
+    {
+     "fichier": "registre/mecanique-journal.csv",
+     "etat": "ok",
+     "age_jours": 4.2
+    },
+    {
+     "fichier": "registre/mecanique-poids.json",
+     "etat": "ok",
+     "age_jours": 4.2
+    },
+    {
+     "fichier": "registre/mecanique-score.json",
+     "etat": "ok",
+     "age_jours": 4.2
+    }
+   ],
+   "etat": "partiel",
+   "marge_jours": 17.5,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "briefs",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/bigquery-compteur.json",
+     "etat": "ok",
+     "age_jours": 0.0
+    },
+    {
+     "fichier": "registre/briefs-questions.json",
+     "etat": "ok",
+     "age_jours": 0.2
+    },
+    {
+     "fichier": "registre/briefs-recoupement-inventaire.json",
+     "etat": "ok",
+     "age_jours": 0.2
+    },
+    {
+     "fichier": "registre/briefs-recoupement.json",
+     "etat": "ok",
+     "age_jours": 0.2
+    },
+    {
+     "fichier": "registre/classement-ombre.jsonl",
+     "etat": "ok",
+     "age_jours": 0.2
+    },
+    {
+     "fichier": "registre/couche-invisible.json",
+     "etat": "ok",
+     "age_jours": 0.2
+    },
+    {
+     "fichier": "registre/signaux-faibles.jsonl",
+     "etat": "ok",
+     "age_jours": 0.2
+    },
+    {
+     "fichier": "registre/treves-alertes.json",
+     "etat": "ok",
+     "age_jours": 0.2
+    },
+    {
+     "fichier": "registre/treves-journal.jsonl",
+     "etat": "ok",
+     "age_jours": 1.3
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_annonces_tarifs",
+   "lieu": "github",
+   "rythme_jours": 7.0,
+   "fichiers": [
+    {
+     "fichier": "registre/annonces",
+     "etat": "ok",
+     "age_jours": 9.8
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 17.5,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_avions_etat",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/avions-etat-jours.txt",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/avions-etat.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_cadrage",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/cadrage-vus.txt",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/cadrage.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_calendrier_nbs",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/publications-nbs-jours.txt",
+     "etat": "ok",
+     "age_jours": 1.3
+    },
+    {
+     "fichier": "registre/publications-nbs.csv",
+     "etat": "ok",
+     "age_jours": 2.4
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_certificats",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/certificats-etat.json",
+     "etat": "ok",
+     "age_jours": 0.4
+    },
+    {
+     "fichier": "registre/certificats.jsonl",
+     "etat": "ok",
+     "age_jours": 0.4
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_conflictforecast",
+   "lieu": "github",
+   "rythme_jours": 30.0,
+   "fichiers": [
+    {
+     "fichier": "registre/banc-conflictforecast.json",
+     "etat": "ok",
+     "age_jours": 8.6
+    },
+    {
+     "fichier": "registre/conflictforecast.csv",
+     "etat": "ok",
+     "age_jours": 16.6
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 75.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_congres",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/congres-nominations.jsonl",
+     "etat": "ok",
+     "age_jours": 0.4
+    },
+    {
+     "fichier": "registre/congres-reunions.jsonl",
+     "etat": "ok",
+     "age_jours": 0.4
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_cyber",
+   "lieu": "serveur",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/cyber-kev.csv",
+     "etat": "ok",
+     "age_jours": 0.1
+    },
+    {
+     "fichier": "registre/cyber-nvd-mois.csv",
+     "etat": "ok",
+     "age_jours": 0.1
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_eia",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/eia.csv",
+     "etat": "ok",
+     "age_jours": 1.3
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_entites",
+   "lieu": "serveur",
+   "rythme_jours": 7.0,
+   "fichiers": [
+    {
+     "fichier": "registre/entites",
+     "etat": "ok",
+     "age_jours": 0.5
+    },
+    {
+     "fichier": "registre/successions",
+     "etat": "ok",
+     "age_jours": 0.5
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 17.5,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_federal_register",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/federal-register.jsonl",
+     "etat": "ok",
+     "age_jours": 0.4
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_feux",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/feux-jours.txt",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/feux.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_fts",
+   "lieu": "serveur",
+   "rythme_jours": 7.0,
+   "fichiers": [
+    {
+     "fichier": "registre/fts",
+     "etat": "ok",
+     "age_jours": 0.5
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 17.5,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_gdelt",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/gdelt-chine-jours.txt",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/gdelt-chine-sanctions.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/gdelt-hostilites-jours.txt",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/gdelt-hostilites-ru.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/gdelt-jours.txt",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/gdelt-manifestations.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/gdelt-paires-jour.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/gdelt-paires-jours.txt",
+     "etat": "ok",
+     "age_jours": 0.3
+    },
+    {
+     "fichier": "registre/gdelt-paires-mois.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_gfs",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/gfs-previsions.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_matieres",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/matieres",
+     "etat": "ok",
+     "age_jours": 1.2
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_militaires",
+   "lieu": "serveur",
+   "rythme_jours": 0.125,
+   "fichiers": [
+    {
+     "fichier": "registre/militaires-adsbfi-releves.txt",
+     "etat": "ok",
+     "age_jours": 0.1
+    },
+    {
+     "fichier": "registre/militaires-adsbfi.csv",
+     "etat": "ok",
+     "age_jours": 0.1
+    },
+    {
+     "fichier": "registre/urgences-adsbfi-releves.txt",
+     "etat": "ok",
+     "age_jours": 0.1
+    },
+    {
+     "fichier": "registre/urgences-adsbfi.csv",
+     "etat": "ok",
+     "age_jours": 0.1
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_nowcast_inflation",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/nowcast-inflation.csv",
+     "etat": "ok",
+     "age_jours": 0.4
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_ooni",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/ooni-censure.csv",
+     "etat": "ok",
+     "age_jours": 0.4
+    },
+    {
+     "fichier": "registre/ooni-jours.txt",
+     "etat": "ok",
+     "age_jours": 1.2
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_ouvertes",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/ouvertes.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_owid",
+   "lieu": "serveur",
+   "rythme_jours": 7.0,
+   "fichiers": [
+    {
+     "fichier": "registre/bis",
+     "etat": "ok",
+     "age_jours": 0.5
+    },
+    {
+     "fichier": "registre/elections-ifes",
+     "etat": "ok",
+     "age_jours": 0.5
+    },
+    {
+     "fichier": "registre/justsecurity",
+     "etat": "ok",
+     "age_jours": 0.5
+    },
+    {
+     "fichier": "registre/lobbying",
+     "etat": "ok",
+     "age_jours": 0.5
+    },
+    {
+     "fichier": "registre/owid",
+     "etat": "ok",
+     "age_jours": 0.5
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 17.5,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_prix_alimentaires",
+   "lieu": "github",
+   "rythme_jours": 7.0,
+   "fichiers": [
+    {
+     "fichier": "registre/prix-alimentaires.csv",
+     "etat": "ok",
+     "age_jours": 13.6
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 17.5,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_recit_russe",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/recit-russe.csv",
+     "etat": "ok",
+     "age_jours": 0.3
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_routines",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/routines-comptes.csv",
+     "etat": "ok",
+     "age_jours": 0.4
+    },
+    {
+     "fichier": "registre/routines-sante.csv",
+     "etat": "ok",
+     "age_jours": 0.4
+    },
+    {
+     "fichier": "registre/routines-vus.txt",
+     "etat": "ok",
+     "age_jours": 0.4
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_seismes",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/seismes-usgs.csv",
+     "etat": "ok",
+     "age_jours": 0.4
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_telegram",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/telegram-chaines.csv",
+     "etat": "ok",
+     "age_jours": 2.3
+    },
+    {
+     "fichier": "registre/telegram-liste-journal.csv",
+     "etat": "ok",
+     "age_jours": 2.3
+    },
+    {
+     "fichier": "registre/telegram-messages.csv",
+     "etat": "ok",
+     "age_jours": 0.4
+    },
+    {
+     "fichier": "registre/telegram-releves.csv",
+     "etat": "ok",
+     "age_jours": 0.4
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_tfr",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/faa-tfr.jsonl",
+     "etat": "ok",
+     "age_jours": 0.4
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_tribunaux",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/tribunaux-dossiers.jsonl",
+     "etat": "ok",
+     "age_jours": 0.4
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_ucdb",
+   "lieu": "github",
+   "rythme_jours": 30.0,
+   "fichiers": [
+    {
+     "fichier": "registre/ucdb",
+     "etat": "ok",
+     "age_jours": 2.4
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 75.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_veille",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/veille-flux.json",
+     "etat": "ok",
+     "age_jours": 0.4
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "collecte_violationswatch",
+   "lieu": "github",
+   "rythme_jours": 1.0,
+   "fichiers": [
+    {
+     "fichier": "registre/violationswatch-comptes.csv",
+     "etat": "ok",
+     "age_jours": 0.4
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 3.0,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "lecture_cartes",
+   "lieu": "github",
+   "rythme_jours": 31.0,
+   "fichiers": [
+    {
+     "fichier": "registre/cartes",
+     "etat": "ok",
+     "age_jours": 9.7
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 77.5,
+   "alimente_le_bot": []
+  },
+  {
+   "nom": "publier_hugging_face",
+   "lieu": "github",
+   "rythme_jours": 30.0,
+   "fichiers": [
+    {
+     "fichier": "registre/banc-jugement.json",
+     "etat": "ok",
+     "age_jours": 2.5
+    },
+    {
+     "fichier": "registre/jugement-questions.jsonl",
+     "etat": "ok",
+     "age_jours": 2.5
+    }
+   ],
+   "etat": "ok",
+   "marge_jours": 75.0,
+   "alimente_le_bot": []
+  }
+ ]
+}
