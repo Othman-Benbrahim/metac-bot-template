@@ -52,6 +52,12 @@ POINTS = {
     "pampa": (-33.90, -60.57, "soja, maïs, blé (Argentine)"),
     "beauce": (48.30, 1.60, "blé (France)"),
     "nouvelle_galles_du_sud": (-33.40, 147.50, "blé (Australie)"),
+    # 2026-12-04 (décision de l'auteur) : mousson indienne ; remplace les stations GHCN de collecte_meteo, sans relevé
+    # récent à moins de 300 km de ces villes
+    "mumbai": (19.08, 72.88, "mousson (côte ouest de l'Inde)"),
+    "nagpur": (21.15, 79.09, "mousson (centre de l'Inde)"),
+    "kolkata": (22.57, 88.36, "mousson (est de l'Inde)"),
+    "chennai": (13.08, 80.27, "mousson du nord-est (sud-est de l'Inde)"),
 }
 ETATS_USDM = {"CA": "Californie", "IA": "Iowa", "KS": "Kansas", "TX": "Texas", "NE": "Nebraska", "IL": "Illinois"}
 # 2026-12-03 : l'API des statistiques par État attend le code FIPS à deux chiffres (documentation du service web du

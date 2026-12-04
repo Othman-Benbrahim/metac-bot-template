@@ -162,22 +162,22 @@ compartiments:
     statut: collecte
     fichier: collecte_series_publiques.py
     adaptateur: pub:nino34_anomalie
-  - source: pluie des 30 derniers jours rapportée à la normale, Bombay (GHCN-Daily)
+  - source: pluie des 30 derniers jours rapportée à la normale, Bombay (ERA5-Land, Copernicus ; remplace GHCN le 2026-12-04, aucune station récente)
     statut: collecte
-    fichier: collecte_meteo.py
-    adaptateur: pluie:mumbai
-  - source: pluie des 30 derniers jours rapportée à la normale, Nagpur (GHCN-Daily)
+    fichier: collecte_agro.py
+    adaptateur: era5_pluie30:mumbai
+  - source: pluie des 30 derniers jours rapportée à la normale, Nagpur (ERA5-Land, Copernicus ; remplace GHCN le 2026-12-04, aucune station récente)
     statut: collecte
-    fichier: collecte_meteo.py
-    adaptateur: pluie:nagpur
-  - source: pluie des 30 derniers jours rapportée à la normale, Calcutta (GHCN-Daily)
+    fichier: collecte_agro.py
+    adaptateur: era5_pluie30:nagpur
+  - source: pluie des 30 derniers jours rapportée à la normale, Calcutta (ERA5-Land, Copernicus ; remplace GHCN le 2026-12-04, aucune station récente)
     statut: collecte
-    fichier: collecte_meteo.py
-    adaptateur: pluie:kolkata
-  - source: pluie des 30 derniers jours rapportée à la normale, Chennai (GHCN-Daily)
+    fichier: collecte_agro.py
+    adaptateur: era5_pluie30:kolkata
+  - source: pluie des 30 derniers jours rapportée à la normale, Chennai (ERA5-Land, Copernicus ; remplace GHCN le 2026-12-04, aucune station récente)
     statut: collecte
-    fichier: collecte_meteo.py
-    adaptateur: pluie:chennai
+    fichier: collecte_agro.py
+    adaptateur: era5_pluie30:chennai
 - id: chaleur
   nom: Chaleur et vagues de chaleur
   organisation: meteo

@@ -175,6 +175,34 @@ def flotte_fantome(reg: Path, filtre: str = TOUS) -> list[tuple[str, float]]:
     return out
 
 
+def era5_pluie30(reg: Path, point: str) -> list[tuple[str, float]]:
+    """Pluie des 30 derniers jours rapportée à la normale (en %), point ERA5-Land (collecte_agro.py). Normale : moyenne
+    du cumul sur la même fenêtre de 30 jours (même jour de l'année) les autres années disponibles, 5 années au moins.
+    Remplace le 2026-12-04 l'adaptateur « pluie » (stations GHCN) pour les villes indiennes sans station récente."""
+    from datetime import date, timedelta
+    pluie = {j: v for j, v in era5(reg, point, "pluie_mm")}
+    if len(pluie) < 400:
+        return []
+    jours = sorted(pluie)
+    cumul = {}
+    for j in jours:
+        d = date.fromisoformat(j)
+        fen = [pluie.get((d - timedelta(days=k)).isoformat()) for k in range(30)]
+        if all(x is not None for x in fen):
+            cumul[j] = sum(fen)
+    par_jour_an: dict[str, list[tuple[int, float]]] = {}
+    for j, v in cumul.items():
+        par_jour_an.setdefault(j[5:], []).append((int(j[:4]), v))
+    out = []
+    for j, v in cumul.items():
+        autres = [x for a, x in par_jour_an.get(j[5:], []) if a != int(j[:4])]
+        if len(autres) >= 5:
+            normale = sum(autres) / len(autres)
+            if normale > 0.5:                      # saison sèche : rapport sans signification, omis
+                out.append((j, round(100 * v / normale, 1)))
+    return sorted(out)
+
+
 MIN_TESTS_OONI_AC = 50     # en dessous, la part mensuelle repose sur trop peu de mesures
 
 
@@ -194,6 +222,6 @@ def ooni_asie_centrale(reg: Path, pays: str) -> list[tuple[str, float]]:
 
 
 ad.ADAPTATEURS.update({
-    "flotte_fantome": flotte_fantome, "ooni_asie_centrale": ooni_asie_centrale, "cyber_kev": cyber_kev, "cyber_nvd": cyber_nvd, "rougeole": rougeole, "era5": era5,
+    "flotte_fantome": flotte_fantome, "ooni_asie_centrale": ooni_asie_centrale, "era5_pluie30": era5_pluie30, "cyber_kev": cyber_kev, "cyber_nvd": cyber_nvd, "rougeole": rougeole, "era5": era5,
     "proces": proces,
 })
