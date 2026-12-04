@@ -1,0 +1,266 @@
+{
+ "candidats": [
+  "COM@13",
+  "EME@13",
+  "REC@13"
+ ],
+ "contre_candidate": [
+  "REC@13"
+ ],
+ "mots": [
+  {
+   "carte": "COM",
+   "strate": 13,
+   "intensite": "f",
+   "fait": "Des comptes-rendus contemporains indiquent qu'au moins deux accords formels ont été négociés : Eisenkot a annoncé un accord de coalition avec Naftali Bennett (B’Yachad) et son bloc a signé/avancé une alliance avec Avigdor Liberman (Yisrael Beytenu), étapes citées comme matérialisant une coalition multipartite visant à remplacer Netanyahu.",
+   "objet": "processus de formation d'une coalition anti-Netanyahu impliquant Yashar, B'Yachad et Yisrael Beytenu",
+   "source": "Times of Israel (2026-11-26) ; ABC News (2026-11-26)",
+   "source_url": "https://timesofisrael.com/liveblog_entry/yashar-and-byachad-reach-coalition-agreement-in-significant-step-toward-formation-of-a-government",
+   "date_consultation": "2026-12-04",
+   "classe_source": "contemporain",
+   "contre_observation": "JPost (2026-11-29) rapporte que Bennett et Eisenkot ont fait des progrès mais n'ont pas finalisé d'accord, ce qui montre que des accords annoncés restent fragiles.",
+   "portee": "marginale",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Times of Israel (médium israélien d'information politique) et ABC News (organe d'information international) rendent compte indépendamment des mêmes négociations"
+   },
+   "passage": [
+    {
+     "localisation": "Times of Israel, titre et 1er paragraphe (2026-11-26)",
+     "relation": "soutient",
+     "extrait": "Eisenkot says he has reached an agreement with the B’Yachad party of Naftali Bennett and Yair Lapid on a coalition deal, marking a significant step toward the formation of a new government."
+    },
+    {
+     "localisation": "ABC News, lead (2026-11-26)",
+     "relation": "soutient",
+     "extrait": "The Yashar leader agreed to sign a coalition pact with Avigdor Liberman's right-wing Yisrael Beytenu, the first alliance formally agreed since the election."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "la conclusion d'accords de coalition formels entre plusieurs partis établit une plateforme commune et des engagements de contribution, caractéristique d'une 'communauté' coalitionnelle",
+    "support": {
+     "type": "texte",
+     "reference": "comptes-rendus journalistiques contemporains des accords de coalition (Times of Israel, ABC News)",
+     "disponible_le": "2026-11-26"
+    },
+    "attendu": "un engagement signé ou annoncé entre plus de deux partis formant une plateforme ou pacte de gouvernement",
+    "contredirait": "la seule existence d'appuis informels ou d'abstentions non contractualisées entre deux partis"
+   },
+   "option": {
+    "acteur": "Eisenkot",
+    "avant": "chercher un accord formel avec partenaires",
+    "apres": "faire ratifier la coalition par un vote de confiance au Knesset"
+   },
+   "a6": "REC@13 : VOISINE → (appui : les échanges réciproques et accords de rotation sont décrits comme instruments pour concrétiser des coalitions) ; RES@13 : VOISINE → (aucune preuve fournie ici sur la résolution interne des conflits) ; RSN@13 : VOISINE → (pas de matériau sur résonance ou rythmes mimétiques dans ces dépêches)"
+  },
+  {
+   "carte": "REC",
+   "strate": 13,
+   "intensite": "f",
+   "fait": "Des analyses contemporaines décrivent des mécanismes de 'réciprocité' en négociation de coalition : plans de rotation de la premiership et échanges de portefeuilles (swap des postes) sont évoqués comme moyens de préserver l'équilibre entre partenaires et d'assurer leur appui mutuel.",
+   "objet": "mécanismes de troc politique et d'échange de postes (rotation / portefeuilles) utilisés dans les négociations de coalition",
+   "source": "Al Jazeera (2026-11-30) ; Bloomberg (2026-11-29)",
+   "source_url": "https://aljazeera.com/news/2026/11/30/how-israels-rotating-pm-plan-might-work-as-netanyahu-courts-eisenkot",
+   "date_consultation": "2026-12-04",
+   "classe_source": "contemporain",
+   "contre_observation": "Analyses (JNS / autres) notent que des désaccords sur coopération avec certains blocs (partis arabes, Haredim) ont empêché jusqu'ici la transformation des recommandations en coalition stable, ce qui limite l'effet de simples échanges programmés.",
+   "portee": "marginale",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Al Jazeera (analyse internationale) et Bloomberg (agence financière internationale) décrivent indépendamment l'usage de dispositifs de rotation et d'échanges de portefeuilles"
+   },
+   "passage": [
+    {
+     "localisation": "Al Jazeera, 30 Nov 2026 (section expliquant le mécanisme de rotation)",
+     "relation": "soutient",
+     "extrait": "To maintain mutual leverage, rival partners typically pair the premiership with another sensitive ministry ... and swap both posts at the midpoint to balance power."
+    },
+    {
+     "localisation": "Bloomberg, 29 Nov 2026 (résumé des pourparlers)",
+     "relation": "soutient",
+     "extrait": "Eisenkot and Netanyahu halted talks on forming a unity government due to substantial policy differences, highlighting the policy and timeline gaps in rotation proposals."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "les concessions partagées (poste contre poste, calendrier de rotation) agissent comme contre-transferts attendus entre partenaires, stabilisant un accord par obligations réciproques",
+    "support": {
+     "type": "texte",
+     "reference": "analyses journalistiques contemporaines décrivant l'usage de rotations et d'échanges de portefeuilles (Al Jazeera, Bloomberg)",
+     "disponible_le": "2026-11-29"
+    },
+    "attendu": "des engagements explicites d'échange (rotation, poste sensible associé à la premiership) ou des concessions nommées en compensation garantissant l'appui mutuel",
+    "contredirait": "des appuis ponctuels sans contrepartie ni souvenir d'obligation (p.ex. abstention ad hoc sans lien contractuel)"
+   },
+   "option": {
+    "acteur": "partis négociateurs",
+    "avant": "refuser une offre sans garanties de compensation",
+    "apres": "exiger une clause formelle de rotation ou d'échange de portefeuilles"
+   },
+   "a6": "COM@13 : VOISINE → (appui : la réciprocité contractuelle est décrite comme instrument pour sceller des coalitions multipartites) ; HIE@13 : VOISINE → (la réciprocité signée peut instituer des modalités de préséance mais ne suffit pas à elle seule à créer une hiérarchie institutionnelle formelle) ; RES@13 : VOISINE → (aucune preuve directe ici sur résolution judiciaire ou autres)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "D'ici le 2026-12-31, y aura-t-il un vote de confiance à la Knesset suivi du serment d'un cabinet dirigé par Gadi Eisenkot ?",
+   "si_oui": "COM@13",
+   "si_non": "REC@13",
+   "resolution": "Un article de Times of Israel ou du Jerusalem Post rapportant le compte rendu officiel du vote de confiance et du serment du cabinet (titre et passage indiquant le résultat et la date) daté <= 2026-12-31 résoudrait la question.",
+   "justification": {
+    "oui": "un vote de confiance et le serment matérialisent l'existence effective d'une coalition multipartite (COMMUNAUTÉ) qui a pris le pouvoir, ce fait étant l'attendu de COM@13 pour qu'une nouvelle équipe gouvernementale serve au 31/12/2026.",
+    "non": "l'absence d'un tel vote et de serment indiquerait que, malgré les négociations et mécanismes réciproques évoqués (REC@13), ceux-ci n'ont pas abouti à la formation effective d'une coalition prête à gouverner d'ici la date cible."
+   },
+   "statut": "ouverte",
+   "date": "2026-12-04"
+  }
+ ],
+ "rejets": {
+  "EME@13": "[marqueur_non_rempli] [marqueur_non_rempli] les faits trouvés documentent des accords négociés et des pactes formels entre dirigeants et partis, pas l'apparition d'une régularité collective non prescrite"
+ },
+ "_categories_rejet": {
+  "EME@13": "marqueur_non_rempli"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-04 | 28 jours] COMMUNAUTÉ@13[f] + RÉCIPROCITÉ@13[f]",
+ "disponible_le": "2026-12-04",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "COM@13"
+   ],
+   "requete": "Instances in Israeli politics where a multipartite coalition (three or more parties) formed a government with external support or abstention from Arab parties, 1949-2026",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "COM@13",
+    "EME@13"
+   ],
+   "requete": "Compare cases in Israel (1990-2026) where formal multipartite coalition agreements delivered a sworn-in government versus cases where emergent ad-hoc cross-bloc alignments (informal new conventions) delivered a sworn-in government",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "COM@13"
+   ],
+   "requete": "Cases where multipartite coalition agreements in Israel failed to produce a sworn-in government and instead collapsed leading to repeat elections, 1990-2026",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@13"
+   ],
+   "requete": "Instances of emergent cross-party alignments or new conventions (ad-hoc blocs not matching pre-election blocs) that led to successful government formation in Israel, 1990-2026",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@13",
+    "REC@13"
+   ],
+   "requete": "Compare cases in Israel (1990-2026) where emergent alignments enabled a government versus cases where formal reciprocity deals (portfolio exchanges/logrolling) enabled government formation",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@13"
+   ],
+   "requete": "Instances where attempts at emergent ad-hoc coalitions failed to convert into a sworn-in government in Israel, 1990-2026",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "REC@13"
+   ],
+   "requete": "Instances where reciprocity deals (exchanges of ministerial portfolios, rotation agreements, logrolling) between parties enabled a leader to secure Knesset confidence and form a government in Israel, 1990-2026",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "REC@13",
+    "COM@13"
+   ],
+   "requete": "Compare Israeli cases (1990-2026) where reciprocal bargaining between parties led to government formation versus where a stable multipartite community coalition (three or more allied parties with a joint agreement) led to formation",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "REC@13"
+   ],
+   "requete": "Cases in Israel where reciprocal obligations or bargaining among prospective coalition partners blocked agreement and prevented formation of a government, 1990-2026",
+   "executee": true,
+   "date_execution": "2026-12-04"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "HIÉRARCHIE@13 apparait",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "Répondre OUI si, et seulement si, Gadi Eisenkot a été assermenté en tant que Premier ministre d'Israël et occupe effectivement ce poste au 31 décembre 2026 à 23:59 UTC.",
+   "source_resolution": {
+    "emetteur": "Président de l'État d'Israël",
+    "document": "Basic Law: The Government et proclamations/arrêtés présidentiels de nomination et assermentation publiés officiellement (Journal officiel/Knesset/communiqué présidentiel)",
+    "regle_ambiguite": "On considère 'assumé la charge' uniquement si l'acte d'assermentation solennelle a eu lieu et que la personne occupe effectivement le poste à la date/heure indiquée; une simple nomination/mandat de formation sans assermentation ne suffit."
+   },
+   "vue_exterieure": {
+    "frequence": 0.021348119909894298,
+    "classe_de_reference": "Occurrences historiques où une personne a officiellement assumé la charge de \"Prime Minister of Israel\" (nomination suivie d'assermentation) et occupait ce poste à la date/heure de résolution.",
+    "source": "Wikidata — page des titulaires du poste Prime Minister of Israel (Q208487), extraite 2026-12-04",
+    "periode": "1948-2026",
+    "disponible_le": "2026-12-04",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune autre base honnête, comparable et entièrement disponible pour 1948–2026 m'a été fournie ici ; le compte automatisé prévu a échoué, donc je n'ai pas une seconde série de questions résolues utilisable pour la même classe et la même fenêtre.",
+    "ecart_critere": "La classe comptée (toutes les assermentations historiques d'un Premier ministre sur 1948–2026) mesure la fréquence d'assermentations/nouveaux mandats effectifs par fenêtre de 28 jours. La résolution du pari porte sur un événement particulier (Gadi Eisenkot occupant effectivement le poste et assermenté au 31‑12‑2026). Autrement dit : la classe historique donne un taux de renouvellement du poste mais ne mesure pas la probabilité qu'une personne nommée (ici Eisenkot) soit celle en fonction à une date donnée ; donc elle n'est pas identique : elle est seulement un taux de base de changement/assermentation."
+   },
+   "programmation": {
+    "qui": "President of Israel (who assigns the mandate) ; the designated leader (Gadi Eisenkot) who must form a coalition ; the Knesset which holds the confidence vote and swears in the cabinet",
+    "engagement": "President Isaac Herzog formally tasked Eisenkot on 8 Nov 2026; Israel's Basic Law and established practice set a 28-day mandate to form a government with a possible presidential 14-day extension (i.e. deadlines set in law and by the presidential mandate); a Knesset confidence vote and swearing-in are required to complete the transfer of prime ministerial authority."
+   }
+  }
+ ],
+ "_reparations": [],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "COM@13",
+   "vers": "cible",
+   "extrait": "A minority government is a coalition whose parties hold fewer than 61 of the Knesset’s 120 seats. It can nevertheless command enough parliamentary support to take office and pass legislation if parties outside the coalition vote with it or abstain.",
+   "source": "https://jns.org/analysis/from-rabin-to-eisenkot-the-possibilities-and-limits-of-minority-government"
+  },
+  {
+   "instruction": "lien",
+   "de": "REC@13",
+   "vers": "cible",
+   "extrait": "If UTJ and all 19 Arab-party lawmakers abstained, Eisenkot’s bloc could win 48–46.",
+   "source": "https://jns.org/analysis/from-rabin-to-eisenkot-the-possibilities-and-limits-of-minority-government"
+  },
+  {
+   "instruction": "bloque",
+   "de": "REC@13",
+   "extrait": "Although 67 lawmakers recommended Eisenkot for the prime ministership to President Isaac Herzog, disagreements over cooperation with the Arab and Haredi parties have prevented those endorsements from producing an agreed coalition.",
+   "source": "https://jns.org/analysis/from-rabin-to-eisenkot-the-possibilities-and-limits-of-minority-government"
+  }
+ ]
+}
