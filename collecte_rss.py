@@ -348,8 +348,8 @@ FLUX = {
 # dépôt (une adresse publique laisserait n'importe qui écrire dans le flux). Titres seuls ; en ombre.
 # 2026-11-30, 15 h 10 : second secret LETTRES_FLUX_2 pour ajouter des lettres sans ressaisir le premier (illisible
 # une fois enregistré).
-# 2026-12-04 : troisième secret LETTRES_FLUX_3 (lettres de l'Élysée et du Département d'État, dont les flux RSS ont
-# disparu ou refusent l'accès).
+# 2026-12-04 : troisième secret LETTRES_FLUX_3 (lettre du Département d'État, dont le flux RSS refuse l'accès ;
+# Élysée écarté par l'auteur : informations non pertinentes).
 _LETTRES = [u.strip() for v in ("LETTRES_FLUX", "LETTRES_FLUX_2", "LETTRES_FLUX_3") for u in os.environ.get(v, "").split(",")
             if u.strip().startswith("https://")]
 if _LETTRES:
