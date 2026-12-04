@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import json
 import os
+import subprocess
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -47,23 +48,46 @@ Dernière sauvegarde : {date} UTC.
 
 
 def secrets_connus() -> list[str]:
-    """Valeurs du fichier des clés du serveur (lignes « export NOM=valeur ») : masquées dans les journaux envoyés."""
-    import shlex
-    vals = []
+    """Valeurs des SECRETS du serveur (noms listés par l'installateur sur la ligne « # secrets: … » du fichier des clés ;
+    les variables ordinaires ne sont pas masquées), lues telles que bash les voit (valeurs sur plusieurs lignes
+    comprises), avec leurs variantes courantes (lignes, « \\n » échappés, champ private_key) : masquées dans les
+    journaux envoyés."""
+    import json as _json
+    import subprocess
     f = BASE / "secrets" / "env"
     try:
-        for ligne in f.read_text(encoding="utf-8").splitlines():
-            if ligne.startswith("export ") and "=" in ligne:
-                v = ligne.split("=", 1)[1]
-                try:
-                    v = shlex.split(v)[0] if v else ""
-                except ValueError:
-                    pass
-                if len(v) >= 8:
-                    vals.append(v)
+        texte = f.read_text(encoding="utf-8")
     except OSError:
-        pass
-    return sorted(set(vals), key=len, reverse=True)
+        return []
+    noms = set()
+    for ligne in texte.splitlines():
+        if ligne.startswith("# secrets:"):
+            noms = set(ligne.split(":", 1)[1].split())
+    if not noms:                                   # fichier d'avant cette version : tout masquer par prudence
+        noms = {l.split("=", 1)[0][7:] for l in texte.splitlines() if l.startswith("export ") and "=" in l}
+    try:
+        r = subprocess.run(["bash", "-c", 'source "$1" >/dev/null 2>&1; env -0', "_", str(f)],
+                           capture_output=True, timeout=30)
+        env = dict(x.split("=", 1) for x in r.stdout.decode("utf-8", "replace").split("\0") if "=" in x)
+    except Exception:
+        env = {}
+    vals = set()
+    for n in noms:
+        v = env.get(n, "")
+        if len(v) < 8:
+            continue
+        vals |= {v, v.replace("\n", "\\n"), _json.dumps(v)[1:-1]}
+        vals |= {l.strip() for l in v.splitlines() if len(l.strip()) >= 12}
+        try:
+            d = _json.loads(v)
+            if isinstance(d, dict):
+                for k in ("private_key", "private_key_id", "client_secret", "refresh_token"):
+                    if isinstance(d.get(k), str) and len(d[k]) >= 8:
+                        vals |= {d[k], d[k].replace("\n", "\\n")}
+                        vals |= {l.strip() for l in d[k].splitlines() if len(l.strip()) >= 12}
+        except Exception:
+            pass
+    return sorted(vals, key=len, reverse=True)
 
 
 def journaux_masques(dest: Path) -> Path:
@@ -117,13 +141,21 @@ def principal() -> int:
     n, o = taille(presents)
     try:
         for d in presents:
+            # Seulement les fichiers SUIVIS par git (même contenu que le dépôt ; rien d'ignoré par .gitignore) ; les
+            # fichiers disparus du dépôt sont retirés de la sauvegarde (delete_patterns), l'historique les garde.
+            suivis = subprocess.run(["git", "ls-files", "-z", "--", d.name], capture_output=True, text=True).stdout
+            import glob as _glob
+            motifs = [_glob.escape(f[len(d.name) + 1:]) for f in suivis.split("\0") if f.startswith(d.name + "/")]
+            if not motifs:
+                continue
             api.upload_folder(folder_path=str(d), path_in_repo=d.name, repo_id=depot, repo_type="dataset",
-                              ignore_patterns=EXCLUS, commit_message=f"sauvegarde {d.name} du {maintenant}")
+                              allow_patterns=motifs, ignore_patterns=list(EXCLUS), delete_patterns="*",
+                              commit_message=f"sauvegarde {d.name} du {maintenant}")
         if SERVEUR["journaux"].is_dir():
             import tempfile
             with tempfile.TemporaryDirectory() as tmp:
                 api.upload_folder(folder_path=str(journaux_masques(Path(tmp) / "journaux")), path_in_repo="serveur/journaux",
-                                  repo_id=depot, repo_type="dataset", ignore_patterns=EXCLUS,
+                                  repo_id=depot, repo_type="dataset", ignore_patterns=list(EXCLUS), delete_patterns="*",
                                   commit_message=f"sauvegarde des journaux du serveur du {maintenant}")
         ops = [CommitOperationAdd(path_in_repo=f"serveur/etat/{f.name}", path_or_fileobj=str(f))
                for f in sorted(SERVEUR["etat"].glob(ETAT_MOTIF)) if f.is_file() and not f.name.endswith(".tmp")]

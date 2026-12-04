@@ -211,7 +211,7 @@ def serveur(maintenant: datetime) -> dict:
         age = None
     out["sauvegarde_age_jours"] = None if age is None else round(age, 1)
     d = out.get("disque") or {}
-    out["alerte"] = bool(d.get("alerte")) or (s.get("etat") not in (None, "ok", "non configurée")) \
+    out["alerte"] = bool(d.get("alerte")) or (s.get("etat") not in (None, "ok")) \
         or (s.get("etat") == "ok" and age is not None and age > 3)
     return out
 

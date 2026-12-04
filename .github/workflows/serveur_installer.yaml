@@ -45,6 +45,9 @@ jobs:
           for k in sorted(tout):
               if k not in exclus and tout[k]:
                   print(f"export {k}={shlex.quote(str(tout[k]))}")
+          # 2026-12-04 : NOMS (jamais les valeurs) des secrets, pour masquer leurs valeurs dans les journaux sauvegardés
+          noms = sorted(k for k in json.loads(os.environ["TOUS"]) if k not in exclus)
+          print("# secrets: " + " ".join(noms))
           PY
           echo "clés et variables préparées : $(grep -c '^export ' ~/env_serveur)"
           ssh -i ~/.ssh/oracle -o StrictHostKeyChecking=accept-new ubuntu@"$HOTE" \

@@ -21,7 +21,7 @@ def du(chemin: str) -> int | None:
     if not p.exists():
         return None
     try:
-        r = subprocess.run(["du", "-sb", str(p)], capture_output=True, text=True, timeout=300)
+        r = subprocess.run(["du", "-sb", str(p)], capture_output=True, text=True, timeout=60)
         return int(r.stdout.split()[0])
     except Exception:
         return None
