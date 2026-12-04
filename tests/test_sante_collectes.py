@@ -43,3 +43,18 @@ def test_rythme_cron():
     assert sc._rythme_cron("17 5 * * *") == 1.0
     assert sc._rythme_cron("17 13 * * 1") == 7.0
     assert sc._rythme_cron("0 6 1 * *") == 30.0
+
+
+def test_fichier_tout_juste_ajoute_attend_son_premier_passage(tmp_path, monkeypatch):
+    """2026-12-04 : un fichier ajouté à la tâche depuis moins d'un rythme (+ 1 j) n'est pas « absent »."""
+    from datetime import datetime, timedelta, timezone
+    import sante_collectes as sc
+    monkeypatch.chdir(tmp_path)
+    t = datetime(2026, 12, 4, 20, tzinfo=timezone.utc)
+    monkeypatch.setattr(sc, "collectes", lambda: [{"nom": "x", "lieu": "serveur", "rythme_jours": 1.0,
+                                                   "definition": "serveur/taches/x.sh", "fichiers": ["registre/x.csv"]}])
+    monkeypatch.setattr(sc, "serveur", lambda m: {})
+    monkeypatch.setattr(sc, "ajoute_le", lambda d, c: t - timedelta(hours=10))
+    assert sc.evaluer(t)["collectes"][0]["etat"] == "attente"
+    monkeypatch.setattr(sc, "ajoute_le", lambda d, c: t - timedelta(days=3))
+    assert sc.evaluer(t)["collectes"][0]["etat"] == "absent"

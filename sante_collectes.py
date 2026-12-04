@@ -111,7 +111,7 @@ def collectes() -> list[dict]:
                 continue
             defn = TACHES / f"{nom}.sh"
             fic = re.search(r'^FICHIERS="([^"]*)"', defn.read_text(encoding="utf-8"), re.M) if defn.exists() else None
-            vues[nom] = {"nom": nom, "lieu": "serveur", "rythme_jours": _rythme_cron(expr),
+            vues[nom] = {"nom": nom, "lieu": "serveur", "rythme_jours": _rythme_cron(expr), "definition": str(defn),
                          "fichiers": sorted((fic.group(1) if fic else "").split())}
     try:
         import planificateur
@@ -130,7 +130,7 @@ def collectes() -> list[dict]:
         if not fichiers:
             continue
         rythme = min(_rythme_cron(c) for c in crons) if crons else _RYTHME_PLANIF.get(planif.get(nom), 1.0)
-        vues[nom] = {"nom": nom, "lieu": "github", "rythme_jours": rythme, "fichiers": fichiers}
+        vues[nom] = {"nom": nom, "lieu": "github", "rythme_jours": rythme, "fichiers": fichiers, "definition": str(f)}
     return sorted(vues.values(), key=lambda c: c["nom"])
 
 
@@ -138,6 +138,17 @@ def dernier_commit(chemin: str) -> datetime | None:
     try:
         r = subprocess.run(["git", "log", "-1", "--format=%cI", "--", chemin], capture_output=True, text=True, timeout=30)
         return datetime.fromisoformat(r.stdout.strip()) if r.stdout.strip() else None
+    except Exception:
+        return None
+
+
+def ajoute_le(definition: str, chemin: str) -> datetime | None:
+    """Date du commit qui a ajouté ce fichier à la définition de la tâche (premier commit dont le contenu le cite)."""
+    try:
+        r = subprocess.run(["git", "log", "--reverse", "--format=%cI", "-S", chemin, "--", definition],
+                           capture_output=True, text=True, timeout=30)
+        l = r.stdout.split()
+        return datetime.fromisoformat(l[0]) if l else None
     except Exception:
         return None
 
@@ -163,14 +174,18 @@ def evaluer(maintenant: datetime | None = None) -> dict:
             continue
         marge = max(3.0, 2.5 * c["rythme_jours"])
         details, pire = [], "ok"
-        rang = {"ok": 0, "retard": 1, "vide": 2, "absent": 3}
+        rang = {"ok": 0, "attente": 0, "retard": 1, "vide": 2, "absent": 3}
         releves_frais = any("releves" in f and Path(f).exists()
                             and (dernier_commit(f) or datetime.min.replace(tzinfo=timezone.utc))
                             >= maintenant - timedelta(days=marge) for f in c["fichiers"])
         for chemin in c["fichiers"]:
             p = Path(chemin)
             if not p.exists():
-                etat, age = "absent", None
+                # 2026-12-04 : un fichier ajouté à la tâche depuis moins d'un rythme (+ 1 jour) n'est pas en panne :
+                # son premier passage n'a pas encore eu lieu (nouvelle collecte, ou tâche tout juste transférée).
+                a = ajoute_le(c.get("definition", ""), chemin) if c.get("definition") else None
+                nouveau = a is not None and maintenant - a <= timedelta(days=c["rythme_jours"] + 1)
+                etat, age = ("attente" if nouveau else "absent"), None
             elif not _non_vide(p) and not (releves_frais and p.exists()):
                 # un fichier d'événements réduit à son en-tête est normal si le relevé des passages est à jour
                 # (ex. : aucun avion en code d'urgence depuis le début)
@@ -187,12 +202,14 @@ def evaluer(maintenant: datetime | None = None) -> dict:
         # (beaucoup de collectes ont un fichier annexe optionnel : refus, relevés, états)
         if any(d["etat"] == "ok" for d in details) and pire != "ok":
             pire = "partiel"
+        elif pire == "ok" and any(d["etat"] == "attente" for d in details) and not any(d["etat"] == "ok" for d in details):
+            pire = "attente"                       # aucun fichier encore écrit, tous attendus au premier passage
         bot = sorted({v for k, v in ALIMENTE_LE_BOT.items() for d in details if d["fichier"].startswith(k)})
         resultat.append({**c, "etat": pire, "marge_jours": marge, "alimente_le_bot": bot, "fichiers": details})
-    ordre = {"absent": 0, "vide": 1, "retard": 2, "partiel": 3, "ok": 4}
+    ordre = {"absent": 0, "vide": 1, "retard": 2, "partiel": 3, "attente": 4, "ok": 5}
     resultat.sort(key=lambda r: (not r["alimente_le_bot"], ordre[r["etat"]], r["nom"]))
     compte = {k: sum(r["etat"] == k for r in resultat) for k in ordre}
-    alertes_bot = [r["nom"] for r in resultat if r["alimente_le_bot"] and r["etat"] not in ("ok", "partiel")]
+    alertes_bot = [r["nom"] for r in resultat if r["alimente_le_bot"] and r["etat"] not in ("ok", "partiel", "attente")]
     return {"date": maintenant.strftime("%Y-%m-%dT%H:%MZ"), "compte": compte, "alertes_bot": alertes_bot,
             "collectes": resultat, "serveur": serveur(maintenant)}
 
