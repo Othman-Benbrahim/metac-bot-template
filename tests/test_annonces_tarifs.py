@@ -17,4 +17,7 @@ def test_planificateur_mardi():
     import planificateur as p
     assert p.permise("mardi", datetime(2026, 11, 24, 2, 0, tzinfo=timezone.utc))
     assert not p.permise("mardi", datetime(2026, 11, 23, 2, 0, tzinfo=timezone.utc))
-    assert ("collecte_annonces_tarifs.yaml", "mardi") in p.COLLECTES
+    # 2026-12-04 : collecte transférée sur le serveur Oracle (mardi 02:05 UTC), plus dans le planificateur
+    from pathlib import Path
+    assert not any(c[0] == "collecte_annonces_tarifs.yaml" for c in p.COLLECTES)
+    assert "5 2 * * 2" in Path("serveur/crontab").read_text() and "annonces_tarifs" in Path("serveur/crontab").read_text()

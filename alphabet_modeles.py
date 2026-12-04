@@ -32,6 +32,8 @@ import os
 import re
 import time
 
+import garde_fournisseurs
+
 def famille_mistral(modele) -> bool:
     """0.10.100 : un modèle Mistral, quel que soit le fournisseur (API Mistral, Azure AI Foundry, Bedrock, OVH…)."""
     return "mistral" in str(modele).lower() or "magistral" in str(modele).lower()
@@ -140,6 +142,8 @@ def installer_traceur() -> None:
                     e["entree"] += entree
                     e["sortie"] += sortie
                     e["cout_usd"] += float(cout or 0)
+                if fournisseur == "mistral":               # 2026-12-04 : plafond hebdomadaire de l'API Mistral
+                    garde_fournisseurs.noter_mistral(float(cout or 0))
             except Exception:
                 pass
 
@@ -237,6 +241,7 @@ def adapter(modele: str, kw: dict | None = None, env=os.environ) -> tuple[str, d
     o1/o3/o4) n'acceptent que leur température par défaut : `drop_params` retire ce qu'ils refusent."""
     kw = dict(kw or {})
     m = str(modele)
+    garde_fournisseurs.verifier(m, env)                    # 2026-12-04 : Bedrock et OpenRouter coupés, Mistral plafonné
     if m.startswith("azure_ai/") and not (env.get("AZURE_AI_API_BASE") or "").strip():
         raise ValueError("AZURE_AI_API_BASE vide : créer le secret (ou la variable) du dépôt, "
                          "de la forme https://<ressource>.services.ai.azure.com/openai/v1")
@@ -322,9 +327,11 @@ SECOURS_OPENROUTER = "openrouter/openai/gpt-oss-120b"
 
 
 def suite_role(role: str, env=os.environ) -> list[str]:
-    s = suite(env.get(ROLES[role]))
+    # 2026-12-04 : les modèles d'un fournisseur coupé (garde_fournisseurs) sont retirés de la suite, sans être sondés.
+    s = [m for m in suite(env.get(ROLES[role])) if garde_fournisseurs.autorise(m, env)[0]]
     sec = (env.get("ALPHABET_SECOURS_OPENROUTER") or SECOURS_OPENROUTER).strip()
-    if s and env.get("OPENROUTER_API_KEY") and sec != "0" and sec not in s:
+    if (s and env.get("OPENROUTER_API_KEY") and sec != "0" and sec not in s
+            and garde_fournisseurs.autorise(sec, env)[0]):
         s.append(sec)
     return s
 

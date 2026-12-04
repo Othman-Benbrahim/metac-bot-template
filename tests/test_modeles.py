@@ -214,7 +214,9 @@ def test_secours_openrouter_en_dernier():
     """2026-11-25 : OpenRouter seulement en secours, en dernier ; le contradicteur ne copie jamais le principal."""
     import asyncio
     import alphabet_modeles as am
-    env = {"ALPHABET_LLM": "azure_ai/gpt-5-mini", "ALPHABET_CONTRADICTEUR": "azure_ai/grok-4.7", "OPENROUTER_API_KEY": "x"}
+    env = {"ALPHABET_LLM": "azure_ai/gpt-5-mini", "ALPHABET_CONTRADICTEUR": "azure_ai/grok-4.7", "OPENROUTER_API_KEY": "x",
+           "ALPHABET_OPENROUTER": "1"}                    # 2026-12-04 : OpenRouter coupé sauf réouverture explicite
+    assert am.suite_role("principal", {k: v for k, v in env.items() if k != "ALPHABET_OPENROUTER"}) == ["azure_ai/gpt-5-mini"]
     assert am.suite_role("principal", env) == ["azure_ai/gpt-5-mini", am.SECOURS_OPENROUTER]
     assert am.suite_role("petit", env) == []
     assert am.suite_role("principal", {k: v for k, v in env.items() if k != "OPENROUTER_API_KEY"}) == ["azure_ai/gpt-5-mini"]

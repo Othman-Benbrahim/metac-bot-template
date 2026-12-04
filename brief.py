@@ -33,6 +33,8 @@ from pathlib import Path
 ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI / "mise_au_point"))
 
+import garde_fournisseurs  # noqa: E402  (2026-12-04 : fournisseurs coupés, plafond Mistral)
+
 DOSSIER = ICI / "briefs"
 JOURNAL = DOSSIER / "journal.jsonl"
 # flux de collecte_rss.FLUX, nombre maximal de briefs par famille et par passage. 2026-11-25, 13 h 01 (demande de
@@ -251,12 +253,21 @@ def appeler(messages: list[dict], relais=None, appel=None) -> tuple[str, str]:
                 return r.choices[0].message.content or ""
             r = litellm.completion(model=m, messages=msgs, temperature=0.2, max_tokens=4000, timeout=120,
                                    **({"extra_body": extra} if extra else {}))
+            if garde_fournisseurs.mistral_direct(m):     # 2026-12-04 : plafond hebdomadaire de l'API Mistral
+                try:
+                    garde_fournisseurs.noter_mistral(litellm.completion_cost(completion_response=r))
+                except Exception:
+                    pass
             return r.choices[0].message.content or ""
     ordre = relais or [(m.strip(), None) for m in os.environ.get("BRIEF_MODELES", "").split(",") if m.strip()] or RELAIS
     erreurs = []
     for modele, cle in ordre:
         if cle and not os.environ.get(cle):
             erreurs.append(f"{modele}: clé {cle} absente")
+            continue
+        ok, raison = garde_fournisseurs.autorise(modele)  # 2026-12-04 : OpenRouter coupé, Mistral plafonné
+        if not ok:
+            erreurs.append(f"{modele}: {raison}")
             continue
         try:
             t = appel(modele, messages)
