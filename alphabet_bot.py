@@ -32,6 +32,7 @@ from forecasting_tools import (
 from bot_helpers import check_environment
 from main import FallTemplateBot2026  # le bot modèle de Metaculus (fork de metac-bot-template)
 import alphabet_pipeline as ap
+import alphabet_recherche  # noqa: E402,F401  (2026-12-04 : exclut les sites de foule chez Exa dès le chargement)
 
 logger = logging.getLogger(__name__)
 
@@ -181,7 +182,11 @@ class AlphabetBot(FallTemplateBot2026):
     async def _run_research_brut(self, question) -> str:
         """Recherche générale du bras A (bot modèle). 0.6.1 : si Exa échoue, seconde clé Exa, puis Keenable, TinyFish, GDELT (2026-12-01)."""
         try:
-            return await super().run_research(question)
+            t = await super().run_research(question)
+            import alphabet_recherche as _ar0
+            if _ar0.sans_resultat(t):                       # 2026-12-04 : Exa sans résultat → secours, comme un échec
+                raise RuntimeError("exa : aucun résultat")
+            return t
         except Exception as e:
             ch = self._chaine()
             # 2026-12-04 : seconde clé Exa seulement si l'erreur vient d'Exa (clé, crédits) ; une erreur du modèle de

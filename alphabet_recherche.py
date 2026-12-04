@@ -45,9 +45,41 @@ _FOULE = re.compile(
     r"polymarket|kalshi|manifold\.markets|manifold markets|\bon manifold\b|predictit|metaculus|good judgment|gjopen|"
     r"smarkets|betfair|oddschecker|prediction[- ]markets?|betting (?:markets?|odds|exchanges?)|bookmakers?|"
     r"sportsbooks?|community (?:prediction|forecast)|crowd(?:sourced)? forecasts?|superforecasters?|"
-    r"implied probability|traders? (?:are )?pric(?:e|ing)|march[ée]s? de pr[ée]diction|cotes? des? (?:paris|bookmakers?)",
+    r"implied probability|traders? (?:are )?pric(?:e|ing)|march[ée]s? de pr[ée]diction|cotes? des? (?:paris|bookmakers?)|"
+    # 2026-12-04 (relecture indépendante, retour d'Exa) : formulations de cotes qui passaient le filtre
+    r"\bbookies?\b|oddsmakers?|bookmakers?|fedwatch|hypermind|paddy ?power|william ?hill|draftkings|fanduel|bet365|"
+    r"ladbrokes|\bmarkets? (?:are |is )?pricing|\bpriced in\b|contracts?\b.{0,60}\btrad(?:e|es|ed|ing) at|"
+    r"impl(?:y|ies|ied|ying) (?:an? )?\d+(?:[.,]\d+)? ?(?:%|per ?cent|percent) (?:chance|probability|likelihood)|"
+    r"\bparieurs?\b|cotes? (?:de|des|à) (?:paris|parieurs|bookmakers?)|\bbetting favou?rite\b|"
+    r"\b\d+/\d+ (?:favou?rite|shot|on)\b",
     re.I)
 _PHRASE = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9«\"(\[])")
+
+
+def sans_resultat(texte: str | None) -> bool:
+    """2026-12-04 : SmartSearcher rend une phrase non vide quand Exa ne trouve rien ; c'est un échec, pas un résultat."""
+    t = (texte or "").strip()
+    return not t or (len(t) < 400 and bool(re.match(r"no search results found", t, re.I)))
+
+
+def _exclure_foule_chez_exa() -> None:
+    """2026-12-04 : Exa n'exclut aucun domaine par défaut (forecasting_tools) ; les sites de prévision de foule et de
+    marchés sont exclus à la source, avant même la synthèse du modèle (règle de l'auteur : aucune cote ni prévision de
+    foule en entrée). sans_foule reste appliqué ensuite au texte rédigé."""
+    try:
+        from forecasting_tools.ai_models.exa_searcher import ExaSearcher
+    except Exception:
+        return
+    if getattr(ExaSearcher, "_foule_exclue", False):
+        return
+    orig = ExaSearcher.string_to_default_search_input.__func__
+
+    def entree(cls, requete):
+        s = orig(cls, requete)
+        s.exclude_domains = sorted(set(list(s.exclude_domains or []) + list(PREVISION_FOULE)))
+        return s
+    ExaSearcher.string_to_default_search_input = classmethod(entree)
+    ExaSearcher._foule_exclue = True
 
 
 def sans_foule(texte: str) -> tuple[str, int]:
@@ -371,6 +403,8 @@ class Chaine:
                 erreurs.append(f"{nom} : {type(e).__name__}: {str(e)[:160]}")      # 0.10.264 : le pourquoi
                 continue
             texte = sans_foule(filtrer(texte, retro=avant is not None))[0]
+            if sans_resultat(texte):                         # 2026-12-04 : « No search results found… » d'Exa
+                texte = ""
             if texte and texte.strip():
                 etiquette = "exa2" if nom == "exa" and self.seconde_cle else nom
                 self.usage[etiquette] = self.usage.get(etiquette, 0) + 1
@@ -385,11 +419,14 @@ CLE_EXA = re.compile(r"\b40[123]\b|unauthori[sz]ed|invalid api key|api[_ ]key|cr
 def erreur_de_cle_exa(e: BaseException) -> bool:
     """Erreur qui vient d'Exa (clé refusée, crédits ou quota épuisés), pas du modèle de synthèse."""
     texte = f"{type(e).__name__}: {e}"
-    if re.search(r"at capacity|ServiceUnavailable|litellm|openai", texte, re.I):
-        return False
+    if re.search(r"at capacity|ServiceUnavailable|litellm|openai|\b429\b|too many requests|rate.?limit", texte, re.I):
+        return False                                    # 2026-12-04 : une limite par seconde n'est pas une clé épuisée
     return bool(CLE_EXA.search(texte))
 
 
 def moteur_de(texte: str) -> str | None:
     m = re.match(r"\[moteur : ([\w-]+)\]", texte or "")
     return m.group(1) if m else None
+
+
+_exclure_foule_chez_exa()

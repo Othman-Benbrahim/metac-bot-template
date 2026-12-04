@@ -143,3 +143,19 @@ def test_recherche_generale_adaptee():
     assert "_ar.erreur_de_cle_exa(e) and ch._passer_seconde_cle()" in inspect.getsource(ab.AlphabetBot._run_research_brut)
     # un 404 du modèle de synthèse n'est pas une erreur de clé Exa : pas de bascule vers la seconde clé
     assert not ar.erreur_de_cle_exa(Exception("litellm.NotFoundError: NotFoundError: Azure_aiException - 404"))
+
+
+def test_exa_exclut_la_foule_et_filtre_elargi():
+    import alphabet_bot  # noqa: F401
+    import alphabet_recherche as ar
+    from forecasting_tools.ai_models.exa_searcher import ExaSearcher
+    assert set(ar.PREVISION_FOULE) <= set(ExaSearcher.string_to_default_search_input("q").exclude_domains)
+    for ph in ("Markets are pricing in a 70% probability per CME FedWatch.", "Bookies make him the 2/1 favourite.",
+               "Contracts on the outcome trade at 41 cents.", "Le consensus des parieurs donne 60 %.",
+               "Prices on the exchange imply a 63% chance."):
+        assert ar.sans_foule(ph)[1] == 1, ph
+    for ph in ("Polls show 52% support for the bill.", "The odds of a recession have risen, economists say.",
+               "La cote de popularité du président est à 35 %."):
+        assert ar.sans_foule(ph)[1] == 0, ph
+    assert ar.sans_resultat("No search results found for the query: x") and not ar.sans_resultat("Texte réel.")
+    assert not ar.erreur_de_cle_exa(Exception("429 Too Many Requests api.exa.ai"))
