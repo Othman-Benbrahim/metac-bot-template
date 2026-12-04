@@ -107,6 +107,7 @@ PAR_TYPE = {
     "ooni_asie_centrale": ("stock", "part des domaines testés jugés bloqués dans le mois (état de la censure)"),
     "pol_complot": ("déclaration", "part des messages employant le vocabulaire de la superconspiration : mesure l'acte d'écrire, "
                     "pas la croyance"),
+    "brouillage_gps": ("stock", "part des zones où la navigation par satellite est dégradée ce jour-là (état présent)"),
     "uscinski": ("déclaration", "réponses à des sondages répétés : mesure l'acte de déclarer une croyance au complot"),
 }
 # séries dont la nature dépend de la série elle-même

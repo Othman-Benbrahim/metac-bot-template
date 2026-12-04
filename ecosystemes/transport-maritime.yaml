@@ -253,6 +253,14 @@ compartiments:
     vitesse: heures à semaines
     taille: micro à méso
   traces:
+  - source: part quotidienne des zones à navigation par satellite dégradée, golfe Persique et Ormuz (gpsjam.org, avions ADS-B, depuis 2022)
+    statut: collecte
+    fichier: collecte_brouillage_gps.py
+    adaptateur: brouillage_gps:zone_golfe_ormuz
+  - source: part quotidienne des zones à navigation par satellite dégradée, mer Rouge (gpsjam.org, avions ADS-B, depuis 2022)
+    statut: collecte
+    fichier: collecte_brouillage_gps.py
+    adaptateur: brouillage_gps:zone_mer_rouge
   - source: avis aux navigateurs (NGA) — fermé le 2026-12-04, site de la NGA introuvable depuis l'extérieur
     statut: fermee
     fichier: collecte_avis_navigation.py

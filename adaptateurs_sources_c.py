@@ -269,7 +269,33 @@ def ooni_asie_centrale(reg: Path, pays: str) -> list[tuple[str, float]]:
     return sorted(out)
 
 
+MIN_ZONES_GPS = 5
+
+
+def brouillage_gps(reg: Path, zone: str, mesure: str = "rouges") -> list[tuple[str, float]]:
+    """Brouillage GPS quotidien (gpsjam.org, collecte_brouillage_gps.py) pour un pays (code ISO 2) ou une zone
+    (zone_baltique, zone_mer_noire, zone_mediterranee_orientale, zone_golfe_ormuz, zone_mer_rouge). Mesures :
+    « rouges » (défaut) = part en % des hexagones observés où plus de 10 % des avions ont une navigation dégradée ;
+    « perturbees » = part en % des hexagones jaunes ou rouges (2 % et plus) ; « observees » = hexagones observés
+    (couverture des avions : un pays sans vols, comme l'Ukraine, n'a pas de mesure). Jours de moins de MIN_ZONES_GPS
+    hexagones observés omis (trop peu d'avions pour juger)."""
+    out = []
+    for r in _lignes(reg, "brouillage-gps.csv"):
+        if r.get("zone") != zone:
+            continue
+        try:
+            n, j, rr = int(r["zones_observees"]), int(r["zones_jaunes"]), int(r["zones_rouges"])
+        except (KeyError, ValueError):
+            continue
+        if mesure == "observees":
+            out.append((r["jour"], float(n)))
+        elif n >= MIN_ZONES_GPS:
+            out.append((r["jour"], round(100 * (rr if mesure == "rouges" else j + rr) / n, 2)))
+    return sorted(out)
+
+
 ad.ADAPTATEURS.update({
+    "brouillage_gps": brouillage_gps,
     "flotte_fantome": flotte_fantome, "ooni_asie_centrale": ooni_asie_centrale, "era5_pluie30": era5_pluie30, "pol_complot": pol_complot, "uscinski": uscinski, "cyber_kev": cyber_kev, "cyber_nvd": cyber_nvd, "rougeole": rougeole, "era5": era5,
     "proces": proces,
 })

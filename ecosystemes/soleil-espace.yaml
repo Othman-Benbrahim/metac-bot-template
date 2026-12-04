@@ -78,9 +78,26 @@ compartiments:
     vitesse: secondes à heures
     taille: micro à macro
   traces:
-  - source: brouillage GPS observé (gpsjam)
+  - source: part quotidienne des zones à navigation par satellite dégradée, Baltique (gpsjam.org, avions ADS-B, depuis 2022)
     statut: collecte
-    fichier: brouillage_gps.py
+    fichier: collecte_brouillage_gps.py
+    adaptateur: brouillage_gps:zone_baltique
+  - source: part quotidienne des zones à navigation par satellite dégradée, mer Noire (gpsjam.org, avions ADS-B, depuis 2022)
+    statut: collecte
+    fichier: collecte_brouillage_gps.py
+    adaptateur: brouillage_gps:zone_mer_noire
+  - source: part quotidienne des zones à navigation par satellite dégradée, Méditerranée orientale (Israël, Liban, Syrie, Chypre) (gpsjam.org, avions ADS-B, depuis 2022)
+    statut: collecte
+    fichier: collecte_brouillage_gps.py
+    adaptateur: brouillage_gps:zone_mediterranee_orientale
+  - source: part quotidienne des zones à navigation par satellite dégradée, golfe Persique et Ormuz (gpsjam.org, avions ADS-B, depuis 2022)
+    statut: collecte
+    fichier: collecte_brouillage_gps.py
+    adaptateur: brouillage_gps:zone_golfe_ormuz
+  - source: part quotidienne des zones à navigation par satellite dégradée, mer Rouge (gpsjam.org, avions ADS-B, depuis 2022)
+    statut: collecte
+    fichier: collecte_brouillage_gps.py
+    adaptateur: brouillage_gps:zone_mer_rouge
 - id: satellites
   nom: Satellites et constellations
   organisation: technique
