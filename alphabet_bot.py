@@ -146,6 +146,9 @@ class AlphabetBot(FallTemplateBot2026):
             raise
         if n:
             print(f"Recherche : {n} phrase(s) citant une cote ou une prévision de foule retirée(s).")
+        texte, nv = ar_.sans_verdict(texte)             # 2026-12-04 : faits, jamais de verdict (Palisades)
+        if nv:
+            print(f"Recherche : {nv} phrase(s) de verdict (« would resolve Yes/No ») retirée(s).")
         # 0.10.263 : disjoncteur (Khmelinskaya, Q6) : une panne générale de recherche n'est pas une information
         self._n_recherches = getattr(self, "_n_recherches", 0) + 1
         self._n_vides = getattr(self, "_n_vides", 0) + bras_m.recherche_vide(texte)
@@ -157,7 +160,8 @@ class AlphabetBot(FallTemplateBot2026):
         import capture_recherche                 # 0.10.296 : capture en direct (ForecastGym) ; ne change rien au posté
         capture_recherche.capturer(question, texte)
         texte += await self._faits_demandes(question)
-        return texte
+        # 2026-12-04 : ancienneté de chaque fait daté (« [36 days before today] »), calcul mécanique (Palisades)
+        return ar_.dater(texte, datetime.now(timezone.utc).date())
 
     async def _faits_demandes(self, question) -> str:
         """0.10.510 (preenregistrements/dossier-interne.md, § 2) : la recherche reçoit seulement la question et les faits

@@ -186,6 +186,10 @@ class FallTemplateBot2026(ForecastBot):
             logger.info(f"Found Research for URL {question.page_url}:\n{research}")
             return research
 
+    # 2026-12-04 (décision de l'auteur, après Palisades ; preenregistrements/recherche-sans-verdict.md) : la consigne
+    # d'origine du gabarit demandait au rédacteur « if the question would resolve Yes or No » ; il concluait « the
+    # question would resolve No » et le prévisionniste lisait un verdict tout fait. Faits datés seulement ; les verdicts
+    # restants sont retirés par le code (alphabet_recherche.sans_verdict).
     @staticmethod
     def _get_research_prompt(
         question: MetaculusQuestion, researcher: str | GeneralLlm
@@ -197,7 +201,8 @@ class FallTemplateBot2026(ForecastBot):
             f"""
             You are an assistant to a superforecaster.
             The superforecaster will give you a question they intend to forecast on.
-            To be a great assistant, you generate a concise but detailed rundown of the most relevant news, including if the question would resolve Yes or No based on current information.
+            To be a great assistant, you generate a concise but detailed rundown of the most relevant news, giving the full date (day, month, year) of every fact and event you report.
+            You report facts only: never say whether the question would or will resolve Yes or No, and never conclude on the likely outcome.
             You do not produce forecasts yourself.
 
             Question:

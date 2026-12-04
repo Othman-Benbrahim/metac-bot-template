@@ -143,7 +143,8 @@ def recherche_vide(texte: str) -> bool:
     """0.10.263 : pas de quoi juger — rien, une panne, « aucun résultat », ou moins de 200 caractères utiles."""
     import alphabet_recherche as ar_
     import trace_recherche as tr
-    t = ar_.sans_foule((texte or "").strip())[0].strip()
+    # 2026-12-04 : l'ancienneté ajoutée aux dates (alphabet_recherche.dater) ne compte pas comme du contenu
+    t = ar_.sans_foule(ar_.sans_anciennete((texte or "").strip()))[0].strip()
     t = t.split("\n", 1)[1].strip() if t.startswith("[moteur :") and "\n" in t else t
     return (len(t) < 200 or t.startswith("(recherche indisponible") or t == tr.AUCUN
             or "aucun moteur de recherche n'a répondu" in t)
