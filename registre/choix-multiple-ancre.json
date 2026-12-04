@@ -1,13 +1,14 @@
 {
  "w": 0.15,
- "questions_au_journal": 23,
- "resolues": 4,
- "ecart_moyen": 0.0607,
+ "questions_au_journal": 24,
+ "resolues": 5,
+ "ecart_moyen": -0.0005,
  "e_processus": {
   "richesse": 1.0,
   "seuil": 20.0,
   "atteint_a": null,
   "trajet": [
+   1.0,
    1.0,
    1.0,
    1.0,
@@ -51,6 +52,15 @@
    "p_bot_gagnante": 0.7,
    "p_melange_gagnante": 0.645,
    "ecart": 0.0818
+  },
+  {
+   "question_id": "46882",
+   "titre": "What will the first reported revenues after October 2026 be for Snowflake?",
+   "n_options": 5,
+   "constatee_le": "2026-12-04T02:39:08+00:00",
+   "p_bot_gagnante": 0.07,
+   "p_melange_gagnante": 0.0895,
+   "ecart": -0.2457
   }
  ],
  "note": "écart = perte(mélange) − perte(bot) sur l'option gagnante ; négatif : le mélange aide"

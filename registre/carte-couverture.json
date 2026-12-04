@@ -1,16 +1,16 @@
 {
- "genere_le": "2026-12-02",
+ "genere_le": "2026-12-04",
  "fraicheur_jours": 45,
  "avancement": {
   "compartiments": 883,
   "par_statut": {
-   "a_trouver": 617,
-   "ancienne": 59,
-   "fraiche": 193,
-   "vide": 14
+   "a_trouver": 618,
+   "ancienne": 64,
+   "fraiche": 194,
+   "vide": 7
   },
   "relations": 1041,
-  "relations_testables": 235,
+  "relations_testables": 242,
   "relations_par_verdict": {
    "non_controlee": 815,
    "non_tranche": 63,
@@ -76,7 +76,7 @@
   "afrique:afrique_nord": {
    "statut": "fraiche",
    "serie": "manifestations:EG",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "afrique:libye": {
    "statut": "ancienne",
@@ -119,7 +119,7 @@
   "alimentation-mondiale:engrais": {
    "statut": "fraiche",
    "serie": "fred:DHHNGSP",
-   "derniere": "2026-11-24"
+   "derniere": "2026-12-01"
   },
   "alimentation-mondiale:stocks": {
    "statut": "a_trouver"
@@ -142,7 +142,7 @@
   "alimentation-mondiale:importateurs": {
    "statut": "fraiche",
    "serie": "violations:Sudan",
-   "derniere": "2026-12-01"
+   "derniere": "2026-12-03"
   },
   "alimentation-mondiale:elevage": {
    "statut": "a_trouver"
@@ -221,7 +221,9 @@
    "statut": "a_trouver"
   },
   "asie-centrale:etats_c5": {
-   "statut": "a_trouver"
+   "statut": "ancienne",
+   "serie": "ooni_asie_centrale:KZ",
+   "derniere": "2026-10-01"
   },
   "asie-centrale:partenaires": {
    "statut": "a_trouver"
@@ -267,12 +269,12 @@
   "asie-du-sud-est:indonesie": {
    "statut": "fraiche",
    "serie": "manifestations:ID",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "asie-du-sud-est:philippines": {
    "statut": "fraiche",
    "serie": "manifestations:PH",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "asie-du-sud-est:economie_region": {
    "statut": "a_trouver"
@@ -377,7 +379,7 @@
   "calendriers-echeances:banques_centrales": {
    "statut": "fraiche",
    "serie": "bis_taux:XM",
-   "derniere": "2026-11-24"
+   "derniere": "2026-12-01"
   },
   "calendriers-echeances:parlements": {
    "statut": "a_trouver"
@@ -409,7 +411,7 @@
   "calendriers-echeances:marches": {
    "statut": "fraiche",
    "serie": "fred:DFF",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "canada:commerce_usa": {
    "statut": "a_trouver"
@@ -478,7 +480,7 @@
   "climat-extremes:secheresses": {
    "statut": "fraiche",
    "serie": "pub:secheresse_us_d2plus",
-   "derniere": "2026-11-24"
+   "derniere": "2026-12-01"
   },
   "climat-extremes:tempetes": {
    "statut": "a_trouver"
@@ -489,7 +491,7 @@
   "climat-extremes:feux": {
    "statut": "fraiche",
    "serie": "feux:US",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-03"
   },
   "climat-extremes:tendance": {
    "statut": "ancienne",
@@ -499,14 +501,15 @@
   "climat-extremes:exposes": {
    "statut": "fraiche",
    "serie": "ooni:IN",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "climat-extremes:chimie_atmosphere": {
    "statut": "a_trouver"
   },
   "climat-extremes:rayonnement": {
-   "statut": "vide",
-   "serie": "pub:banquise_arctique"
+   "statut": "fraiche",
+   "serie": "pub:taches_solaires",
+   "derniere": "2026-12-02"
   },
   "climat-extremes:relief": {
    "statut": "a_trouver"
@@ -561,7 +564,9 @@
    "statut": "a_trouver"
   },
   "corps-humain:chaleur_froid": {
-   "statut": "a_trouver"
+   "statut": "fraiche",
+   "serie": "era5:pendjab",
+   "derniere": "2026-11-27"
   },
   "corps-humain:pollution": {
    "statut": "a_trouver"
@@ -636,12 +641,12 @@
   "crises-bancaires:confiance": {
    "statut": "fraiche",
    "serie": "fred:VIXCLS",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "crises-bancaires:bilans": {
    "statut": "fraiche",
    "serie": "fred:DGS10",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "crises-bancaires:faillites": {
    "statut": "a_trouver"
@@ -657,12 +662,12 @@
   "crises-bancaires:cryptomonnaies": {
    "statut": "fraiche",
    "serie": "fred:CBBTCUSD",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "crises-bancaires:regulateurs": {
    "statut": "fraiche",
    "serie": "fred:DFF",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "crises-bancaires:convention": {
    "statut": "a_trouver"
@@ -673,7 +678,7 @@
   "crises-bancaires:seuils_de_prix": {
    "statut": "fraiche",
    "serie": "fred:CBBTCUSD",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "croyances-religions:christianisme": {
    "statut": "a_trouver"
@@ -772,8 +777,7 @@
    "statut": "a_trouver"
   },
   "cycles-biogeochimiques:carbone": {
-   "statut": "vide",
-   "serie": "ouvert:co2_mauna_loa:var12"
+   "statut": "a_trouver"
   },
   "cycles-biogeochimiques:azote": {
    "statut": "a_trouver"
@@ -801,12 +805,12 @@
   "cycles-biogeochimiques:combustion": {
    "statut": "fraiche",
    "serie": "fred:DCOILBRENTEU",
-   "derniere": "2026-11-24"
+   "derniere": "2026-12-01"
   },
   "cycles-biogeochimiques:engrais": {
    "statut": "fraiche",
    "serie": "fred:DHHNGSP",
-   "derniere": "2026-11-24"
+   "derniere": "2026-12-01"
   },
   "cycles-biogeochimiques:climat": {
    "statut": "ancienne",
@@ -821,7 +825,7 @@
   "dette-emergents:dette_publique": {
    "statut": "fraiche",
    "serie": "fred:DGS10",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "dette-emergents:reserves": {
    "statut": "a_trouver"
@@ -843,12 +847,12 @@
   "dette-emergents:politique_interieure": {
    "statut": "fraiche",
    "serie": "ooni:AR",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "dette-emergents:matieres_premieres": {
    "statut": "fraiche",
    "serie": "fred:DCOILBRENTEU",
-   "derniere": "2026-11-24"
+   "derniere": "2026-12-01"
   },
   "dette-emergents:notations_definitions": {
    "statut": "a_trouver"
@@ -856,7 +860,7 @@
   "dette-emergents:recoltes_catastrophes": {
    "statut": "fraiche",
    "serie": "feux:ZM",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-03"
   },
   "dette-emergents:gisements": {
    "statut": "a_trouver"
@@ -972,7 +976,7 @@
   "eau-moyen-orient:villes": {
    "statut": "fraiche",
    "serie": "ooni:IR",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "eau-moyen-orient:etats_riverains": {
    "statut": "vide",
@@ -995,7 +999,7 @@
   "economie-chinoise:activite": {
    "statut": "fraiche",
    "serie": "feux:CN",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-03"
   },
   "economie-chinoise:immobilier": {
    "statut": "a_trouver"
@@ -1019,7 +1023,7 @@
   "economie-chinoise:pouvoir": {
    "statut": "fraiche",
    "serie": "ooni:CN",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "economie-chinoise:statistiques": {
    "statut": "fraiche",
@@ -1128,12 +1132,12 @@
   "energie-mondiale:demande": {
    "statut": "fraiche",
    "serie": "eia:WRPUPUS2",
-   "derniere": "2026-11-20"
+   "derniere": "2026-11-27"
   },
   "energie-mondiale:stocks": {
    "statut": "fraiche",
    "serie": "eia:WCESTUS1:var52",
-   "derniere": "2026-11-20"
+   "derniere": "2026-11-27"
   },
   "energie-mondiale:transport": {
    "statut": "fraiche",
@@ -1146,12 +1150,12 @@
   "energie-mondiale:prix": {
    "statut": "fraiche",
    "serie": "fred:DCOILBRENTEU",
-   "derniere": "2026-11-24"
+   "derniere": "2026-12-01"
   },
   "energie-mondiale:decisions": {
    "statut": "fraiche",
    "serie": "sanctions:RU",
-   "derniere": "2026-11-12"
+   "derniere": "2026-12-02"
   },
   "energie-mondiale:conflits": {
    "statut": "a_trouver"
@@ -1232,13 +1236,15 @@
    "derniere": "2026-11-09"
   },
   "epidemies:malades": {
-   "statut": "a_trouver"
+   "statut": "fraiche",
+   "serie": "rougeole",
+   "derniere": "2026-11-24"
   },
   "epidemies:comportements": {
    "statut": "a_trouver"
   },
   "epidemies:autorites": {
-   "statut": "fraiche",
+   "statut": "ancienne",
    "serie": "rss:CD:sante",
    "derniere": "2026-10-19"
   },
@@ -1285,7 +1291,7 @@
   "flux-mondiaux:flux_energie": {
    "statut": "fraiche",
    "serie": "fred:DCOILBRENTEU",
-   "derniere": "2026-11-24"
+   "derniere": "2026-12-01"
   },
   "flux-mondiaux:flux_financiers": {
    "statut": "fraiche",
@@ -1293,8 +1299,9 @@
    "derniere": "2026-11-27"
   },
   "flux-mondiaux:flux_alimentaires": {
-   "statut": "vide",
-   "serie": "prix_alimentaires:EG"
+   "statut": "ancienne",
+   "serie": "fred:PFOODINDEXM:var12",
+   "derniere": "2026-10-01"
   },
   "flux-mondiaux:flux_illicites": {
    "statut": "a_trouver"
@@ -1302,7 +1309,7 @@
   "flux-mondiaux:flux_information": {
    "statut": "fraiche",
    "serie": "ooni:RU",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "flux-mondiaux:penetration_exterieure": {
    "statut": "a_trouver"
@@ -1310,7 +1317,7 @@
   "flux-mondiaux:reaction_identitaire": {
    "statut": "fraiche",
    "serie": "manifestations:TR",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "flux-mondiaux:defiance_politique": {
    "statut": "ancienne",
@@ -1399,17 +1406,17 @@
   "guerre-levant:gaza": {
    "statut": "fraiche",
    "serie": "violations:Palestine",
-   "derniere": "2026-12-01"
+   "derniere": "2026-12-03"
   },
   "guerre-levant:liban": {
    "statut": "fraiche",
    "serie": "feux:LB",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-03"
   },
   "guerre-levant:syrie_irak": {
    "statut": "fraiche",
    "serie": "feux:SY",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-03"
   },
   "guerre-levant:yemen": {
    "statut": "fraiche",
@@ -1435,7 +1442,7 @@
   "guerre-levant:recits": {
    "statut": "fraiche",
    "serie": "telegram:idfofficial",
-   "derniere": "2026-12-01"
+   "derniere": "2026-12-03"
   },
   "guerre-levant:relief": {
    "statut": "a_trouver"
@@ -1493,7 +1500,7 @@
   "humain:nous_eux": {
    "statut": "fraiche",
    "serie": "telegram:tout",
-   "derniere": "2026-12-01"
+   "derniere": "2026-12-03"
   },
   "humain:hierarchie": {
    "statut": "fraiche",
@@ -1514,7 +1521,7 @@
   "humain:passage_acte": {
    "statut": "fraiche",
    "serie": "manifestations:US",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "humain:treve": {
    "statut": "fraiche",
@@ -1536,7 +1543,7 @@
   "humain:falsification": {
    "statut": "fraiche",
    "serie": "ooni:RU",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "humain:opinion_publique": {
    "statut": "a_trouver"
@@ -1544,12 +1551,12 @@
   "humain:disponibilite": {
    "statut": "fraiche",
    "serie": "ouvert:attention_crise",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "humain:risque_percu": {
    "statut": "fraiche",
    "serie": "fred:T10YIE",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-03"
   },
   "humain:aspiration": {
    "statut": "a_trouver"
@@ -1557,7 +1564,7 @@
   "humain:agenda": {
    "statut": "fraiche",
    "serie": "federal_register:Presidential Document",
-   "derniere": "2026-12-01"
+   "derniere": "2026-12-02"
   },
   "humain:attitude": {
    "statut": "a_trouver"
@@ -1568,7 +1575,7 @@
   "humain:controle_percu": {
    "statut": "fraiche",
    "serie": "ooni:RU",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "humain:intention": {
    "statut": "a_trouver"
@@ -1608,12 +1615,12 @@
   "humain:relais_opinion": {
    "statut": "fraiche",
    "serie": "telegram:tout",
-   "derniere": "2026-12-01"
+   "derniere": "2026-12-03"
   },
   "humain:contagion_complexe": {
    "statut": "fraiche",
    "serie": "voisins:IR",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "humain:conformite_minorite": {
    "statut": "a_trouver"
@@ -1621,12 +1628,12 @@
   "humain:foules_identite": {
    "statut": "fraiche",
    "serie": "manifestations:FR:emeutes",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "inde:population_jeunesse": {
    "statut": "fraiche",
    "serie": "manifestations:IN",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "inde:politique_interieure": {
    "statut": "a_trouver"
@@ -1669,7 +1676,7 @@
   "inflation-mondiale:energie": {
    "statut": "fraiche",
    "serie": "fred:DCOILBRENTEU",
-   "derniere": "2026-11-24"
+   "derniere": "2026-12-01"
   },
   "inflation-mondiale:alimentation": {
    "statut": "ancienne",
@@ -1689,12 +1696,12 @@
   "inflation-mondiale:anticipations": {
    "statut": "fraiche",
    "serie": "fred:T10YIE",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-03"
   },
   "inflation-mondiale:banques_centrales": {
    "statut": "fraiche",
    "serie": "fred:DFF",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "inflation-mondiale:monnaies": {
    "statut": "fraiche",
@@ -1709,7 +1716,7 @@
   "inflation-mondiale:budget": {
    "statut": "fraiche",
    "serie": "fred:DGS10",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "inflation-mondiale:statistiques": {
    "statut": "fraiche",
@@ -1730,7 +1737,7 @@
   "information-cyber:recits": {
    "statut": "fraiche",
    "serie": "recit_russe:MD",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "information-cyber:attention": {
    "statut": "a_trouver"
@@ -1741,7 +1748,7 @@
   "information-cyber:censure": {
    "statut": "fraiche",
    "serie": "ooni:IR",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "information-cyber:coupures": {
    "statut": "fraiche",
@@ -1761,7 +1768,7 @@
   "information-cyber:infrastructure": {
    "statut": "fraiche",
    "serie": "certificats",
-   "derniere": "2026-11-26"
+   "derniere": "2026-12-02"
   },
   "information-cyber:etats": {
    "statut": "a_trouver"
@@ -1786,7 +1793,7 @@
   "infrastructures-critiques:reseaux": {
    "statut": "fraiche",
    "serie": "ooni:IR",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "infrastructures-critiques:cascades": {
    "statut": "vide",
@@ -1795,7 +1802,7 @@
   "infrastructures-critiques:demande": {
    "statut": "fraiche",
    "serie": "fred:DHHNGSP",
-   "derniere": "2026-11-24"
+   "derniere": "2026-12-01"
   },
   "infrastructures-critiques:chaleur_tempetes": {
    "statut": "fraiche",
@@ -1808,7 +1815,7 @@
   "infrastructures-critiques:physique_espace": {
    "statut": "fraiche",
    "serie": "pub:geomag_ap",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "infrastructures-critiques:attaques": {
    "statut": "vide",
@@ -1855,7 +1862,7 @@
   "iran-nucleaire:sanctions": {
    "statut": "fraiche",
    "serie": "sanctions:IR",
-   "derniere": "2026-11-23"
+   "derniere": "2026-12-02"
   },
   "iran-nucleaire:pouvoir_iranien": {
    "statut": "ancienne",
@@ -1865,12 +1872,12 @@
   "iran-nucleaire:societe_iranienne": {
    "statut": "fraiche",
    "serie": "ooni:IR",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "iran-nucleaire:etats_unis": {
    "statut": "fraiche",
    "serie": "paire_mois:IR:US:conflit",
-   "derniere": "2026-11-01"
+   "derniere": "2026-12-01"
   },
   "iran-nucleaire:europe": {
    "statut": "a_trouver"
@@ -1899,7 +1906,7 @@
   "iran-nucleaire:sismicite": {
    "statut": "fraiche",
    "serie": "seismes:iran_m45",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "liban-institutions:justice": {
    "statut": "a_trouver"
@@ -1914,13 +1921,12 @@
    "statut": "a_trouver"
   },
   "liban-institutions:force_armee": {
-   "statut": "fraiche",
+   "statut": "ancienne",
    "serie": "gestes:ISR:LBN",
    "derniere": "2026-10-19"
   },
   "liban-institutions:banque_centrale": {
-   "statut": "vide",
-   "serie": "sanctions:LB"
+   "statut": "a_trouver"
   },
   "liban-institutions:opinion_colere": {
    "statut": "a_trouver"
@@ -1932,7 +1938,7 @@
   "liban-institutions:internet_information": {
    "statut": "fraiche",
    "serie": "ooni:LB",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "medias-diffusion:plateformes_sociales": {
    "statut": "a_trouver"
@@ -2093,7 +2099,7 @@
   "monnaie-pouvoir:monnaies_numeriques": {
    "statut": "fraiche",
    "serie": "fred:CBBTCUSD",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "monnaie-pouvoir:dedollarisation": {
    "statut": "a_trouver"
@@ -2101,7 +2107,7 @@
   "monnaie-pouvoir:banques_centrales_puissance": {
    "statut": "fraiche",
    "serie": "fred:DFF",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "niveaux-de-base:composition_air": {
    "statut": "a_trouver"
@@ -2124,7 +2130,7 @@
   "non-proliferation:sanctions": {
    "statut": "fraiche",
    "serie": "sanctions:IR",
-   "derniere": "2026-11-23"
+   "derniere": "2026-12-02"
   },
   "non-proliferation:dissuasion": {
    "statut": "fraiche",
@@ -2178,7 +2184,7 @@
   "observateur-mesure:biais": {
    "statut": "fraiche",
    "serie": "telegram:tout",
-   "derniere": "2026-12-01"
+   "derniere": "2026-12-03"
   },
   "observateur-mesure:definitions": {
    "statut": "a_trouver"
@@ -2246,7 +2252,7 @@
   "oceans-et-fleuves:fleuves": {
    "statut": "fraiche",
    "serie": "pub:rhin_kaub_cm",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "oceans-et-fleuves:nappes": {
    "statut": "a_trouver"
@@ -2341,7 +2347,7 @@
   "ormuz:riverains": {
    "statut": "fraiche",
    "serie": "voisins:IR",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "ormuz:puissances": {
    "statut": "fraiche",
@@ -2351,27 +2357,27 @@
   "ormuz:force": {
    "statut": "fraiche",
    "serie": "avions:AE",
-   "derniere": "2026-12-02"
+   "derniere": "2026-12-03"
   },
   "ormuz:droit": {
    "statut": "fraiche",
    "serie": "sanctions:IR",
-   "derniere": "2026-11-23"
+   "derniere": "2026-12-02"
   },
   "ormuz:prix": {
    "statut": "fraiche",
    "serie": "fred:DCOILBRENTEU",
-   "derniere": "2026-11-24"
+   "derniere": "2026-12-01"
   },
   "ormuz:interieur_iran": {
    "statut": "fraiche",
    "serie": "ooni:IR",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "ormuz:recits": {
    "statut": "fraiche",
    "serie": "telegram:farsna",
-   "derniere": "2026-12-01"
+   "derniere": "2026-12-03"
   },
   "ormuz:mer_golfe": {
    "statut": "a_trouver"
@@ -2447,12 +2453,12 @@
   "politique-americaine:executif": {
    "statut": "fraiche",
    "serie": "avions:US",
-   "derniere": "2026-12-02"
+   "derniere": "2026-12-03"
   },
   "politique-americaine:congres": {
    "statut": "fraiche",
    "serie": "congres",
-   "derniere": "2026-12-03"
+   "derniere": "2026-12-10"
   },
   "politique-americaine:tribunaux": {
    "statut": "fraiche",
@@ -2467,7 +2473,7 @@
   "politique-americaine:budget": {
    "statut": "fraiche",
    "serie": "fred:DGS10",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "politique-americaine:commerce": {
    "statut": "a_trouver"
@@ -2475,17 +2481,17 @@
   "politique-americaine:energie": {
    "statut": "fraiche",
    "serie": "fred:DCOILWTICO",
-   "derniere": "2026-11-24"
+   "derniere": "2026-12-01"
   },
   "politique-americaine:sanctions": {
    "statut": "fraiche",
    "serie": "sanctions:IR",
-   "derniere": "2026-11-23"
+   "derniere": "2026-12-02"
   },
   "politique-americaine:reserve_federale": {
    "statut": "fraiche",
    "serie": "fred:DFF",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "politique-americaine:etats_federes": {
    "statut": "a_trouver"
@@ -2493,7 +2499,7 @@
   "politique-americaine:entourage": {
    "statut": "fraiche",
    "serie": "tfr:VIP",
-   "derniere": "2026-12-01"
+   "derniere": "2026-12-03"
   },
   "politique-americaine:regles_electorales": {
    "statut": "a_trouver"
@@ -2591,7 +2597,7 @@
   "relief-et-montagnes:seismes_volcans": {
    "statut": "fraiche",
    "serie": "seismes:m6",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "relief-et-montagnes:cotes_detroits": {
    "statut": "fraiche",
@@ -2702,8 +2708,9 @@
    "derniere": "2026-11-29"
   },
   "rivalite-sino-americaine:technologie": {
-   "statut": "vide",
-   "serie": "sanctions:CN"
+   "statut": "fraiche",
+   "serie": "certificats",
+   "derniere": "2026-12-02"
   },
   "rivalite-sino-americaine:energie": {
    "statut": "ancienne",
@@ -2718,7 +2725,7 @@
   "rivalite-sino-americaine:alliances": {
    "statut": "fraiche",
    "serie": "avions",
-   "derniere": "2026-12-02"
+   "derniere": "2026-12-03"
   },
   "rivalite-sino-americaine:diplomatie": {
    "statut": "fraiche",
@@ -2736,11 +2743,10 @@
   "rivalite-sino-americaine:recits": {
    "statut": "fraiche",
    "serie": "ooni:CN",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "rivalite-sino-americaine:terres_rares": {
-   "statut": "vide",
-   "serie": "sanctions:CN"
+   "statut": "a_trouver"
   },
   "rivalite-sino-americaine:detroit_relief": {
    "statut": "fraiche",
@@ -2753,12 +2759,12 @@
   "russie-ukraine:front": {
    "statut": "fraiche",
    "serie": "feux:UA",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-03"
   },
   "russie-ukraine:capacites": {
    "statut": "fraiche",
    "serie": "paire:RU:UA:force",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "russie-ukraine:soutiens": {
    "statut": "fraiche",
@@ -2768,17 +2774,17 @@
   "russie-ukraine:sanctions": {
    "statut": "fraiche",
    "serie": "sanctions:RU",
-   "derniere": "2026-11-12"
+   "derniere": "2026-12-02"
   },
   "russie-ukraine:economie_russe": {
    "statut": "fraiche",
    "serie": "fred:DCOILBRENTEU",
-   "derniere": "2026-11-24"
+   "derniere": "2026-12-01"
   },
   "russie-ukraine:economie_ukraine": {
    "statut": "fraiche",
    "serie": "ooni:UA",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "russie-ukraine:negociations": {
    "statut": "fraiche",
@@ -2804,7 +2810,7 @@
   "russie-ukraine:sols_agriculture": {
    "statut": "fraiche",
    "serie": "feux:UA",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-03"
   },
   "russie-ukraine:atomique": {
    "statut": "a_trouver"
@@ -2822,11 +2828,10 @@
   "sciences-techniques:energie_eau": {
    "statut": "fraiche",
    "serie": "fred:DHHNGSP",
-   "derniere": "2026-11-24"
+   "derniere": "2026-12-01"
   },
   "sciences-techniques:recherche": {
-   "statut": "vide",
-   "serie": "pub:arxiv_cs_lg"
+   "statut": "a_trouver"
   },
   "sciences-techniques:developpement": {
    "statut": "a_trouver"
@@ -2834,7 +2839,7 @@
   "sciences-techniques:capitaux": {
    "statut": "fraiche",
    "serie": "fred:DGS10",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "sciences-techniques:adoption": {
    "statut": "a_trouver"
@@ -2876,14 +2881,14 @@
    "statut": "a_trouver"
   },
   "securite-europeenne:etats_unis": {
-   "statut": "fraiche",
+   "statut": "ancienne",
    "serie": "gestes:USA:DEU",
    "derniere": "2026-10-19"
   },
   "securite-europeenne:menace": {
    "statut": "fraiche",
    "serie": "sanctions:RU",
-   "derniere": "2026-11-12"
+   "derniere": "2026-12-02"
   },
   "securite-europeenne:opinions": {
    "statut": "a_trouver"
@@ -2894,7 +2899,7 @@
   "securite-europeenne:budgets_dette": {
    "statut": "fraiche",
    "serie": "fred:ECBDFR",
-   "derniere": "2026-12-01"
+   "derniere": "2026-12-03"
   },
   "securite-europeenne:geographie": {
    "statut": "a_trouver"
@@ -2958,7 +2963,7 @@
   "soleil-espace:satellites": {
    "statut": "fraiche",
    "serie": "tfr:SPACE OPERATIONS",
-   "derniere": "2026-12-01"
+   "derniere": "2026-12-03"
   },
   "soleil-espace:debris": {
    "statut": "a_trouver"
@@ -2998,37 +3003,37 @@
   "surveillance-espionnage:renseignement_etats": {
    "statut": "fraiche",
    "serie": "rss_matiere:interceptions",
-   "derniere": "2026-12-01"
+   "derniere": "2026-12-03"
   },
   "surveillance-espionnage:espionnage_etats": {
    "statut": "fraiche",
    "serie": "rss_matiere:espionnage",
-   "derniere": "2026-12-01"
+   "derniere": "2026-12-03"
   },
   "surveillance-espionnage:industrie_intrusion": {
    "statut": "fraiche",
    "serie": "rss_matiere:spyware",
-   "derniere": "2026-12-01"
+   "derniere": "2026-12-03"
   },
   "surveillance-espionnage:courtiers_donnees": {
    "statut": "fraiche",
    "serie": "rss_matiere:courtiers",
-   "derniere": "2026-12-01"
+   "derniere": "2026-12-03"
   },
   "surveillance-espionnage:biometrie": {
    "statut": "fraiche",
    "serie": "rss_matiere:biometrie",
-   "derniere": "2026-12-01"
+   "derniere": "2026-12-03"
   },
   "surveillance-espionnage:cibles": {
    "statut": "fraiche",
    "serie": "rss_matiere:cibles",
-   "derniere": "2026-12-01"
+   "derniere": "2026-12-03"
   },
   "surveillance-espionnage:contre_mesures": {
    "statut": "fraiche",
    "serie": "rss_matiere:chiffrement",
-   "derniere": "2026-12-01"
+   "derniere": "2026-12-03"
   },
   "transport-maritime:detroits": {
    "statut": "fraiche",
@@ -3059,7 +3064,7 @@
   "transport-maritime:securite": {
    "statut": "fraiche",
    "serie": "avions:mer",
-   "derniere": "2026-12-02"
+   "derniere": "2026-12-03"
   },
   "transport-maritime:climat": {
    "statut": "a_trouver"
@@ -3133,12 +3138,12 @@
   "turquie:pouvoir_opposition": {
    "statut": "fraiche",
    "serie": "manifestations:TR",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "turquie:economie_monnaie": {
    "statut": "fraiche",
    "serie": "bis_taux:TR",
-   "derniere": "2026-11-20"
+   "derniere": "2026-11-27"
   },
   "turquie:question_kurde": {
    "statut": "ancienne",
@@ -3154,7 +3159,7 @@
   "turquie:societe_territoires": {
    "statut": "fraiche",
    "serie": "manifestations:TR",
-   "derniere": "2026-11-30"
+   "derniere": "2026-12-02"
   },
   "union-europeenne:institutions": {
    "statut": "a_trouver"
@@ -3168,7 +3173,7 @@
   "union-europeenne:relations_exterieures": {
    "statut": "fraiche",
    "serie": "rss_famille:geopolitique_europe",
-   "derniere": "2026-12-01"
+   "derniere": "2026-12-03"
   },
   "union-europeenne:budget": {
    "statut": "a_trouver"
@@ -3960,13 +3965,13 @@
   {
    "de": "climat-extremes:rayonnement",
    "vers": "climat-extremes:rayonnement",
-   "testable": false,
+   "testable": true,
    "verdict": "non_testable"
   },
   {
    "de": "climat-extremes:rayonnement",
    "vers": "climat-extremes:tendance",
-   "testable": false,
+   "testable": true,
    "verdict": "non_testable"
   },
   {
@@ -5334,13 +5339,13 @@
   {
    "de": "epidemies:malades",
    "vers": "epidemies:malades",
-   "testable": false,
+   "testable": true,
    "verdict": null
   },
   {
    "de": "epidemies:milieu",
    "vers": "epidemies:malades",
-   "testable": false,
+   "testable": true,
    "verdict": null
   },
   {
@@ -5436,7 +5441,7 @@
   {
    "de": "flux-mondiaux:noeuds_passages",
    "vers": "flux-mondiaux:flux_alimentaires",
-   "testable": false,
+   "testable": true,
    "verdict": null
   },
   {
@@ -8532,7 +8537,7 @@
   {
    "de": "rivalite-sino-americaine:technologie",
    "vers": "rivalite-sino-americaine:commerce",
-   "testable": false,
+   "testable": true,
    "verdict": "non_testable"
   },
   {
@@ -8592,7 +8597,7 @@
   {
    "de": "rivalite-sino-americaine:taiwan",
    "vers": "rivalite-sino-americaine:technologie",
-   "testable": false,
+   "testable": true,
    "verdict": "non_testable"
   },
   {
@@ -9533,11 +9538,6 @@
    "relations_sortantes": 1
   },
   {
-   "compartiment": "epidemies:malades",
-   "lectures_manquees": 16,
-   "relations_sortantes": 2
-  },
-  {
    "compartiment": "epidemies:reservoirs",
    "lectures_manquees": 16,
    "relations_sortantes": 2
@@ -9604,6 +9604,11 @@
   },
   {
    "compartiment": "economie-entreprises:industrie_manufacturiere",
+   "lectures_manquees": 7,
+   "relations_sortantes": 2
+  },
+  {
+   "compartiment": "sciences-techniques:recherche",
    "lectures_manquees": 7,
    "relations_sortantes": 2
   },

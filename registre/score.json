@@ -3,7 +3,7 @@
   "lignes": 68,
   "lignes_essai_exclues": 9,
   "questions": 51,
-  "resolues": 8,
+  "resolues": 9,
   "retouchees": [],
   "dossiers_non_conformes": [
     {
@@ -19,10 +19,10 @@
   },
   "bras": {
     "A": {
-      "n": 8,
-      "log": 0.6639015818167211,
-      "score_reference_metaculus": 4.219248027467797,
-      "brier": 0.2365625
+      "n": 9,
+      "log": 0.7689611741075411,
+      "score_reference_metaculus": -10.937647252110429,
+      "brier": 0.2813888888888889
     },
     "B": {
       "n": 2,
@@ -117,12 +117,12 @@
     "lecture": "recouvrement haut et stable : la présélection retrouve le choix du planificateur ; bas : le planificateur voit autre chose que le texte de la question"
   },
   "couts": {
-    "total_usd": 26.28,
+    "total_usd": 26.86,
     "par_modele": {
       "azure_ai/gpt-5-mini": {
-        "questions": 111,
-        "total_usd": 26.28,
-        "moyenne_usd": 0.237
+        "questions": 113,
+        "total_usd": 26.86,
+        "moyenne_usd": 0.238
       }
     },
     "par_jour": {
@@ -141,7 +141,9 @@
       "2026-11-29": 1.06,
       "2026-11-30": 2.15,
       "2026-12-01": 4.79,
-      "2026-12-02": 0.97
+      "2026-12-02": 0.97,
+      "2026-12-03": 0.44,
+      "2026-12-04": 0.14
     }
   },
   "negation_A": {
@@ -205,7 +207,7 @@
       0.02,
       0.98
     ],
-    "n": 8,
+    "n": 9,
     "questions_touchees": 0,
     "gain_moyen": 0.0,
     "grille": {
@@ -482,10 +484,10 @@
   },
   "exploratoire_non_binaire": {
     "note": "hors verdict ; questions non binaires ramenées à une question binaire dérivée (§29)",
-    "questions": 64,
+    "questions": 66,
     "statuts": {
-      "sans_vue": 50,
-      "estime": 4,
+      "sans_vue": 51,
+      "estime": 5,
       "etat_nul": 4,
       "refuse": 3,
       "hors_alphabet": 3
@@ -1159,8 +1161,11 @@
     "M": 34
   },
   "regle_arret_M": {
-    "n": 0,
-    "verdict": "en attente (0 sur 100)"
+    "n": 1,
+    "M": 2.5257,
+    "A": 1.6094,
+    "ecart_M_moins_A": 0.9163,
+    "verdict": "en attente (1 sur 100)"
   },
   "ombre_depart_C": {
     "n": 0
@@ -1168,7 +1173,7 @@
   "par_modele": {
     "azure_ai/gpt-5-mini": {
       "questions": 48,
-      "resolues": 8,
+      "resolues": 9,
       "C_sur_B_gain_log_moyen": null,
       "C_sur_B_verdict": null
     },
@@ -1191,5 +1196,5 @@
       "C_sur_B_verdict": null
     }
   },
-  "calcule_le": "2026-12-02T23:30:36+00:00"
+  "calcule_le": "2026-12-04T02:39:08+00:00"
 }
