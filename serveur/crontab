@@ -78,4 +78,4 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 
 # 2026-12-04 : harnais du bot. GitHub lance le bot (veilleur) ; le serveur ne prend le relais que si une question reste
 # 45 minutes sans prévision sans passage GitHub en cours (relais_bot.py, serveur/relais_bot.sh ; propre verrou).
-# EN ATTENTE DE RELECTURE (2026-12-04) : 7,22,37,52 * * * *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/relais_bot.sh
+7,22,37,52 * * * *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/relais_bot.sh

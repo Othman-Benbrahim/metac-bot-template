@@ -102,7 +102,8 @@ def test_workflow_et_crontab():
     import subprocess
     script = etapes["Relais du serveur en cours ?"]["run"]
     assert "|| etat=$?" in script
-    assert "serveur/relais_bot.sh" in Path("serveur/crontab").read_text()   # (ligne commentée tant que la relecture n est pas faite)
+    assert any(l.startswith("7,22,37,52 * * * *") and "serveur/relais_bot.sh" in l
+               for l in Path("serveur/crontab").read_text().splitlines())          # relais actif (décision du 4 déc.)
 
 
 def test_environnement_identique_au_workflow():
