@@ -699,7 +699,7 @@ def test_azure_openai_101():
     assert kw["api_key"] == "k" and kw["drop_params"] is True and "top_p" not in kw
     # Mistral et Bedrock inchangés
     assert am.adapter("mistral/mistral-medium-latest", {"top_p": 1}, env=env) == ("mistral/mistral-medium-latest", {"top_p": 1})
-    assert am.adapter("bedrock/x", {}, env={})[0] == "bedrock/x"
+    assert am.adapter("bedrock/x", {}, env={"ALPHABET_BEDROCK": "1"})[0] == "bedrock/x"   # 2026-12-04 : Bedrock coupé par défaut
     # appel simulé de bout en bout par litellm
     import litellm
     r = litellm.completion(model=m, messages=[{"role": "user", "content": "ok"}], mock_response="oui", **kw)

@@ -10,8 +10,10 @@ def test_jamais_ladd_ni_pia():
 
 
 def test_adaptateurs(tmp_path: Path):
-    (tmp_path / "urgences-airplaneslive.csv").write_text(
+    # 2026-12-04 : les codes d'urgence viennent d'adsb.fi (remplaçant d'airplanes.live, collecte_militaires.py)
+    (tmp_path / "urgences-adsbfi.csv").write_text(
         "releve,code,pays,appareils\n2026-11-19T00:17Z,7700,FR,2\n2026-11-19T06:17Z,7700,mer,1\n", encoding="utf-8")
+    (tmp_path / "urgences-adsbfi-releves.txt").write_text("2026-11-19T00:17Z\n2026-11-19T06:17Z\n", encoding="utf-8")
     (tmp_path / "militaires-airplaneslive.csv").write_text("releve,pays,appareils\n2026-11-19T00:17Z,US,40\n", encoding="utf-8")
     (tmp_path / "airplaneslive-releves.txt").write_text("2026-11-19T00:17Z\n2026-11-19T06:17Z\n", encoding="utf-8")
     assert ad.lire("urgences:7700", tmp_path) == [("2026-11-19", 1.5)]

@@ -96,6 +96,18 @@ PAR_TYPE = {
     "conflictforecast": ("potentiel", "niveau de risque publié par le modèle ConflictForecast (mesure d'un modèle)"),
     "nowcast": ("flux", "variation mensuelle des prix prévue (taux de variation)"),
     "prix_alimentaires": ("flux", "inflation alimentaire mensuelle (taux de variation d'un potentiel)"),
+    # 2026-12-04 : adaptateurs du lot C (adaptateurs_sources_c.py)
+    "cyber_kev": ("flux", "failles exploitées ajoutées au catalogue KEV par jour"),
+    "cyber_nvd": ("flux", "failles publiées au NVD par mois"),
+    "rougeole": ("stock", "cas cumulés depuis le 1er janvier (cumul de l'année)"),
+    "era5": ("stock", "valeur quotidienne mesurée (température maximale ou humidité du sol) : état présent, pas l'écart à la normale"),
+    "era5_pluie30": ("gradient", "pluie des 30 derniers jours en % de la normale (écart à la normale dans le temps)"),
+    "proces": ("flux", "procès déposés par mois"),
+    "flotte_fantome": ("flux", "actions d'États contre des navires de la flotte fantôme par mois"),
+    "ooni_asie_centrale": ("stock", "part des domaines testés jugés bloqués dans le mois (état de la censure)"),
+    "pol_complot": ("déclaration", "part des messages employant le vocabulaire de la superconspiration : mesure l'acte d'écrire, "
+                    "pas la croyance"),
+    "uscinski": ("déclaration", "réponses à des sondages répétés : mesure l'acte de déclarer une croyance au complot"),
 }
 # séries dont la nature dépend de la série elle-même
 PAR_SERIE = {
@@ -127,6 +139,7 @@ PAR_SERIE = {
     "pub:mississippi_saint_louis": ("flux", "débit (m³ par seconde)"),
     "pub:secheresse_us_d2plus": ("stock", "surface en sécheresse présente"),
     "pub:psd_ble_stocks": ("stock", "stocks prévus en fin de campagne"),
+    "era5:mato_grosso:pluie_mm": ("flux", "pluie tombée par jour"), "era5:pendjab:pluie_mm": ("flux", "pluie tombée par jour"),
     "pub:psd_mais_production": ("flux", "production prévue par campagne"),
     "pub:arxiv_cs_lg": ("flux", "prépublications par jour"),
 }

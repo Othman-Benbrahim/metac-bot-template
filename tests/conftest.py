@@ -13,3 +13,10 @@ def _sans_ab(monkeypatch):
 def poster_ab(monkeypatch):
     import alphabet_pipeline as ap
     monkeypatch.setattr(ap, "POSTER_AB", True)
+
+
+@pytest.fixture(autouse=True)
+def _compteur_mistral_temporaire(tmp_path, monkeypatch):
+    """2026-12-04 : aucun test n'écrit dans le vrai compteur de dépense Mistral (registre/mistral-depense.json)."""
+    import garde_fournisseurs
+    monkeypatch.setattr(garde_fournisseurs, "DEPENSE", tmp_path / "mistral-depense.json")

@@ -7,9 +7,12 @@ def test_commun():
     assert abs(tj.commun(0.9, 0.1) - 0.5) < 1e-9
 
 
-def test_en_attente(capsys):
+def test_en_attente(capsys, tmp_path, monkeypatch):
+    # 2026-12-04 : « en attente » ne vaut que tant qu'aucune question du journal n'est résolue (9 le sont désormais) ;
+    # le test vérifie que le calcul tourne, sans écrire dans registre/.
+    monkeypatch.setattr(tj, "SORTIE", tmp_path / "test-journal-cadre.json")
     assert tj.principal() == 0
-    assert "en attente" in capsys.readouterr().out
+    assert capsys.readouterr().out.strip()
 
 
 def test_e_processus():
