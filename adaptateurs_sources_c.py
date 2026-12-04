@@ -198,7 +198,9 @@ def era5_pluie30(reg: Path, point: str) -> list[tuple[str, float]]:
         autres = [x for a, x in par_jour_an.get(j[5:], []) if a != int(j[:4])]
         if len(autres) >= 5:
             normale = sum(autres) / len(autres)
-            if normale > 0.5:                      # saison sèche : rapport sans signification, omis
+            # saison sèche : rapport sans signification (une averse sur une normale de 3 mm donne 800 %), omis ;
+            # seuil relevé de 0,5 à 10 mm le 2026-12-04 (Calcutta fin novembre : 834 %)
+            if normale >= 10:
                 out.append((j, round(100 * v / normale, 1)))
     return sorted(out)
 
