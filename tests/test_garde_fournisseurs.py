@@ -63,7 +63,7 @@ def test_relais_des_briefs_saute_openrouter(monkeypatch):
 
 def test_cout_prudent_et_traceur():
     assert gf.cout_prudent(0.5, 10, 10) == 0.5
-    assert abs(gf.cout_prudent(None, 1_000_000, 1_000_000) - 8.0) < 1e-9          # modèle inconnu : pas compté à 0
+    assert abs(gf.cout_prudent(None, 1_000_000, 1_000_000) - 9.5) < 1e-9          # modèle inconnu : pas compté à 0
     import asyncio
     import litellm
     am.installer_traceur()
@@ -93,7 +93,8 @@ def test_compteur_lignes_ajoutees_et_doublons():
     gf.noter_mistral(2.0)
     lignes = gf.DEPENSE.read_text().splitlines()
     assert len(lignes) == 2
-    gf.DEPENSE.write_text("\n".join(lignes + [lignes[0], "illisible"]) + "\n")   # ligne dupliquée par une fusion
+    gf.DEPENSE.write_text("\n".join(lignes + [lignes[0], "illisible", '{"mois": "%s", "cout": NaN, "id": "n"}'
+                                             % gf._periode()]) + "\n")   # ligne dupliquée par une fusion
     assert gf.depense_mistral() == 3.0
 
 

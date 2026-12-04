@@ -17,6 +17,7 @@
 from __future__ import annotations
 
 import json
+import math
 import os
 import threading
 import uuid
@@ -47,7 +48,10 @@ def _lire() -> dict:
             if x.get("id") in vus:
                 continue
             vus.add(x.get("id"))
-            totaux[x["mois"]] = totaux.get(x["mois"], 0.0) + float(x["cout"])
+            c = float(x["cout"])
+            if not math.isfinite(c) or c <= 0:              # NaN ou infini : ignoré (sinon la garde s'ouvre ou se bloque)
+                continue
+            totaux[x["mois"]] = totaux.get(x["mois"], 0.0) + c
         except Exception:
             continue
     return totaux
@@ -88,10 +92,11 @@ def verifier(modele: str, env=os.environ) -> None:
         raise PermissionError(f"{modele} : {raison}")
 
 
-# Prix prudents (tarif de Mistral Large, le plus cher des modèles servis) quand litellm ne connaît pas le modèle et rend
-# un coût nul : un modèle absent de sa table ne doit pas passer à 0.
+# Prix prudents quand litellm ne connaît pas le modèle et rend un coût nul (un modèle absent de sa table ne doit pas
+# passer à 0) : le plus haut de la table de litellm pour Mistral, à l'entrée (Large, 2 $/M) comme à la sortie
+# (Medium et Magistral Medium, 7,5 $/M).
 PRIX_PRUDENT_ENTREE = 2.0 / 1e6
-PRIX_PRUDENT_SORTIE = 6.0 / 1e6
+PRIX_PRUDENT_SORTIE = 7.5 / 1e6
 
 
 def cout_prudent(cout_usd, entree: int = 0, sortie: int = 0) -> float:

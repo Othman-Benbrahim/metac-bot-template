@@ -157,6 +157,7 @@ jobs:
             # 0.10.278 : la file du bot n'est plus celle des bancs : un envoi peut croiser le leur ; on retente
             for i in 1 2 3 4 5; do
               git pull --rebase -X theirs && git push && break
+              git rebase --abort 2>/dev/null || true      # 2026-12-04 : un rebase interrompu bloquait les essais suivants
               echo "envoi refusé (essai $i), nouvel essai"; sleep $((i * 10))
             done
           fi
