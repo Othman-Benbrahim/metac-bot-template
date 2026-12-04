@@ -71,3 +71,14 @@ def test_flotte_fantome_reunit_les_deux_releves_sans_double_compte(tmp_path):
     s = dict(ad.lire("flotte_fantome", tmp_path))
     assert s == {"2025-12-01": 1.0, "2026-01-01": 0.0, "2026-02-01": 1.0, "2026-03-01": 1.0}
     assert dict(ad.lire("flotte_fantome:sanctionnes", tmp_path)) == {"2026-03-01": 1.0}
+
+
+def test_uscinski(tmp_path):
+    d = tmp_path / "osf-kys8z"
+    d.mkdir()
+    (d / "Conspiracy Thinking.csv").write_text("year,xaxis,mean,lower,upper,n\n2020,7.8,3.0,0,0,1\n2020,8,3.2,0,0,1\n2012,1,3.18,0,0,1\n")
+    (d / "Conspirators.csv").write_text("year,estimate,lower,upper,group,n\n2012,0.1244,0,0,Freemasons,1\n2016,0.219,0,0,Freemasons,1\n")
+    (d / "Cross-National.csv").write_text("year,estimate,lower,upper,ct,country,group,n\n2016,0.27,0,0,Control World,Poland,1,\n")
+    assert ad.lire("uscinski:pensee", tmp_path) == [("2012-07-01", 3.18), ("2020-07-01", 3.1)]
+    assert ad.lire("uscinski:groupes:Freemasons", tmp_path)[-1] == ("2016-07-01", 21.9)
+    assert ad.lire("uscinski:europe:Control World:Poland", tmp_path) == [("2016-07-01", 27.0)]

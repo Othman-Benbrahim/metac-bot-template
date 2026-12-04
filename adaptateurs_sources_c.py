@@ -203,6 +203,30 @@ def era5_pluie30(reg: Path, point: str) -> list[tuple[str, float]]:
     return sorted(out)
 
 
+def uscinski(reg: Path, etude: str, *cles: str) -> list[tuple[str, float]]:
+    """Sondages répétés de croyance au complot (Uscinski et al., PLOS ONE 2022, OSF kys8z ; registre/osf-kys8z,
+    fichiers joints à la main par l'auteur le 2026-12-04). Repère de fond : quelques points en dix ans.
+      uscinski:pensee                         échelle américaine ACTS (1 à 5), moyenne par année d'enquête
+      uscinski:groupes:<groupe>               % d'Américains citant ce groupe comme conspirant (Freemasons, The Government…)
+      uscinski:europe:<croyance>:<pays>       % (Control World, Hide Immigrants, Global Warming… ; Germany, Italy…)
+    Un point = 1er juillet de l'année d'enquête (date exacte non publiée dans ces tableaux)."""
+    import statistics
+    d = reg / "osf-kys8z"
+    if etude == "pensee":
+        par_an: dict[str, list[float]] = {}
+        for r in _lignes(d.parent, "osf-kys8z/Conspiracy Thinking.csv"):
+            par_an.setdefault(r["year"], []).append(float(r["mean"]))
+        return sorted((f"{a}-07-01", round(statistics.mean(v), 4)) for a, v in par_an.items())
+    if etude == "groupes" and cles:
+        return sorted((f"{r['year']}-07-01", round(100 * float(r["estimate"]), 2))
+                      for r in _lignes(d.parent, "osf-kys8z/Conspirators.csv") if r.get("group") == cles[0])
+    if etude == "europe" and len(cles) == 2:
+        return sorted((f"{r['year']}-07-01", round(100 * float(r["estimate"]), 2))
+                      for r in _lignes(d.parent, "osf-kys8z/Cross-National.csv")
+                      if r.get("ct") == cles[0] and r.get("country") == cles[1])
+    return []
+
+
 MIN_MESSAGES_POL = 5000    # en dessous, journée mal couverte (premier relevé, panne) : omise
 
 
@@ -244,6 +268,6 @@ def ooni_asie_centrale(reg: Path, pays: str) -> list[tuple[str, float]]:
 
 
 ad.ADAPTATEURS.update({
-    "flotte_fantome": flotte_fantome, "ooni_asie_centrale": ooni_asie_centrale, "era5_pluie30": era5_pluie30, "pol_complot": pol_complot, "cyber_kev": cyber_kev, "cyber_nvd": cyber_nvd, "rougeole": rougeole, "era5": era5,
+    "flotte_fantome": flotte_fantome, "ooni_asie_centrale": ooni_asie_centrale, "era5_pluie30": era5_pluie30, "pol_complot": pol_complot, "uscinski": uscinski, "cyber_kev": cyber_kev, "cyber_nvd": cyber_nvd, "rougeole": rougeole, "era5": era5,
     "proces": proces,
 })

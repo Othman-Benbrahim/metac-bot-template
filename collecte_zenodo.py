@@ -173,7 +173,9 @@ def principal() -> int:
 # 2026-12-04 (décision de l'auteur) : projets de l'Open Science Framework, même principe (petits fichiers gardés tels
 # quels, liste complète affichée). kys8z : Uscinski et al., « Have beliefs in conspiracy theories increased over
 # time? », PLOS ONE 2022 (sondages répétés 1966-2021) ; repère de fond du compartiment humain:croyance_complot.
-OSF = {"kys8z": "croyances au complot dans le temps (Uscinski et al., PLOS ONE 2022)"}
+# Le robots.txt de l'OSF refuse son API aux robots ; l'auteur a téléchargé kys8z à la main le 2026-12-04
+# (registre/osf-kys8z). Aucun projet OSF n'est donc collecté automatiquement ; la fonction reste pour un futur accord.
+OSF: dict[str, str] = {}
 OSF_API = "https://api.osf.io/v2/nodes/{id}/files/osfstorage/"
 OSF_TYPES = (".csv", ".xlsx", ".xls", ".dta", ".sav", ".rds", ".rdata", ".txt", ".md", ".pdf", ".docx")
 
