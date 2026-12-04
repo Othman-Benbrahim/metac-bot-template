@@ -98,6 +98,10 @@ def test_workflow_et_crontab():
     assert "contents/registre/relais-bot.json?ref=main" in etapes["Relais du serveur en cours ?"]["run"]
     assert etapes["GDELT par BigQuery, mise à jour courte (48 h)"]["if"] == "steps.relais.outputs.actif != '1'"
     assert etapes["Prévoir"]["if"] == "steps.relais.outputs.actif != '1'"
+    # bash -e (GitHub) : la lecture d'un marqueur inactif (code 1) ne doit pas arrêter l'étape
+    import subprocess
+    script = etapes["Relais du serveur en cours ?"]["run"]
+    assert "|| etat=$?" in script
     assert "serveur/relais_bot.sh" in Path("serveur/crontab").read_text()   # (ligne commentée tant que la relecture n est pas faite)
 
 

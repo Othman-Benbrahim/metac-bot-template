@@ -80,10 +80,13 @@ vu_age() { local v; v=$(cat "$VU" 2>/dev/null); case "$v" in ''|*[!0-9]*) v=0;; 
   # 1. Verrou obtenu : aucun relais ne tourne ici. Un marqueur encore actif sur main est donc orphelin (serveur
   #    redémarré, envoi raté) : on le clôt AVANT tout le reste (interrupteurs compris), pour rendre la main à GitHub.
   #    Un bot du relais encore vivant sans lanceur (ne devrait pas arriver : il meurt avec lui) est d'abord arrêté.
-  if pgrep -f "alphabet_bot.py --mode" >/dev/null 2>&1; then
+  #    Seuls les bots qui tournent dans l'arbre du relais sont visés (un bot lancé à la main ailleurs n'est pas touché).
+  orphelins() { for p in $(pgrep -f "alphabet_bot.py --mode" 2>/dev/null); do
+                  [ "$(readlink "/proc/$p/cwd" 2>/dev/null)" = "$ARBRE" ] && echo "$p"; done; }
+  if [ -n "$(orphelins)" ]; then
     echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) bot du relais orphelin : arrêt"
-    pkill -TERM -f "alphabet_bot.py --mode"; sleep 30; pkill -KILL -f "alphabet_bot.py --mode"; sleep 5
-    pgrep -f "alphabet_bot.py --mode" >/dev/null 2>&1 && { echo "bot orphelin impossible à arrêter : marqueur laissé"; exit 1; }
+    kill -TERM $(orphelins) 2>/dev/null; sleep 30; kill -KILL $(orphelins) 2>/dev/null; sleep 5
+    [ -n "$(orphelins)" ] && { echo "bot orphelin impossible à arrêter : marqueur laissé"; exit 1; }
   fi
   ( cd "$MARQ" && git rebase --abort 2>/dev/null; cd "$MARQ" && lire_main && git reset -q --hard FETCH_HEAD \
     && python3 relais_bot.py actif >/dev/null ) && { echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) marqueur orphelin clos"; marqueur fin; }
@@ -107,6 +110,7 @@ vu_age() { local v; v=$(cat "$VU" 2>/dev/null); case "$v" in ''|*[!0-9]*) v=0;; 
     fi
   fi
   lire_main && git reset -q --hard FETCH_HEAD || { echo "mise à jour du code impossible"; exit 1; }
+  git clean -fdq -- registre 2>/dev/null || true     # restes non suivis d'un bot arrêté en cours de route
   uv sync --locked -q </dev/null || exit 1
   export LITELLM_LOCAL_MODEL_COST_MAP=True
 

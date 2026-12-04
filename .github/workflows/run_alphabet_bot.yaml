@@ -58,7 +58,9 @@ jobs:
               { [ "$code" = 200 ] || [ "$code" = 404 ]; } && break
               sleep 10
             done
-            etat=1; [ "$code" = 200 ] && { python relais_bot.py actif --fichier /tmp/relais-bot.json; etat=$?; }
+            # (bash -e : un code non nul ne doit pas arrêter l'étape ; relecture du 4 déc.)
+            etat=1
+            if [ "$code" = 200 ]; then etat=0; python relais_bot.py actif --fichier /tmp/relais-bot.json || etat=$?; fi
             if [ "$code" = 200 ] && [ "$etat" != 1 ]; then      # actif (0) ou illisible (autre) : on ne prévoit pas
               echo "actif=1" >> "$GITHUB_OUTPUT"
               echo "::notice::Relais du serveur Oracle en cours (ou marqueur illisible) : ce passage ne prévoit pas."

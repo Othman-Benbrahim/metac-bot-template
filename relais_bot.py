@@ -237,12 +237,16 @@ def lancer_bot(mode: str) -> int:
     import time
     chemin = os.environ.get("RELAIS_VU")
     e = environnement_du_bot(dict(os.environ))
+    lanceur = os.getpid()
+
     def mourir_avec_le_lanceur():           # relecture du 4 déc. : le bot ne survit jamais à son lanceur (Linux)
         try:
             import ctypes
             ctypes.CDLL("libc.so.6", use_errno=True).prctl(1, signal.SIGKILL)   # PR_SET_PDEATHSIG
         except Exception:
             pass
+        if os.getppid() != lanceur:         # lanceur mort avant prctl : ne pas démarrer
+            os._exit(1)
     # Le bot NE garde PAS le verrou du relais : si toute la chaîne de lancement mourait sans lui, le tour suivant
     # (au plus 15 min) le trouverait et l'arrêterait avant de clore le marqueur (serveur/relais_bot.sh, étape 1),
     # donc avant que le marqueur (30 min) n'expire.
