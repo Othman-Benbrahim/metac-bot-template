@@ -29,17 +29,20 @@ jobs:
         env:
           HOTE: ${{ secrets.ORACLE_HOTE }}
           TOUS: ${{ toJSON(secrets) }}
+          VARIABLES: ${{ toJSON(vars) }}
         run: |
           # Toutes les clés d'API, sauf l'accès au serveur lui-même et le jeton temporaire de GitHub.
+          # 2026-12-04 : les VARIABLES GitHub aussi (GCP_PROJET, HF_DATASET, ALPHABET_*, identifiants rangés en variables) ;
+          # un secret et une variable de même nom : le secret l'emporte (comme « secrets.X || vars.X » des workflows).
           python3 - > ~/env_serveur <<'PY'
           import json, os, shlex
           exclus = {"ORACLE_CLE_SSH", "ORACLE_HOTE", "github_token", "GITHUB_TOKEN"}
-          s = json.loads(os.environ["TOUS"])
-          for k in sorted(s):
-              if k not in exclus and s[k]:
-                  print(f"export {k}={shlex.quote(s[k])}")
+          tout = {**json.loads(os.environ.get("VARIABLES") or "{}"), **json.loads(os.environ["TOUS"])}
+          for k in sorted(tout):
+              if k not in exclus and tout[k]:
+                  print(f"export {k}={shlex.quote(str(tout[k]))}")
           PY
-          echo "clés préparées : $(grep -c '^export ' ~/env_serveur)"
+          echo "clés et variables préparées : $(grep -c '^export ' ~/env_serveur)"
           ssh -i ~/.ssh/oracle -o StrictHostKeyChecking=accept-new ubuntu@"$HOTE" \
             'umask 077; mkdir -p ~/alphabet/secrets; chmod 700 ~/alphabet/secrets; cat > ~/alphabet/secrets/env; chmod 600 ~/alphabet/secrets/env' < ~/env_serveur
           rm -f ~/env_serveur
