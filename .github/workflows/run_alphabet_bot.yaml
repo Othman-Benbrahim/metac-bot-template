@@ -66,7 +66,17 @@ jobs:
           path: cache/recherche-tournoi
           key: recherche-tournoi-${{ github.run_id }}
           restore-keys: recherche-tournoi-
+      - name: Relais du serveur en cours ?
+        # 2026-12-04 (harnais) : si le serveur Oracle a pris le relais du bot (registre/relais-bot.json actif), ce passage
+        # ne prévoit pas (jamais de double prévision). Le mode test_questions (espace de test) n'est pas concerné.
+        id: relais
+        run: |
+          if [ "${{ github.event.inputs.mode }}" != "test_questions" ] && python relais_bot.py actif; then
+            echo "actif=1" >> "$GITHUB_OUTPUT"
+            echo "::notice::Relais du serveur Oracle en cours : ce passage ne prévoit pas."
+          fi
       - name: Prévoir
+        if: steps.relais.outputs.actif != '1'
         # 0.9.6 : un vrai blocage s'arrête ici, et l'étape « Enregistrer le registre » (if: always()) garde ce qui a été
         # écrit. Un passage de test complet (exploratoire, non binaires) prend 30 à 50 minutes : ne pas l'annuler.
         timeout-minutes: 120

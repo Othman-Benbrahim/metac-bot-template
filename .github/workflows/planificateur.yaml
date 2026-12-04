@@ -6,13 +6,10 @@ name: Planificateur de nuit (collectes quotidiennes)
 # 0.10.485 (décision de l'auteur, 2026-11-24, 10 h 23) : GitHub a déclenché le planificateur jusqu'à 8 h en retard (6 h 01
 # la nuit du 24 novembre, 45 minutes de nuit restantes) ; trois démarrages de plus dans la nuit (1 h, 3 h, 5 h, heure de
 # Paris). Un planificateur qui en trouve un autre en cours s'arrête aussitôt.
+# 2026-12-04 : ARCHIVÉ. Ses collectes et son orchestration tournent sur le serveur Oracle (serveur/crontab) ; la veille
+# d'articles a son propre horaire. Horaires retirés ; lancement à la main seulement, en secours. planificateur.py reste
+# utilisé par le veilleur (classe Github).
 on:
-  schedule:
-    - cron: "53 20 * * *"
-    - cron: "53 22 * * *"
-    - cron: "0 0 * * *"
-    - cron: "0 2 * * *"
-    - cron: "0 4 * * *"
   workflow_dispatch:
 
 concurrency:

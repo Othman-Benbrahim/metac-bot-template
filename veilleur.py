@@ -45,6 +45,22 @@ def bot_occupe(gh: Github) -> bool:
     return any(x.get("path", "").endswith(BOT) for x in gh.en_cours())
 
 
+def relais_serveur_actif(gh: Github) -> bool:
+    """2026-12-04 : le serveur Oracle a pris le relais du bot (marqueur registre/relais-bot.json sur main, relais_bot.py) ;
+    le veilleur ne lance pas le bot pendant ce temps (jamais de double prévision). Marqueur illisible : inactif."""
+    import relais_bot
+    try:
+        r = gh.c.get(f"https://api.github.com/repos/{relais_bot.DEPOT}/contents/{relais_bot.MARQUEUR.as_posix()}",
+                     params={"ref": "main"}, headers={"Accept": "application/vnd.github.raw+json"})
+        if r.status_code == 404:
+            return False
+        r.raise_for_status()
+        return relais_bot.marqueur_actif(relais_bot.lire_marqueur(r.text))
+    except Exception as e:
+        print(f"::warning::marqueur du relais illisible ({type(e).__name__}) : considéré inactif", flush=True)
+        return False
+
+
 def principal(essai: bool) -> int:
     jeton = os.environ.get("GITHUB_TOKEN")
     if not jeton or not os.environ.get("METACULUS_TOKEN"):
@@ -70,6 +86,8 @@ def principal(essai: bool) -> int:
         if a_lancer and not essai:
             if bot_occupe(gh):
                 print("   le bot tourne déjà ; nouvel examen au prochain tour", flush=True)
+            elif relais_serveur_actif(gh):
+                print("   le serveur Oracle a pris le relais du bot ; nouvel examen au prochain tour", flush=True)
             else:
                 gh.lancer(BOT, {"mode": a_lancer[0], "max_questions": "0"})
                 lances.append(f"{t:%H:%M} {a_lancer[0]} ({n[a_lancer[0]]} question(s))")

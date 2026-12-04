@@ -1,0 +1,87 @@
+"""Harnais du bot (2026-12-04) : GitHub d'abord, le serveur en relais, jamais de double prévision."""
+from datetime import datetime, timedelta, timezone
+from types import SimpleNamespace as Q
+
+import relais_bot as rb
+
+T = datetime(2026, 12, 4, 12, 0, tzinfo=timezone.utc)
+
+
+def test_en_attente_laisse_le_temps_a_github():
+    qs = [Q(already_forecasted=False, open_time=T - timedelta(minutes=50)),     # en attente
+          Q(already_forecasted=False, open_time=T - timedelta(minutes=20)),     # trop récente : GitHub a le temps
+          Q(already_forecasted=True, open_time=T - timedelta(hours=2)),         # déjà prévue
+          Q(already_forecasted=False, open_time=None),
+          Q(already_forecasted=False, open_time=(T - timedelta(hours=1)).replace(tzinfo=None))]
+    assert rb.en_attente(qs, T) == 2
+
+
+def test_decider():
+    assert rb.decider({"minibench": 0, "tournament": 0}, False) == ""
+    assert rb.decider({"minibench": 2, "tournament": 1}, True) == ""           # GitHub s'en charge
+    assert rb.decider({"minibench": 2, "tournament": 1}, False) == "minibench"
+    assert rb.decider({"minibench": 0, "tournament": 3}, None) == "tournament"  # GitHub injoignable : relais
+
+
+def test_marqueur(tmp_path, monkeypatch):
+    monkeypatch.setattr(rb, "MARQUEUR", tmp_path / "relais-bot.json")
+    m = rb.marquer("debut", "minibench", T)
+    assert rb.marqueur_actif(m, T + timedelta(minutes=30))
+    assert not rb.marqueur_actif(m, T + timedelta(minutes=151))               # relais planté : GitHub reprend la main
+    m = rb.marquer("fin", t=T + timedelta(minutes=40))
+    assert not rb.marqueur_actif(m, T + timedelta(minutes=41))
+    assert not rb.marqueur_actif(rb.lire_marqueur("illisible"), T)
+    assert not rb.marqueur_actif({}, T)
+
+
+def test_github_bot_actif():
+    class R:
+        def __init__(self, n):
+            self.n = n
+
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return {"total_count": self.n, "workflow_runs": [{}] * self.n}
+
+    class C:
+        def __init__(self, statut_actif=None, erreur=False):
+            self.s, self.e = statut_actif, erreur
+
+        def get(self, url, params):
+            if self.e:
+                raise OSError("réseau")
+            assert url.endswith("/actions/workflows/run_alphabet_bot.yaml/runs")
+            return R(1 if params["status"] == self.s else 0)
+    assert rb.github_bot_actif(C("queued")) is True
+    assert rb.github_bot_actif(C(None)) is False
+    assert rb.github_bot_actif(C(erreur=True)) is None
+
+
+def test_veilleur_respecte_le_marqueur(monkeypatch):
+    import json
+    import veilleur
+
+    class R:
+        def __init__(self, code, texte=""):
+            self.status_code, self.text = code, texte
+
+        def raise_for_status(self):
+            if self.status_code >= 400:
+                raise OSError(self.status_code)
+    actif = json.dumps({"debut": datetime.now(timezone.utc).isoformat(), "mode": "minibench", "fin": None})
+    for reponse, attendu in ((R(200, actif), True), (R(404), False), (R(500), False),
+                             (R(200, json.dumps({"debut": "2026-01-01T00:00:00+00:00", "fin": None})), False)):
+        gh = Q(c=Q(get=lambda *a, r=reponse, **k: r))
+        assert veilleur.relais_serveur_actif(gh) is attendu
+
+
+def test_workflow_et_crontab():
+    from pathlib import Path
+    import yaml
+    w = yaml.safe_load(Path(".github/workflows/run_alphabet_bot.yaml").read_text())
+    etapes = {e.get("name"): e for e in w["jobs"]["prevoir"]["steps"]}
+    assert "relais_bot.py actif" in etapes["Relais du serveur en cours ?"]["run"]
+    assert etapes["Prévoir"]["if"] == "steps.relais.outputs.actif != '1'"
+    assert "serveur/relais_bot.sh" in Path("serveur/crontab").read_text()

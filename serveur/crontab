@@ -75,3 +75,7 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 5 4 * * 1     bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh lecture_cartes
 50 */3 * * *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh sante_modeles
 17 2 1 * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh publier_hugging_face
+
+# 2026-12-04 : harnais du bot. GitHub lance le bot (veilleur) ; le serveur ne prend le relais que si une question reste
+# 45 minutes sans prévision sans passage GitHub en cours (relais_bot.py, serveur/relais_bot.sh ; propre verrou).
+7,22,37,52 * * * *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/relais_bot.sh

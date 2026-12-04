@@ -5,7 +5,14 @@ name: Veille d'articles
 # assigné à l'auteur les liste (notification GitHub par e-mail). Rien n'entre dans le bot.
 
 on:
-  # 0.10.246 : lancée la nuit par le planificateur (planificateur.yaml)
+  # 0.10.246 : lancée la nuit par le planificateur (planificateur.yaml).
+  # 2026-12-04 : horaire propre (le planificateur est archivé, toutes ses autres tâches sont sur le serveur Oracle).
+  # Reste sur GitHub : elle ouvre un ticket avec le jeton GitHub. Le groupe ci-dessous la fait attendre la fin des bancs.
+  # Deux horaires : le second rattrape le premier si GitHub le saute ; il ne fait rien si la veille a déjà été
+  # enregistrée dans les 12 dernières heures (pas de second ticket).
+  schedule:
+    - cron: "37 23 * * *"
+    - cron: "37 4 * * *"
   workflow_dispatch:
     inputs:
       jours:
@@ -26,14 +33,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - name: Déjà faite dans les 12 dernières heures ?
+        id: deja
+        if: github.event_name == 'schedule'
+        run: |
+          d=$(git log -1 --format=%ct -- veille 2>/dev/null || echo 0)
+          if [ $(( $(date +%s) - ${d:-0} )) -lt 43200 ]; then echo "oui=1" >> "$GITHUB_OUTPUT"; echo "veille déjà faite : rien à faire"; fi
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
       - name: Trier les articles
+        if: steps.deja.outputs.oui != '1'
         run: python veille_articles.py --jours "${{ github.event.inputs.jours || '2' }}"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Ouvrir le ticket
+        if: steps.deja.outputs.oui != '1'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -52,6 +69,7 @@ jobs:
               || echo "::warning::Ticket non créé (onglet Issues désactivé ?) : la liste reste dans $f"
           fi
       - name: Enregistrer
+        if: steps.deja.outputs.oui != '1'
         run: |
           if [ -n "$(git status --porcelain veille)" ]; then
             git config user.name "alphabet-bot"
