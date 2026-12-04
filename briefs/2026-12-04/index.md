@@ -1,0 +1,18 @@
+# Briefs du 2026-12-04
+
+- [laffaire-jensen-huang-peut-elle-mener-a-la-destitution-de-tr](laffaire-jensen-huang-peut-elle-mener-a-la-destitution-de-tr.md) (openrouter/openai/gpt-oss-120b)
+- [us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave](us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave.md) (openrouter/openai/gpt-oss-120b)
+- [hong-kongs-free-ai-cyber-checks-draw-100-applicants-but-othe](hong-kongs-free-ai-cyber-checks-draw-100-applicants-but-othe.md) (openrouter/openai/gpt-oss-120b)
+- [russian-foreign-minister-ruled-out-talks-with-macron-and-bur](russian-foreign-minister-ruled-out-talks-with-macron-and-bur.md) (openrouter/openai/gpt-oss-120b)
+- [bresil-menace-de-quitter-mercosur-si-l-argentine-et-l-urugua](bresil-menace-de-quitter-mercosur-si-l-argentine-et-l-urugua.md) (mistral/mistral-small-latest)
+- [la-cour-supreme-du-pakistan-condamne-les-emplois-temporaires](la-cour-supreme-du-pakistan-condamne-les-emplois-temporaires.md) (mistral/mistral-small-latest)
+- [des-deputes-israeliens-negocient-avec-eisenkot-apres-une-ten](des-deputes-israeliens-negocient-avec-eisenkot-apres-une-ten.md) (mistral/mistral-small-latest)
+- [albanias-recent-protests-sparked-misleading-claims-cross-bor](albanias-recent-protests-sparked-misleading-claims-cross-bor.md) (openrouter/openai/gpt-oss-120b)
+- [russia-west-tensions-stronger-than-during-cuban-missile-cris](russia-west-tensions-stronger-than-during-cuban-missile-cris.md) (openrouter/openai/gpt-oss-120b)
+- [russie-intensifie-les-frappes-sur-les-civils-ukrainiens-en-h](russie-intensifie-les-frappes-sur-les-civils-ukrainiens-en-h.md) (mistral/mistral-small-latest)
+- [uk-moves-forward-on-ransomware-ban-waters-down-reporting-req](uk-moves-forward-on-ransomware-ban-waters-down-reporting-req.md) (openrouter/openai/gpt-oss-120b)
+- [senegal-pascal-ndeye-plaide-pour-une-approche-multisectoriel](senegal-pascal-ndeye-plaide-pour-une-approche-multisectoriel.md) (openrouter/openai/gpt-oss-120b)
+- [the-myth-of-the-shutdownproof-satellite-network](the-myth-of-the-shutdownproof-satellite-network.md) (openrouter/openai/gpt-oss-120b)
+- [une-universite-belge-valide-le-diplome-d-imamoglu-face-a-une](une-universite-belge-valide-le-diplome-d-imamoglu-face-a-une.md) (mistral/mistral-small-latest)
+- [nato-cyberdefense-spending-rises-10x-as-ai-threats-grow-offi](nato-cyberdefense-spending-rises-10x-as-ai-threats-grow-offi.md) (openrouter/openai/gpt-oss-120b)
+- [clashes-in-beirut-as-hezbollah-protests-enter-third-day](clashes-in-beirut-as-hezbollah-protests-enter-third-day.md) (openrouter/openai/gpt-oss-120b)

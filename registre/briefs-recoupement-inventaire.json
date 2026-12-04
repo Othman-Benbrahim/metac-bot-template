@@ -1,25 +1,29 @@
 {
- "genere_le": "2026-12-02",
+ "genere_le": "2026-12-04",
  "compartiments_sans_serie": [
   [
    "dirigeants-elus:executifs",
-   13
+   14
   ],
   [
    "politique-interieure:gouvernement",
-   10
+   11
   ],
   [
    "politique-interieure:contestation",
-   7
+   9
   ],
   [
    "militaire:forces",
-   7
+   8
   ],
   [
    "monnaie-pouvoir:sanctions_financieres",
    6
+  ],
+  [
+   "militaire:technologies",
+   5
   ],
   [
    "partis-politiques:systemes_partisans",
@@ -34,15 +38,11 @@
    5
   ],
   [
-   "information-cyber:cyber",
+   "securite-publique:alertes",
    5
   ],
   [
    "economie-entreprises:entreprises",
-   4
-  ],
-  [
-   "militaire:technologies",
    4
   ],
   [
@@ -58,7 +58,7 @@
    4
   ],
   [
-   "securite-publique:alertes",
+   "dirigeants-elus:diplomatie_personnelle",
    4
   ],
   [
@@ -70,11 +70,11 @@
    3
   ],
   [
-   "sciences-techniques:attentes",
+   "militaire:alliances",
    3
   ],
   [
-   "dirigeants-elus:diplomatie_personnelle",
+   "sciences-techniques:attentes",
    3
   ],
   [
@@ -86,11 +86,27 @@
    3
   ],
   [
+   "asie-du-sud:pakistan_interieur",
+   3
+  ],
+  [
+   "infrastructures-critiques:attaques",
+   3
+  ],
+  [
+   "militaire:bases_projection",
+   3
+  ],
+  [
    "surveillance-espionnage:biometrie",
    2
   ],
   [
    "medias-diffusion:plateformes_sociales",
+   2
+  ],
+  [
+   "economie-entreprises:regles_sectorielles",
    2
   ],
   [
@@ -106,11 +122,11 @@
    2
   ],
   [
-   "militaire:alliances",
+   "securite-europeenne:otan_ue",
    2
   ],
   [
-   "securite-europeenne:otan_ue",
+   "sciences-techniques:recherche",
    2
   ],
   [
@@ -130,14 +146,6 @@
    2
   ],
   [
-   "asie-du-sud:pakistan_interieur",
-   2
-  ],
-  [
-   "infrastructures-critiques:attaques",
-   2
-  ],
-  [
    "information-cyber:recits",
    1
   ],
@@ -147,10 +155,6 @@
   ],
   [
    "surveillance-espionnage:industrie_intrusion",
-   1
-  ],
-  [
-   "economie-entreprises:regles_sectorielles",
    1
   ],
   [
@@ -166,15 +170,7 @@
    1
   ],
   [
-   "sciences-techniques:recherche",
-   1
-  ],
-  [
    "economie-chinoise:politique_monetaire",
-   1
-  ],
-  [
-   "epidemies:malades",
    1
   ],
   [
@@ -210,7 +206,11 @@
    1
   ],
   [
-   "militaire:bases_projection",
+   "corruption:grande_corruption",
+   1
+  ],
+  [
+   "dirigeants-elus:ministres",
    1
   ]
  ]

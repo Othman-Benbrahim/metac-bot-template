@@ -60,10 +60,10 @@
 "adaptateur": "recit_russe:MD",
 "source": "articles des médias d'État russes sur la Moldavie",
 "date": "2026-11-25",
-"valeur": 0.0,
+"valeur": 1.0,
 "age_jours": 0,
-"variation": 0.0,
-"z": 0.0,
+"variation": -10.0,
+"z": -1.69,
 "anormal": false
 }
 ]
@@ -598,7 +598,34 @@
 "compartiments": [
 {
 "compartiment": "information-cyber:cyber",
-"series": [],
+"series": [
+{
+"adaptateur": "cyber_kev",
+"source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+"date": "2026-11-26",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": -10.0
+},
+{
+"adaptateur": "cyber_kev:rancongiciel",
+"source": "failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)",
+"date": "2026-11-26",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0
+},
+{
+"adaptateur": "cyber_nvd",
+"source": "failles publiées par mois (NVD du NIST, API 2.0)",
+"date": "2026-11-01",
+"valeur": 17750.0,
+"age_jours": 25,
+"variation": 269.0,
+"z": 0.42,
+"anormal": false
+}
+],
 "attention": []
 },
 {
@@ -1092,10 +1119,10 @@
 {
 "adaptateur": "certificats",
 "source": "nouveaux certificats des laboratoires d'IA (Cert Spotter)",
-"date": "2026-11-26",
-"valeur": 1.0,
-"age_jours": 1,
-"variation": 1.0
+"date": "2026-11-27",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": -1.0
 }
 ],
 "attention": []
@@ -1207,7 +1234,16 @@
 "compartiments": [
 {
 "compartiment": "epidemies:malades",
-"series": [],
+"series": [
+{
+"adaptateur": "rougeole",
+"source": "cas de rougeole cumulés de l'année aux États-Unis (CDC, relevé hebdomadaire)",
+"date": "2026-11-24",
+"valeur": 6039.0,
+"age_jours": 3,
+"variation": 201.0
+}
+],
 "attention": []
 },
 {
@@ -2434,7 +2470,34 @@
 "compartiments": [
 {
 "compartiment": "information-cyber:cyber",
-"series": [],
+"series": [
+{
+"adaptateur": "cyber_kev",
+"source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+"date": "2026-11-30",
+"valeur": 2.0,
+"age_jours": 0,
+"variation": 2.0
+},
+{
+"adaptateur": "cyber_kev:rancongiciel",
+"source": "failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)",
+"date": "2026-11-30",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0
+},
+{
+"adaptateur": "cyber_nvd",
+"source": "failles publiées par mois (NVD du NIST, API 2.0)",
+"date": "2026-11-01",
+"valeur": 17750.0,
+"age_jours": 29,
+"variation": 269.0,
+"z": 0.42,
+"anormal": false
+}
+],
 "attention": []
 },
 {
@@ -2601,7 +2664,34 @@
 "compartiments": [
 {
 "compartiment": "information-cyber:cyber",
-"series": [],
+"series": [
+{
+"adaptateur": "cyber_kev",
+"source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+"date": "2026-12-01",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": -2.0
+},
+{
+"adaptateur": "cyber_kev:rancongiciel",
+"source": "failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)",
+"date": "2026-12-01",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0
+},
+{
+"adaptateur": "cyber_nvd",
+"source": "failles publiées par mois (NVD du NIST, API 2.0)",
+"date": "2026-11-01",
+"valeur": 17750.0,
+"age_jours": 30,
+"variation": 269.0,
+"z": 0.42,
+"anormal": false
+}
+],
 "attention": []
 },
 {
@@ -2791,12 +2881,12 @@
 {
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
-"date": "2026-11-01",
-"valeur": 9440.0,
-"age_jours": 30,
-"variation": -2919.0,
-"z": -0.72,
-"anormal": false
+"date": "2026-12-01",
+"valeur": 827.0,
+"age_jours": 0,
+"variation": -8613.0,
+"z": -2.2,
+"anormal": true
 }
 ],
 "attention": []
@@ -2971,11 +3061,11 @@
 {
 "adaptateur": "fred:DCOILBRENTEU",
 "source": "prix quotidien du Brent (FRED)",
-"date": "2026-11-24",
-"valeur": 91.8,
-"age_jours": 7,
-"variation": 0.5999999999999943,
-"z": 0.43,
+"date": "2026-12-01",
+"valeur": 98.28,
+"age_jours": 0,
+"variation": -0.8499999999999943,
+"z": -0.71,
 "anormal": false
 }
 ],
@@ -2985,11 +3075,7 @@
 "chiffres": [
 {
 "chiffre": "93 $",
-"verdict": "cohérent avec la série",
-"adaptateur": "fred:DCOILBRENTEU",
-"source": "prix quotidien du Brent (FRED)",
-"date": "2026-11-24",
-"valeur": 91.8
+"verdict": "non recoupable"
 },
 {
 "chiffre": "84,50 $",
@@ -3055,9 +3141,9 @@
 {
 "adaptateur": "feux:LB",
 "source": "feux actifs au Liban (FIRMS)",
-"date": "2026-11-30",
+"date": "2026-12-02",
 "valeur": 0.0,
-"age_jours": 2,
+"age_jours": 0,
 "variation": 0.0,
 "z": 0.0,
 "anormal": false
@@ -3065,11 +3151,11 @@
 {
 "adaptateur": "paire:IL:LB:force",
 "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-"date": "2026-11-30",
-"valeur": 0.0,
-"age_jours": 2,
-"variation": 0.0,
-"z": 0.0,
+"date": "2026-12-02",
+"valeur": 1.0,
+"age_jours": 0,
+"variation": -2.0,
+"z": -1.35,
 "anormal": false
 }
 ],
@@ -3115,6 +3201,14 @@
 "valeur": 2.0,
 "age_jours": 2,
 "variation": 2.0
+},
+{
+"adaptateur": "proces",
+"source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
+"date": "2026-11-01",
+"valeur": 7.0,
+"age_jours": 31,
+"variation": -17.0
 }
 ],
 "attention": []
@@ -3217,6 +3311,14 @@
 "valeur": 2.0,
 "age_jours": 2,
 "variation": 2.0
+},
+{
+"adaptateur": "proces",
+"source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
+"date": "2026-11-01",
+"valeur": 7.0,
+"age_jours": 31,
+"variation": -17.0
 }
 ],
 "attention": []
@@ -3270,7 +3372,34 @@
 "compartiments": [
 {
 "compartiment": "information-cyber:cyber",
-"series": [],
+"series": [
+{
+"adaptateur": "cyber_kev",
+"source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+"date": "2026-12-02",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0
+},
+{
+"adaptateur": "cyber_kev:rancongiciel",
+"source": "failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)",
+"date": "2026-12-02",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0
+},
+{
+"adaptateur": "cyber_nvd",
+"source": "failles publiées par mois (NVD du NIST, API 2.0)",
+"date": "2026-11-01",
+"valeur": 17750.0,
+"age_jours": 31,
+"variation": 269.0,
+"z": 0.42,
+"anormal": false
+}
+],
 "attention": []
 }
 ],
@@ -3319,9 +3448,9 @@
 "adaptateur": "congres",
 "source": "réunions de commission du Congrès par date prévue",
 "date": "2026-12-02",
-"valeur": 20.0,
+"valeur": 30.0,
 "age_jours": 0,
-"variation": -6.0
+"variation": 1.0
 }
 ],
 "attention": []
@@ -3340,7 +3469,34 @@
 "compartiments": [
 {
 "compartiment": "information-cyber:cyber",
-"series": [],
+"series": [
+{
+"adaptateur": "cyber_kev",
+"source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+"date": "2026-12-02",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0
+},
+{
+"adaptateur": "cyber_kev:rancongiciel",
+"source": "failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)",
+"date": "2026-12-02",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0
+},
+{
+"adaptateur": "cyber_nvd",
+"source": "failles publiées par mois (NVD du NIST, API 2.0)",
+"date": "2026-11-01",
+"valeur": 17750.0,
+"age_jours": 31,
+"variation": 269.0,
+"z": 0.42,
+"anormal": false
+}
+],
 "attention": []
 }
 ],
@@ -3398,21 +3554,21 @@
 {
 "adaptateur": "sanctions:IR",
 "source": "listes de sanctions (désignations visant l'Iran)",
-"date": "2026-11-23",
-"valeur": 30.0,
-"age_jours": 9,
-"variation": 26.0,
-"z": 2.92,
+"date": "2026-12-02",
+"valeur": 1.0,
+"age_jours": 0,
+"variation": -29.0,
+"z": -3.26,
 "anormal": true
 },
 {
 "adaptateur": "sanctions:RU",
 "source": "listes de sanctions (désignations visant la Russie)",
-"date": "2026-11-12",
-"valeur": 11.0,
-"age_jours": 20,
-"variation": 10.0,
-"z": 0.34,
+"date": "2026-12-02",
+"valeur": 17.0,
+"age_jours": 0,
+"variation": 6.0,
+"z": 0.19,
 "anormal": false
 },
 {
@@ -3438,5 +3594,476 @@
 "verdict": "non recoupable"
 }
 ]
+},
+"2026-12-04/laffaire-jensen-huang-peut-elle-mener-a-la-destitution-de-tr.md": {
+"jour": "2026-12-04",
+"url": "https://legrandcontinent.eu/fr/2026/12/03/laffaire-jensen-huang-peut-elle-mener-a-la-destitution-de-trump/",
+"compartiments": [
+{
+"compartiment": "politique-americaine:executif",
+"series": [
+{
+"adaptateur": "avions:US",
+"source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+"date": "2026-12-03",
+"valeur": 181.5,
+"age_jours": 1,
+"variation": 122.5,
+"z": 3.47,
+"anormal": true
+},
+{
+"adaptateur": "tfr:SECURITY",
+"source": "interdictions de survol de sécurité créées par jour (FAA)",
+"date": "2026-12-03",
+"valeur": 4.0,
+"age_jours": 1,
+"variation": 2.0,
+"z": 1.35,
+"anormal": false
+},
+{
+"adaptateur": "federal_register",
+"source": "textes déposés en inspection publique au Federal Register par jour",
+"date": "2026-12-03",
+"valeur": 110.0,
+"age_jours": 1,
+"variation": -9.0,
+"z": -0.11,
+"anormal": false
+}
+],
+"attention": []
+},
+{
+"compartiment": "corruption:grande_corruption",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-04/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave.md": {
+"jour": "2026-12-04",
+"url": "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss",
+"compartiments": [
+{
+"compartiment": "politique-americaine:executif",
+"series": [
+{
+"adaptateur": "avions:US",
+"source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+"date": "2026-12-03",
+"valeur": 181.5,
+"age_jours": 1,
+"variation": 122.5,
+"z": 3.47,
+"anormal": true
+},
+{
+"adaptateur": "tfr:SECURITY",
+"source": "interdictions de survol de sécurité créées par jour (FAA)",
+"date": "2026-12-03",
+"valeur": 4.0,
+"age_jours": 1,
+"variation": 2.0,
+"z": 1.35,
+"anormal": false
+},
+{
+"adaptateur": "federal_register",
+"source": "textes déposés en inspection publique au Federal Register par jour",
+"date": "2026-12-03",
+"valeur": 110.0,
+"age_jours": 1,
+"variation": -9.0,
+"z": -0.11,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-04/hong-kongs-free-ai-cyber-checks-draw-100-applicants-but-othe.md": {
+"jour": "2026-12-04",
+"url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376773/hong-kongs-free-ai-cyber-checks-draw-100-applicants-others-fear-flaws-will-show",
+"compartiments": [
+{
+"compartiment": "information-cyber:cyber",
+"series": [
+{
+"adaptateur": "cyber_kev",
+"source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+"date": "2026-12-04",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0
+},
+{
+"adaptateur": "cyber_kev:rancongiciel",
+"source": "failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)",
+"date": "2026-12-04",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0
+},
+{
+"adaptateur": "cyber_nvd",
+"source": "failles publiées par mois (NVD du NIST, API 2.0)",
+"date": "2026-11-01",
+"valeur": 17750.0,
+"age_jours": 33,
+"variation": 269.0,
+"z": 0.42,
+"anormal": false
+}
+],
+"attention": []
+},
+{
+"compartiment": "sciences-techniques:ia",
+"series": [
+{
+"adaptateur": "epoch:frontiere",
+"source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY ; série déjà collectée, ajoutée ici le 2026-11-25 d'après les priorités de ",
+"date": "2026-11-01",
+"valeur": 8.0,
+"age_jours": 33,
+"variation": -4.0,
+"z": -2.7,
+"anormal": true
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "plus de 100",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-04/russian-foreign-minister-ruled-out-talks-with-macron-and-bur.md": {
+"jour": "2026-12-04",
+"url": "https://meduza.io/en/news/2026/12/04/russian-foreign-minister-ruled-out-talks-with-macron-and-burnham-citing-a-fake-transcript-of-the-two-plotting-to-blockade-kaliningrad-and-crimea",
+"compartiments": [
+{
+"compartiment": "dirigeants-elus:ministres",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "militaire:bases_projection",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-04/bresil-menace-de-quitter-mercosur-si-l-argentine-et-l-urugua.md": {
+"jour": "2026-12-04",
+"url": "https://en.mercopress.com/2026/12/04/brazil-issues-ultimatum-to-mercosur-partners-on-the-eve-of-a-tense-presidential-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+"compartiments": [
+{
+"compartiment": "dirigeants-elus:diplomatie_personnelle",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-04/la-cour-supreme-du-pakistan-condamne-les-emplois-temporaires.md": {
+"jour": "2026-12-04",
+"url": "https://www.dawn.com/news/2048909/prolonged-ad-hoc-jobs-undermine-civil-service-sc",
+"compartiments": [
+{
+"compartiment": "asie-du-sud:pakistan_interieur",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "27 ans",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "1989",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-04/des-deputes-israeliens-negocient-avec-eisenkot-apres-une-ten.md": {
+"jour": "2026-12-04",
+"url": "https://www.thehindu.com/news/international/israeli-mps-enter-talks-with-eisenkot-after-their-leader-tried-to-veto-coalition/article71772378.ece",
+"compartiments": [
+{
+"compartiment": "politique-interieure:gouvernement",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "6 décembre 2026",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-04/albanias-recent-protests-sparked-misleading-claims-cross-bor.md": {
+"jour": "2026-12-04",
+"url": "https://globalvoices.org/2026/12/03/albanias-recent-protests-sparked-misleading-claims-cross-borders-and-screens/",
+"compartiments": [
+{
+"compartiment": "politique-interieure:contestation",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "securite-publique:alertes",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "107, 39, 201, 269, 35",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "9",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-04/russia-west-tensions-stronger-than-during-cuban-missile-cris.md": {
+"jour": "2026-12-04",
+"url": "https://tass.com/politics/2229201",
+"compartiments": [
+{
+"compartiment": "militaire:forces",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "militaire:bases_projection",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-04/russie-intensifie-les-frappes-sur-les-civils-ukrainiens-en-h.md": {
+"jour": "2026-12-04",
+"url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/",
+"compartiments": [
+{
+"compartiment": "dirigeants-elus:executifs",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "militaire:technologies",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-04/uk-moves-forward-on-ransomware-ban-waters-down-reporting-req.md": {
+"jour": "2026-12-04",
+"url": "https://therecord.media/ransomware-united-kingdom-ban",
+"compartiments": [
+{
+"compartiment": "information-cyber:cyber",
+"series": [
+{
+"adaptateur": "cyber_kev",
+"source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+"date": "2026-12-04",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0
+},
+{
+"adaptateur": "cyber_kev:rancongiciel",
+"source": "failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)",
+"date": "2026-12-04",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0
+},
+{
+"adaptateur": "cyber_nvd",
+"source": "failles publiées par mois (NVD du NIST, API 2.0)",
+"date": "2026-11-01",
+"valeur": 17750.0,
+"age_jours": 33,
+"variation": 269.0,
+"z": 0.42,
+"anormal": false
+}
+],
+"attention": []
+},
+{
+"compartiment": "infrastructures-critiques:attaques",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-04/senegal-pascal-ndeye-plaide-pour-une-approche-multisectoriel.md": {
+"jour": "2026-12-04",
+"url": "https://fr.allafrica.com/stories/202612030490.html",
+"compartiments": [],
+"chiffres": [
+{
+"chiffre": "500 000 euros (325 millions de FCfa)",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-04/the-myth-of-the-shutdownproof-satellite-network.md": {
+"jour": "2026-12-04",
+"url": "https://restofworld.org/2026/satellite-internet-starlink-shutdown/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+"compartiments": [
+{
+"compartiment": "sciences-techniques:recherche",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "economie-entreprises:regles_sectorielles",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "plus de 50",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "88 jours",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "plus de 2 500",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-04/une-universite-belge-valide-le-diplome-d-imamoglu-face-a-une.md": {
+"jour": "2026-12-04",
+"url": "https://www.occrp.org/en/news/belgian-university-backs-imamoglus-degree-amid-forgery-probe-and-backlash-in-turkey",
+"compartiments": [
+{
+"compartiment": "dirigeants-elus:mandats_succession",
+"series": [
+{
+"adaptateur": "successions:monde:changements",
+"source": "nouveaux chefs d'État ou de gouvernement par mois, monde, depuis 2012 (Wikidata ; reconductions exclues)",
+"date": "2026-11-15",
+"valeur": 3.0,
+"age_jours": 19,
+"variation": 1.0,
+"z": 0.34,
+"anormal": false
+},
+{
+"adaptateur": "successions:monde:anciennete:gouvernement",
+"source": "ancienneté médiane des chefs de gouvernement en poste, années, depuis 2012 (Wikidata)",
+"date": "2026-11-15",
+"valeur": 3.08,
+"age_jours": 19,
+"variation": 0.03000000000000025,
+"z": 0.0,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-04/nato-cyberdefense-spending-rises-10x-as-ai-threats-grow-offi.md": {
+"jour": "2026-12-04",
+"url": "https://www.defenseone.com/threats/2026/12/nato-cyberdefense-spending-ai/417523/",
+"compartiments": [
+{
+"compartiment": "militaire:alliances",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "sciences-techniques:ia",
+"series": [
+{
+"adaptateur": "epoch:frontiere",
+"source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY ; série déjà collectée, ajoutée ici le 2026-11-25 d'après les priorités de ",
+"date": "2026-11-01",
+"valeur": 8.0,
+"age_jours": 33,
+"variation": -4.0,
+"z": -2.7,
+"anormal": true
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "10",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "10 milliards",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-04/clashes-in-beirut-as-hezbollah-protests-enter-third-day.md": {
+"jour": "2026-12-04",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
+"compartiments": [
+{
+"compartiment": "guerre-levant:liban",
+"series": [
+{
+"adaptateur": "feux:LB",
+"source": "feux actifs au Liban (FIRMS)",
+"date": "2026-12-03",
+"valeur": 0.0,
+"age_jours": 1,
+"variation": 0.0,
+"z": 0.0,
+"anormal": false
+},
+{
+"adaptateur": "paire:IL:LB:force",
+"source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
+"date": "2026-12-02",
+"valeur": 1.0,
+"age_jours": 2,
+"variation": -2.0,
+"z": -1.35,
+"anormal": false
+}
+],
+"attention": []
+},
+{
+"compartiment": "politique-interieure:contestation",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
 }
 }
