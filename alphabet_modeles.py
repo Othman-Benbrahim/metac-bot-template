@@ -142,8 +142,8 @@ def installer_traceur() -> None:
                     e["entree"] += entree
                     e["sortie"] += sortie
                     e["cout_usd"] += float(cout or 0)
-                if fournisseur == "mistral":               # 2026-12-04 : plafond hebdomadaire de l'API Mistral
-                    garde_fournisseurs.noter_mistral(float(cout or 0))
+                if fournisseur == "mistral":               # 2026-12-04 : plafond mensuel de l'API Mistral
+                    garde_fournisseurs.noter_mistral(garde_fournisseurs.cout_prudent(cout, entree, sortie))
             except Exception:
                 pass
 

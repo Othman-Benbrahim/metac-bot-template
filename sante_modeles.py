@@ -31,6 +31,7 @@ def catalogue() -> list[str] | None:
 
 
 async def principal() -> int:
+    am.installer_traceur()                   # 2026-12-04 : compte la dépense Mistral des sondes (garde_fournisseurs)
     essais = []
     for role, var in am.ROLES.items():
         for m in am.suite_role(role, os.environ):

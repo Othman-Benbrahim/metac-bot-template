@@ -91,7 +91,11 @@ class AlphabetBot(FallTemplateBot2026):
             return "smart_searcher", r
         if isinstance(r, str) and r and r not in ("None", "no_research"):
             import alphabet_modeles as am
-            r = am.llm(r, temperature=0.1)                     # ex. « perplexity/sonar » donné en variable
+            try:
+                r = am.llm(r, temperature=0.1)                 # ex. « perplexity/sonar » donné en variable
+            except PermissionError as e:                       # 2026-12-04 : fournisseur coupé → pas de recherche web
+                logger.warning("chercheur %s refusé (%s) : recherche en mémoire seule", r, e)
+                return "memoire", None
         if isinstance(r, GeneralLlm):
             nom = GeneralLlm.to_model_name(r)
             # Un modèle « search » (gpt-4o-search-preview, perplexity/sonar…) interroge le web lui-même.
@@ -1117,9 +1121,14 @@ class LlmTenace(GeneralLlm):
         m_, k_ = am.adapter(model, kwargs)                # 0.10.101 : fournisseur (Azure Foundry, raisonnement)
         super().__init__(model=m_, **k_)
         self._secours, self._attentes, self._kw = list(secours), list(attentes), dict(kwargs)
+        self._demande = model
 
     async def invoke(self, prompt, system_prompt: str | None = None) -> str:
         import alphabet_modeles as am
+        import garde_fournisseurs
+        # 2026-12-04 : garde revérifiée à CHAQUE appel (le plafond Mistral peut être atteint en cours de passage) ;
+        # un refus n'est pas passager : l'appel échoue plutôt que de dépasser le crédit gratuit.
+        garde_fournisseurs.verifier(self._demande)
         try:
             return await super().invoke(prompt, system_prompt)
         except Exception as e:
@@ -1496,6 +1505,7 @@ if __name__ == "__main__":
     # 0.6.0 : les modèles ne sont sondés que s'il y a des questions ; le premier de chaque suite qui répond est gardé
     # pour tout le passage.
     import alphabet_modeles as am
+    am.installer_traceur()                       # 2026-12-04 : avant les sondes, pour compter leur dépense Mistral
     choix, essais = asyncio.run(am.choisir())
     for e_ in essais:
         print(f"{'✅' if e_['json_ok'] else '❌'}  {e_['role']} : {e_['modele']} ({e_['secondes']} s)"

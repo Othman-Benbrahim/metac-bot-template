@@ -9,7 +9,8 @@
   appel réussi (coût calculé par litellm, en dollars, compté tel quel en euros : le dollar valant moins que l'euro,
   l'erreur va dans le sens prudent) dans registre/mistral-depense.json, une ligne par mois. Le fichier est envoyé au
   dépôt par les tâches qui appellent Mistral (bot, briefs, santé des modèles), pour que GitHub et le serveur voient le
-  même compte. Les modèles Mistral servis par d'autres fournisseurs (Azure, passerelle) ne sont pas concernés.
+  même compte. Le bot revérifie le plafond avant chaque appel (LlmTenace) ; les appels lancés en même temps peuvent
+  encore le dépasser de quelques centimes (marge de 1 €). Les bancs lancés à la main ne sont pas comptés. Les modèles Mistral servis par d'autres fournisseurs (Azure, passerelle) ne sont pas concernés.
 """
 from __future__ import annotations
 
@@ -68,6 +69,20 @@ def verifier(modele: str, env=os.environ) -> None:
     ok, raison = autorise(modele, env)
     if not ok:
         raise PermissionError(f"{modele} : {raison}")
+
+
+# Prix prudents (tarif de Mistral Large, le plus cher des modèles servis) quand litellm ne connaît pas le modèle et rend
+# un coût nul : un modèle absent de sa table ne doit pas passer à 0.
+PRIX_PRUDENT_ENTREE = 2.0 / 1e6
+PRIX_PRUDENT_SORTIE = 6.0 / 1e6
+
+
+def cout_prudent(cout_usd, entree: int = 0, sortie: int = 0) -> float:
+    try:
+        c = float(cout_usd or 0)
+    except (TypeError, ValueError):
+        c = 0.0
+    return c if c > 0 else (entree or 0) * PRIX_PRUDENT_ENTREE + (sortie or 0) * PRIX_PRUDENT_SORTIE
 
 
 def noter_mistral(cout_usd: float, maintenant: datetime | None = None) -> None:

@@ -32,7 +32,8 @@ def test_adapter_refuse():
 
 
 def test_plafond_mistral_mensuel():
-    mois_suivant = datetime(2027, 1, 2, 8, tzinfo=timezone.utc)
+    auj = datetime.now(timezone.utc)
+    mois_suivant = datetime(auj.year + (auj.month == 12), auj.month % 12 + 1, 2, 8, tzinfo=timezone.utc)
     gf.noter_mistral(6.5)
     assert gf.autorise("mistral/mistral-small-latest", {})[0]
     gf.noter_mistral(0.6)
@@ -58,3 +59,30 @@ def test_relais_des_briefs_saute_openrouter(monkeypatch):
                               relais=[("openrouter/openai/gpt-oss-120b", "OPENROUTER_API_KEY"), ("gemini/g", None)],
                               appel=appel)
     assert modele == "gemini/g" and vus == ["gemini/g"]
+
+
+def test_cout_prudent_et_traceur():
+    assert gf.cout_prudent(0.5, 10, 10) == 0.5
+    assert abs(gf.cout_prudent(None, 1_000_000, 1_000_000) - 8.0) < 1e-9          # modèle inconnu : pas compté à 0
+    import asyncio
+    import litellm
+    am.installer_traceur()
+
+    async def un_appel():
+        await litellm.acompletion(model="mistral/mistral-small-latest", mock_response="ok",
+                                  messages=[{"role": "user", "content": "x"}])
+        for _ in range(30):                               # le rappel de succès arrive un peu après, dans la même boucle
+            if gf.depense_mistral() > 0:
+                break
+            await asyncio.sleep(0.1)
+    asyncio.run(un_appel())
+    assert gf.depense_mistral() > 0
+
+
+def test_tenace_reverifie_a_chaque_appel(monkeypatch):
+    import asyncio
+    import alphabet_bot as ab
+    llm = ab.LlmTenace("mistral/mistral-small-latest")
+    gf.noter_mistral(7.2)                                 # plafond atteint après la construction
+    with pytest.raises(PermissionError):
+        asyncio.run(llm.invoke("x"))

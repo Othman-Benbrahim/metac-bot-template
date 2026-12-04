@@ -253,11 +253,14 @@ def appeler(messages: list[dict], relais=None, appel=None) -> tuple[str, str]:
                 return r.choices[0].message.content or ""
             r = litellm.completion(model=m, messages=msgs, temperature=0.2, max_tokens=4000, timeout=120,
                                    **({"extra_body": extra} if extra else {}))
-            if garde_fournisseurs.mistral_direct(m):     # 2026-12-04 : plafond hebdomadaire de l'API Mistral
+            if garde_fournisseurs.mistral_direct(m):     # 2026-12-04 : plafond mensuel de l'API Mistral
                 try:
-                    garde_fournisseurs.noter_mistral(litellm.completion_cost(completion_response=r))
+                    c = litellm.completion_cost(completion_response=r)
                 except Exception:
-                    pass
+                    c = 0
+                u = getattr(r, "usage", None)
+                garde_fournisseurs.noter_mistral(garde_fournisseurs.cout_prudent(
+                    c, getattr(u, "prompt_tokens", 0) or 0, getattr(u, "completion_tokens", 0) or 0))
             return r.choices[0].message.content or ""
     ordre = relais or [(m.strip(), None) for m in os.environ.get("BRIEF_MODELES", "").split(",") if m.strip()] or RELAIS
     erreurs = []
