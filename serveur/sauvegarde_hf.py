@@ -1,0 +1,143 @@
+"""Sauvegarde des DONNÉES du bot sur Hugging Face, chaque nuit, depuis le serveur Oracle (2026-12-04, décision de
+l'auteur, 19 h 55 : « une sauvegarde des informations importantes, régulièrement, sur un dossier Hugging Face ; pas de
+code mais les répertoires de data ; une mise en forme compatible si on réinstalle le serveur »).
+
+- Dépôt de données PRIVÉ de l'auteur (variable HF_SAUVEGARDE, « compte/nom »), jeton HF_TOKEN. Le dépôt doit déjà
+  exister et être privé : s'il est public, RIEN n'est envoyé.
+- Contenu, même arborescence que le dépôt du bot (restauration : télécharger ces dossiers à la racine d'un clone) :
+  registre/, briefs/, ecosystemes/, donnees/, veille/ ; et, à part, serveur/journaux/ (journaux des tâches) et
+  serveur/etat/ (petits fichiers d'état du relais). JAMAIS de code, JAMAIS le fichier des clés (~/alphabet/secrets).
+- Seuls les fichiers modifiés sont envoyés (Hugging Face compare les empreintes) ; l'historique des versions du dépôt
+  permet de revenir à une sauvegarde antérieure si la dernière est abîmée.
+- Écrit registre/sauvegarde-hf.json (date, nombre et taille des fichiers, état) pour la page Metaculus.
+    python serveur/sauvegarde_hf.py
+"""
+from __future__ import annotations
+
+import json
+import os
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+DOSSIERS = ("registre", "briefs", "ecosystemes", "donnees", "veille")
+BASE = Path.home() / "alphabet"
+SERVEUR = {"journaux": BASE / "journaux", "etat": BASE}           # etat : seulement les fichiers relais-*
+ETAT_MOTIF = "relais-*"
+EXCLUS = ["**/.git/**", "**/__pycache__/**", "*.lock", "*.tmp", "**/secrets/**", "env", "**/env", ".env", "**/.env"]
+SORTIE = Path("registre") / "sauvegarde-hf.json"
+
+LISEZMOI = """# Sauvegarde des données du bot alphabet situationnel (PRIVÉE)
+
+Copie, chaque nuit, des dossiers de DONNÉES du dépôt du bot (pas de code, pas de clés), dans la même arborescence :
+`registre/`, `briefs/`, `ecosystemes/`, `donnees/`, `veille/`. Le dossier `serveur/` contient les journaux des tâches
+du serveur Oracle et les petits fichiers d'état du relais du bot.
+
+## Restaurer après une réinstallation du serveur
+1. Réinstaller le serveur (workflow « Serveur Oracle : installer ») : le code revient du dépôt GitHub.
+2. Si le registre du dépôt GitHub est perdu ou abîmé, télécharger ce jeu de données puis copier ses dossiers à la
+   racine du clone, par exemple :
+   `huggingface-cli download {depot} --repo-type dataset --local-dir sauvegarde`
+   puis `cp -r sauvegarde/registre sauvegarde/briefs sauvegarde/ecosystemes sauvegarde/donnees sauvegarde/veille ~/alphabet/metac-bot-template/`
+3. Les journaux (`serveur/journaux/`) se recopient dans `~/alphabet/journaux/` si on veut garder l'historique.
+4. Une version antérieure : onglet « Files and versions », historique des commits (ou `--revision <commit>`).
+
+Dernière sauvegarde : {date} UTC.
+"""
+
+
+def secrets_connus() -> list[str]:
+    """Valeurs du fichier des clés du serveur (lignes « export NOM=valeur ») : masquées dans les journaux envoyés."""
+    import shlex
+    vals = []
+    f = BASE / "secrets" / "env"
+    try:
+        for ligne in f.read_text(encoding="utf-8").splitlines():
+            if ligne.startswith("export ") and "=" in ligne:
+                v = ligne.split("=", 1)[1]
+                try:
+                    v = shlex.split(v)[0] if v else ""
+                except ValueError:
+                    pass
+                if len(v) >= 8:
+                    vals.append(v)
+    except OSError:
+        pass
+    return sorted(set(vals), key=len, reverse=True)
+
+
+def journaux_masques(dest: Path) -> Path:
+    """Copie des journaux avec toute valeur de clé remplacée par [masqué] (un journal peut citer une adresse ou un
+    jeton par erreur ; rien de secret ne quitte le serveur)."""
+    vals = secrets_connus()
+    dest.mkdir(parents=True, exist_ok=True)
+    for f in SERVEUR["journaux"].glob("*"):
+        if f.is_file():
+            t = f.read_text(encoding="utf-8", errors="replace")
+            for v in vals:
+                t = t.replace(v, "[masqué]")
+            (dest / f.name).write_text(t, encoding="utf-8")
+    return dest
+
+
+def taille(chemins: list[Path]) -> tuple[int, int]:
+    n = o = 0
+    for c in chemins:
+        for f in (c.rglob("*") if c.is_dir() else [c]):
+            if f.is_file() and ".git" not in f.parts:
+                n, o = n + 1, o + f.stat().st_size
+    return n, o
+
+
+def ecrire(etat: dict) -> None:
+    SORTIE.parent.mkdir(parents=True, exist_ok=True)
+    SORTIE.write_text(json.dumps(etat, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def principal() -> int:
+    maintenant = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+    jeton, depot = os.environ.get("HF_TOKEN"), os.environ.get("HF_SAUVEGARDE")
+    if not jeton or not depot:
+        print("HF_TOKEN ou HF_SAUVEGARDE absent : pas de sauvegarde")
+        ecrire({"date": maintenant, "etat": "non configurée"})
+        return 0
+    from huggingface_hub import HfApi, CommitOperationAdd
+    api = HfApi(token=jeton)
+    try:
+        info = api.repo_info(depot, repo_type="dataset")
+    except Exception as e:
+        print(f"::error::dépôt {depot} introuvable ou inaccessible ({type(e).__name__}) : pas de sauvegarde")
+        ecrire({"date": maintenant, "etat": "échec", "raison": "dépôt inaccessible"})
+        return 1
+    if not getattr(info, "private", False):
+        print(f"::error::le dépôt {depot} n'est PAS privé : rien n'est envoyé")
+        ecrire({"date": maintenant, "etat": "échec", "raison": "dépôt non privé"})
+        return 1
+    presents = [Path(d) for d in DOSSIERS if Path(d).is_dir()]
+    n, o = taille(presents)
+    try:
+        for d in presents:
+            api.upload_folder(folder_path=str(d), path_in_repo=d.name, repo_id=depot, repo_type="dataset",
+                              ignore_patterns=EXCLUS, commit_message=f"sauvegarde {d.name} du {maintenant}")
+        if SERVEUR["journaux"].is_dir():
+            import tempfile
+            with tempfile.TemporaryDirectory() as tmp:
+                api.upload_folder(folder_path=str(journaux_masques(Path(tmp) / "journaux")), path_in_repo="serveur/journaux",
+                                  repo_id=depot, repo_type="dataset", ignore_patterns=EXCLUS,
+                                  commit_message=f"sauvegarde des journaux du serveur du {maintenant}")
+        ops = [CommitOperationAdd(path_in_repo=f"serveur/etat/{f.name}", path_or_fileobj=str(f))
+               for f in sorted(SERVEUR["etat"].glob(ETAT_MOTIF)) if f.is_file() and not f.name.endswith(".tmp")]
+        ops.append(CommitOperationAdd(path_in_repo="LISEZMOI.md",
+                                      path_or_fileobj=LISEZMOI.format(depot=depot, date=maintenant).encode("utf-8")))
+        api.create_commit(depot, repo_type="dataset", operations=ops, commit_message=f"notice et état du {maintenant}")
+    except Exception as e:
+        print(f"::error::sauvegarde interrompue ({type(e).__name__}: {str(e)[:200]})")
+        ecrire({"date": maintenant, "etat": "échec", "raison": type(e).__name__, "fichiers": n, "octets": o})
+        return 1
+    ecrire({"date": maintenant, "etat": "ok", "fichiers": n, "octets": o, "dossiers": [d.name for d in presents]})
+    print(f"sauvegarde envoyée : {n} fichiers, {o / 1e6:.0f} Mo (seuls les fichiers modifiés partent réellement)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(principal())

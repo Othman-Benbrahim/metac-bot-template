@@ -192,7 +192,28 @@ def evaluer(maintenant: datetime | None = None) -> dict:
     compte = {k: sum(r["etat"] == k for r in resultat) for k in ordre}
     alertes_bot = [r["nom"] for r in resultat if r["alimente_le_bot"] and r["etat"] not in ("ok", "partiel")]
     return {"date": maintenant.strftime("%Y-%m-%dT%H:%MZ"), "compte": compte, "alertes_bot": alertes_bot,
-            "collectes": resultat}
+            "collectes": resultat, "serveur": serveur(maintenant)}
+
+
+def serveur(maintenant: datetime) -> dict:
+    """2026-12-04 : place disque du serveur (serveur/disque.py) et dernière sauvegarde Hugging Face
+    (serveur/sauvegarde_hf.py), pour la ligne discrète de la page Metaculus."""
+    out = {}
+    for cle, f in (("disque", Path("registre") / "serveur-disque.json"), ("sauvegarde", Path("registre") / "sauvegarde-hf.json")):
+        try:
+            out[cle] = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            out[cle] = None
+    s = out.get("sauvegarde") or {}
+    try:
+        age = (maintenant - datetime.strptime(s["date"], "%Y-%m-%dT%H:%MZ").replace(tzinfo=timezone.utc)).total_seconds() / 86400
+    except Exception:
+        age = None
+    out["sauvegarde_age_jours"] = None if age is None else round(age, 1)
+    d = out.get("disque") or {}
+    out["alerte"] = bool(d.get("alerte")) or (s.get("etat") not in (None, "ok", "non configurée")) \
+        or (s.get("etat") == "ok" and age is not None and age > 3)
+    return out
 
 
 def principal() -> int:

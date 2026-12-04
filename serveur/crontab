@@ -79,3 +79,7 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 # 2026-12-04 : harnais du bot. GitHub lance le bot (veilleur) ; le serveur ne prend le relais que si une question reste
 # 45 minutes sans prévision sans passage GitHub en cours (relais_bot.py, serveur/relais_bot.sh ; propre verrou).
 7,22,37,52 * * * *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/relais_bot.sh
+
+# 2026-12-04 : place disque et sauvegarde des données sur Hugging Face (chaque nuit), nettoyage (le 2 du mois).
+23 4 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh sauvegarde_hf
+41 4 2 * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh nettoyage_serveur
