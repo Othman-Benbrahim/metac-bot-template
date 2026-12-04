@@ -2,10 +2,9 @@ name: Collecte des prix alimentaires en temps réel (Banque mondiale RTFP, ombre
 
 # 0.10.214 : estimations mensuelles des prix alimentaires par pays (37 pays, surtout fragiles). Chaque version est
 # gardée comme un millésime daté. Hebdomadaire ; « sonde = oui » vérifie l'accès sans rien écrire.
+# 2026-12-04 : TRANSFÉRÉE sur le serveur Oracle (serveur/crontab, serveur/taches/collecte_prix_alimentaires.sh). Horaire GitHub retiré ;
+# ce workflow reste en archive et en secours (lancement à la main).
 on:
-  schedule:
-    - cron: "11 8 * * 2"
-    - cron: "11 8 * * 5"   # second passage : GitHub retarde ou saute des passages programmés
   workflow_dispatch:
     inputs:
       sonde:

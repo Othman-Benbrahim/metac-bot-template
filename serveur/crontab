@@ -23,3 +23,46 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 
 # /pol/ de 4chan (API officielle), toutes les 6 heures : remplace Open Measures (2026-12-04)
 23 */6 * * *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_pol
+
+# Lot 2, transféré le 2026-12-04 (test serveur run 47311453085 : 35 sur 35, feux corrigé)
+# a) collectes à horaire propre sur GitHub : mêmes horaires
+23 7 * * 1    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_acaps
+41 6 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_agro
+23 6 25 * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_conflictforecast
+44 6 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_edgar
+13 1 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_elo
+23 5 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_estat
+11 8 * * 2    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_prix_alimentaires
+23 3 1 * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_ucdb
+# b) collectes lancées la nuit par le planificateur de GitHub : une par créneau, de 21 h à 2 h UTC
+#    (le verrou de tache.sh les fait passer l'une après l'autre si l'une déborde)
+5 21 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_rss
+17 21 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_gdelt
+23 21 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_ooni
+41 21 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_sanctions
+47 21 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_feux
+53 21 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_violationswatch
+59 21 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_calendrier_nbs
+5 22 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_portwatch
+17 22 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_telegram
+35 22 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_certificats
+41 22 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_routines
+47 22 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_federal_register
+53 22 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_congres
+59 22 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_tribunaux
+5 23 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_tfr
+11 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_veille
+17 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_fred
+23 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_meteo
+29 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_eia
+35 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_ouvertes
+41 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_webamon
+47 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_seismes
+53 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_gfs
+13 0 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_avions_etat
+25 0 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_series_publiques
+35 0 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_matieres
+5 1 * * *     bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_radar
+35 1 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_recit_russe
+47 1 * * 1-5  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_nowcast_inflation
+5 2 * * 2     bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_annonces_tarifs

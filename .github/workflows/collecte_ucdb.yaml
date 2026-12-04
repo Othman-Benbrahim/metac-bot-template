@@ -2,10 +2,10 @@ name: "Collecte GHS-UCDB (centres urbains)"
 
 # 2026-11-25 (source validée par l'auteur à 14 h 36) : GHS-UCDB R2024A, centres urbains du monde (JRC, CC BY 4.0).
 # Une fois par mois (données annuelles et projections) ; aussi à la main.
+# 2026-12-04 : TRANSFÉRÉE sur le serveur Oracle (serveur/crontab, serveur/taches/collecte_ucdb.sh). Horaire GitHub retiré ;
+# ce workflow reste en archive et en secours (lancement à la main).
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "23 3 1 * *"
 
 permissions:
   contents: write

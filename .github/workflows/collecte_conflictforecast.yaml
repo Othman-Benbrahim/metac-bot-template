@@ -2,9 +2,9 @@ name: Collecte ConflictForecast (prévisions concurrentes, ombre)
 
 # 0.10.230 : prévisions mensuelles de ConflictForecast (Mueller et Rauh), toutes les versions publiées, fichiers
 # nationaux seulement ; API ouverte et gratuite, usage non lucratif, citation obligatoire. Rien de posté.
+# 2026-12-04 : TRANSFÉRÉE sur le serveur Oracle (serveur/crontab, serveur/taches/collecte_conflictforecast.sh). Horaire GitHub retiré ;
+# ce workflow reste en archive et en secours (lancement à la main).
 on:
-  schedule:
-    - cron: "23 6 25 * *"   # une fois par mois, après la mise à jour du « best model » (après le 20)
   workflow_dispatch:
 
 concurrency:

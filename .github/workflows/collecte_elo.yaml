@@ -2,10 +2,10 @@ name: "Collecte Elo (classements de force des compétitions)"
 
 # 2026-11-24 (sources validées par l'auteur à 23 h 24) : Club Elo, résultats internationaux (CC0), tennis Sackmann
 # (CC BY-NC-SA 4.0), NFL nflverse (CC BY 4.0). Chaque nuit, avant le score et la carte ; aussi à la main.
+# 2026-12-04 : TRANSFÉRÉE sur le serveur Oracle (serveur/crontab, serveur/taches/collecte_elo.sh). Horaire GitHub retiré ;
+# ce workflow reste en archive et en secours (lancement à la main).
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "13 1 * * *"
 
 concurrency:
   group: collecte-elo

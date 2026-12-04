@@ -2,10 +2,10 @@ name: "Collecte agroclimatique (ERA5-Land, US Drought Monitor)"
 
 # 2026-11-21 : écosystème « alimentation mondiale » (décision de l'auteur, 18 h 10-18 h 17) ; aucun modèle ; rien
 # n'entre dans le bot. ERA5-Land : clé gratuite du Climate Data Store (secret CDS_API_KEY).
+# 2026-12-04 : TRANSFÉRÉE sur le serveur Oracle (serveur/crontab, serveur/taches/collecte_agro.sh). Horaire GitHub retiré ;
+# ce workflow reste en archive et en secours (lancement à la main).
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "41 6 * * *"   # chaque jour
 
 concurrency:
   group: bot-alphabet-registre

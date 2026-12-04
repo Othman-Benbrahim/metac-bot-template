@@ -46,27 +46,21 @@ GROUPE_BANCS = "bot-alphabet-registre"
 # "premier_lundi" (0.10.470 : une fois par mois, le premier lundi),
 # "mardi" (0.10.486 : une fois par semaine, la nuit de lundi à mardi, après la parution de TiRADE le lundi)
 COLLECTES = (
-    ("collecte_gdelt.yaml", None), ("collecte_ooni.yaml", None), ("collecte_radar.yaml", None),
-    ("collecte_sanctions.yaml", None), ("collecte_rss.yaml", None), ("collecte_feux.yaml", None),
-    ("collecte_violationswatch.yaml", None), ("collecte_calendrier_nbs.yaml", None),
+    # 2026-12-04 : 30 collectes transférées sur le serveur Oracle (serveur/crontab) ; restent ici celles qui ne le sont
+    # pas encore (orchestration, modèles, BigQuery…).
     # 2026-12-04 (décision de l'auteur) : collecte_avis_navigation retirée ; msi.nga.mil introuvable (DNS) depuis
     # GitHub ET depuis le serveur Oracle, jamais rien écrit ; relais : force_chinoise (GDELT). Workflow en archive.
-    ("collecte_portwatch.yaml", None),
-    ("collecte_recit_russe.yaml", None), ("collecte_avions_etat.yaml", "apres_minuit"),
-    ("collecte_nowcast_inflation.yaml", "jours_ouvres"), ("veille_articles.yaml", "groupe_bancs"),
-    ("collecte_telegram.yaml", None),
+    ("veille_articles.yaml", "groupe_bancs"),
     ("gdelt_bigquery.yaml", None),            # 0.10.277 : requête groupée de nuit (questions ouvertes, 30 jours)
-    ("collecte_certificats.yaml", None),      # 0.10.299 : sources hors cadre (certificats, routines, Federal Register)
-    ("collecte_routines.yaml", None), ("collecte_federal_register.yaml", None),
-    ("collecte_congres.yaml", None),          # 0.10.301 : clés données par l'auteur (EUIPO retiré en 0.10.303 :
+    # 0.10.299 : sources hors cadre (certificats, routines, Federal Register)
+    # 0.10.301 : clés données par l'auteur (EUIPO retiré en 0.10.303 :
                                               # pièce d'identité exigée, refusée par l'auteur)
-    ("collecte_tribunaux.yaml", None),
-    ("collecte_tfr.yaml", None),              # 0.10.304 : interdictions de survol FAA (liste JSON trouvée par la sonde)
+    # 0.10.304 : interdictions de survol FAA (liste JSON trouvée par la sonde)
     ("mecanique.yaml", "lundi"),              # 0.10.464 : mécanique de bascule en ombre, hebdomadaire
-    ("collecte_annonces_tarifs.yaml", "mardi"),  # 0.10.486 : taux d'exécution des annonces (TiRADE, Federal Register)
-    ("collecte_veille.yaml", None),           # 0.10.480 : veille de la carte (flux RSS des fiches et compartiments)
+    # 0.10.486 : taux d'exécution des annonces (TiRADE, Federal Register)
+    # 0.10.480 : veille de la carte (flux RSS des fiches et compartiments)
     ("lecture_cartes.yaml", "premier_lundi"), # 0.10.470 : cartes publiées (standard de lecture), mensuel
-    ("collecte_fred.yaml", None), ("collecte_meteo.yaml", None), ("collecte_eia.yaml", None), ("collecte_ouvertes.yaml", None), ("collecte_webamon.yaml", None), ("collecte_seismes.yaml", None), ("collecte_gfs.yaml", None), ("collecte_series_publiques.yaml", None), ("collecte_cadrage.yaml", None), ("collecte_matieres.yaml", None),   # 0.10.318 : traces du bas de l'échelle (écosystèmes)
+    ("collecte_cadrage.yaml", None), # 0.10.318 : traces du bas de l'échelle (écosystèmes)
 )
 
 

@@ -253,7 +253,8 @@ def principal() -> int:
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
             f.write(f"## Feux par pays (NASA FIRMS)\n\n{bilan}\n")
-    return 0 if requetes and echecs < requetes else 1
+    # 2026-12-04 : rien à demander (registre déjà à jour) n'est pas une panne ; seule une série d'échecs l'est
+    return 0 if requetes == 0 or echecs < requetes else 1
 
 
 if __name__ == "__main__":

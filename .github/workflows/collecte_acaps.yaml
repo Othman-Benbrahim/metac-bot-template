@@ -1,9 +1,9 @@
 name: Collecte hebdomadaire ACAPS (risques, INFORM, ombre)
 
 # 0.10.196 : liste des risques et instantané de l'indice INFORM (ACAPS, API gratuite après inscription) ; rien de posté.
+# 2026-12-04 : TRANSFÉRÉE sur le serveur Oracle (serveur/crontab, serveur/taches/collecte_acaps.sh). Horaire GitHub retiré ;
+# ce workflow reste en archive et en secours (lancement à la main).
 on:
-  schedule:
-    - cron: "23 7 * * 1"
   workflow_dispatch:
 
 concurrency:
