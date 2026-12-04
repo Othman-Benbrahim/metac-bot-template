@@ -57,12 +57,20 @@ def iso3_vers_iso2(c: httpx.Client) -> dict[str, str]:
         return {}
 
 
-def toutes_les_pages(c: httpx.Client, h: dict, chemin: str) -> list[dict]:
+ESSAIS_RISQUES = ["risk-list/risk-list/", "risks/", "risk-list/risks/", "risk-radar/"]
+
+
+def toutes_les_pages(c: httpx.Client, h: dict, chemin: str, etat: dict | None = None) -> list[dict]:
+    """Toutes les pages d'un point d'accès. etat["complet"] passe à False si une page échoue (résultat partiel)."""
     out, url = [], API + chemin
+    if etat is not None:
+        etat["complet"] = True
     while url:
         r = c.get(url, headers=h)
         if r.status_code != 200:
             print(f"  {chemin} : HTTP {r.status_code}")
+            if etat is not None:
+                etat["complet"] = False
             break
         j = r.json()
         out += (j.get("results") or []) if isinstance(j, dict) else j
@@ -113,18 +121,36 @@ def principal() -> int:
             return 1
         h = {"Authorization": f"Token {t}", "Accept": "application/json"}
         conv = iso3_vers_iso2(c)
-        risques = lignes_risques(toutes_les_pages(c, h, "risk-list/"), conv)
-        ecrire(RISQUES, CHAMPS_R, sorted(risques, key=lambda x: (x["date_entered"], x["risk_id"], x["pays"])))
-        print(f"Risques : {len({x['risk_id'] for x in risques})} risques, {len(risques)} lignes pays.")
+        etat: dict = {}
+        risques = lignes_risques(toutes_les_pages(c, h, "risk-list/", etat), conv)
+        if risques and etat["complet"]:
+            ecrire(RISQUES, CHAMPS_R, sorted(risques, key=lambda x: (x["date_entered"], x["risk_id"], x["pays"])))
+            print(f"Risques : {len({x['risk_id'] for x in risques})} risques, {len(risques)} lignes pays.")
+        else:
+            # 2026-12-04 : risk-list/ a rendu HTTP 404 et le fichier a été écrasé par un résultat vide. Désormais un
+            # résultat vide ou partiel ne remplace JAMAIS le fichier existant ; on cherche où la liste a été déplacée.
+            print(f"::warning::ACAPS risk-list : résultat {'vide' if not risques else 'partiel'} ; "
+                  f"{RISQUES} gardé tel quel.")
+            racine = c.get(API, headers=h)
+            print(f"  racine de l'API : HTTP {racine.status_code} {racine.text[:600]!r}")
+            for chemin in ESSAIS_RISQUES:
+                r = c.get(API + chemin, headers=h)
+                print(f"  liste des risques, essai {chemin} : HTTP {r.status_code}")
+                time.sleep(0.5)
         statuts = {}
         for x in risques:
             statuts[x["status"]] = statuts.get(x["status"], 0) + 1
         print("  statuts :", statuts)
         instantane = datetime.now(timezone.utc).date().isoformat()
-        inf = lignes_inform(toutes_les_pages(c, h, "inform-severity-index/"), conv, instantane)
+        etat_i: dict = {}
+        inf = lignes_inform(toutes_les_pages(c, h, "inform-severity-index/", etat_i), conv, instantane)
+        if not inf or not etat_i["complet"]:
+            print("::warning::INFORM : résultat vide ou partiel ; instantané du jour non enregistré.")
+            inf = []
         anciens = list(csv.DictReader(INFORM.open(encoding="utf-8"))) if INFORM.exists() else []
         anciens = [x for x in anciens if x["instantane"] != instantane]
-        ecrire(INFORM, CHAMPS_I, anciens + inf)
+        if inf:
+            ecrire(INFORM, CHAMPS_I, anciens + inf)
         print(f"INFORM : {len(inf)} lignes pays ce jour ; {len({x['instantane'] for x in anciens}) + 1} instantané(s).")
         for chemin in SAISON:
             r = c.get(API + chemin, headers=h)

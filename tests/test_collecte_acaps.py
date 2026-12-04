@@ -33,3 +33,26 @@ class TestAcaps(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_liste_vide_ne_remplace_pas_le_fichier(tmp_path, monkeypatch):
+    """2026-12-04 : risk-list/ en 404 avait écrasé acaps-risques.csv par un fichier vide."""
+    import httpx
+    import collecte_acaps as ca
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "registre").mkdir()
+    ancien = "risk_id,pays\n1,UA\n"
+    ca.RISQUES.write_text(ancien, encoding="utf-8")
+
+    def rep(req):
+        if req.url.path.endswith("inform-severity-index/"):
+            return httpx.Response(200, json={"results": [], "next": None})
+        return httpx.Response(404, text="non")
+    vrai = httpx.Client
+    monkeypatch.setattr(ca.httpx, "Client", lambda **kw: vrai(transport=httpx.MockTransport(rep)))
+    monkeypatch.setattr(ca, "jeton", lambda c: "t")
+    monkeypatch.setattr(ca, "iso3_vers_iso2", lambda c: {})
+    monkeypatch.setattr(ca.time, "sleep", lambda s: None)
+    ca.principal()
+    assert ca.RISQUES.read_text(encoding="utf-8") == ancien
+    assert not ca.INFORM.exists()
