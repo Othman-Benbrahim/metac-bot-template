@@ -5,7 +5,8 @@ recopié sur le serveur par l'installateur). Écoute sur 127.0.0.1 seulement : l
 tunnel chiffré (étape 2), jamais par un port ouvert.
 
 - GET  /api/recherche?q=…&n=200   (en-tête X-Cle) → {"resultats": [{titre, lien, date, source, genre, score}]}
-- POST /api/jugement             (en-tête X-Cle) {"q", "lien", "titre", "note": 1 | 0} → enregistré dans
+- POST /api/jugement             (en-tête X-Cle) {"q", "lien", "titre", "note": 1 | 0}, ou un signal facultatif
+  {"lien", "signal": bruit | doublon | mots_faux | traduction_fausse, "annule": false} → enregistré dans
   ~/alphabet/recherche/jugements.jsonl (hors dépôt public : les requêtes de l'auteur ne sont pas publiées)
 - GET  /api/nuages               (en-tête X-Cle) → {"gauche": [10 termes à noter], "droite": [termes Metaculus]}
 - GET  /api/etat                 → {"ok": true, "documents": N} (sans clé, aucune donnée)
@@ -35,6 +36,9 @@ ORIGINES = {"https://othman-benbrahim.github.io"} | {o for o in (os.environ.get(
 JUGEMENTS = ri.INDEX.parent / "jugements.jsonl"
 DEPOT = Path(__file__).resolve().parent.parent
 ORIGINES_NOTE = {"libre", "nuage", "metaculus"}
+# 2026-12-05, 20 h 17 (auteur) : signaux facultatifs en plus de oui / non. Ils décrivent l'ARTICLE (pas la recherche) :
+# bruit (inutile quelle que soit la recherche), doublon, mots-clés faux, traduction fausse. Un second clic annule.
+SIGNAUX = {"bruit", "doublon", "mots_faux", "traduction_fausse"}
 _candidats: dict[str, list[str]] = {}
 PAR_MINUTE = 30
 _appels: dict[str, deque] = defaultdict(deque)
@@ -55,6 +59,25 @@ def notes_donnees(q: str, chemin: Path | None = None) -> dict[str, int]:
             continue
         if ri.norme(d.get("q") or "") == cle and d.get("note") in (0, 1):
             out[str(d.get("lien"))] = int(d["note"])
+    return out
+
+
+def signaux_donnes(liens: set[str], chemin: Path | None = None) -> dict[str, list[str]]:
+    """Signaux en vigueur pour ces liens (toutes recherches confondues ; le dernier clic compte)."""
+    chemin = chemin or JUGEMENTS
+    etat: dict[tuple[str, str], bool] = {}
+    if chemin.exists():
+        for l in chemin.read_text(encoding="utf-8").splitlines():
+            try:
+                d = json.loads(l)
+            except ValueError:
+                continue
+            if d.get("signal") in SIGNAUX and d.get("lien") in liens:
+                etat[(d["lien"], d["signal"])] = not d.get("annule")
+    out: dict[str, list[str]] = {}
+    for (lien, sig), actif in etat.items():
+        if actif:
+            out.setdefault(lien, []).append(sig)
     return out
 
 
@@ -147,9 +170,12 @@ class Gestion(BaseHTTPRequestHandler):
         espace = espace if espace in ri.ESPACES else "actualite"
         c = ri.ouvrir()
         res, notes = ri.chercher(c, q, n, espace), notes_donnees(q)
+        sig = signaux_donnes({r["lien"] for r in res})
         for r in res:
             if r["lien"] in notes:
                 r["note"] = notes[r["lien"]]
+            if r["lien"] in sig:
+                r["signaux"] = sorted(sig[r["lien"]])
         self._json(200, {"q": q, "resultats": res, "espace": espace,
                          "moteur": "index de nos sources (titres et mots-clés)"})
 
@@ -161,12 +187,18 @@ class Gestion(BaseHTTPRequestHandler):
         try:
             taille = min(int(self.headers.get("Content-Length") or 0), 10_000)
             d = json.loads(self.rfile.read(taille) or b"{}")
-            note = int(d.get("note"))
-            assert note in (0, 1)
+            signal = d.get("signal")
+            if signal is None:
+                note = int(d.get("note"))
+                assert note in (0, 1)
+            else:
+                assert signal in SIGNAUX and d.get("lien")
+                note = None
         except Exception:
             return self._json(400, {"erreur": "jugement illisible"})
         ligne = {"date": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "q": str(d.get("q") or "")[:300],
-                 "lien": str(d.get("lien") or "")[:600], "titre": str(d.get("titre") or "")[:400], "note": note,
+                 "lien": str(d.get("lien") or "")[:600], "titre": str(d.get("titre") or "")[:400],
+                 **({"note": note} if note is not None else {"signal": signal, "annule": bool(d.get("annule"))}),
                  "moteur": str(d.get("moteur") or "")[:60],
                  "origine": d.get("origine") if d.get("origine") in ORIGINES_NOTE else "libre",
                  "espace": d.get("espace") if d.get("espace") in ri.ESPACES else "actualite"}

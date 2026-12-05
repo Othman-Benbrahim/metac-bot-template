@@ -91,35 +91,56 @@ def test_themes_des_flux_et_rattrapage(tmp_path):
     assert ri.chercher(c, "Djibo")[0]["themes"].startswith("Groupes armés")
 
 
-def test_traduction_gardee_quota_et_francais(tmp_path):
+def test_traduction_gardee_quota_et_partage(tmp_path):
     import traduction_titres as tt
     c = ri.ouvrir(tmp_path / "i.sqlite")
-    ri.ajouter(c, [{"lien": "https://a/1", "titre": "Floods hit Valencia", "date": "2026-12-05", "mots": "Climat"},
-                   {"lien": "https://a/2", "titre": "Inondations à Nîmes", "date": "2026-12-04"},
-                   {"lien": "https://a/3", "titre": "Oil prices surge", "date": "2026-12-03"}])
-    envoyes = []
+    ri.ajouter(c, [{"lien": "https://a/1", "titre": "大雨で川が氾濫", "date": "2026-12-06", "mots": "Climat"},
+                   {"lien": "https://a/2", "titre": "Inondations à Nîmes", "date": "2026-12-05"},
+                   {"lien": "https://a/3", "titre": "Floods hit Valencia", "date": "2026-12-04"},
+                   {"lien": "https://a/4", "titre": "Hochwasser in Bayern", "date": "2026-12-03"},
+                   {"lien": "https://a/5", "titre": "Ливни в Москве", "date": "2026-12-02"},
+                   {"lien": "https://a/6", "titre": "石油価格が急騰", "date": "2026-12-01"}])
+    langues = {"大": "ja", "Inon": "fr", "Floo": "en", "Hoch": "de", "Ливн": "ru", "石油": "ja"}
+    det = lambda t: next(v for k, v in langues.items() if t.startswith(k))
+    envoyes, locaux = [], []
 
     def trad(titre, src, email):
         envoyes.append((titre, src))
-        if titre.startswith("Oil"):
+        if titre.startswith("石油"):
             raise tt.QuotaEpuise("statut 429")
-        return "Des inondations frappent Valence"
-    det = lambda t: "fr" if "Nîmes" in t else "en"
-    etat = tt.passage(c, "x@y", {"jour": "j", "caracteres": 0, "titres": 0, "arret": ""}, trad, det, pause=0)
-    assert envoyes == [("Floods hit Valencia", "en"), ("Oil prices surge", "en")]       # le français n'est pas envoyé
+        return "Inondations : la rivière déborde"
+
+    def locale(titres, langue):
+        locaux.append((tuple(titres), langue))
+        return ["Inondations en Bavière" if langue == "de" else "Averses à Moscou" for _ in titres]
+    e0 = {"jour": "j", "caracteres": 0, "titres": 0, "arret": ""}
+    etat = tt.passage(c, "x@y", dict(e0), trad, det, pause=0, locale=locale)
+    assert envoyes == [("大雨で川が氾濫", "ja"), ("石油価格が急騰", "ja")]          # MyMemory : le japonais seulement
+    assert sorted(l for _, l in locaux) == ["de", "ru"]                              # allemand et russe : en local
     assert etat["titres"] == 1 and etat["arret"].startswith("MyMemory")
-    r = ri.chercher(c, "inondations")
-    assert {x["lien"] for x in r} == {"https://a/1", "https://a/2"}                     # trouvé par sa traduction
-    assert next(x for x in r if x["lien"] == "https://a/1")["titre_fr"] == "Des inondations frappent Valence"
-    assert c.execute("SELECT titre_fr FROM docs WHERE lien='https://a/3'").fetchone()[0] is None   # pas enregistré
-    assert ri.chercher(c, "climat")[0]["lien"] == "https://a/1"                         # mots-clés toujours là
-    envoyes.clear()                                                                      # un titre traduit ne repart pas
-    tt.passage(c, "x@y", {"jour": "j", "caracteres": 0, "titres": 0, "arret": ""}, lambda *a: "Hausse du pétrole", det, pause=0)
-    assert c.execute("SELECT titre_fr FROM docs WHERE lien='https://a/3'").fetchone()[0] == "Hausse du pétrole"
+    fr = dict(c.execute("SELECT lien, titre_fr FROM docs").fetchall())
+    assert fr["https://a/2"] == "" and fr["https://a/3"] == ""                       # français, anglais : non traduits
+    assert fr["https://a/4"] == "Inondations en Bavière" and fr["https://a/5"] == "Averses à Moscou"
+    assert fr["https://a/6"] is None                                                 # quota : rien d'enregistré
+    assert {x["lien"] for x in ri.chercher(c, "inondations")} == {"https://a/1", "https://a/2", "https://a/4"}
+    assert ri.chercher(c, "climat")[0]["lien"] == "https://a/1"
+    # traducteur local absent : les titres attendent ; sans adresse MyMemory, le japonais attend aussi
+    ri.ajouter(c, [{"lien": "https://a/7", "titre": "Hochwasser in Sachsen", "date": "2026-12-07"}])
+    e = tt.passage(c, "", dict(e0), trad, det, pause=0, locale=lambda ts, l: None)
+    assert e["local"] == {"de": "pas encore installé"}
+    assert c.execute("SELECT titre_fr FROM docs WHERE lien='https://a/7'").fetchone()[0] is None
     # budget du jour
-    ri.ajouter(c, [{"lien": "https://a/4", "titre": "x" * 50, "date": "2026-12-06"}])
-    e = tt.passage(c, "x@y", {"jour": "j", "caracteres": tt.BUDGET - 10, "titres": 0, "arret": ""}, trad, det, pause=0)
+    ri.ajouter(c, [{"lien": "https://a/8", "titre": "大" * 60, "date": "2026-12-08"}])
+    e = tt.passage(c, "x@y", {**e0, "caracteres": tt.BUDGET - 10}, trad, det, pause=0, locale=locale)
     assert e["arret"] == "budget du jour atteint"
+
+
+def test_langue_prudente():
+    import traduction_titres as tt
+    assert tt.langue("Vance gets veeped") == ""                                      # trop court
+    assert tt.langue("Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress") == "en"
+    assert tt.langue("Hakerzy powiązani z Chinami mieli włamać się do systemów CIA i FBI") == "pl"
+    assert tt.langue("Esplosione nel cuore del nucleare di Putin, cinque morti") == "it"
 
 
 def test_reponses_mymemory():
@@ -181,3 +202,19 @@ def test_nuage_de_la_veille(tmp_path):
     g = rn.nuage_gauche(c, rn.candidats_veille(tmp_path), rn.compter_notes(j, "veille"), "j", espace="veille")
     assert [(e["terme"], e["resultats"]) for e in g] == [("Brier score", 2)]       # causal traité ; flux ignoré
     assert rn.compter_notes(j) == {}                                                 # rien compté pour l'actualité
+
+
+def test_signaux(tmp_path):
+    import importlib, json, sys
+    sys.path.insert(0, "serveur")
+    api = importlib.import_module("recherche_api")
+    j = tmp_path / "j.jsonl"
+    j.write_text("\n".join(json.dumps(x) for x in [
+        {"q": "a", "lien": "https://a/1", "signal": "bruit", "annule": False},
+        {"q": "b", "lien": "https://a/1", "signal": "doublon", "annule": False},
+        {"q": "b", "lien": "https://a/1", "signal": "doublon", "annule": True},
+        {"q": "c", "lien": "https://a/2", "signal": "mots_faux", "annule": False},
+        {"q": "c", "lien": "https://a/2", "note": 1}]) + "\n", encoding="utf-8")
+    assert api.signaux_donnes({"https://a/1", "https://a/2", "https://a/3"}, j) == {
+        "https://a/1": ["bruit"], "https://a/2": ["mots_faux"]}
+    assert api.notes_donnees("c", j) == {"https://a/2": 1}          # un signal n'est pas une note

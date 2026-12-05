@@ -92,6 +92,10 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 19 * * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh recherche_index
 # 2026-12-05 : titres traduits en français par MyMemory (gratuit, 45 000 caractères par jour au plus), dix minutes après l'index.
 29 * * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh traduction_titres
+# 2026-12-05 : traducteur local (allemand, russe, ukrainien) installé une fois ; chaque nuit, ne fait rien s'il est déjà là.
+41 4 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh traduction_modeles
+# Premier essai le soir même (ligne à date, sans effet ensuite).
+51 20 5 12 *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh traduction_modeles
 */5 * * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/recherche_service.sh
 # 2026-12-05 : tunnel Cloudflare vers le service de recherche (rien tant que CLOUDFLARE_TUNNEL_TOKEN est absent).
 */5 * * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tunnel_service.sh
