@@ -256,3 +256,29 @@ def test_bilan_et_termes_de_l_actualite(tmp_path):
     assert b["notes"] == 6 and b["oui"] == 2 and b["par_origine"] == {"nuage": 2, "libre": 4}
     assert b["sources_utiles"][0]["nom"] == "A" and b["sources_decevantes"][0]["nom"] == "B"
     assert b["recherches_sans_oui"] == ["putin"] and b["sources_bruit"] == [{"nom": "C", "n": 1}]
+
+
+def test_boucle_des_notes(tmp_path):
+    import json
+    import recherche_boucle as rb
+    c = ri.ouvrir(tmp_path / "i.sqlite")
+    ri.ajouter(c, [{"lien": f"https://a/{i}", "titre": f"Drones {i}", "date": f"2026-12-0{i + 1}", "source": s, "genre": "flux"}
+                   for i, s in enumerate(["Bonne", "Mauvaise", "Bonne", "Mauvaise", "Neutre", "Mauvaise"])])
+    j = tmp_path / "j.jsonl"
+    lignes = [{"q": "drones", "lien": "https://a/0", "note": 1}, {"q": "drones", "lien": "https://a/2", "note": 1}]
+    lignes += [{"q": f"r{k}", "lien": l, "note": 0} for k in range(2) for l in ("https://a/1", "https://a/3", "https://a/5")]
+    lignes += [{"q": "x", "lien": "https://a/4", "signal": "bruit", "annule": False}]
+    j.write_text("\n".join(json.dumps(x) for x in lignes) + "\n", encoding="utf-8")
+    notes, sig = rb.lire(j)
+    st = rb.stats_sources(c, notes)
+    assert st["Bonne"] == [2, 2] and st["Mauvaise"] == [0, 6]
+    res = ri.chercher(c, "drones")
+    recents = [r["lien"] for r in rb.ordonner([dict(r) for r in res], st, sig, "recents")]
+    assert recents[-1] == "https://a/4" and recents[0] == "https://a/5"           # bruit à la fin, sinon par date
+    utiles = [r["lien"] for r in rb.ordonner([dict(r) for r in res], st, sig, "utiles")]
+    assert utiles[:2] == ["https://a/2", "https://a/0"] and utiles[-1] == "https://a/4"
+    assert abs(rb.utilite("Inconnue", st) - 0.35) < 1e-9                         # source jamais notée : neutre
+    h = rb.hebdo(c, j, tmp_path / "prive")
+    assert h["trous"] == 2 and h["sources_a_revoir"] == 1 and h["etiquettes"] == 6 and not h["pret_pour_entrainement"]
+    revoir = json.loads((tmp_path / "prive" / "sources-a-revoir.json").read_text())["sources"]
+    assert revoir[0]["source"] == "Mauvaise"

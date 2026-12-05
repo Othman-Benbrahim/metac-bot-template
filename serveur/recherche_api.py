@@ -4,7 +4,7 @@ Décision de l'auteur du 2026-12-05, 14 h 13 : page à part, protégée par une 
 recopié sur le serveur par l'installateur). Écoute sur 127.0.0.1 seulement : l'accès depuis internet passera par un
 tunnel chiffré (étape 2), jamais par un port ouvert.
 
-- GET  /api/recherche?q=…&n=200   (en-tête X-Cle) → {"resultats": [{titre, lien, date, source, genre, score}]}
+- GET  /api/recherche?q=…&n=200&espace=actualite|veille&tri=recents|utiles   (en-tête X-Cle) → {"resultats": [{titre, lien, date, source, genre, score}]}
 - POST /api/jugement             (en-tête X-Cle) {"q", "lien", "titre", "note": 1 | 0}, ou un signal facultatif
   {"lien", "signal": bruit | doublon | mots_faux | traduction_fausse, "annule": false} → enregistré dans
   ~/alphabet/recherche/jugements.jsonl (hors dépôt public : les requêtes de l'auteur ne sont pas publiées)
@@ -31,6 +31,7 @@ from urllib.parse import parse_qs, urlparse
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import recherche_index as ri  # noqa: E402
 import recherche_nuages as rn  # noqa: E402
+import recherche_boucle as rb  # noqa: E402
 
 PORT = int(os.environ.get("ALPHABET_RECHERCHE_PORT") or 8787)
 ORIGINES = {"https://othman-benbrahim.github.io"} | {o for o in (os.environ.get("ALPHABET_RECHERCHE_ORIGINES") or "").split(",") if o}
@@ -174,6 +175,7 @@ class Gestion(BaseHTTPRequestHandler):
             n = 200
         espace = (p.get("espace") or ["actualite"])[0]
         espace = espace if espace in ri.ESPACES else "actualite"
+        tri = "utiles" if (p.get("tri") or [""])[0] == "utiles" else "recents"
         c = ri.ouvrir()
         res, notes = ri.chercher(c, q, n, espace), notes_donnees(q)
         sig = signaux_donnes({r["lien"] for r in res})
@@ -182,7 +184,9 @@ class Gestion(BaseHTTPRequestHandler):
                 r["note"] = notes[r["lien"]]
             if r["lien"] in sig:
                 r["signaux"] = sorted(sig[r["lien"]])
-        self._json(200, {"q": q, "resultats": res, "espace": espace,
+        toutes, actifs = rb.lire(JUGEMENTS)      # 2026-12-05 : « bruit » en fin de liste ; tri « utiles » au choix
+        res = rb.ordonner(res, rb.stats_sources(c, toutes), actifs, tri)
+        self._json(200, {"q": q, "resultats": res, "espace": espace, "tri": tri,
                          "moteur": "index de nos sources (titres et mots-clés)"})
 
     def do_POST(self):

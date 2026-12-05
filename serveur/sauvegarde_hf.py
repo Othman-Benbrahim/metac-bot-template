@@ -161,9 +161,10 @@ def principal() -> int:
                for f in sorted(SERVEUR["etat"].glob(ETAT_MOTIF)) if f.is_file() and not f.name.endswith(".tmp")]
         # 2026-12-05 : jugements de pertinence de la page de recherche (requêtes de l'auteur : jamais dans le dépôt
         # public, sauvegardés seulement dans ce dépôt privé)
-        jug = BASE / "recherche" / "jugements.jsonl"
-        if jug.is_file():
-            ops.append(CommitOperationAdd(path_in_repo="serveur/recherche/jugements.jsonl", path_or_fileobj=str(jug)))
+        for nom in ("jugements.jsonl", "trous.json", "sources-a-revoir.json", "etiquettes.jsonl"):   # 2026-12-05 : boucle des notes
+            jug = BASE / "recherche" / nom
+            if jug.is_file():
+                ops.append(CommitOperationAdd(path_in_repo=f"serveur/recherche/{nom}", path_or_fileobj=str(jug)))
         ops.append(CommitOperationAdd(path_in_repo="LISEZMOI.md",
                                       path_or_fileobj=LISEZMOI.format(depot=depot, date=maintenant).encode("utf-8")))
         api.create_commit(depot, repo_type="dataset", operations=ops, commit_message=f"notice et état du {maintenant}")
