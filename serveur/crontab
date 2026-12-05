@@ -97,8 +97,6 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 # aujourd'hui à 13 h 45 UTC pour remplir le registre.
 55 5 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh acteurs_questions
 45 13 5 12 *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh acteurs_questions
-# 2026-12-05 : troisième sonde du puits rivières (après corrections), aujourd'hui seulement (ligne à retirer ensuite).
-25 15 5 12 *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh sonde_rivieres
 
 # 2026-12-04 : brouillage GPS (gpsjam.org, publié après minuit UTC).
 41 5 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_brouillage_gps
