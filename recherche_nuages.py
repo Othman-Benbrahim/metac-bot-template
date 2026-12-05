@@ -1,13 +1,13 @@
 """Nuages de mots de la page de recherche (2026-12-05, idée et décisions de l'auteur 17 h 55 - 17 h 58).
 
-- À GAUCHE, 10 termes à noter, tirés chaque jour parmi les moins notés (noms des compartiments de la carte,
-  mots-clés de la veille). Un clic lance la recherche ; un terme est TRAITÉ quand au moins min(5, nombre de
+- À GAUCHE, 10 termes à noter, tirés chaque jour parmi les moins notés (noms des compartiments de la carte ; les
+  mots-clés de la veille en sont retirés le 2026-12-05 à 18 h 12, la veille étant séparée de l'actualité). Un clic lance la recherche ; un terme est TRAITÉ quand au moins min(5, nombre de
   résultats) résultats sont notés pour lui, et il est aussitôt remplacé. Le tirage change chaque jour. Un terme sans
   aucun résultat n'est pas proposé (rien à noter).
 - À DROITE, les mots de recherche des questions Metaculus du bot (registre/questions-acteurs.jsonl, « termes »),
   tels quels (en anglais, décision de l'auteur). Seulement les mots des QUESTIONS, jamais les prévisions de la foule ;
   rien ne va dans le bot. Un terme sans résultat est montré à part : c'est un trou de couverture.
-Les notes données depuis un nuage sont marquées par leur origine (« nuage », « metaculus ») dans jugements.jsonl.
+Les deux nuages cherchent dans l'espace « actualite » seulement. Les notes données depuis un nuage sont marquées par leur origine (« nuage », « metaculus ») dans jugements.jsonl.
 """
 from __future__ import annotations
 
@@ -44,7 +44,7 @@ def etat(c: sqlite3.Connection, terme: str, notes: dict[str, int]) -> dict:
     return {"terme": terme, "resultats": n, "notes": k, "traite": n > 0 and k >= min(SEUIL, n)}
 
 
-def candidats_gauche(dossier: Path = Path("ecosystemes"), veille: Path = Path("veille")) -> list[str]:
+def candidats_gauche(dossier: Path = Path("ecosystemes")) -> list[str]:
     import yaml
     out = []
     for f in sorted(dossier.glob("*.yaml")):
@@ -54,8 +54,6 @@ def candidats_gauche(dossier: Path = Path("ecosystemes"), veille: Path = Path("v
             continue
         if isinstance(d, dict) and d.get("theme"):
             out += [ri._court(x.get("nom")) for x in d.get("compartiments") or [] if isinstance(x, dict)]
-    for x in ri.depuis_veille(veille):
-        out += [m.strip() for m in (x.get("mots") or "").split(",")]
     vus, propres = set(), []
     for t in out:
         t = " ".join(str(t or "").split())

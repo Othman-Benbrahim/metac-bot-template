@@ -123,7 +123,7 @@ class Gestion(BaseHTTPRequestHandler):
                 return
             global _candidats
             if not _candidats:
-                _candidats = rn.candidats_gauche(DEPOT / "ecosystemes", DEPOT / "veille")
+                _candidats = rn.candidats_gauche(DEPOT / "ecosystemes")
             c, notes = ri.ouvrir(), rn.compter_notes(JUGEMENTS)
             jour = datetime.now(timezone.utc).date().isoformat()
             return self._json(200, {"jour": jour, "gauche": rn.nuage_gauche(c, _candidats, notes, jour),
@@ -138,12 +138,15 @@ class Gestion(BaseHTTPRequestHandler):
             n = int((p.get("n") or ["200"])[0])
         except ValueError:
             n = 200
+        espace = (p.get("espace") or ["actualite"])[0]
+        espace = espace if espace in ri.ESPACES else "actualite"
         c = ri.ouvrir()
-        res, notes = ri.chercher(c, q, n), notes_donnees(q)
+        res, notes = ri.chercher(c, q, n, espace), notes_donnees(q)
         for r in res:
             if r["lien"] in notes:
                 r["note"] = notes[r["lien"]]
-        self._json(200, {"q": q, "resultats": res, "moteur": "index de nos sources (titres et mots-clés)"})
+        self._json(200, {"q": q, "resultats": res, "espace": espace,
+                         "moteur": "index de nos sources (titres et mots-clés)"})
 
     def do_POST(self):
         if urlparse(self.path).path != "/api/jugement":

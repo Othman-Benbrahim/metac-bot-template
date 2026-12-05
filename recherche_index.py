@@ -222,19 +222,24 @@ def norme(q: str) -> str:
     return " ".join(m.lower() for m in re.findall(r"\w+", q or "", flags=re.UNICODE))
 
 
-def chercher(c: sqlite3.Connection, q: str, n: int = 200) -> list[dict]:
+ESPACES = {"actualite": ("flux", "brief", ""), "veille": ("veille",)}   # 2026-12-05, 18 h 12 : jamais mélangés (auteur)
+
+
+def chercher(c: sqlite3.Connection, q: str, n: int = 200, espace: str = "actualite") -> list[dict]:
     """Recherche plein texte dans les TITRES (et leur traduction française) et les MOTS-CLÉS propres à l'article (2026-12-05, jugement de l'auteur : le nom de
     la source, ex. « Ukrainska Pravda (Ukraine) », faisait sortir tous ses articles) ; les mots de la requête sont
-    cherchés tels quels, sans syntaxe FTS. Jusqu'à n résultats parmi les plus pertinents (BM25), rendus du plus RÉCENT
+    cherchés tels quels, sans syntaxe FTS. Deux espaces séparés (décision de l'auteur du 2026-12-05, 18 h 12) :
+    « actualite » (flux de la carte et briefs, par défaut) et « veille » (arXiv, GitHub, Zenodo). Jusqu'à n résultats parmi les plus pertinents (BM25), rendus du plus RÉCENT
     au plus ancien."""
     mots = [m for m in re.findall(r"\w+", q or "", flags=re.UNICODE) if len(m) > 1][:12]
     if not mots:
         return []
+    genres = ESPACES.get(espace, ESPACES["actualite"])
     expr = "{titre mots titre_fr} : (" + " ".join(f'"{m}"' for m in mots) + ")"
     rangs = c.execute("SELECT d.lien, d.titre, d.date, d.source, d.genre, d.mots, COALESCE(d.titre_fr, ''), COALESCE(d.themes, ''), "
                       "bm25(docs_fts) AS r FROM docs_fts "
-                      "JOIN docs d ON d.rowid = docs_fts.rowid WHERE docs_fts MATCH ? ORDER BY r LIMIT ?",
-                      (expr, max(1, min(int(n), 500)))).fetchall()
+                      f"JOIN docs d ON d.rowid = docs_fts.rowid WHERE docs_fts MATCH ? AND d.genre IN ({','.join('?' * len(genres))}) "
+                      "ORDER BY r LIMIT ?", (expr, *genres, max(1, min(int(n), 500)))).fetchall()
     out = [{"lien": l, "titre": t, "date": d, "source": s, "genre": g, "mots": mo or "", "titre_fr": fr, "themes": th,
             "score": round(-r, 3)} for l, t, d, s, g, mo, fr, th, r in rangs]
     return sorted(out, key=lambda x: x["date"] or "", reverse=True)

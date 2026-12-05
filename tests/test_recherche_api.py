@@ -39,12 +39,12 @@ def test_mots_cles_et_migration(tmp_path):
     v.execute("INSERT INTO docs_fts (rowid, titre, source) VALUES (1, 'Fast-slow topology', 'Zenodo')")
     v.commit(); v.close()
     c = ri.ouvrir(f)
-    assert [r["lien"] for r in ri.chercher(c, "topology")] == ["https://z.org/1"]
-    assert ri.chercher(c, "slowing") == []
+    assert [r["lien"] for r in ri.chercher(c, "topology", espace="veille")] == ["https://z.org/1"]
+    assert ri.chercher(c, "slowing", espace="veille") == []
     ri.ajouter(c, [{"lien": "https://z.org/1", "titre": "Fast-slow topology", "mots": "critical slowing down, causal"}])
-    r = ri.chercher(c, "critical slowing")
+    r = ri.chercher(c, "critical slowing", espace="veille")
     assert r and r[0]["mots"] == "critical slowing down, causal"
-    assert ri.chercher(c, "topology")[0]["lien"] == "https://z.org/1"
+    assert ri.chercher(c, "topology", espace="veille")[0]["lien"] == "https://z.org/1"
 
 
 def test_veille_et_briefs_portent_leurs_mots(tmp_path):
@@ -153,3 +153,13 @@ def test_nuages(tmp_path):
                  encoding="utf-8")
     d = rn.nuage_droite(c, r, notes)
     assert [e["terme"] for e in d] == ["volcanic eruption"] and d[0]["resultats"] == 0 and d[0]["question"] == "Q1"
+
+
+def test_actualite_et_veille_separees(tmp_path):
+    c = ri.ouvrir(tmp_path / "i.sqlite")
+    ri.ajouter(c, [{"lien": "https://f/1", "titre": "Causal link between drought and prices", "genre": "flux"},
+                   {"lien": "https://b/1", "titre": "Sécheresse causal", "genre": "brief"},
+                   {"lien": "https://z/1", "titre": "Causal inference toolkit", "genre": "veille"}])
+    assert {r["lien"] for r in ri.chercher(c, "causal")} == {"https://f/1", "https://b/1"}
+    assert [r["lien"] for r in ri.chercher(c, "causal", espace="veille")] == ["https://z/1"]
+    assert {r["lien"] for r in ri.chercher(c, "causal", espace="inconnu")} == {"https://f/1", "https://b/1"}
