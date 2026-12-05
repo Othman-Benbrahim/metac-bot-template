@@ -35,7 +35,7 @@ FICHIERS = (["SHA256SUMS.txt", "README.md", "data_dictionary.csv", "LICENSE.md",
             + [f"{t}_{a}.parquet" for t in ("forecast_spans", "crowd_days", "prior_performance", "dynamic_quality",
                                             "person_question_scores") for a in ANS])
 COPIES = ("README.md", "data_dictionary.csv", "LICENSE.md", "CITATION.cff")
-UA = "alphabet-situationnel/1.0 (recherche non commerciale ; données CC0)"
+UA = "alphabet-situationnel/1.0 (non-commercial research; CC0 data)"   # en-tête HTTP : ASCII seulement
 
 
 def empreinte(p: Path) -> str:
