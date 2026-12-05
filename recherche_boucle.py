@@ -32,6 +32,20 @@ A_PRIORI, POIDS = 0.35, 5
 SEUIL_ENTRAINEMENT = 300
 
 
+def incertains(jugements: Path = JUGEMENTS) -> set[str]:
+    """Liens notés « je ne sais pas » (titre incompris) au moins une fois."""
+    out = set()
+    if jugements.exists():
+        for l in jugements.read_text(encoding="utf-8").splitlines():
+            try:
+                d = json.loads(l)
+            except ValueError:
+                continue
+            if d.get("note") == -1:
+                out.add(d.get("lien"))
+    return out
+
+
 def lire(jugements: Path = JUGEMENTS) -> tuple[dict, dict]:
     """(notes {(requête normée, lien): ligne}, signaux actifs {lien: set}) ; la dernière ligne l'emporte."""
     notes, sig = {}, {}
@@ -97,7 +111,8 @@ def hebdo(c, jugements: Path = JUGEMENTS, dossier: Path = DOSSIER) -> dict:
     revoir += [{"source": s, "oui": st.get(s, [0, 0])[0], "notes": st.get(s, [0, 0])[1], "bruit": b}
                for s, b in bruit_par_source.items() if b >= 3 and s not in {x["source"] for x in revoir}]
     etiquettes = []
-    liens = {l for _, l in notes} | set(signaux)
+    flous = incertains(jugements)
+    liens = {l for _, l in notes} | set(signaux) | flous
     for lien in sorted(liens):
         r = c.execute("SELECT titre, COALESCE(titre_fr, ''), source, genre, COALESCE(mots, ''), COALESCE(themes, '') "
                       "FROM docs WHERE lien = ?", (lien,)).fetchone()
@@ -105,7 +120,8 @@ def hebdo(c, jugements: Path = JUGEMENTS, dossier: Path = DOSSIER) -> dict:
             continue
         etiquettes.append({"lien": lien, "titre": r[0], "titre_fr": r[1], "source": r[2], "genre": r[3], "mots": r[4],
                            "themes": r[5], "notes": [{"q": d.get("q"), "note": d["note"]} for (q, l), d in notes.items()
-                                                     if l == lien], "signaux": sorted(signaux.get(lien, ()))})
+                                                     if l == lien], "signaux": sorted(signaux.get(lien, ())),
+                           "incompris": lien in flous})
     date = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     dossier.mkdir(parents=True, exist_ok=True)
     (dossier / "trous.json").write_text(json.dumps({"date": date, "trous": trous}, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -114,7 +130,7 @@ def hebdo(c, jugements: Path = JUGEMENTS, dossier: Path = DOSSIER) -> dict:
     (dossier / "etiquettes.jsonl").write_text("".join(json.dumps(e, ensure_ascii=False) + "\n" for e in etiquettes),
                                               encoding="utf-8")
     return {"date": date, "notes": len(notes), "trous": len(trous), "sources_a_revoir": len(revoir),
-            "etiquettes": len(etiquettes), "pret_pour_entrainement": len(notes) >= SEUIL_ENTRAINEMENT}
+            "etiquettes": len(etiquettes), "incompris": len(flous), "pret_pour_entrainement": len(notes) >= SEUIL_ENTRAINEMENT}
 
 
 if __name__ == "__main__":

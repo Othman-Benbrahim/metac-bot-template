@@ -35,7 +35,7 @@ def compter_notes(jugements: Path, espace: str = "actualite") -> dict[str, int]:
                 d = json.loads(l)
             except ValueError:
                 continue
-            if d.get("note") in (0, 1) and (d.get("espace") or "actualite") == espace:
+            if d.get("note") in (0, 1, -1) and (d.get("espace") or "actualite") == espace:   # -1 : « je ne sais pas »
                 vus.setdefault(ri.norme(d.get("q") or ""), set()).add(d.get("lien"))
     return {q: len(v) for q, v in vus.items()}
 
@@ -208,6 +208,7 @@ def bilan(c: sqlite3.Connection, jugements: Path, min_notes: int = 3) -> dict:
     """Ce que disent les notes déjà données (2026-12-05, 21 h 51, demande de l'auteur) : descriptif seulement, visible
     sur sa page (clé), jamais publié. Une note compte une fois par (recherche, lien), la dernière l'emporte."""
     notes: dict[tuple[str, str], dict] = {}
+    incertains: set[tuple[str, str]] = set()
     signaux: dict[tuple[str, str], bool] = {}
     if jugements.exists():
         for l in jugements.read_text(encoding="utf-8").splitlines():
@@ -215,8 +216,13 @@ def bilan(c: sqlite3.Connection, jugements: Path, min_notes: int = 3) -> dict:
                 d = json.loads(l)
             except ValueError:
                 continue
+            k = (ri.norme(d.get("q") or ""), d.get("lien"))
             if d.get("note") in (0, 1):
-                notes[(ri.norme(d.get("q") or ""), d.get("lien"))] = d
+                notes[k] = d
+                incertains.discard(k)
+            elif d.get("note") == -1:
+                incertains.add(k)
+                notes.pop(k, None)
             elif d.get("signal"):
                 signaux[(d.get("lien"), d["signal"])] = not d.get("annule")
     source = {}
@@ -240,7 +246,8 @@ def bilan(c: sqlite3.Connection, jugements: Path, min_notes: int = 3) -> dict:
         return {"nom": nom, "notes": len(v), "oui": sum(v), "part_oui": round(sum(v) / len(v), 2)}
     sources = [ligne(k, v) for k, v in par_source.items() if len(v) >= min_notes]
     n = len(notes)
-    return {"notes": n, "oui": sum(d["note"] for d in notes.values()), "par_origine": dict(par_origine),
+    return {"notes": n, "oui": sum(d["note"] for d in notes.values()), "incertains": len(incertains),
+            "par_origine": dict(par_origine),
             "par_espace": dict(par_espace), "signaux": dict(sig),
             "sources_utiles": sorted(sources, key=lambda x: (-x["part_oui"], -x["notes"]))[:8],
             "sources_decevantes": sorted(sources, key=lambda x: (x["part_oui"], -x["notes"]))[:8],

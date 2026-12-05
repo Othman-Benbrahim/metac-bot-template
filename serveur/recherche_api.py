@@ -36,6 +36,8 @@ import recherche_boucle as rb  # noqa: E402
 PORT = int(os.environ.get("ALPHABET_RECHERCHE_PORT") or 8787)
 ORIGINES = {"https://othman-benbrahim.github.io"} | {o for o in (os.environ.get("ALPHABET_RECHERCHE_ORIGINES") or "").split(",") if o}
 JUGEMENTS = ri.INDEX.parent / "jugements.jsonl"
+AFFICHAGES = ri.INDEX.parent / "affichages.jsonl"   # 2026-12-05 : résultats montrés (rang), privés comme les notes
+INCERTAIN = -1                                       # 2026-12-05 : note « je ne sais pas » (titre incompris)
 DEPOT = Path(__file__).resolve().parent.parent
 ORIGINES_NOTE = {"libre", "nuage", "metaculus"}
 # 2026-12-05, 20 h 17 (auteur) : signaux facultatifs en plus de oui / non. Ils décrivent l'ARTICLE (pas la recherche) :
@@ -59,7 +61,7 @@ def notes_donnees(q: str, chemin: Path | None = None) -> dict[str, int]:
             d = json.loads(l)
         except ValueError:
             continue
-        if ri.norme(d.get("q") or "") == cle and d.get("note") in (0, 1):
+        if ri.norme(d.get("q") or "") == cle and d.get("note") in (0, 1, INCERTAIN):
             out[str(d.get("lien"))] = int(d["note"])
     return out
 
@@ -190,17 +192,20 @@ class Gestion(BaseHTTPRequestHandler):
                          "moteur": "index de nos sources (titres et mots-clés)"})
 
     def do_POST(self):
-        if urlparse(self.path).path != "/api/jugement":
+        chemin = urlparse(self.path).path
+        if chemin not in ("/api/jugement", "/api/affichage"):
             return self._json(404, {"erreur": "inconnu"})
         if not self._garde():
             return
+        if chemin == "/api/affichage":
+            return self._affichage()
         try:
             taille = min(int(self.headers.get("Content-Length") or 0), 10_000)
             d = json.loads(self.rfile.read(taille) or b"{}")
             signal = d.get("signal")
             if signal is None:
                 note = int(d.get("note"))
-                assert note in (0, 1)
+                assert note in (0, 1, INCERTAIN)
             else:
                 assert signal in SIGNAUX and d.get("lien")
                 note = None
@@ -211,11 +216,51 @@ class Gestion(BaseHTTPRequestHandler):
                  **({"note": note} if note is not None else {"signal": signal, "annule": bool(d.get("annule"))}),
                  "moteur": str(d.get("moteur") or "")[:60],
                  "origine": d.get("origine") if d.get("origine") in ORIGINES_NOTE else "libre",
-                 "espace": d.get("espace") if d.get("espace") in ri.ESPACES else "actualite"}
+                 "espace": d.get("espace") if d.get("espace") in ri.ESPACES else "actualite",
+                 **contexte(d)}
         JUGEMENTS.parent.mkdir(parents=True, exist_ok=True)
         with _verrou, JUGEMENTS.open("a", encoding="utf-8") as f:
             f.write(json.dumps(ligne, ensure_ascii=False) + "\n")
         self._json(200, {"ok": True})
+
+
+    def _affichage(self):
+        """Les résultats montrés à l'auteur (page de 10), avec leur rang : sans eux, on confondrait « utile » et « en haut
+        de la liste ». Privé, hors du dépôt (affichages.jsonl, sauvegardé sur Hugging Face)."""
+        try:
+            taille = min(int(self.headers.get("Content-Length") or 0), 20_000)
+            d = json.loads(self.rfile.read(taille) or b"{}")
+            liens = [str(x)[:600] for x in (d.get("liens") or [])][:20]
+            assert liens
+        except Exception:
+            return self._json(400, {"erreur": "affichage illisible"})
+        ligne = {"date": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "q": str(d.get("q") or "")[:300],
+                 "liens": liens, **contexte(d), "origine": d.get("origine") if d.get("origine") in ORIGINES_NOTE else "libre",
+                 "espace": d.get("espace") if d.get("espace") in ri.ESPACES else "actualite"}
+        with _verrou, AFFICHAGES.open("a", encoding="utf-8") as f:
+            f.write(json.dumps(ligne, ensure_ascii=False) + "\n")
+        self._json(200, {"ok": True})
+
+
+def contexte(d: dict) -> dict:
+    """Contexte d'une note ou d'un affichage (2026-12-05) : rang dans la liste, page, tri, score et champ trouvé."""
+    out = {}
+    for k in ("rang", "page", "premier_rang"):
+        try:
+            if d.get(k) is not None:
+                out[k] = max(0, min(int(d[k]), 1000))
+        except (TypeError, ValueError):
+            pass
+    try:
+        if d.get("score") is not None:
+            out["score"] = round(float(d["score"]), 3)
+    except (TypeError, ValueError):
+        pass
+    if d.get("tri") in ("recents", "utiles"):
+        out["tri"] = d["tri"]
+    if d.get("champ") in ("titre", "traduction", "mots"):
+        out["champ"] = d["champ"]
+    return out
 
 
 def principal() -> int:

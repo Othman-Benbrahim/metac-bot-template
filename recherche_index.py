@@ -218,6 +218,21 @@ def depuis_veille(dossier: Path) -> list[dict]:
     return out
 
 
+def _plat(t: str) -> set[str]:
+    import unicodedata
+    t = unicodedata.normalize("NFKD", (t or "").lower()).encode("ascii", "ignore").decode()
+    return set(re.findall(r"\w+", t))
+
+
+def champ(mots: list[str], titre: str, titre_fr: str, mots_cles: str) -> str:
+    """Où la recherche a été trouvée (2026-12-05, contexte des notes) : « titre », « traduction » ou « mots »."""
+    m = {next(iter(_plat(x)), "") for x in mots}
+    for nom, texte in (("titre", titre), ("traduction", titre_fr), ("mots", mots_cles)):
+        if m & _plat(texte):
+            return nom
+    return "titre"
+
+
 def norme(q: str) -> str:
     """Forme comparable d'une requête (minuscules, mots séparés par une espace) : sert à retrouver les notes déjà données."""
     return " ".join(m.lower() for m in re.findall(r"\w+", q or "", flags=re.UNICODE))
@@ -242,7 +257,7 @@ def chercher(c: sqlite3.Connection, q: str, n: int = 200, espace: str = "actuali
                       f"JOIN docs d ON d.rowid = docs_fts.rowid WHERE docs_fts MATCH ? AND d.genre IN ({','.join('?' * len(genres))}) "
                       "ORDER BY r LIMIT ?", (expr, *genres, max(1, min(int(n), 500)))).fetchall()
     out = [{"lien": l, "titre": t, "date": d, "source": s, "genre": g, "mots": mo or "", "titre_fr": fr, "themes": th,
-            "score": round(-r, 3)} for l, t, d, s, g, mo, fr, th, r in rangs]
+            "score": round(-r, 3), "champ": champ(mots, t, fr, mo)} for l, t, d, s, g, mo, fr, th, r in rangs]
     return sorted(out, key=lambda x: x["date"] or "", reverse=True)
 
 

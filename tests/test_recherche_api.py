@@ -282,3 +282,25 @@ def test_boucle_des_notes(tmp_path):
     assert h["trous"] == 2 and h["sources_a_revoir"] == 1 and h["etiquettes"] == 6 and not h["pret_pour_entrainement"]
     revoir = json.loads((tmp_path / "prive" / "sources-a-revoir.json").read_text())["sources"]
     assert revoir[0]["source"] == "Mauvaise"
+
+
+def test_contexte_incertain_et_champ(tmp_path):
+    import importlib, json, sys
+    import recherche_nuages as rn
+    sys.path.insert(0, "serveur")
+    api = importlib.import_module("recherche_api")
+    assert api.contexte({"rang": "3", "page": 1, "score": "2.71828", "tri": "utiles", "champ": "traduction",
+                         "autre": "x"}) == {"rang": 3, "page": 1, "score": 2.718, "tri": "utiles", "champ": "traduction"}
+    assert api.contexte({"rang": "a", "tri": "n'importe"}) == {}
+    c = ri.ouvrir(tmp_path / "i.sqlite")
+    ri.ajouter(c, [{"lien": "https://a/1", "titre": "Floods in Spain", "genre": "flux", "mots": "climat"}])
+    ri.poser_titre_fr(c, 1, "Floods in Spain", "climat", "Inondations en Espagne")
+    assert ri.chercher(c, "floods")[0]["champ"] == "titre"
+    assert ri.chercher(c, "inondations")[0]["champ"] == "traduction"
+    assert ri.chercher(c, "climat")[0]["champ"] == "mots"
+    j = tmp_path / "j.jsonl"
+    j.write_text(json.dumps({"q": "floods", "lien": "https://a/1", "note": -1}) + "\n", encoding="utf-8")
+    assert api.notes_donnees("floods", j) == {"https://a/1": -1}
+    assert rn.compter_notes(j) == {"floods": 1}                       # « je ne sais pas » : terme traité
+    b = rn.bilan(c, j)
+    assert b["notes"] == 0 and b["incertains"] == 1
