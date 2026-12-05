@@ -178,7 +178,10 @@ FLUX = {
                      "https://blog.google/threat-analysis-group/rss/",             # Google Threat Analysis Group
                      "https://www.cisa.gov/cybersecurity-advisories/all.xml",      # CISA : avis (dont avis conjoints)
                      "https://www.darkreading.com/rss.xml"],                       # Dark Reading (Informa TechTarget), 2026-11-30
-    "analyse": ["https://www.atlanticcouncil.org/feed"],                         # Atlantic Council (dont DFRLab)
+    "analyse": ["https://www.atlanticcouncil.org/feed",                          # Atlantic Council (dont DFRLab)
+                # 2026-12-05 (source validée par l'auteur, 11 h 36) : Stephen R. Nagy (ICU Tokyo, JIIA, Asia Pacific
+                # Foundation of Canada), Japon, Chine, Taïwan, puissances moyennes ; titres, liens et dates seulement
+                "https://nagystephen.com/feed/"],
     "geopolitique_europe": ["https://legrandcontinent.eu/fr/feed/"],            # Le Grand Continent (revue géopolitique européenne), source ajoutée par l'auteur le 2026-11-25
     # 2026-11-25, 13 h 09 (sources validées par l'auteur) : regards régionaux pour diversifier les briefs ; en ombre.
     "moyen_orient": ["https://www.aljazeera.com/xml/rss/all.xml",                # Al Jazeera (Qatar)
