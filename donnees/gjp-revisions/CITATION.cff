@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite this dataset and the original Good Judgment Project archive."
+type: dataset
+title: "Half a Million Second Thoughts: Forecast Revisions in the Good Judgment Project"
+version: 1.1.0
+doi: 10.5281/zenodo.22640766
+date-released: 2026-11-24
+authors:
+  - family-names: Kabra
+    given-names: Aman
+    affiliation: Oklahoma State University
+    orcid: "https://orcid.org/0000-0003-0317-8325"
+license: CC0-1.0
+keywords:
+  - forecasting
+  - judgment
+  - belief updating
+  - teams
+  - Good Judgment Project
+  - longitudinal data
+references:
+  - type: data
+    title: GJP Data
+    authors:
+      - name: Good Judgment Project
+    year: 2016
+    version: "1.0"
+    doi: 10.7910/DVN/BPCDH5
