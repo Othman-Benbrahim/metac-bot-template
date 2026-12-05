@@ -185,7 +185,7 @@ def rendez_vous(actif: str, debut: date, fin: date, chemin: Path = CALENDRIER) -
     out = []
     noms = {"fomc": "Federal Reserve (FOMC) rate decision", "cpi_usa": "US CPI inflation release"}
     for cle, actifs in SENSIBLE.items():
-        if actif in actifs:
+        if actif in actifs or actif in spx.ACTIONS:           # actions : sensibles à la Fed et à l'inflation aussi
             for j in (cal.get(cle) or {}).get("dates", []):
                 if debut <= date.fromisoformat(j) <= fin:
                     out.append({"date": j, "quoi": noms[cle], "source": cal[cle]["url"]})
@@ -244,8 +244,12 @@ def texte(f: dict) -> str:
          f"({f['jours_restants']} days left)."]
     v = f.get("valeur")
     if v:
+        deja = None
+        if f["seuil"] is not None and f["sens"] in ("au_dessus", "au_dessous"):
+            deja = v["valeur"] >= f["seuil"] if f["sens"] == "au_dessus" else v["valeur"] <= f["seuil"]
         l.append(f"Latest value: {_n(v['valeur'])} on {v['date']} ({v['source']})"
-                 + (f"; the threshold is {f['ecart_pct']:+.1f}% from it." if f["ecart_pct"] is not None else "."))
+                 + (f"; the threshold is {f['ecart_pct']:+.1f}% from it" if f["ecart_pct"] is not None else "")
+                 + ("; the latest value ALREADY meets the threshold (check how the question counts it)." if deja else "."))
     else:
         l.append("Latest value: not available from our sources.")
     if f["rendez_vous"]:

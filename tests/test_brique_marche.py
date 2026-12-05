@@ -55,3 +55,14 @@ def test_fiche_sans_reseau(tmp_path):
     p = bm.fiche("Will WTI Crude Oil (WTI) hit (HIGH) $90 in December?", date(2026, 12, 5), valeur={})
     assert any("4 weekly releases" in r["date"] for r in p["rendez_vous"])           # mercredis 9, 16, 23, 30 déc.
     assert bm.fiche("Israel participates in Eurovision 2026?", date(2026, 12, 5)) is None
+
+
+def test_seuil_deja_atteint_et_actions():
+    f = bm.fiche("Will Silver (SI) hit (LOW) $50 by end of January?", date(2026, 12, 5),
+                 valeur={"valeur": 46.12, "date": "2026-12-04", "source": "test"})
+    assert "ALREADY meets" in bm.texte(f)
+    g = bm.fiche("Will Bitcoin reach $120,000 by December 31, 2026?", date(2026, 12, 5),
+                 valeur={"valeur": 43878.0, "date": "2026-12-04", "source": "test"})
+    assert "ALREADY" not in bm.texte(g)
+    n = bm.fiche("Will NVIDIA (NVDA) close above $200 on December 31, 2026?", date(2026, 12, 5), valeur={})
+    assert [r["date"] for r in n["rendez_vous"]] == ["2026-12-09", "2026-12-10"]
