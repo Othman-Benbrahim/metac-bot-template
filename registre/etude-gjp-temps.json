@@ -1,62 +1,160 @@
 {
- "date": "2026-12-05T11:15Z",
+ "date": "2026-12-05T12:15Z",
  "preenregistrement": "preenregistrements/gjp-temps-qui-passe.md",
  "source": "Kabra 2026, Zenodo 10.5281/zenodo.24846477 v1.1.0 (CC0), dérivé de GJP Data v1.0",
- "questions_avant_une_date": 0,
- "part_de_oui": null,
+ "questions_avant_une_date": 226,
+ "part_de_oui": 0.226,
  "all": {
-  "questions": 0,
-  "jours": 0,
+  "questions": 215,
+  "jours": 19989,
   "D_moins_H": {
-   "n_questions": 0
+   "n_questions": 215,
+   "ecart": -0.04052,
+   "intervalle_90": [
+    -0.05316,
+    -0.02741
+   ],
+   "brier_D": 0.11578,
+   "brier_H": 0.15629
   },
   "C_moins_H": {
-   "n_questions": 0
+   "n_questions": 215,
+   "ecart": -0.03423,
+   "intervalle_90": [
+    -0.03932,
+    -0.02895
+   ],
+   "brier_C": 0.12206,
+   "brier_H": 0.15629
   },
   "C_moins_D": {
-   "n_questions": 0
+   "n_questions": 215,
+   "ecart": 0.00628,
+   "intervalle_90": [
+    -0.00517,
+    0.01736
+   ],
+   "brier_C": 0.12206,
+   "brier_D": 0.11578
   },
   "D_moins_H_par_tranche": {
    "0.10-0.25": {
-    "n_questions": 0
+    "n_questions": 214,
+    "ecart": -0.0157,
+    "intervalle_90": [
+     -0.02038,
+     -0.01078
+    ],
+    "brier_D": 0.14102,
+    "brier_H": 0.15672
    },
    "0.25-0.50": {
-    "n_questions": 0
+    "n_questions": 209,
+    "ecart": -0.03339,
+    "intervalle_90": [
+     -0.04378,
+     -0.0226
+    ],
+    "brier_D": 0.12162,
+    "brier_H": 0.15501
    },
    "0.50-0.75": {
-    "n_questions": 0
+    "n_questions": 196,
+    "ecart": -0.05889,
+    "intervalle_90": [
+     -0.07623,
+     -0.0402
+    ],
+    "brier_D": 0.08757,
+    "brier_H": 0.14646
    },
    "0.75-0.95": {
-    "n_questions": 0
+    "n_questions": 181,
+    "ecart": -0.08347,
+    "intervalle_90": [
+     -0.10565,
+     -0.05978
+    ],
+    "brier_D": 0.05657,
+    "brier_H": 0.14003
    }
   }
  },
  "superforecasters": {
-  "questions": 0,
-  "jours": 0,
+  "questions": 172,
+  "jours": 16777,
   "D_moins_H": {
-   "n_questions": 0
+   "n_questions": 172,
+   "ecart": -0.01574,
+   "intervalle_90": [
+    -0.02706,
+    -0.00427
+   ],
+   "brier_D": 0.0935,
+   "brier_H": 0.10925
   },
   "C_moins_H": {
-   "n_questions": 0
+   "n_questions": 172,
+   "ecart": -0.04678,
+   "intervalle_90": [
+    -0.05807,
+    -0.03561
+   ],
+   "brier_C": 0.06246,
+   "brier_H": 0.10925
   },
   "C_moins_D": {
-   "n_questions": 0
+   "n_questions": 172,
+   "ecart": -0.03104,
+   "intervalle_90": [
+    -0.04333,
+    -0.01889
+   ],
+   "brier_C": 0.06246,
+   "brier_D": 0.0935
   },
   "D_moins_H_par_tranche": {
    "0.10-0.25": {
-    "n_questions": 0
+    "n_questions": 158,
+    "ecart": -0.00585,
+    "intervalle_90": [
+     -0.01027,
+     -0.00168
+    ],
+    "brier_D": 0.10543,
+    "brier_H": 0.11128
    },
    "0.25-0.50": {
-    "n_questions": 0
+    "n_questions": 160,
+    "ecart": -0.01244,
+    "intervalle_90": [
+     -0.02199,
+     -0.00296
+    ],
+    "brier_D": 0.0983,
+    "brier_H": 0.11074
    },
    "0.50-0.75": {
-    "n_questions": 0
+    "n_questions": 153,
+    "ecart": -0.02569,
+    "intervalle_90": [
+     -0.04142,
+     -0.00934
+    ],
+    "brier_D": 0.07516,
+    "brier_H": 0.10085
    },
    "0.75-0.95": {
-    "n_questions": 0
+    "n_questions": 146,
+    "ecart": -0.04111,
+    "intervalle_90": [
+     -0.06121,
+     -0.02086
+    ],
+    "brier_D": 0.04677,
+    "brier_H": 0.08788
    }
   }
  },
- "verdict": "pas de règle de décroissance (critère non atteint)"
+ "verdict": "règle D CANDIDATE (intervalle entièrement sous zéro) : à tester sur nos questions"
 }
