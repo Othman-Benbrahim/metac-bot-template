@@ -85,8 +85,9 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 41 4 2 * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh nettoyage_serveur
 # 2026-12-05 : copie sur le disque du serveur des recherches archivées sur Hugging Face (chaque nuit).
 13 5 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh copie_recherches
-# 2026-12-05 : révisions du Good Judgment Project (téléchargement vérifié, puis rien tant que les fichiers sont bons).
-37 7 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh donnees_gjp
+# 2026-12-05 : révisions du Good Judgment Project (téléchargement vérifié ; chaque heure tant qu'il manque un fichier,
+# puis la tâche s'arrête aussitôt, sans rien relire).
+37 * * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh donnees_gjp
 
 # 2026-12-04 : brouillage GPS (gpsjam.org, publié après minuit UTC).
 41 5 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_brouillage_gps

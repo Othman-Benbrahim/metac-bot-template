@@ -65,8 +65,37 @@ def telecharger(c: httpx.Client, nom: str, dest: Path) -> None:
     tmp.replace(dest)
 
 
+def ecrire_erreur(raison: str) -> None:
+    SCHEMA.parent.mkdir(parents=True, exist_ok=True)
+    SCHEMA.write_text(json.dumps({"date": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+                                  "erreurs": [raison], "fichiers": {}}, ensure_ascii=False, indent=1) + "\n",
+                      encoding="utf-8")
+
+
+def complet() -> bool:
+    """Tous les fichiers déjà là, vérifiés lors d'un passage précédent sans erreur : rien à refaire."""
+    try:
+        d = json.loads(SCHEMA.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    return (not d.get("erreurs") and d.get("fichiers")
+            and all((DOSSIER / n).exists() for n in FICHIERS if n.endswith(".parquet")))
+
+
 def principal() -> int:
+    if complet():
+        print("GJP : fichiers déjà en place et vérifiés ; rien à faire")
+        return 0
     DOSSIER.mkdir(parents=True, exist_ok=True)
+    try:
+        return telecharger_tout()
+    except Exception as e:                       # toujours une trace dans le dépôt, pour savoir ce qui a bloqué
+        ecrire_erreur(f"{type(e).__name__}: {str(e)[:300]}")
+        print(f"GJP : échec ({type(e).__name__}: {str(e)[:300]})")
+        return 1
+
+
+def telecharger_tout() -> int:
     erreurs = []
     with httpx.Client(headers={"User-Agent": UA}, timeout=300, follow_redirects=True) as c:
         sommes_f = DOSSIER / "SHA256SUMS.txt"
