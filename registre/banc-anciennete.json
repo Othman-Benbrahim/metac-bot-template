@@ -1,6 +1,30 @@
 {
   "version_bot": "0.10.411",
-  "questions": 0,
-  "n": 0,
-  "note": "perte log, plus bas = mieux ; écart = après − avant (positif = le changement nuit)"
+  "questions": 131,
+  "n": 104,
+  "note": "perte log, plus bas = mieux ; écart = après − avant (positif = le changement nuit)",
+  "avant": 0.3656,
+  "apres": 0.3724,
+  "questions_datees": 88,
+  "verdicts_retires": 4,
+  "oui": 19,
+  "critere": {
+    "n_nouveaux": 104,
+    "regard": 1,
+    "n_juge": 104,
+    "blocs": 66,
+    "bloc_par": "question",
+    "ecart_moyen": 0.006854910287834177,
+    "intervalle_90_par_blocs": [
+      -0.018090007460645187,
+      0.03277585304269308
+    ],
+    "intervalle_corrige": [
+      -0.022166145969965183,
+      0.03708280572761255
+    ],
+    "niveau_corrige": 0.95,
+    "verdict_interne_adoption": "critère non atteint ; essai à clore"
+  },
+  "verdict": "changement GARDÉ : aucun tort démontré"
 }
