@@ -237,7 +237,7 @@ class TestFamillesEnOmbre(unittest.TestCase):
     def test_familles_et_total(self):
         import adaptateurs_sources_b as ab
         nouvelles = {"monnaie": 3, "religion": 2, "biodiversite": 1, "defense": 1, "sante_afrique": 2, "crime": 2, "genre": 1,
-                     "psyche": 2, "asie": 3, "transport": 2, "tech": 1, "minerais": 1, "inegalites": 1, "analyse": 1, "afrique": 1,
+                     "psyche": 2, "asie": 3, "transport": 2, "tech": 1, "minerais": 1, "inegalites": 1, "analyse": 2, "afrique": 1,
                      "geopolitique_europe": 1,   # 2026-11-25 : Le Grand Continent
                      "moyen_orient": 3, "chine": 2, "russie": 2, "amerique_latine": 3, "inde": 1, "voix_etat": 2,
                      "primaires": 5,   # 2026-11-27 : sources primaires ; 2026-12-04 : + BEI (communiqués, projets à financer)
