@@ -8,11 +8,11 @@ import etude_gjp_temps as e
 
 def _donnees():
     q = pd.DataFrame([{"ifp_id": "1001-0", "question_type": 0, "n_options": 2, "resolved": True, "q_status": "closed",
-                       "q_text": "Will X happen before 1 June 2012?", "option_labels": ["Yes", "No"], "outcome": "b",
+                       "q_text": "Will X happen before 1 June 2012?", "option_labels": ["a", "b"], "options": "(a) Yes (b) No", "outcome": "b",
                        "date_to_close": "06/01/12", "open_time": pd.Timestamp("2012-01-01"),
                        "cutoff_start_day": pd.Timestamp("2012-06-01")},
                       {"ifp_id": "1002-0", "question_type": 0, "n_options": 2, "resolved": True, "q_status": "closed",
-                       "q_text": "Who will win the election?", "option_labels": ["A", "B"], "outcome": "a",
+                       "q_text": "Who will win the election?", "option_labels": ["a", "b"], "options": "(a) Candidate A (b) Candidate B", "outcome": "a",
                        "date_to_close": "06/01/12", "open_time": pd.Timestamp("2012-01-01"),
                        "cutoff_start_day": pd.Timestamp("2012-06-01")}])
     jours = pd.date_range("2012-01-02", "2012-05-31", freq="D")

@@ -52,3 +52,9 @@ vers la foule que la règle mécanique fait).
 - Prévisions dépendantes (mêmes prévisionnistes sur beaucoup de questions) : l'intervalle par questions en tient compte
   en partie seulement.
 - Aucun modèle de langue ; aucune dépense.
+
+## Correction d'implémentation (2026-12-05, avant le second passage)
+Premier passage (serveur, 11 h 15 UTC) : 0 question retenue, donc AUCUN score calculé ni regardé. Cause : le script
+cherchait « Yes » et « No » dans `option_labels`, qui contient les lettres (a, b) ; le texte des options est dans
+`options` (« (a) Yes (b) No »). Le script lit désormais `options` ; la règle, le critère et tout le reste sont inchangés.
+Le second passage est le seul passage qui compte.

@@ -26,10 +26,16 @@ def questions_retenues(q):
     import pandas as pd
     q = q[(q.question_type == 0) & (q.n_options == 2) & (q.resolved) & (q.q_status == "closed")].copy()
     q = q[q.q_text.fillna("").str.contains(MOTIF)]
-    labels = q.option_labels.apply(lambda l: [str(x).strip().lower() for x in l])
-    q = q[labels.apply(lambda l: sorted(l) == ["no", "yes"])].copy()
-    q["i_oui"] = labels.loc[q.index].apply(lambda l: l.index("yes"))
-    q["lettre_oui"] = q.i_oui.apply(lambda i: "ab"[i])
+    # 2026-12-05, après le premier passage (0 question retenue) : option_labels contient les LETTRES (a, b) ; le texte
+    # des options (« Yes », « No ») est dans `options`, sous la forme « (a) Yes (b) No ». Correction d'implémentation,
+    # sans changer la règle préenregistrée (options « Yes » et « No »).
+    def textes(o):
+        return {l: t.strip().rstrip(",;").strip().lower() for l, t in re.findall(r"\(([a-e])\)\s*([^()]*)", str(o or ""))}
+    tx = q.options.apply(textes)
+    oui_non = tx.apply(lambda d: len(d) == 2 and sorted(v.split()[0] if v else "" for v in d.values()) == ["no", "yes"])
+    q = q[oui_non].copy()
+    q["lettre_oui"] = tx.loc[q.index].apply(lambda d: next(l for l, v in d.items() if v.split()[0] == "yes"))
+    q["i_oui"] = q.apply(lambda x: [str(l).strip().lower() for l in x.option_labels].index(x.lettre_oui), axis=1)
     q["issue"] = (q.outcome.str.strip().str.lower() == q.lettre_oui).astype(int)
     q["echeance"] = pd.to_datetime(q.date_to_close, format="%m/%d/%y", errors="coerce")
     return q.dropna(subset=["echeance", "open_time", "cutoff_start_day"])
