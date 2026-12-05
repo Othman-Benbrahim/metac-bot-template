@@ -88,6 +88,8 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 # 2026-12-05 : révisions du Good Judgment Project (téléchargement vérifié ; chaque heure tant qu'il manque un fichier,
 # puis la tâche s'arrête aussitôt, sans rien relire).
 37 * * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh donnees_gjp
+# 2026-12-05 : étude GJP du temps qui passe, un seul passage aujourd'hui (puis ligne à retirer).
+15 11 5 12 *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh etude_gjp_temps
 
 # 2026-12-04 : brouillage GPS (gpsjam.org, publié après minuit UTC).
 41 5 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_brouillage_gps

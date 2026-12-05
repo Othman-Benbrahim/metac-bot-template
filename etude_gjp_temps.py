@@ -88,6 +88,11 @@ def ecart(jours, a, b, f_lo=F_MIN, f_hi=F_MAX, rng=None):
 
 def principal() -> int:
     import pandas as pd
+    manquants = [f for f in ["questions.parquet"] + [f"crowd_days_y{a}.parquet" for a in range(1, 5)]
+                 if not (DOSSIER / f).exists()]
+    if manquants:
+        print(f"données GJP absentes ({manquants}) : rien calculé")
+        return 1
     q = questions_retenues(pd.read_parquet(DOSSIER / "questions.parquet"))
     cd = pd.concat([pd.read_parquet(DOSSIER / f"crowd_days_y{a}.parquet") for a in range(1, 5)], ignore_index=True)
     r = {"date": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
