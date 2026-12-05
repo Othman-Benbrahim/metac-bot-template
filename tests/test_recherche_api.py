@@ -136,6 +136,8 @@ def test_traduction_gardee_quota_et_partage(tmp_path):
 
 
 def test_langue_prudente():
+    import pytest
+    pytest.importorskip("langdetect")              # installée sur le serveur par la tâche (uv run --with)
     import traduction_titres as tt
     assert tt.langue("Vance gets veeped") == ""                                      # trop court
     assert tt.langue("Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress") == "en"
