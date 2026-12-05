@@ -153,7 +153,22 @@ FLUX = {
     "religion": ["https://rss.vatican.va/xml/rss_en.xml",                 # Saint-Siège (vatican.va)
                  "https://press.vatican.va/content/salastampa/en/bollettino.feedrss.xml"],  # bulletin du Bureau de presse
     "biodiversite": ["https://news.mongabay.com/feed/"],                 # Mongabay (presse environnementale indépendante)
-    "defense": ["https://www.defenseone.com/rss/all/"],                  # Defense One
+    # 2026-12-05 (décision de l'auteur, 14 h 03 : « on garde tout » ; un seul point de vue américain était un angle mort) :
+    # revues de défense de plusieurs pays et bords ; titres, liens et dates seulement ; revues engagées signalées.
+    "defense": ["https://www.defenseone.com/rss/all/",                   # Defense One (États-Unis)
+                "https://www.opex360.com/feed/",                          # Zone Militaire / Opex360 (France)
+                "https://ukdefencejournal.org.uk/feed/",                  # UK Defence Journal (Royaume-Uni)
+                "https://www.hartpunkt.de/feed/",                         # Hartpunkt (Allemagne, en allemand)
+                "https://defence24.com/feed",                             # Defence24 (Pologne, flanc est)
+                "https://euro-sd.com/feed/",                              # European Security & Defence (Europe)
+                "https://en.defence-ua.com/rss/feed.xml",                 # Defense Express (Ukraine) ; adresse à confirmer
+                "https://www.livefistdefence.com/feed/",                  # Livefist Defence (Inde)
+                "https://www.aspistrategist.org.au/feed",                 # The Strategist, ASPI (Australie, Indo-Pacifique)
+                "https://www.defenceweb.co.za/feed/",                     # defenceWeb (Afrique du Sud, Afrique)
+                "https://www.zona-militar.com/feed/",                     # Zona Militar (Argentine, en espagnol)
+                "https://responsiblestatecraft.org/feed",                 # Responsible Statecraft (É.-U., opposé aux interventions ; engagé)
+                "https://www.longwarjournal.org/feed",                    # FDD's Long War Journal (É.-U., groupes armés ; ligne dure, engagé)
+                "https://www.navalnews.com/feed/"],                       # Naval News (marines du monde)
     "sante_afrique": ["https://www.afro.who.int/rss/featured-news.xml",   # OMS Afrique : communiqués (droit d'auteur OMS)
                       "https://www.afro.who.int/rss/emergencies.xml"],    # OMS Afrique : urgences et épidémies
     "crime": ["https://www.insightcrime.org/feed/",                       # InSight Crime (crime organisé, Amériques)
