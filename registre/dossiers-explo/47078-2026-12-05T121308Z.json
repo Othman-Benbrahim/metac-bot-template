@@ -1,0 +1,277 @@
+{
+ "candidats": [
+  "CRO@10",
+  "CTR@10",
+  "TRC@10"
+ ],
+ "contre_candidate": [
+  "TRC@10"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 10,
+   "intensite": "f",
+   "fait": "Les séries publiées montrent une hausse marquée et accélérée des CVE classés 'Critical' en 2026 : Epoch AI liste des totaux mensuels critiques passant de 420 en janvier 2026 à 1,610 en octobre 2026 et 1,323 en novembre 2026 ; des tableaux journaliers (cve.bz) montrent des dizaines de CVE 'Critical' par jour début décembre 2026.",
+   "objet": "volume de CVE classés 'Critical' publié (publication date) en 2026",
+   "source": "Epoch AI — Cyber vulnerabilities (monthly table, accessed 2026-12-05) ; CVE statistics and trends by year, month and day · cve.bz (daily and yearly counts, accessed 2026-12-05)",
+   "source_url": "https://epoch.ai/data/cve?view=graph",
+   "date_consultation": "2026-12-05",
+   "classe_source": "contemporain",
+   "contre_observation": "La part relative des CVE notés 'Critical' parmi les CVE scorés est rapportée comme stable par d'autres analyses (ex. Stingrai : ~11.8% des CVE scorés en 2026 sont Critical), ce qui nuance l'interprétation — l'augmentation peut être surtout en valeur absolue (volume total) plutôt qu'en part proportionnelle.",
+   "portee": "marginale",
+   "test": "double",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Epoch AI (plateforme/agrégateur fournissant tableau mensuel) ; cve.bz (outil d'analyse quotidien) : deux producteurs différents qui compilent et présentent des séries de publication depuis cvelistV5"
+   },
+   "passage": [
+    {
+     "localisation": "Epoch AI — Monthly CVEs table, 2026 entries",
+     "relation": "soutient",
+     "extrait": "Jan 2026 | Critical 420 ... Jun 2026 | Critical 928 ... Aug 2026 | Critical 1,814 ... Oct 2026 | Critical 1,610 ... Nov 2026 | Critical 1,323"
+    },
+    {
+     "localisation": "cve.bz — daily table (2026-12-04 snapshot)",
+     "relation": "soutient",
+     "extrait": "2026-12-04 | Critical 29 ; 2026-12-03 | Critical 46 ; 2026-12-02 | Critical 45 (exemples de comptes journaliers en début décembre 2026)"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "la série de comptes par date de publication (datePublished) montre une augmentation mesurée et datée des CVE marqués 'Critical' ; des valeurs mensuelles et journalières successives permettent d'estimer un taux de croissance temporel.",
+    "support": {
+     "type": "donnee",
+     "reference": "Epoch AI monthly CVE table and cve.bz daily counts (extraits fournis dans les résultats de recherche)",
+     "disponible_le": "2026-12-05"
+    },
+    "attendu": "séries mensuelles/journalières concordantes montrant des valeurs absolues croissantes et des pics récents en 2026",
+    "contredirait": "séries montrant stabilité ou déclin des comptes absolus sur la période 2026 (par ex. plusieurs mois consécutifs de baisse)"
+   },
+   "option": {
+    "acteur": "CVE data producers / CNAs / NVD",
+    "avant": "publication à un rythme plus modéré (2020-2023 moyenne plus basse)",
+    "apres": "doivent traiter et publier un volume nettement plus élevé, modifier priorités d'enrichissement et opérations"
+   },
+   "a6": "EME@10 → (aucun fait trouvé dans les résultats n'établit une EMERGENCE formelle distincte, p.ex. un nouvel écosystème normatif qui expliquerait l'augmentation) ; PRO@10 → (aucune série de proportions internes rapportées ici qui ferait valoir un basculement de part; les sources montrent augmentation absolue plutôt que changement de part critique majoritaire) ; TRA@10 → (aucune preuve que la hausse soit une transformation structurelle avec conservation des fonctions, manque d'éléments sur changement d'architecture de publication)"
+  },
+  {
+   "carte": "CTR",
+   "strate": 10,
+   "intensite": "f",
+   "fait": "Des règles et pratiques opérationnelles du programme CVE encadrent les délais et les dates utilisées : la documentation et analyses citées indiquent qu'un CNA dispose de 72 heures pour publier un enregistrement après avoir rendu public l'ID, et NIST a modifié ses opérations en 2026 pour prioriser l'enrichissement des CVE en réponse à la hausse de volume.",
+   "objet": "règles opérationnelles / contraintes de publication et d'enrichissement des CVE",
+   "source": "safeguard.sh (CVE dates explained) ; NIST announcement 'NIST Updates NVD Operations...' (2026-04-15)",
+   "source_url": "https://nist.gov/news-events/news/2026/04/nist-updates-nvd-operations-address-record-cve-growth",
+   "date_consultation": "2026-12-05",
+   "classe_source": "contemporain",
+   "contre_observation": "Des relevés montrent que de nombreux enregistrements ont dépassé le délai de 72 heures (ex. 'ZDI, Dell, Drupal and Arista were past that on 1,107 of the 1,683 records ... by a median of 13 days'), ce qui indique que la règle existe mais n'est pas strictement appliquée partout.",
+   "portee": "marginale",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "safeguard.sh (explicatif sur les champs de date du CVE Record) ; NIST (annonce officielle de modification des opérations du NVD) — deux origines distinctes, l'une explicative/technique, l'autre institutionnelle"
+   },
+   "passage": [
+    {
+     "localisation": "safeguard.sh — 'The dates in a record' (explanatory article)",
+     "relation": "soutient",
+     "extrait": "A CVE numbering authority has 72 hours to publish the record once it has made the CVE ID public itself."
+    },
+    {
+     "localisation": "NIST — 'NIST Updates NVD Operations to Address Record CVE Growth' (2026-04-15)",
+     "relation": "soutient",
+     "extrait": "NIST is changing the way it handles cybersecurity vulnerabilities ... Going forward, NIST will add details, or 'enrich,' those CVEs that meet certain criteria ... This change is driven by a surge in CVE submissions."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une règle opérationnelle (CNA 72h) et une opération institutionnelle (NIST tri/filtrage) retirent ou limitent certaines options : délai maximal de publication pour un CNA, et choix d'enrichir seulement certains CVE par NIST — ces règles modifient le traitement et la visibilité des enregistrements.",
+    "support": {
+     "type": "texte",
+     "reference": "safeguard.sh article on CVE dates ; NIST announcement on NVD operations (2026-04-15)",
+     "disponible_le": "2026-12-05"
+    },
+    "attendu": "la contrainte rend certaines options (publier hors délai, ou attendre enrichissement NIST pour visibilité complète) plus coûteuses ou moins probables, modulant ainsi le flux observable",
+    "contredirait": "preuves d'application inexistante ou d'absence totale d'effet (p.ex. si tous les CNAs systématiquement dépassent 72h sans conséquence)"
+   },
+   "option": {
+    "acteur": "CNAs, NVD/NIST",
+    "avant": "CNAs pouvaient publier selon pratiques plus variables ; NIST enrichissait plus largement",
+    "apres": "les CNAs sont tenus de publier sous 72h (règle), et NIST restreint son enrichissement, changeant la visibilité/traitement"
+   },
+   "a6": "HIE@10 → (aucune preuve directe de hiérarchie formelle nouvelle liant acteurs) ; INC@10 → (aucune règle infernale trouvée qui annule options autrement que par délai; mais la règle 72h est un encadrement temporel déjà cité) ; POL@10 → (aucune polarité politique documentée dans les résultats) ; SEU@10 → (événement prévu exclu de la liste des mots) ; TRC@10 → (rejetée : les opérations historiques/normalisations documentées n'établissent pas une dépendance de trajectoire suffisante)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "La règle opérationnelle '72 heures' pour la publication des enregistrements par un CNA est-elle appliquée de manière effective aux enregistrements publiés entre 2026-12-08 et 2026-12-21 ?",
+   "si_oui": "CTR@10",
+   "si_non": "indetermine",
+   "resolution": "Vérifier les dates 'dateAssigned'/'datePublished' dans le fichier cve_records.csv d'Epoch AI (ou cvelistV5) pour tous les CVE publiés entre 2026-12-08 et 2026-12-21 : si la majorité des enregistrements montre publication ≤72h après assignment pour leur CNA, répond 'oui'; sinon 'non'.",
+   "justification": {
+    "oui": "si les enregistrements respectent majoritairement le délai requis, la règle agit comme une contrainte opérationnelle effective (CTR@10) sur la publication visible",
+    "non": "si de nombreux enregistrements excèdent largement 72 heures, la règle existe mais n'est pas appliquée uniformément; cela rend la qualification d'une contrainte active incertaine"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "TRC@10": "[marqueur_non_rempli] [marqueur_non_rempli] les faits trouvés montrent des opérations historiques (normalisation des dates, pratiques de publication groupée) mais n'établissent pas que l'état présent des comptes 'Critical' pour la fenêtre 2026-12-08 → 2026-12-21 dépend d'une trace historique de façon décisive (définition de TRACE exige que l'élément passé continue d'orienter les conduites au point où, si l'on repartait de zéro, on n'obtiendrait pas le même état)."
+ },
+ "etat": "[2026-12-05 | 23 jours] CROISSANCE@10[f] + CONTRAINTE@10[f]",
+ "disponible_le": "2026-12-05",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@10"
+   ],
+   "requete": "historical monthly and biweekly counts of CRITICAL severity CVEs 2020 2021 2022 2023 2024 2025 2026 time series",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@10"
+   ],
+   "requete": "are increases in reported critical CVE counts explained by higher disclosure volume versus aggregation/reporting changes 2020..2026",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@10"
+   ],
+   "requete": "cases where initially reported spikes in CVE counts were later revised downward or attributed to data-processing/duplication errors 2020..2026",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "CVSS to severity mapping policies and CNA severity assignment practices (CVSS v4.0 adoption impact) 2020..2026",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "evidence of changes in severity-assignment rules (or CNA defaults) that increased the number of CVEs labeled 'Critical' 2020..2026",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "instances where missing CVSS scores or fallback rules reduced or shifted counts into 'Unknown' rather than 'Critical' 2020..2026",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@10"
+   ],
+   "requete": "practice of using CVE publication date vs discovery date in cvelistV5 and effects on short-window counts 2020..2026",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@10"
+   ],
+   "requete": "do publication-date batching or scheduling create apparent short-term spikes in published CVEs (weekly/biweekly) 2020..2026",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@10"
+   ],
+   "requete": "examples where backdated publication, reissue or republishing of CVE records created duplicate or shifted publication dates 2020..2026",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@10",
+    "CTR@10"
+   ],
+   "requete": "2026 critical CVE spike: driven by genuine increase in disclosures versus reclassification or severity-rule changes 2020..2026",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@10",
+    "TRC@10"
+   ],
+   "requete": "do scheduling/batching of CVE publications explain two-week spikes in reported critical CVEs compared with true changes in disclosure rate 2020..2026",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@10",
+    "TRC@10"
+   ],
+   "requete": "relative contribution of CVSS-version/adoption or CNA severity-policy changes versus publication-date handling to short-term increases in 'Critical' CVE counts 2020..2026",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@10 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "La question résoudra à OUI si Epoch AI rapporte plus de 95 identifiants CVE distincts marqués « Critical » pour 2026-12-08 à 2026-12-21 (strictement >95).",
+   "source_resolution": {
+    "emetteur": "Epoch AI / CVE Program (CVEProject cvelistV5)",
+    "document": "Epoch AI individual CVE records CSV (https://epoch.ai/data/cve/cve_records.csv) et cvelistV5 repository",
+    "regle_ambiguite": "On applique strictement '>' 95 : égal à 95 => NO. Dates par date de publication UTC ; chaque ID CVE distinct ne se compte qu'une fois."
+   },
+   "vue_exterieure": {
+    "frequence": 0.999999,
+    "classe_de_reference": "les identifiants CVE distincts répertoriés comme « Critical » (score CVSS 9.0–10.0) dans les enregistrements publiés par la source (Epoch AI / CVE Program) — chaque ID CVE unique compte pour un cas",
+    "source": "CVE Program cvelistV5 (tel que traité et publié par Epoch AI) ; complété par synthèses publiques sur volumes mensuels : CRACI (CVE publication trends, snapshot 2026-12-03) et cve.bz daily/weekly tables",
+    "periode": "2020-2026",
+    "disponible_le": "2026-12-05",
+    "classe_alternative": {
+     "frequence": 0.9999999,
+     "classe_de_reference": "les identifiants CVE distincts répertoriés comme « Critical » publiés pendant une fenêtre de 14 jours (la période exacte 2026-12-08 à 2026-12-21) par Epoch AI / CVE Program — chaque ID CVE unique compte pour un cas",
+     "source": "CVE Program cvelistV5 via Epoch AI; agrégats journaliers de cve.bz et synthèse CRACI",
+     "pourquoi_ecartee": "la mise_a_l_echelle imposée par la consigne demande d'utiliser fenêtres de 23 jours pour l'historique, alors que la période de résolution originale est 14 jours. L'alternative évalue la fenêtre réelle (14 jours) et donne un résultat très proche ; elle est écartée pour respecter strictement la mise_a_l_echelle imposée et la classe_de_reference fournie."
+    },
+    "ecart_critere": "différence principale : j'utilise totaux mensuels agrégés (CRACI / cve.bz) et mise à l'échelle vers des fenêtres de 23 jours, alors que la résolution finale requiert le comptage direct des identifiants dans le CSV individuel d'Epoch AI pour 2026-12-08—2026-12-21. Les sources utilisées reposent sur le même upstream (cvelistV5) mais ne sont pas le compte brut direct demandé."
+   },
+   "programmation": {
+    "qui": "CVE Program (CNAs publishing CVE records) et Epoch AI (qui ingère cvelistV5 et publie des fichiers datés)",
+    "engagement": "les publications CVE suivent des dates de publication consignées dans cvelistV5; Epoch AI documente qu'elle utilise les dates de publication et publie un fichier cve_records.csv accessible publiquement (politique et fichiers disponibles sur epoch.ai)"
+   }
+  }
+ ],
+ "programme": [
+  {
+   "instruction": "bloque",
+   "de": "CTR@10",
+   "extrait": "The most recent month is marked partial — it covers only the days up to the 2026-12-02 snapshot, so its counts are lower than the finished month will be.",
+   "source": "https://craci.com/resources/CVE-publication-trends"
+  }
+ ]
+}
