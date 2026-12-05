@@ -9,6 +9,7 @@ tunnel chiffré (étape 2), jamais par un port ouvert.
   {"lien", "signal": bruit | doublon | mots_faux | traduction_fausse, "annule": false} → enregistré dans
   ~/alphabet/recherche/jugements.jsonl (hors dépôt public : les requêtes de l'auteur ne sont pas publiées)
 - GET  /api/nuages               (en-tête X-Cle) → {"gauche": [10 termes à noter], "droite": {"termes": [un par question], "off": {famille: [questions sans résultat]}}}
+- GET  /api/question?q=…        (en-tête X-Cle) → mode question : découpage, filtres, score « utile pour trancher »
 - GET  /api/bilan                (en-tête X-Cle) → ce que disent les notes déjà données (descriptif, privé)
 - GET  /api/etat                 → {"ok": true, "documents": N} (sans clé, aucune donnée)
 Au plus 30 requêtes par minute et par adresse ; seule la page de l'auteur (github.io) peut l'appeler (CORS).
@@ -32,6 +33,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import recherche_index as ri  # noqa: E402
 import recherche_nuages as rn  # noqa: E402
 import recherche_boucle as rb  # noqa: E402
+import recherche_question as rq  # noqa: E402
 
 PORT = int(os.environ.get("ALPHABET_RECHERCHE_PORT") or 8787)
 ORIGINES = {"https://othman-benbrahim.github.io"} | {o for o in (os.environ.get("ALPHABET_RECHERCHE_ORIGINES") or "").split(",") if o}
@@ -43,6 +45,21 @@ ORIGINES_NOTE = {"libre", "nuage", "metaculus"}
 # 2026-12-05, 20 h 17 (auteur) : signaux facultatifs en plus de oui / non. Ils décrivent l'ARTICLE (pas la recherche) :
 # bruit (inutile quelle que soit la recherche), doublon, mots-clés faux, traduction fausse. Un second clic annule.
 SIGNAUX = {"bruit", "doublon", "mots_faux", "traduction_fausse"}
+_plongeur: dict = {}
+
+
+def plongeur():
+    """Petit modèle de vecteurs local (preselection.py), chargé une fois ; None s'il est indisponible."""
+    if "p" not in _plongeur:
+        try:
+            import preselection
+            _plongeur["p"] = preselection.plongeur_fastembed()
+        except Exception as e:
+            sys.stderr.write(f"modèle de vecteurs indisponible : {type(e).__name__}\n")
+            _plongeur["p"] = None
+    return _plongeur["p"]
+
+
 _candidats: dict[tuple[str, str], list[str]] = {}
 PAR_MINUTE = 30
 _appels: dict[str, deque] = defaultdict(deque)
@@ -161,6 +178,24 @@ class Gestion(BaseHTTPRequestHandler):
                                                               jour, espace=espace),
                                     "droite": rn.nuage_droite(c, DEPOT / "registre" / "questions-acteurs.jsonl",
                                                               rn.compter_notes(JUGEMENTS))})
+        if u.path == "/api/question":
+            if not self._garde():
+                return
+            p = parse_qs(u.query)
+            q = (p.get("q") or [""])[0][:500]
+            c = ri.ouvrir()
+            toutes, actifs = rb.lire(JUGEMENTS)
+            r = rq.chercher_question(c, q, 200, plongeur(), rb.stats_sources(c, toutes),
+                                     registre=DEPOT / "registre" / "questions-acteurs.jsonl")
+            notes, sig = notes_donnees(q), signaux_donnes({x["lien"] for x in r["resultats"]})
+            for x in r["resultats"]:
+                if x["lien"] in notes:
+                    x["note"] = notes[x["lien"]]
+                if x["lien"] in sig:
+                    x["signaux"] = sorted(sig[x["lien"]])
+            bruit = [x for x in r["resultats"] if "bruit" in x.get("signaux", [])]
+            r["resultats"] = [x for x in r["resultats"] if "bruit" not in x.get("signaux", [])] + bruit
+            return self._json(200, {"q": q, **r, "moteur": "mode question (objets, famille, sens, source, fraîcheur)"})
         if u.path == "/api/bilan":
             if not self._garde():
                 return
@@ -243,8 +278,9 @@ class Gestion(BaseHTTPRequestHandler):
 
 
 def contexte(d: dict) -> dict:
-    """Contexte d'une note ou d'un affichage (2026-12-05) : rang dans la liste, page, tri, score et champ trouvé."""
-    out = {}
+    """Contexte d'une note ou d'un affichage (2026-12-05) : rang dans la liste, page, tri, score et champ trouvé ;
+    mode « question » (la note répond à « utile pour trancher cette question ? », q = la question entière)."""
+    out = {"mode": "question"} if d.get("mode") == "question" else {}
     for k in ("rang", "page", "premier_rang"):
         try:
             if d.get(k) is not None:
@@ -267,6 +303,7 @@ def principal() -> int:
     if not os.environ.get("RECHERCHE_CLE"):
         print("RECHERCHE_CLE absente : service non démarré")
         return 1
+    threading.Thread(target=plongeur, daemon=True).start()     # modèle de vecteurs chargé d'avance (mode question)
     ThreadingHTTPServer(("127.0.0.1", PORT), Gestion).serve_forever()
     return 0
 

@@ -1,0 +1,141 @@
+"""Mode « question » de la page de recherche (2026-12-05, 23 h 19, l'auteur : « on ne peut pas le faire maintenant ? »).
+
+Une question précise (« Will Lavrov visit Florida before December 31? ») ne se juge pas comme un mot : un article est
+utile s'il aide à TRANCHER. Sans modèle de langue :
+1. DÉCOUPAGE : objets nommés de la question (noms propres), famille et mots propres à la famille, échéance, acteurs
+   et sources si la question est au registre questions-acteurs.jsonl.
+2. FILTRES DURS : espace actualité ; article des RECENT derniers jours et pas postérieur à l'échéance ; au moins un
+   objet nommé dans le titre, sa traduction ou ses mots-clés (si la question en a).
+3. SCORE (poids fixés ici, à apprendre plus tard sur les notes « utile pour trancher ») : part des objets trouvés,
+   mots de la famille, proximité de sens avec la question entière (petit modèle local, si disponible), qualité de la
+   source selon les notes, fraîcheur.
+Les notes données dans ce mode gardent la QUESTION entière (champ q) et mode = « question ».
+"""
+from __future__ import annotations
+
+import json
+import re
+from datetime import date, timedelta
+from pathlib import Path
+
+import recherche_index as ri
+
+RECENT = 60
+POIDS = {"objets": 2.0, "famille": 0.6, "sens": 2.0, "source": 1.0, "fraicheur": 0.4}
+MOTS_FAMILLE = {   # tournures qui aident à trancher, par famille (anglais et français)
+    "rencontre": "visit visits meeting meet meets talks summit trip travel call phone visite rencontre sommet entretien",
+    "election": "election vote poll polls polling candidate campaign ballot runoff élection scrutin sondage candidat",
+    "maintien": "resign resignation ousted fired step down impeachment confidence démission limogé motion censure",
+    "accord_general": "agreement deal treaty signed negotiations talks accord traité négociations signature",
+    "accord_conflit": "ceasefire truce hostages peace talks cessez-le-feu trêve otages",
+    "conflit_escalade": "strike strikes attack troops missile drone offensive frappe attaque troupes missile offensive",
+    "justice": "court ruling judge trial verdict indictment appeal tribunal jugement procès verdict appel",
+    "banque_centrale": "rate rates cut hike fed fomc ecb inflation taux baisse hausse banque centrale",
+    "marche_prix": "price prices record high low rally falls surges prix record hausse baisse",
+    "statistique_publiee": "data report figures released statistics données rapport chiffres publiés",
+    "autorisation_reglementaire": "approval approved fda authorization ban decision approbation autorisation interdiction",
+    "procedure_legislative": "bill vote parliament senate assembly law passed dissolved loi vote parlement assemblée dissolution",
+    "action_executive": "order announces declares executive withdraw decree annonce décret retrait",
+    "entreprise": "funding round valuation ipo acquisition deal levée valorisation rachat",
+    "technologie_ia": "model release launch benchmark ai modèle sortie lancement",
+    "distinction_classement": "award prize ranking winner record prix classement lauréat",
+    "sport": "match final win wins cup championship finale victoire coupe championnat",
+    "sante_epidemie": "outbreak cases deaths virus epidemic épidémie cas décès virus",
+    "climat_catastrophe": "storm flood earthquake hurricane wildfire tempête inondation séisme ouragan incendie",
+    "jalon_projet": "launch delay completed milestone lancement retard achèvement",
+}
+TITRES = set("minister foreign president prime secretary chancellor king queen governor senator representative ceo "
+             "chair chairman general state states united national federal government republic democratic official "
+             "officials department ministry office".split())
+MOIS = set("january february march april may june july august september october november december jan feb mar apr jun "
+           "jul aug sep sept oct nov dec monday tuesday wednesday thursday friday saturday sunday".split())
+VIDES = set("will the a an of to in on at by for and or is are be as with from before after than more less least "
+            "any this that which who what when how many much there their its his her between during end".split())
+
+
+def decouper(question: str, registre: Path = Path("registre/questions-acteurs.jsonl"), aujourdhui: date | None = None) -> dict:
+    import brique_marche as bm
+    from familles_situation import familles
+    q = " ".join((question or "").split())
+    objets = []
+    for m in re.finditer(r"\b[A-ZÀ-Ý][\w&'’.-]*", q):           # un nom par mot : les suites (« Foreign Minister Sergey
+        w = re.sub(r"['’]s$", "", m.group(0)).strip(".")        # Lavrov ») ne se retrouvent jamais entières dans un titre
+        if len(w) < 3 or w.lower() in VIDES or w.lower() in TITRES or w.lower() in MOIS or w.isdigit():
+            continue
+        if w.lower() not in [o.lower() for o in objets]:
+            objets.append(w)
+    fam = familles(q)
+    acteurs, sources = [], []
+    if registre.exists():
+        for l in registre.read_text(encoding="utf-8").splitlines():
+            try:
+                d = json.loads(l)
+            except ValueError:
+                continue
+            if ri.norme(d.get("titre") or "") == ri.norme(q):
+                acteurs, sources = d.get("acteurs") or [], d.get("sources") or []
+                break
+    return {"question": q, "objets": objets[:8], "familles": fam,
+            "mots_famille": sorted({w for f in fam for w in MOTS_FAMILLE.get(f, "").split()}),
+            "echeance": bm.echeance(q, aujourdhui), "acteurs": acteurs, "sources": sources}
+
+
+def _plat(t: str) -> set[str]:
+    return ri._plat(t)
+
+
+def chercher_question(c, question: str, n: int = 200, plongeur=None, stats=None, aujourdhui: date | None = None,
+                      registre: Path = Path("registre/questions-acteurs.jsonl")) -> dict:
+    """{"decoupage": …, "resultats": [… avec score_question et raisons]} ; plongeur(textes) -> vecteurs, facultatif."""
+    auj = aujourdhui or date.today()
+    dec = decouper(question, registre, auj)
+    termes = dec["objets"] + [a for a in dec["acteurs"] if len(a) < 40]
+    mots = sorted({w for t in termes for w in re.findall(r"\w+", t) if len(w) > 2})
+    if not mots:
+        mots = [w for w in re.findall(r"\w+", dec["question"]) if len(w) > 3 and w.lower() not in VIDES][:8]
+    if not mots:
+        return {"decoupage": dec, "resultats": []}
+    expr = "{titre mots titre_fr} : (" + " OR ".join(f'"{m}"' for m in mots[:20]) + ")"
+    lignes = c.execute("SELECT d.lien, d.titre, d.date, d.source, d.genre, COALESCE(d.mots, ''), COALESCE(d.titre_fr, ''), "
+                       "COALESCE(d.themes, '') FROM docs_fts JOIN docs d ON d.rowid = docs_fts.rowid WHERE docs_fts "
+                       "MATCH ? AND d.genre IN ('flux', 'brief') LIMIT 600", (expr,)).fetchall()
+    debut = (auj - timedelta(days=RECENT)).isoformat()
+    fin = dec["echeance"] or "9999"
+    objets_plats = [(o, _plat(o)) for o in dec["objets"]]
+    cue = set(dec["mots_famille"])
+    candidats = []
+    for lien, titre, d, src, genre, mo, fr, th in lignes:
+        jour = (d or "")[:10]
+        if jour and (jour < debut or jour > fin):
+            continue
+        texte = _plat(f"{titre} {fr} {mo}")
+        trouves = [o for o, p in objets_plats if p and p <= texte]
+        if objets_plats and not trouves:
+            continue
+        candidats.append({"lien": lien, "titre": titre, "date": d, "source": src, "genre": genre, "mots": mo,
+                          "titre_fr": fr, "themes": th, "objets_trouves": trouves,
+                          "mots_famille_trouves": sorted(cue & texte)})
+    sens = {}
+    if plongeur and candidats:
+        try:
+            import numpy as np
+            textes = [dec["question"]] + [x["titre_fr"] or x["titre"] for x in candidats[:150]]
+            v = np.asarray(plongeur(textes), dtype=float)
+            v = v / (np.linalg.norm(v, axis=1, keepdims=True) + 1e-12)
+            for x, s in zip(candidats[:150], v[1:] @ v[0]):
+                sens[x["lien"]] = float(s)
+        except Exception:
+            sens = {}
+    import recherche_boucle as rb
+    for x in candidats:
+        jour = (x["date"] or "")[:10]
+        age = (auj - date.fromisoformat(jour)).days if jour else RECENT
+        parts = {"objets": len(x["objets_trouves"]) / max(1, len(objets_plats)) if objets_plats else 0.5,
+                 "famille": min(1.0, len(x["mots_famille_trouves"]) / 2),
+                 "sens": sens.get(x["lien"], 0.0),
+                 "source": rb.utilite(x["source"], stats or {}),
+                 "fraicheur": max(0.0, 1 - age / RECENT)}
+        x["score_question"] = round(sum(POIDS[k] * v for k, v in parts.items()), 3)
+        x["raisons"] = {k: round(v, 2) for k, v in parts.items()}
+    candidats.sort(key=lambda x: x["score_question"], reverse=True)
+    return {"decoupage": dec, "resultats": candidats[:max(1, min(int(n), 500))], "sens": bool(sens)}
