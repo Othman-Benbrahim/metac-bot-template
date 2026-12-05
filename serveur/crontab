@@ -88,6 +88,9 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 # 2026-12-05 : révisions du Good Judgment Project (téléchargement vérifié ; chaque heure tant qu'il manque un fichier,
 # puis la tâche s'arrête aussitôt, sans rien relire).
 37 * * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh donnees_gjp
+# 2026-12-05 : page de recherche de la carte ; index de nos sources chaque heure, service (127.0.0.1) gardé en marche.
+19 * * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh recherche_index
+*/5 * * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/recherche_service.sh
 # 2026-12-05 : acteurs des questions ouvertes (brique 1 de la reprévision sur annonce) ; chaque jour, et une fois
 # aujourd'hui à 13 h 45 UTC pour remplir le registre.
 55 5 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh acteurs_questions

@@ -1,0 +1,142 @@
+"""Service de recherche du serveur Oracle, pour la page de recherche de la carte (2026-12-05).
+
+Décision de l'auteur du 2026-12-05, 14 h 13 : page à part, protégée par une CLÉ SECRÈTE (secret GitHub RECHERCHE_CLE,
+recopié sur le serveur par l'installateur). Écoute sur 127.0.0.1 seulement : l'accès depuis internet passera par un
+tunnel chiffré (étape 2), jamais par un port ouvert.
+
+- GET  /api/recherche?q=…&n=20   (en-tête X-Cle) → {"resultats": [{titre, lien, date, source, genre, score}]}
+- POST /api/jugement             (en-tête X-Cle) {"q", "lien", "titre", "note": 1 | 0} → enregistré dans
+  ~/alphabet/recherche/jugements.jsonl (hors dépôt public : les requêtes de l'auteur ne sont pas publiées)
+- GET  /api/etat                 → {"ok": true, "documents": N} (sans clé, aucune donnée)
+Au plus 30 requêtes par minute et par adresse ; seule la page de l'auteur (github.io) peut l'appeler (CORS).
+    uv run python serveur/recherche_api.py
+"""
+from __future__ import annotations
+
+import hmac
+import json
+import os
+import sys
+import threading
+import time
+from collections import defaultdict, deque
+from datetime import datetime, timezone
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import parse_qs, urlparse
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import recherche_index as ri  # noqa: E402
+
+PORT = int(os.environ.get("ALPHABET_RECHERCHE_PORT") or 8787)
+ORIGINES = {"https://othman-benbrahim.github.io"}
+JUGEMENTS = ri.INDEX.parent / "jugements.jsonl"
+PAR_MINUTE = 30
+_appels: dict[str, deque] = defaultdict(deque)
+_verrou = threading.Lock()
+
+
+def cle_ok(fournie: str | None, attendue: str | None) -> bool:
+    return bool(attendue) and bool(fournie) and hmac.compare_digest(str(fournie), str(attendue))
+
+
+def trop(ip: str, maintenant: float | None = None) -> bool:
+    t = maintenant if maintenant is not None else time.monotonic()
+    with _verrou:
+        d = _appels[ip]
+        while d and t - d[0] > 60:
+            d.popleft()
+        if len(d) >= PAR_MINUTE:
+            return True
+        d.append(t)
+        return False
+
+
+class Gestion(BaseHTTPRequestHandler):
+    server_version = "alphabet-recherche/1"
+
+    def log_message(self, fmt, *args):          # journal sans les requêtes (vie privée) : méthode, chemin, code
+        sys.stderr.write(f"{datetime.now(timezone.utc):%Y-%m-%dT%H:%M:%SZ} {self.command} {urlparse(self.path).path} {args[1] if len(args) > 1 else ''}\n")
+
+    def _cors(self):
+        o = self.headers.get("Origin")
+        if o in ORIGINES:
+            self.send_header("Access-Control-Allow-Origin", o)
+            self.send_header("Vary", "Origin")
+            self.send_header("Access-Control-Allow-Headers", "X-Cle, Content-Type")
+            self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
+
+    def _json(self, code: int, d: dict):
+        b = json.dumps(d, ensure_ascii=False).encode("utf-8")
+        self.send_response(code)
+        self._cors()
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(b)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(b)
+
+    def _garde(self) -> bool:
+        ip = self.headers.get("CF-Connecting-IP") or self.client_address[0]
+        if trop(ip):
+            self._json(429, {"erreur": "trop de requêtes, réessayer dans une minute"})
+            return False
+        if not cle_ok(self.headers.get("X-Cle"), os.environ.get("RECHERCHE_CLE")):
+            self._json(401, {"erreur": "clé absente ou incorrecte"})
+            return False
+        return True
+
+    def do_OPTIONS(self):
+        self.send_response(204)
+        self._cors()
+        self.end_headers()
+
+    def do_GET(self):
+        u = urlparse(self.path)
+        if u.path == "/api/etat":
+            c = ri.ouvrir()
+            return self._json(200, {"ok": True, "documents": c.execute("SELECT COUNT(*) FROM docs").fetchone()[0]})
+        if u.path != "/api/recherche":
+            return self._json(404, {"erreur": "inconnu"})
+        if not self._garde():
+            return
+        p = parse_qs(u.query)
+        q = (p.get("q") or [""])[0][:300]
+        try:
+            n = int((p.get("n") or ["20"])[0])
+        except ValueError:
+            n = 20
+        c = ri.ouvrir()
+        self._json(200, {"q": q, "resultats": ri.chercher(c, q, n), "moteur": "index de nos sources (titres)"})
+
+    def do_POST(self):
+        if urlparse(self.path).path != "/api/jugement":
+            return self._json(404, {"erreur": "inconnu"})
+        if not self._garde():
+            return
+        try:
+            taille = min(int(self.headers.get("Content-Length") or 0), 10_000)
+            d = json.loads(self.rfile.read(taille) or b"{}")
+            note = int(d.get("note"))
+            assert note in (0, 1)
+        except Exception:
+            return self._json(400, {"erreur": "jugement illisible"})
+        ligne = {"date": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "q": str(d.get("q") or "")[:300],
+                 "lien": str(d.get("lien") or "")[:600], "titre": str(d.get("titre") or "")[:400], "note": note,
+                 "moteur": str(d.get("moteur") or "")[:60]}
+        JUGEMENTS.parent.mkdir(parents=True, exist_ok=True)
+        with _verrou, JUGEMENTS.open("a", encoding="utf-8") as f:
+            f.write(json.dumps(ligne, ensure_ascii=False) + "\n")
+        self._json(200, {"ok": True})
+
+
+def principal() -> int:
+    if not os.environ.get("RECHERCHE_CLE"):
+        print("RECHERCHE_CLE absente : service non démarré")
+        return 1
+    ThreadingHTTPServer(("127.0.0.1", PORT), Gestion).serve_forever()
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(principal())
