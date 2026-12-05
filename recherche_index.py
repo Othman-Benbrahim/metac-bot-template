@@ -212,6 +212,7 @@ def depuis_veille(dossier: Path) -> list[dict]:
         for m in ITEM.finditer(texte):
             suite = texte[m.end():m.end() + 600].split("\n")
             mots = next((l[len("Mots :"):].replace("*", "").strip() for l in suite[1:3] if l.startswith("Mots :")), "")
+            mots = ", ".join(m.strip() for m in mots.split(",") if ":" not in m)     # sans les marques « malus : … »
             out.append({"lien": m.group("lien"), "titre": m.group("titre"), "date": m.group("date") or "",
                         "source": m.group("source").strip(), "genre": "veille", "mots": mots})
     return out

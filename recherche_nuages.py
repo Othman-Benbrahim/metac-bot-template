@@ -7,7 +7,8 @@
 - À DROITE, les mots de recherche des questions Metaculus du bot (registre/questions-acteurs.jsonl, « termes »),
   tels quels (en anglais, décision de l'auteur). Seulement les mots des QUESTIONS, jamais les prévisions de la foule ;
   rien ne va dans le bot. Un terme sans résultat est montré à part : c'est un trou de couverture.
-Les deux nuages cherchent dans l'espace « actualite » seulement. Les notes données depuis un nuage sont marquées par leur origine (« nuage », « metaculus ») dans jugements.jsonl.
+Espace « veille » (2026-12-05, 18 h 27, demande de l'auteur) : le nuage de gauche change et propose les mots-clés de la
+veille (ligne « Mots : » des articles), cherchés dans la veille ; les notes sont comptées par espace. Les notes données depuis un nuage sont marquées par leur origine (« nuage », « metaculus ») dans jugements.jsonl.
 """
 from __future__ import annotations
 
@@ -24,8 +25,9 @@ A_DROITE = 24
 SEUIL = 5
 
 
-def compter_notes(jugements: Path) -> dict[str, int]:
-    """Requête (forme normée) → nombre de liens différents notés pour elle."""
+def compter_notes(jugements: Path, espace: str = "actualite") -> dict[str, int]:
+    """Requête (forme normée) → nombre de liens différents notés pour elle, dans cet espace (notes sans espace :
+    actualité, seul espace avant le 2026-12-05 à 18 h 27)."""
     vus: dict[str, set] = {}
     if jugements.exists():
         for l in jugements.read_text(encoding="utf-8").splitlines():
@@ -33,13 +35,13 @@ def compter_notes(jugements: Path) -> dict[str, int]:
                 d = json.loads(l)
             except ValueError:
                 continue
-            if d.get("note") in (0, 1):
+            if d.get("note") in (0, 1) and (d.get("espace") or "actualite") == espace:
                 vus.setdefault(ri.norme(d.get("q") or ""), set()).add(d.get("lien"))
     return {q: len(v) for q, v in vus.items()}
 
 
-def etat(c: sqlite3.Connection, terme: str, notes: dict[str, int]) -> dict:
-    n = len(ri.chercher(c, terme, 200))
+def etat(c: sqlite3.Connection, terme: str, notes: dict[str, int], espace: str = "actualite") -> dict:
+    n = len(ri.chercher(c, terme, 200, espace))
     k = notes.get(ri.norme(terme), 0)
     return {"terme": terme, "resultats": n, "notes": k, "traite": n > 0 and k >= min(SEUIL, n)}
 
@@ -63,16 +65,29 @@ def candidats_gauche(dossier: Path = Path("ecosystemes")) -> list[str]:
     return propres
 
 
+def candidats_veille(veille: Path = Path("veille")) -> list[str]:
+    vus, out = set(), []
+    for x in ri.depuis_veille(veille):
+        for m in (x.get("mots") or "").split(","):
+            m = " ".join(m.split())
+            if ":" in m:                           # marques internes du score de la veille (« malus : … »)
+                continue
+            if 3 <= len(m) <= 40 and ri.norme(m) and ri.norme(m) not in vus:
+                vus.add(ri.norme(m))
+                out.append(m)
+    return out
+
+
 def nuage_gauche(c: sqlite3.Connection, candidats: list[str], notes: dict[str, int], jour: str,
-                 n: int = A_GAUCHE) -> list[dict]:
+                 n: int = A_GAUCHE, espace: str = "actualite") -> list[dict]:
     """Ordre du jour : mélange tiré du jour (même ordre toute la journée), les moins notés d'abord ; on prend les n
     premiers termes non traités qui ont au moins un résultat."""
     ordre = candidats[:]
-    random.Random(f"nuage-{jour}").shuffle(ordre)
+    random.Random(f"nuage-{espace}-{jour}").shuffle(ordre)
     ordre.sort(key=lambda t: notes.get(ri.norme(t), 0))          # tri stable : le mélange du jour départage
     out = []
     for t in ordre:
-        e = etat(c, t, notes)
+        e = etat(c, t, notes, espace)
         if e["resultats"] and not e["traite"]:
             out.append(e)
             if len(out) >= n:

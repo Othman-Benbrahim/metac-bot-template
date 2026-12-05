@@ -163,3 +163,21 @@ def test_actualite_et_veille_separees(tmp_path):
     assert {r["lien"] for r in ri.chercher(c, "causal")} == {"https://f/1", "https://b/1"}
     assert [r["lien"] for r in ri.chercher(c, "causal", espace="veille")] == ["https://z/1"]
     assert {r["lien"] for r in ri.chercher(c, "causal", espace="inconnu")} == {"https://f/1", "https://b/1"}
+
+
+def test_nuage_de_la_veille(tmp_path):
+    import json
+    import recherche_nuages as rn
+    (tmp_path / "semaine-2026-12-05.md").write_text(
+        "**1. [Causal toolkit](https://z.org/a)** — Zenodo · 2026-12-05 · score 12\nMots : causal*, Brier score\n\n"
+        "**2. [Brier score decomposition](https://z.org/b)** — arXiv · 2026-12-04 · score 9\nMots : Brier score\n",
+        encoding="utf-8")
+    assert rn.candidats_veille(tmp_path) == ["causal", "Brier score"]
+    c = ri.ouvrir(tmp_path / "i.sqlite")
+    ri.ajouter(c, ri.depuis_veille(tmp_path) + [{"lien": "https://f/1", "titre": "Brier score news", "genre": "flux"}])
+    j = tmp_path / "j.jsonl"
+    j.write_text(json.dumps({"q": "causal", "lien": "https://z.org/a", "note": 1, "espace": "veille"}) + "\n",
+                 encoding="utf-8")
+    g = rn.nuage_gauche(c, rn.candidats_veille(tmp_path), rn.compter_notes(j, "veille"), "j", espace="veille")
+    assert [(e["terme"], e["resultats"]) for e in g] == [("Brier score", 2)]       # causal traité ; flux ignoré
+    assert rn.compter_notes(j) == {}                                                 # rien compté pour l'actualité
