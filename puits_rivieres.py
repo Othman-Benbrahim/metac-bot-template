@@ -81,12 +81,14 @@ def candidats(stations: list[dict], cours_d_eau: str, lieu: str | None, lat: flo
 
 
 ESSAIS = 4
+RECENT = 75
 
 
 async def meilleure(cands: list[dict], lire, fin: str):
     """Sonde du 2026-12-05 : la station la plus proche n'a pas toujours de série (Memphis : un point kilométrique sans
     données ; Paris : station de secours arrêtée en mars). On lit jusqu'à ESSAIS stations, dans l'ordre, et on garde
-    celle dont la série va le plus loin ; on s'arrête dès qu'une série arrive à moins de 15 jours de la fin."""
+    la PLUS PROCHE dont la série est récente (moins de RECENT jours avant la fin) ; sinon celle dont la série va le plus
+    loin (seconde sonde : Kingston, série validée à 56 jours, remplacée à tort par Windsor à 21 km)."""
     garde, erreurs = None, []
     for s in cands[:ESSAIS]:
         try:
@@ -98,10 +100,10 @@ async def meilleure(cands: list[dict], lire, fin: str):
         if not pts:
             continue
         dernier = max(p["date"] for p in pts)
+        if (date.fromisoformat(fin) - date.fromisoformat(dernier)).days <= RECENT:
+            return s, pts, unite, url
         if garde is None or dernier > garde[4]:
             garde = (s, pts, unite, url, dernier)
-        if (date.fromisoformat(fin) - date.fromisoformat(dernier)).days <= 15:
-            break
     if garde is None:
         raise StationIntrouvable("aucune des stations proches n'a de série" + (f" ({erreurs[0]})" if erreurs else ""))
     return garde[:4]
@@ -128,21 +130,27 @@ async def _usgs(cours_d_eau, lieu, lat, lon, mesure, debut, fin):
     code = "00060" if mesure == "debit" else "00065"
 
     async def lire(s):
-        pts, url, params = [], f"{USGS}/daily/items", {
-            "f": "json", "monitoring_location_id": s["id"], "parameter_code": code, "statistic_id": "00003",
-            "datetime": f"{debut}/{fin}", "limit": 10000}
-        unite = None
-        for _ in range(20):                                # pagination (liens « next »)
-            d = await ap._get(url, params)
-            for f in d.get("features", []):
-                pr = f.get("properties") or {}
-                unite = unite or pr.get("unit_of_measure")
-                pts.append({"date": ap._jour(pr.get("time")), "valeur": ap._num(pr.get("value"))})
-            nxt = [l.get("href") for l in d.get("links", []) if l.get("rel") == "next"]
-            if not nxt:
+        # seconde sonde (Memphis) : beaucoup de stations ne publient pas de MOYENNE journalière de hauteur, seulement le
+        # maximum ou le minimum du jour ; on essaie moyenne, puis maximum, puis minimum
+        for stat, nom_stat in (("00003", "moyenne"), ("00001", "maximum"), ("00002", "minimum")):
+            pts, url, params = [], f"{USGS}/daily/items", {
+                "f": "json", "monitoring_location_id": s["id"], "parameter_code": code, "statistic_id": stat,
+                "datetime": f"{debut}/{fin}", "limit": 10000}
+            unite = None
+            for _ in range(20):                            # pagination (liens « next »)
+                d = await ap._get(url, params)
+                for f in d.get("features", []):
+                    pr = f.get("properties") or {}
+                    unite = unite or pr.get("unit_of_measure")
+                    pts.append({"date": ap._jour(pr.get("time")), "valeur": ap._num(pr.get("value"))})
+                nxt = [l.get("href") for l in d.get("links", []) if l.get("rel") == "next"]
+                if not nxt:
+                    break
+                url, params = nxt[0], None
+            if pts or mesure == "debit":
                 break
-            url, params = nxt[0], None
-        return (pts, unite or ("ft3/s" if mesure == "debit" else "ft"),
+        unite = f"{unite or ('ft3/s' if mesure == 'debit' else 'ft')} ({nom_stat} du jour)"
+        return (pts, unite,
                 f"https://waterdata.usgs.gov/monitoring-location/{str(s['id']).replace('USGS-', '')}/")
     s, pts, unite, url = await meilleure(candidats(st, cours_d_eau, lieu, lat, lon), lire, fin)
     return s, pts, unite, url
@@ -211,8 +219,9 @@ async def _hubeau(cours_d_eau, lieu, lat, lon, mesure, debut, fin):
         for code in dict.fromkeys([s["id"], str(s["id"])[:8]]):
             pts, url, params = [], f"{HUBEAU}/obs_elab", {"code_entite": code, "grandeur_hydro_elab": grandeur,
                                                           "date_debut_obs_elab": debut, "date_fin_obs_elab": fin,
-                                                          "size": 20000}
-            for _ in range(5):                             # pagination (champ « next »)
+                                                          "size": 5000}
+            for _ in range(12):                            # pagination (champ « next » ; pages de 5 000 : la
+                                                           # seconde sonde a expiré sur une page de 20 000)
                 d = await ap._get(url, params)
                 for x in d.get("data", []):
                     v = ap._num(x.get("resultat_obs_elab"))

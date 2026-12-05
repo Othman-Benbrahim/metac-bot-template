@@ -92,3 +92,19 @@ def test_hubeau_code_du_site_si_station_muette(monkeypatch):
     monkeypatch.setattr(ap, "_get", faux)
     r = asyncio.run(pr.rivieres("FR", "Rhône", "Beaucaire", 43.807, 4.644, avant=date(2026, 12, 5)))
     assert vus == ["V720001003", "V7200010"] and r["points"][0]["valeur"] == 1500.0
+
+
+def test_station_proche_gardee_si_serie_recente(monkeypatch):
+    """Seconde sonde : Kingston (série validée à 56 jours) ne doit pas céder la place à Windsor, à 21 km."""
+    async def faux(url, params=None, **k):
+        if url.endswith("stations.json"):
+            return {"items": [
+                {"@id": "K", "label": "Kingston", "riverName": "River Thames", "lat": 51.415, "long": -0.309,
+                 "measures": [{"@id": "K/m-flow-m-86400-m3s-qualified", "parameter": "flow"}]},
+                {"@id": "W", "label": "Windsor", "riverName": "River Thames", "lat": 51.486, "long": -0.6,
+                 "measures": [{"@id": "W/m-flow-m-86400-m3s-qualified", "parameter": "flow"}]}]}
+        j = "2026-10-10" if url.startswith("K") else "2026-11-10"
+        return {"items": [{"date": j, "value": 10.0}]}
+    monkeypatch.setattr(ap, "_get", faux)
+    r = asyncio.run(pr.rivieres("GB", "River Thames", "Kingston", 51.415, -0.309, avant=date(2026, 12, 5)))
+    assert r["station"] == "K"
