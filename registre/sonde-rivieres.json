@@ -1,6 +1,6 @@
 {
- "date": "2026-12-05T13:25Z",
- "reussis": 6,
+ "date": "2026-12-05T15:25Z",
+ "reussis": 7,
  "cas": [
   {
    "pays": "US",
@@ -10,7 +10,7 @@
    "longitude": -90.199,
    "mesure": "debit",
    "ok": true,
-   "titre": "débit · Mississippi River at St. Louis, MO (Mississippi River) · station USGS-07010000, à 2 km de St. Louis · unité : ft^3/s",
+   "titre": "débit · Mississippi River at St. Louis, MO (Mississippi River) · station USGS-07010000, à 2 km de St. Louis · unité : ft^3/s (moyenne du jour)",
    "station": "USGS-07010000",
    "n": 3990,
    "premier": "2016-01-01",
@@ -41,7 +41,7 @@
    "n": 32,
    "premier": "2026-11-04",
    "dernier": "2026-12-05",
-   "derniere_valeur": 97.8,
+   "derniere_valeur": 97.6,
    "url": "https://www.pegelonline.wsv.de/gast/stammdaten?pegelnr=1d26e504-7f9e-480a-b52c-5932be6549ab"
   },
   {
@@ -57,7 +57,7 @@
    "n": 32,
    "premier": "2026-11-04",
    "dernier": "2026-12-05",
-   "derniere_valeur": 70.7,
+   "derniere_valeur": 70.6,
    "url": "https://www.pegelonline.wsv.de/gast/stammdaten?pegelnr=70272185-b2b3-4178-96b8-43bea330dcae"
   },
   {
@@ -83,8 +83,14 @@
    "latitude": 43.807,
    "longitude": 4.644,
    "mesure": "debit",
-   "ok": false,
-   "erreur": "ReadTimeout: "
+   "ok": true,
+   "titre": "débit · Le Rhône à Tarascon - DREAL (Le Rhône) · station V720001002, à 2 km de Beaucaire · unité : m³/s (moyenne du jour)",
+   "station": "V720001002",
+   "n": 3991,
+   "premier": "2016-01-01",
+   "dernier": "2026-12-04",
+   "derniere_valeur": 1473.076,
+   "url": "https://www.hydro.eaufrance.fr/stationhydro/V720001002/fiche"
   },
   {
    "pays": "GB",
@@ -94,13 +100,13 @@
    "longitude": -0.309,
    "mesure": "debit",
    "ok": true,
-   "titre": "débit · Windsor (River Thames) · station http://environment.data.gov.uk/hydrology/id/stations/6c72f76a-b76c-4a28-8701-71cdca25c0f5, à 21 km de Kingston · unité : m³/s (moyenne du jour, série validée : quelques semaines de retard)",
-   "station": "http://environment.data.gov.uk/hydrology/id/stations/6c72f76a-b76c-4a28-8701-71cdca25c0f5",
-   "n": 2524,
+   "titre": "débit · Kingston (River Thames) · station http://environment.data.gov.uk/hydrology/id/stations/8496ce69-482c-406a-a2f0-ac418ef8f099, à 0 km de Kingston · unité : m³/s (moyenne du jour, série validée : quelques semaines de retard)",
+   "station": "http://environment.data.gov.uk/hydrology/id/stations/8496ce69-482c-406a-a2f0-ac418ef8f099",
+   "n": 3930,
    "premier": "2016-01-01",
-   "dernier": "2026-11-10",
-   "derniere_valeur": 13.787,
-   "url": "http://environment.data.gov.uk/hydrology/id/stations/6c72f76a-b76c-4a28-8701-71cdca25c0f5"
+   "dernier": "2026-10-10",
+   "derniere_valeur": 4.651,
+   "url": "http://environment.data.gov.uk/hydrology/id/stations/8496ce69-482c-406a-a2f0-ac418ef8f099"
   },
   {
    "pays": "CA",
@@ -115,7 +121,7 @@
    "n": 3374,
    "premier": "2016-01-01",
    "dernier": "2026-12-05",
-   "derniere_valeur": 993.993,
+   "derniere_valeur": 993.62,
    "url": "https://wateroffice.ec.gc.ca/report/historical_e.html?stn=08MF005"
   }
  ]
