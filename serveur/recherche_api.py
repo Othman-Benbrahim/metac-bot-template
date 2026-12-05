@@ -4,7 +4,7 @@ Décision de l'auteur du 2026-12-05, 14 h 13 : page à part, protégée par une 
 recopié sur le serveur par l'installateur). Écoute sur 127.0.0.1 seulement : l'accès depuis internet passera par un
 tunnel chiffré (étape 2), jamais par un port ouvert.
 
-- GET  /api/recherche?q=…&n=20   (en-tête X-Cle) → {"resultats": [{titre, lien, date, source, genre, score}]}
+- GET  /api/recherche?q=…&n=200   (en-tête X-Cle) → {"resultats": [{titre, lien, date, source, genre, score}]}
 - POST /api/jugement             (en-tête X-Cle) {"q", "lien", "titre", "note": 1 | 0} → enregistré dans
   ~/alphabet/recherche/jugements.jsonl (hors dépôt public : les requêtes de l'auteur ne sont pas publiées)
 - GET  /api/etat                 → {"ok": true, "documents": N} (sans clé, aucune donnée)
@@ -103,9 +103,9 @@ class Gestion(BaseHTTPRequestHandler):
         p = parse_qs(u.query)
         q = (p.get("q") or [""])[0][:300]
         try:
-            n = int((p.get("n") or ["20"])[0])
+            n = int((p.get("n") or ["200"])[0])
         except ValueError:
-            n = 20
+            n = 200
         c = ri.ouvrir()
         self._json(200, {"q": q, "resultats": ri.chercher(c, q, n), "moteur": "index de nos sources (titres)"})
 

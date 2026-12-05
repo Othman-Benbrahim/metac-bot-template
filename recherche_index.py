@@ -92,16 +92,19 @@ def depuis_veille(dossier: Path) -> list[dict]:
     return out
 
 
-def chercher(c: sqlite3.Connection, q: str, n: int = 20) -> list[dict]:
-    """Recherche plein texte (BM25) ; les mots de la requête sont cherchés tels quels, sans syntaxe FTS."""
+def chercher(c: sqlite3.Connection, q: str, n: int = 200) -> list[dict]:
+    """Recherche plein texte dans les TITRES seulement (2026-12-05, jugement de l'auteur : le nom de la source, ex.
+    « Ukrainska Pravda (Ukraine) », faisait sortir tous ses articles) ; les mots de la requête sont cherchés tels quels,
+    sans syntaxe FTS. Jusqu'à n résultats parmi les plus pertinents (BM25), rendus du plus RÉCENT au plus ancien."""
     mots = [m for m in re.findall(r"\w+", q or "", flags=re.UNICODE) if len(m) > 1][:12]
     if not mots:
         return []
-    expr = " ".join(f'"{m}"' for m in mots)
+    expr = "titre : (" + " ".join(f'"{m}"' for m in mots) + ")"
     rangs = c.execute("SELECT d.lien, d.titre, d.date, d.source, d.genre, bm25(docs_fts) AS r FROM docs_fts "
                       "JOIN docs d ON d.rowid = docs_fts.rowid WHERE docs_fts MATCH ? ORDER BY r LIMIT ?",
-                      (expr, max(1, min(int(n), 50)))).fetchall()
-    return [{"lien": l, "titre": t, "date": d, "source": s, "genre": g, "score": round(-r, 3)} for l, t, d, s, g, r in rangs]
+                      (expr, max(1, min(int(n), 500)))).fetchall()
+    out = [{"lien": l, "titre": t, "date": d, "source": s, "genre": g, "score": round(-r, 3)} for l, t, d, s, g, r in rangs]
+    return sorted(out, key=lambda x: x["date"] or "", reverse=True)
 
 
 def principal() -> int:

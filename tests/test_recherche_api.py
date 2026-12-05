@@ -14,6 +14,9 @@ def test_index_sans_doublon_et_recherche(tmp_path):
     assert [r["lien"] for r in ri.chercher(c, "drones")] == ["https://a.org/1"]
     assert ri.chercher(c, "elections")[0]["lien"] == "https://b.org/2"          # accents ignorés
     assert ri.chercher(c, '" OR 1=1 --') == []                                    # pas de syntaxe FTS injectée
+    assert ri.chercher(c, "A") == []                                              # le nom de la source ne compte pas
+    ri.ajouter(c, [{"lien": "https://c.org/3", "titre": "Drones au Japon", "date": "2026-12-05", "source": "C"}])
+    assert [r["lien"] for r in ri.chercher(c, "drones")] == ["https://c.org/3", "https://a.org/1"]   # récents d'abord
 
 
 def test_cle_et_limite():
