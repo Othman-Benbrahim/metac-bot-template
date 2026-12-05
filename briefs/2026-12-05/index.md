@@ -1,0 +1,18 @@
+# Briefs du 2026-12-05
+
+- [lewis-hamilton-appelle-a-une-aide-internationale-urgente-fac](lewis-hamilton-appelle-a-une-aide-internationale-urgente-fac.md) (gemini/gemini-flash-latest)
+- [une-mere-chinoise-emprisonnee-pour-avoir-refuse-l-ecole-et-p](une-mere-chinoise-emprisonnee-pour-avoir-refuse-l-ecole-et-p.md) (mistral/mistral-small-latest)
+- [une-fausse-conversation-macron-burnham-instrumentalisee-par](une-fausse-conversation-macron-burnham-instrumentalisee-par.md) (mistral/mistral-small-latest)
+- [bushra-bibi-refuse-une-intervention-medicale-pour-son-etat-o](bushra-bibi-refuse-une-intervention-medicale-pour-son-etat-o.md) (mistral/mistral-small-latest)
+- [le-premier-ministre-pakistanais-propose-d-accueillir-des-pou](le-premier-ministre-pakistanais-propose-d-accueillir-des-pou.md) (mistral/mistral-small-latest)
+- [dangote-petroleum-integre-l-indice-msci-global-standard-15-j](dangote-petroleum-integre-l-indice-msci-global-standard-15-j.md) (mistral/mistral-small-latest)
+- [le-ministere-russe-des-affaires-etrangeres-denonce-la-pressi](le-ministere-russe-des-affaires-etrangeres-denonce-la-pressi.md) (mistral/mistral-small-latest)
+- [difficultes-a-faire-respecter-les-controles-a-l-exportation](difficultes-a-faire-respecter-les-controles-a-l-exportation.md) (mistral/mistral-small-latest)
+- [certbot-accelere-la-transition-vers-des-certificats-post-qua](certbot-accelere-la-transition-vers-des-certificats-post-qua.md) (mistral/mistral-small-latest)
+- [dario-amodei-renouvelle-son-appel-a-freiner-le-developpement](dario-amodei-renouvelle-son-appel-a-freiner-le-developpement.md) (mistral/mistral-small-latest)
+- [les-presidents-du-mercosur-soutiennent-l-argentine-sur-l-act](les-presidents-du-mercosur-soutiennent-l-argentine-sur-l-act.md) (mistral/mistral-small-latest)
+- [violences-en-ligne-et-hors-ligne-contre-les-personnes-lgbtq](violences-en-ligne-et-hors-ligne-contre-les-personnes-lgbtq.md) (mistral/mistral-small-latest)
+- [un-juge-ukrainien-demande-sa-demission-apres-des-questions-s](un-juge-ukrainien-demande-sa-demission-apres-des-questions-s.md) (mistral/mistral-small-latest)
+- [fbi-les-entreprises-doivent-preparer-la-transition-vers-le-c](fbi-les-entreprises-doivent-preparer-la-transition-vers-le-c.md) (mistral/mistral-small-latest)
+- [trois-anciens-membres-d-un-groupe-rebelle-arretes-en-colombi](trois-anciens-membres-d-un-groupe-rebelle-arretes-en-colombi.md) (mistral/mistral-small-latest)
+- [des-militants-ouvrent-une-fausse-boutique-ray-ban-pour-recla](des-militants-ouvrent-une-fausse-boutique-ray-ban-pour-recla.md) (mistral/mistral-small-latest)
