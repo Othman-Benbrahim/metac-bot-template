@@ -9,6 +9,7 @@ tunnel chiffré (étape 2), jamais par un port ouvert.
   {"lien", "signal": bruit | doublon | mots_faux | traduction_fausse, "annule": false} → enregistré dans
   ~/alphabet/recherche/jugements.jsonl (hors dépôt public : les requêtes de l'auteur ne sont pas publiées)
 - GET  /api/nuages               (en-tête X-Cle) → {"gauche": [10 termes à noter], "droite": {"termes": [un par question], "off": {famille: [questions sans résultat]}}}
+- GET  /api/bilan                (en-tête X-Cle) → ce que disent les notes déjà données (descriptif, privé)
 - GET  /api/etat                 → {"ok": true, "documents": N} (sans clé, aucune donnée)
 Au plus 30 requêtes par minute et par adresse ; seule la page de l'auteur (github.io) peut l'appeler (CORS).
     uv run python serveur/recherche_api.py
@@ -39,7 +40,7 @@ ORIGINES_NOTE = {"libre", "nuage", "metaculus"}
 # 2026-12-05, 20 h 17 (auteur) : signaux facultatifs en plus de oui / non. Ils décrivent l'ARTICLE (pas la recherche) :
 # bruit (inutile quelle que soit la recherche), doublon, mots-clés faux, traduction fausse. Un second clic annule.
 SIGNAUX = {"bruit", "doublon", "mots_faux", "traduction_fausse"}
-_candidats: dict[str, list[str]] = {}
+_candidats: dict[tuple[str, str], list[str]] = {}
 PAR_MINUTE = 30
 _appels: dict[str, deque] = defaultdict(deque)
 _verrou = threading.Lock()
@@ -146,16 +147,21 @@ class Gestion(BaseHTTPRequestHandler):
                 return
             espace = (parse_qs(u.query).get("espace") or ["actualite"])[0]
             espace = espace if espace in ri.ESPACES else "actualite"
-            if espace not in _candidats:
-                _candidats[espace] = (rn.candidats_veille(DEPOT / "veille") if espace == "veille"
-                                      else rn.candidats_gauche(DEPOT / "ecosystemes"))
             c = ri.ouvrir()
             jour = datetime.now(timezone.utc).date().isoformat()
+            if (espace, jour) not in _candidats:                 # recalculé chaque jour (actualité récente)
+                _candidats.clear() if len(_candidats) > 8 else None
+                _candidats[(espace, jour)] = (rn.candidats_veille(DEPOT / "veille") if espace == "veille" else
+                                              rn.candidats_gauche(DEPOT / "ecosystemes") + rn.candidats_titres(c))
             return self._json(200, {"jour": jour, "espace": espace,
-                                    "gauche": rn.nuage_gauche(c, _candidats[espace], rn.compter_notes(JUGEMENTS, espace),
+                                    "gauche": rn.nuage_gauche(c, _candidats[(espace, jour)], rn.compter_notes(JUGEMENTS, espace),
                                                               jour, espace=espace),
                                     "droite": rn.nuage_droite(c, DEPOT / "registre" / "questions-acteurs.jsonl",
                                                               rn.compter_notes(JUGEMENTS))})
+        if u.path == "/api/bilan":
+            if not self._garde():
+                return
+            return self._json(200, rn.bilan(ri.ouvrir(), JUGEMENTS))
         if u.path != "/api/recherche":
             return self._json(404, {"erreur": "inconnu"})
         if not self._garde():

@@ -65,6 +65,58 @@ def candidats_gauche(dossier: Path = Path("ecosystemes")) -> list[str]:
     return propres
 
 
+VIDES = set("the a an of to in on at by for and or is are was be as with from after over new how why what who will its "
+             "says said amid into his her their this that than more about up out not no le la les des du de un une et en "
+             "pour sur dans au aux est par qui que avec il elle ils plus son sa ses leur après contre entre".split())
+
+
+MOIS_JOURS = set("january february march april may june july august september october november december monday tuesday "
+                 "wednesday thursday friday saturday sunday janvier février mars avril mai juin juillet août septembre "
+                 "octobre novembre décembre lundi mardi mercredi jeudi vendredi samedi dimanche".split())
+
+
+def candidats_titres(c: sqlite3.Connection, jours: int = 30, min_docs: int = 3, aujourdhui: str | None = None) -> list[str]:
+    """Termes de l'actualité récente (2026-12-05, 21 h 51 : le nuage s'épuisait) : noms propres et suites de noms
+    propres des titres (et de leur traduction) des `jours` derniers jours, présents dans au moins `min_docs` articles
+    d'actualité. Sans modèle : majuscules et comptage. Un mot à majuscule n'est retenu que s'il apparaît aussi en
+    MILIEU d'un titre écrit en casse normale (sinon c'est une majuscule de début de phrase, « Opinion », ou de titre
+    tout en majuscules initiales, « Status: Authorised ») ; les possessifs sont
+    ramenés au nom (« Russia's » → « Russia »). Les plus fréquents d'abord."""
+    from collections import Counter
+    from datetime import date, timedelta
+    debut = (date.fromisoformat(aujourdhui) if aujourdhui else date.today()) - timedelta(days=jours)
+    compte: Counter = Counter()
+    milieu: Counter = Counter()
+    forme: dict[str, str] = {}
+    for titre, fr in c.execute("SELECT titre, COALESCE(titre_fr, '') FROM docs WHERE genre IN ('flux', 'brief') "
+                               "AND date >= ?", (debut.isoformat(),)):
+        vus = set()
+        for t in (titre, fr):
+            longs = [w for w in (t or "").split() if len(w) > 3]
+            casse_titre = bool(longs) and sum(w[:1].isupper() for w in longs) / len(longs) > 0.6   # « Status: Authorised »
+            for m in re.finditer(r"\b(?:[A-ZÀ-Ý][\w'’-]+)(?:\s+(?:[A-ZÀ-Ý][\w'’-]+|of|de|du|des|la|le))*", t or ""):
+                mots = [re.sub(r"['’]s$", "", w) for w in m.group(0).split()]
+                mots = [w for w in mots if w.lower() not in VIDES and w.lower() not in MOIS_JOURS and not w.isdigit()]
+                while mots and mots[-1].lower() in ("of", "de", "du", "des", "la", "le"):
+                    mots.pop()
+                if not mots:
+                    continue
+                terme = " ".join(mots)
+                if len(terme) < 3 or (terme.isupper() and len(terme) <= 4):
+                    continue
+                n = ri.norme(terme)
+                if not n:
+                    continue
+                avant = (t or "")[:m.start()].rstrip()[-1:]            # début de proposition : « Status: Opinion »
+                if avant and avant not in ":;,(‘'\"«—–-|?!." and not casse_titre:
+                    milieu[n] += 1
+                if n not in vus:
+                    vus.add(n)
+                    compte[n] += 1
+                    forme.setdefault(n, terme)
+    return [forme[n] for n, k in compte.most_common() if k >= min_docs and milieu[n] >= 2]
+
+
 def candidats_veille(veille: Path = Path("veille")) -> list[str]:
     vus, out = set(), []
     for x in ri.depuis_veille(veille):
@@ -150,3 +202,48 @@ def nuage_droite(c: sqlite3.Connection, registre: Path, notes: dict[str, int], n
             termes.append({**meilleur, "question": titre, "url": q.get("url"), "famille": fam,
                            "variantes": len(variantes) - 1})
     return {"termes": termes[:n], "off": dict(sorted(off.items(), key=lambda kv: -len(kv[1])))}
+
+
+def bilan(c: sqlite3.Connection, jugements: Path, min_notes: int = 3) -> dict:
+    """Ce que disent les notes déjà données (2026-12-05, 21 h 51, demande de l'auteur) : descriptif seulement, visible
+    sur sa page (clé), jamais publié. Une note compte une fois par (recherche, lien), la dernière l'emporte."""
+    notes: dict[tuple[str, str], dict] = {}
+    signaux: dict[tuple[str, str], bool] = {}
+    if jugements.exists():
+        for l in jugements.read_text(encoding="utf-8").splitlines():
+            try:
+                d = json.loads(l)
+            except ValueError:
+                continue
+            if d.get("note") in (0, 1):
+                notes[(ri.norme(d.get("q") or ""), d.get("lien"))] = d
+            elif d.get("signal"):
+                signaux[(d.get("lien"), d["signal"])] = not d.get("annule")
+    source = {}
+    liens = {l for _, l in notes} | {l for l, _ in signaux}
+    for lien in liens:
+        r = c.execute("SELECT source FROM docs WHERE lien = ?", (lien,)).fetchone()
+        source[lien] = (r[0] if r else "") or "(source inconnue)"
+    from collections import Counter, defaultdict
+    par_origine, par_espace = Counter(), Counter()
+    par_source: dict[str, list[int]] = defaultdict(list)
+    par_recherche: dict[str, list[int]] = defaultdict(list)
+    for (q, lien), d in notes.items():
+        par_origine[d.get("origine") or "libre"] += 1
+        par_espace[d.get("espace") or "actualite"] += 1
+        par_source[source.get(lien, "")].append(d["note"])
+        par_recherche[d.get("q") or q].append(d["note"])
+    sig = Counter(s for (l, s), actif in signaux.items() if actif)
+    sig_source = Counter(source.get(l, "") for (l, s), actif in signaux.items() if actif and s == "bruit")
+
+    def ligne(nom, v):
+        return {"nom": nom, "notes": len(v), "oui": sum(v), "part_oui": round(sum(v) / len(v), 2)}
+    sources = [ligne(k, v) for k, v in par_source.items() if len(v) >= min_notes]
+    n = len(notes)
+    return {"notes": n, "oui": sum(d["note"] for d in notes.values()), "par_origine": dict(par_origine),
+            "par_espace": dict(par_espace), "signaux": dict(sig),
+            "sources_utiles": sorted(sources, key=lambda x: (-x["part_oui"], -x["notes"]))[:8],
+            "sources_decevantes": sorted(sources, key=lambda x: (x["part_oui"], -x["notes"]))[:8],
+            "sources_bruit": [{"nom": k, "n": v} for k, v in sig_source.most_common(8)],
+            "recherches_sans_oui": sorted([k for k, v in par_recherche.items() if len(v) >= min_notes and not sum(v)])[:20],
+            "avertissement": "descriptif ; trop peu de notes pour conclure" if n < 200 else "descriptif"}

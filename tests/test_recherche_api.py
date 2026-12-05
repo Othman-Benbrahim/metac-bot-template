@@ -230,3 +230,29 @@ def test_signaux(tmp_path):
     assert api.signaux_donnes({"https://a/1", "https://a/2", "https://a/3"}, j) == {
         "https://a/1": ["bruit"], "https://a/2": ["mots_faux"]}
     assert api.notes_donnees("c", j) == {"https://a/2": 1}          # un signal n'est pas une note
+
+
+def test_bilan_et_termes_de_l_actualite(tmp_path):
+    import json
+    import recherche_nuages as rn
+    c = ri.ouvrir(tmp_path / "i.sqlite")
+    ri.ajouter(c, [{"lien": f"https://a/{i}", "titre": t, "date": "2026-12-04", "source": s, "genre": "flux"}
+                   for i, (t, s) in enumerate([
+                       ("Talks between Trump and Putin stall", "A"), ("Oil rises as Trump threatens Iran", "A"),
+                       ("Allies doubt Trump on Ukraine", "B"), ("Status: Opinion, Revision", "C"),
+                       ("Human medicines report: Foo, Status: Authorised", "C"), ("Markets fall after Putin speech", "B"),
+                       ("Kremlin says Putin will travel", "A")])])
+    t = rn.candidats_titres(c, min_docs=2, aujourdhui="2026-12-05")
+    assert t[:2] == ["Trump", "Putin"] and "Status" not in t and "Opinion" not in t
+    j = tmp_path / "j.jsonl"
+    j.write_text("\n".join(json.dumps(x) for x in [
+        {"q": "trump", "lien": "https://a/0", "note": 1, "origine": "nuage"},
+        {"q": "trump", "lien": "https://a/1", "note": 1, "origine": "nuage"},
+        {"q": "trump", "lien": "https://a/2", "note": 0},
+        {"q": "putin", "lien": "https://a/5", "note": 0}, {"q": "putin", "lien": "https://a/6", "note": 0},
+        {"q": "putin", "lien": "https://a/0", "note": 0},
+        {"q": "x", "lien": "https://a/3", "signal": "bruit", "annule": False}]) + "\n", encoding="utf-8")
+    b = rn.bilan(c, j, min_notes=2)
+    assert b["notes"] == 6 and b["oui"] == 2 and b["par_origine"] == {"nuage": 2, "libre": 4}
+    assert b["sources_utiles"][0]["nom"] == "A" and b["sources_decevantes"][0]["nom"] == "B"
+    assert b["recherches_sans_oui"] == ["putin"] and b["sources_bruit"] == [{"nom": "C", "n": 1}]
