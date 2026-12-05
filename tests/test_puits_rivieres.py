@@ -61,3 +61,34 @@ def test_borne_a_la_date_d_information(monkeypatch):
 def test_pays_non_couvert():
     with pytest.raises(ap.ErreurSource):
         asyncio.run(pr.rivieres("BR", "Amazon"))
+
+
+def test_station_sans_serie_passe_a_la_suivante(monkeypatch):
+    """Sonde du 5 déc. : à Memphis, la station la plus proche (point kilométrique) n'a pas de série."""
+    async def faux(url, params=None, **k):
+        if "monitoring-locations" in url:
+            return {"features": [
+                {"id": "USGS-RM737", "properties": {"monitoring_location_name": "MISSISSIPPI RIVER RM 737"},
+                 "geometry": {"coordinates": [-90.05, 35.15]}},
+                {"id": "USGS-07032000", "properties": {"monitoring_location_name": "MISSISSIPPI RIVER AT MEMPHIS, TN"},
+                 "geometry": {"coordinates": [-90.077, 35.123]}}]}
+        if params and params.get("monitoring_location_id") == "USGS-RM737":
+            return {"features": [], "links": []}
+        return {"features": [{"properties": {"time": "2026-12-01", "value": "5.2", "unit_of_measure": "ft"}}], "links": []}
+    monkeypatch.setattr(ap, "_get", faux)
+    r = asyncio.run(pr.rivieres("US", "Mississippi", "Memphis", 35.149, -90.049, "hauteur", avant=date(2026, 12, 5)))
+    assert r["station"] == "USGS-07032000" and r["points"][0]["valeur"] == 5.2
+
+
+def test_hubeau_code_du_site_si_station_muette(monkeypatch):
+    vus = []
+
+    async def faux(url, params=None, **k):
+        if url.endswith("/referentiel/stations"):
+            return {"data": [{"code_station": "V720001003", "libelle_station": "Le Rhône à Tarascon",
+                              "libelle_cours_eau": "Le Rhône", "latitude_station": 43.807, "longitude_station": 4.644}]}
+        vus.append(params["code_entite"])
+        return {"data": [] if params["code_entite"] == "V720001003" else [{"date_obs_elab": "2026-12-01", "resultat_obs_elab": 1500000}]}
+    monkeypatch.setattr(ap, "_get", faux)
+    r = asyncio.run(pr.rivieres("FR", "Rhône", "Beaucaire", 43.807, 4.644, avant=date(2026, 12, 5)))
+    assert vus == ["V720001003", "V7200010"] and r["points"][0]["valeur"] == 1500.0

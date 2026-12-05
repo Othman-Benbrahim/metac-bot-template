@@ -54,8 +54,12 @@ def _distance_km(a, b, c, d) -> float:
 
 
 def choisir(stations: list[dict], cours_d_eau: str, lieu: str | None, lat: float | None, lon: float | None) -> dict:
-    """Parmi des stations {id, nom, riviere, lat, lon}, celle du cours d'eau la plus proche du lieu (ou dont le nom
-    contient le lieu, faute de coordonnées). Lève StationIntrouvable."""
+    return candidats(stations, cours_d_eau, lieu, lat, lon)[0]
+
+
+def candidats(stations: list[dict], cours_d_eau: str, lieu: str | None, lat: float | None, lon: float | None) -> list[dict]:
+    """Stations {id, nom, riviere, lat, lon} du cours d'eau, la plus pertinente d'abord (la plus proche du lieu, ou dont
+    le nom contient le lieu, faute de coordonnées). Lève StationIntrouvable."""
     mots = _mots_riviere(cours_d_eau)
     sur = [s for s in stations if mots and all(m in _plat(f"{s.get('riviere', '')} {s.get('nom', '')}") for m in mots)]
     if not sur:
@@ -67,13 +71,40 @@ def choisir(stations: list[dict], cours_d_eau: str, lieu: str | None, lat: float
         proches = [s for s in sur if s["distance_km"] == s["distance_km"] and s["distance_km"] <= RAYON_KM]
         if proches:
             # à distance égale à 5 km près, préférer la station dont le nom contient le lieu
-            return min(proches, key=lambda s: (round(s["distance_km"] / 5), lieu_p not in _plat(s.get("nom", "")),
-                                               s["distance_km"]))
+            return sorted(proches, key=lambda s: (round(s["distance_km"] / 5), lieu_p not in _plat(s.get("nom", "")),
+                                                  s["distance_km"]))
     if lieu_p:
         nommees = [s for s in sur if lieu_p and lieu_p in _plat(s.get("nom", ""))]
         if nommees:
-            return nommees[0]
+            return nommees
     raise StationIntrouvable(f"aucune station sur « {cours_d_eau} » à moins de {RAYON_KM:.0f} km de « {lieu} »")
+
+
+ESSAIS = 4
+
+
+async def meilleure(cands: list[dict], lire, fin: str):
+    """Sonde du 2026-12-05 : la station la plus proche n'a pas toujours de série (Memphis : un point kilométrique sans
+    données ; Paris : station de secours arrêtée en mars). On lit jusqu'à ESSAIS stations, dans l'ordre, et on garde
+    celle dont la série va le plus loin ; on s'arrête dès qu'une série arrive à moins de 15 jours de la fin."""
+    garde, erreurs = None, []
+    for s in cands[:ESSAIS]:
+        try:
+            pts, unite, url = await lire(s)
+        except ap.ErreurSource as e:
+            erreurs.append(str(e)[:120])
+            continue
+        pts = [p for p in pts if p.get("date") and p.get("valeur") is not None]
+        if not pts:
+            continue
+        dernier = max(p["date"] for p in pts)
+        if garde is None or dernier > garde[4]:
+            garde = (s, pts, unite, url, dernier)
+        if (date.fromisoformat(fin) - date.fromisoformat(dernier)).days <= 15:
+            break
+    if garde is None:
+        raise StationIntrouvable("aucune des stations proches n'a de série" + (f" ({erreurs[0]})" if erreurs else ""))
+    return garde[:4]
 
 
 def _bbox(lat, lon, deg=0.6) -> str:
@@ -94,23 +125,27 @@ async def _usgs(cours_d_eau, lieu, lat, lon, mesure, debut, fin):
         pr, g = f.get("properties") or {}, (f.get("geometry") or {}).get("coordinates") or [None, None]
         st.append({"id": f.get("id") or pr.get("id"), "nom": pr.get("monitoring_location_name"), "riviere": "",
                    "lat": g[1], "lon": g[0]})
-    s = choisir(st, cours_d_eau, lieu, lat, lon)
     code = "00060" if mesure == "debit" else "00065"
-    pts, url, params = [], f"{USGS}/daily/items", {
-        "f": "json", "monitoring_location_id": s["id"], "parameter_code": code, "statistic_id": "00003",
-        "datetime": f"{debut}/{fin}", "limit": 10000}
-    unite = None
-    for _ in range(20):                                    # pagination (liens « next »)
-        d = await ap._get(url, params)
-        for f in d.get("features", []):
-            pr = f.get("properties") or {}
-            unite = unite or pr.get("unit_of_measure")
-            pts.append({"date": ap._jour(pr.get("time")), "valeur": ap._num(pr.get("value"))})
-        nxt = [l.get("href") for l in d.get("links", []) if l.get("rel") == "next"]
-        if not nxt:
-            break
-        url, params = nxt[0], None
-    return s, pts, unite or ("ft3/s" if mesure == "debit" else "ft"), f"https://waterdata.usgs.gov/monitoring-location/{str(s['id']).replace('USGS-', '')}/"
+
+    async def lire(s):
+        pts, url, params = [], f"{USGS}/daily/items", {
+            "f": "json", "monitoring_location_id": s["id"], "parameter_code": code, "statistic_id": "00003",
+            "datetime": f"{debut}/{fin}", "limit": 10000}
+        unite = None
+        for _ in range(20):                                # pagination (liens « next »)
+            d = await ap._get(url, params)
+            for f in d.get("features", []):
+                pr = f.get("properties") or {}
+                unite = unite or pr.get("unit_of_measure")
+                pts.append({"date": ap._jour(pr.get("time")), "valeur": ap._num(pr.get("value"))})
+            nxt = [l.get("href") for l in d.get("links", []) if l.get("rel") == "next"]
+            if not nxt:
+                break
+            url, params = nxt[0], None
+        return (pts, unite or ("ft3/s" if mesure == "debit" else "ft"),
+                f"https://waterdata.usgs.gov/monitoring-location/{str(s['id']).replace('USGS-', '')}/")
+    s, pts, unite, url = await meilleure(candidats(st, cours_d_eau, lieu, lat, lon), lire, fin)
+    return s, pts, unite, url
 
 
 # --------------------------------------------------------------------------- Allemagne (PEGELONLINE)
@@ -139,16 +174,18 @@ async def _pegelonline(cours_d_eau, lieu, lat, lon, mesure, debut, fin):
            "riviere": (x.get("water") or {}).get("longname") or (x.get("water") or {}).get("shortname") or "",
            "lat": x.get("latitude"), "lon": x.get("longitude")}
           for x in (d if isinstance(d, list) else []) if any(t.get("shortname") == "W" for t in x.get("timeseries") or [])]
-    s = choisir(st, cours_d_eau, lieu, lat, lon)
     jours = max(1, min(31, (date.today() - date.fromisoformat(debut)).days))
-    m = await ap._get(f"{PEGEL}/stations/{s['id']}/W/measurements.json", {"start": f"P{jours}D"})
-    par_jour: dict[str, list[float]] = {}
-    for x in (m if isinstance(m, list) else []):
-        j, v = ap._jour(x.get("timestamp")), ap._num(x.get("value"))
-        if j and v is not None:
-            par_jour.setdefault(j, []).append(v)
-    pts = [{"date": j, "valeur": round(sum(v) / len(v), 1)} for j, v in sorted(par_jour.items())]
-    return s, pts, "cm (moyenne du jour des relevés au quart d'heure)", f"https://www.pegelonline.wsv.de/gast/stammdaten?pegelnr={s['id']}"
+
+    async def lire(s):
+        m = await ap._get(f"{PEGEL}/stations/{s['id']}/W/measurements.json", {"start": f"P{jours}D"})
+        par_jour: dict[str, list[float]] = {}
+        for x in (m if isinstance(m, list) else []):
+            j, v = ap._jour(x.get("timestamp")), ap._num(x.get("value"))
+            if j and v is not None:
+                par_jour.setdefault(j, []).append(v)
+        pts = [{"date": j, "valeur": round(sum(v) / len(v), 1)} for j, v in sorted(par_jour.items())]
+        return pts, "cm (moyenne du jour des relevés au quart d'heure)", f"https://www.pegelonline.wsv.de/gast/stammdaten?pegelnr={s['id']}"
+    return await meilleure(candidats(st, cours_d_eau, lieu, lat, lon), lire, fin)
 
 
 # --------------------------------------------------------------------------- France (Hub'Eau)
@@ -165,18 +202,29 @@ async def _hubeau(cours_d_eau, lieu, lat, lon, mesure, debut, fin):
     d = await ap._get(f"{HUBEAU}/referentiel/stations", p)
     st = [{"id": x.get("code_station"), "nom": x.get("libelle_station"), "riviere": x.get("libelle_cours_eau") or "",
            "lat": x.get("latitude_station"), "lon": x.get("longitude_station")} for x in d.get("data", [])]
-    s = choisir(st, cours_d_eau, lieu, lat, lon)
     grandeur = "QmnJ" if mesure == "debit" else "HIXnJ"
-    pts = []
-    d = await ap._get(f"{HUBEAU}/obs_elab", {"code_entite": s["id"], "grandeur_hydro_elab": grandeur,
-                                            "date_debut_obs_elab": debut, "date_fin_obs_elab": fin, "size": 20000})
-    for x in d.get("data", []):
-        v = ap._num(x.get("resultat_obs_elab"))
-        if v is not None:
-            v = v / 1000.0                                  # l/s → m³/s ; mm → m
-        pts.append({"date": ap._jour(x.get("date_obs_elab")), "valeur": v})
     unite = "m³/s (moyenne du jour)" if mesure == "debit" else "m (hauteur maximale du jour)"
-    return s, pts, unite, f"https://www.hydro.eaufrance.fr/stationhydro/{s['id']}/fiche"
+
+    async def lire(s):
+        # sonde du 2026-12-05 : certaines stations (Tarascon) ne publient rien à leur code ; la série est alors au code
+        # du site (8 premiers caractères)
+        for code in dict.fromkeys([s["id"], str(s["id"])[:8]]):
+            pts, url, params = [], f"{HUBEAU}/obs_elab", {"code_entite": code, "grandeur_hydro_elab": grandeur,
+                                                          "date_debut_obs_elab": debut, "date_fin_obs_elab": fin,
+                                                          "size": 20000}
+            for _ in range(5):                             # pagination (champ « next »)
+                d = await ap._get(url, params)
+                for x in d.get("data", []):
+                    v = ap._num(x.get("resultat_obs_elab"))
+                    pts.append({"date": ap._jour(x.get("date_obs_elab")),
+                                "valeur": v / 1000.0 if v is not None else None})   # l/s → m³/s ; mm → m
+                if not d.get("next"):
+                    break
+                url, params = d["next"], None
+            if pts:
+                return pts, unite, f"https://www.hydro.eaufrance.fr/stationhydro/{s['id']}/fiche"
+        return [], unite, ""
+    return await meilleure(candidats(st, cours_d_eau, lieu, lat, lon), lire, fin)
 
 
 # --------------------------------------------------------------------------- Royaume-Uni (Environment Agency)
@@ -193,14 +241,17 @@ async def _ea(cours_d_eau, lieu, lat, lon, mesure, debut, fin):
     for x in d.get("items", []):
         st.append({"id": x.get("@id"), "nom": x.get("label"), "riviere": x.get("riverName") or "",
                    "lat": x.get("lat"), "lon": x.get("long"), "mesures": x.get("measures") or []})
-    s = choisir(st, cours_d_eau, lieu, lat, lon)
-    mes = [m.get("@id") for m in s.get("mesures", []) if isinstance(m, dict) and str(m.get("@id", "")).find("-86400-") > 0
-           and (prop.lower()[5:] in str(m.get("@id", "")).lower() or prop in str(m.get("parameter", "")))]
-    if not mes:
-        raise StationIntrouvable(f"Environment Agency : pas de série journalière à {s['nom']}")
-    d = await ap._get(f"{mes[0]}/readings.json", {"mineq-date": debut, "max-date": fin, "_limit": 200000})
-    pts = [{"date": ap._jour(x.get("date")), "valeur": ap._num(x.get("value"))} for x in d.get("items", [])]
-    return s, pts, "m³/s (moyenne du jour)" if mesure == "debit" else "m (journalier)", str(s["id"])
+    async def lire(s):
+        mes = [m.get("@id") for m in s.get("mesures", []) if isinstance(m, dict)
+               and str(m.get("@id", "")).find("-86400-") > 0
+               and (prop.lower()[5:] in str(m.get("@id", "")).lower() or prop in str(m.get("parameter", "")))]
+        if not mes:
+            return [], "", ""
+        d = await ap._get(f"{mes[0]}/readings.json", {"mineq-date": debut, "max-date": fin, "_limit": 200000})
+        pts = [{"date": ap._jour(x.get("date")), "valeur": ap._num(x.get("value"))} for x in d.get("items", [])]
+        return pts, "m³/s (moyenne du jour, série validée : quelques semaines de retard)" if mesure == "debit" \
+            else "m (journalier, série validée : quelques semaines de retard)", str(s["id"])
+    return await meilleure(candidats(st, cours_d_eau, lieu, lat, lon), lire, fin)
 
 
 # --------------------------------------------------------------------------- Canada (ECCC)
@@ -215,8 +266,11 @@ async def _eccc(cours_d_eau, lieu, lat, lon, mesure, debut, fin):
     for f in d.get("features", []):
         pr, g = f.get("properties") or {}, (f.get("geometry") or {}).get("coordinates") or [None, None]
         st.append({"id": pr.get("STATION_NUMBER"), "nom": pr.get("STATION_NAME"), "riviere": "", "lat": g[1], "lon": g[0]})
-    s = choisir(st, cours_d_eau, lieu, lat, lon)
     champ = "DISCHARGE" if mesure == "debit" else "LEVEL"
+    return await meilleure(candidats(st, cours_d_eau, lieu, lat, lon), lambda s: _eccc_serie(s, champ, mesure, debut, fin), fin)
+
+
+async def _eccc_serie(s, champ, mesure, debut, fin):
     pts = []
     d = await ap._get(f"{ECCC}/hydrometric-daily-mean/items", {"f": "json", "STATION_NUMBER": s["id"],
                                                                "datetime": f"{debut}/{fin}", "limit": 10000})
@@ -235,7 +289,7 @@ async def _eccc(cours_d_eau, lieu, lat, lon, mesure, debut, fin):
         pts += [{"date": j, "valeur": round(sum(v) / len(v), 3)} for j, v in sorted(par_jour.items())]
     except ap.ErreurSource:
         pass
-    return s, pts, "m³/s (moyenne du jour)" if mesure == "debit" else "m (moyenne du jour)", \
+    return pts, "m³/s (moyenne du jour)" if mesure == "debit" else "m (moyenne du jour)", \
         f"https://wateroffice.ec.gc.ca/report/historical_e.html?stn={s['id']}"
 
 
