@@ -45,6 +45,13 @@ def ouvrir(chemin: Path = INDEX) -> sqlite3.Connection:
     return c
 
 
+def _poser_mots(c: sqlite3.Connection, rowid: int, titre: str, mots: str) -> None:
+    """Donne ses mots-clés à un document qui n'en avait pas (l'index plein texte suit)."""
+    c.execute("INSERT INTO docs_fts(docs_fts, rowid, titre, mots) VALUES('delete', ?, ?, '')", (rowid, titre))
+    c.execute("UPDATE docs SET mots = ? WHERE rowid = ?", (mots, rowid))
+    c.execute("INSERT INTO docs_fts (rowid, titre, mots) VALUES (?, ?, ?)", (rowid, titre, mots))
+
+
 def ajouter(c: sqlite3.Connection, docs: list[dict]) -> int:
     n = 0
     for d in docs:
@@ -55,9 +62,7 @@ def ajouter(c: sqlite3.Connection, docs: list[dict]) -> int:
         deja = c.execute("SELECT rowid, titre, mots FROM docs WHERE lien = ?", (lien,)).fetchone()
         if deja:
             if mots and not deja[2]:            # mots-clés ajoutés après coup (documents indexés avant le 2026-12-05)
-                c.execute("INSERT INTO docs_fts(docs_fts, rowid, titre, mots) VALUES('delete', ?, ?, '')", (deja[0], deja[1]))
-                c.execute("UPDATE docs SET mots = ? WHERE rowid = ?", (mots, deja[0]))
-                c.execute("INSERT INTO docs_fts (rowid, titre, mots) VALUES (?, ?, ?)", (deja[0], deja[1], mots))
+                _poser_mots(c, deja[0], deja[1], mots)
             continue
         cur = c.execute("INSERT INTO docs (lien, titre, date, source, genre, mots) VALUES (?, ?, ?, ?, ?, ?)",
                         (lien, titre[:400], str(d.get("date") or "")[:16], str(d.get("source") or "")[:120],
@@ -68,17 +73,93 @@ def ajouter(c: sqlite3.Connection, docs: list[dict]) -> int:
     return n
 
 
-def depuis_veille_flux(f: Path) -> list[dict]:
+REGIONS = {"afrique": "Afrique", "moyen_orient": "Moyen-Orient", "asie": "Asie", "ameriques": "Amériques",
+           "amerique_du_nord": "Amérique du Nord", "europe": "Europe", "oceanie": "Océanie", "monde": "Monde"}
+ORGANISATIONS = {"geopolitique": "Géopolitique", "economie": "Économie", "convention": "Droit et traités",
+                 "statut": "Politique", "societe": "Société", "technique": "Technique", "ideologie": "Idées",
+                 "psychologique": "Psychologie", "mineral": "Minerais", "eau": "Eau", "animal": "Animaux",
+                 "relief": "Relief", "chimique": "Chimie", "climat": "Climat", "meteo": "Météo", "corps": "Santé",
+                 "vegetal": "Végétal", "microbiologique": "Microbes et épidémies", "physique": "Physique",
+                 "entourage": "Entourage", "ocean": "Océans", "personne": "Personne", "atomique": "Nucléaire",
+                 "sol_vivant": "Sols"}
+
+
+def _court(nom: str) -> str:
+    return re.sub(r"\s*\(.*\)\s*$", "", str(nom or "")).strip()
+
+
+def themes_des_flux(catalogue: Path = Path("veille/catalogue.yaml"), dossier: Path = Path("ecosystemes")
+                    ) -> tuple[dict[str, str], dict[str, str]]:
+    """Étape 1 des mots-clés (2026-12-05, accord de l'auteur 17 h 33) : chaque flux de la carte reçoit les thèmes de la
+    carte où il est branché — compartiments, fiches, organisation, région (veille/catalogue.yaml et les noms des
+    fiches). Rend ({identifiant du flux: mots}, {titre du flux, secours compris: mots}). Sans modèle, sans réseau."""
+    import yaml
+    try:
+        cat = yaml.safe_load(catalogue.read_text(encoding="utf-8")) or {}
+    except (OSError, yaml.YAMLError):
+        return {}, {}
+    noms, comps = {}, {}
+    for f in dossier.glob("*.yaml"):
+        try:
+            d = yaml.safe_load(f.read_text(encoding="utf-8"))
+        except (OSError, yaml.YAMLError):
+            continue
+        if isinstance(d, dict) and d.get("theme"):
+            noms[d["theme"]] = _court(d.get("nom"))
+            for x in d.get("compartiments") or []:
+                if isinstance(x, dict) and x.get("id"):
+                    comps[(d["theme"], x["id"])] = _court(x.get("nom"))
+    etiquettes: dict[str, list[str]] = {}
+
+    def poser(ident, nom):
+        if nom and nom not in etiquettes.setdefault(ident, []):
+            etiquettes[ident].append(nom)
+    for theme, fiche in (cat.get("fiches") or {}).items():                 # le plus précis d'abord
+        for comp, liste in (fiche.get("compartiments") or {}).items():
+            for i in liste or []:
+                poser(i, comps.get((theme, comp)))
+    for theme, fiche in (cat.get("fiches") or {}).items():
+        for i in fiche.get("flux") or []:
+            poser(i, noms.get(theme))
+    for org, liste in (cat.get("organisations") or {}).items():
+        for i in liste or []:
+            poser(i, ORGANISATIONS.get(org, org))
+    for reg, liste in (cat.get("regions") or {}).items():
+        for i in liste or []:
+            poser(i, REGIONS.get(reg, reg))
+    par_id = {i: ", ".join(v[:8]) for i, v in etiquettes.items()}
+    par_titre = {}
+    for i, f in (cat.get("flux") or {}).items():
+        if i in par_id and isinstance(f, dict):
+            for t in [f.get("titre")] + [x.get("titre") for x in f.get("secours") or [] if isinstance(x, dict)]:
+                if t:
+                    par_titre.setdefault(t, par_id[i])
+    return par_id, par_titre
+
+
+def depuis_veille_flux(f: Path, themes: dict[str, str] | None = None) -> list[dict]:
     try:
         d = json.loads(f.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return []
     out = []
-    for flux in d.values() if isinstance(d, dict) else []:
+    for ident, flux in (d.items() if isinstance(d, dict) else []):
         for a in (flux or {}).get("articles") or []:
             out.append({"lien": a.get("lien"), "titre": a.get("titre"), "date": a.get("date"),
-                        "source": flux.get("titre"), "genre": "flux"})
+                        "source": flux.get("titre"), "genre": "flux", "mots": (themes or {}).get(ident, "")})
     return out
+
+
+def completer_flux(c: sqlite3.Connection, par_titre: dict[str, str]) -> int:
+    """Articles de flux déjà indexés sans mots-clés (sortis depuis de l'instantané) : thèmes retrouvés par la source."""
+    n = 0
+    for rowid, titre, source in c.execute("SELECT rowid, titre, source FROM docs WHERE genre = 'flux' AND "
+                                          "COALESCE(mots, '') = ''").fetchall():
+        if par_titre.get(source):
+            _poser_mots(c, rowid, titre, par_titre[source])
+            n += 1
+    c.commit()
+    return n
 
 
 def depuis_briefs(dossier: Path) -> list[dict]:
@@ -137,7 +218,9 @@ def chercher(c: sqlite3.Connection, q: str, n: int = 200) -> list[dict]:
 
 def principal() -> int:
     c = ouvrir()
-    n = ajouter(c, depuis_veille_flux(REG / "veille-flux.json"))
+    par_id, par_titre = themes_des_flux()
+    n = ajouter(c, depuis_veille_flux(REG / "veille-flux.json", par_id))
+    completer_flux(c, par_titre)
     n += ajouter(c, depuis_briefs(Path("briefs")))
     n += ajouter(c, depuis_veille(Path("veille")))
     total = c.execute("SELECT COUNT(*) FROM docs").fetchone()[0]

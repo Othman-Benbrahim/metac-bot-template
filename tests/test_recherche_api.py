@@ -70,3 +70,22 @@ def test_notes_deja_donnees(tmp_path):
         {"q": "japon", "lien": "https://a/2", "note": 1}]) + "\n", encoding="utf-8")
     assert api.notes_donnees("DRONES ukraine", j) == {"https://a/1": 0}
     assert api.notes_donnees("autre", j) == {}
+
+
+def test_themes_des_flux_et_rattrapage(tmp_path):
+    (tmp_path / "eco").mkdir()
+    (tmp_path / "eco" / "sahel.yaml").write_text(
+        "theme: sahel\nnom: Sahel (bande sahélienne)\ncompartiments:\n- id: groupes_armes\n  nom: Groupes armés (JNIM)\n",
+        encoding="utf-8")
+    (tmp_path / "cat.yaml").write_text(
+        "flux:\n  rfi: {titre: \"RFI Afrique\", url: \"https://x\", secours: [{url: \"https://y\", titre: \"RFI secours\"}]}\n"
+        "regions:\n  afrique: [rfi]\norganisations:\n  geopolitique: [rfi]\n"
+        "fiches:\n  sahel:\n    flux: [rfi]\n    compartiments:\n      groupes_armes: [rfi]\n", encoding="utf-8")
+    par_id, par_titre = ri.themes_des_flux(tmp_path / "cat.yaml", tmp_path / "eco")
+    assert par_id["rfi"] == "Groupes armés, Sahel, Géopolitique, Afrique"
+    assert par_titre["RFI secours"] == par_id["rfi"]
+    c = ri.ouvrir(tmp_path / "i.sqlite")
+    ri.ajouter(c, [{"lien": "https://r/1", "titre": "Attaque à Djibo", "source": "RFI secours", "genre": "flux"}])
+    assert ri.chercher(c, "Sahel") == []
+    assert ri.completer_flux(c, par_titre) == 1
+    assert ri.chercher(c, "sahel")[0]["mots"].startswith("Groupes armés")
