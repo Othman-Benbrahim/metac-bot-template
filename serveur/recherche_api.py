@@ -36,6 +36,23 @@ _appels: dict[str, deque] = defaultdict(deque)
 _verrou = threading.Lock()
 
 
+def notes_donnees(q: str, chemin: Path | None = None) -> dict[str, int]:
+    """Notes déjà données pour CETTE requête (même mots, sans tenir compte des majuscules) : lien → 1 | 0, la dernière
+    compte. La pertinence dépend de la requête : un article noté pour « drones » reste à noter pour « Japon »."""
+    chemin = chemin or JUGEMENTS
+    cle, out = ri.norme(q), {}
+    if not cle or not chemin.exists():
+        return out
+    for l in chemin.read_text(encoding="utf-8").splitlines():
+        try:
+            d = json.loads(l)
+        except ValueError:
+            continue
+        if ri.norme(d.get("q") or "") == cle and d.get("note") in (0, 1):
+            out[str(d.get("lien"))] = int(d["note"])
+    return out
+
+
 def cle_ok(fournie: str | None, attendue: str | None) -> bool:
     return bool(attendue) and bool(fournie) and hmac.compare_digest(str(fournie), str(attendue))
 
@@ -107,7 +124,11 @@ class Gestion(BaseHTTPRequestHandler):
         except ValueError:
             n = 200
         c = ri.ouvrir()
-        self._json(200, {"q": q, "resultats": ri.chercher(c, q, n), "moteur": "index de nos sources (titres)"})
+        res, notes = ri.chercher(c, q, n), notes_donnees(q)
+        for r in res:
+            if r["lien"] in notes:
+                r["note"] = notes[r["lien"]]
+        self._json(200, {"q": q, "resultats": res, "moteur": "index de nos sources (titres et mots-clés)"})
 
     def do_POST(self):
         if urlparse(self.path).path != "/api/jugement":

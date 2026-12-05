@@ -27,3 +27,46 @@ def test_cle_et_limite():
     t = time.monotonic()
     assert not any(api.trop("9.9.9.9", t) for _ in range(api.PAR_MINUTE))
     assert api.trop("9.9.9.9", t) and not api.trop("9.9.9.9", t + 61)
+
+
+def test_mots_cles_et_migration(tmp_path):
+    import sqlite3
+    f = tmp_path / "vieux.sqlite"
+    v = sqlite3.connect(f)                                   # index de l'ancien format (sans mots-clés)
+    v.execute("CREATE TABLE docs (lien TEXT PRIMARY KEY, titre TEXT, date TEXT, source TEXT, genre TEXT)")
+    v.execute("CREATE VIRTUAL TABLE docs_fts USING fts5(titre, source, content='docs', content_rowid='rowid')")
+    v.execute("INSERT INTO docs VALUES ('https://z.org/1', 'Fast-slow topology', '2026-12-05', 'Zenodo', 'veille')")
+    v.execute("INSERT INTO docs_fts (rowid, titre, source) VALUES (1, 'Fast-slow topology', 'Zenodo')")
+    v.commit(); v.close()
+    c = ri.ouvrir(f)
+    assert [r["lien"] for r in ri.chercher(c, "topology")] == ["https://z.org/1"]
+    assert ri.chercher(c, "slowing") == []
+    ri.ajouter(c, [{"lien": "https://z.org/1", "titre": "Fast-slow topology", "mots": "critical slowing down, causal"}])
+    r = ri.chercher(c, "critical slowing")
+    assert r and r[0]["mots"] == "critical slowing down, causal"
+    assert ri.chercher(c, "topology")[0]["lien"] == "https://z.org/1"
+
+
+def test_veille_et_briefs_portent_leurs_mots(tmp_path):
+    (tmp_path / "semaine-2026-12-05.md").write_text(
+        "**1. [Titre A](https://z.org/a)** — Zenodo · Working paper · 2026-12-05 · score 12\n"
+        "Mots : lookahead bias, causal*\n\n> résumé\n", encoding="utf-8")
+    assert ri.depuis_veille(tmp_path)[0]["mots"] == "lookahead bias, causal"
+    (tmp_path / "b" / "2026-12-05").mkdir(parents=True)
+    (tmp_path / "b" / "2026-12-05" / "x.md").write_text(
+        "# Titre B\n\nSource : globalvoices.org (autre) · 2026-12-05 · https://g.org/b\n"
+        "Carte : societe-droits:genre_minorites (Genre et minorités)\n", encoding="utf-8")
+    assert ri.depuis_briefs(tmp_path / "b")[0]["mots"] == "Genre et minorités"
+
+
+def test_notes_deja_donnees(tmp_path):
+    import importlib, json, sys
+    sys.path.insert(0, "serveur")
+    api = importlib.import_module("recherche_api")
+    j = tmp_path / "j.jsonl"
+    j.write_text("\n".join(json.dumps(x) for x in [
+        {"q": "Drones  Ukraine", "lien": "https://a/1", "note": 1},
+        {"q": "drones ukraine", "lien": "https://a/1", "note": 0},
+        {"q": "japon", "lien": "https://a/2", "note": 1}]) + "\n", encoding="utf-8")
+    assert api.notes_donnees("DRONES ukraine", j) == {"https://a/1": 0}
+    assert api.notes_donnees("autre", j) == {}
