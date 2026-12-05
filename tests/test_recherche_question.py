@@ -19,8 +19,10 @@ def test_decoupage_et_filtres(tmp_path):
         {"lien": "https://a/6", "titre": "Lavrov Florida toolkit", "date": "2026-12-04", "genre": "veille", "source": "Z"}])  # veille exclue
     r = rq.chercher_question(c, "Will Russian Foreign Minister Sergey Lavrov visit Florida in December 2026?",
                              aujourdhui=date(2026, 12, 5), registre=tmp_path / "x.jsonl")
-    liens = [x["lien"] for x in r["resultats"]]
+    liens = [x["lien"] for x in r["resultats"] if not x.get("exploration")]
     assert liens[0] == "https://a/1" and set(liens) == {"https://a/1", "https://a/2", "https://a/3"}
+    explo = [x for x in r["resultats"] if x.get("exploration")]                    # liste courte : un exploratoire
+    assert [x["lien"] for x in explo] == ["https://a/4"] and explo[0]["motif_exclusion"] == "hors de la fenêtre de dates"
     assert r["resultats"][0]["mots_famille_trouves"] == ["talks", "visit"]
 
 
