@@ -29,7 +29,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import recherche_index as ri  # noqa: E402
 
 PORT = int(os.environ.get("ALPHABET_RECHERCHE_PORT") or 8787)
-ORIGINES = {"https://othman-benbrahim.github.io"}
+ORIGINES = {"https://othman-benbrahim.github.io"} | {o for o in (os.environ.get("ALPHABET_RECHERCHE_ORIGINES") or "").split(",") if o}
 JUGEMENTS = ri.INDEX.parent / "jugements.jsonl"
 PAR_MINUTE = 30
 _appels: dict[str, deque] = defaultdict(deque)
