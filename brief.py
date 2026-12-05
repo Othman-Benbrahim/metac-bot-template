@@ -54,8 +54,10 @@ RELAIS = [("openrouter/openai/gpt-oss-120b", "OPENROUTER_API_KEY"),
           ("cerebras/gpt-oss-120b", "CEREBRAS_API_KEY"),
           # 2026-12-05 (décision de l'auteur, 21 h 38) : Z.AI, GLM-4.7-Flash, gratuit en entrée et en sortie (format OpenAI).
           # Secours pour les briefs seulement (titres et textes publics), jamais pour la prévision postée. Compte sans
-          # carte ni crédit : seuls les modèles gratuits peuvent répondre. Limites et politique des données non publiées.
+          # carte ni crédit : seuls les modèles gratuits peuvent répondre. Gratuité vue par l'auteur sur la grille de prix de
+          # Z.AI le 5/12 (« Free » en entrée, cache et sortie). Limites et politique des données non publiées.
           ("zai/glm-4.7-flash", "ZAI_API_KEY"),
+          ("zai/glm-4.5-flash", "ZAI_API_KEY"),   # gratuit aussi (grille de prix Z.AI, « Other Pricing », 5/12)
           # 2026-11-30 (décision de l'auteur, 16 h 51) : CCode (api.ccode.si, format OpenAI), dernier relais. Exploitant
           # non identifié sur le site : uniquement pour les briefs (textes publics), jamais pour la prévision postée.
           # Le plan gratuit refuse les appels hors de son application (403 plan_required) : il faut Starter ou Pro.
