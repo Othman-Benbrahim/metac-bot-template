@@ -161,7 +161,7 @@ def principal() -> int:
                for f in sorted(SERVEUR["etat"].glob(ETAT_MOTIF)) if f.is_file() and not f.name.endswith(".tmp")]
         # 2026-12-05 : jugements de pertinence de la page de recherche (requêtes de l'auteur : jamais dans le dépôt
         # public, sauvegardés seulement dans ce dépôt privé)
-        for nom in ("jugements.jsonl", "affichages.jsonl", "trous.json", "sources-a-revoir.json", "etiquettes.jsonl"):   # 2026-12-05 : boucle des notes
+        for nom in ("jugements.jsonl", "affichages.jsonl", "corrections.jsonl", "trous.json", "sources-a-revoir.json", "etiquettes.jsonl"):   # 2026-12-05 : boucle des notes
             jug = BASE / "recherche" / nom
             if jug.is_file():
                 ops.append(CommitOperationAdd(path_in_repo=f"serveur/recherche/{nom}", path_or_fileobj=str(jug)))

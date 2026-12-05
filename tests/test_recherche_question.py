@@ -44,3 +44,21 @@ def test_liste_des_questions(tmp_path):
     L = rq.liste_questions(r, {"will lavrov visit florida": 3})
     assert [x["fin"] for x in L] == ["2026-12-11", "2026-12-31"]
     assert L[1]["notes"] == 3 and L[1]["famille"] == "Rencontre" and L[0]["famille"] == "Marché, prix"
+
+
+def test_pastilles_et_exploration(tmp_path):
+    c = ri.ouvrir(tmp_path / "i.sqlite")
+    docs = [{"lien": f"https://a/{i}", "titre": f"Lavrov talks {i}", "date": "2026-12-03", "genre": "flux", "source": "A"}
+            for i in range(12)]
+    docs += [{"lien": "https://r/1", "titre": "Russian economy slows", "date": "2026-12-04", "genre": "flux", "source": "B"},
+             {"lien": "https://v/1", "titre": "Lavrov old visit", "date": "2026-06-01", "genre": "flux", "source": "B"}]
+    ri.ajouter(c, docs)
+    q = "Will Russian Foreign Minister Lavrov visit Florida in December 2026?"
+    r = rq.chercher_question(c, q, aujourdhui=date(2026, 12, 5), registre=tmp_path / "x.jsonl")
+    assert "https://r/1" in [x["lien"] for x in r["resultats"] if not x.get("exploration")]    # « Russian » suffit
+    explo = [x for x in r["resultats"] if x.get("exploration")]
+    assert explo and explo[0]["motif_exclusion"] == "hors de la fenêtre de dates"
+    assert [i for i, x in enumerate(r["resultats"]) if x.get("exploration")][0] == 9          # dixième place
+    r2 = rq.chercher_question(c, q, aujourdhui=date(2026, 12, 5), registre=tmp_path / "x.jsonl", objets=["Lavrov", "Florida"])
+    assert r2["decoupage"]["corrige"] and r2["decoupage"]["objets_lus"] == ["Russian", "Lavrov", "Florida"]
+    assert "https://r/1" not in [x["lien"] for x in r2["resultats"] if not x.get("exploration")]  # retiré : plus retenu

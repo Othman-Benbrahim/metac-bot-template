@@ -84,11 +84,28 @@ def _plat(t: str) -> set[str]:
     return ri._plat(t)
 
 
+EXPLORATION_TOUS = 10     # 2026-12-05, 23 h 36 : un résultat sur 10 vient de l'extérieur des filtres (marqué)
+
+
+def nettoyer_objets(objets) -> list[str]:
+    out = []
+    for o in objets or []:
+        o = " ".join(str(o).split())[:60]
+        if len(o) >= 2 and o.lower() not in [x.lower() for x in out]:
+            out.append(o)
+    return out[:12]
+
+
 def chercher_question(c, question: str, n: int = 200, plongeur=None, stats=None, aujourdhui: date | None = None,
-                      registre: Path = Path("registre/questions-acteurs.jsonl")) -> dict:
-    """{"decoupage": …, "resultats": [… avec score_question et raisons]} ; plongeur(textes) -> vecteurs, facultatif."""
+                      registre: Path = Path("registre/questions-acteurs.jsonl"), objets=None) -> dict:
+    """{"decoupage": …, "resultats": [… avec score_question et raisons]} ; plongeur(textes) -> vecteurs, facultatif.
+    objets : noms corrigés par l'auteur (pastilles retirées ou ajoutées), à la place de ceux lus dans la question.
+    Un résultat sur EXPLORATION_TOUS vient de l'extérieur des filtres (champ exploration, avec le motif d'exclusion) :
+    s'ils sont souvent jugés utiles, les filtres sont trop stricts."""
     auj = aujourdhui or date.today()
     dec = decouper(question, registre, auj)
+    if objets is not None:
+        dec["objets_lus"], dec["objets"], dec["corrige"] = dec["objets"], nettoyer_objets(objets), True
     termes = dec["objets"] + [a for a in dec["acteurs"] if len(a) < 40]
     mots = sorted({w for t in termes for w in re.findall(r"\w+", t) if len(w) > 2})
     if not mots:
@@ -103,14 +120,18 @@ def chercher_question(c, question: str, n: int = 200, plongeur=None, stats=None,
     fin = dec["echeance"] or "9999"
     objets_plats = [(o, _plat(o)) for o in dec["objets"]]
     cue = set(dec["mots_famille"])
-    candidats = []
+    candidats, exclus = [], []
     for lien, titre, d, src, genre, mo, fr, th in lignes:
         jour = (d or "")[:10]
-        if jour and (jour < debut or jour > fin):
-            continue
         texte = _plat(f"{titre} {fr} {mo}")
         trouves = [o for o, p in objets_plats if p and p <= texte]
-        if objets_plats and not trouves:
+        motif = ("hors de la fenêtre de dates" if jour and (jour < debut or jour > fin) else
+                 "aucun nom de la question" if objets_plats and not trouves else None)
+        if motif:
+            exclus.append({"lien": lien, "titre": titre, "date": d, "source": src, "genre": genre, "mots": mo,
+                           "titre_fr": fr, "themes": th, "objets_trouves": trouves,
+                           "mots_famille_trouves": sorted(set(dec["mots_famille"]) & texte), "exploration": True,
+                           "motif_exclusion": motif, "score_question": 0.0, "raisons": {}})
             continue
         candidats.append({"lien": lien, "titre": titre, "date": d, "source": src, "genre": genre, "mots": mo,
                           "titre_fr": fr, "themes": th, "objets_trouves": trouves,
@@ -138,7 +159,19 @@ def chercher_question(c, question: str, n: int = 200, plongeur=None, stats=None,
         x["score_question"] = round(sum(POIDS[k] * v for k, v in parts.items()), 3)
         x["raisons"] = {k: round(v, 2) for k, v in parts.items()}
     candidats.sort(key=lambda x: x["score_question"], reverse=True)
-    return {"decoupage": dec, "resultats": candidats[:max(1, min(int(n), 500))], "sens": bool(sens)}
+    garde = candidats[:max(1, min(int(n), 500))]
+    exclus.sort(key=lambda x: x["date"] or "", reverse=True)       # les plus récents des exclus
+    out, k = [], 0
+    for i, x in enumerate(garde):
+        out.append(x)
+        if (i + 2) % EXPLORATION_TOUS == 0 and k < len(exclus):      # dixième place de chaque page
+            out.append(exclus[k])
+            k += 1
+    if not garde and exclus:
+        out = exclus[:3]
+    elif len(garde) < EXPLORATION_TOUS - 1 and exclus:        # liste courte : un exploratoire à la fin
+        out.append(exclus[0])
+    return {"decoupage": dec, "resultats": out, "sens": bool(sens), "exclus": len(exclus)}
 
 
 def liste_questions(registre: Path, notes: dict[str, int] | None = None) -> list[dict]:

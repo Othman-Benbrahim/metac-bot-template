@@ -39,7 +39,8 @@ import recherche_question as rq  # noqa: E402
 PORT = int(os.environ.get("ALPHABET_RECHERCHE_PORT") or 8787)
 ORIGINES = {"https://othman-benbrahim.github.io"} | {o for o in (os.environ.get("ALPHABET_RECHERCHE_ORIGINES") or "").split(",") if o}
 JUGEMENTS = ri.INDEX.parent / "jugements.jsonl"
-AFFICHAGES = ri.INDEX.parent / "affichages.jsonl"   # 2026-12-05 : résultats montrés (rang), privés comme les notes
+AFFICHAGES = ri.INDEX.parent / "affichages.jsonl"
+CORRECTIONS = ri.INDEX.parent / "corrections.jsonl"  # 2026-12-05 : découpages corrigés par l'auteur (pastilles)   # 2026-12-05 : résultats montrés (rang), privés comme les notes
 INCERTAIN = -1                                       # 2026-12-05 : note « je ne sais pas » (titre incompris)
 DEPOT = Path(__file__).resolve().parent.parent
 ORIGINES_NOTE = {"libre", "nuage", "metaculus"}
@@ -204,10 +205,11 @@ class Gestion(BaseHTTPRequestHandler):
                 return
             p = parse_qs(u.query)
             q = (p.get("q") or [""])[0][:500]
+            objets = [o for o in (p.get("objets") or [""])[0].split("|") if o.strip()] if "objets" in p else None
             c = ri.ouvrir()
             toutes, actifs = rb.lire(JUGEMENTS)
             r = rq.chercher_question(c, q, 200, plongeur(), rb.stats_sources(c, toutes),
-                                     registre=DEPOT / "registre" / "questions-acteurs.jsonl")
+                                     registre=DEPOT / "registre" / "questions-acteurs.jsonl", objets=objets)
             notes, sig = notes_donnees(q), signaux_donnes({x["lien"] for x in r["resultats"]})
             for x in r["resultats"]:
                 if x["lien"] in notes:
@@ -249,12 +251,14 @@ class Gestion(BaseHTTPRequestHandler):
 
     def do_POST(self):
         chemin = urlparse(self.path).path
-        if chemin not in ("/api/jugement", "/api/affichage"):
+        if chemin not in ("/api/jugement", "/api/affichage", "/api/correction"):
             return self._json(404, {"erreur": "inconnu"})
         if not self._garde():
             return
         if chemin == "/api/affichage":
             return self._affichage()
+        if chemin == "/api/correction":
+            return self._correction()
         try:
             taille = min(int(self.headers.get("Content-Length") or 0), 10_000)
             d = json.loads(self.rfile.read(taille) or b"{}")
@@ -280,6 +284,21 @@ class Gestion(BaseHTTPRequestHandler):
         self._json(200, {"ok": True})
 
 
+    def _correction(self):
+        """Découpage corrigé par l'auteur : noms lus dans la question, noms gardés ou ajoutés (privé)."""
+        try:
+            taille = min(int(self.headers.get("Content-Length") or 0), 10_000)
+            d = json.loads(self.rfile.read(taille) or b"{}")
+        except Exception:
+            return self._json(400, {"erreur": "correction illisible"})
+        lus, corriges = _liste(d.get("objets_lus")), _liste(d.get("objets"))
+        ligne = {"date": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "q": str(d.get("q") or "")[:500],
+                 "objets_lus": lus, "objets": corriges,
+                 "retires": [o for o in lus if o not in corriges], "ajoutes": [o for o in corriges if o not in lus]}
+        with _verrou, CORRECTIONS.open("a", encoding="utf-8") as f:
+            f.write(json.dumps(ligne, ensure_ascii=False) + "\n")
+        self._json(200, {"ok": True})
+
     def _affichage(self):
         """Les résultats montrés à l'auteur (page de 10), avec leur rang : sans eux, on confondrait « utile » et « en haut
         de la liste ». Privé, hors du dépôt (affichages.jsonl, sauvegardé sur Hugging Face)."""
@@ -296,6 +315,10 @@ class Gestion(BaseHTTPRequestHandler):
         with _verrou, AFFICHAGES.open("a", encoding="utf-8") as f:
             f.write(json.dumps(ligne, ensure_ascii=False) + "\n")
         self._json(200, {"ok": True})
+
+
+def _liste(v, n=12, t=60) -> list[str]:
+    return [" ".join(str(x).split())[:t] for x in (v or []) if str(x).strip()][:n] if isinstance(v, list) else []
 
 
 def contexte(d: dict) -> dict:
@@ -317,6 +340,20 @@ def contexte(d: dict) -> dict:
         out["tri"] = d["tri"]
     if d.get("champ") in ("titre", "traduction", "mots"):
         out["champ"] = d["champ"]
+    r = d.get("raisons")                                  # 2026-12-05 : le « Pourquoi » du résultat noté (mode question)
+    if isinstance(r, dict):
+        propre = {"objets_trouves": _liste(r.get("objets_trouves")), "mots_famille": _liste(r.get("mots_famille"))}
+        for k in ("objets", "famille", "sens", "source", "fraicheur"):
+            try:
+                if r.get(k) is not None:
+                    propre[k] = round(float(r[k]), 3)
+            except (TypeError, ValueError):
+                pass
+        if r.get("exploration"):
+            propre["exploration"] = True
+            if r.get("motif_exclusion") in ("hors de la fenêtre de dates", "aucun nom de la question"):
+                propre["motif_exclusion"] = r["motif_exclusion"]
+        out["raisons"] = propre
     return out
 
 
