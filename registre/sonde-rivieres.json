@@ -1,5 +1,5 @@
 {
- "date": "2026-12-05T11:25Z",
+ "date": "2026-12-05T13:25Z",
  "reussis": 6,
  "cas": [
   {
@@ -26,13 +26,7 @@
    "longitude": -90.049,
    "mesure": "hauteur",
    "ok": false,
-   "titre": "hauteur d’eau · MISSISSIPPI RIVER RM 737 (Mississippi River) · station USGS-351002090034301, à 2 km de Memphis · unité : ft",
-   "station": "USGS-351002090034301",
-   "n": 0,
-   "premier": null,
-   "dernier": null,
-   "derniere_valeur": null,
-   "url": "https://waterdata.usgs.gov/monitoring-location/351002090034301/"
+   "erreur": "StationIntrouvable: aucune des stations proches n'a de série"
   },
   {
    "pays": "DE",
@@ -47,7 +41,7 @@
    "n": 32,
    "premier": "2026-11-04",
    "dernier": "2026-12-05",
-   "derniere_valeur": 98.1,
+   "derniere_valeur": 97.8,
    "url": "https://www.pegelonline.wsv.de/gast/stammdaten?pegelnr=1d26e504-7f9e-480a-b52c-5932be6549ab"
   },
   {
@@ -63,7 +57,7 @@
    "n": 32,
    "premier": "2026-11-04",
    "dernier": "2026-12-05",
-   "derniere_valeur": 70.6,
+   "derniere_valeur": 70.7,
    "url": "https://www.pegelonline.wsv.de/gast/stammdaten?pegelnr=70272185-b2b3-4178-96b8-43bea330dcae"
   },
   {
@@ -74,13 +68,13 @@
    "longitude": 2.366,
    "mesure": "debit",
    "ok": true,
-   "titre": "débit · La Seine à Paris - Austerlitz - station limni - secours CT (La Seine) · station F700000102, à 0 km de Paris · unité : m³/s (moyenne du jour)",
-   "station": "F700000102",
-   "n": 729,
-   "premier": "2016-02-08",
-   "dernier": "2026-03-16",
-   "derniere_valeur": 530.919,
-   "url": "https://www.hydro.eaufrance.fr/stationhydro/F700000102/fiche"
+   "titre": "débit · La Seine à Paris - Austerlitz [>2006] - Station débitmétrique (La Seine) · station F700000103, à 0 km de Paris · unité : m³/s (moyenne du jour)",
+   "station": "F700000103",
+   "n": 3991,
+   "premier": "2016-01-01",
+   "dernier": "2026-12-04",
+   "derniere_valeur": 116.148,
+   "url": "https://www.hydro.eaufrance.fr/stationhydro/F700000103/fiche"
   },
   {
    "pays": "FR",
@@ -90,13 +84,7 @@
    "longitude": 4.644,
    "mesure": "debit",
    "ok": false,
-   "titre": "débit · Le Rhône à Tarascon - Pont de Beaucaire (Le Rhône) · station V720001003, à 0 km de Beaucaire · unité : m³/s (moyenne du jour)",
-   "station": "V720001003",
-   "n": 0,
-   "premier": null,
-   "dernier": null,
-   "derniere_valeur": null,
-   "url": "https://www.hydro.eaufrance.fr/stationhydro/V720001003/fiche"
+   "erreur": "ReadTimeout: "
   },
   {
    "pays": "GB",
@@ -106,13 +94,13 @@
    "longitude": -0.309,
    "mesure": "debit",
    "ok": true,
-   "titre": "débit · Kingston (River Thames) · station http://environment.data.gov.uk/hydrology/id/stations/8496ce69-482c-406a-a2f0-ac418ef8f099, à 0 km de Kingston · unité : m³/s (moyenne du jour)",
-   "station": "http://environment.data.gov.uk/hydrology/id/stations/8496ce69-482c-406a-a2f0-ac418ef8f099",
-   "n": 3930,
+   "titre": "débit · Windsor (River Thames) · station http://environment.data.gov.uk/hydrology/id/stations/6c72f76a-b76c-4a28-8701-71cdca25c0f5, à 21 km de Kingston · unité : m³/s (moyenne du jour, série validée : quelques semaines de retard)",
+   "station": "http://environment.data.gov.uk/hydrology/id/stations/6c72f76a-b76c-4a28-8701-71cdca25c0f5",
+   "n": 2524,
    "premier": "2016-01-01",
-   "dernier": "2026-10-10",
-   "derniere_valeur": 4.651,
-   "url": "http://environment.data.gov.uk/hydrology/id/stations/8496ce69-482c-406a-a2f0-ac418ef8f099"
+   "dernier": "2026-11-10",
+   "derniere_valeur": 13.787,
+   "url": "http://environment.data.gov.uk/hydrology/id/stations/6c72f76a-b76c-4a28-8701-71cdca25c0f5"
   },
   {
    "pays": "CA",
@@ -127,7 +115,7 @@
    "n": 3374,
    "premier": "2016-01-01",
    "dernier": "2026-12-05",
-   "derniere_valeur": 994.333,
+   "derniere_valeur": 993.993,
    "url": "https://wateroffice.ec.gc.ca/report/historical_e.html?stn=08MF005"
   }
  ]
