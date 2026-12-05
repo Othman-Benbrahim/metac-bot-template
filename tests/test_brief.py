@@ -129,3 +129,19 @@ def test_trop_ancien():
 def test_trop_ancien_date_impossible():
     import brief
     assert brief.trop_ancien("2026-11-31T08:00:00Z", "2026-11-29") is False
+
+
+def test_secours_zai_au_format_openai(monkeypatch):
+    import types, litellm
+    import brief
+    vus = {}
+
+    def faux(**k):
+        vus.update(k)
+        return types.SimpleNamespace(choices=[types.SimpleNamespace(message=types.SimpleNamespace(content='{"faits": []}'))])
+    monkeypatch.setattr(litellm, "completion", faux)
+    monkeypatch.setenv("ZAI_API_KEY", "cle-de-test")
+    t, m = brief.appeler([{"role": "user", "content": "x"}], relais=[("zai/glm-4.7-flash", "ZAI_API_KEY")])
+    assert m == "zai/glm-4.7-flash" and vus["model"] == "openai/glm-4.7-flash"
+    assert vus["api_base"] == "https://api.z.ai/api/paas/v4" and vus["api_key"] == "cle-de-test"
+    assert ("zai/glm-4.7-flash", "ZAI_API_KEY") in brief.RELAIS
