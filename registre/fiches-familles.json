@@ -1,0 +1,433 @@
+{
+ "date": "2026-12-05",
+ "questions": 296,
+ "familles": {
+  "marche_prix": {
+   "n": 28,
+   "ouvertes": 1,
+   "formes": [
+    {
+     "forme": "fin_annee_vs_debut",
+     "libelle": "Finira l'année plus haut qu'elle ne l'a commencée",
+     "n": 4,
+     "oui": "3/4",
+     "exemples": [
+      "¿Cerrará la acción de Nvidia el 2025 más alta de lo que empezó?",
+      "¿Cerrará la acción de Microsoft el 2025 más alta de lo que empezó?",
+      "¿Cerrará el IBEX 35 el 2025 más alto de lo que empezó?"
+     ]
+    },
+    {
+     "forme": "seuil_a_date",
+     "libelle": "Sera au-dessus / au-dessous d'un seuil à une date",
+     "n": 6,
+     "oui": "1/5",
+     "exemples": [
+      "Will 1 Euro be worth less than 1 US Dollar before 2026?",
+      "Will Ukraine's exports in 2025 exceed those in 2021?",
+      "Will the CBOE Volatility Index (VIX) close above 30 on more than 5 trading days between April 20, 2026 and May 31, 2026?"
+     ]
+    },
+    {
+     "forme": "record",
+     "libelle": "Nouveau record (plus haut historique)",
+     "n": 3,
+     "oui": "0/3",
+     "exemples": [
+      "Will gas prices in the US reach a new all-time high before April 1, 2026?",
+      "Will Bitcoin reach a new all-time high price before October 6, 2026?",
+      "Will gas prices in the U.S. reach a new all-time high before September 6, 2026?"
+     ]
+    },
+    {
+     "forme": "krach",
+     "libelle": "Krach ou chute brutale",
+     "n": 2,
+     "oui": "0/2",
+     "exemples": [
+      "Will the UK housing market crash before July 2025?",
+      "Will evidence of alien technology be recovered near the IM1 crash site before 2026?"
+     ]
+    },
+    {
+     "forme": "parite",
+     "libelle": "Parité de devises",
+     "n": 1,
+     "oui": "0/1",
+     "exemples": [
+      "Will 1 Euro be worth less than 1 US Dollar before 2026?"
+     ]
+    }
+   ],
+   "sans_forme": [
+    "¿Se venderá el videojuego \"Grand Theft Auto VI\" en Europa en 2025?",
+    "¿Superará el PIB nominal de India al de Japón a finales de 2025?",
+    "Will the bubble in the Magnificent Seven pop before 2026?",
+    "¿Subirán los precios de la vivienda en la ciudad de Madrid más de un 18% en 2025?",
+    "¿Crecerá la economía de España más que la de la Eurozona entre el Q3 2024 y el Q3 2025?",
+    "Will \"stagflation\" occur in the United States before 2026, as measured by the \"misery index\" reaching 10 or more for at ",
+    "Will Iran allow the IAEA to inspect its stockpile of enriched uranium before 2026?",
+    "Will the market capitalization for USDT & USDC stablecoins surpass $300 billion USD by June 30, 2026?",
+    "Will Israel participate in the Eurovision Song Contest 2026?",
+    "Will any NVIDIA GPUs better than the H200 be allowed to be exported to China before March 14, 2026?",
+    "Will the Brookmont Catastrophic Bond ETF drop at least $0.25 within two days before September 2026?",
+    "Will another company get dropped from the Dow Jones Industrial Average in July or August 2026?",
+    "Will the Royal Mail raise prices on any letters or parcels before September 10, 2026?"
+   ],
+   "sources_proposees": [
+    {
+     "source": "FRED (taux, indices, matières premières)",
+     "etat": "puits fred"
+    },
+    {
+     "source": "Trésor américain, courbe des taux quotidienne",
+     "etat": "puits tresor"
+    },
+    {
+     "source": "BCE, taux de référence des devises",
+     "etat": "puits bce"
+    },
+    {
+     "source": "cours officiels des places boursières",
+     "etat": "puits cours_officiel (à vérifier par actif)"
+    },
+    {
+     "source": "bitcoin et cryptos : cours publics (ex. API Coinbase)",
+     "etat": "à ajouter"
+    },
+    {
+     "source": "immobilier : ONS (Royaume-Uni), Case-Shiller (FRED)",
+     "etat": "en partie (FRED)"
+    }
+   ],
+   "sources_citees_par_le_modele": [
+    "Bloomberg Terminal",
+    "Federal Reserve Economic Data (FRED)",
+    "U.S. Department of the Treasury (Daily Treasury Par Yield Curve Rates)"
+   ]
+  },
+  "election": {
+   "n": 34,
+   "ouvertes": 0,
+   "formes": [
+    {
+     "forme": "vainqueur",
+     "libelle": "Qui gagnera l'élection",
+     "n": 9,
+     "oui": "3/9",
+     "exemples": [
+      "Will Bryan Caplan win his bet that Iran will not possess a nuclear weapon on July 31, 2025?",
+      "¿Ganará España el Festival de Eurovisión en 2025?",
+      "¿Ganará el Atlético de Madrid la EA Sports LaLiga 2024/25?"
+     ]
+    },
+    {
+     "forme": "candidature",
+     "libelle": "Se présentera / annoncera sa candidature",
+     "n": 6,
+     "oui": "0/6",
+     "exemples": [
+      "Will Norway announce an official referendum about EU accession before the next parliamentary election in September 2025?",
+      "Will Venezuela announce a presidential election before April 1, 2026?",
+      "Before September 1, 2026, will Turkish President Recep Tayyip Erdoğan be legally permitted to run for another term?"
+     ]
+    },
+    {
+     "forme": "referendum",
+     "libelle": "Référendum tenu ou adopté",
+     "n": 3,
+     "oui": "0/3",
+     "exemples": [
+      "Will Norway announce an official referendum about EU accession before the next parliamentary election in September 2025?",
+      "Will the 2026 Alberta independence referendum pass?",
+      "Will Iceland vote Yes in the 2026 EU negotiations referendum?"
+     ]
+    },
+    {
+     "forme": "sondage",
+     "libelle": "Devant dans les sondages",
+     "n": 1,
+     "oui": "0/1",
+     "exemples": [
+      "¿Terminará el PSOE el 2025 por delante del PP en el promedio de las encuestas?"
+     ]
+    },
+    {
+     "forme": "date_scrutin",
+     "libelle": "Élection anticipée, date du scrutin",
+     "n": 1,
+     "oui": "0/1",
+     "exemples": [
+      "Will Norway announce an official referendum about EU accession before the next parliamentary election in September 2025?"
+     ]
+    }
+   ],
+   "sans_forme": [
+    "Will a politician claim they lost a major election due to a \"deepfake\" image, video, or audio recording in a G20 country",
+    "Will Boris Johnson return as the leader of the UK Conservative Party before 2026?",
+    "At the end of 2025, will any of GiveWell's top charities perform mass deworming as their primary intervention?",
+    "¿Superará Vox el 27% de intención de voto entre los jóvenes en España a finales de 2025?",
+    "Will President Luiz Inacio Lula da Silva be reelected as Brazil's president in October of 2026?",
+    "Will any political party or coalition acquire a supermajority in the 2026 Hungarian parliamentary elections?",
+    "Will federal legislation be passed before the 2026 midterm elections offering immunity to banks providing financial serv",
+    "Will Keiko Fujimori advance to the runoff in the 2026 Peruvian presidential election?",
+    "Labour Party leadership election before 2027?",
+    "Will Trump ban U.S. states from using mail-in ballots for the 2026 Midterm Elections?",
+    "Will Haiti hold the first round of its presidential election before September 1, 2026?",
+    "Will federal courts block the USPS mail-in ballot restrictions before Election Day?",
+    "Will Karen Bass be reelected Mayor of Los Angeles in 2026?",
+    "On July 8, 2026, will Marine Le Pen be ineligible to run in the 2027 French presidential election?",
+    "Will Spain hold a general election before May 23, 2027?",
+    "Will Hakainde Hichilema receive at least 65% of the vote in the first round of Zambia's 2026 presidential election?"
+   ],
+   "sources_proposees": [
+    {
+     "source": "résultats officiels (commissions électorales)",
+     "etat": "à ajouter par pays"
+    },
+    {
+     "source": "agrégats de sondages publics (Wikipédia par élection)",
+     "etat": "puits wikipedia"
+    },
+    {
+     "source": "dépôts de candidature américains (FEC)",
+     "etat": "puits fec"
+    }
+   ],
+   "sources_citees_par_le_modele": []
+  },
+  "conflit_escalade": {
+   "n": 30,
+   "ouvertes": 1,
+   "formes": [
+    {
+     "forme": "frappe",
+     "libelle": "Frappe ou attaque d'un pays sur un autre",
+     "n": 9,
+     "oui": "4/8",
+     "exemples": [
+      "Will Israel strike the Iranian military in Iran again, before September 2025?",
+      "Will any new country attack Israel or Iran between June and December 2025?",
+      "Will the United States launch another strike against Islamic State in Nigeria before Christmas 2026?"
+     ]
+    },
+    {
+     "forme": "troupes",
+     "libelle": "Troupes : envoi, retrait, mobilisation",
+     "n": 3,
+     "oui": "0/3",
+     "exemples": [
+      "Will Russia start a second mobilization wave before 2025, according to the Institute for the Study of War?",
+      "Will the US officially announce the withdrawal of at least half of its troops out of Syria before April, 2025?",
+      "Will Arizona Senator Mark Kelly, who urged troops to defy \"illegal\" orders, be recalled to active duty in the US militar"
+     ]
+    },
+    {
+     "forme": "territoire",
+     "libelle": "Contrôle du territoire",
+     "n": 2,
+     "oui": "0/1",
+     "exemples": [
+      "Will Russia have significantly expanded its controlled territory in Ukraine on January 1, 2026?",
+      "Will Kuwait, the UAE, Qatar, Bahrain, Saudi Arabia, Oman or Jordan officially accuse Iran of a missile or drone strike t"
+     ]
+    },
+    {
+     "forme": "nucleaire",
+     "libelle": "Essai ou usage nucléaire",
+     "n": 3,
+     "oui": "0/3",
+     "exemples": [
+      "Will Russia test a nuclear device before January 1, 2026?",
+      "Will the United States, Russia or China detonate a nuclear device before April 1, 2026?",
+      "Will North Korea conduct a nuclear test before September 1, 2026?"
+     ]
+    },
+    {
+     "forme": "cyber",
+     "libelle": "Cyberattaque attribuée",
+     "n": 2,
+     "oui": "0/2",
+     "exemples": [
+      "Will a theft of >$10M of intellectual property be widely attributed to an AI cyberattack before 2025?",
+      "Will an infrastructure disaster costing >$1B in a G20 country be widely attributed to an AI cyberattack before 2025?"
+     ]
+    }
+   ],
+   "sans_forme": [
+    "Will China operate at least one military base in a BRICS country before 2026?",
+    "Will at least 500,000 Palestinians be displaced from Gaza before December 31st, 2025?",
+    "Will there be another deadly clash between Thailand and Cambodia, resulting in three or more fatalities, before 2026?",
+    "Will Ukraine start revoking passports of military draft age men residing abroad before 2026?",
+    "Will the United States impose additional sanctions on Russia related to the Ukraine war before March 14, 2026?",
+    "Will there be a successful coup in Africa or Latin America before May 1, 2026?",
+    "Will the U.S. conduct a ground invasion of Iran before May 2026?",
+    "Will the United States attempt to occupy or blockade Kharg Island during 2026?",
+    "Will there be a successful coup in Africa or Latin America before September 1, 2026?",
+    "Will the People's Republic of China blockade or quarantine Taiwan before September 1, 2026?",
+    "Will the Japan Self-Defense Forces have tested a Tomahawk missile by mid-2027?",
+    "Will there be a nationwide anti-government uprising in Russia between September 20 and November 1, 2026?"
+   ],
+   "sources_proposees": [
+    {
+     "source": "UCDP (événements)",
+     "etat": "puits ucdp"
+    },
+    {
+     "source": "ISW, cartes du front",
+     "etat": "puits front_ukraine"
+    },
+    {
+     "source": "GeoConfirmed",
+     "etat": "puits geoconfirmed"
+    },
+    {
+     "source": "alertes Israël, Ukraine",
+     "etat": "puits alertes_*"
+    }
+   ],
+   "sources_citees_par_le_modele": [
+    "Gulf Cooperation Council (GCC) official statements",
+    "National news agencies (e.g., KUNA for Kuwait, SPA for Saudi Arabia)",
+    "United Nations Security Council (UNSC) resolutions"
+   ]
+  },
+  "technologie_ia": {
+   "n": 20,
+   "ouvertes": 0,
+   "formes": [
+    {
+     "forme": "sortie_modele",
+     "libelle": "Sortie d'un modèle ou d'un produit",
+     "n": 8,
+     "oui": "1/8",
+     "exemples": [
+      "Will OpenAI offer ChatGPT in China before 2026?",
+      "Will OpenAI claim GPT-5 is AGI within 30 days after its release?",
+      "Will OpenAI release an LLM product or API that hallucinates 5x less than GPT-4 did when it was released, by June 30, 202"
+     ]
+    },
+    {
+     "forme": "banc",
+     "libelle": "Score sur un banc d'essai",
+     "n": 1,
+     "oui": "0/1",
+     "exemples": [
+      "¿Logrará una IA un rendimiento >85% en el benchmark FrontierMath antes de 2026?"
+     ]
+    },
+    {
+     "forme": "incident",
+     "libelle": "Incident ou mésusage de l'IA",
+     "n": 5,
+     "oui": "3/5",
+     "exemples": [
+      "Will the entire Internet Archive website be taken offline before 2025?",
+      "Will an AI system be reported to have independently gained unauthorized access to\nanother computer system before 2033?",
+      "Will Cloudflare experience another critical incident before May 2026?"
+     ]
+    },
+    {
+     "forme": "entreprise",
+     "libelle": "Annonce d'une entreprise (OpenAI, Starlink…)",
+     "n": 7,
+     "oui": "1/7",
+     "exemples": [
+      "Will OpenAI offer ChatGPT in China before 2026?",
+      "Will OpenAI claim GPT-5 is AGI within 30 days after its release?",
+      "Will OpenAI release an LLM product or API that hallucinates 5x less than GPT-4 did when it was released, by June 30, 202"
+     ]
+    }
+   ],
+   "sans_forme": [
+    "Will there be discussion in mainstream media about an AI arms race in March 2025?",
+    "Will ARC find that GPT-5 has autonomous replication capabilities?",
+    "Will the US or California require licenses to train large AI models before 2026?",
+    "Will any coding tool introduce an integration with brain-computer interface technology before November 2026?",
+    "Will an AI model reach a 3 hour time horizon with 80% reliability during 2026?",
+    "Will Waymo have a service area of 1,200 square miles before July 1, 2026?"
+   ],
+   "sources_proposees": [
+    {
+     "source": "Epoch AI : modèles et bancs",
+     "etat": "puits epoch_modeles, epoch_benchmarks"
+    },
+    {
+     "source": "notes de version des laboratoires",
+     "etat": "décidé le 24/11, à brancher"
+    },
+    {
+     "source": "classements publics (LMArena, METR)",
+     "etat": "à ajouter"
+    }
+   ],
+   "sources_citees_par_le_modele": []
+  },
+  "autorisation_reglementaire": {
+   "n": 18,
+   "ouvertes": 1,
+   "formes": [
+    {
+     "forme": "agence",
+     "libelle": "Décision d'une agence (FDA, FAA…)",
+     "n": 3,
+     "oui": "2/2",
+     "exemples": [
+      "Will legislation be approved by at least one chamber of Congress in 2025 that partially or fully exempts at least one ex",
+      "Will a new cultivated meat product receive regulatory approval for commercial sale before July 2027?",
+      "Will Moderna and Merck's FDA application for intismeran autogene for melanoma be submitted before 2027?"
+     ]
+    },
+    {
+     "forme": "regle",
+     "libelle": "Règle rendue obligatoire, interdite ou levée",
+     "n": 7,
+     "oui": "2/7",
+     "exemples": [
+      "Will Russian athletes be barred from competing at the 2024 Olympics?",
+      "Will the EU phase out high-concentration CO2 stunning or killing of pigs by 2024?",
+      "In 2025, will the domestic content requirements become mandatory for obtaining the IRA's Production Tax Credits (45Y)?"
+     ]
+    },
+    {
+     "forme": "loi",
+     "libelle": "Texte adopté par un parlement",
+     "n": 1,
+     "oui": "1/1",
+     "exemples": [
+      "Will legislation be approved by at least one chamber of Congress in 2025 that partially or fully exempts at least one ex"
+     ]
+    }
+   ],
+   "sans_forme": [
+    "Will the word \"tariff\" disappear from the front pages of The New York Times and Wall Street Journal before July 2025?",
+    "Will Elon Musk's million-dollar giveaway to register voters be considered illegal on December 31, 2025?",
+    "Will Iran's Internet not be \"heavily filtered/whitelisted\" for most users before May 2026?",
+    "Will the DOJ officially remove the requirement for U.S. attorneys to consult with the Public Integrity Section before pr",
+    "Will Anthropic be a designated supply chain risk on May 1, 2026?",
+    "Will Joe Biden's autopen orders be declared 'null and void' before the 2026 midterms?",
+    "Will the UK National Threat Level reduce from SEVERE before September 2026?",
+    "Will Italy's Schengen suspension against Spain be lifted before August 30, 2026?"
+   ],
+   "sources_proposees": [
+    {
+     "source": "Federal Register",
+     "etat": "puits federal_register"
+    },
+    {
+     "source": "FDA : calendrier et décisions (openFDA)",
+     "etat": "à ajouter"
+    },
+    {
+     "source": "Congress.gov : étapes des textes",
+     "etat": "à ajouter"
+    }
+   ],
+   "sources_citees_par_le_modele": [
+    "Merck & Co. Media Newsroom",
+    "Moderna Investor Relations / Newsroom",
+    "U.S. Food and Drug Administration (FDA) regulatory announcements"
+   ]
+  }
+ }
+}
