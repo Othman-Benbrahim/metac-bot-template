@@ -96,6 +96,8 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 41 4 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh traduction_modeles
 # Premier essai le soir même (ligne à date, sans effet ensuite).
 51 20 5 12 *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh traduction_modeles
+# 2026-12-05 : essai des fiches « Marché, prix » (une fois, ligne à date).
+13 21 5 12 *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh fiches_marche_essai
 */5 * * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/recherche_service.sh
 # 2026-12-05 : tunnel Cloudflare vers le service de recherche (rien tant que CLOUDFLARE_TUNNEL_TOKEN est absent).
 */5 * * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tunnel_service.sh

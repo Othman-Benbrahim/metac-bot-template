@@ -35,3 +35,23 @@ def test_pas_des_seuils_de_prix():
               "Will China unban Bitcoin in 2025?",
               "Israel participates in Eurovision 2026?"]:
         assert bm.detecter(t, J) is None, t
+
+
+def test_fiche_sans_reseau(tmp_path):
+    import recherche_index as ri
+    c = ri.ouvrir(tmp_path / "i.sqlite")
+    ri.ajouter(c, [{"lien": "https://n/1", "titre": "Gold prices slip as dollar firms", "date": "2026-12-04", "source": "X",
+                    "genre": "flux"},
+                   {"lien": "https://n/3", "titre": "Alpenglow bathes Himalayas in gold", "date": "2026-12-04", "source": "Z",
+                    "genre": "flux"},
+                   {"lien": "https://n/2", "titre": "Silver demand", "date": "2026-12-03", "source": "Y", "genre": "flux"}])
+    f = bm.fiche("Will Gold (GC) hit (HIGH) $5,000 by end of January?", date(2026, 12, 5),
+                 valeur={"valeur": 4000.0, "date": "2026-12-04", "source": "test"}, index=c)
+    assert f["actif"] == "or" and f["ecart_pct"] == 25.0 and f["jours_restants"] == 57
+    assert [r["date"] for r in f["rendez_vous"]] == ["2026-12-09", "2026-12-10", "2027-01-13", "2027-01-27"]
+    assert [a["lien"] for a in f["articles"]] == ["https://n/1"]
+    t = bm.texte(f)
+    assert "+25.0%" in t and "FOMC" in t and "5,000" in t and "4,000" in t and "probab" not in t.lower()
+    p = bm.fiche("Will WTI Crude Oil (WTI) hit (HIGH) $90 in December?", date(2026, 12, 5), valeur={})
+    assert any("4 weekly releases" in r["date"] for r in p["rendez_vous"])           # mercredis 9, 16, 23, 30 déc.
+    assert bm.fiche("Israel participates in Eurovision 2026?", date(2026, 12, 5)) is None
