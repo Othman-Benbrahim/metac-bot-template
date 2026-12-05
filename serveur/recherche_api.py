@@ -7,6 +7,7 @@ tunnel chiffré (étape 2), jamais par un port ouvert.
 - GET  /api/recherche?q=…&n=200   (en-tête X-Cle) → {"resultats": [{titre, lien, date, source, genre, score}]}
 - POST /api/jugement             (en-tête X-Cle) {"q", "lien", "titre", "note": 1 | 0} → enregistré dans
   ~/alphabet/recherche/jugements.jsonl (hors dépôt public : les requêtes de l'auteur ne sont pas publiées)
+- GET  /api/nuages               (en-tête X-Cle) → {"gauche": [10 termes à noter], "droite": [termes Metaculus]}
 - GET  /api/etat                 → {"ok": true, "documents": N} (sans clé, aucune donnée)
 Au plus 30 requêtes par minute et par adresse ; seule la page de l'auteur (github.io) peut l'appeler (CORS).
     uv run python serveur/recherche_api.py
@@ -27,10 +28,14 @@ from urllib.parse import parse_qs, urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import recherche_index as ri  # noqa: E402
+import recherche_nuages as rn  # noqa: E402
 
 PORT = int(os.environ.get("ALPHABET_RECHERCHE_PORT") or 8787)
 ORIGINES = {"https://othman-benbrahim.github.io"} | {o for o in (os.environ.get("ALPHABET_RECHERCHE_ORIGINES") or "").split(",") if o}
 JUGEMENTS = ri.INDEX.parent / "jugements.jsonl"
+DEPOT = Path(__file__).resolve().parent.parent
+ORIGINES_NOTE = {"libre", "nuage", "metaculus"}
+_candidats: list[str] = []
 PAR_MINUTE = 30
 _appels: dict[str, deque] = defaultdict(deque)
 _verrou = threading.Lock()
@@ -113,6 +118,16 @@ class Gestion(BaseHTTPRequestHandler):
         if u.path == "/api/etat":
             c = ri.ouvrir()
             return self._json(200, {"ok": True, "documents": c.execute("SELECT COUNT(*) FROM docs").fetchone()[0]})
+        if u.path == "/api/nuages":
+            if not self._garde():
+                return
+            global _candidats
+            if not _candidats:
+                _candidats = rn.candidats_gauche(DEPOT / "ecosystemes", DEPOT / "veille")
+            c, notes = ri.ouvrir(), rn.compter_notes(JUGEMENTS)
+            jour = datetime.now(timezone.utc).date().isoformat()
+            return self._json(200, {"jour": jour, "gauche": rn.nuage_gauche(c, _candidats, notes, jour),
+                                    "droite": rn.nuage_droite(c, DEPOT / "registre" / "questions-acteurs.jsonl", notes)})
         if u.path != "/api/recherche":
             return self._json(404, {"erreur": "inconnu"})
         if not self._garde():
@@ -144,7 +159,8 @@ class Gestion(BaseHTTPRequestHandler):
             return self._json(400, {"erreur": "jugement illisible"})
         ligne = {"date": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "q": str(d.get("q") or "")[:300],
                  "lien": str(d.get("lien") or "")[:600], "titre": str(d.get("titre") or "")[:400], "note": note,
-                 "moteur": str(d.get("moteur") or "")[:60]}
+                 "moteur": str(d.get("moteur") or "")[:60],
+                 "origine": d.get("origine") if d.get("origine") in ORIGINES_NOTE else "libre"}
         JUGEMENTS.parent.mkdir(parents=True, exist_ok=True)
         with _verrou, JUGEMENTS.open("a", encoding="utf-8") as f:
             f.write(json.dumps(ligne, ensure_ascii=False) + "\n")

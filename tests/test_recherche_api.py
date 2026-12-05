@@ -131,3 +131,25 @@ def test_reponses_mymemory():
               {"responseData": {"translatedText": "'XX' IS AN INVALID SOURCE LANGUAGE"}, "responseStatus": 403}, {}]:
         with pytest.raises(tt.QuotaEpuise):
             tt.lire_reponse(d)
+
+
+def test_nuages(tmp_path):
+    import json
+    import recherche_nuages as rn
+    c = ri.ouvrir(tmp_path / "i.sqlite")
+    ri.ajouter(c, [{"lien": f"https://d/{i}", "titre": f"Drones et sécheresse {i}", "date": f"2026-12-0{1 + i % 9}"}
+                   for i in range(7)] + [{"lien": "https://p/1", "titre": "Pêche artisanale", "date": "2026-12-01"}])
+    j = tmp_path / "j.jsonl"
+    j.write_text("\n".join(json.dumps({"q": "Drones", "lien": f"https://d/{i}", "note": 1}) for i in range(5))
+                 + "\n" + json.dumps({"q": "pêche", "lien": "https://p/1", "note": 0}) + "\n", encoding="utf-8")
+    notes = rn.compter_notes(j)
+    assert notes == {"drones": 5, "peche": 1} or notes == {"drones": 5, "pêche": 1}
+    g = rn.nuage_gauche(c, ["drones", "pêche", "sécheresse", "volcans"], notes, "2026-12-05")
+    # drones : 5 notes sur 7 résultats → traité ; pêche : 1 résultat, 1 note → traité ; volcans : aucun résultat
+    assert [e["terme"] for e in g] == ["sécheresse"]
+    assert rn.nuage_gauche(c, ["a b", "sécheresse"], {}, "x") == rn.nuage_gauche(c, ["a b", "sécheresse"], {}, "x")
+    r = tmp_path / "qa.jsonl"
+    r.write_text(json.dumps({"titre": "Q1", "fin": "2027-01-01", "termes": ["volcanic eruption", "drones"]}) + "\n",
+                 encoding="utf-8")
+    d = rn.nuage_droite(c, r, notes)
+    assert [e["terme"] for e in d] == ["volcanic eruption"] and d[0]["resultats"] == 0 and d[0]["question"] == "Q1"
