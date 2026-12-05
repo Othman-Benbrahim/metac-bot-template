@@ -88,9 +88,6 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 # 2026-12-05 : révisions du Good Judgment Project (téléchargement vérifié ; chaque heure tant qu'il manque un fichier,
 # puis la tâche s'arrête aussitôt, sans rien relire).
 37 * * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh donnees_gjp
-# 2026-12-05 : étude GJP du temps qui passe ; premier passage (11 h 15) sans question retenue (erreur de lecture des
-# options), passage qui compte à 12 h 15 UTC (puis ligne à retirer).
-15 12 5 12 *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh etude_gjp_temps
 # 2026-12-05 : sondes du puits rivières, aujourd'hui seulement (lignes à retirer ensuite).
 25 11 5 12 *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh sonde_rivieres
 25 13 5 12 *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh sonde_rivieres
