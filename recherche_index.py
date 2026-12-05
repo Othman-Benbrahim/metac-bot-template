@@ -34,22 +34,40 @@ def ouvrir(chemin: Path = INDEX) -> sqlite3.Connection:
     colonnes = {r[1] for r in c.execute("PRAGMA table_info(docs)")}
     if "mots" not in colonnes:
         c.execute("ALTER TABLE docs ADD COLUMN mots TEXT DEFAULT ''")
+    if "themes" not in colonnes:                 # thèmes de la carte du FLUX : affichés, jamais cherchés (voir chercher)
+        c.execute("ALTER TABLE docs ADD COLUMN themes TEXT DEFAULT ''")
+    if "titre_fr" not in colonnes:               # traduction française du titre (traduction_titres.py), NULL = à faire
+        c.execute("ALTER TABLE docs ADD COLUMN titre_fr TEXT")
     fts = {r[1] for r in c.execute("PRAGMA table_info(docs_fts)")}
-    if fts and "mots" not in fts:
+    refaire = bool(fts) and not {"mots", "titre_fr"} <= fts
+    if refaire:
         c.execute("DROP TABLE docs_fts")
-    c.execute("CREATE VIRTUAL TABLE IF NOT EXISTS docs_fts USING fts5(titre, mots, content='docs', "
+    c.execute("CREATE VIRTUAL TABLE IF NOT EXISTS docs_fts USING fts5(titre, mots, titre_fr, content='docs', "
               "content_rowid='rowid', tokenize='unicode61 remove_diacritics 2')")
-    if fts and "mots" not in fts:
+    if refaire:
         c.execute("INSERT INTO docs_fts(docs_fts) VALUES('rebuild')")
     c.commit()
     return c
 
 
+def _remplacer(c: sqlite3.Connection, rowid: int, **nouveau) -> None:
+    """Change mots ou titre_fr d'un document ; l'index plein texte suit (ancienne ligne retirée, nouvelle posée).
+    Un titre_fr encore NULL (pas encore traduit) le reste si l'on ne change que les mots."""
+    titre, mots, fr = c.execute("SELECT titre, mots, titre_fr FROM docs WHERE rowid = ?", (rowid,)).fetchone()
+    c.execute("INSERT INTO docs_fts(docs_fts, rowid, titre, mots, titre_fr) VALUES('delete', ?, ?, ?, ?)",
+              (rowid, titre, mots or "", fr or ""))
+    mots, fr = nouveau.get("mots", mots), nouveau.get("titre_fr", fr)
+    c.execute("UPDATE docs SET mots = ?, titre_fr = ? WHERE rowid = ?", (mots, fr, rowid))
+    c.execute("INSERT INTO docs_fts (rowid, titre, mots, titre_fr) VALUES (?, ?, ?, ?)", (rowid, titre, mots or "", fr or ""))
+
+
 def _poser_mots(c: sqlite3.Connection, rowid: int, titre: str, mots: str) -> None:
-    """Donne ses mots-clés à un document qui n'en avait pas (l'index plein texte suit)."""
-    c.execute("INSERT INTO docs_fts(docs_fts, rowid, titre, mots) VALUES('delete', ?, ?, '')", (rowid, titre))
-    c.execute("UPDATE docs SET mots = ? WHERE rowid = ?", (mots, rowid))
-    c.execute("INSERT INTO docs_fts (rowid, titre, mots) VALUES (?, ?, ?)", (rowid, titre, mots))
+    _remplacer(c, rowid, mots=mots)
+
+
+def poser_titre_fr(c: sqlite3.Connection, rowid: int, titre: str, mots: str, fr: str) -> None:
+    """Enregistre la traduction française ('' = rien à traduire) ; elle devient cherchable."""
+    _remplacer(c, rowid, titre_fr=fr)
 
 
 def ajouter(c: sqlite3.Connection, docs: list[dict]) -> int:
@@ -57,17 +75,20 @@ def ajouter(c: sqlite3.Connection, docs: list[dict]) -> int:
     for d in docs:
         lien, titre = str(d.get("lien") or "").strip(), " ".join(str(d.get("titre") or "").split())
         mots = " ".join(str(d.get("mots") or "").split())[:300]
+        themes = " ".join(str(d.get("themes") or "").split())[:300]
         if not lien.startswith(("http://", "https://")) or not titre:
             continue
         deja = c.execute("SELECT rowid, titre, mots FROM docs WHERE lien = ?", (lien,)).fetchone()
         if deja:
             if mots and not deja[2]:            # mots-clés ajoutés après coup (documents indexés avant le 2026-12-05)
                 _poser_mots(c, deja[0], deja[1], mots)
+            if themes:
+                c.execute("UPDATE docs SET themes = ? WHERE rowid = ? AND COALESCE(themes, '') = ''", (themes, deja[0]))
             continue
-        cur = c.execute("INSERT INTO docs (lien, titre, date, source, genre, mots) VALUES (?, ?, ?, ?, ?, ?)",
+        cur = c.execute("INSERT INTO docs (lien, titre, date, source, genre, mots, themes) VALUES (?, ?, ?, ?, ?, ?, ?)",
                         (lien, titre[:400], str(d.get("date") or "")[:16], str(d.get("source") or "")[:120],
-                         str(d.get("genre") or "")[:30], mots))
-        c.execute("INSERT INTO docs_fts (rowid, titre, mots) VALUES (?, ?, ?)", (cur.lastrowid, titre[:400], mots))
+                         str(d.get("genre") or "")[:30], mots, themes))
+        c.execute("INSERT INTO docs_fts (rowid, titre, mots, titre_fr) VALUES (?, ?, ?, '')", (cur.lastrowid, titre[:400], mots))
         n += 1
     c.commit()
     return n
@@ -91,7 +112,9 @@ def _court(nom: str) -> str:
 def themes_des_flux(catalogue: Path = Path("veille/catalogue.yaml"), dossier: Path = Path("ecosystemes")
                     ) -> tuple[dict[str, str], dict[str, str]]:
     """Étape 1 des mots-clés (2026-12-05, accord de l'auteur 17 h 33) : chaque flux de la carte reçoit les thèmes de la
-    carte où il est branché — compartiments, fiches, organisation, région (veille/catalogue.yaml et les noms des
+    carte où il est branché. Ce sont les thèmes du FLUX, pas de l'article : ils sont affichés mais pas cherchés
+    (sinon « Ukraine » ferait sortir tous les articles de TASS, comme le nom de la source avant le 2026-12-05).
+    Thèmes — compartiments, fiches, organisation, région (veille/catalogue.yaml et les noms des
     fiches). Rend ({identifiant du flux: mots}, {titre du flux, secours compris: mots}). Sans modèle, sans réseau."""
     import yaml
     try:
@@ -146,17 +169,17 @@ def depuis_veille_flux(f: Path, themes: dict[str, str] | None = None) -> list[di
     for ident, flux in (d.items() if isinstance(d, dict) else []):
         for a in (flux or {}).get("articles") or []:
             out.append({"lien": a.get("lien"), "titre": a.get("titre"), "date": a.get("date"),
-                        "source": flux.get("titre"), "genre": "flux", "mots": (themes or {}).get(ident, "")})
+                        "source": flux.get("titre"), "genre": "flux", "themes": (themes or {}).get(ident, "")})
     return out
 
 
 def completer_flux(c: sqlite3.Connection, par_titre: dict[str, str]) -> int:
-    """Articles de flux déjà indexés sans mots-clés (sortis depuis de l'instantané) : thèmes retrouvés par la source."""
+    """Articles de flux déjà indexés sans thèmes (sortis depuis de l'instantané) : thèmes retrouvés par la source."""
     n = 0
-    for rowid, titre, source in c.execute("SELECT rowid, titre, source FROM docs WHERE genre = 'flux' AND "
-                                          "COALESCE(mots, '') = ''").fetchall():
+    for rowid, source in c.execute("SELECT rowid, source FROM docs WHERE genre = 'flux' AND "
+                                   "COALESCE(themes, '') = ''").fetchall():
         if par_titre.get(source):
-            _poser_mots(c, rowid, titre, par_titre[source])
+            c.execute("UPDATE docs SET themes = ? WHERE rowid = ?", (par_titre[source], rowid))
             n += 1
     c.commit()
     return n
@@ -200,19 +223,20 @@ def norme(q: str) -> str:
 
 
 def chercher(c: sqlite3.Connection, q: str, n: int = 200) -> list[dict]:
-    """Recherche plein texte dans les TITRES et les MOTS-CLÉS associés (2026-12-05, jugement de l'auteur : le nom de
+    """Recherche plein texte dans les TITRES (et leur traduction française) et les MOTS-CLÉS propres à l'article (2026-12-05, jugement de l'auteur : le nom de
     la source, ex. « Ukrainska Pravda (Ukraine) », faisait sortir tous ses articles) ; les mots de la requête sont
     cherchés tels quels, sans syntaxe FTS. Jusqu'à n résultats parmi les plus pertinents (BM25), rendus du plus RÉCENT
     au plus ancien."""
     mots = [m for m in re.findall(r"\w+", q or "", flags=re.UNICODE) if len(m) > 1][:12]
     if not mots:
         return []
-    expr = "{titre mots} : (" + " ".join(f'"{m}"' for m in mots) + ")"
-    rangs = c.execute("SELECT d.lien, d.titre, d.date, d.source, d.genre, d.mots, bm25(docs_fts) AS r FROM docs_fts "
+    expr = "{titre mots titre_fr} : (" + " ".join(f'"{m}"' for m in mots) + ")"
+    rangs = c.execute("SELECT d.lien, d.titre, d.date, d.source, d.genre, d.mots, COALESCE(d.titre_fr, ''), COALESCE(d.themes, ''), "
+                      "bm25(docs_fts) AS r FROM docs_fts "
                       "JOIN docs d ON d.rowid = docs_fts.rowid WHERE docs_fts MATCH ? ORDER BY r LIMIT ?",
                       (expr, max(1, min(int(n), 500)))).fetchall()
-    out = [{"lien": l, "titre": t, "date": d, "source": s, "genre": g, "mots": mo or "", "score": round(-r, 3)}
-           for l, t, d, s, g, mo, r in rangs]
+    out = [{"lien": l, "titre": t, "date": d, "source": s, "genre": g, "mots": mo or "", "titre_fr": fr, "themes": th,
+            "score": round(-r, 3)} for l, t, d, s, g, mo, fr, th, r in rangs]
     return sorted(out, key=lambda x: x["date"] or "", reverse=True)
 
 

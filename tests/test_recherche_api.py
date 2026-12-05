@@ -86,6 +86,48 @@ def test_themes_des_flux_et_rattrapage(tmp_path):
     assert par_titre["RFI secours"] == par_id["rfi"]
     c = ri.ouvrir(tmp_path / "i.sqlite")
     ri.ajouter(c, [{"lien": "https://r/1", "titre": "Attaque à Djibo", "source": "RFI secours", "genre": "flux"}])
-    assert ri.chercher(c, "Sahel") == []
     assert ri.completer_flux(c, par_titre) == 1
-    assert ri.chercher(c, "sahel")[0]["mots"].startswith("Groupes armés")
+    assert ri.chercher(c, "Sahel") == []                                 # thèmes du flux : affichés, pas cherchés
+    assert ri.chercher(c, "Djibo")[0]["themes"].startswith("Groupes armés")
+
+
+def test_traduction_gardee_quota_et_francais(tmp_path):
+    import traduction_titres as tt
+    c = ri.ouvrir(tmp_path / "i.sqlite")
+    ri.ajouter(c, [{"lien": "https://a/1", "titre": "Floods hit Valencia", "date": "2026-12-05", "mots": "Climat"},
+                   {"lien": "https://a/2", "titre": "Inondations à Nîmes", "date": "2026-12-04"},
+                   {"lien": "https://a/3", "titre": "Oil prices surge", "date": "2026-12-03"}])
+    envoyes = []
+
+    def trad(titre, src, email):
+        envoyes.append((titre, src))
+        if titre.startswith("Oil"):
+            raise tt.QuotaEpuise("statut 429")
+        return "Des inondations frappent Valence"
+    det = lambda t: "fr" if "Nîmes" in t else "en"
+    etat = tt.passage(c, "x@y", {"jour": "j", "caracteres": 0, "titres": 0, "arret": ""}, trad, det, pause=0)
+    assert envoyes == [("Floods hit Valencia", "en"), ("Oil prices surge", "en")]       # le français n'est pas envoyé
+    assert etat["titres"] == 1 and etat["arret"].startswith("MyMemory")
+    r = ri.chercher(c, "inondations")
+    assert {x["lien"] for x in r} == {"https://a/1", "https://a/2"}                     # trouvé par sa traduction
+    assert next(x for x in r if x["lien"] == "https://a/1")["titre_fr"] == "Des inondations frappent Valence"
+    assert c.execute("SELECT titre_fr FROM docs WHERE lien='https://a/3'").fetchone()[0] is None   # pas enregistré
+    assert ri.chercher(c, "climat")[0]["lien"] == "https://a/1"                         # mots-clés toujours là
+    envoyes.clear()                                                                      # un titre traduit ne repart pas
+    tt.passage(c, "x@y", {"jour": "j", "caracteres": 0, "titres": 0, "arret": ""}, lambda *a: "Hausse du pétrole", det, pause=0)
+    assert c.execute("SELECT titre_fr FROM docs WHERE lien='https://a/3'").fetchone()[0] == "Hausse du pétrole"
+    # budget du jour
+    ri.ajouter(c, [{"lien": "https://a/4", "titre": "x" * 50, "date": "2026-12-06"}])
+    e = tt.passage(c, "x@y", {"jour": "j", "caracteres": tt.BUDGET - 10, "titres": 0, "arret": ""}, trad, det, pause=0)
+    assert e["arret"] == "budget du jour atteint"
+
+
+def test_reponses_mymemory():
+    import traduction_titres as tt, pytest
+    assert tt.lire_reponse({"responseData": {"translatedText": "Bonjour"}, "responseStatus": 200}) == "Bonjour"
+    for d in [{"responseData": {"translatedText": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY"},
+               "responseStatus": 429},
+              {"responseData": {"translatedText": "Bonjour"}, "responseStatus": 200, "quotaFinished": True},
+              {"responseData": {"translatedText": "'XX' IS AN INVALID SOURCE LANGUAGE"}, "responseStatus": 403}, {}]:
+        with pytest.raises(tt.QuotaEpuise):
+            tt.lire_reponse(d)
