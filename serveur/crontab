@@ -103,6 +103,8 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 # 2026-12-05 : vérification du secours Z.AI des briefs (une fois, ligne à date ; refaite le lendemain matin si la clé n'était pas encore là).
 23 21 5 12 *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh verif_zai
 17 6 6 12 *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh verif_zai
+# 2026-12-05 : banc du reclassement par les notes (préenregistré), un seul passage (ligne à date).
+21 22 5 12 *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh banc_reclassement
 */5 * * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/recherche_service.sh
 # 2026-12-05 : tunnel Cloudflare vers le service de recherche (rien tant que CLOUDFLARE_TUNNEL_TOKEN est absent).
 */5 * * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tunnel_service.sh
