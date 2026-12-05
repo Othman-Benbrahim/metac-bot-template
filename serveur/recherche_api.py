@@ -8,7 +8,7 @@ tunnel chiffré (étape 2), jamais par un port ouvert.
 - POST /api/jugement             (en-tête X-Cle) {"q", "lien", "titre", "note": 1 | 0}, ou un signal facultatif
   {"lien", "signal": bruit | doublon | mots_faux | traduction_fausse, "annule": false} → enregistré dans
   ~/alphabet/recherche/jugements.jsonl (hors dépôt public : les requêtes de l'auteur ne sont pas publiées)
-- GET  /api/nuages               (en-tête X-Cle) → {"gauche": [10 termes à noter], "droite": [termes Metaculus]}
+- GET  /api/nuages               (en-tête X-Cle) → {"gauche": [10 termes à noter], "droite": {"termes": [un par question], "off": {famille: [questions sans résultat]}}}
 - GET  /api/etat                 → {"ok": true, "documents": N} (sans clé, aucune donnée)
 Au plus 30 requêtes par minute et par adresse ; seule la page de l'auteur (github.io) peut l'appeler (CORS).
     uv run python serveur/recherche_api.py

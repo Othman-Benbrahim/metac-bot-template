@@ -172,8 +172,18 @@ def test_nuages(tmp_path):
     r = tmp_path / "qa.jsonl"
     r.write_text(json.dumps({"titre": "Q1", "fin": "2027-01-01", "termes": ["volcanic eruption", "drones"]}) + "\n",
                  encoding="utf-8")
+    r.write_text(json.dumps({"titre": "Will the 10-year Treasury yield close above 5%?", "fin": "2027-01-01",
+                             "termes": ["volcanic eruption", "Treasury yield"]}) + "\n"
+                 + json.dumps({"titre": "Will Lavrov visit Florida?", "fin": "2026-12-31",
+                               "termes": ["Lavrov Florida", "Lavrov travel"]}) + "\n"
+                 + json.dumps({"titre": "Will drones and drought hit?", "fin": "2027-02-01",
+                               "termes": ["sécheresse", "drones sécheresse", "volcans"]}) + "\n", encoding="utf-8")
     d = rn.nuage_droite(c, r, notes)
-    assert [e["terme"] for e in d] == ["volcanic eruption"] and d[0]["resultats"] == 0 and d[0]["question"] == "Q1"
+    assert [(e["terme"], e["variantes"]) for e in d["termes"]] == [("sécheresse", 2)]        # un terme par question
+    assert d["off"] == {"Rencontre": [{"question": "Will Lavrov visit Florida?", "url": None,
+                                       "termes": ["Lavrov Florida", "Lavrov travel"]}],
+                        "Marché, prix": [{"question": "Will the 10-year Treasury yield close above 5%?", "url": None,
+                                          "termes": ["volcanic eruption", "Treasury yield"]}]}
 
 
 def test_actualite_et_veille_separees(tmp_path):

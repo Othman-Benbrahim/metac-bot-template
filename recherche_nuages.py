@@ -95,8 +95,30 @@ def nuage_gauche(c: sqlite3.Connection, candidats: list[str], notes: dict[str, i
     return out
 
 
-def nuage_droite(c: sqlite3.Connection, registre: Path, notes: dict[str, int], n: int = A_DROITE) -> list[dict]:
-    vus, out = set(), []
+LIBELLES = {"election": "Élection", "conflit_escalade": "Conflit, escalade", "marche_prix": "Marché, prix",
+            "technologie_ia": "Technologie, IA", "autorisation_reglementaire": "Autorisation, réglementation",
+            "distinction_classement": "Distinction, classement", "sport": "Sport",
+            "statistique_publiee": "Statistique publiée", "maintien": "Maintien", "procedure_legislative":
+            "Procédure législative", "justice": "Justice", "accord_general": "Accord", "entreprise": "Entreprise",
+            "rencontre": "Rencontre", "sante_epidemie": "Santé, épidémie", "action_executive": "Action exécutive",
+            "climat_catastrophe": "Climat, catastrophe", "accord_conflit": "Accord de conflit",
+            "jalon_projet": "Jalon de projet", "banque_centrale": "Banque centrale"}
+
+
+def famille(titre: str) -> str:
+    """Famille principale de la question (familles_situation, mots du titre, sans modèle) ; « Sans famille » sinon."""
+    try:
+        from familles_situation import familles
+        f = familles(titre)
+    except Exception:
+        f = []
+    return LIBELLES.get(f[0], f[0]) if f else "Sans famille"
+
+
+def nuage_droite(c: sqlite3.Connection, registre: Path, notes: dict[str, int], n: int = A_DROITE) -> dict:
+    """Étape A du 2026-12-05 (20 h 32 - 20 h 39, accord de l'auteur) : UN terme par question (le modèle en écrit 4 ou
+    5 variantes) ; les questions dont aucun terme ne trouve de résultat passent « en off », rangées par famille.
+    Rend {"termes": [un par question, le plus fourni non traité], "off": {famille: [{question, termes}]}}."""
     lignes = []
     if registre.exists():
         for l in registre.read_text(encoding="utf-8").splitlines():
@@ -104,14 +126,27 @@ def nuage_droite(c: sqlite3.Connection, registre: Path, notes: dict[str, int], n
                 lignes.append(json.loads(l))
             except ValueError:
                 pass
-    for q in sorted(lignes, key=lambda q: str(q.get("fin") or "9999")):     # échéance la plus proche d'abord
+    termes, off, vus = [], {}, set()
+    for q in sorted(lignes, key=lambda q: str(q.get("fin") or "9999")):      # échéance la plus proche d'abord
+        titre = str(q.get("titre") or "")[:200]
+        if titre in vus:
+            continue
+        vus.add(titre)
+        variantes = []
         for t in q.get("termes") or []:
             t = " ".join(str(t).split())[:80]
-            if not t or ri.norme(t) in vus:
-                continue
-            vus.add(ri.norme(t))
-            e = etat(c, t, notes)
-            if not e["traite"]:
-                out.append({**e, "question": str(q.get("titre") or "")[:200], "url": q.get("url")})
-    out.sort(key=lambda e: e["resultats"] == 0)                  # les trous de couverture à la fin
-    return out[:n]
+            if t and ri.norme(t) not in {ri.norme(v["terme"]) for v in variantes}:
+                variantes.append(etat(c, t, notes))
+        if not variantes:
+            continue
+        fam = famille(titre)
+        if not any(v["resultats"] for v in variantes):
+            off.setdefault(fam, []).append({"question": titre, "url": q.get("url"),
+                                            "termes": [v["terme"] for v in variantes]})
+            continue
+        restants = [v for v in variantes if v["resultats"] and not v["traite"]]
+        if restants:
+            meilleur = max(restants, key=lambda v: v["resultats"])
+            termes.append({**meilleur, "question": titre, "url": q.get("url"), "famille": fam,
+                           "variantes": len(variantes) - 1})
+    return {"termes": termes[:n], "off": dict(sorted(off.items(), key=lambda kv: -len(kv[1])))}
