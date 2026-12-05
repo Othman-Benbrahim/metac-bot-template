@@ -1,8 +1,19 @@
 {
  "releve": "2026-11-20 →",
  "liens_suivis": 39,
- "liens_touches": 2,
+ "liens_touches": 3,
  "par_lien": {
+  "il_formation_du_gouvernement": {
+   "relation": "depend_de",
+   "questions": 1,
+   "resolues": 0,
+   "part_oui": null,
+   "perte_log_bot": null,
+   "franchissent_echeance": 1,
+   "exemples": [
+    "Will Gadi Eisenkot be serving as Prime Minister of Israel on December 31, 2026?"
+   ]
+  },
   "ru_ua_negociation_reprise": {
    "relation": "depend_de",
    "questions": 2,

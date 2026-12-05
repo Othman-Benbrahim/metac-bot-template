@@ -1,9 +1,9 @@
 {
-  "calcule_le": "2026-12-04T02:43:59+00:00",
+  "calcule_le": "2026-12-05T10:11:38+00:00",
   "version_bot": "0.10.411",
   "version_skill": "0.7.77",
-  "lignes_lues": 179,
-  "empreinte_registre": "8120ab7fe6a737152eae77cf377d831eef54e8f8bf0355337df1a4c9233c1667",
+  "lignes_lues": 194,
+  "empreinte_registre": "353a4af0cecbb17063cf54b03c3e8a24dec19c7f7f606eef54649ecb0ccc717b",
   "seuils": {
     "questions": 3,
     "sources_distinctes": 2
@@ -59,6 +59,21 @@
     }
   ],
   "confirmations": [
+    {
+      "instruction": "lien",
+      "de": "COM",
+      "vers": "HIE",
+      "questions": 1,
+      "sources_distinctes": 1,
+      "exemples": [
+        {
+          "question_id": "47063",
+          "extrait": "A minority government is a coalition whose parties hold fewer than 61 of the Knesset’s 120 seats. It can nevertheless command enough parliamentary support to take office and pass legislation if parties outside the coalition vote with it or abstain.",
+          "source": "https://jns.org/analysis/from-rabin-to-eisenkot-the-possibilities-and-limits-of-minority-government"
+        }
+      ],
+      "dans_la_matrice": "M"
+    },
     {
       "instruction": "lien",
       "de": "COM",
@@ -172,6 +187,21 @@
     {
       "instruction": "lien",
       "de": "REC",
+      "vers": "HIE",
+      "questions": 1,
+      "sources_distinctes": 1,
+      "exemples": [
+        {
+          "question_id": "47063",
+          "extrait": "If UTJ and all 19 Arab-party lawmakers abstained, Eisenkot’s bloc could win 48–46.",
+          "source": "https://jns.org/analysis/from-rabin-to-eisenkot-the-possibilities-and-limits-of-minority-government"
+        }
+      ],
+      "dans_la_matrice": "M"
+    },
+    {
+      "instruction": "lien",
+      "de": "REC",
       "vers": "POL",
       "questions": 1,
       "sources_distinctes": 0,
@@ -242,6 +272,21 @@
           "question_id": "47159",
           "extrait": "It also did not officially confirm or deny the news reports that Jeong has been designated as the chief justice, adhering to its principle of confidentiality.",
           "source": "https://koreaherald.com/article/10019125"
+        }
+      ],
+      "dans_la_matrice": "M"
+    },
+    {
+      "instruction": "bloque",
+      "de": "REC",
+      "vers": "HIE",
+      "questions": 1,
+      "sources_distinctes": 1,
+      "exemples": [
+        {
+          "question_id": "47063",
+          "extrait": "Although 67 lawmakers recommended Eisenkot for the prime ministership to President Isaac Herzog, disagreements over cooperation with the Arab and Haredi parties have prevented those endorsements from producing an agreed coalition.",
+          "source": "https://jns.org/analysis/from-rabin-to-eisenkot-the-possibilities-and-limits-of-minority-government"
         }
       ],
       "dans_la_matrice": "M"
