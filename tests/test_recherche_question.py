@@ -32,3 +32,15 @@ def test_sens_facultatif(tmp_path):
     r = rq.chercher_question(c, "Will Moderna's FDA application for melanoma be approved?", plongeur=plong,
                              aujourdhui=date(2026, 12, 5), registre=tmp_path / "x.jsonl")
     assert r["sens"] and r["resultats"][0]["lien"] == "https://a/1"
+
+
+def test_liste_des_questions(tmp_path):
+    import json
+    r = tmp_path / "qa.jsonl"
+    r.write_text("\n".join(json.dumps(x) for x in [
+        {"titre": "Will Lavrov visit Florida?", "fin": "2026-12-31", "url": "https://m/1"},
+        {"titre": "Will the 10-year Treasury yield close above 5%?", "fin": "2026-12-11"},
+        {"titre": "Will Lavrov  visit Florida?", "fin": "2026-12-31"}]) + "\n", encoding="utf-8")
+    L = rq.liste_questions(r, {"will lavrov visit florida": 3})
+    assert [x["fin"] for x in L] == ["2026-12-11", "2026-12-31"]
+    assert L[1]["notes"] == 3 and L[1]["famille"] == "Rencontre" and L[0]["famille"] == "Marché, prix"

@@ -9,6 +9,7 @@ tunnel chiffré (étape 2), jamais par un port ouvert.
   {"lien", "signal": bruit | doublon | mots_faux | traduction_fausse, "annule": false} → enregistré dans
   ~/alphabet/recherche/jugements.jsonl (hors dépôt public : les requêtes de l'auteur ne sont pas publiées)
 - GET  /api/nuages               (en-tête X-Cle) → {"gauche": [10 termes à noter], "droite": {"termes": [un par question], "off": {famille: [questions sans résultat]}}}
+- GET  /api/questions             (en-tête X-Cle) → questions ouvertes du bot à cliquer (titre, échéance, famille)
 - GET  /api/question?q=…        (en-tête X-Cle) → mode question : découpage, filtres, score « utile pour trancher »
 - GET  /api/bilan                (en-tête X-Cle) → ce que disent les notes déjà données (descriptif, privé)
 - GET  /api/etat                 → {"ok": true, "documents": N} (sans clé, aucune donnée)
@@ -102,6 +103,21 @@ def signaux_donnes(liens: set[str], chemin: Path | None = None) -> dict[str, lis
     return out
 
 
+def notes_par_question(chemin: Path | None = None) -> dict[str, int]:
+    """Question normée → nombre de notes « utile pour trancher » déjà données (mode question)."""
+    chemin = chemin or JUGEMENTS
+    out: dict[str, set] = {}
+    if chemin.exists():
+        for l in chemin.read_text(encoding="utf-8").splitlines():
+            try:
+                d = json.loads(l)
+            except ValueError:
+                continue
+            if d.get("mode") == "question" and d.get("note") in (0, 1, INCERTAIN):
+                out.setdefault(ri.norme(d.get("q") or ""), set()).add(d.get("lien"))
+    return {k: len(v) for k, v in out.items()}
+
+
 def cle_ok(fournie: str | None, attendue: str | None) -> bool:
     return bool(attendue) and bool(fournie) and hmac.compare_digest(str(fournie), str(attendue))
 
@@ -178,6 +194,11 @@ class Gestion(BaseHTTPRequestHandler):
                                                               jour, espace=espace),
                                     "droite": rn.nuage_droite(c, DEPOT / "registre" / "questions-acteurs.jsonl",
                                                               rn.compter_notes(JUGEMENTS))})
+        if u.path == "/api/questions":
+            if not self._garde():
+                return
+            return self._json(200, {"questions": rq.liste_questions(DEPOT / "registre" / "questions-acteurs.jsonl",
+                                                                    notes_par_question())})
         if u.path == "/api/question":
             if not self._garde():
                 return

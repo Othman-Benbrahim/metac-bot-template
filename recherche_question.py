@@ -139,3 +139,23 @@ def chercher_question(c, question: str, n: int = 200, plongeur=None, stats=None,
         x["raisons"] = {k: round(v, 2) for k, v in parts.items()}
     candidats.sort(key=lambda x: x["score_question"], reverse=True)
     return {"decoupage": dec, "resultats": candidats[:max(1, min(int(n), 500))], "sens": bool(sens)}
+
+
+def liste_questions(registre: Path, notes: dict[str, int] | None = None) -> list[dict]:
+    """Questions ouvertes du bot (registre questions-acteurs.jsonl), à cliquer sur la page (2026-12-05, 23 h 27) :
+    échéance la plus proche d'abord ; nombre de notes déjà données pour chacune."""
+    import recherche_nuages as rn
+    out, vus = [], set()
+    if registre.exists():
+        for l in registre.read_text(encoding="utf-8").splitlines():
+            try:
+                d = json.loads(l)
+            except ValueError:
+                continue
+            t = " ".join(str(d.get("titre") or "").split())
+            if not t or ri.norme(t) in vus:
+                continue
+            vus.add(ri.norme(t))
+            out.append({"titre": t, "fin": str(d.get("fin") or "")[:10], "famille": rn.famille(t), "url": d.get("url"),
+                        "notes": (notes or {}).get(ri.norme(t), 0)})
+    return sorted(out, key=lambda x: x["fin"] or "9999")
