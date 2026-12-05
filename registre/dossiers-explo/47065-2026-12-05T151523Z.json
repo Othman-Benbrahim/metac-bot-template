@@ -1,0 +1,335 @@
+{
+ "candidats": [
+  "CTR@5",
+  "RES@5",
+  "COM@5"
+ ],
+ "contre_candidate": [
+  "RES@5"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "The Game Awards publie des règles actives qui limitent l'influence publique (vote mixte jury 90% / public 10%), imposent une date de coupure d'éligibilité (jeu disponible au plus tard le 20 novembre 2026) et décrivent le mode de nomination (ballots non classés des jurés, cinq choix retenus, égalités pouvant porter à six candidats). Ces règles structurent qui peut gagner et réduisent l'option d'un renversement par la seule mobilisation publique.",
+   "objet": "règles et calendrier de The Game Awards 2026",
+   "source": "The Game Awards — FAQ (organisation) ; Polygon, 'How The Game Awards voting works' (explication journalistique)",
+   "source_url": "https://thegameawards.com/faq?pubDate=20261015",
+   "date_consultation": "2026-12-05",
+   "classe_source": "contemporain",
+   "contre_observation": "Des jeux ont néanmoins réalisé de larges moissons de prix aux TGA (records historiques de victoires multiples), montrant que l'existence de règles n'empêche pas des « sweeps » quand la convergence du jury se produit.",
+   "portee": "marginale",
+   "test": "double",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "faq officielle de l'organisateur (source primaire institutionnelle) ; article d'analyse de la presse spécialisée (Polygon) expliquant et illustrant l'effet de ces règles"
+   },
+   "passage": [
+    {
+     "localisation": "FAQ, section 'How are Winners Selected?'",
+     "relation": "soutient",
+     "extrait": "Winners are determined by a blended vote between the voting jury (90%) and public fan voting (10%)... Fan voting closes on Wednesday, December 9 at 6 pm PT."
+    },
+    {
+     "localisation": "Polygon explainer, §1-2",
+     "relation": "soutient",
+     "extrait": "The Game Awards relies on a jury of traditional media outlets... the voting jury accounts for 90% of the vote — public fan voting makes up 10%."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une règle formelle de pondération et une date d'éligibilité retirent des trajectoires (par ex. la possibilité pour un seul corps de déterminer le vainqueur), modifiant l'espace des gagnants plausibles.",
+    "support": {
+     "type": "texte",
+     "reference": "The Game Awards — FAQ; Polygon explainer",
+     "disponible_le": "2026-12-05"
+    },
+    "attendu": "la mobilisation publique seule ne peut renverser le choix majoritaire du jury ; les jeux sortis après la date de coupure ne sont pas éligibles au comptage final",
+    "contredirait": "une élection entièrement publique décisive ou une règle d'éligibilité qui n'empêcherait pas un titre sorti après la date de figer des victoires"
+   },
+   "option": {
+    "acteur": "public/fandom",
+    "avant": "pouvoir influer fortement sur certains résultats publics",
+    "apres": "influence limitée à 10% sur la plupart des catégories, seul Players' Voice étant entièrement public"
+   },
+   "a6": "HIE@5 → (la règle de pondération n'établit pas une chaîne de commandement entre jurés, elle borne l'influence publique) ; INC@5 → (la contrainte réduit l'espace d'options éligibles ; elle ne crée pas d'incertitude nouvelle) ; POL@5 → (la règle de pondération n'impose pas deux factions internes visibles) ; SEU@5 → (la date de coupure est un seuil d'éligibilité mais pas une liquidation irréversible du show) ; TRC@5 → (la règle est une norme active, pas seulement une trace historique)"
+  },
+  {
+   "carte": "RES",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "La structure du corps de vote est un réseau large et segmenté : un grand nombre d'organes de presse et d'influenceurs (plus de 100 — 160 selon l'itération 2026) plus des jurys spécialisés (accessibilité, esports...), formant des nœuds distincts dont les votes sont agrégés ; des analyses journalistiques relient des changements de composition du jury à des changements observés dans le profil des vainqueurs (passage vers des productions plus grosses après internationalisation du jury).",
+   "objet": "topologie du jury et effets de composition",
+   "source": "The Game Awards — FAQ (composition du jury) ; Polygon, 'The Game Awards jury is more diverse than ever, but the nominees aren’t' (analyse)",
+   "source_url": "https://thegameawards.com/faq?pubDate=20261015",
+   "date_consultation": "2026-12-05",
+   "classe_source": "contemporain",
+   "contre_observation": "La documentation disponible décrit les catégories de membres (outlets, influenceurs, jurys spécialisés) mais n'explicite pas des liens nominaux (qui discute avec qui) : il manque des preuves publiques de chemins de transmission inter-jurés nominaux.",
+   "portee": "marginale",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "faq officielle décrivant la composition (organisateur) ; analyse indépendante (Polygon) qui relie composition et choix"
+   },
+   "passage": [
+    {
+     "localisation": "FAQ, section 'Nominees'",
+     "relation": "soutient",
+     "extrait": "Nominees were compiled by a jury panel composed of members from 160 media outlets globally, and specialized juries decide nominees for categories like adaptation, nineteen specialists for accessibility, and nine for esports."
+    },
+    {
+     "localisation": "Polygon analysis, §2-4",
+     "relation": "soutient",
+     "extrait": "As the jury got bigger and more international, winners shifted from smaller indies to bigger productions — the internationalization rewarded art direction of much bigger productions like Ghost of Tsushima, Elden Ring."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "la topologie des nœuds de jurés (groupes nationaux, médias, influenceurs, jurys spécialisés) façonne les profils d'information et d'évaluation qui se combinent aux totaux agrégés ; un changement de composition change les préférences collectives attendues.",
+    "support": {
+     "type": "texte",
+     "reference": "The Game Awards — FAQ; Polygon analysis",
+     "disponible_le": "2026-12-05"
+    },
+    "attendu": "la modification de la composition du jury modifie la distribution des choix et peut favoriser certains types de titres",
+    "contredirait": "des résultats strictement invariants malgré un changement substantiel de la composition du jury"
+   },
+   "option": {
+    "acteur": "organisateur/jury",
+    "avant": "jury plus concentré sur voix nationales ou spécialisées",
+    "apres": "jury plus large et international modifiant l'agrégat des préférences"
+   },
+   "a6": "COM@5 → (le réseau du jury est distinct de la communauté de fans ; ils interagissent mais ne se confondent pas) ; HIE@5 → (la structure est horizontale entre médias, pas une hiérarchie formelle) ; REC@5 → (la topologie du jury explique certaines récurrences dans les vainqueurs, mais il manque des liens nominaux publics)"
+  },
+  {
+   "carte": "COM",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Il existe une communauté de fans organisée autour des votes publics : The Game Awards propose un vote public (10% du résultat) et une catégorie entièrement fan-votée (Players' Voice). Les développeurs sollicitent régulièrement le vote de leur fandom ; des analyses et comptes rendus indiquent que la mobilisation publique peut influer, mais reste limitée par la pondération du jury.",
+   "objet": "mobilisation et rôle du vote des fans",
+   "source": "The Game Awards — FAQ (pondération et Players' Voice) ; Gamespot / Polygon expliquant le fonctionnement et l'effet du vote public",
+   "source_url": "https://thegameawards.com/faq?pubDate=20261015",
+   "date_consultation": "2026-12-05",
+   "classe_source": "contemporain",
+   "contre_observation": "Des cas récents montrent que malgré une forte base communautaire, certains jeux (ex. Warframe) ont été systématiquement négligés par les nominations ou victoires, indiquant que la mobilisation de fans n'assure pas automatiquement des victoires multiples.",
+   "portee": "marginale",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "faq officielle (organisateur) ; article journalistique indépendant (Gamespot) décrivant l'effet limité du vote public"
+   },
+   "passage": [
+    {
+     "localisation": "FAQ, section 'How are Winners Selected?'",
+     "relation": "soutient",
+     "extrait": "Winners are determined by a blended vote between the voting jury (90%) and public fan voting (10%)... The exception is the publicly voted Players' Voice, for which voting opened on November 30."
+    },
+    {
+     "localisation": "Gamespot article, §2-3",
+     "relation": "soutient",
+     "extrait": "The voting jury controls 90% of the vote, with public fan voting making up the other 10%... this is why you may have seen developers call upon their fandoms to vote for their game."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une communauté mobilisée produit votes et signal public ; quand elle s'organise, elle peut modifier le score public, mais la pondération limite son pouvoir final.",
+    "support": {
+     "type": "texte",
+     "reference": "The Game Awards — FAQ; Gamespot explainer",
+     "disponible_le": "2026-12-05"
+    },
+    "attendu": "les titres avec des fandoms mobilisés peuvent augmenter leur part de 10% disponible et remporter Players' Voice ; sur la majorité des catégories, la mobilisation peut influer mais rarement renverser un consensus de jurés",
+    "contredirait": "des victoires massives exclusivement déterminées par la seule mobilisation publique"
+   },
+   "option": {
+    "acteur": "fans / développeurs",
+    "avant": "mobilisation sans canal officiel coordonné",
+    "apres": "campagnes publiques coordonnées pour voter sur le site TGA, influençant la part publique du score"
+   },
+   "a6": "REC@5 → (la communauté produit des actions publiques récurrentes mais ces actions ne suffisent pas toujours à créer la récursivité d'un succès aux prix) ; RES@5 → (la communauté interagit avec le réseau des médias mais reste une partie distincte du système de vote) ; RSN@5 → (la mobilisation fandom relève davantage d'une résonance d'opinions que d'un réseau professionnel formel)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Un fait suffisant établit-il COM@5 dans la fenêtre ? (question inscrite par le bot)",
+   "si_oui": "COM@5",
+   "si_non": "indetermine",
+   "resolution": "une source primaire datée qui remplit un marqueur de la carte",
+   "justification": {
+    "oui": "non fournie par le lecteur (inscrite par le bot, 0.10.48) : un fait suffisant établit COM@5",
+    "non": "non fournie par le lecteur (inscrite par le bot, 0.10.48) : sans ce fait, le codage reste ouvert"
+   }
+  }
+ ],
+ "rejets": {},
+ "etat": "[2026-12-05 | 6 jours] CONTRAINTE@5[f] + RÉSEAU@5[f] + COMMUNAUTÉ@5[f]",
+ "disponible_le": "2026-12-05",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "rules and voting procedures of The Game Awards, including limits on jury/public vote weight and eligibility rules, 2014-2026",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@5",
+    "COM@5"
+   ],
+   "requete": "cases 2014-2025 where changes or specifics of award rules (vote weighting, category definitions) correlated with fewer or more wins by a single game",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "years 2014-2025 where a game won many awards despite formal constraints that should have limited sweeps",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@5"
+   ],
+   "requete": "evidence 2014-2025 of juror or industry network effects (repeat jurors, panel overlaps, coordinated endorsements) influencing multiple-category winners at major game awards",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RES@5",
+    "CTR@5"
+   ],
+   "requete": "comparative analyses 2014-2025 of whether jury/network coordination or formal voting rules better predict when one title wins many categories",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "RES@5"
+   ],
+   "requete": "instances 2014-2025 where strong community or network popularity did not translate into a title winning a large number of awards",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "COM@5"
+   ],
+   "requete": "role of public/community voting and fandom mobilization in The Game Awards outcomes, 2014-2025",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "COM@5",
+    "RES@5"
+   ],
+   "requete": "analysis 2014-2025 of whether public vote share or industry/jury/network factors better explain multi-category award sweeps",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "COM@5"
+   ],
+   "requete": "cases 2014-2025 where intense community support did not produce multiple wins at The Game Awards",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@5",
+    "COM@5"
+   ],
+   "requete": "how often 2014-2025 did voting rules (eligibility, category definitions, vote weighting) blunt the effect of community mobilization on award totals",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RES@5",
+    "CTR@5"
+   ],
+   "requete": "2014-2025 examples comparing influence of jury/network structure vs formal constraints on allowing a single game to win the majority of its nominations",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "COM@5",
+    "RES@5"
+   ],
+   "requete": "empirical studies 2014-2025 of predictors of large award counts (e.g., sales/popularity vs. jury consensus) at The Game Awards or similar ceremonies",
+   "executee": true,
+   "date_execution": "2026-12-05"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@5 apparait",
+   "semantique": "presence",
+   "temporalite": "generique",
+   "resolution": "OUI si, dans la liste de catégories précisée, Grand Theft Auto VI remporte exactement 6 des prix énumérés lors de la cérémonie The Game Awards 2026 ; sinon NO.",
+   "source_resolution": {
+    "emetteur": "The Game Awards (organisateur officiel)",
+    "document": "liste officielle des gagnants de The Game Awards 2026 (publication/winners list sur thegameawards.com)",
+    "regle_ambiguite": "ne compter que les prix attribués au titre (pas les prix individuels ou d'entreprise), et n'inclure que les catégories explicitement listées dans les critères de résolution."
+   },
+   "vue_exterieure": {
+    "frequence": 0.16666666666666666,
+    "classe_de_reference": "les jeux vidéo qui, lors d'une édition unique des The Game Awards (une cérémonie annuelle), ont remporté un nombre donné de récompenses parmi les catégories compétitives de la cérémonie (c.-à-d. les prix remis pour des jeux lors de l'édition), sans tenir compte des récompenses hors-compétition ou des prix remis à des personnes/entreprises séparément du titre",
+    "source": "compilation publique (r/Games post « Games with 3 or more awards at The Game Awards », TheGamer and Gamespot articles of Dec 2025)",
+    "periode": "2014-2025",
+    "disponible_le": "2026-12-05",
+    "classe_alternative": {
+     "frequence": 0.3333333333333333,
+     "classe_de_reference": "les jeux vidéo qui, lors d'une édition unique des The Game Awards, ont remporté six ou plus récompenses parmi les catégories compétitives de la cérémonie (période 2014–2025)",
+     "source": "mêmes compilations [R1],[R2] (compte des années avec >=6 wins : 2020 The Last of Us Part II (7), 2022 God of War: Ragnarok (6), 2023 Baldur's Gate 3 (6), 2025 Clair Obscur: Expedition 33 (9))",
+     "pourquoi_ecartee": "la question demande exactement '6' ; cette classe alternative regroupe ≥6 et est donc plus large que le critère demandé."
+    },
+    "ecart_critere": "les sources utilisées sont des compilations publiques qui parfois comptent gains dans catégories supplémentaires ou agrègent récompenses différemment ; elles ne garantissent pas que chaque gain reporté correspond précisément à la liste restreinte des catégories visées par la question (probabilité d'inclusion/exclusion d'un prix marginal)."
+   }
+  }
+ ],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "RES@5",
+   "vers": "cible",
+   "extrait": "Winners are determined by a blended vote between the voting jury (90%) and public fan voting (10%).",
+   "source": "https://thegameawards.com/faq?pubDate=20261015"
+  },
+  {
+   "instruction": "lien",
+   "de": "COM@5",
+   "vers": "cible",
+   "extrait": "Winners are determined by a blended vote between the voting jury (90%) and public fan voting (10%).",
+   "source": "https://thegameawards.com/faq?pubDate=20261015"
+  },
+  {
+   "instruction": "lien",
+   "de": "CTR@5",
+   "vers": "cible",
+   "extrait": "Ballots are tabulated, and the five games that appear on the most ballots are put forth as nominees. In the event of a tie, six (or more) nominees will be announced in a category.",
+   "source": "https://thegameawards.com/faq?pubDate=20261015"
+  }
+ ]
+}
