@@ -27,6 +27,7 @@ tunnel chiffré (étape 2), jamais par un port ouvert.
 - POST /api/apport               (en-tête X-Cle) {"cible", "cible_nom", "type", "texte", "valeur", "echeance", "statut_propose"}
 - GET  /api/moments              (en-tête X-Cle) → registre des moments de décision (J-7 à J+120) et moments proposés
 - POST /api/moment               (en-tête X-Cle) {"date", "evenement", "famille", "pays", "source", "mots"} (privé)
+- GET  /api/probables            (en-tête X-Cle) → liste du jour des questions probables et pics d'attention
 - GET  /api/etat                 → {"ok": true, "documents": N} (sans clé, aucune donnée)
 Au plus 30 requêtes par minute et par adresse ; seule la page de l'auteur (github.io) peut l'appeler (CORS).
     uv run python serveur/recherche_api.py
@@ -341,6 +342,13 @@ class Gestion(BaseHTTPRequestHandler):
                  for m in moments.construire(auj - _t(days=7), auj + _t(days=120))]
             perso = [m for m in _lire_json(MOMENTS_AUTEUR, []) if m.get("date", "") >= (auj - _t(days=7)).isoformat()]
             return self._json(200, {"moments": sorted(M + perso, key=lambda m: m["date"]), "familles": list(moments.FAMILLE_LISTE)})
+        if u.path == "/api/probables":                   # 2026-12-06, 20 h 06 : pistes 1 et 3 (questions probables, pics)
+            if not self._garde():
+                return
+            L = sorted((DEPOT / "registre" / "questions-probables").glob("*.json"))
+            liste = _lire_json(L[-1], {}) if L else {}
+            att = _lire_json(ri.INDEX.parent / "attention.json", {})
+            return self._json(200, {"liste": liste, "attention": {k: att.get(k) for k in ("date", "sujets_suivis", "regle", "pics")}})
         if u.path == "/api/lettres":                     # 2026-12-06 : adresses de lettres d'information
             if not self._garde():
                 return
