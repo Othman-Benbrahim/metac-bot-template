@@ -246,7 +246,9 @@ def bilan(c: sqlite3.Connection, jugements: Path, min_notes: int = 3) -> dict:
         return {"nom": nom, "notes": len(v), "oui": sum(v), "part_oui": round(sum(v) / len(v), 2)}
     sources = [ligne(k, v) for k, v in par_source.items() if len(v) >= min_notes]
     n = len(notes)
+    mesurables = sum(1 for v in par_recherche.values() if 0 < sum(v) < len(v))   # au moins un oui ET un non
     return {"notes": n, "oui": sum(d["note"] for d in notes.values()), "incertains": len(incertains),
+            "recherches_notees": len(par_recherche), "recherches_mesurables": mesurables,
             "par_origine": dict(par_origine),
             "par_espace": dict(par_espace), "signaux": dict(sig),
             "sources_utiles": sorted(sources, key=lambda x: (-x["part_oui"], -x["notes"]))[:8],
