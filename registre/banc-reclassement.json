@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-06T06:35Z",
+ "preenregistrement": "preenregistrements/reclassement-notes.md",
+ "empreinte_jugements": "e14228bbd0d884cfe907f43b032613e372118fa1a52d5dd172f158699cef1818",
+ "notes": 643,
+ "absentes_de_l_index": 0,
+ "retenues": 643,
+ "part_oui": 0.883,
+ "recherches": {
+  "apprentissage": 113,
+  "test": 49,
+  "test_mesurables": 3
+ },
+ "auc_moyenne_test": {
+  "modele": 0.8333,
+  "recents": 0.3333,
+  "bm25": 1.0,
+  "sens": 0.625
+ },
+ "modele_contre_recents": {
+  "recherches": 3,
+  "ecart": 0.5,
+  "intervalle_90": [
+   0.1667,
+   0.8333
+  ]
+ },
+ "modele_contre_bm25": {
+  "recherches": 3,
+  "ecart": -0.1667,
+  "intervalle_90": [
+   -0.3333,
+   0.0
+  ]
+ },
+ "sens_seul_contre_recents": {
+  "recherches": 3,
+  "ecart": 0.2917,
+  "intervalle_90": [
+   -0.375,
+   0.9583
+  ]
+ },
+ "critere": "non atteint",
+ "secondaire": {
+  "part_oui_selon_le_rang": {
+   "1-3": {
+    "notes": 21,
+    "part_oui": 0.333
+   },
+   "4-10": {
+    "notes": 20,
+    "part_oui": 0.15
+   },
+   "11+": {
+    "notes": 0,
+    "part_oui": null
+   }
+  },
+  "notes_avec_rang": 41,
+  "modele_contre_recents_notes_avec_rang": null,
+  "par_origine": {
+   "libre": {
+    "recherches": 0
+   },
+   "metaculus": {
+    "recherches": 0
+   },
+   "nuage": {
+    "recherches": 3,
+    "ecart": 0.5,
+    "intervalle_90": [
+     0.1667,
+     0.8333
+    ]
+   }
+  },
+  "poids_des_indices": {
+   "bm25": 1.001,
+   "champ_titre": 0.28,
+   "champ_traduction": 0.187,
+   "champ_mots": -0.301,
+   "source": 1.189,
+   "anciennete": 0.035,
+   "longueur": 0.199,
+   "traduite": 0.02,
+   "brief": -0.268,
+   "sens": 0.555
+  }
+ }
+}
