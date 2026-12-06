@@ -1,6 +1,10 @@
 """Découverte de sources à partir des questions Metaculus du bot (2026-12-06, plan validé par l'auteur à 8 h 28).
 
-Chaque jour, sur le serveur, sans modèle et sans coût :
+2026-12-06, 9 h 53 (accord de l'auteur) : la recherche et le jugement passent par une IA (decouverte_ia.py) ; la
+méthode ci-dessous, sans modèle et sans coût, ne sert plus qu'en SECOURS quand aucun modèle ne répond. Rotation :
+10 questions par jour, les jamais examinées puis les moins récemment examinées.
+
+Méthode mécanique (secours) :
 1. pour les questions ouvertes du bot (en priorité celles sans aucun résultat dans nos sources), on prend les noms les
    plus forts (force de ciblage) et les acteurs / sources qui trancheront (registre questions-acteurs.jsonl) ;
 2. CANDIDATS : le site officiel de chaque acteur (Wikidata, propriété P856) et les sites d'actualité qui parlent le
@@ -29,7 +33,8 @@ import recherche_index as ri
 DOSSIER = ri.INDEX.parent
 PROPOSEES = DOSSIER / "sources-proposees.json"
 AJOUTEES = DOSSIER / "sources-ajoutees.json"
-MAX_PAR_JOUR, MAX_QUESTIONS, PAUSE_GDELT = 10, 12, 6.0
+MAX_PAR_JOUR, MAX_QUESTIONS, PAUSE_GDELT = 10, 10, 6.0
+ROTATION = DOSSIER / "decouverte-rotation.json"     # question normée → dernier jour examinée (privé)
 UA = {"User-Agent": "alphabet-situationnel-bot/1.0 (recherche ; GitHub Othman-Benbrahim)"}
 INTERDITS = re.compile(r"polymarket|kalshi|manifold|metaculus|predictit|betfair|oddschecker|bet365|draftkings|"
                        r"fanduel|smarkets|sportingbet|bwin|unibet|casino|gambl", re.I)
@@ -155,12 +160,30 @@ def principal(client=None, aujourdhui: date | None = None) -> dict:
             qs.append(json.loads(l))
         except ValueError:
             pass
-    # priorité aux questions sans aucun résultat dans nos sources
+    # 2026-12-06, 9 h 50 (accord de l'auteur) : ROTATION. Jamais examinées d'abord, puis les moins récemment
+    # examinées ; à égalité, celles sans aucun résultat dans nos sources, puis l'échéance la plus proche.
     def sans_resultat(q):
         r = rq.chercher_question(c, q.get("titre", ""), 50)
         return not [x for x in r["resultats"] if not x.get("exploration")]
     qs_toutes = list(qs)
-    qs = sorted(qs, key=lambda q: (not sans_resultat(q), str(q.get("fin") or "")))[:MAX_QUESTIONS]
+    vues = _lire(ROTATION, {})
+    qs = sorted(qs, key=lambda q: (vues.get(ri.norme(q.get("titre", "")), ""), not sans_resultat(q),
+                                   str(q.get("fin") or "")))[:MAX_QUESTIONS]
+    for q in qs:
+        vues[ri.norme(q.get("titre", ""))] = auj.isoformat()
+    import decouverte_ia as dia
+    compteur = dia.Compteur()
+    if dia.ordre_modeles():                       # 2026-12-06, 9 h 53 : l'IA cherche et juge ; la méthode mécanique
+        candidates = []                           # ci-dessous ne sert plus qu'en secours (aucun modèle disponible)
+        for q in qs:
+            for x in dia.candidats_question(client, q, deja | {y["domaine"] for y in candidates}, auj, compteur):
+                candidates.append(x)
+        if compteur.modeles and not any(" : " not in m for m in compteur.modeles):
+            candidates = None                     # aucune réponse d'IA : secours mécanique
+    else:
+        candidates = None
+    if candidates is not None:
+        return _ecrire(proposees, candidates, qs, auj, vues, compteur)
     # profils de TOUTES les questions ouvertes : une source est jugée sur l'ensemble des questions qu'elle couvre
     profils = []
     for q in qs_toutes:
@@ -194,13 +217,27 @@ def principal(client=None, aujourdhui: date | None = None) -> dict:
                                "question": q.get("titre", "")[:300], "recents": ev["recents"],
                                "parlants": ev["parlants"], "questions_couvertes": len(ev["questions_couvertes"]),
                                "exemples": ev["exemples"], "date": auj.isoformat(), "statut": "proposee"})
-    # les plus pertinentes d'abord : questions différentes couvertes, puis titres qui couvrent
-    candidates.sort(key=lambda x: (x["questions_couvertes"], x["parlants"]), reverse=True)
+    return _ecrire(proposees, candidates, qs, auj, vues, compteur, mode="mécanique (secours)")
+
+
+def _lire(f: Path, defaut):
+    try:
+        return json.loads(f.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return defaut
+
+
+def _ecrire(proposees, candidates, qs, auj, vues, compteur, mode="IA") -> dict:
+    # les plus pertinentes d'abord : note de l'IA, puis questions différentes couvertes, puis titres qui couvrent
+    candidates.sort(key=lambda x: (x.get("note_ia") or 0, x["questions_couvertes"], x["parlants"] or 0), reverse=True)
     nouvelles = candidates[:MAX_PAR_JOUR]
     PROPOSEES.parent.mkdir(parents=True, exist_ok=True)
     PROPOSEES.write_text(json.dumps(proposees + nouvelles, ensure_ascii=False, indent=1), encoding="utf-8")
-    return {"date": auj.isoformat(), "questions_examinees": len(qs), "nouvelles_propositions": len(nouvelles),
-            "en_attente": sum(1 for x in proposees + nouvelles if x.get("statut") == "proposee")}
+    ROTATION.write_text(json.dumps(vues, ensure_ascii=False, indent=1), encoding="utf-8")
+    return {"date": auj.isoformat(), "mode": mode, "questions_examinees": len(qs), "nouvelles_propositions": len(nouvelles),
+            "en_attente": sum(1 for x in proposees + nouvelles if x.get("statut") == "proposee"),
+            "appels_ia": compteur.appels, "jetons_entree": compteur.entree, "jetons_sortie": compteur.sortie,
+            "modeles": dict(compteur.modeles)}
 
 
 if __name__ == "__main__":
