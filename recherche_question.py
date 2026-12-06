@@ -152,6 +152,43 @@ def priorites(c, entites: list[list[str]], mots_seuls: bool = False) -> list[dic
     return out
 
 
+def profil(c, dec: dict) -> dict:
+    """Entités de la question et leur force de ciblage (2026-12-06, 7 h 57 et 8 h 05, remarques de l'auteur) :
+    une ENTITÉ (« Sergey Lavrov ») compte une fois et se trouve par son mot distinctif (le dernier), ou par tous ses mots
+    si ce dernier est générique ; sans nom propre, les mots importants de la question servent d'entités."""
+    if dec.get("corrige"):
+        entites = [[o] for o in dec["objets"]]
+    elif dec.get("groupes"):
+        entites = dec["groupes"]
+    else:
+        entites = [[w] for w in dict.fromkeys(w.lower() for w in re.findall(r"[A-Za-zÀ-ÿ][\w-]{3,}", dec["question"])
+                                              if w.lower() not in VIDES and w.lower() not in MOIS)][:10]
+
+    def cles(g):
+        if len(g) > 1 and g[-1].lower() in DERNIER_GENERIQUE:
+            return [_plat(" ".join(g))]
+        return [_plat(g[-1])]
+    mots_seuls = not dec.get("groupes") and not dec.get("corrige")
+    prio = priorites(c, entites, mots_seuls=mots_seuls)
+    return {"entites": entites, "entites_plates": [cles(g) for g in entites], "poids": [p["poids"] for p in prio],
+            "seuil": min(2, len(entites)), "mots_seuls": mots_seuls,
+            "priorites": sorted(prio, key=lambda p: -p["poids"])}
+
+
+def ciblage(prof: dict, texte: set[str]) -> tuple[list[int], float, bool]:
+    """(entités trouvées, part de la force trouvée, assez ?) pour un texte déjà aplati (_plat). Assez : PLUS de la
+    moitié de la force de ciblage (« Eisenkot » seul oui, « Israel » seul non ; deux noms de force égale ensemble),
+    ou, sans nom propre, au moins deux mots importants."""
+    ent, plates, poids = prof["entites"], prof["entites_plates"], prof["poids"]
+    couvre = [i for i, g in enumerate(plates) if any(p and p <= texte for p in g)]
+    force = sum(poids[i] for i in couvre) / max(1e-9, sum(poids)) if ent else 1.0
+    if not ent:
+        return couvre, force, True
+    if prof["mots_seuls"]:
+        return couvre, force, len(couvre) >= prof["seuil"]
+    return couvre, force, len(couvre) == len(ent) or force > 0.5 + 1e-9
+
+
 EXPLORATION_TOUS = 10     # 2026-12-05, 23 h 36 : un résultat sur 10 vient de l'extérieur des filtres (marqué)
 
 
@@ -187,43 +224,21 @@ def chercher_question(c, question: str, n: int = 200, plongeur=None, stats=None,
     debut = (auj - timedelta(days=RECENT)).isoformat()
     fin = dec["echeance"] or "9999"
     objets_plats = [(o, _plat(o)) for o in dec["objets"]]
-    # 2026-12-06, 7 h 57 (l'auteur : « le moteur va chercher une information sans les mots clés correspondants ») :
-    # une ENTITÉ (« Sergey Lavrov ») compte une fois ; un article doit contenir au moins min(2, nombre d'entités)
-    # entités de la question ; ceux qui les contiennent toutes passent en tête.
-    if dec.get("corrige"):
-        entites = [[o] for o in dec["objets"]]
-    elif dec.get("groupes"):
-        entites = dec["groupes"]
-    else:                           # aucune entité nommée : les mots importants de la question, au moins deux
-        entites = [[w] for w in dict.fromkeys(w.lower() for w in re.findall(r"[A-Za-zÀ-ÿ][\w-]{3,}", dec["question"])
-                                              if w.lower() not in VIDES and w.lower() not in MOIS)][:10]
-    # une entité de plusieurs mots est trouvée par son mot le plus distinctif (le dernier : « Lavrov », « Patriots »),
-    # ou par tous ses mots si ce dernier est générique (« Constitutional Court »)
-    def cles(g):
-        if len(g) > 1 and g[-1].lower() in DERNIER_GENERIQUE:
-            return [_plat(" ".join(g))]
-        return [_plat(g[-1])]
-    entites_plates = [cles(g) for g in entites]
-    seuil = min(2, len(entites))
-    mots_seuls = not dec.get("groupes") and not dec.get("corrige")
-    prio = priorites(c, entites, mots_seuls=mots_seuls)
-    poids_ent = [p["poids"] for p in prio]
-    dec["priorites"] = sorted(prio, key=lambda p: -p["poids"])
+    prof = profil(c, dec)
+    entites, entites_plates, poids_ent = prof["entites"], prof["entites_plates"], prof["poids"]
+    seuil, mots_seuls = prof["seuil"], prof["mots_seuls"]
+    dec["priorites"] = prof["priorites"]
     cue = set(dec["mots_famille"])
     candidats, exclus = [], []
     for lien, titre, d, src, genre, mo, fr, th in lignes:
         jour = (d or "")[:10]
         texte = _plat(f"{titre} {fr} {mo}")
         trouves = [o for o, p in objets_plats if p and p <= texte]
-        couvre = [i for i, g in enumerate(entites_plates) if any(p and p <= texte for p in g)]
+        couvre, force, assez = ciblage(prof, texte)
         n_ent = len(couvre)
-        force = sum(poids_ent[i] for i in couvre) / max(1e-9, sum(poids_ent)) if entites else 1.0
-        # 2026-12-06, 8 h 05 : un article passe s'il porte PLUS de la moitié de la force de ciblage de la question
-        # (« Eisenkot » seul passe, « Israel » seul non ; deux noms de force égale sont exigés ensemble)
         motif = ("hors de la fenêtre de dates" if jour and (jour < debut or jour > fin) else
                  "aucun nom de la question" if entites and n_ent == 0 else
-                 "pas assez de noms de la question" if (n_ent < seuil if mots_seuls else
-                                                        force <= 0.5 + 1e-9 and n_ent < len(entites)) else None)
+                 "pas assez de noms de la question" if not assez else None)
         if motif:
             exclus.append({"lien": lien, "titre": titre, "date": d, "source": src, "genre": genre, "mots": mo,
                            "titre_fr": fr, "themes": th, "objets_trouves": trouves,

@@ -119,12 +119,23 @@ def trouver_flux(client, site: str) -> tuple[str, list[dict]] | None:
     return None
 
 
-def evaluer(arts: list[dict], cles: list[set[str]], aujourdhui: date) -> dict:
+def evaluer(arts: list[dict], profils: list[tuple[str, dict]], aujourdhui: date) -> dict:
+    """Pertinence d'une source par les ASSOCIATIONS de termes (2026-12-06, 9 h 02, l'auteur : les termes génériques
+    servent au cadrage, pas à affiner) : un titre récent « couvre » une question ouverte s'il porte plus de la moitié
+    de sa force de ciblage (même règle que le mode question). On compte les titres qui couvrent au moins une question
+    et les questions différentes couvertes."""
+    import recherche_question as rq
     recents = [a for a in arts if a.get("jour", "") >= (aujourdhui - timedelta(days=30)).isoformat()]
-    parlants = [a for a in recents if any(k and k <= ri._plat(a.get("titre", "")) for k in cles)]
-    return {"recents": len(recents), "parlants": len(parlants),
+    couvrants, questions = [], set()
+    for a in recents:
+        texte = ri._plat(a.get("titre", ""))
+        qs = [q for q, prof in profils if prof["entites"] and rq.ciblage(prof, texte)[2]]
+        if qs:
+            couvrants.append(a)
+            questions.update(qs)
+    return {"recents": len(recents), "parlants": len(couvrants), "questions_couvertes": sorted(questions),
             "exemples": [{"titre": a["titre"][:200], "lien": a.get("lien", ""), "jour": a.get("jour")}
-                         for a in (parlants or recents)[:5]]}
+                         for a in (couvrants or recents)[:5]]}
 
 
 def principal(client=None, aujourdhui: date | None = None) -> dict:
@@ -148,16 +159,21 @@ def principal(client=None, aujourdhui: date | None = None) -> dict:
     def sans_resultat(q):
         r = rq.chercher_question(c, q.get("titre", ""), 50)
         return not [x for x in r["resultats"] if not x.get("exploration")]
+    qs_toutes = list(qs)
     qs = sorted(qs, key=lambda q: (not sans_resultat(q), str(q.get("fin") or "")))[:MAX_QUESTIONS]
-    nouvelles, vus = [], set()
+    # profils de TOUTES les questions ouvertes : une source est jugée sur l'ensemble des questions qu'elle couvre
+    profils = []
+    for q in qs_toutes:
+        dec = rq.decouper(q.get("titre", ""))
+        profils.append((q.get("titre", "")[:300], rq.profil(c, dec)))
+    candidates, vus = [], set()
     for q in qs:
-        if len(nouvelles) >= MAX_PAR_JOUR:
-            break
         r = rq.chercher_question(c, q.get("titre", ""), 1)
         prio = [p for p in r["decoupage"].get("priorites", []) if p["categorie"] in ("nom propre", "pays")][:2]
-        cles = [ri._plat(p["nom"].split()[-1]) for p in prio]
-        pistes = [(s, "site officiel d'un acteur", n) for n in (q.get("acteurs") or [])[:3] + (q.get("sources") or [])[:2]
-                  if (s := site_officiel(client, n))]
+        sources_qui_tranchent = set((q.get("sources") or [])[:2])
+        pistes = [(s, "site officiel de la source qui tranchera" if n in sources_qui_tranchent else
+                   "site officiel d'un acteur", n)
+                  for n in (q.get("acteurs") or [])[:3] + (q.get("sources") or [])[:2] if (s := site_officiel(client, n))]
         for p in prio[:1]:
             pistes += [(d, f"média qui parle de « {p['nom']} »", p["nom"]) for d in domaines_gdelt(client, p["nom"])]
         for site, pourquoi, origine in pistes:
@@ -169,15 +185,18 @@ def principal(client=None, aujourdhui: date | None = None) -> dict:
             if not f:
                 continue
             url, arts = f
-            ev = evaluer(arts, cles, auj)
-            officiel = pourquoi.startswith("site officiel")
-            if not ev["recents"] or (not officiel and not ev["parlants"]):
+            ev = evaluer(arts, profils, auj)
+            tranche = pourquoi == "site officiel de la source qui tranchera"
+            # seule exception à la règle des associations : le site de la source qui TRANCHERA la question
+            if not ev["recents"] or (not tranche and not ev["parlants"]):
                 continue
-            nouvelles.append({"id": d, "domaine": d, "flux": url, "pourquoi": pourquoi, "origine": origine,
-                              "question": q.get("titre", "")[:300], "recents": ev["recents"], "parlants": ev["parlants"],
-                              "exemples": ev["exemples"], "date": auj.isoformat(), "statut": "proposee"})
-            if len(nouvelles) >= MAX_PAR_JOUR:
-                break
+            candidates.append({"id": d, "domaine": d, "flux": url, "pourquoi": pourquoi, "origine": origine,
+                               "question": q.get("titre", "")[:300], "recents": ev["recents"],
+                               "parlants": ev["parlants"], "questions_couvertes": len(ev["questions_couvertes"]),
+                               "exemples": ev["exemples"], "date": auj.isoformat(), "statut": "proposee"})
+    # les plus pertinentes d'abord : questions différentes couvertes, puis titres qui couvrent
+    candidates.sort(key=lambda x: (x["questions_couvertes"], x["parlants"]), reverse=True)
+    nouvelles = candidates[:MAX_PAR_JOUR]
     PROPOSEES.parent.mkdir(parents=True, exist_ok=True)
     PROPOSEES.write_text(json.dumps(proposees + nouvelles, ensure_ascii=False, indent=1), encoding="utf-8")
     return {"date": auj.isoformat(), "questions_examinees": len(qs), "nouvelles_propositions": len(nouvelles),
