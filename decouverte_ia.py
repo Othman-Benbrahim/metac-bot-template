@@ -44,6 +44,7 @@ REGLES = ("Tu aides à trouver des sources d'information qui publient un flux RS
 class Compteur:
     def __init__(self):
         self.appels, self.entree, self.sortie, self.modeles = 0, 0, 0, Counter()
+        self.etapes = Counter()        # 2026-12-06, 11 h 46 (accord de l'auteur) : où tombent les candidats (nombres seuls)
 
 
 def ordre_modeles(env=os.environ) -> list[str]:
@@ -156,25 +157,39 @@ def candidats_question(client, q: dict, deja: set, auj: date, compteur: Compteur
     import decouverte_sources as ds
     trouver_flux = trouver_flux or ds.trouver_flux
     p = proposer(q, compteur, appel)
+    e = compteur.etapes
     pistes = [(s["site"], "IA", str(s.get("type") or ""), str(s.get("pourquoi") or "")[:300]) for s in p["sources"]]
+    e["proposes_ia"] += len(pistes)
     lendemain = (auj + timedelta(days=1)).isoformat()
     pistes += [(d, "Keenable", "", "") for d in domaines_keenable(p["recherches"], lendemain, chercher)[:MAX_KEENABLE * 3]]
     candidats, vus, n_keen = [], set(), 0
     for site, origine, genre, raison in pistes:
         d = ds.domaine(str(site))
-        if not d or "." not in d or d in deja or d in vus or ds.INTERDITS.search(d):
+        if not d or "." not in d:
+            e["illisibles"] += origine == "IA"
+            continue
+        if d in vus:
+            continue
+        if ds.INTERDITS.search(d):
+            e["paris_ecartes"] += 1
+            continue
+        if d in deja:
+            e[f"deja_suivis_{origine.lower()}"] += 1
             continue
         if origine == "Keenable":
             if n_keen >= MAX_KEENABLE:
                 continue
             n_keen += 1
+            e["proposes_keenable"] += 1
         vus.add(d)
         f = trouver_flux(client, d)
         if not f:
+            e[f"sans_flux_{origine.lower()}"] += 1
             continue
         url, arts = f
         recents = [a for a in arts if (a.get("jour") or "") >= (auj - timedelta(days=60)).isoformat()]
         if not recents:
+            e[f"sans_titre_recent_{origine.lower()}"] += 1
             continue
         candidats.append({"domaine": d, "flux": url, "arts": recents, "origine": origine, "genre": genre, "raison": raison})
         if len(candidats) >= MAX_CANDIDATS:
@@ -183,7 +198,12 @@ def candidats_question(client, q: dict, deja: set, auj: date, compteur: Compteur
     out = []
     for c in candidats:
         n = notes.get(c["domaine"])
-        if not n or n["note"] < NOTE_MIN:
+        e["juges"] += 1
+        if not n:
+            e["non_notes_par_ia"] += 1
+            continue
+        e[f"note_{n['note']}"] += 1
+        if n["note"] < NOTE_MIN:
             continue
         pourquoi = f"IA {n['note']}/3 : {n['pourquoi']}" + (f" (proposée par l'IA : {c['raison']})" if c["raison"] else
                                                             " (trouvée par une recherche Keenable)")

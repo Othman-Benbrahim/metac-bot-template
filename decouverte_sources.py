@@ -237,7 +237,7 @@ def _ecrire(proposees, candidates, qs, auj, vues, compteur, mode="IA") -> dict:
     return {"date": auj.isoformat(), "mode": mode, "questions_examinees": len(qs), "nouvelles_propositions": len(nouvelles),
             "en_attente": sum(1 for x in proposees + nouvelles if x.get("statut") == "proposee"),
             "appels_ia": compteur.appels, "jetons_entree": compteur.entree, "jetons_sortie": compteur.sortie,
-            "modeles": dict(compteur.modeles)}
+            "modeles": dict(compteur.modeles), "etapes": dict(sorted(compteur.etapes.items()))}
 
 
 if __name__ == "__main__":

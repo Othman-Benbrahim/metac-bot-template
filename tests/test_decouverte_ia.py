@@ -92,3 +92,19 @@ def test_principal_rotation(tmp_path, monkeypatch):
     vues.clear()
     ds.principal(client=object(), aujourdhui=date(2026, 12, 7))
     assert set(qs) - premiers <= set(vues)                          # le lendemain : les jamais examinées d'abord
+
+
+def test_decompte_etapes(monkeypatch):
+    monkeypatch.setenv("AZURE_AI_API_KEY", "k")
+    monkeypatch.delenv("DECOUVERTE_MODELES", raising=False)
+    prop = json.dumps({"sources": [{"site": "a.org"}, {"site": "polymarket.com"}, {"site": "deja.org"}, {"site": "b.org"},
+                                   {"site": "c.org"}], "recherches": []})
+    note = json.dumps({"notes": [{"site": "a.org", "note": 1}]})
+    appel, _ = _appel([prop, note])
+    flux = {"a.org": ("f", [{"titre": "x", "lien": "l", "jour": "2026-12-05"}]),
+            "c.org": ("f", [{"titre": "x", "lien": "l", "jour": "2025-01-01"}])}
+    c = dia.Compteur()
+    dia.candidats_question(None, {"titre": "Q"}, {"deja.org"}, date(2026, 12, 6), c, appel, lambda r, j: {},
+                           lambda client, d: flux.get(d))
+    assert dict(c.etapes) == {"proposes_ia": 5, "paris_ecartes": 1, "deja_suivis_ia": 1, "sans_flux_ia": 1,
+                              "sans_titre_recent_ia": 1, "juges": 1, "note_1": 1}
