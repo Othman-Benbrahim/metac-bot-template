@@ -304,3 +304,22 @@ def test_contexte_incertain_et_champ(tmp_path):
     assert rn.compter_notes(j) == {"floods": 1}                       # « je ne sais pas » : terme traité
     b = rn.bilan(c, j)
     assert b["notes"] == 0 and b["incertains"] == 1
+
+
+def test_traductions_qui_begaient(tmp_path):
+    import traduction_locale as tl
+    import traduction_titres as tt
+    mauvais = ("G Vert Vert Vert Vert Vert Vert-d Vert Verten-Ftag parti parti parti parti fédéral fédéral: Brantner, "
+               "co-président co-président, réélu à nouveau réélu réélu élu réélu élu élu")
+    assert tl.degeneree(mauvais, "Grünen-Bundesparteitag: Brantner als Co-Vorsitzende wiedergewählt")
+    assert not tl.degeneree("Congrès fédéral des Verts : Brantner réélue coprésidente",
+                            "Grünen-Bundesparteitag: Brantner als Co-Vorsitzende wiedergewählt")
+    c = ri.ouvrir(tmp_path / "i.sqlite")
+    ri.ajouter(c, [{"lien": "https://a/1", "titre": "Grünen-Bundesparteitag: Brantner als Co-Vorsitzende wiedergewählt",
+                    "genre": "flux"}, {"lien": "https://a/2", "titre": "Hochwasser in Bayern", "genre": "flux"}])
+    ri.poser_titre_fr(c, 1, "x", "", mauvais)
+    ri.poser_titre_fr(c, 2, "x", "", "Inondations en Bavière")
+    assert tt.reparer(c) == 1
+    fr = dict(c.execute("SELECT lien, titre_fr FROM docs").fetchall())
+    assert fr["https://a/1"] is None and fr["https://a/2"] == "Inondations en Bavière"
+    assert ri.chercher(c, "parti") == []                          # l'index plein texte a suivi

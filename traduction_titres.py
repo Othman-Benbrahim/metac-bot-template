@@ -148,6 +148,19 @@ def passage(c, email: str, etat: dict, trad=traduire, det=langue, pause: float =
     return etat
 
 
+def reparer(c) -> int:
+    """2026-12-06 : les traductions qui bégaient (marque de fin oubliée dans le traducteur local) sont effacées ; elles
+    seront refaites au passage suivant, avec le traducteur corrigé. Le titre d'origine n'a jamais été touché."""
+    import traduction_locale as tl
+    n = 0
+    for rowid, titre, mots, fr in c.execute("SELECT rowid, titre, mots, titre_fr FROM docs WHERE COALESCE(titre_fr, '') != ''").fetchall():
+        if tl.degeneree(fr, titre):
+            ri.poser_titre_fr(c, rowid, titre, mots, None)
+            n += 1
+    c.commit()
+    return n
+
+
 def principal() -> int:
     email = (os.environ.get("MYMEMORY_EMAIL") or "").strip()
     if not email:
@@ -156,6 +169,9 @@ def principal() -> int:
     if etat.get("arret", "").startswith("erreur réseau"):
         etat["arret"] = ""                       # une erreur de réseau se retente ; un quota épuisé attend demain
     c = ri.ouvrir()
+    efface = reparer(c)
+    if efface:
+        print(f"traductions qui bégayaient, effacées pour être refaites : {efface}")
     etat = passage(c, email, etat)
     ETAT.parent.mkdir(parents=True, exist_ok=True)
     ETAT.write_text(json.dumps(etat, ensure_ascii=False), encoding="utf-8")
