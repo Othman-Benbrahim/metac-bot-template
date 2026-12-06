@@ -79,8 +79,8 @@ def secret(creer: bool = True) -> str:
 
 
 def secret_ok(donne: str | None) -> bool:
-    s = secret(creer=False)
-    return bool(s and donne) and hmac.compare_digest(s.encode(), str(donne).encode())
+    s, donne = secret(creer=False), str(donne or "").strip()     # espaces et retours à la ligne du copier-coller
+    return bool(s and donne) and hmac.compare_digest(s.encode(), donne.encode())
 
 
 def creer(nom: str, categorie: str = "", site: str = "") -> dict:
