@@ -202,11 +202,13 @@ def nettoyer_objets(objets) -> list[str]:
 
 
 def chercher_question(c, question: str, n: int = 200, plongeur=None, stats=None, aujourdhui: date | None = None,
-                      registre: Path = Path("registre/questions-acteurs.jsonl"), objets=None) -> dict:
+                      registre: Path = Path("registre/questions-acteurs.jsonl"), objets=None, carnet=None) -> dict:
     """{"decoupage": …, "resultats": [… avec score_question et raisons]} ; plongeur(textes) -> vecteurs, facultatif.
     objets : noms corrigés par l'auteur (pastilles retirées ou ajoutées), à la place de ceux lus dans la question.
     Un résultat sur EXPLORATION_TOUS vient de l'extérieur des filtres (champ exploration, avec le motif d'exclusion) :
-    s'ils sont souvent jugés utiles, les filtres sont trop stricts."""
+    s'ils sont souvent jugés utiles, les filtres sont trop stricts.
+    carnet : briques de recherche (recherche_briques, 2026-12-06) ; les résultats des sources ciblées par les noms et
+    la famille de la question passent en tête (étiquette « ciblée »), avant le créneau d'exploration."""
     auj = aujourdhui or date.today()
     dec = decouper(question, registre, auj)
     if objets is not None:
@@ -273,7 +275,13 @@ def chercher_question(c, question: str, n: int = 200, plongeur=None, stats=None,
                  "fraicheur": max(0.0, 1 - age / RECENT)}
         x["score_question"] = round(sum(poids[k] * v for k, v in parts.items()), 3)
         x["raisons"] = {k: round(v, 2) for k, v in parts.items()}
-    candidats.sort(key=lambda x: (x["toutes"], x["score_question"]), reverse=True)   # toutes les entités d'abord
+    import recherche_briques as rbq
+    cles = sorted(set(rbq.cles_texte(" ".join(dec["objets"]))) | {f"famille:{f}" for f in dec["familles"]})
+    rbq.marquer(candidats, rbq.sources_ciblees(carnet or {}, cles))
+    for x in exclus:
+        x["ciblee"] = False
+    # sources ciblées d'abord, puis toutes les entités d'abord, puis le score
+    candidats.sort(key=lambda x: (x["ciblee"], x["toutes"], x["score_question"]), reverse=True)
     garde = candidats[:max(1, min(int(n), 500))]
     exclus.sort(key=lambda x: x["date"] or "", reverse=True)       # les plus récents des exclus
     out, k = [], 0

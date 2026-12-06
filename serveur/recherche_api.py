@@ -4,7 +4,8 @@ Décision de l'auteur du 2026-12-05, 14 h 13 : page à part, protégée par une 
 recopié sur le serveur par l'installateur). Écoute sur 127.0.0.1 seulement : l'accès depuis internet passera par un
 tunnel chiffré (étape 2), jamais par un port ouvert.
 
-- GET  /api/recherche?q=…&n=200&espace=actualite|veille&tri=recents|utiles   (en-tête X-Cle) → {"resultats": [{titre, lien, date, source, genre, score}]}
+- GET  /api/recherche?q=…&n=200&espace=actualite|veille&tri=recents|utiles   (en-tête X-Cle) → {"resultats": [{titre, lien, date, source, genre, score, ciblee}]}
+  (2026-12-06, briques : les résultats des sources ciblées par les termes passent en tête, « ciblee » vrai)
 - POST /api/jugement             (en-tête X-Cle) {"q", "lien", "titre", "note": 1 | 0}, ou un signal facultatif
   {"lien", "signal": bruit | doublon | mots_faux | traduction_fausse, "annule": false} → enregistré dans
   ~/alphabet/recherche/jugements.jsonl (hors dépôt public : les requêtes de l'auteur ne sont pas publiées)
@@ -38,6 +39,7 @@ import recherche_index as ri  # noqa: E402
 import recherche_nuages as rn  # noqa: E402
 import recherche_boucle as rb  # noqa: E402
 import recherche_question as rq  # noqa: E402
+import recherche_briques as rbq  # noqa: E402
 
 PORT = int(os.environ.get("ALPHABET_RECHERCHE_PORT") or 8787)
 ORIGINES = {"https://othman-benbrahim.github.io"} | {o for o in (os.environ.get("ALPHABET_RECHERCHE_ORIGINES") or "").split(",") if o}
@@ -220,7 +222,7 @@ class Gestion(BaseHTTPRequestHandler):
             vus = set((parse_qs(u.query).get("vus") or [""])[0].split(",")) - {""}
             return self._json(200, {"cartes": rf.composer(
                 c, DEPOT / "registre" / "questions-acteurs.jsonl", sources_en_attente(), notes_donnees,
-                plongeur(), rb.stats_sources(c, toutes), vus=vus,
+                plongeur(), rb.stats_sources(c, toutes), vus=vus, carnet=rbq.charger(),
                 termes=[e["terme"] for e in rn.nuage_gauche(c, _candidats.get(("actualite", datetime.now(timezone.utc).date().isoformat()))
                                                               or rn.candidats_gauche(DEPOT / "ecosystemes"),
                                                               rn.compter_notes(JUGEMENTS), datetime.now(timezone.utc).date().isoformat())])})
@@ -242,7 +244,8 @@ class Gestion(BaseHTTPRequestHandler):
             c = ri.ouvrir()
             toutes, actifs = rb.lire(JUGEMENTS)
             r = rq.chercher_question(c, q, 200, plongeur(), rb.stats_sources(c, toutes),
-                                     registre=DEPOT / "registre" / "questions-acteurs.jsonl", objets=objets)
+                                     registre=DEPOT / "registre" / "questions-acteurs.jsonl", objets=objets,
+                                     carnet=rbq.charger())
             notes, sig = notes_donnees(q), signaux_donnes({x["lien"] for x in r["resultats"]})
             for x in r["resultats"]:
                 if x["lien"] in notes:
@@ -279,6 +282,7 @@ class Gestion(BaseHTTPRequestHandler):
                 r["signaux"] = sorted(sig[r["lien"]])
         toutes, actifs = rb.lire(JUGEMENTS)      # 2026-12-05 : « bruit » en fin de liste ; tri « utiles » au choix
         res = rb.ordonner(res, rb.stats_sources(c, toutes), actifs, tri)
+        res = rbq.cibler(res, rbq.charger(), rbq.cles_texte(q))   # 2026-12-06 : briques, sources ciblées d'abord
         self._json(200, {"q": q, "resultats": res, "espace": espace, "tri": tri,
                          "moteur": "index de nos sources (titres et mots-clés)"})
 
@@ -401,6 +405,8 @@ def contexte(d: dict) -> dict:
         out["tri"] = d["tri"]
     if d.get("champ") in ("titre", "traduction", "mots"):
         out["champ"] = d["champ"]
+    if isinstance(d.get("ciblee"), bool):                # 2026-12-06 : bloc d'où vient le résultat (briques)
+        out["bloc"] = "ciblee" if d["ciblee"] else "large"
     r = d.get("raisons")                                  # 2026-12-05 : le « Pourquoi » du résultat noté (mode question)
     if isinstance(r, dict):
         propre = {"objets_trouves": _liste(r.get("objets_trouves")), "mots_famille": _liste(r.get("mots_famille"))}

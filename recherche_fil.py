@@ -27,7 +27,7 @@ def _id(genre: str, q: str, lien: str) -> str:
 
 
 def composer(c, registre: Path, sources: list[dict], notes_donnees, plongeur=None, stats=None, vus=None,
-             termes=None, graine=None) -> list[dict]:
+             termes=None, graine=None, carnet=None) -> list[dict]:
     rnd = random.Random(graine)
     vus = set(vus or ())
     sures, hesitantes = [], []
@@ -47,7 +47,7 @@ def composer(c, registre: Path, sources: list[dict], notes_donnees, plongeur=Non
     qs = [q for q in dict.fromkeys(qs) if q]
     rnd.shuffle(qs)
     for q in qs[:QUESTIONS_PAR_APPEL]:
-        r = rq.chercher_question(c, q, 60, plongeur, stats)
+        r = rq.chercher_question(c, q, 60, plongeur, stats, carnet=carnet)
         deja = notes_donnees(q)
         res = [x for x in r["resultats"] if x["lien"] not in deja and _id("question", q, x["lien"]) not in vus]
         if not res:
@@ -68,7 +68,8 @@ def composer(c, registre: Path, sources: list[dict], notes_donnees, plongeur=Non
     # résultats des termes du nuage
     for t in (termes or [])[:TERMES_PAR_APPEL]:
         deja = notes_donnees(t)
-        for x in [x for x in ri.chercher(c, t, 20) if x["lien"] not in deja][:2]:
+        import recherche_briques as rbq
+        for x in [x for x in rbq.cibler(ri.chercher(c, t, 20), carnet or {}, rbq.cles_texte(t)) if x["lien"] not in deja][:2]:
             i = _id("mot", t, x["lien"])
             if i not in vus:
                 sures.append({"id": i, "genre": "mot", "q": t, "resultat": x})
