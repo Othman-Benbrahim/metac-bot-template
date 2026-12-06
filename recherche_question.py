@@ -21,7 +21,18 @@ from pathlib import Path
 import recherche_index as ri
 
 RECENT = 60
-POIDS = {"objets": 2.0, "famille": 0.6, "sens": 2.0, "source": 1.0, "fraicheur": 0.4}
+POIDS = {"objets": 2.0, "famille": 0.6, "sens": 2.0, "source": 1.0, "fraicheur": 0.4}   # poids de départ (à la main)
+POIDS_FICHIER = ri.INDEX.parent / "poids-question.json"   # poids appris (apprentissage_question.py), s'ils ont gagné
+
+
+def poids_actuels(fichier: Path = POIDS_FICHIER) -> dict:
+    """Poids en service : ceux appris et retenus par le protocole continu, sinon ceux de départ."""
+    try:
+        d = json.loads(fichier.read_text(encoding="utf-8"))
+        p = {k: float(d["poids"][k]) for k in POIDS}
+        return p
+    except (OSError, ValueError, KeyError, TypeError):
+        return dict(POIDS)
 MOTS_FAMILLE = {   # tournures qui aident à trancher, par famille (anglais et français)
     "rencontre": "visit visits meeting meet meets talks summit trip travel call phone visite rencontre sommet entretien",
     "election": "election vote poll polls polling candidate campaign ballot runoff élection scrutin sondage candidat",
@@ -148,6 +159,7 @@ def chercher_question(c, question: str, n: int = 200, plongeur=None, stats=None,
         except Exception:
             sens = {}
     import recherche_boucle as rb
+    poids = poids_actuels()
     for x in candidats:
         jour = (x["date"] or "")[:10]
         age = (auj - date.fromisoformat(jour)).days if jour else RECENT
@@ -156,7 +168,7 @@ def chercher_question(c, question: str, n: int = 200, plongeur=None, stats=None,
                  "sens": sens.get(x["lien"], 0.0),
                  "source": rb.utilite(x["source"], stats or {}),
                  "fraicheur": max(0.0, 1 - age / RECENT)}
-        x["score_question"] = round(sum(POIDS[k] * v for k, v in parts.items()), 3)
+        x["score_question"] = round(sum(poids[k] * v for k, v in parts.items()), 3)
         x["raisons"] = {k: round(v, 2) for k, v in parts.items()}
     candidats.sort(key=lambda x: x["score_question"], reverse=True)
     garde = candidats[:max(1, min(int(n), 500))]
