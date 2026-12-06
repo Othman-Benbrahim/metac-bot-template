@@ -67,6 +67,10 @@ NATIONALITES = set("russian ukrainian chinese american iranian israeli palestini
                    "swedish norwegian finnish danish greek hungarian romanian serbian georgian armenian azerbaijani "
                    "taiwanese vietnamese thai indonesian filipino nigerian ethiopian sudanese yemeni qatari emirati "
                    "cuban colombian chilean peruvian north south western eastern".split())
+# mots à majuscule qui ne désignent rien de précis (2026-12-06 : « U.S », « EST », « Week » ramenaient n'importe quoi)
+GENERIQUES = set("u.s us usa u.k uk eu un est pst gmt utc week weekend day year today christmas new old".split())
+DERNIER_GENERIQUE = set("court council assembly summit government party framework bank parliament senate house "
+                        "committee commission ministry agency office association union league conference".split())
 VIDES = set("will the a an of to in on at by for and or is are be as with from before after than more less least "
             "any this that which who what when how many much there their its his her between during end".split())
 
@@ -79,7 +83,7 @@ def decouper(question: str, registre: Path = Path("registre/questions-acteurs.js
     for m in re.finditer(r"\b[A-ZÀ-Ý][\w&'’.-]*", q):           # un nom par mot (pastilles) ; les mots qui se
         w = re.sub(r"['’]s$", "", m.group(0)).strip(".")        # suivent forment UNE entité (« Sergey Lavrov »)
         garde = not (len(w) < 3 or w.lower() in VIDES or w.lower() in TITRES or w.lower() in MOIS
-                     or w.lower() in NATIONALITES or w.isdigit())
+                     or w.lower() in NATIONALITES or w.lower() in GENERIQUES or w.isdigit())
         suite = (q[fin_prec:m.start()].strip() == "" and not re.search(r"['’]s$", q[:fin_prec])) if fin_prec >= 0 else False
         if garde:
             if not (suite and courant):
@@ -136,7 +140,7 @@ def chercher_question(c, question: str, n: int = 200, plongeur=None, stats=None,
     if objets is not None:
         dec["objets_lus"], dec["objets"], dec["corrige"] = dec["objets"], nettoyer_objets(objets), True
     termes = dec["objets"] + [a for a in dec["acteurs"] if len(a) < 40]
-    mots = sorted({w for t in termes for w in re.findall(r"\w+", t) if len(w) > 2})
+    mots = sorted({w for t in termes for w in re.findall(r"\w+", t) if len(w) > 2 and w.lower() not in GENERIQUES})
     if not mots:
         mots = [w for w in re.findall(r"\w+", dec["question"]) if len(w) > 3 and w.lower() not in VIDES][:8]
     if not mots:
@@ -151,11 +155,20 @@ def chercher_question(c, question: str, n: int = 200, plongeur=None, stats=None,
     # 2026-12-06, 7 h 57 (l'auteur : « le moteur va chercher une information sans les mots clés correspondants ») :
     # une ENTITÉ (« Sergey Lavrov ») compte une fois ; un article doit contenir au moins min(2, nombre d'entités)
     # entités de la question ; ceux qui les contiennent toutes passent en tête.
-    if dec.get("corrige") or not dec.get("groupes"):
+    if dec.get("corrige"):
         entites = [[o] for o in dec["objets"]]
-    else:
+    elif dec.get("groupes"):
         entites = dec["groupes"]
-    entites_plates = [[_plat(o) for o in g] for g in entites]
+    else:                           # aucune entité nommée : les mots importants de la question, au moins deux
+        entites = [[w] for w in dict.fromkeys(w.lower() for w in re.findall(r"[A-Za-zÀ-ÿ][\w-]{3,}", dec["question"])
+                                              if w.lower() not in VIDES and w.lower() not in MOIS)][:10]
+    # une entité de plusieurs mots est trouvée par son mot le plus distinctif (le dernier : « Lavrov », « Patriots »),
+    # ou par tous ses mots si ce dernier est générique (« Constitutional Court »)
+    def cles(g):
+        if len(g) > 1 and g[-1].lower() in DERNIER_GENERIQUE:
+            return [_plat(" ".join(g))]
+        return [_plat(g[-1])]
+    entites_plates = [cles(g) for g in entites]
     seuil = min(2, len(entites))
     cue = set(dec["mots_famille"])
     candidats, exclus = [], []

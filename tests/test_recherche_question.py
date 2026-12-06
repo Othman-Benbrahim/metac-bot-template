@@ -82,3 +82,18 @@ def test_deux_entites_exigees(tmp_path):
     r = rq.chercher_question(c, "Will Moderna's FDA application for melanoma be approved?", aujourdhui=date(2026, 12, 5),
                              registre=tmp_path / "x.jsonl")
     assert [x["lien"] for x in r["resultats"] if not x.get("exploration")] == ["https://a/4"]
+
+
+def test_generiques_et_sans_nom(tmp_path):
+    c = ri.ouvrir(tmp_path / "i.sqlite")
+    ri.ajouter(c, [{"lien": "https://a/1", "titre": "New England Patriots beat Vikings", "date": "2026-12-04", "genre": "flux"},
+                   {"lien": "https://a/2", "titre": "New Israel government next week", "date": "2026-12-04", "genre": "flux"},
+                   {"lien": "https://a/3", "titre": "U.S. stocks rise", "date": "2026-12-04", "genre": "flux"},
+                   {"lien": "https://a/4", "titre": "Governor declares presidential run", "date": "2026-12-04", "genre": "flux"}])
+    q = "Will the New England Patriots beat the Minnesota Vikings in their Week 14 game?"
+    assert rq.decouper(q, tmp_path / "x.jsonl")["groupes"] == [["England", "Patriots"], ["Minnesota", "Vikings"]]
+    r = rq.chercher_question(c, q, aujourdhui=date(2026, 12, 5), registre=tmp_path / "x.jsonl")
+    assert [x["lien"] for x in r["resultats"] if not x.get("exploration")] == ["https://a/1"]
+    q2 = "Will a US governor, congressperson or cabinet member formally declare a 2028 presidential run?"
+    r2 = rq.chercher_question(c, q2, aujourdhui=date(2026, 12, 5), registre=tmp_path / "x.jsonl")
+    assert [x["lien"] for x in r2["resultats"] if not x.get("exploration")] == ["https://a/4"]
