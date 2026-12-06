@@ -1,0 +1,308 @@
+{
+ "couples": {
+  "maïs américain": {
+   "n": 21,
+   "point": "iowa",
+   "periode_mois": [
+    6,
+    8
+   ],
+   "seuil": 29.0,
+   "spearman": -0.506,
+   "intervalle_90": [
+    -0.752,
+    -0.143
+   ],
+   "confirme": true,
+   "annees": {
+    "2005": {
+     "exposition": 118.53,
+     "ecart_rendement_pct": 2.35
+    },
+    "2006": {
+     "exposition": 120.53,
+     "ecart_rendement_pct": 1.72
+    },
+    "2007": {
+     "exposition": 87.19,
+     "ecart_rendement_pct": 1.45
+    },
+    "2008": {
+     "exposition": 34.4,
+     "ecart_rendement_pct": 1.83
+    },
+    "2009": {
+     "exposition": 22.63,
+     "ecart_rendement_pct": 8.03
+    },
+    "2010": {
+     "exposition": 46.35,
+     "ecart_rendement_pct": -1.25
+    },
+    "2011": {
+     "exposition": 102.68,
+     "ecart_rendement_pct": -6.4
+    },
+    "2012": {
+     "exposition": 223.21,
+     "ecart_rendement_pct": -22.85
+    },
+    "2013": {
+     "exposition": 82.53,
+     "ecart_rendement_pct": -1.4
+    },
+    "2014": {
+     "exposition": 19.65,
+     "ecart_rendement_pct": 5.53
+    },
+    "2015": {
+     "exposition": 34.3,
+     "ecart_rendement_pct": 2.61
+    },
+    "2016": {
+     "exposition": 80.61,
+     "ecart_rendement_pct": 5.29
+    },
+    "2017": {
+     "exposition": 97.13,
+     "ecart_rendement_pct": 5.22
+    },
+    "2018": {
+     "exposition": 72.54,
+     "ecart_rendement_pct": 3.87
+    },
+    "2019": {
+     "exposition": 67.32,
+     "ecart_rendement_pct": -2.8
+    },
+    "2020": {
+     "exposition": 119.37,
+     "ecart_rendement_pct": -1.64
+    },
+    "2021": {
+     "exposition": 137.04,
+     "ecart_rendement_pct": 0.39
+    },
+    "2022": {
+     "exposition": 104.28,
+     "ecart_rendement_pct": -2.75
+    },
+    "2023": {
+     "exposition": 103.73,
+     "ecart_rendement_pct": -1.61
+    },
+    "2024": {
+     "exposition": 74.94,
+     "ecart_rendement_pct": -1.54
+    },
+    "2025": {
+     "exposition": 79.03,
+     "ecart_rendement_pct": 1.64
+    }
+   }
+  },
+  "blé américain": {
+   "n": 21,
+   "point": "kansas",
+   "periode_mois": [
+    5,
+    6
+   ],
+   "seuil": 34.0,
+   "spearman": -0.049,
+   "intervalle_90": [
+    -0.413,
+    0.33
+   ],
+   "confirme": false,
+   "annees": {
+    "2005": {
+     "exposition": 2.96,
+     "ecart_rendement_pct": -1.15
+    },
+    "2006": {
+     "exposition": 12.86,
+     "ecart_rendement_pct": -9.94
+    },
+    "2007": {
+     "exposition": 0.0,
+     "ecart_rendement_pct": -7.27
+    },
+    "2008": {
+     "exposition": 1.51,
+     "ecart_rendement_pct": 2.71
+    },
+    "2009": {
+     "exposition": 6.11,
+     "ecart_rendement_pct": 0.71
+    },
+    "2010": {
+     "exposition": 10.19,
+     "ecart_rendement_pct": 3.92
+    },
+    "2011": {
+     "exposition": 53.83,
+     "ecart_rendement_pct": -2.86
+    },
+    "2012": {
+     "exposition": 54.66,
+     "ecart_rendement_pct": 2.36
+    },
+    "2013": {
+     "exposition": 14.32,
+     "ecart_rendement_pct": 3.47
+    },
+    "2014": {
+     "exposition": 3.27,
+     "ecart_rendement_pct": -5.18
+    },
+    "2015": {
+     "exposition": 2.46,
+     "ecart_rendement_pct": -6.39
+    },
+    "2016": {
+     "exposition": 14.83,
+     "ecart_rendement_pct": 13.12
+    },
+    "2017": {
+     "exposition": 0.92,
+     "ecart_rendement_pct": -1.84
+    },
+    "2018": {
+     "exposition": 26.47,
+     "ecart_rendement_pct": -0.08
+    },
+    "2019": {
+     "exposition": 1.22,
+     "ecart_rendement_pct": 7.98
+    },
+    "2020": {
+     "exposition": 18.62,
+     "ecart_rendement_pct": 2.76
+    },
+    "2021": {
+     "exposition": 22.55,
+     "ecart_rendement_pct": -9.91
+    },
+    "2022": {
+     "exposition": 17.77,
+     "ecart_rendement_pct": -5.9
+    },
+    "2023": {
+     "exposition": 5.37,
+     "ecart_rendement_pct": -2.21
+    },
+    "2024": {
+     "exposition": 6.74,
+     "ecart_rendement_pct": 2.5
+    },
+    "2025": {
+     "exposition": 0.0,
+     "ecart_rendement_pct": 6.27
+    }
+   }
+  },
+  "blé indien": {
+   "n": 21,
+   "point": "pendjab",
+   "periode_mois": [
+    3,
+    4
+   ],
+   "seuil": 34.0,
+   "spearman": -0.299,
+   "intervalle_90": [
+    -0.606,
+    0.094
+   ],
+   "confirme": false,
+   "annees": {
+    "2005": {
+     "exposition": 23.04,
+     "ecart_rendement_pct": -6.8
+    },
+    "2006": {
+     "exposition": 72.6,
+     "ecart_rendement_pct": -7.32
+    },
+    "2007": {
+     "exposition": 103.97,
+     "ecart_rendement_pct": -5.33
+    },
+    "2008": {
+     "exposition": 88.43,
+     "ecart_rendement_pct": -3.39
+    },
+    "2009": {
+     "exposition": 80.07,
+     "ecart_rendement_pct": -0.8
+    },
+    "2010": {
+     "exposition": 184.66,
+     "ecart_rendement_pct": -4.5
+    },
+    "2011": {
+     "exposition": 23.06,
+     "ecart_rendement_pct": -0.58
+    },
+    "2012": {
+     "exposition": 8.78,
+     "ecart_rendement_pct": 4.62
+    },
+    "2013": {
+     "exposition": 20.94,
+     "ecart_rendement_pct": 1.3
+    },
+    "2014": {
+     "exposition": 21.43,
+     "ecart_rendement_pct": 1.05
+    },
+    "2015": {
+     "exposition": 18.1,
+     "ecart_rendement_pct": -13.35
+    },
+    "2016": {
+     "exposition": 69.87,
+     "ecart_rendement_pct": -10.22
+    },
+    "2017": {
+     "exposition": 99.49,
+     "ecart_rendement_pct": -0.98
+    },
+    "2018": {
+     "exposition": 64.19,
+     "ecart_rendement_pct": 3.34
+    },
+    "2019": {
+     "exposition": 31.08,
+     "ecart_rendement_pct": 7.32
+    },
+    "2020": {
+     "exposition": 5.21,
+     "ecart_rendement_pct": 3.17
+    },
+    "2021": {
+     "exposition": 50.38,
+     "ecart_rendement_pct": 4.54
+    },
+    "2022": {
+     "exposition": 127.73,
+     "ecart_rendement_pct": -0.18
+    },
+    "2023": {
+     "exposition": 20.36,
+     "ecart_rendement_pct": 2.14
+    },
+    "2024": {
+     "exposition": 23.74,
+     "ecart_rendement_pct": 2.23
+    },
+    "2025": {
+     "exposition": 101.32,
+     "ecart_rendement_pct": 2.32
+    }
+   }
+  }
+ },
+ "note": "confirmé si l'intervalle à 90 % de la corrélation de Spearman est entièrement sous 0 (plus de chaleur au-dessus du seuil, rendement sous la tendance)"
+}
