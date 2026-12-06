@@ -16,6 +16,12 @@ tunnel chiffré (étape 2), jamais par un port ouvert.
 - GET  /api/questions             (en-tête X-Cle) → questions ouvertes du bot à cliquer (titre, échéance, famille)
 - GET  /api/question?q=…        (en-tête X-Cle) → mode question : découpage, filtres, score « utile pour trancher »
 - GET  /api/bilan                (en-tête X-Cle) → ce que disent les notes déjà données (descriptif, privé)
+- GET  /api/briques              (en-tête X-Cle) → catégories (familles, thèmes et entités de la carte) et propositions
+- POST /api/proposition          (en-tête X-Cle) {"url", "categorie", "categorie_nom", "mots", "note"}
+- GET  /api/lettres              (en-tête X-Cle) → adresses de lettres d'information et dernier courriel reçu
+- POST /api/lettre               (en-tête X-Cle) {"action": creer | supprimer, "nom", "categorie", "site", "local"}
+- GET  /api/lettres/secret       (en-tête X-Cle) → mot de passe à coller dans le programme Cloudflare
+- POST /api/courriel             (en-têtes X-Lettre-Secret, X-Destinataire) courriel brut transmis par Cloudflare
 - GET  /api/etat                 → {"ok": true, "documents": N} (sans clé, aucune donnée)
 Au plus 30 requêtes par minute et par adresse ; seule la page de l'auteur (github.io) peut l'appeler (CORS).
     uv run python serveur/recherche_api.py
@@ -25,6 +31,7 @@ from __future__ import annotations
 import hmac
 import json
 import os
+import re
 import sys
 import threading
 import time
@@ -47,6 +54,7 @@ JUGEMENTS = ri.INDEX.parent / "jugements.jsonl"
 AFFICHAGES = ri.INDEX.parent / "affichages.jsonl"
 CORRECTIONS = ri.INDEX.parent / "corrections.jsonl"
 SOURCES_PROPOSEES = ri.INDEX.parent / "sources-proposees.json"   # 2026-12-06 : découverte de sources (privé)
+PROPOSITIONS = ri.INDEX.parent / "propositions-auteur.json"   # 2026-12-06 : sources proposées à la main (Briques)
 SOURCES_AJOUTEES = ri.INDEX.parent / "sources-ajoutees.json"  # 2026-12-05 : découpages corrigés par l'auteur (pastilles)   # 2026-12-05 : résultats montrés (rang), privés comme les notes
 INCERTAIN = -1                                       # 2026-12-05 : note « je ne sais pas » (titre incompris)
 DEPOT = Path(__file__).resolve().parent.parent
@@ -259,6 +267,23 @@ class Gestion(BaseHTTPRequestHandler):
             if not self._garde():
                 return
             return self._json(200, rn.bilan(ri.ouvrir(), JUGEMENTS))
+        if u.path == "/api/briques":                    # 2026-12-06, 13 h 12 : section « Briques » de la page
+            if not self._garde():
+                return
+            cat = _lire_json(ri.INDEX.parent / "briques-categories.json", {})
+            props = _lire_json(PROPOSITIONS, [])
+            return self._json(200, {**cat, "propositions": props[-300:]})
+        if u.path == "/api/lettres":                     # 2026-12-06 : adresses de lettres d'information
+            if not self._garde():
+                return
+            import lettres
+            return self._json(200, {"domaine": lettres.DOMAINE, "adresses": lettres.lister(),
+                                    "secret_pret": bool(lettres.secret(creer=False))})
+        if u.path == "/api/lettres/secret":              # mot de passe à coller une fois dans le programme Cloudflare
+            if not self._garde():
+                return
+            import lettres
+            return self._json(200, {"secret": lettres.secret()})
         if u.path != "/api/recherche":
             return self._json(404, {"erreur": "inconnu"})
         if not self._garde():
@@ -288,10 +313,17 @@ class Gestion(BaseHTTPRequestHandler):
 
     def do_POST(self):
         chemin = urlparse(self.path).path
-        if chemin not in ("/api/jugement", "/api/affichage", "/api/correction", "/api/source"):
+        if chemin == "/api/courriel":                   # 2026-12-06 : courriel transmis par le programme Cloudflare
+            return self._courriel()
+        if chemin not in ("/api/jugement", "/api/affichage", "/api/correction", "/api/source", "/api/proposition",
+                          "/api/lettre"):
             return self._json(404, {"erreur": "inconnu"})
         if not self._garde():
             return
+        if chemin == "/api/proposition":
+            return self._proposition()
+        if chemin == "/api/lettre":
+            return self._lettre()
         if chemin == "/api/affichage":
             return self._affichage()
         if chemin == "/api/correction":
@@ -348,6 +380,55 @@ class Gestion(BaseHTTPRequestHandler):
                                "ajoutee_le": x["decision_le"]})
                     SOURCES_AJOUTEES.write_text(json.dumps(aj, ensure_ascii=False, indent=1), encoding="utf-8")
         self._json(200, {"ok": True, "statut": x["statut"]})
+
+    def _corps(self, maxi: int) -> dict:
+        taille = min(int(self.headers.get("Content-Length") or 0), maxi)
+        d = json.loads(self.rfile.read(taille) or b"{}")
+        if not isinstance(d, dict):
+            raise ValueError
+        return d
+
+    def _proposition(self):
+        """Source trouvée à la main par l'auteur pour une catégorie (section « Briques ») ; vérifiée chaque matin par
+        decouverte_sources (flux, robots.txt, titres récents), ajoutée si tout passe. Fichier privé."""
+        try:
+            d = self._corps(10_000)
+            url = str(d.get("url") or "").strip()[:500]
+            assert re.match(r"^(https?://)?[\w.-]+\.[a-z]{2,}", url, re.I)
+        except Exception:
+            return self._json(400, {"erreur": "adresse illisible"})
+        x = {"id": f"{datetime.now(timezone.utc):%Y%m%d%H%M%S}-{abs(hash(url)) % 10_000}", "url": url,
+             "categorie": str(d.get("categorie") or "")[:200], "categorie_nom": str(d.get("categorie_nom") or "")[:200],
+             "mots": _liste(d.get("mots"))[:15], "note": str(d.get("note") or "")[:300],
+             "propose_le": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "statut": "en_attente"}
+        with _verrou:
+            props = _lire_json(PROPOSITIONS, [])
+            props.append(x)
+            PROPOSITIONS.parent.mkdir(parents=True, exist_ok=True)
+            PROPOSITIONS.write_text(json.dumps(props, ensure_ascii=False, indent=1), encoding="utf-8")
+        self._json(200, {"ok": True, "proposition": x})
+
+    def _lettre(self):
+        import lettres
+        try:
+            d = self._corps(5_000)
+            action = d.get("action")
+            assert action in ("creer", "supprimer")
+        except Exception:
+            return self._json(400, {"erreur": "demande illisible"})
+        if action == "creer":
+            return self._json(200, {"ok": True, "adresse": lettres.creer(d.get("nom"), d.get("categorie"), d.get("site"))})
+        return self._json(200 if lettres.supprimer(str(d.get("local") or "")) else 404, {"ok": True})
+
+    def _courriel(self):
+        import lettres
+        if not lettres.secret_ok(self.headers.get("X-Lettre-Secret")):
+            return self._json(401, {"erreur": "secret absent ou incorrect"})
+        taille = int(self.headers.get("Content-Length") or 0)
+        if taille > lettres.TAILLE_MAX:
+            return self._json(413, {"erreur": "courriel trop gros"})
+        code, msg = lettres.recevoir(self.headers.get("X-Destinataire") or "", self.rfile.read(taille))
+        self._json(code, {"ok": code == 200, "message": msg})
 
     def _correction(self):
         """Découpage corrigé par l'auteur : noms lus dans la question, noms gardés ou ajoutés (privé)."""

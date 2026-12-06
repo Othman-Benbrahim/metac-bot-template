@@ -96,7 +96,8 @@ def trouver_flux(client, site: str) -> tuple[str, list[dict]] | None:
     import collecte_rss
     import politesse
     base = site if "://" in site else "https://" + site
-    candidats = []
+    racine = "{0.scheme}://{0.netloc}".format(urlparse(base))
+    candidats = [base] if urlparse(base).path.strip("/") else []   # 2026-12-06 : adresse collée par l'auteur (flux ?)
     try:
         if politesse.autorise(client, base):
             r = client.get(base, headers=UA, timeout=20, follow_redirects=True)
@@ -108,7 +109,7 @@ def trouver_flux(client, site: str) -> tuple[str, list[dict]] | None:
                         candidats.append(urljoin(str(r.url), h.group(1)))
     except Exception:
         pass
-    candidats += [base.rstrip("/") + c for c in CHEMINS_FLUX]
+    candidats += [racine + c for c in CHEMINS_FLUX]
     for url in dict.fromkeys(candidats):
         try:
             if not politesse.autorise(client, url):
@@ -122,6 +123,62 @@ def trouver_flux(client, site: str) -> tuple[str, list[dict]] | None:
         except Exception:
             continue
     return None
+
+
+PROPOSITIONS = DOSSIER / "propositions-auteur.json"   # 2026-12-06, 13 h 12 : sources trouvées à la main par l'auteur
+
+
+def traiter_propositions(client, auj: date, catalogue: Path = Path("veille/catalogue.yaml")) -> dict:
+    """Sources proposées à la main par l'auteur sur la page (section « Briques ») : il les a déjà jugées pertinentes,
+    on vérifie seulement qu'elles sont exploitables. Tout passe → ajoutée directement (index au passage suivant) ;
+    sinon la raison est affichée sur la page. Contrôles : pas de site de paris ou de prévisions, robots.txt, flux
+    lisible, titres de moins de 60 jours."""
+    import politesse
+    props = _lire(PROPOSITIONS, [])
+    attente = [x for x in props if x.get("statut") == "en_attente"]
+    if not attente:
+        return {"propositions_traitees": 0}
+    ajoutees = _lire(AJOUTEES, [])
+    suivis = set()
+    try:
+        suivis = {domaine(u) for u in re.findall(r"https?://[^\s\"']+", catalogue.read_text(encoding="utf-8"))}
+    except OSError:
+        pass
+    compte = Counter()
+    for x in attente:
+        d = domaine(x.get("url") or "")
+        x["traite_le"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        base = x["url"] if "://" in x["url"] else "https://" + x["url"]
+        if not d or "." not in d:
+            x["statut"], x["raison"] = "refusee", "adresse illisible"
+        elif INTERDITS.search(d):
+            x["statut"], x["raison"] = "refusee", "site de paris ou de prévisions (règle : jamais en entrée)"
+        elif any(a.get("domaine") == d for a in ajoutees):
+            x["statut"], x["raison"] = "ajoutee", "déjà ajoutée"
+        elif d in suivis:
+            x["statut"], x["raison"] = "ajoutee", "déjà suivie par la carte"
+        else:
+            try:
+                ouvert = politesse.autorise(client, base)
+            except Exception:
+                ouvert = True
+            f = trouver_flux(client, base) if ouvert else None
+            recents = [a for a in (f[1] if f else []) if (a.get("jour") or "") >= (auj - timedelta(days=60)).isoformat()]
+            if not ouvert:
+                x["statut"], x["raison"] = "refusee", "robots.txt ferme ce site aux robots"
+            elif not f:
+                x["statut"], x["raison"] = "sans_flux", "aucun flux RSS trouvé : créer une adresse de lettre ?"
+            elif not recents:
+                x["statut"], x["raison"] = "refusee", "flux trouvé, mais aucun titre depuis 60 jours"
+            else:
+                x["statut"], x["raison"], x["flux"] = "ajoutee", f"flux trouvé, {len(recents)} titres récents", f[0]
+                ajoutees.append({"domaine": d, "flux": f[0], "question": "", "categorie": x.get("categorie", ""),
+                                 "mots": x.get("mots") or [],
+                                 "origine": "auteur", "ajoutee_le": x["traite_le"]})
+        compte[x["statut"]] += 1
+    AJOUTEES.write_text(json.dumps(ajoutees, ensure_ascii=False, indent=1), encoding="utf-8")
+    PROPOSITIONS.write_text(json.dumps(props, ensure_ascii=False, indent=1), encoding="utf-8")
+    return {"propositions_traitees": len(attente), "propositions": dict(compte)}
 
 
 def evaluer(arts: list[dict], profils: list[tuple[str, dict]], aujourdhui: date) -> dict:
@@ -149,6 +206,7 @@ def principal(client=None, aujourdhui: date | None = None) -> dict:
     auj = aujourdhui or datetime.now(timezone.utc).date()
     client = client or httpx.Client()
     c = ri.ouvrir()
+    bilan_auteur = traiter_propositions(client, auj)       # 2026-12-06 : les sources de l'auteur d'abord
     deja = connus()
     try:
         proposees = json.loads(PROPOSEES.read_text(encoding="utf-8"))
@@ -183,7 +241,7 @@ def principal(client=None, aujourdhui: date | None = None) -> dict:
     else:
         candidates = None
     if candidates is not None:
-        return _ecrire(proposees, candidates, qs, auj, vues, compteur)
+        return {**_ecrire(proposees, candidates, qs, auj, vues, compteur), **bilan_auteur}
     # profils de TOUTES les questions ouvertes : une source est jugée sur l'ensemble des questions qu'elle couvre
     profils = []
     for q in qs_toutes:
@@ -217,7 +275,7 @@ def principal(client=None, aujourdhui: date | None = None) -> dict:
                                "question": q.get("titre", "")[:300], "recents": ev["recents"],
                                "parlants": ev["parlants"], "questions_couvertes": len(ev["questions_couvertes"]),
                                "exemples": ev["exemples"], "date": auj.isoformat(), "statut": "proposee"})
-    return _ecrire(proposees, candidates, qs, auj, vues, compteur, mode="mécanique (secours)")
+    return {**_ecrire(proposees, candidates, qs, auj, vues, compteur, mode="mécanique (secours)"), **bilan_auteur}
 
 
 def _lire(f: Path, defaut):

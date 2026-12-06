@@ -31,7 +31,7 @@ import recherche_index as ri
 
 DOSSIER = ri.INDEX.parent
 CARNET = DOSSIER / "briques.json"
-SCORE_THEME, SCORE_AJOUTEE = 0.5, 0.6
+SCORE_THEME, SCORE_AJOUTEE, SCORE_AUTEUR = 0.5, 0.6, 0.8
 A_PRIORI, POIDS = 0.35, 5
 SEUIL_NOTES = 0.5
 MAX_THEME, MAX_PAR_BRIQUE = 12, 15
@@ -106,6 +106,11 @@ def calculer(c, notes: dict, ajoutees: list[dict] | None = None) -> dict:
     for a in ajoutees or []:
         for k in cles_question(a.get("question") or ""):
             poser(k, a.get("domaine"), SCORE_AJOUTEE, "source ajoutée pour une question")
+        # 2026-12-06 : sources proposées à la main par l'auteur depuis une carte de la section « Briques »
+        cat = str(a.get("categorie") or "")
+        cles = set(cles_texte(" ".join(a.get("mots") or []))) | ({cat} if cat.startswith("famille:") else set())
+        for k in cles:
+            poser(k, a.get("domaine"), SCORE_AUTEUR, "source trouvée par l'auteur pour cette catégorie")
     termes = {}
     for k, sources in briques.items():
         liste = [{"source": s, **v} for s, v in sources.items() if (k, s) not in exclues]

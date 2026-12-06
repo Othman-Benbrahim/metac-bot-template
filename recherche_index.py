@@ -298,6 +298,11 @@ def principal() -> int:
     n += ajouter(c, depuis_briefs(Path("briefs")))
     n += ajouter(c, depuis_veille(Path("veille")))
     n += ajouter(c, depuis_sources_ajoutees())
+    try:                                          # 2026-12-06 : lettres d'information reçues (titres et liens seuls)
+        import lettres
+        n += ajouter(c, lettres.documents())
+    except Exception as e:
+        print(f"lettres d'information : {type(e).__name__}")
     total = c.execute("SELECT COUNT(*) FROM docs").fetchone()[0]
     print(f"index de recherche : {n} nouveaux, {total} au total ({INDEX})")
     return 0
