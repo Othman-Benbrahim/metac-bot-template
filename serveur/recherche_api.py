@@ -22,6 +22,8 @@ tunnel chiffré (étape 2), jamais par un port ouvert.
 - POST /api/lettre               (en-tête X-Cle) {"action": creer | supprimer, "nom", "categorie", "site", "local"}
 - GET  /api/lettres/secret       (en-tête X-Cle) → mot de passe à coller dans le programme Cloudflare
 - POST /api/courriel             (en-têtes X-Lettre-Secret, X-Destinataire) courriel brut transmis par Cloudflare
+- GET  /api/apports              (en-tête X-Cle) → apports de l'auteur sur la carte des mécanismes (privé)
+- POST /api/apport               (en-tête X-Cle) {"cible", "cible_nom", "type", "texte", "valeur", "echeance", "statut_propose"}
 - GET  /api/etat                 → {"ok": true, "documents": N} (sans clé, aucune donnée)
 Au plus 30 requêtes par minute et par adresse ; seule la page de l'auteur (github.io) peut l'appeler (CORS).
     uv run python serveur/recherche_api.py
@@ -54,6 +56,58 @@ JUGEMENTS = ri.INDEX.parent / "jugements.jsonl"
 AFFICHAGES = ri.INDEX.parent / "affichages.jsonl"
 CORRECTIONS = ri.INDEX.parent / "corrections.jsonl"
 SOURCES_PROPOSEES = ri.INDEX.parent / "sources-proposees.json"   # 2026-12-06 : découverte de sources (privé)
+APPORTS = ri.INDEX.parent / "apports-carte.jsonl"   # 2026-12-06, 17 h 16 : apports sur la carte des mécanismes
+TYPES_APPORT = ("commentaire", "evolution", "chiffre", "plausibilite", "mecanisme", "hypothese", "statut")
+EVOLUTIONS = ("s_intensifie", "stable", "s_apaise")
+STATUTS_HYP = ("non_verifiee", "en_test", "validee_test", "validee_metaculus", "rejetee", "sans_verdict", "regle")
+
+
+def valider_apport(d: dict) -> dict:
+    """Contrôle un apport : cible (« noeud:… » ou « hyp:… »), type, et les champs propres au type. Un jugement
+    d'évolution porte sur 30 jours ; un chiffre est une probabilité (0 à 100) sur un énoncé daté, vérifiable."""
+    from datetime import date, timedelta
+    cible = str(d.get("cible") or "")[:200]
+    assert re.match(r"^(noeud|hyp):[\w:.\-/]+", cible), "cible illisible"
+    t = d.get("type")
+    assert t in TYPES_APPORT, "type inconnu"
+    auj = datetime.now(timezone.utc).date()
+    x = {"id": f"{datetime.now(timezone.utc):%Y%m%d%H%M%S%f}", "cible": cible, "cible_nom": str(d.get("cible_nom") or "")[:200],
+         "type": t, "texte": str(d.get("texte") or "").strip()[:2000], "le": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+    if t == "evolution":
+        assert d.get("valeur") in EVOLUTIONS, "évolution inconnue"
+        x.update(valeur=d["valeur"], echeance=(auj + timedelta(days=30)).isoformat())
+    elif t == "plausibilite":
+        assert d.get("valeur") in ("plausible", "douteuse", "ne_sais_pas"), "jugement inconnu"
+        x["valeur"] = d["valeur"]
+    elif t == "chiffre":
+        v = float(d.get("valeur"))
+        assert 0 <= v <= 100, "probabilité entre 0 et 100"
+        ech = date.fromisoformat(str(d.get("echeance")))
+        assert ech > auj, "l'échéance doit être dans le futur"
+        assert len(x["texte"]) >= 10, "énoncé trop court"
+        x.update(valeur=round(v, 1), echeance=ech.isoformat())
+    elif t == "statut":
+        assert cible.startswith("hyp:") and d.get("statut_propose") in STATUTS_HYP, "statut proposé inconnu"
+        assert len(x["texte"]) >= 5, "donne une raison"
+        x["statut_propose"] = d["statut_propose"]
+    else:
+        assert len(x["texte"]) >= 3, "texte vide"
+    return x
+
+
+def lire_apports() -> list[dict]:
+    out = []
+    try:
+        for l in APPORTS.read_text(encoding="utf-8").splitlines():
+            try:
+                out.append(json.loads(l))
+            except ValueError:
+                continue
+    except OSError:
+        pass
+    return out
+
+
 PROPOSITIONS = ri.INDEX.parent / "propositions-auteur.json"   # 2026-12-06 : sources proposées à la main (Briques)
 SOURCES_AJOUTEES = ri.INDEX.parent / "sources-ajoutees.json"  # 2026-12-05 : découpages corrigés par l'auteur (pastilles)   # 2026-12-05 : résultats montrés (rang), privés comme les notes
 INCERTAIN = -1                                       # 2026-12-05 : note « je ne sais pas » (titre incompris)
@@ -284,6 +338,10 @@ class Gestion(BaseHTTPRequestHandler):
                 return
             import lettres
             return self._json(200, {"secret": lettres.secret()})
+        if u.path == "/api/apports":                    # 2026-12-06, 17 h 16 : carte des mécanismes (apports privés)
+            if not self._garde():
+                return
+            return self._json(200, {"apports": lire_apports()[-3000:]})
         if u.path != "/api/recherche":
             return self._json(404, {"erreur": "inconnu"})
         if not self._garde():
@@ -316,7 +374,7 @@ class Gestion(BaseHTTPRequestHandler):
         if chemin == "/api/courriel":                   # 2026-12-06 : courriel transmis par le programme Cloudflare
             return self._courriel()
         if chemin not in ("/api/jugement", "/api/affichage", "/api/correction", "/api/source", "/api/proposition",
-                          "/api/lettre"):
+                          "/api/lettre", "/api/apport"):
             return self._json(404, {"erreur": "inconnu"})
         if not self._garde():
             return
@@ -324,6 +382,8 @@ class Gestion(BaseHTTPRequestHandler):
             return self._proposition()
         if chemin == "/api/lettre":
             return self._lettre()
+        if chemin == "/api/apport":
+            return self._apport()
         if chemin == "/api/affichage":
             return self._affichage()
         if chemin == "/api/correction":
@@ -407,6 +467,18 @@ class Gestion(BaseHTTPRequestHandler):
             PROPOSITIONS.parent.mkdir(parents=True, exist_ok=True)
             PROPOSITIONS.write_text(json.dumps(props, ensure_ascii=False, indent=1), encoding="utf-8")
         self._json(200, {"ok": True, "proposition": x})
+
+    def _apport(self):
+        """Apport de l'auteur sur la carte des mécanismes (privé). Le statut d'une hypothèse ne change jamais ici :
+        une proposition de statut va dans le fichier, relevé deux fois par semaine et vérifié avant toute correction."""
+        try:
+            d = self._corps(20_000)
+            x = valider_apport(d)
+        except (ValueError, AssertionError) as e:
+            return self._json(400, {"erreur": str(e) or "apport illisible"})
+        with _verrou, APPORTS.open("a", encoding="utf-8") as f:
+            f.write(json.dumps(x, ensure_ascii=False) + "\n")
+        self._json(200, {"ok": True, "apport": x})
 
     def _lettre(self):
         import lettres

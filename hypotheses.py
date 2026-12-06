@@ -148,7 +148,7 @@ def _statut_essai(e: dict) -> tuple[str, str]:
     v = str(e.get("verdict") or "")
     if e.get("statut") == "ouvert":
         return "en_test", e.get("objet", "")[:160]
-    if re.match(r"(?i)\s*(adopt|crit[èe]re atteint|ADOPT)", v):      # verdict qui commence par l'adoption
+    if re.match(r"(?i)\s*(adopt(?!ion suspendue)|crit[èe]re atteint)", v):   # verdict qui commence par l'adoption
         return "validee_test", v[:200]
     if re.search(r"(?i)clos sans verdict|caduc|suspendu|sommeil", v):
         return "sans_verdict", v[:200]

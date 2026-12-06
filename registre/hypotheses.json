@@ -1,12 +1,12 @@
 {
- "genere_le": "2026-12-06T16:11Z",
+ "genere_le": "2026-12-06T16:21Z",
  "note": "Inventaire automatique, à valider par l'auteur. « validée sur Metaculus » reste vide tant qu'aucun effet n'est établi sur les prévisions postées (environ 50 questions résolues : trop peu).",
  "comptes": {
-  "validée en test": 32,
+  "close sans verdict": 18,
+  "validée en test": 31,
   "règle ou mesure": 11,
   "rejetée": 73,
   "en test": 15,
-  "close sans verdict": 17,
   "non vérifiée": 19
  },
  "en_service": 28,
@@ -17,8 +17,8 @@
    "titre": "bras A et combinaison A + B (bot 0.10.106)",
    "date": "2026-11-15",
    "branche": "methodes/taux-de-base",
-   "statut": "validee_test",
-   "libelle": "validée en test",
+   "statut": "sans_verdict",
+   "libelle": "close sans verdict",
    "detail": "adoption suspendue le 2026-11-15 (preuve en partie due à l'erreur du B ACLED) ; à réévaluer avec B corrigé",
    "en_service": false,
    "essais": [
