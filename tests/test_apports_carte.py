@@ -29,3 +29,25 @@ def test_lire_apports(tmp_path, monkeypatch):
     assert api.lire_apports() == []
     (tmp_path / "a.jsonl").write_text('{"id": "1"}\nmauvais\n')
     assert api.lire_apports() == [{"id": "1"}]
+
+
+def test_moment_prive(tmp_path, monkeypatch):
+    import json
+    monkeypatch.setattr(api, "MOMENTS_AUTEUR", tmp_path / "m.json")
+
+    class Faux:
+        def __init__(self, corps):
+            self.corps, self.reponse = corps, None
+        def _corps(self, maxi):
+            return self.corps
+        def _json(self, code, d):
+            self.reponse = (code, d)
+    f = Faux({"date": "2027-03-01", "evenement": "Sortie annoncée du modèle X", "famille": "Technologie, lancement",
+              "source": "https://exemple.org/annonce", "mots": ["modèle X"]})
+    api.Gestion._moment(f)
+    assert f.reponse[0] == 200 and json.loads((tmp_path / "m.json").read_text())[0]["certitude"] == "proposée"
+    for mauvais in ({"date": "demain", "evenement": "abcdef"}, {"date": "2027-03-01", "evenement": "ab"},
+                    {"date": "2027-03-01", "evenement": "abcdef", "source": "pas un lien"}):
+        g = Faux(mauvais)
+        api.Gestion._moment(g)
+        assert g.reponse[0] == 400

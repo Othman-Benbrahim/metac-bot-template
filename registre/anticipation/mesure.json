@@ -1,277 +1,380 @@
 {
- "questions": 18,
- "reussites": 5,
- "reussites_calendrier": 5,
- "reussites_totales": 8,
+ "questions_de": "ForecastBench (Polymarket, Manifold, INFER ; jamais Metaculus)",
+ "historique_depuis": "2026-08-07",
+ "questions": 333,
+ "reussites": 3,
+ "reussites_calendrier": 104,
+ "reussites_totales": 105,
  "lignes": [
   {
-   "question_id": "46884",
-   "titre": "Will the Belgian State and Engie conclude an agreement for Belgium's acquisition of Engie's nuclear activities before December 14, 2026?",
-   "jour": "2026-11-20",
+   "id": "manifold:6pqRtydqtP",
+   "jour": "2026-08-30",
    "noms": [
-    "belgian state",
-    "belgium's",
-    "engie",
-    "engie's"
+    "brand day",
+    "spider-man"
    ],
    "trouves": [],
    "calendrier": [],
    "reussite": false,
    "reussite_calendrier": false,
    "reussite_totale": false,
-   "taille_moyenne_listes": 7.571428571428571
+   "taille_moyenne_listes": 0.0
   },
   {
-   "question_id": "46889",
-   "titre": "Will any of these AI companies (Lovable, DeepSeek, or Perplexity) have a funding round in December 2026?",
-   "jour": "2026-11-23",
+   "id": "manifold:6sR508pyy0",
+   "jour": "2026-08-30",
    "noms": [
-    "deepseek",
-    "lovable",
-    "perplexity"
+    "anthropic",
+    "openai"
    ],
    "trouves": [],
    "calendrier": [],
    "reussite": false,
    "reussite_calendrier": false,
    "reussite_totale": false,
-   "taille_moyenne_listes": 8.571428571428571
+   "taille_moyenne_listes": 0.0
   },
   {
-   "question_id": "46982",
-   "titre": "Will any of these high-ranking U.S. officials leave office before January 1, 2027?",
-   "jour": "2026-11-23",
+   "id": "manifold:8kCGUb6xSK9crajdUeSI",
+   "jour": "2026-08-30",
+   "noms": [
+    "starship"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "first round of Brazilian presidential election, 2026"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:AUzQClL5qt",
+   "jour": "2026-08-30",
+   "noms": [
+    "manifold"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:Bn76fB9rYXMkHsbCs9kZ",
+   "jour": "2026-08-30",
+   "noms": [
+    "if trump"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:Ch0ACIl8lC",
+   "jour": "2026-08-30",
+   "noms": [
+    "hormuz",
+    "metaculus",
+    "strait"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:I8dZ2pp0lO",
+   "jour": "2026-08-30",
+   "noms": [
+    "mecklenburg-vorpommern"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:OuQIQtgL0g",
+   "jour": "2026-08-30",
    "noms": [],
    "trouves": [],
    "calendrier": [],
    "reussite": false,
    "reussite_calendrier": false,
    "reussite_totale": false,
-   "taille_moyenne_listes": 8.571428571428571
+   "taille_moyenne_listes": 0.0
   },
   {
-   "question_id": "46891",
-   "titre": "Will Russian Foreign Minister Sergey Lavrov visit Florida in December 2026?",
-   "jour": "2026-11-24",
+   "id": "manifold:SRAIlISySP",
+   "jour": "2026-08-30",
    "noms": [
-    "florida",
-    "minister sergey lavrov",
-    "russian foreign"
+    "brand day",
+    "spider-man"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:UsyCqAyEpP",
+   "jour": "2026-08-30",
+   "noms": [
+    "donbass",
+    "russia"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:a86n8pc6e3",
+   "jour": "2026-08-30",
+   "noms": [
+    "governor",
+    "ohio",
+    "vivek ramaswamy"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:cSAh00sC2d",
+   "jour": "2026-08-30",
+   "noms": [
+    "xi jinping"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:cd5hUN9EZO",
+   "jour": "2026-08-30",
+   "noms": [
+    "avatar",
+    "brand day",
+    "spider-man",
+    "water"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:dCP8cP0CLL",
+   "jour": "2026-08-30",
+   "noms": [
+    "metr"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:dSaVvMLpLbwaLLUGfGfK",
+   "jour": "2026-08-30",
+   "noms": [
+    "china",
+    "taiwan"
    ],
    "trouves": [],
    "calendrier": [
-    "30 November 2026 Swedish prime minister vote"
+    "China CPI inflation",
+    "China PPI producer prices",
+    "economie_nationale",
+    "immobilier",
+    "investissement",
+    "pmi",
+    "prix_logements",
+    "production_industrielle",
+    "profits_industriels",
+    "ventes_detail"
    ],
    "reussite": false,
    "reussite_calendrier": true,
    "reussite_totale": true,
-   "taille_moyenne_listes": 8.857142857142858
+   "taille_moyenne_listes": 0.0
   },
   {
-   "question_id": "46892",
-   "titre": "Will a US governor, congressperson or cabinet member formally declare a 2028 presidential run before 2027?",
-   "jour": "2026-11-24",
-   "noms": [],
-   "trouves": [],
-   "calendrier": [
-    "elections to the Congress of Deputies in 2023"
-   ],
-   "reussite": false,
-   "reussite_calendrier": true,
-   "reussite_totale": true,
-   "taille_moyenne_listes": 8.857142857142858
-  },
-  {
-   "question_id": "46893",
-   "titre": "Will Senegal's National Assembly be dissolved before January 1, 2027?",
-   "jour": "2026-11-24",
+   "id": "manifold:hnuCnLAIsu",
+   "jour": "2026-08-30",
    "noms": [
-    "assembly",
-    "senegal's national"
+    "california"
    ],
    "trouves": [],
    "calendrier": [],
    "reussite": false,
    "reussite_calendrier": false,
    "reussite_totale": false,
-   "taille_moyenne_listes": 8.857142857142858
+   "taille_moyenne_listes": 0.0
   },
   {
-   "question_id": "46896",
-   "titre": "Will the European Council reach a political agreement on the overall 2028-2034 Multiannual Financial Framework before January 1, 2027?",
-   "jour": "2026-11-25",
+   "id": "manifold:spuyq56Py5",
+   "jour": "2026-08-30",
    "noms": [
-    "european council",
-    "multiannual financial framework"
-   ],
-   "trouves": [
-    "european council"
-   ],
-   "calendrier": [
-    "Agriculture and Fisheries Council",
-    "Competitiveness Council (Internal market and industry)",
-    "Competitiveness Council (Research and space)",
-    "EU-United Kingdom summit",
-    "EU-Western Balkans summit",
-    "Economic and Financial Affairs Council",
-    "Education, Youth, Culture and Sport Council (Culture and Sport)",
-    "Education, Youth, Culture and Sport Council (Education and Youth)",
-    "Employment, Social Policy, Health and Consumer Affairs Council (Employment and social policy)",
-    "Employment, Social Policy, Health and Consumer Affairs Council (Health)",
-    "Environment Council",
-    "Euro Summit",
-    "Eurogroup",
-    "European Council",
-    "Foreign Affairs Council",
-    "Foreign Affairs Council (Development)",
-    "Foreign Affairs Council (Trade)",
-    "G20 summit, United States",
-    "General Affairs Council",
-    "General Affairs Council (Cohesion)",
-    "Informal meeting of consumer protection ministers",
-    "Informal meeting of gender equality ministers",
-    "Justice and Home Affairs Council (Home Affairs)",
-    "Justice and Home Affairs Council (Justice)",
-    "Special European Council",
-    "Transport, Telecommunications and Energy Council (Energy)",
-    "Transport, Telecommunications and Energy Council (Telecommunications)",
-    "Transport, Telecommunications and Energy Council (Transport)"
-   ],
-   "reussite": true,
-   "reussite_calendrier": true,
-   "reussite_totale": true,
-   "taille_moyenne_listes": 10.142857142857142
-  },
-  {
-   "question_id": "47008",
-   "titre": "Will Donald Trump and Vladimir Putin meet in person or talk on the phone before January 1, 2027?",
-   "jour": "2026-11-25",
-   "noms": [
-    "donald trump",
-    "vladimir putin"
-   ],
-   "trouves": [
-    "donald trump"
-   ],
-   "calendrier": [],
-   "reussite": true,
-   "reussite_calendrier": false,
-   "reussite_totale": true,
-   "taille_moyenne_listes": 10.142857142857142
-  },
-  {
-   "question_id": "47010",
-   "titre": "Will the fuel loading of the Palisades Nuclear Generating Station's reactor core be completed before December 16, 2026?",
-   "jour": "2026-11-26",
-   "noms": [
-    "palisades nuclear generating",
-    "station's"
+    "builds",
+    "if anyone"
    ],
    "trouves": [],
    "calendrier": [],
    "reussite": false,
    "reussite_calendrier": false,
    "reussite_totale": false,
-   "taille_moyenne_listes": 11.857142857142858
+   "taille_moyenne_listes": 0.0
   },
   {
-   "question_id": "47017",
-   "titre": "Will Moderna and Merck's FDA application for intismeran autogene for melanoma be submitted before 2027?",
-   "jour": "2026-11-29",
+   "id": "manifold:tuzhIR9Qh8",
+   "jour": "2026-08-30",
    "noms": [
-    "merck's fda",
-    "moderna"
-   ],
-   "trouves": [],
-   "calendrier": [],
-   "reussite": false,
-   "reussite_calendrier": false,
-   "reussite_totale": false,
-   "taille_moyenne_listes": 24.428571428571427
-  },
-  {
-   "question_id": "47028",
-   "titre": "Will VVD withdraw from the Dutch government before January 1, 2027?",
-   "jour": "2026-11-29",
-   "noms": [
-    "dutch"
-   ],
-   "trouves": [],
-   "calendrier": [],
-   "reussite": false,
-   "reussite_calendrier": false,
-   "reussite_totale": false,
-   "taille_moyenne_listes": 24.428571428571427
-  },
-  {
-   "question_id": "47022",
-   "titre": "Will Kuwait, the UAE, Qatar, Bahrain, Saudi Arabia, Oman or Jordan officially accuse Iran of a missile or drone strike targeting its territory in December 2026?",
-   "jour": "2026-11-30",
-   "noms": [
-    "bahrain",
+    "dems",
+    "if trump",
     "iran",
-    "jordan",
-    "kuwait",
-    "oman",
-    "qatar",
-    "saudi arabia"
+    "senate"
    ],
-   "trouves": [
-    "iran",
-    "kuwait",
-    "qatar"
-   ],
+   "trouves": [],
    "calendrier": [],
-   "reussite": true,
+   "reussite": false,
    "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:uISNlAqC2E",
+   "jour": "2026-08-30",
+   "noms": [
+    "house",
+    "republicans"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:zIdESLd8d2",
+   "jour": "2026-08-30",
+   "noms": [
+    "hormuz",
+    "polymarket",
+    "strait"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x023a8c2fd2a78c29c9748a44205e2cbe624d86c11ee41b81d4067ddbbf2a135f",
+   "jour": "2026-08-30",
+   "noms": [
+    "brazil's",
+    "flavio bolsonaro"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x0eac20f7ed673d0e99385158ea468f6540aa208abefb74613f8170c2f9909e53",
+   "jour": "2026-08-30",
+   "noms": [
+    "apvienotais saraksts",
+    "latvian"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Latvian parliamentary election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
    "reussite_totale": true,
-   "taille_moyenne_listes": 29.714285714285715
+   "taille_moyenne_listes": 0.0
   },
   {
-   "question_id": "47030",
-   "titre": "Will Avengers: Doomsday set the all-time domestic gross opening weekend record?",
-   "jour": "2026-11-30",
+   "id": "polymarket:0x0fe474e15375c731a7daa6647f456a387bfd65bf8284cd29aaddfb5372557585",
+   "jour": "2026-08-30",
    "noms": [
-    "avengers",
-    "doomsday"
+    "foreign",
+    "gaza"
    ],
    "trouves": [],
    "calendrier": [],
    "reussite": false,
    "reussite_calendrier": false,
    "reussite_totale": false,
-   "taille_moyenne_listes": 29.714285714285715
+   "taille_moyenne_listes": 0.0
   },
   {
-   "question_id": "47024",
-   "titre": "Will the Sun have a spotless day during December 2026?",
-   "jour": "2026-12-01",
-   "noms": [],
-   "trouves": [],
-   "calendrier": [],
-   "reussite": false,
-   "reussite_calendrier": false,
-   "reussite_totale": false,
-   "taille_moyenne_listes": 34.0
-  },
-  {
-   "question_id": "47025",
-   "titre": "Will any North American country have a CDC travel advisory issued in December 2026?",
-   "jour": "2026-12-02",
+   "id": "polymarket:0x190ac165e768e2f4169e79874d7671edd551c4c0a6ab4d4f07f16a2cae903f3b",
+   "jour": "2026-08-30",
    "noms": [
-    "north american"
+    "left",
+    "sachsen-anhalt"
    ],
    "trouves": [],
    "calendrier": [],
    "reussite": false,
    "reussite_calendrier": false,
    "reussite_totale": false,
-   "taille_moyenne_listes": 37.285714285714285
+   "taille_moyenne_listes": 0.0
   },
   {
-   "question_id": "47026",
-   "titre": "Will the Fed raise its median projection for the year-end 2027 federal funds rate above 4.3% before December 10, 2026?",
-   "jour": "2026-12-02",
+   "id": "polymarket:0x1ad95f1438bee633474739d466621d9c57dccb6ae971a39fa6d38313c915769b",
+   "jour": "2026-08-30",
+   "noms": [
+    "just russia",
+    "leningrad oblast parliament"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Tver Oblast gubernatorial election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x1b56e46dba9e7b2bf93db18e7a79de3f97037314a46f8ebc93b541ae5f396200",
+   "jour": "2026-08-30",
    "noms": [],
    "trouves": [],
    "calendrier": [
@@ -280,44 +383,4640 @@
    "reussite": false,
    "reussite_calendrier": true,
    "reussite_totale": true,
-   "taille_moyenne_listes": 37.285714285714285
+   "taille_moyenne_listes": 0.0
   },
   {
-   "question_id": "47075",
-   "titre": "Will the price of regular unleaded gas in the U.S. fall below $3.40 a gallon before Christmas 2026, according to AAA?",
-   "jour": "2026-12-04",
+   "id": "polymarket:0x1d4d4b7b17f1649e5a902a91992476263b1be640df547540cf2954bd00df4df8",
+   "jour": "2026-08-30",
    "noms": [
-    "christmas"
+    "pete fry",
+    "vancouver"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x2f112a1cd954debe3438caac411ca4395cc53be0e1580a5802ab42618b94aff7",
+   "jour": "2026-08-30",
+   "noms": [
+    "every region",
+    "russia elections",
+    "united russia wins"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x34918035a590555ba1fb1d6a019d766ab6e557d63e7f3140b63b4550eee7f417",
+   "jour": "2026-08-30",
+   "noms": [
+    "democrats",
+    "texas senate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x485662cfac30967d8103557e16a77cfaca40096182d4cc470f07b5ef01f1ff0e",
+   "jour": "2026-08-30",
+   "noms": [
+    "katharina pötter",
+    "osnabrück"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x4ba91369e8319cd3a3d54681eb07ff19a9afd5ebcdb179867f560866e736fe67",
+   "jour": "2026-08-30",
+   "noms": [
+    "douglas ruas",
+    "governor",
+    "janeiro"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x4d79d3068bdc6bbb2101462561d64c54773947d9c776d1ad637655c60ecbe5b9",
+   "jour": "2026-08-30",
+   "noms": [
+    "democratic house"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x524ce344b80a160c237d91a33efdd8b82468b0dc0d33f60d500f8bf69b80b8bb",
+   "jour": "2026-08-30",
+   "noms": [
+    "iran",
+    "israel"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x5418339990df624d3dab616d24b999b1b2adc81d5188c3291c4abcba3edd3e52",
+   "jour": "2026-08-30",
+   "noms": [
+    "moroccan"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Moroccan general election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x55937e321733f53af84a7c74884fc86801b97def5b14be888250e7d5057f4be8",
+   "jour": "2026-08-30",
+   "noms": [
+    "high",
+    "wti crude"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x574baadddd5ff73355480351a6b067f762d4ad18ffdd619aa99253820b691845",
+   "jour": "2026-08-30",
+   "noms": [
+    "kareem allam",
+    "vancouver"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x58d5cc2bf06a3289b127049239aee051f3b941f219efebbca02d3f50f0eb2a64",
+   "jour": "2026-08-30",
+   "noms": [
+    "magdalena andersson",
+    "prime minister",
+    "sweden"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x5d02cb8ef8fe6c50dd2d58283dfe5742b4f13cfa5acbaa4b75dc25a438c6594d",
+   "jour": "2026-08-30",
+   "noms": [
+    "benjamin netanyahu",
+    "york city"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x5d52fd8e215a7ac609d4af5da9dcf752e9e6b4fc2b47482c246d51c8aa8e9280",
+   "jour": "2026-08-30",
+   "noms": [
+    "ny-02 house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x6c8bc8cd9b2d64358ad995ccee8e998cf0f81a89c4be0b8e51eadf09c6be60ba",
+   "jour": "2026-08-30",
+   "noms": [
+    "bitcoin"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x707ca13ce9038662dcea98e2b87ffceb55c7dbe6c73a864a3ad04c1d6716f5ee",
+   "jour": "2026-08-30",
+   "noms": [
+    "acm neto",
+    "bahia"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Tver Oblast gubernatorial election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x71c05b735300b6087ff5588bcc7e83fecf009293d794f613c63c92ea8a16fb2b",
+   "jour": "2026-08-30",
+   "noms": [
+    "georgia",
+    "republicans"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x83030b249525db4c0bcd83a915776442f4ea32d2fba10825fca4abeb51512d8f",
+   "jour": "2026-08-30",
+   "noms": [
+    "brazilian",
+    "renan santos"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Brazilian general election",
+    "2026 Brazilian parliamentary election",
+    "2026 Brazilian presidential election",
+    "first round of Brazilian presidential election, 2026"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x8cf6dcc31f5f65f4fb329fe4d24fcac0ae56e824253937fa4861c450a0c0f1e6",
+   "jour": "2026-08-30",
+   "noms": [
+    "gabriel azevedo",
+    "minas gerais"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Tver Oblast gubernatorial election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x93897d7b3c157488d634a23c538b6540a181a91e249c863df9b0b0a8fab65405",
+   "jour": "2026-08-30",
+   "noms": [
+    "brazilian",
+    "pablo marçal"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Brazilian general election",
+    "2026 Brazilian parliamentary election",
+    "2026 Brazilian presidential election",
+    "first round of Brazilian presidential election, 2026"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x987353ac24f5e3164099f2d24d52a8ceae44a7c308986f9d67d69c80f7657b31",
+   "jour": "2026-08-30",
+   "noms": [
+    "democratic party",
+    "va-11 house"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x9a3ff64dc7b27e7f084e9e87a23bd02d5299fd102108f370a58fcbac51963dc4",
+   "jour": "2026-08-30",
+   "noms": [
+    "wti crude"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xa74ddc3ce66416b679703e087afd5d2047a58a2974d7730cab76a0176eda6933",
+   "jour": "2026-08-30",
+   "noms": [
+    "democratic party",
+    "nc-03 house"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xad485c0cfb6058e791ffd719ee3a99bf8ea241975704b5960041ec0fe017dadf",
+   "jour": "2026-08-30",
+   "noms": [
+    "sachsen-anhalt"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xb120cb1c26ad4568844f8e7ee7a91487d5cf4d246fd40410c1f3d4061bfd3587",
+   "jour": "2026-08-30",
+   "noms": [
+    "alaska",
+    "tom begich"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xbb9450c639a6cff45852a72f736ad87bd7937bb6c32a5188951c384044db7a3e",
+   "jour": "2026-08-30",
+   "noms": [
+    "cleitinho azevedo",
+    "minas gerais"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Tver Oblast gubernatorial election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xc0986d59c913ffbf40a94966e77829ecffe3e0e5bb287713bce5715841409031",
+   "jour": "2026-08-30",
+   "noms": [
+    "left party",
+    "swedish"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Swedish general election",
+    "2026 Swedish local elections"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xc2b70578ae7eb69410a2308fe40baa136b070f23ea5bbdcdf68ecf163f543706",
+   "jour": "2026-08-30",
+   "noms": [
+    "tyumen oblast parliament",
+    "united russia"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Tver Oblast gubernatorial election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xc3d5708780de5528998aeb53ca90e7ade64804f9f2386392a681435d5c42b44d",
+   "jour": "2026-08-30",
+   "noms": [
+    "iran",
+    "israel"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xc4aaf626324e7fb7c855e5190336de1ecae44fcb77a3e13a962cff0420478827",
+   "jour": "2026-08-30",
+   "noms": [
+    "mark sutcliffe",
+    "ottawa"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xcf4cf0cf9882b50018054826d561f688e319e6e51de956437fa6dbf642696a40",
+   "jour": "2026-08-30",
+   "noms": [
+    "carlos alcaraz",
+    "men's us open"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xd63e1e2db811ba09972cbac9810edcca72ffdc1d195c03547ac0be2fb7a3c3d7",
+   "jour": "2026-08-30",
+   "noms": [
+    "israeli",
+    "likud"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xf2370dfdc94d70a4e503ac3e2cf2f4c0e8de1aeebf98e872a55200cdddfe8dfc",
+   "jour": "2026-08-30",
+   "noms": [
+    "brazilian chamber",
+    "deputies",
+    "federação união",
+    "progressista"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Brazilian general election",
+    "2026 Brazilian parliamentary election",
+    "2026 Brazilian presidential election",
+    "first round of Brazilian presidential election, 2026",
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xf5ecb2721c35e4f94fdeab3a4c79fce590a2275301c35843f83cfb14cbb57f14",
+   "jour": "2026-08-30",
+   "noms": [
+    "brazilian chamber",
+    "deputies",
+    "partido liberal"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Brazilian general election",
+    "2026 Brazilian parliamentary election",
+    "2026 Brazilian presidential election",
+    "first round of Brazilian presidential election, 2026"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xf9c12aa09c5317d1cf8d26d0dc100a69ecf70e5132e81ef078d5336f63923b5e",
+   "jour": "2026-08-30",
+   "noms": [
+    "china"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "China CPI inflation",
+    "China PPI producer prices",
+    "economie_nationale",
+    "immobilier",
+    "investissement",
+    "pmi",
+    "prix_logements",
+    "production_industrielle",
+    "profits_industriels",
+    "ventes_detail"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xfee11055c350d06a6165f39cee89aed0614bfb8dc121cafe6ac1a9a56ce60592",
+   "jour": "2026-08-30",
+   "noms": [
+    "brand day",
+    "spider-man"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xffc0030fa887b259b313f7a695e34ce8776fdf1b674d1d7812f0e31782c3aca0",
+   "jour": "2026-08-30",
+   "noms": [
+    "alabama senate",
+    "democrats"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:0N8CI06Shc",
+   "jour": "2026-09-13",
+   "noms": [
+    "cuba"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:0g05Ecq2Ug",
+   "jour": "2026-09-13",
+   "noms": [
+    "russia"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:298PNt22sn",
+   "jour": "2026-09-13",
+   "noms": [
+    "satoshi nakamoto",
+    "tyler cowen’s"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:6pqRtydqtP",
+   "jour": "2026-09-13",
+   "noms": [
+    "brand day",
+    "spider-man"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:8kCGUb6xSK9crajdUeSI",
+   "jour": "2026-09-13",
+   "noms": [
+    "starship"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "first round of Brazilian presidential election, 2026"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:AUzQClL5qt",
+   "jour": "2026-09-13",
+   "noms": [
+    "manifold"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:Bn76fB9rYXMkHsbCs9kZ",
+   "jour": "2026-09-13",
+   "noms": [
+    "if trump"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:F4AeJGXDXGFbuZoH59g3",
+   "jour": "2026-09-13",
+   "noms": [
+    "grand theft auto"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "first round of Brazilian presidential election, 2026"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:IUgtSpszNS",
+   "jour": "2026-09-13",
+   "noms": [
+    "trump"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:OuQIQtgL0g",
+   "jour": "2026-09-13",
+   "noms": [],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:UsyCqAyEpP",
+   "jour": "2026-09-13",
+   "noms": [
+    "donbass",
+    "russia"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:a86n8pc6e3",
+   "jour": "2026-09-13",
+   "noms": [
+    "governor",
+    "ohio",
+    "vivek ramaswamy"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:cSAh00sC2d",
+   "jour": "2026-09-13",
+   "noms": [
+    "xi jinping"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:dtdu9gymzw",
+   "jour": "2026-09-13",
+   "noms": [
+    "recursively self improving"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:fYfgW6xkIVZFhDiKpZ1m",
+   "jour": "2026-09-13",
+   "noms": [
+    "northern cyprus",
+    "turkey"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:h8tQQ9PRsC",
+   "jour": "2026-09-13",
+   "noms": [
+    "starship"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:n9CLPpszd6",
+   "jour": "2026-09-13",
+   "noms": [
+    "kanye west",
+    "petersburg"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:ojsc11z8cq",
+   "jour": "2026-09-13",
+   "noms": [
+    "fide",
+    "magnus carlsen"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:ppPhqSSddu",
+   "jour": "2026-09-13",
+   "noms": [
+    "navier-stokes"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:spuyq56Py5",
+   "jour": "2026-09-13",
+   "noms": [
+    "builds",
+    "if anyone"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:tuzhIR9Qh8",
+   "jour": "2026-09-13",
+   "noms": [
+    "dems",
+    "if trump",
+    "iran",
+    "senate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:uISNlAqC2E",
+   "jour": "2026-09-13",
+   "noms": [
+    "house",
+    "republicans"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x052776dbb92aa02fdb1f21a415a52cc422f2fd996eda91f717a1d7e1a751b633",
+   "jour": "2026-09-13",
+   "noms": [
+    "israel",
+    "lebanon"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x0fd58b8cc096471f4b61488308ac5532ed360971af2ed98b20edca6375beda59",
+   "jour": "2026-09-13",
+   "noms": [
+    "brazilian senate",
+    "progressistas"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Brazilian general election",
+    "2026 Brazilian parliamentary election",
+    "2026 Brazilian presidential election",
+    "first round of Brazilian presidential election, 2026"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x1239389645c8a73b170b78ef3a83d69b6cf1d2711d412829ea8836660b08fc93",
+   "jour": "2026-09-13",
+   "noms": [
+    "bitcoin"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x1295040186326703b63b9c7d719f8c5bb88ee6fa9672e3924f90ef74ee7b0459",
+   "jour": "2026-09-13",
+   "noms": [
+    "olivia chow",
+    "toronto"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x12dc2b61723b2a54fc1947a307389b5f32038e7a29a0e936ad1fe410b969d06a",
+   "jour": "2026-09-13",
+   "noms": [
+    "ballon",
+    "harry kane"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x1572a7888f388ba02102e118f7829cf151f5e961d63e8ed9be8ce55d882512a4",
+   "jour": "2026-09-13",
+   "noms": [
+    "gaguim",
+    "tocantins senate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x1a01bf78f56a507fcb666d564d8c8b91b0750679163ed6e96746102c9b7d285d",
+   "jour": "2026-09-13",
+   "noms": [
+    "brazilian",
+    "flávio bolsonaro"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Brazilian general election",
+    "2026 Brazilian parliamentary election",
+    "2026 Brazilian presidential election",
+    "first round of Brazilian presidential election, 2026"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x27530b14f2a2cf4e69103b658c6357d55e5068d433689d725ed8718cb61d5513",
+   "jour": "2026-09-13",
+   "noms": [
+    "democratic party",
+    "il-09 house"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x2df4a16c84f992f8406eff2e8485ba4ec066e1f28826eeb39854c7f9f2af773c",
+   "jour": "2026-09-13",
+   "noms": [
+    "mecklenburg-vorpommern"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x2f112a1cd954debe3438caac411ca4395cc53be0e1580a5802ab42618b94aff7",
+   "jour": "2026-09-13",
+   "noms": [
+    "every region",
+    "russia elections",
+    "united russia wins"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x34e779bcb09867f7a5e1a90f69e469dd18bc8e8050a50bc71a174125eec569da",
+   "jour": "2026-09-13",
+   "noms": [
+    "daniel vilela",
+    "goiás",
+    "governor"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x3649766b9526d335382f7c5e5797f7d78a2a552d81193461ffc3f90c22fb6022",
+   "jour": "2026-09-13",
+   "noms": [
+    "russian"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Russian legislative election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x502a94e5c525766d5ee7f16c6568131ba1b2cbadb69c703af05a6ef00336ed64",
+   "jour": "2026-09-13",
+   "noms": [
+    "russian",
+    "united russia"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Russian legislative election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x5f6dd73dbfb47119fbbd86be3e5bade018e6f5b6b6212839c948e4febe2e6020",
+   "jour": "2026-09-13",
+   "noms": [
+    "andré moura",
+    "sergipe senate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x6114306f724135bd1db2f5f3169386decf18f618653c196ef0a6c1afd27f4c73",
+   "jour": "2026-09-13",
+   "noms": [
+    "brazilian",
+    "flávio bolsonaro"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Brazilian general election",
+    "2026 Brazilian parliamentary election",
+    "2026 Brazilian presidential election",
+    "first round of Brazilian presidential election, 2026"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x741bb46008b72234857c5118c8365ab3c2f69dbf28b30b59de04f173b8a778de",
+   "jour": "2026-09-13",
+   "noms": [
+    "alaska senate",
+    "dan sullivan"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x749d8eccbc0a99447e71fc5e40a0096842774bef4d5c8838b8adb39af068b3cb",
+   "jour": "2026-09-13",
+   "noms": [
+    "los angeles dodgers",
+    "world series"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x789e15c2a1581b37deaabb5fa555d0d8dbfba11b46424c65cd42e73cfe722eaa",
+   "jour": "2026-09-13",
+   "noms": [
+    "al-02 house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x7b2fbaa6995a068aae8fb08a44f406297f50ce738b34afb3d18fda96ae23643a",
+   "jour": "2026-09-13",
+   "noms": [
+    "augusto cury",
+    "brazilian"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Brazilian general election",
+    "2026 Brazilian parliamentary election",
+    "2026 Brazilian presidential election",
+    "first round of Brazilian presidential election, 2026"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x876506d8b2bd7a0d3fa4fe18c024eee6e1dd81ee24c26795dadd6cfe4a7b5d0d",
+   "jour": "2026-09-13",
+   "noms": [],
+   "trouves": [],
+   "calendrier": [
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x91a003371cb96dc30511f883052d6b5957d9f099f02704f9838523a260dd1162",
+   "jour": "2026-09-13",
+   "noms": [
+    "anthropic's",
+    "high"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x9208a65d5782c80ee0c212fc31450164f7f4339e1fb84b26f41e9ae2b3533b26",
+   "jour": "2026-09-13",
+   "noms": [
+    "browns",
+    "steelers"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x950e0c243880f9cbbaf1e73e50cf14fe11e851fbb778b9ef5d2be1e9c87a3abe",
+   "jour": "2026-09-13",
+   "noms": [
+    "fl-18 house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x9609afdf2797a714eec0b2ce089f9460e4597fcb1377193f78df5c2316bb63c0",
+   "jour": "2026-09-13",
+   "noms": [
+    "governor",
+    "pará",
+    "éder mauro"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x968a1a79e001d49fa3ee1429e3b95eb01797587740f86d4e6becf3ab1b275bfb",
+   "jour": "2026-09-13",
+   "noms": [
+    "democrats",
+    "ohio senate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x988e8c8f6e048dc5d1780da3945e7f0b7ea4e015f670b338e1a87b8ad1e85052",
+   "jour": "2026-09-13",
+   "noms": [
+    "capitão contar",
+    "mato grosso",
+    "sul senate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x9c7b2500bf511842e49dbf24b04c246773da24296c292c3c4c5d29b7569f62c6",
+   "jour": "2026-09-13",
+   "noms": [
+    "xi jinping"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0x9e238daa4cc2b89379314f5c1873e3c0d07d26bf2eb69a3d618a7b5d13b165a0",
+   "jour": "2026-09-13",
+   "noms": [
+    "philadelphia phillies",
+    "world series"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xa0fb701d8d9c8cc22e7c71039e8141c8138f27acb3d1bcf2ac18f90ffc4ab270",
+   "jour": "2026-09-13",
+   "noms": [
+    "mn-04 house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xa2739ba4bc05fe9791b3a3e437104254625ed5a8e9b43f96aef4255e1757e618",
+   "jour": "2026-09-13",
+   "noms": [
+    "china",
+    "putin",
+    "trump"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "China CPI inflation",
+    "China PPI producer prices",
+    "economie_nationale",
+    "immobilier",
+    "investissement",
+    "pib_trimestriel",
+    "pmi",
+    "prix_logements",
+    "production_industrielle",
+    "profits_industriels",
+    "revenus_menages",
+    "ventes_detail"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xa3b36b2d6104d34af4e6c6215fc818e43352e78a748fbfb0b85e3a35f71dec9a",
+   "jour": "2026-09-13",
+   "noms": [],
+   "trouves": [],
+   "calendrier": [
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xa9cd0c9ef05fd4d9654ee8d960a84c4d6b68761137484289c89400742b1c98d5",
+   "jour": "2026-09-13",
+   "noms": [
+    "republican party",
+    "tx-23 house"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xb3891d3b59557cedde1dad5c365db1cff8dffb7aa189cf49ac87639af95a2468",
+   "jour": "2026-09-13",
+   "noms": [
+    "maranhão senate",
+    "roseana sarney"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xbdfde2fd2472d48a0b126c360eab593687d87208a0f54a89079680af25007e92",
+   "jour": "2026-09-13",
+   "noms": [
+    "brad bradford",
+    "toronto"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xbf7a9da08326512f76129d4accf9f7d852dbf1cb7dd2c512479ff40c872f5659",
+   "jour": "2026-09-13",
+   "noms": [
+    "chiang wan-an",
+    "taipei mayor"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xc3a509ea6910a7419d0a12cc2edb3cfb24a4fe3e28fc42ae7e0361ec81742ae1",
+   "jour": "2026-09-13",
+   "noms": [
+    "russian"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Russian legislative election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xcb3a9d3ea501b93b752a39ac7f01e6bd5e316f18bbea63ad168302b76d2d0838",
+   "jour": "2026-09-13",
+   "noms": [
+    "minnesota lynx",
+    "wnba finals"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xcede29c8af89d8bd2118088768dcee36736ed43af143e70d59f60d7b365a98ef",
+   "jour": "2026-09-13",
+   "noms": [
+    "china",
+    "lol worlds"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "China CPI inflation",
+    "China PPI producer prices",
+    "economie_nationale",
+    "immobilier",
+    "investissement",
+    "pib_trimestriel",
+    "pmi",
+    "prix_logements",
+    "production_industrielle",
+    "profits_industriels",
+    "revenus_menages",
+    "ventes_detail"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xcee04ba47d02f6c64642369b34193c355f64de1b9ae425c71ea4efef1989d271",
+   "jour": "2026-09-13",
+   "noms": [
+    "iranian"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xd05da9807740aa0f5bc9e9232daabe87a21e5012c19e283abf414f1c1651118b",
+   "jour": "2026-09-13",
+   "noms": [
+    "israeli",
+    "yashar"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xd8dcf41c1c938ffcf4ed95da62baff3c17a102fb56a6fe524db23145213ffef0",
+   "jour": "2026-09-13",
+   "noms": [
+    "communist party",
+    "kprf",
+    "russian",
+    "russian federation"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Russian legislative election",
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xdf9bf27ee5757c55b44b8b9826ddc9ec3a8809aa3278634c45edbb7fc8f1a3e3",
+   "jour": "2026-09-13",
+   "noms": [],
+   "trouves": [],
+   "calendrier": [
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xe25b0be3d538078068d0bf2fd311bfbda4b07be31bee8ac4cdf1a0999d2bf328",
+   "jour": "2026-09-13",
+   "noms": [
+    "democratic party",
+    "fl-26 house"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xe7a464eaf3aa5f378aeb08cef1d23ddb58f75b46aba414e8b66a2a451f168a7d",
+   "jour": "2026-09-13",
+   "noms": [
+    "iran"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xf977348655e4f012efb11a60aea84a0beb43888f21ff3b86f7f8f3868948493f",
+   "jour": "2026-09-13",
+   "noms": [
+    "mecklenburg-vorpommern"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xfa9f31ee9de9bdd91bc6d4729487a7facbc13cb8ca346d8228e8baf231ba6aa5",
+   "jour": "2026-09-13",
+   "noms": [
+    "mateus simões",
+    "minas gerais"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Tver Oblast gubernatorial election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "polymarket:0xff94b7e25f8377d7ad40bbfd172744bec6235b8ffbcaa1f276ec5465191b2216",
+   "jour": "2026-09-13",
+   "noms": [
+    "bitcoin"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.0
+  },
+  {
+   "id": "manifold:0N8CI06Shc",
+   "jour": "2026-09-27",
+   "noms": [
+    "cuba"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:0g05Ecq2Ug",
+   "jour": "2026-09-27",
+   "noms": [
+    "russia"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:298PNt22sn",
+   "jour": "2026-09-27",
+   "noms": [
+    "satoshi nakamoto",
+    "tyler cowen’s"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:2lZdlsyUPh",
+   "jour": "2026-09-27",
+   "noms": [
+    "democrats",
+    "house",
+    "senate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:669hZEhLlN",
+   "jour": "2026-09-27",
+   "noms": [
+    "democrats",
+    "hormuz",
+    "house",
+    "midterms",
+    "senate",
+    "strait"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:AUzQClL5qt",
+   "jour": "2026-09-27",
+   "noms": [
+    "manifold"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:Bn76fB9rYXMkHsbCs9kZ",
+   "jour": "2026-09-27",
+   "noms": [
+    "if trump"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:IUgtSpszNS",
+   "jour": "2026-09-27",
+   "noms": [
+    "trump"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:L0Z26cRAUt",
+   "jour": "2026-09-27",
+   "noms": [
+    "dodgers",
+    "los angeles",
+    "world series"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Los Angeles County Board of Supervisors election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:OuQIQtgL0g",
+   "jour": "2026-09-27",
+   "noms": [],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:PO5OBxubHj2GxUhgllFO",
+   "jour": "2026-09-27",
+   "noms": [
+    "billboard hot"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Los Angeles County Board of Supervisors election",
+    "2026 Louisiana Board of Elementary and Secondary Education special election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:RNNyu8l9Q2",
+   "jour": "2026-09-27",
+   "noms": [
+    "gta vi"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:RRIL6C0OQ2",
+   "jour": "2026-09-27",
+   "noms": [
+    "doge dividend"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:SyhgEZC68s",
+   "jour": "2026-09-27",
+   "noms": [
+    "democrats",
+    "texas senate election"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Texas lieutenant gubernatorial election",
+    "2026 United States House of Representatives elections in Texas"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:ULun8EOAAn",
+   "jour": "2026-09-27",
+   "noms": [
+    "alaska's senate",
+    "dan sullivan"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:UsyCqAyEpP",
+   "jour": "2026-09-27",
+   "noms": [
+    "donbass",
+    "russia"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:ZhSyLhtQ0Q",
+   "jour": "2026-09-27",
+   "noms": [
+    "microsoft",
+    "microsoft office"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:a86n8pc6e3",
+   "jour": "2026-09-27",
+   "noms": [
+    "governor",
+    "ohio",
+    "vivek ramaswamy"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:cSAh00sC2d",
+   "jour": "2026-09-27",
+   "noms": [
+    "xi jinping"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:dSaVvMLpLbwaLLUGfGfK",
+   "jour": "2026-09-27",
+   "noms": [
+    "china",
+    "taiwan"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "China CPI inflation",
+    "China PPI producer prices",
+    "economie_nationale",
+    "immobilier",
+    "investissement",
+    "pib_trimestriel",
+    "pmi",
+    "prix_logements",
+    "production_industrielle",
+    "profits_industriels",
+    "revenus_menages",
+    "ventes_detail"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:dtdu9gymzw",
+   "jour": "2026-09-27",
+   "noms": [
+    "recursively self improving"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:h8tQQ9PRsC",
+   "jour": "2026-09-27",
+   "noms": [
+    "starship"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:n2E2I0I6cS",
+   "jour": "2026-09-27",
+   "noms": [
+    "abdul el",
+    "michigan",
+    "sayed"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Michigan Proposal 1"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:n9CLPpszd6",
+   "jour": "2026-09-27",
+   "noms": [
+    "kanye west",
+    "petersburg"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:nRR5QEzdzZ",
+   "jour": "2026-09-27",
+   "noms": [
+    "auto",
+    "grand theft"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:ojsc11z8cq",
+   "jour": "2026-09-27",
+   "noms": [
+    "fide",
+    "magnus carlsen"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:pqQ5l2lCAn",
+   "jour": "2026-09-27",
+   "noms": [
+    "google's",
+    "nvidia's"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:s6IEnP0Ig8",
+   "jour": "2026-09-27",
+   "noms": [
+    "democrats",
+    "house",
+    "representatives"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Hawaii House of Representatives election in the 14th district",
+    "2026 Rhode Island House of Representatives election",
+    "2026 United States House of Representatives election in the United States Virgin Islands",
+    "2026 United States House of Representatives elections in Texas",
+    "2026 Utah House of Representatives election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:sRZh88Suty",
+   "jour": "2026-09-27",
+   "noms": [
+    "anthropic ipo"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:tuzhIR9Qh8",
+   "jour": "2026-09-27",
+   "noms": [
+    "dems",
+    "if trump",
+    "iran",
+    "senate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:uISNlAqC2E",
+   "jour": "2026-09-27",
+   "noms": [
+    "house",
+    "republicans"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:yAA259LCdu",
+   "jour": "2026-09-27",
+   "noms": [
+    "anthropic",
+    "navier-stokes millennium"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x010f3f24ab463669b4d3dee775864db64b2441f8fa7a34725765ff0d7c667ec8",
+   "jour": "2026-09-27",
+   "noms": [
+    "ken sim",
+    "vancouver"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x096f26b2abcfde3ee7863e7916ca17682522715f7631debd4878a43ee6c797a9",
+   "jour": "2026-09-27",
+   "noms": [
+    "democrats"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x0eda21c8b5651dba9fd69aad361e9d01481965e94241ac438486a16dab181344",
+   "jour": "2026-09-27",
+   "noms": [
+    "az-01 house",
+    "democratic party"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x161a3a8957e8806beca905232081e27318688c51fc8c83d1a230ce97b7645e3e",
+   "jour": "2026-09-27",
+   "noms": [
+    "governor",
+    "hana ghassan",
+    "pará"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x183c66ad40044a23ac069e3ac5c01681de5e6cb7a04f421c829407e25109f1e2",
+   "jour": "2026-09-27",
+   "noms": [
+    "gemini"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x1a01bf78f56a507fcb666d564d8c8b91b0750679163ed6e96746102c9b7d285d",
+   "jour": "2026-09-27",
+   "noms": [
+    "brazilian",
+    "flávio bolsonaro"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Brazilian general election",
+    "2026 Brazilian parliamentary election",
+    "2026 Brazilian presidential election",
+    "first round of Brazilian presidential election, 2026",
+    "second round of Brazilian presidential election, 2022"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x263798ad059918aefd39d9d81ac1499de2614c3673758c1d3bc917dd76d3930d",
+   "jour": "2026-09-27",
+   "noms": [
+    "il-03 house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x38a1025bfc56539ed1ff8fdd468283d55cf9002412decd61aa8d6c578c7d01a2",
+   "jour": "2026-09-27",
+   "noms": [
+    "iowa senate",
+    "republicans"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x3cb06270073639b93774e844b0cb35ac24d51d2fb6ced666401c817618b5c4e2",
+   "jour": "2026-09-27",
+   "noms": [
+    "brazil",
+    "flavio bolsonaro"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "first round of Brazilian presidential election, 2026"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x44c5931b48c0985eddbf51b6a766a7622a66045436cc9d66eda6149881f6de96",
+   "jour": "2026-09-27",
+   "noms": [
+    "us-canada"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x44dbb8bf87924f72315532b9faffc1857fa3a9a0383fd3c01aa2f38d2eac37a2",
+   "jour": "2026-09-27",
+   "noms": [],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x44f4b07cccdb47f7f9a0a8213d72b4402167810e662ec25b34d6ccc4a84347bf",
+   "jour": "2026-09-27",
+   "noms": [
+    "rio grande",
+    "sanderson",
+    "sul senate"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "second round of Brazilian presidential election, 2022"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x537df24dbae425e973a421983b6ee570d582cac06b5fdbebef099d3d07913985",
+   "jour": "2026-09-27",
+   "noms": [
+    "anthropic"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x538ad2df74cdacae4dd049e16c529921f3d09f10e89400b9f17d970ea4200099",
+   "jour": "2026-09-27",
+   "noms": [
+    "american league championship",
+    "rays",
+    "series",
+    "tampa bay"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x5409d82d3c06c5fc6588b0ab6cbf28e6a0ba31d7e8f75f586b4b5e9b4fdb8f70",
+   "jour": "2026-09-27",
+   "noms": [
+    "republican party",
+    "va-02 house"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x58c94dd67c4848dd7313ef0c349d04ccb98b7ac69cab85bcdee99ccef4bd668f",
+   "jour": "2026-09-27",
+   "noms": [
+    "cardinals",
+    "rams"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x58d5cc2bf06a3289b127049239aee051f3b941f219efebbca02d3f50f0eb2a64",
+   "jour": "2026-09-27",
+   "noms": [
+    "magdalena andersson",
+    "prime minister",
+    "sweden"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x5e460d226d35c34c2922af0b4993a8ddf881332fe06039e321eaee9ae85c21f1",
+   "jour": "2026-09-27",
+   "noms": [
+    "andré",
+    "prado",
+    "são paulo senate"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "second round of Brazilian presidential election, 2022"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x61034413681fd41ffa301df1d1b9d530b0011ec756f526f9de7d21799b27c825",
+   "jour": "2026-09-27",
+   "noms": [
+    "paul st-pierre",
+    "plamondon",
+    "premier",
+    "quebec"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x6114306f724135bd1db2f5f3169386decf18f618653c196ef0a6c1afd27f4c73",
+   "jour": "2026-09-27",
+   "noms": [
+    "brazilian",
+    "flávio bolsonaro"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Brazilian general election",
+    "2026 Brazilian parliamentary election",
+    "2026 Brazilian presidential election",
+    "first round of Brazilian presidential election, 2026",
+    "second round of Brazilian presidential election, 2022"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x65a44e63c8bfc6e95ec4c86b81119ced0266f52e9db71c068babb6f374cba05d",
+   "jour": "2026-09-27",
+   "noms": [
+    "mario colberth",
+    "reyna rodríguez",
+    "trujillo"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x6f04e616ffd50454ef05e49c23098c3f1d2fbd5bc154cb2f240660df8290aa73",
+   "jour": "2026-09-27",
+   "noms": [
+    "strc"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x707dd8bd283b72a13ec9cf79b18b6238744a9250a8e5e18d9cab9dbbe55db8b2",
+   "jour": "2026-09-27",
+   "noms": [
+    "ga-11 house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x76f5892d4357a7e75c893c98b6739185f1f1d209b699bc67c25fc0c33ee49578",
+   "jour": "2026-09-27",
+   "noms": [
+    "neil saravanamuttoo",
+    "ottawa"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x8018fc7565ce46e53135d17adbbf84ec393088ebbffa3a324214202785cd98c6",
+   "jour": "2026-09-27",
+   "noms": [
+    "in-09 house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x8091d617a6b1a70847d357f59b7d1d303b7599d376ba92729705e233b3716940",
+   "jour": "2026-09-27",
+   "noms": [
+    "anthropic"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x826627a9999b7cd394a6f87eda719c0cdc9ded29704cb63e3929c24b2f20240f",
+   "jour": "2026-09-27",
+   "noms": [
+    "eduardo paes",
+    "governor",
+    "janeiro"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x98c266979031b3ee6c87ea5b8b671be0e242e13f9be4c123ff2c21ef46ff62c3",
+   "jour": "2026-09-27",
+   "noms": [
+    "worlds"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x9c23f0b0eaa01a8633b553e21dc7494f207a091c279cde33046c687dd03513c5",
+   "jour": "2026-09-27",
+   "noms": [
+    "democratic party",
+    "ma-04 house"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xb19b5b1042c0af0204a1da85b8b2e0df4859d7534e26ca0e4e10e6e5cc8bfb37",
+   "jour": "2026-09-27",
+   "noms": [
+    "lionel messi",
+    "mls golden boot"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xbb9450c639a6cff45852a72f736ad87bd7937bb6c32a5188951c384044db7a3e",
+   "jour": "2026-09-27",
+   "noms": [
+    "cleitinho azevedo",
+    "minas gerais"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Northern Mariana Islands gubernatorial election",
+    "2026 Texas lieutenant gubernatorial election",
+    "2026 Tver Oblast gubernatorial election",
+    "2026 United States Virgin Islands gubernatorial election",
+    "2026 United States gubernatorial elections"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xbc6530ac376b0e2f5bc07bc1c34884295d378fd694383a36714b85350520ab12",
+   "jour": "2026-09-27",
+   "noms": [
+    "ia-02 house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xc3e3cdca0347d289129169eb6b030784dfce7dec02e08bf836e530c12a055141",
+   "jour": "2026-09-27",
+   "noms": [
+    "david",
+    "delegado andré",
+    "sergipe senate"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "second round of Brazilian presidential election, 2022"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xcf18499f0f41d354b9eb2a7f2d7d900efdda2ac535c2341c2d44e3dab3d811a1",
+   "jour": "2026-09-27",
+   "noms": [
+    "fl-28 house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xd15f77a921a1c8f807ce2c53a5c24a60876ed383c429445cd7f380a5ec8fe9ea",
+   "jour": "2026-09-27",
+   "noms": [],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xda4a7d85a3c1abaf52bb4dd561d45c1cb33e7f76f76a21069a0d10d4668aefa6",
+   "jour": "2026-09-27",
+   "noms": [
+    "aleksandar vučić",
+    "serbian",
+    "united serbia"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Serbian parliamentary election",
+    "2026 United States House of Representatives election in the United States Virgin Islands",
+    "2026 United States House of Representatives elections in Texas",
+    "2026 United States Senate election in Arkansas",
+    "2026 United States Senate election in Montana",
+    "2026 United States Senate election in South Dakota",
+    "2026 United States Senate elections",
+    "2026 United States Virgin Islands general election",
+    "2026 United States Virgin Islands gubernatorial election",
+    "2026 United States Virgin Islands legislative election",
+    "2026 United States elections",
+    "2026 United States gubernatorial elections"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xed4fd09a24f20a3afc1d722ace811fffff3cffd9a56a3fbffc47f4d3d47a88ed",
+   "jour": "2026-09-27",
+   "noms": [
+    "blue"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xee84f81ac4694cf2fdbbdeb293438f97143a6b35b7178bcfbbb097c494aae1c4",
+   "jour": "2026-09-27",
+   "noms": [
+    "house",
+    "republicans",
+    "senate"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xf19d6b617a3c6382448444824b42ba172be2d88b8a1491f7dfc7be6327e510a1",
+   "jour": "2026-09-27",
+   "noms": [
+    "brazil",
+    "lula"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "first round of Brazilian presidential election, 2026"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xf2370dfdc94d70a4e503ac3e2cf2f4c0e8de1aeebf98e872a55200cdddfe8dfc",
+   "jour": "2026-09-27",
+   "noms": [
+    "brazilian chamber",
+    "deputies",
+    "federação união",
+    "progressista"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Brazilian general election",
+    "2026 Brazilian parliamentary election",
+    "2026 Brazilian presidential election",
+    "first round of Brazilian presidential election, 2026",
+    "réunion du FOMC (Réserve fédérale)",
+    "second round of Brazilian presidential election, 2022"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xfba1944e3a766b128d79d1c344e6b87bbbcd422a9eebe8a2111d4cf97262f238",
+   "jour": "2026-09-27",
+   "noms": [
+    "russia-ukraine"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xff94b7e25f8377d7ad40bbfd172744bec6235b8ffbcaa1f276ec5465191b2216",
+   "jour": "2026-09-27",
+   "noms": [
+    "bitcoin"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x0c56e5dfd8a9716cdd20ab789d72883a7a87bb732eeec55186cb636460db7edc",
+   "jour": "2026-10-11",
+   "noms": [
+    "cheng chao-fang",
+    "hsinchu county magistrate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x13020efe51380a9c239edc3fff72de8403eca48d4a5e377d37ecaaf1768e1495",
+   "jour": "2026-10-11",
+   "noms": [
+    "kamala state",
+    "reps",
+    "senate seat",
+    "state",
+    "trump"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x15ddba100cf49043ada06a98d63ac221cdca86da873485dcca72c174cb9cc300",
+   "jour": "2026-10-11",
+   "noms": [
+    "putin",
+    "trump"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x162e356bfab7ad18fe4e3029d5811d9a95fce95d93858b42924a3b9ffbcf1a93",
+   "jour": "2026-10-11",
+   "noms": [
+    "spanish"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x1a8fadca151b214722192338aa6ea3ec4122902576fb4192d7f6da3dd3a8f9ec",
+   "jour": "2026-10-11",
+   "noms": [
+    "pa-07 house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x1e7ae690a400d22172fa951b2350f399169b6c61a1a61b7b82ff9b37b6abf242",
+   "jour": "2026-10-11",
+   "noms": [
+    "ann kao",
+    "hsinchu city mayor"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x1fcd3ae1354548976caa4e7a6185ef2be6226c33388454c6f1467a07788e5546",
+   "jour": "2026-10-11",
+   "noms": [
+    "chuck schumer",
+    "leader",
+    "us senate minority"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x26204bf09dffb4ef6f231b4da167464f4bdc1fcd5d05251e5f97678bb852bab5",
+   "jour": "2026-10-11",
+   "noms": [
+    "ky-06 house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x27125b38c94335d4f4fe770a94c285758cff76279a29b337f6e1f352d7eefee1",
+   "jour": "2026-10-11",
+   "noms": [
+    "arizona",
+    "democrats",
+    "house"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Arizona Secretary of State election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x2bfd658e7b304060c39d6739dd394427fadaddb51c0b0b0503bd1e2659bbf262",
+   "jour": "2026-10-11",
+   "noms": [
+    "chung tung-chin",
+    "miaoli county magistrate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x32c382ed92a2e6d7e6ea07e2f72052c8b15fe9b4226730600d5be8b01433eb5d",
+   "jour": "2026-10-11",
+   "noms": [
+    "rhode island",
+    "senator"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Rhode Island House of Representatives election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x39c39e8299ee7dfd327025b564febd9a581692a93f0e07742898c6cd638a1ad7",
+   "jour": "2026-10-11",
+   "noms": [
+    "democratic party",
+    "mn-04 house"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x3e99612283f8182aefc17bbb51087f43c423608e2e0b2196a1512e145160a648",
+   "jour": "2026-10-11",
+   "noms": [
+    "chen ting-fei",
+    "tainan mayor"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x4f1fefaa7c8d7ecedab0fd6c9a2e5959f563146335cc1c4afa0a89a02b39dd8f",
+   "jour": "2026-10-11",
+   "noms": [
+    "green party",
+    "representatives",
+    "zealand",
+    "zealand house"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Hawaii House of Representatives election in the 14th district",
+    "2026 New Zealand general election",
+    "2026 Rhode Island House of Representatives election",
+    "2026 United States House of Representatives election in the United States Virgin Islands",
+    "2026 United States House of Representatives elections in Texas",
+    "2026 Utah House of Representatives election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x4fc8fa3232d953ba415ec7bfc2a494d8a01f7001b2e5c4e07fb4f4e4b931af32",
+   "jour": "2026-10-11",
+   "noms": [
+    "mi-04 house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x4fe71adf78386d9951298231110c9ac427d006e6be5bd9f7550b52076256fdbd",
+   "jour": "2026-10-11",
+   "noms": [
+    "british columbia",
+    "lorne doerkson",
+    "premier"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x50f740162f52bcef8c8035e5b175c7ad6f5230b7ffbed4cbd5733ff93fc91168",
+   "jour": "2026-10-11",
+   "noms": [
+    "trump cabinet"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x51ba92ce68860e45743ad6f6e60a251c83fe50d55ee7fda64b03c5504b37f2be",
+   "jour": "2026-10-11",
+   "noms": [
+    "liberal",
+    "national",
+    "victorian"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x5eb61e7dedb37942b3985e83963df66c3ab6b9ea09f2b51951d456c2a8843d65",
+   "jour": "2026-10-11",
+   "noms": [
+    "budějovice",
+    "dagmar",
+    "mayor",
+    "parmová"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x62bb9d57d8340148046e4e6380c7c3b9f84b6124d8765cde264fb5bd7e28fe4b",
+   "jour": "2026-10-11",
+   "noms": [
+    "jon ossoff democratic"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x6d4ce755aea297d7a5ce8e17612d852363e3aec79e360c4676b49f3c57e3f230",
+   "jour": "2026-10-11",
+   "noms": [
+    "popular",
+    "switzerland’s"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x7906968a07f6e8d52400965cda542cbf7eecad2a01491a70163ee5d8def0a2e0",
+   "jour": "2026-10-11",
+   "noms": [
+    "knesset",
+    "otzma"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x7d8ec7081ebac5b628ea2875a02172359e89954e6390a94a306ea8721a4e9940",
+   "jour": "2026-10-11",
+   "noms": [
+    "democrats",
+    "denton county",
+    "texas senate"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Texas lieutenant gubernatorial election",
+    "2026 United States House of Representatives elections in Texas"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x7df1891d74274da2ae0f2bc66b14eb2cf83e700d1366f3740798863f791d15ba",
+   "jour": "2026-10-11",
+   "noms": [
+    "chen chia-ping",
+    "chiayi city mayor"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x81945f2b085ed850d2270f889f0d22626542d8f3f4acf68d1930b86529a1b8c1",
+   "jour": "2026-10-11",
+   "noms": [
+    "knesset",
+    "ra'am"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x8e8a7a9edef5bee0919f33af66f759c87681f0e6b82d77702de99d9170126b68",
+   "jour": "2026-10-11",
+   "noms": [
+    "al-04 house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x9144a020549bc624bd925f7c6e4e0255b30f47f7f5727433287191fc4087b307",
+   "jour": "2026-10-11",
+   "noms": [
+    "economic party",
+    "knesset",
+    "reservists"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x989e60030a12b3b8c3014ca744df34fce5bc014a803f5a0c717557e11a0a04b8",
+   "jour": "2026-10-11",
+   "noms": [
+    "psoe",
+    "spanish"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x9aba5bf074182d803c1b6a10814497875562ebb1c62483b36d2a305fc49e0792",
+   "jour": "2026-10-11",
+   "noms": [
+    "alaska",
+    "bernadette wilson"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x9da6028526359f1b342620308e871f8479844fb06d7c699dc478a165e39c594d",
+   "jour": "2026-10-11",
+   "noms": [
+    "democratic party",
+    "fl-25 house"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x9f0584a3aff479a3db5a1292f6c50cd37fdc1036ed304a6b2733fb8234b1bfff",
+   "jour": "2026-10-11",
+   "noms": [
+    "chiayi county magistrate",
+    "wu pin-jui"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xa18fbfe719e0241c46be006db9935995384b546ea3a94b425a1a973f604f1c20",
+   "jour": "2026-10-11",
+   "noms": [
+    "mi-05 house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xa89bc5ec9129faa68708cf7cd24f50b6391ee2196547cc495f353915b4bd6680",
+   "jour": "2026-10-11",
+   "noms": [
+    "ca-16 house",
+    "democratic party"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xb00b60bd8636a38909fe71a19bf89b67a4352981690264091d2091393b8413df",
+   "jour": "2026-10-11",
+   "noms": [
+    "co-05 house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xb2263503942f0d018cc2ba2dacf5b9dd2a2cd875a164d1c4c81d75dc7720cf84",
+   "jour": "2026-10-11",
+   "noms": [
+    "putin",
+    "trump"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xb743353be80ee4d0ddcddb7551288f1745a7907f96a2f169a9932d5d70b9c0b6",
+   "jour": "2026-10-11",
+   "noms": [
+    "ca-07 house",
+    "doris matsui"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xba2998f8288f2b245045eee70b23826aed61847f0fd19bb291655f553a97923a",
+   "jour": "2026-10-11",
+   "noms": [
+    "solana"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xc83347e2b7a1d1341cba0fc6d03696c3be31c783b732355a04c8f8621ef4df09",
+   "jour": "2026-10-11",
+   "noms": [
+    "iran"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xcd945b413249f1b254e84014fad51e6db5d2b719891c6f116830c95e2e77d226",
+   "jour": "2026-10-11",
+   "noms": [
+    "democratic party",
+    "ny-24 house"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xd0a4cdae9e1bf187195863b172242ec3c4a9f0332b43cad2fb008753e560593d",
+   "jour": "2026-10-11",
+   "noms": [
+    "hsinchu county magistrate",
+    "hsu hsin-ying"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xd1f23e2bc9c61979e1c9f53bd0b76de8ef9cf5bcbc92ecfbccfbf67bfd3c8801",
+   "jour": "2026-10-11",
+   "noms": [
+    "democratic party",
+    "tx-15 house"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xd38f97117caf693a23a0b1ec6af94d172678bc826dde109534ea8019b7aca254",
+   "jour": "2026-10-11",
+   "noms": [
+    "macomb county",
+    "michigan senate",
+    "republicans"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "2026 Michigan Proposal 1",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xd421f367cf3057d4ce5959edffd6fd2ae77b5da55cccf5a73560ae2b334660bf",
+   "jour": "2026-10-11",
+   "noms": [
+    "gta vi"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xdd5b568a1b1066258cd7fa7a7083de550a092157959dc850e49e6384847955ae",
+   "jour": "2026-10-11",
+   "noms": [
+    "mn-08 house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xe0fbb3e61e61b14f5fef15ffdd0e2a0c6cf4336bb5b15877fe3e3c9fdcc6bc7f",
+   "jour": "2026-10-11",
+   "noms": [
+    "democratic party",
+    "mt-01 house"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xe1a717cca1d898e96a2216d4b3c4a4820779896928addfdab74dd861648a6382",
+   "jour": "2026-10-11",
+   "noms": [
+    "helen zille",
+    "johannesburg"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xe232f2c2d14a5ab8275e34cbc068944206df7fa382c279fca0745c8dd0522e0e",
+   "jour": "2026-10-11",
+   "noms": [
+    "ho hsin-chun",
+    "taichung mayor"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xf7a4d4535904c5c1a8078057f5e6aa96ccd8cac35ce40bdeafb3a35814eb6d22",
+   "jour": "2026-10-11",
+   "noms": [
+    "democratic party",
+    "rhode island senate"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Rhode Island House of Representatives election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xf9b68b99b3ca714f63e49c5a595ade99bf65585e00bfa0e2ebd112cdc090456c",
+   "jour": "2026-10-11",
+   "noms": [
+    "republican party",
+    "senate"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xfa1c2ce545ca2403426e16d6385c8ef19172a0f1bc7fc7806069bd785f2c7c62",
+   "jour": "2026-10-11",
+   "noms": [
+    "hamilton",
+    "keanin loomis",
+    "ontario"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Ontario municipal elections"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xfba1944e3a766b128d79d1c344e6b87bbbcd422a9eebe8a2111d4cf97262f238",
+   "jour": "2026-10-11",
+   "noms": [
+    "russia-ukraine"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xfbcc2861e7cdb24eeaca84847552566d4b43ff921c93c544ef88304be8c984b5",
+   "jour": "2026-10-11",
+   "noms": [
+    "serbian"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Serbian parliamentary election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xfbe29d06a6d9180b8d26d053680cae3b180801add24e64971e12b1f7455b4c7e",
+   "jour": "2026-10-11",
+   "noms": [
+    "republican senate"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "Referendum on abolishing the mandatory payment of the public broadcasting fee"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x0465cd005a54781e052b679e2c42c7ae5b772490fdda54316f157bf537536456",
+   "jour": "2026-10-25",
+   "noms": [
+    "democrats",
+    "florida senate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x0acbe1e5050eff25014d0d6941f58db1187daeb99f9435179adeca0258b8d924",
+   "jour": "2026-10-25",
+   "noms": [
+    "federal",
+    "switzerland’s"
    ],
    "trouves": [
-    "christmas"
+    "federal"
+   ],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote",
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": true,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x0c56e5dfd8a9716cdd20ab789d72883a7a87bb732eeec55186cb636460db7edc",
+   "jour": "2026-10-25",
+   "noms": [
+    "cheng chao-fang",
+    "hsinchu county magistrate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x0ff4131bebd7e76a8d4e10951cf22ed92616ed2b5631d71e80721e7afd94f6ed",
+   "jour": "2026-10-25",
+   "noms": [
+    "lee shu-chuan",
+    "taipei mayor"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x133b51a6851a2ee619e841693c0f75f3c3fdc8d75d69eadd3f0c0fe9105c50ee",
+   "jour": "2026-10-25",
+   "noms": [
+    "kaohsiung mayor",
+    "ko chih-en"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x162e356bfab7ad18fe4e3029d5811d9a95fce95d93858b42924a3b9ffbcf1a93",
+   "jour": "2026-10-25",
+   "noms": [
+    "spanish"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Spanish Senate election",
+    "2026 Spanish general election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x19d2ff72e389d190c183e6b114817301d29eba651d67d75a38ee201a05188fd9",
+   "jour": "2026-10-25",
+   "noms": [
+    "alaska senate",
+    "mary peltola"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x1cd3f72c814065a8f7f03ddfce24f7ae3018c0778e00546f52423e41de2c531f",
+   "jour": "2026-10-25",
+   "noms": [
+    "kostyantynivka",
+    "royal café alex",
+    "russia"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x23969ec06514ad241fda435742187a08c1b2b2d0b5080f0c0751c9dc0f2d886b",
+   "jour": "2026-10-25",
+   "noms": [
+    "puffpaw fdv"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x2464652e9f2b4b0dd5f228aae58d17222f1102d6d3cea1a7f898a8e0880e5a8e",
+   "jour": "2026-10-25",
+   "noms": [
+    "lienchiang county magistrate",
+    "wang chung-ming"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x3377edf8e5a1c9bf41b2a3e88e3c0576f0e2972808cc027c87d5344a57b9ba81",
+   "jour": "2026-10-25",
+   "noms": [
+    "popular",
+    "switzerland’s"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote",
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x3452bb28983bc33b37ddfd98da2138dfd89782faec65a2607ed5aa86a17c9199",
+   "jour": "2026-10-25",
+   "noms": [
+    "fl-27 house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x360909b1b607eca6207dc846804e16ed5e43dbeb4242b91ecc1352ed18cc95ef",
+   "jour": "2026-10-25",
+   "noms": [
+    "esports",
+    "hanwha life",
+    "worlds"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x3e99612283f8182aefc17bbb51087f43c423608e2e0b2196a1512e145160a648",
+   "jour": "2026-10-25",
+   "noms": [
+    "chen ting-fei",
+    "tainan mayor"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x5198ce44b32ad6a632a413041278ac51643381fbc418db75314a17d9295ee325",
+   "jour": "2026-10-25",
+   "noms": [
+    "democratic party",
+    "mexico senate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x5530aaf28138eb571e391eb31433c8d0f14942ab264e0e1c8ea51039e43832cf",
+   "jour": "2026-10-25",
+   "noms": [
+    "wu tsung-hsien",
+    "yilan county magistrate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x598c99fbef3a7d4fb2c3a5af62e67e4ef5f5f7447e966569aee6c917bff12a25",
+   "jour": "2026-10-25",
+   "noms": [
+    "su chiao-hui",
+    "taipei mayor"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x5f5cf92636c3644a6221fba15d00e8aab9d539c17a0d25d8ae8d15220cbd2cb9",
+   "jour": "2026-10-25",
+   "noms": [
+    "blue"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x6522024c060166830e53a48b0db1cab9296601a8539ab005124db5e4bf50a303",
+   "jour": "2026-10-25",
+   "noms": [
+    "anthropic ipo"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x66bbf6d55e0296278858b3147689f3df9259374f158f9f028b608baa322a639c",
+   "jour": "2026-10-25",
+   "noms": [
+    "democrats",
+    "maine senate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x6b97afbd440ab5570d6a9f7851a701b4fbdc8a3f04a2d480a2945abd28b615c7",
+   "jour": "2026-10-25",
+   "noms": [
+    "amcha yisrael",
+    "knesset"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x6d4ce755aea297d7a5ce8e17612d852363e3aec79e360c4676b49f3c57e3f230",
+   "jour": "2026-10-25",
+   "noms": [
+    "popular",
+    "switzerland’s"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote",
+    "swiss initiative « For Restrictions on Fireworks »"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x6d8c35997c3e96446e161ed179f4cca1203601b3675fb88379656a66b82498ce",
+   "jour": "2026-10-25",
+   "noms": [
+    "mi-07 house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x7279975d5426546b5a28aea4b7d0ac683ddfa23b4e958079faca70de26409429",
+   "jour": "2026-10-25",
+   "noms": [
+    "chen ying",
+    "taitung county magistrate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x7ac70d3487c79700fbfbd16f0cb4f0e39be104985b285ed938ed3af4e10dcefb",
+   "jour": "2026-10-25",
+   "noms": [
+    "republican party",
+    "south carolina senate"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "2026 United States Senate election in South Dakota"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x81945f2b085ed850d2270f889f0d22626542d8f3f4acf68d1930b86529a1b8c1",
+   "jour": "2026-10-25",
+   "noms": [
+    "knesset",
+    "ra'am"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x8cb0cc447cbda5e851c335183c09d258d6604511abb7746f765f1d808e511c92",
+   "jour": "2026-10-25",
+   "noms": [
+    "governor",
+    "hawaii"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Hawaii House of Representatives election in the 14th district"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x909e3566fa0384f39020837073fe6e9fac5fe340b49998f284737c04fddd3212",
+   "jour": "2026-10-25",
+   "noms": [
+    "ak-al house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x989e60030a12b3b8c3014ca744df34fce5bc014a803f5a0c717557e11a0a04b8",
+   "jour": "2026-10-25",
+   "noms": [
+    "psoe",
+    "spanish"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Spanish Senate election",
+    "2026 Spanish general election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x9da40c171ec15e8220688f8f3498f7aff07fbcb23bdfc0e3817bc39f091e64f0",
+   "jour": "2026-10-25",
+   "noms": [
+    "chen chen-chung",
+    "penghu county magistrate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x9e69d69cdbccdef7f8543d02dc2a60d299121286463cc5bbaf57b0aff5693a68",
+   "jour": "2026-10-25",
+   "noms": [
+    "east-west",
+    "military",
+    "saudi oil pipeline"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xa157fcc18df3d9ca0655349b496c2bda2f13756f69c94d1dbca487863b01486c",
+   "jour": "2026-10-25",
+   "noms": [
+    "kaohsiung mayor",
+    "lai jui-lung"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xa1a7c37fa0c1329657b1d35b449677b05dd453ac890c7158acfbb75a60274046",
+   "jour": "2026-10-25",
+   "noms": [
+    "governor",
+    "kamala",
+    "republicans",
+    "senate"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "2026 United States House of Representatives election in the United States Virgin Islands",
+    "2026 United States House of Representatives elections in Texas",
+    "2026 United States Senate election in Arkansas",
+    "2026 United States Senate election in Montana",
+    "2026 United States Senate election in South Dakota",
+    "2026 United States Senate elections",
+    "2026 United States Virgin Islands general election",
+    "2026 United States Virgin Islands gubernatorial election",
+    "2026 United States Virgin Islands legislative election",
+    "2026 United States elections",
+    "2026 United States gubernatorial elections"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xa86594cc30a08748fbf8406af27473294bc927873cb90c89b6e233b4c3af7499",
+   "jour": "2026-10-25",
+   "noms": [
+    "chris hill",
+    "collin county judge"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xb70b8da7839ecb8b166e0f3a8553e079b38e139ee164f5d8bfd99183d535fc33",
+   "jour": "2026-10-25",
+   "noms": [
+    "iran"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xb743353be80ee4d0ddcddb7551288f1745a7907f96a2f169a9932d5d70b9c0b6",
+   "jour": "2026-10-25",
+   "noms": [
+    "ca-07 house",
+    "doris matsui"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xbc34e02e0b1102cb7aeeff54ac8698c57b7913cda913a56e8b71c4806cd4a0e6",
+   "jour": "2026-10-25",
+   "noms": [
+    "lin kuo-chang",
+    "yilan county magistrate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xbf7a9da08326512f76129d4accf9f7d852dbf1cb7dd2c512479ff40c872f5659",
+   "jour": "2026-10-25",
+   "noms": [
+    "chiang wan-an",
+    "taipei mayor"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xbfeb6d4cf3eab6071e204219b0647c8224d63a12778df467311b5f2a4b3a5bd4",
+   "jour": "2026-10-25",
+   "noms": [
+    "democrats",
+    "michigan senate"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Michigan Proposal 1"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xd0a4cdae9e1bf187195863b172242ec3c4a9f0332b43cad2fb008753e560593d",
+   "jour": "2026-10-25",
+   "noms": [
+    "hsinchu county magistrate",
+    "hsu hsin-ying"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xd339058f6879b22b649e9119e50f981baa0bfad6bd168e0e69e79667d43e8927",
+   "jour": "2026-10-25",
+   "noms": [
+    "democratic party",
+    "fl-14 house"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xd7e7300ecc03a88948a89186d7f06b1000750a7f4a0778e40566d50af9ef3147",
+   "jour": "2026-10-25",
+   "noms": [
+    "democratic party",
+    "ny-03 house"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xdbe2f7486676bc943c454498a40595ddf042e89bc7a9c204084d87d59abc8730",
+   "jour": "2026-10-25",
+   "noms": [
+    "democratic party",
+    "me-01 house"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xe1a717cca1d898e96a2216d4b3c4a4820779896928addfdab74dd861648a6382",
+   "jour": "2026-10-25",
+   "noms": [
+    "helen zille",
+    "johannesburg"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xe232f2c2d14a5ab8275e34cbc068944206df7fa382c279fca0745c8dd0522e0e",
+   "jour": "2026-10-25",
+   "noms": [
+    "ho hsin-chun",
+    "taichung mayor"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xed4fd09a24f20a3afc1d722ace811fffff3cffd9a56a3fbffc47f4d3d47a88ed",
+   "jour": "2026-10-25",
+   "noms": [
+    "blue"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xf6ff4c55696ff8529e6e1021f4e4a17adaa305c4991d9001bcbf7a5fbdd326d3",
+   "jour": "2026-10-25",
+   "noms": [
+    "democratic party",
+    "va-01 house"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xf8864cc923193924f175991ede770984839c7fd8e57386e6cbd9aa32eb62f6d6",
+   "jour": "2026-10-25",
+   "noms": [
+    "ca-48 house",
+    "democratic party"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xfb13ea7fb958d280d2a8a1e9d94709b6749a9af50a9304d588ea38234b145147",
+   "jour": "2026-10-25",
+   "noms": [
+    "russia",
+    "vodianske"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xfba1944e3a766b128d79d1c344e6b87bbbcd422a9eebe8a2111d4cf97262f238",
+   "jour": "2026-10-25",
+   "noms": [
+    "russia-ukraine"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x1df0c79014bbf9b9f4e5bc35b07f053a1eb84a4bbf06b8e69299bcdd26de88f2",
+   "jour": "2026-11-08",
+   "noms": [
+    "changhua county magistrate",
+    "wei ping-cheng"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x2464652e9f2b4b0dd5f228aae58d17222f1102d6d3cea1a7f898a8e0880e5a8e",
+   "jour": "2026-11-08",
+   "noms": [
+    "lienchiang county magistrate",
+    "wang chung-ming"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x2bfd658e7b304060c39d6739dd394427fadaddb51c0b0b0503bd1e2659bbf262",
+   "jour": "2026-11-08",
+   "noms": [
+    "chung tung-chin",
+    "miaoli county magistrate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x2e0dfa54cabf126a876d11530463ca033b6b4d3a7ad6164c908c4bd89802204a",
+   "jour": "2026-11-08",
+   "noms": [
+    "cape verde",
+    "josé maria",
+    "neves"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x3377edf8e5a1c9bf41b2a3e88e3c0576f0e2972808cc027c87d5344a57b9ba81",
+   "jour": "2026-11-08",
+   "noms": [
+    "popular",
+    "switzerland’s"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote",
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x43a87ef0ce0c339295df9c392b9af6666cf700aea17e05d1f500031b714a77b5",
+   "jour": "2026-11-08",
+   "noms": [
+    "solana"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x4d68a4d422c2b79cdba8ed95d228fa90c706265d0d38f4b6db39fbd858b4a99a",
+   "jour": "2026-11-08",
+   "noms": [
+    "centcom",
+    "uss george washington"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x598c99fbef3a7d4fb2c3a5af62e67e4ef5f5f7447e966569aee6c917bff12a25",
+   "jour": "2026-11-08",
+   "noms": [
+    "su chiao-hui",
+    "taipei mayor"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x60b8efcdc90f3e209a0c325d5bff56145d83aed9e064714aa941aa2c4552644a",
+   "jour": "2026-11-08",
+   "noms": [
+    "bilytske",
+    "russia"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x637ff14bf5b7e81ac906d7488d34492dc39586671e00d064ece47cdd845aa722",
+   "jour": "2026-11-08",
+   "noms": [
+    "takaichi"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x654a72888c510cea03e517f65e199003d322294d3669c902cb31d59433dc5b89",
+   "jour": "2026-11-08",
+   "noms": [
+    "chang chi-kai",
+    "chiayi city mayor"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x6d4ce755aea297d7a5ce8e17612d852363e3aec79e360c4676b49f3c57e3f230",
+   "jour": "2026-11-08",
+   "noms": [
+    "popular",
+    "switzerland’s"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote",
+    "swiss initiative « For Restrictions on Fireworks »"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x6d7203b2161a636a6ad554a986400e29411aecfdb51f91416a0ef9f7b6685e3b",
+   "jour": "2026-11-08",
+   "noms": [
+    "bitcoin"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x7f4b4b3a2f029fb382f0d715960f7e9d41ae3ea6d1d78a40b297a7f8f9b5387f",
+   "jour": "2026-11-08",
+   "noms": [
+    "david makhura",
+    "johannesburg"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x8bcbc39541f2d12c9e4ec1ac4d181d6aada34852301c38d64cf5db3929b7c327",
+   "jour": "2026-11-08",
+   "noms": [
+    "puffpaw fdv"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0xa157fcc18df3d9ca0655349b496c2bda2f13756f69c94d1dbca487863b01486c",
+   "jour": "2026-11-08",
+   "noms": [
+    "kaohsiung mayor",
+    "lai jui-lung"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0xa2739ba4bc05fe9791b3a3e437104254625ed5a8e9b43f96aef4255e1757e618",
+   "jour": "2026-11-08",
+   "noms": [
+    "china",
+    "putin",
+    "trump"
+   ],
+   "trouves": [
+    "trump"
+   ],
+   "calendrier": [
+    "China CPI inflation",
+    "China PPI producer prices",
+    "economie_nationale",
+    "immobilier",
+    "investissement",
+    "pmi",
+    "prix_logements",
+    "production_industrielle",
+    "profits_industriels",
+    "ventes_detail"
+   ],
+   "reussite": true,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0xa9104f56e519ebd4b67445d3f1d848c731246d164667c16076ccf5cd3c2cbae7",
+   "jour": "2026-11-08",
+   "noms": [
+    "esports content group",
+    "s8ul esports",
+    "year award"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0xc57bc9d0d9890815aa31d498d57af5d2d6e8d5245fd5ab104dfd7aed8c7b7081",
+   "jour": "2026-11-08",
+   "noms": [
+    "trump",
+    "vladimir putin"
+   ],
+   "trouves": [
+    "trump"
    ],
    "calendrier": [],
    "reussite": true,
    "reussite_calendrier": false,
    "reussite_totale": true,
-   "taille_moyenne_listes": 40.0
+   "taille_moyenne_listes": 8.0
   },
   {
-   "question_id": "47063",
-   "titre": "Will Gadi Eisenkot be serving as Prime Minister of Israel on December 31, 2026?",
-   "jour": "2026-12-04",
+   "id": "polymarket:0xca394e0db041f91ac2d69f3ea06efdfc8643acb0d2751283bd594e7b8bd581f9",
+   "jour": "2026-11-08",
    "noms": [
-    "gadi eisenkot",
-    "israel",
-    "prime minister"
-   ],
-   "trouves": [
-    "gadi eisenkot",
+    "iran",
     "israel"
    ],
+   "trouves": [],
    "calendrier": [
     "30 November 2026 Swedish prime minister vote"
    ],
-   "reussite": true,
+   "reussite": false,
    "reussite_calendrier": true,
    "reussite_totale": true,
-   "taille_moyenne_listes": 40.0
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0xd0a4cdae9e1bf187195863b172242ec3c4a9f0332b43cad2fb008753e560593d",
+   "jour": "2026-11-08",
+   "noms": [
+    "hsinchu county magistrate",
+    "hsu hsin-ying"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0xe1a717cca1d898e96a2216d4b3c4a4820779896928addfdab74dd861648a6382",
+   "jour": "2026-11-08",
+   "noms": [
+    "helen zille",
+    "johannesburg"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0xe96dbaceb816e80063bec945a76ac915cba4341bdf1ef704f722bfc9054aad09",
+   "jour": "2026-11-08",
+   "noms": [
+    "anthropic",
+    "ipo market cap"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0xf036481613a53faafdc7638824e5dfab03b4dda5b9bf13fbdfa2075e2d4a8bea",
+   "jour": "2026-11-08",
+   "noms": [
+    "iranian"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0xfcc06c62976788d674df65604c5d140968f4df651c9d818393e809fa93baeb7f",
+   "jour": "2026-11-08",
+   "noms": [
+    "hsieh kuo-liang",
+    "keelung mayor"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
   }
  ]
 }

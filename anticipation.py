@@ -8,8 +8,8 @@ Si l'on voit monter un acteur ou un domaine, on peut préparer mécanismes et s�
    Aucun titre n'est gardé : seulement des noms et des nombres.
 2. Liste du jour : entités dont les comptes des 3 derniers jours dépassent nettement leur habitude (14 jours d'avant) ;
    registre/anticipation/liste-<jour>.md.
-3. Mesure : pour chaque question du tournoi journalisée, ses noms propres figuraient-ils dans une liste des 7 jours
-   précédant sa date ? registre/anticipation/mesure.json (taux de réussite, et taille moyenne des listes pour juger la
+3. Mesure : pour chaque question ForecastBench (Polymarket, Manifold, INFER ; jamais le tournoi Metaculus depuis le
+   2026-12-06), ses noms propres figuraient-ils dans une liste des 7 jours précédant la date de son jeu ? registre/anticipation/mesure.json (taux de réussite, et taille moyenne des listes pour juger la
    précision : une liste de mille noms « réussit » toujours).
 """
 from __future__ import annotations
@@ -96,19 +96,30 @@ def ecrire_liste(jour: str) -> list:
     return L
 
 
-def mesurer() -> dict:
-    """Pour chaque question du tournoi journalisée : un de ses noms propres était-il dans une liste des 7 jours d'avant ?"""
-    par = lire_comptes()
-    f = Path("registre") / "journal-bot.jsonl"
-    R = []
-    vus = set()
+def questions_mesure() -> list[dict]:
+    """Questions de la mesure (2026-12-06, 18 h 29, décision de l'auteur) : ForecastBench (licence CC BY-SA 4.0),
+    Polymarket, Manifold et INFER seulement. Plus jamais les questions du tournoi Metaculus (décision du 2026-12-05,
+    21 h 24 : aucune étude sur ces questions). Date de référence = date du jeu ForecastBench."""
+    f = Path("registre") / "jugement-questions.jsonl"
+    out = []
     for l in (f.read_text(encoding="utf-8").splitlines() if f.exists() else []):
         q = json.loads(l)
-        if q.get("mode") != "tournament" or q["question_id"] in vus:
-            continue
-        vus.add(q["question_id"])
-        j = date.fromisoformat(q["date_information"][:10])
-        if not par or min(min(d) for d in par.values()) > (j - timedelta(days=17)).isoformat():
+        if q.get("source") in ("polymarket", "manifold", "infer") and q.get("jeu"):
+            out.append({"id": f"{q['source']}:{q['id']}", "titre": q["titre"], "jour": q["jeu"][:10]})
+    return out
+
+
+def mesurer(Q: list[dict] | None = None) -> dict:
+    """Pour chaque question ForecastBench : un de ses noms propres était-il dans une liste des 7 jours d'avant ?
+    Seules les questions dont la date laisse 17 jours d'historique de comptes sont mesurées."""
+    par = lire_comptes()
+    Q = questions_mesure() if Q is None else Q
+    debut = min(min(d) for d in par.values()) if par else None
+    R = []
+    import calendrier_echeances as ce
+    for q in Q:
+        j = date.fromisoformat(q["jour"])
+        if not debut or debut > (j - timedelta(days=17)).isoformat():
             continue                                    # pas encore assez d'historique pour cette date
         N = {n.lower() for n in noms(q["titre"])}
         listes = set()
@@ -118,12 +129,12 @@ def mesurer() -> dict:
             tailles.append(len(L))
             listes |= {e.lower() for e, _, _ in L}
         touche = sorted(n for n in N if any(n in e or e in n for e in listes))
-        import calendrier_echeances as ce
         cal = ce.au_calendrier(q["titre"], j - timedelta(days=7))
-        R.append({"question_id": q["question_id"], "titre": q["titre"], "jour": j.isoformat(), "noms": sorted(N),
-                  "trouves": touche, "calendrier": cal, "reussite": bool(touche), "reussite_calendrier": bool(cal),
-                  "reussite_totale": bool(touche or cal), "taille_moyenne_listes": sum(tailles) / len(tailles)})
-    res = {"questions": len(R), "reussites": sum(r["reussite"] for r in R),
+        R.append({"id": q["id"], "jour": j.isoformat(), "noms": sorted(N), "trouves": touche, "calendrier": cal,
+                  "reussite": bool(touche), "reussite_calendrier": bool(cal), "reussite_totale": bool(touche or cal),
+                  "taille_moyenne_listes": sum(tailles) / len(tailles)})
+    res = {"questions_de": "ForecastBench (Polymarket, Manifold, INFER ; jamais Metaculus)",
+           "historique_depuis": debut, "questions": len(R), "reussites": sum(r["reussite"] for r in R),
            "reussites_calendrier": sum(r["reussite_calendrier"] for r in R),
            "reussites_totales": sum(r["reussite_totale"] for r in R), "lignes": R}
     DOS.mkdir(parents=True, exist_ok=True)

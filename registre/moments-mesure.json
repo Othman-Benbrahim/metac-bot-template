@@ -1,0 +1,36 @@
+{
+ "preenregistrement": "preenregistrements/moments-decision.md",
+ "questions": 4796,
+ "part_au_registre": 0.1622,
+ "part_temoin": 0.097,
+ "ecart": 0.0653,
+ "intervalle_95": [
+  0.0561,
+  0.0751
+ ],
+ "reussite": true,
+ "par_source": {
+  "infer": {
+   "questions": 316,
+   "au_registre": 106,
+   "temoin": 75
+  },
+  "manifold": {
+   "questions": 1386,
+   "au_registre": 124,
+   "temoin": 82
+  },
+  "polymarket": {
+   "questions": 3094,
+   "au_registre": 548,
+   "temoin": 308
+  }
+ },
+ "par_famille": {
+  "Élection": 609,
+  "Banque centrale": 119,
+  "Statistique publiée": 68
+ },
+ "elections_seules": 591,
+ "moments_utilises": 2085
+}

@@ -25,6 +25,8 @@ tunnel chiffré (étape 2), jamais par un port ouvert.
 - GET  /api/apports              (en-tête X-Cle) → apports de l'auteur sur la carte des mécanismes (privé)
 - GET  /api/releves, /api/releve?date=…  (en-tête X-Cle) → relevés de la carte (fichier Markdown à transmettre)
 - POST /api/apport               (en-tête X-Cle) {"cible", "cible_nom", "type", "texte", "valeur", "echeance", "statut_propose"}
+- GET  /api/moments              (en-tête X-Cle) → registre des moments de décision (J-7 à J+120) et moments proposés
+- POST /api/moment               (en-tête X-Cle) {"date", "evenement", "famille", "pays", "source", "mots"} (privé)
 - GET  /api/etat                 → {"ok": true, "documents": N} (sans clé, aucune donnée)
 Au plus 30 requêtes par minute et par adresse ; seule la page de l'auteur (github.io) peut l'appeler (CORS).
     uv run python serveur/recherche_api.py
@@ -109,6 +111,7 @@ def lire_apports() -> list[dict]:
     return out
 
 
+MOMENTS_AUTEUR = ri.INDEX.parent / "moments-auteur.json"   # 2026-12-06, 18 h 29 : moments proposés par l'auteur (privé)
 PROPOSITIONS = ri.INDEX.parent / "propositions-auteur.json"   # 2026-12-06 : sources proposées à la main (Briques)
 SOURCES_AJOUTEES = ri.INDEX.parent / "sources-ajoutees.json"  # 2026-12-05 : découpages corrigés par l'auteur (pastilles)   # 2026-12-05 : résultats montrés (rang), privés comme les notes
 INCERTAIN = -1                                       # 2026-12-05 : note « je ne sais pas » (titre incompris)
@@ -328,6 +331,16 @@ class Gestion(BaseHTTPRequestHandler):
             cat = _lire_json(ri.INDEX.parent / "briques-categories.json", {})
             props = _lire_json(PROPOSITIONS, [])
             return self._json(200, {**cat, "propositions": props[-300:]})
+        if u.path == "/api/moments":                     # 2026-12-06, 18 h 29 : registre des moments de décision
+            if not self._garde():
+                return
+            import moments
+            from datetime import date as _d, timedelta as _t
+            auj = _d.today()
+            M = [{k: v for k, v in m.items() if not k.startswith("_")}
+                 for m in moments.construire(auj - _t(days=7), auj + _t(days=120))]
+            perso = [m for m in _lire_json(MOMENTS_AUTEUR, []) if m.get("date", "") >= (auj - _t(days=7)).isoformat()]
+            return self._json(200, {"moments": sorted(M + perso, key=lambda m: m["date"]), "familles": list(moments.FAMILLE_LISTE)})
         if u.path == "/api/lettres":                     # 2026-12-06 : adresses de lettres d'information
             if not self._garde():
                 return
@@ -384,7 +397,7 @@ class Gestion(BaseHTTPRequestHandler):
         if chemin == "/api/courriel":                   # 2026-12-06 : courriel transmis par le programme Cloudflare
             return self._courriel()
         if chemin not in ("/api/jugement", "/api/affichage", "/api/correction", "/api/source", "/api/proposition",
-                          "/api/lettre", "/api/apport"):
+                          "/api/lettre", "/api/apport", "/api/moment"):
             return self._json(404, {"erreur": "inconnu"})
         if not self._garde():
             return
@@ -394,6 +407,8 @@ class Gestion(BaseHTTPRequestHandler):
             return self._lettre()
         if chemin == "/api/apport":
             return self._apport()
+        if chemin == "/api/moment":
+            return self._moment()
         if chemin == "/api/affichage":
             return self._affichage()
         if chemin == "/api/correction":
@@ -477,6 +492,32 @@ class Gestion(BaseHTTPRequestHandler):
             PROPOSITIONS.parent.mkdir(parents=True, exist_ok=True)
             PROPOSITIONS.write_text(json.dumps(props, ensure_ascii=False, indent=1), encoding="utf-8")
         self._json(200, {"ok": True, "proposition": x})
+
+    def _moment(self):
+        """Moment de décision proposé par l'auteur (lancement, date butoir légale, décision attendue…). Privé : jamais
+        écrit dans registre/moments.csv, qui est public."""
+        import moments
+        from datetime import date as _d
+        try:
+            d = self._corps(5_000)
+            jour = _d.fromisoformat(str(d.get("date") or "")[:10])
+            ev = str(d.get("evenement") or "").strip()[:300]
+            assert len(ev) >= 5, "décris l'événement"
+            fam = d.get("famille") if d.get("famille") in moments.FAMILLE_LISTE else "Proposé par l'auteur"
+            src = str(d.get("source") or "").strip()[:500]
+            assert not src or re.match(r"^https?://", src), "la source doit être un lien"
+        except (ValueError, AssertionError) as e:
+            return self._json(400, {"erreur": str(e) or "moment illisible"})
+        x = {"date": jour.isoformat(), "evenement": ev, "famille": fam, "pays": str(d.get("pays") or "")[:40],
+             "source_resolution": src, "page": src, "certitude": "proposée", "origine": "auteur",
+             "mots": "/".join(_liste(d.get("mots"))[:10]),
+             "propose_le": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+        with _verrou:
+            L = _lire_json(MOMENTS_AUTEUR, [])
+            L.append(x)
+            MOMENTS_AUTEUR.parent.mkdir(parents=True, exist_ok=True)
+            MOMENTS_AUTEUR.write_text(json.dumps(L, ensure_ascii=False, indent=1), encoding="utf-8")
+        self._json(200, {"ok": True, "moment": x})
 
     def _apport(self):
         """Apport de l'auteur sur la carte des mécanismes (privé). Le statut d'une hypothèse ne change jamais ici :
