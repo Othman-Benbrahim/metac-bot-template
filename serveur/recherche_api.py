@@ -23,6 +23,7 @@ tunnel chiffré (étape 2), jamais par un port ouvert.
 - GET  /api/lettres/secret       (en-tête X-Cle) → mot de passe à coller dans le programme Cloudflare
 - POST /api/courriel             (en-têtes X-Lettre-Secret, X-Destinataire) courriel brut transmis par Cloudflare
 - GET  /api/apports              (en-tête X-Cle) → apports de l'auteur sur la carte des mécanismes (privé)
+- GET  /api/releves, /api/releve?date=…  (en-tête X-Cle) → relevés de la carte (fichier Markdown à transmettre)
 - POST /api/apport               (en-tête X-Cle) {"cible", "cible_nom", "type", "texte", "valeur", "echeance", "statut_propose"}
 - GET  /api/etat                 → {"ok": true, "documents": N} (sans clé, aucune donnée)
 Au plus 30 requêtes par minute et par adresse ; seule la page de l'auteur (github.io) peut l'appeler (CORS).
@@ -338,6 +339,15 @@ class Gestion(BaseHTTPRequestHandler):
                 return
             import lettres
             return self._json(200, {"secret": lettres.secret()})
+        if u.path in ("/api/releves", "/api/releve"):    # 2026-12-06, 17 h 26 : relevés de la carte (fichiers à transmettre)
+            if not self._garde():
+                return
+            rel = _lire_json(ri.INDEX.parent / "releves-carte.json", [])
+            if u.path == "/api/releves":
+                return self._json(200, {"releves": [{k: v for k, v in x.items() if k != "markdown"} for x in rel][::-1]})
+            date = (parse_qs(u.query).get("date") or [""])[0]
+            x = next((x for x in rel if x.get("date") == date), None)
+            return self._json(200, {"nom": x["nom"], "markdown": x["markdown"]}) if x else self._json(404, {"erreur": "relevé inconnu"})
         if u.path == "/api/apports":                    # 2026-12-06, 17 h 16 : carte des mécanismes (apports privés)
             if not self._garde():
                 return

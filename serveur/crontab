@@ -96,6 +96,8 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 47 5 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh apprentissage_question
 # 2026-12-06 : autopsie des prévisions résolues (les issues sont relevées le lundi et au fil de l'eau).
 29 10 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh autopsies
+# 2026-12-06 : relevé de la carte des mécanismes, lundi et jeudi à 18 h 12 (Paris) ; fichier à transmettre à Claude.
+12 17 * * 1,4  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh releve_carte
 # 2026-12-06 : briques de recherche (sources ciblées d'abord, étiquette « ciblée »), carnet recalculé chaque nuit.
 51 3 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh briques_recherche
 # 2026-12-05 : boucle des notes de la page de recherche, chaque lundi (fichiers privés, sauvegardés sur Hugging Face).
