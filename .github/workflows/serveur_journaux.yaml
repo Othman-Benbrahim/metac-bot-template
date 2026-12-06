@@ -1,0 +1,48 @@
+name: "Serveur Oracle : lire des journaux"
+
+# Lecture seule (2026-12-06) : affiche la fin des journaux de tâches du serveur (~/alphabet/journaux/<nom>.log), sans
+# rien lancer ni modifier. Sert à comprendre un échec sans relancer une tâche (ex. un banc à passage unique).
+# Même exposition que « Serveur Oracle : lancer une tâche », qui affiche déjà la fin des journaux.
+on:
+  workflow_dispatch:
+    inputs:
+      taches:
+        description: "Noms des tâches dont lire le journal, séparés par des espaces"
+        required: true
+        default: "banc_reclassement traduction_modeles"
+      lignes:
+        description: "Nombre de lignes à afficher par journal"
+        required: false
+        default: "60"
+
+permissions:
+  contents: read
+
+jobs:
+  lire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Accès au serveur (jamais affiché)
+        env:
+          CLE: ${{ secrets.ORACLE_CLE_SSH }}
+          HOTE: ${{ secrets.ORACLE_HOTE }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$CLE" | tr -d '\r' > ~/.ssh/oracle && chmod 600 ~/.ssh/oracle
+          ssh-keyscan -T 15 "$HOTE" >> ~/.ssh/known_hosts 2>/dev/null || true
+      - name: Lire les journaux
+        env:
+          HOTE: ${{ secrets.ORACLE_HOTE }}
+          TACHES: ${{ github.event.inputs.taches }}
+          LIGNES: ${{ github.event.inputs.lignes }}
+        run: |
+          for t in $TACHES; do case "$t" in *[!a-z0-9_]*) echo "nom invalide : $t"; exit 1;; esac; done
+          case "$LIGNES" in ''|*[!0-9]*) LIGNES=60;; esac
+          ssh -n -i ~/.ssh/oracle -o StrictHostKeyChecking=accept-new ubuntu@"$HOTE" "
+            for t in $TACHES; do
+              echo; echo \"##### \$t\"; tail -n $LIGNES ~/alphabet/journaux/\$t.log 2>/dev/null || echo '(pas de journal)'
+            done"
+      - name: Effacer l'accès du runner
+        if: always()
+        run: rm -f ~/.ssh/oracle
