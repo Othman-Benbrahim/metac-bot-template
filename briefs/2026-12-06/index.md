@@ -1,0 +1,18 @@
+# Briefs du 2026-12-06
+
+- [blessures-parmi-les-forces-de-l-ordre-libanaises-lors-de-man](blessures-parmi-les-forces-de-l-ordre-libanaises-lors-de-man.md) (gemini/gemini-flash-latest)
+- [marche-a-new-york-pour-un-chef-chinois-battu-a-mort-dans-le](marche-a-new-york-pour-un-chef-chinois-battu-a-mort-dans-le.md) (mistral/mistral-small-latest)
+- [developpement-d-infrastructures-militaires-russes-pres-des-f](developpement-d-infrastructures-militaires-russes-pres-des-f.md) (gemini/gemini-flash-latest)
+- [approbation-du-schema-directeur-2050-pour-la-division-de-lah](approbation-du-schema-directeur-2050-pour-la-division-de-lah.md) (gemini/gemini-flash-latest)
+- [execution-par-peloton-de-l-ancien-commandant-nidal-hasan-a-f](execution-par-peloton-de-l-ancien-commandant-nidal-hasan-a-f.md) (gemini/gemini-flash-latest)
+- [le-senegal-reitere-son-appui-a-la-cpi-face-aux-sanctions](le-senegal-reitere-son-appui-a-la-cpi-face-aux-sanctions.md) (gemini/gemini-flash-latest)
+- [spacex-lance-une-fusee-transportant-des-satellites-pour-une](spacex-lance-une-fusee-transportant-des-satellites-pour-une.md) (mistral/mistral-small-latest)
+- [appels-bipartisans-pour-des-controles-a-l-exportation-plus-s](appels-bipartisans-pour-des-controles-a-l-exportation-plus-s.md) (mistral/mistral-small-latest)
+- [debat-sur-le-developpement-d-un-missile-balistique-sol-sol-d](debat-sur-le-developpement-d-un-missile-balistique-sol-sol-d.md) (mistral/mistral-small-latest)
+- [dislocation-de-la-coalition-politique-centristes-autour-de-m](dislocation-de-la-coalition-politique-centristes-autour-de-m.md) (mistral/mistral-small-latest)
+- [le-mercosur-s-inquiete-des-mesures-commerciales-restrictives](le-mercosur-s-inquiete-des-mesures-commerciales-restrictives.md) (mistral/mistral-small-latest)
+- [le-tournoi-de-football-de-l-atush-cup-2026-instrumentalise-p](le-tournoi-de-football-de-l-atush-cup-2026-instrumentalise-p.md) (mistral/mistral-small-latest)
+- [le-congres-americain-menace-les-messageries-chiffrees-via-un](le-congres-americain-menace-les-messageries-chiffrees-via-un.md) (mistral/mistral-small-latest)
+- [wilmer-geovanny-chavarria-barre-alias-pipo-leader-des-lobos](wilmer-geovanny-chavarria-barre-alias-pipo-leader-des-lobos.md) (mistral/mistral-small-latest)
+- [renouveau-des-combats-dans-l-est-de-la-rdc-pres-d-uvira-et-c](renouveau-des-combats-dans-l-est-de-la-rdc-pres-d-uvira-et-c.md) (mistral/mistral-small-latest)
+- [incidents-en-mer-et-tensions-au-liban-lies-au-conflit-iran-i](incidents-en-mer-et-tensions-au-liban-lies-au-conflit-iran-i.md) (mistral/mistral-small-latest)

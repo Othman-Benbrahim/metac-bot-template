@@ -2882,10 +2882,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 1208.0,
+"valeur": 1518.0,
 "age_jours": 0,
-"variation": -8232.0,
-"z": -2.1,
+"variation": -7922.0,
+"z": -2.01,
 "anormal": true
 }
 ],
@@ -3197,10 +3197,10 @@
 {
 "adaptateur": "tribunaux:cadc",
 "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
-"date": "2026-11-30",
-"valeur": 2.0,
-"age_jours": 2,
-"variation": 2.0
+"date": "2026-12-02",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0
 },
 {
 "adaptateur": "proces",
@@ -3307,10 +3307,10 @@
 {
 "adaptateur": "tribunaux:cadc",
 "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
-"date": "2026-11-30",
-"valeur": 2.0,
-"age_jours": 2,
-"variation": 2.0
+"date": "2026-12-02",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0
 },
 {
 "adaptateur": "proces",
@@ -3626,10 +3626,10 @@
 "adaptateur": "federal_register",
 "source": "textes déposés en inspection publique au Federal Register par jour",
 "date": "2026-12-04",
-"valeur": 103.0,
+"valeur": 107.0,
 "age_jours": 0,
-"variation": -7.0,
-"z": -0.08,
+"variation": -3.0,
+"z": -0.03,
 "anormal": false
 }
 ],
@@ -3674,10 +3674,10 @@
 "adaptateur": "federal_register",
 "source": "textes déposés en inspection publique au Federal Register par jour",
 "date": "2026-12-04",
-"valeur": 103.0,
+"valeur": 107.0,
 "age_jours": 0,
-"variation": -7.0,
-"z": -0.08,
+"variation": -3.0,
+"z": -0.03,
 "anormal": false
 }
 ],
@@ -3697,9 +3697,9 @@
 "adaptateur": "cyber_kev",
 "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
 "date": "2026-12-04",
-"valeur": 0.0,
+"valeur": 3.0,
 "age_jours": 0,
-"variation": -1.0
+"variation": 2.0
 },
 {
 "adaptateur": "cyber_kev:rancongiciel",
@@ -3884,9 +3884,9 @@
 "adaptateur": "cyber_kev",
 "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
 "date": "2026-12-04",
-"valeur": 0.0,
+"valeur": 3.0,
 "age_jours": 0,
-"variation": -1.0
+"variation": 2.0
 },
 {
 "adaptateur": "cyber_kev:rancongiciel",
@@ -4046,9 +4046,9 @@
 {
 "adaptateur": "feux:LB",
 "source": "feux actifs au Liban (FIRMS)",
-"date": "2026-12-03",
+"date": "2026-12-04",
 "valeur": 0.0,
-"age_jours": 1,
+"age_jours": 0,
 "variation": 0.0,
 "z": 0.0,
 "anormal": false
@@ -4056,11 +4056,11 @@
 {
 "adaptateur": "paire:IL:LB:force",
 "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-"date": "2026-12-03",
+"date": "2026-12-04",
 "valeur": 0.0,
-"age_jours": 1,
-"variation": -1.0,
-"z": -0.67,
+"age_jours": 0,
+"variation": 0.0,
+"z": 0.0,
 "anormal": false
 }
 ],
@@ -4084,9 +4084,9 @@
 {
 "adaptateur": "feux:LB",
 "source": "feux actifs au Liban (FIRMS)",
-"date": "2026-12-03",
+"date": "2026-12-04",
 "valeur": 0.0,
-"age_jours": 1,
+"age_jours": 0,
 "variation": 0.0,
 "z": 0.0,
 "anormal": false
@@ -4094,11 +4094,11 @@
 {
 "adaptateur": "paire:IL:LB:force",
 "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-"date": "2026-12-03",
+"date": "2026-12-04",
 "valeur": 0.0,
-"age_jours": 1,
-"variation": -1.0,
-"z": -0.67,
+"age_jours": 0,
+"variation": 0.0,
+"z": 0.0,
 "anormal": false
 }
 ],
@@ -4113,11 +4113,7 @@
 "chiffres": [
 {
 "chiffre": "3",
-"verdict": "cohérent avec la série",
-"adaptateur": "paire:IL:LB:force",
-"source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-"date": "2026-12-01",
-"valeur": 3.0
+"verdict": "non recoupable"
 },
 {
 "chiffre": "13",
@@ -4321,9 +4317,9 @@
 "adaptateur": "cyber_kev",
 "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
 "date": "2026-12-04",
-"valeur": 0.0,
+"valeur": 3.0,
 "age_jours": 0,
-"variation": -1.0
+"variation": 2.0
 },
 {
 "adaptateur": "cyber_kev:rancongiciel",
@@ -4528,11 +4524,11 @@
 {
 "adaptateur": "recit_russe:MD",
 "source": "articles des médias d'État russes sur la Moldavie",
-"date": "2026-12-02",
-"valeur": 2.0,
-"age_jours": 3,
-"variation": -1.0,
-"z": -0.17,
+"date": "2026-12-05",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0,
+"z": 0.0,
 "anormal": false
 }
 ]
@@ -4619,7 +4615,7 @@
 "date": "2026-12-04",
 "valeur": 3.0,
 "age_jours": 1,
-"variation": 1.0
+"variation": 0.0
 }
 ],
 "attention": []
@@ -4640,7 +4636,7 @@
 "date": "2026-12-05",
 "valeur": 0.0,
 "age_jours": 0,
-"variation": 0.0
+"variation": -3.0
 },
 {
 "adaptateur": "cyber_kev:rancongiciel",
@@ -4761,7 +4757,7 @@
 "date": "2026-12-05",
 "valeur": 0.0,
 "age_jours": 0,
-"variation": 0.0
+"variation": -3.0
 },
 {
 "adaptateur": "cyber_kev:rancongiciel",
@@ -4813,5 +4809,458 @@
 }
 ],
 "chiffres": []
+},
+"2026-12-06/blessures-parmi-les-forces-de-l-ordre-libanaises-lors-de-man.md": {
+"jour": "2026-12-06",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+"compartiments": [
+{
+"compartiment": "guerre-levant:liban",
+"series": [
+{
+"adaptateur": "feux:LB",
+"source": "feux actifs au Liban (FIRMS)",
+"date": "2026-12-04",
+"valeur": 0.0,
+"age_jours": 2,
+"variation": 0.0,
+"z": 0.0,
+"anormal": false
+},
+{
+"adaptateur": "paire:IL:LB:force",
+"source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
+"date": "2026-12-04",
+"valeur": 0.0,
+"age_jours": 2,
+"variation": 0.0,
+"z": 0.0,
+"anormal": false
+}
+],
+"attention": []
+},
+{
+"compartiment": "politique-interieure:contestation",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "80",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-06/marche-a-new-york-pour-un-chef-chinois-battu-a-mort-dans-le.md": {
+"jour": "2026-12-06",
+"url": "https://www.scmp.com/news/world/united-states-canada/article/3376994/new-yorkers-march-chinese-chef-jacky-liang-who-died-after-teens-beat-him-subway",
+"compartiments": [],
+"chiffres": []
+},
+"2026-12-06/developpement-d-infrastructures-militaires-russes-pres-des-f.md": {
+"jour": "2026-12-06",
+"url": "https://meduza.io/en/feature/2026/12/04/open-source-analysts-have-found-that-russia-is-building-roads-and-clearing-forests-and-old-airfields-near-its-borders-with-estonia-and-finland-here-s-what-satellite-images-can-and-can-t-tell-us",
+"compartiments": [],
+"chiffres": [
+{
+"chiffre": "40 to 120 meters",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "5",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-06/approbation-du-schema-directeur-2050-pour-la-division-de-lah.md": {
+"jour": "2026-12-06",
+"url": "https://www.dawn.com/news/2049359/2050-master-plan-of-lahore-division-gets-ldas-nod",
+"compartiments": [
+{
+"compartiment": "transports-villes:forme_urbaine",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "transports-villes:transports_publics",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "2050",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "2023",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-06/execution-par-peloton-de-l-ancien-commandant-nidal-hasan-a-f.md": {
+"jour": "2026-12-06",
+"url": "https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece",
+"compartiments": [
+{
+"compartiment": "politique-americaine:tribunaux",
+"series": [
+{
+"adaptateur": "tribunaux:scotus",
+"source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
+"date": "2026-12-04",
+"valeur": 11.0,
+"age_jours": 2,
+"variation": 11.0
+},
+{
+"adaptateur": "tribunaux:cadc",
+"source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
+"date": "2026-12-04",
+"valeur": 1.0,
+"age_jours": 2,
+"variation": 1.0
+},
+{
+"adaptateur": "proces",
+"source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
+"date": "2026-11-01",
+"valeur": 7.0,
+"age_jours": 35,
+"variation": -17.0
+}
+],
+"attention": []
+},
+{
+"compartiment": "societe-droits:droits_humains",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "10",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-06/le-senegal-reitere-son-appui-a-la-cpi-face-aux-sanctions.md": {
+"jour": "2026-12-06",
+"url": "https://fr.allafrica.com/stories/202612040533.html",
+"compartiments": [
+{
+"compartiment": "organisations-internationales:justice_internationale",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "25e",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-06/spacex-lance-une-fusee-transportant-des-satellites-pour-une.md": {
+"jour": "2026-12-06",
+"url": "https://tass.com/science/2230231",
+"compartiments": [
+{
+"compartiment": "soleil-espace:satellites",
+"series": [
+{
+"adaptateur": "tfr:SPACE OPERATIONS",
+"source": "interdictions de survol pour opérations spatiales (FAA)",
+"date": "2026-12-05",
+"valeur": 0.0,
+"age_jours": 1,
+"variation": 0.0
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "5 décembre",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-06/appels-bipartisans-pour-des-controles-a-l-exportation-plus-s.md": {
+"jour": "2026-12-06",
+"url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-cited-in-national-security-journal-on-bipartisan-calls-for-stricter-export-controls-following-huangs-reinstatement/",
+"compartiments": [
+{
+"compartiment": "minerais-critiques:controles_export",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "rivalite-sino-americaine:technologie",
+"series": [
+{
+"adaptateur": "certificats",
+"source": "nouveaux certificats des laboratoires d'IA (Cert Spotter)",
+"date": "2026-12-04",
+"valeur": 3.0,
+"age_jours": 2,
+"variation": 0.0
+}
+],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-06/debat-sur-le-developpement-d-un-missile-balistique-sol-sol-d.md": {
+"jour": "2026-12-06",
+"url": "https://www.opex360.com/2026/12/04/le-projet-de-developper-un-missile-balistique-sol-sol-de-2-500-km-de-portee-pour-larmee-de-terre-ne-fait-pas-lunanimite/",
+"compartiments": [
+{
+"compartiment": "union-europeenne:politiques_communes",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "militaire:technologies",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "2030",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-06/dislocation-de-la-coalition-politique-centristes-autour-de-m.md": {
+"jour": "2026-12-06",
+"url": "https://legrandcontinent.eu/fr/2026/12/05/lexplosion-de-la-coalition-macron-est-en-cours/",
+"compartiments": [
+{
+"compartiment": "politique-interieure:partis",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-06/le-mercosur-s-inquiete-des-mesures-commerciales-restrictives.md": {
+"jour": "2026-12-06",
+"url": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+"compartiments": [
+{
+"compartiment": "dirigeants-elus:diplomatie_personnelle",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "3 septembre 2026",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "27 %",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-06/le-tournoi-de-football-de-l-atush-cup-2026-instrumentalise-p.md": {
+"jour": "2026-12-06",
+"url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove/",
+"compartiments": [
+{
+"compartiment": "competitions-culture:forme",
+"series": [
+{
+"adaptateur": "elo:selections:forme",
+"source": "variation mensuelle moyenne de l’Elo des 30 meilleures sélections nationales (forme), calculée sur les résultats internationaux (martj42/international_results, ",
+"date": "2026-11-01",
+"valeur": 16.21,
+"age_jours": 35,
+"variation": 5.3100000000000005,
+"z": 0.63,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "8 000",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-06/le-congres-americain-menace-les-messageries-chiffrees-via-un.md": {
+"jour": "2026-12-06",
+"url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+"compartiments": [
+{
+"compartiment": "politique-americaine:congres",
+"series": [
+{
+"adaptateur": "congres",
+"source": "réunions de commission du Congrès par date prévue",
+"date": "2026-12-06",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0
+}
+],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-06/wilmer-geovanny-chavarria-barre-alias-pipo-leader-des-lobos.md": {
+"jour": "2026-12-06",
+"url": "https://insightcrime.org/ecuador-organized-crime-news/wilmer-geovanny-chavarria-barre-alias-pipo/",
+"compartiments": [
+{
+"compartiment": "politique-americaine:sanctions",
+"series": [
+{
+"adaptateur": "sanctions:IR",
+"source": "listes de sanctions (désignations visant l'Iran)",
+"date": "2026-12-02",
+"valeur": 1.0,
+"age_jours": 4,
+"variation": -29.0,
+"z": -3.26,
+"anormal": true
+},
+{
+"adaptateur": "sanctions:RU",
+"source": "listes de sanctions (désignations visant la Russie)",
+"date": "2026-12-02",
+"valeur": 17.0,
+"age_jours": 4,
+"variation": 6.0,
+"z": 0.19,
+"anormal": false
+},
+{
+"adaptateur": "federal_register:tous:Treasury",
+"source": "textes du Trésor déposés au Federal Register",
+"date": "2026-11-27",
+"valeur": 3.0,
+"age_jours": 9,
+"variation": 3.0
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "21, 42,5, 1,68",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-06/renouveau-des-combats-dans-l-est-de-la-rdc-pres-d-uvira-et-c.md": {
+"jour": "2026-12-06",
+"url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+"compartiments": [
+{
+"compartiment": "militaire:forces",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "65 km",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "1 725",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-06/incidents-en-mer-et-tensions-au-liban-lies-au-conflit-iran-i.md": {
+"jour": "2026-12-06",
+"url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+"compartiments": [
+{
+"compartiment": "guerre-levant:iran",
+"series": [
+{
+"adaptateur": "gestes:IRN:ISR",
+"source": "nombre de gestes de l'Iran envers Israël (GDELT)",
+"date": "2026-11-23",
+"valeur": 2.0,
+"age_jours": 13,
+"variation": -3.0,
+"z": -0.51,
+"anormal": false
+},
+{
+"adaptateur": "ooni:IR",
+"source": "coupures et censure d'internet en Iran (OONI)",
+"date": "2026-12-04",
+"valeur": 0.21337579617834396,
+"age_jours": 2,
+"variation": 0.04813363093617873,
+"z": 2.58,
+"anormal": true
+},
+{
+"adaptateur": "paire:IL:IR:force",
+"source": "démonstrations de force d'Israël envers l'Iran par jour (GDELT)",
+"date": "2026-12-04",
+"valeur": 0.0,
+"age_jours": 2,
+"variation": 0.0
+}
+],
+"attention": []
+},
+{
+"compartiment": "guerre-levant:liban",
+"series": [
+{
+"adaptateur": "feux:LB",
+"source": "feux actifs au Liban (FIRMS)",
+"date": "2026-12-04",
+"valeur": 0.0,
+"age_jours": 2,
+"variation": 0.0,
+"z": 0.0,
+"anormal": false
+},
+{
+"adaptateur": "paire:IL:LB:force",
+"source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
+"date": "2026-12-04",
+"valeur": 0.0,
+"age_jours": 2,
+"variation": 0.0,
+"z": 0.0,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "5",
+"verdict": "cohérent avec la série",
+"adaptateur": "gestes:IRN:ISR",
+"source": "nombre de gestes de l'Iran envers Israël (GDELT)",
+"date": "2026-11-16",
+"valeur": 5.0
+}
+]
 }
 }
