@@ -9,6 +9,7 @@ tunnel chiffré (étape 2), jamais par un port ouvert.
   {"lien", "signal": bruit | doublon | mots_faux | traduction_fausse, "annule": false} → enregistré dans
   ~/alphabet/recherche/jugements.jsonl (hors dépôt public : les requêtes de l'auteur ne sont pas publiées)
 - GET  /api/nuages               (en-tête X-Cle) → {"gauche": [10 termes à noter], "droite": {"termes": [un par question], "off": {famille: [questions sans résultat]}}}
+- GET  /api/fil?vus=…            (en-tête X-Cle) → cartes à noter pour le fil (sources, résultats de questions, termes)
 - GET  /api/sources-proposees     (en-tête X-Cle) → sources proposées par la découverte, en attente de décision
 - POST /api/source                (en-tête X-Cle) {"id", "decision": ajouter | refuser}
 - GET  /api/questions             (en-tête X-Cle) → questions ouvertes du bot à cliquer (titre, échéance, famille)
@@ -47,7 +48,7 @@ SOURCES_PROPOSEES = ri.INDEX.parent / "sources-proposees.json"   # 2026-12-06 : 
 SOURCES_AJOUTEES = ri.INDEX.parent / "sources-ajoutees.json"  # 2026-12-05 : découpages corrigés par l'auteur (pastilles)   # 2026-12-05 : résultats montrés (rang), privés comme les notes
 INCERTAIN = -1                                       # 2026-12-05 : note « je ne sais pas » (titre incompris)
 DEPOT = Path(__file__).resolve().parent.parent
-ORIGINES_NOTE = {"libre", "nuage", "metaculus"}
+ORIGINES_NOTE = {"libre", "nuage", "metaculus", "fil"}
 # 2026-12-05, 20 h 17 (auteur) : signaux facultatifs en plus de oui / non. Ils décrivent l'ARTICLE (pas la recherche) :
 # bruit (inutile quelle que soit la recherche), doublon, mots-clés faux, traduction fausse. Un second clic annule.
 SIGNAUX = {"bruit", "doublon", "mots_faux", "traduction_fausse"}
@@ -210,6 +211,19 @@ class Gestion(BaseHTTPRequestHandler):
                                                               jour, espace=espace),
                                     "droite": rn.nuage_droite(c, DEPOT / "registre" / "questions-acteurs.jsonl",
                                                               rn.compter_notes(JUGEMENTS))})
+        if u.path == "/api/fil":
+            if not self._garde():
+                return
+            import recherche_fil as rf
+            c = ri.ouvrir()
+            toutes, actifs = rb.lire(JUGEMENTS)
+            vus = set((parse_qs(u.query).get("vus") or [""])[0].split(",")) - {""}
+            return self._json(200, {"cartes": rf.composer(
+                c, DEPOT / "registre" / "questions-acteurs.jsonl", sources_en_attente(), notes_donnees,
+                plongeur(), rb.stats_sources(c, toutes), vus=vus,
+                termes=[e["terme"] for e in rn.nuage_gauche(c, _candidats.get(("actualite", datetime.now(timezone.utc).date().isoformat()))
+                                                              or rn.candidats_gauche(DEPOT / "ecosystemes"),
+                                                              rn.compter_notes(JUGEMENTS), datetime.now(timezone.utc).date().isoformat())])})
         if u.path == "/api/sources-proposees":
             if not self._garde():
                 return
