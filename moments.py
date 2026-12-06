@@ -8,6 +8,8 @@ avant que la question n'arrive.
 Sources (toutes publiques, déjà au dépôt sauf la deuxième) :
 - calendrier_echeances.echeances : élections (Wikidata), FOMC, Bureau chinois des statistiques, Conseil de l'UE, sommets ;
 - ecosystemes/banques-centrales-reunions.csv : BCE, Banque d'Angleterre, Banque du Japon (pages officielles) ;
+- ecosystemes/bls-publications.csv (BLS : inflation et emploi) et registre/calendrier-eurostat.csv (Eurostat, calendrier
+  ICS officiel lu chaque soir par collecte_eurostat_calendrier.py, robots.txt vérifié) ;
 - arrêts de la Cour suprême des États-Unis : fin du terme (30 juin), date ESTIMÉE (la Cour ne publie pas ses jours d'arrêt
   à l'avance).
 Les moments proposés par l'auteur (bouton « Proposer un moment ») restent privés sur le serveur et ne sont JAMAIS écrits
@@ -68,6 +70,40 @@ def banques(debut: date, fin: date) -> list[dict]:
     return out
 
 
+BLS = {"cpi": ("indice des prix à la consommation des États-Unis (BLS)", ["consumer price index", "CPI", "US inflation"]),
+       "emploi": ("rapport sur l'emploi des États-Unis (BLS)", ["nonfarm payrolls", "jobs report", "US unemployment rate"])}
+EUROSTAT = {"inflation": ["euro area inflation", "eurozone inflation", "HICP"], "pib": ["euro area GDP", "eurozone GDP"],
+            "chomage": ["euro area unemployment", "eurozone unemployment"],
+            "production": ["euro area industrial production", "eurozone industrial production"],
+            "commerce": ["euro area retail", "eurozone retail"]}
+
+
+def statistiques(debut: date, fin: date) -> list[dict]:
+    """Publications clés du BLS (ecosystemes/bls-publications.csv, pages officielles) et d'Eurostat
+    (registre/calendrier-eurostat.csv, calendrier ICS officiel lu chaque soir par le serveur). Ajouté le 2026-12-06."""
+    d0, d1 = debut.isoformat(), fin.isoformat()
+    out = []
+    f = ICI / "ecosystemes" / "bls-publications.csv"
+    if f.exists():
+        L = [l for l in f.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
+        for l in L[1:]:
+            pub, mois, d, src = [x.strip() for x in l.split("|")]
+            if d0 <= d <= d1 and pub in BLS:
+                nom, mots = BLS[pub]
+                out.append({"date": d, "type": "statistique", "nom": f"{nom}, mois de {mois}", "mots": mots, "pays": "US",
+                            "source": src, "origine": "calendrier officiel (BLS)"})
+    f = ICI / "registre" / "calendrier-eurostat.csv"
+    if f.exists():
+        L = [l for l in f.read_text(encoding="utf-8").splitlines() if l.strip()]
+        for l in L[1:]:
+            p = l.split("|")
+            if len(p) >= 3 and d0 <= p[0] <= d1 and p[1] in EUROSTAT:
+                out.append({"date": p[0], "type": "statistique", "nom": f"Eurostat : {p[2]}", "mots": EUROSTAT[p[1]],
+                            "pays": "EA", "source": "https://ec.europa.eu/eurostat/news/euro-indicators/release-calendar",
+                            "origine": "calendrier officiel (Eurostat)"})
+    return out
+
+
 def cour_supreme(debut: date, fin: date) -> list[dict]:
     out = []
     for a in range(debut.year, fin.year + 1):
@@ -97,7 +133,7 @@ def propre(e: dict) -> bool:
 def construire(debut: date, fin: date) -> list[dict]:
     S = sources_resolution()
     E = [dict(e, origine=e.get("origine") or f"calendrier ({e['type']})") for e in ce.echeances(debut, (fin - debut).days)]
-    E += banques(debut, fin) + cour_supreme(debut, fin)
+    E += banques(debut, fin) + statistiques(debut, fin) + cour_supreme(debut, fin)
     out = []
     for e in E:
         if not propre(e):

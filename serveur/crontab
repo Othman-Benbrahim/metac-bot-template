@@ -37,6 +37,8 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 # b) collectes lancées la nuit par le planificateur de GitHub : une par créneau, de 21 h à 2 h UTC
 #    (le verrou de tache.sh les fait passer l'une après l'autre si l'une déborde)
 5 21 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_rss
+# 2026-12-06 : archivage ForecastBench chaque nuit (3 h 33 à Paris en hiver)
+33 2 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh forecastbench_archive
 17 21 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_gdelt
 23 21 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_ooni
 41 21 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_sanctions
