@@ -118,7 +118,7 @@ def _plat(t: str) -> set[str]:
 
 
 PAYS_FICHIER = Path(__file__).resolve().parent / "donnees" / "pays.txt"
-FACTEUR = {"nom propre": 1.5, "pays": 1.0, "mot": 0.6}   # 2026-12-06, 8 h 05 (auteur) : nom propre > pays > mot
+FACTEUR = {"nom propre": 1.5, "pays": 1.0, "mot": 0.6, "institution générique": 0.3}   # 2026-12-06, 8 h 05 (auteur)
 
 
 def _pays() -> set[str]:
@@ -138,7 +138,9 @@ def priorites(c, entites: list[list[str]], mots_seuls: bool = False) -> list[dic
     out = []
     for g in entites:
         nom = " ".join(g)
-        cat = "mot" if mots_seuls else ("pays" if nom.lower() in pays or g[-1].lower() in pays else "nom propre")
+        generique = all(w.lower() in DERNIER_GENERIQUE or w.lower() in TITRES for w in g)   # « Assembly », « Court »
+        cat = ("mot" if mots_seuls else "institution générique" if generique else
+               "pays" if nom.lower() in pays or g[-1].lower() in pays else "nom propre")
         cle = g[-1] if not (len(g) > 1 and g[-1].lower() in DERNIER_GENERIQUE) else nom
         try:
             df = c.execute("SELECT COUNT(*) FROM docs_fts WHERE docs_fts MATCH ?",

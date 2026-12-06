@@ -115,3 +115,15 @@ def test_priorite_nom_propre_puis_pays(tmp_path):
     vrais = [x["lien"] for x in r["resultats"] if not x.get("exploration")]
     assert "https://e/3" in vrais                                    # le nom fort suffit
     assert not any(l.startswith("https://i/") for l in vrais)       # le pays seul ne suffit pas
+
+
+def test_institution_generique_faible(tmp_path):
+    c = ri.ouvrir(tmp_path / "i.sqlite")
+    ri.ajouter(c, [{"lien": "https://a/1", "titre": "Legislative assembly illuminates Iqaluit", "date": "2026-12-04", "genre": "flux"},
+                   {"lien": "https://a/2", "titre": "Senegal president threatens to dissolve the assembly", "date": "2026-12-04", "genre": "flux"}]
+               + [{"lien": f"https://s/{k}", "titre": f"Senegal news {k}", "date": "2026-12-04", "genre": "flux"} for k in range(5)])
+    r = rq.chercher_question(c, "Will Senegal's National Assembly be dissolved before January 1, 2027?",
+                             aujourdhui=date(2026, 12, 5), registre=tmp_path / "x.jsonl")
+    assert r["decoupage"]["priorites"][0]["nom"] == "Senegal"
+    assert [x["lien"] for x in r["resultats"] if not x.get("exploration")][0] == "https://a/2"
+    assert "https://a/1" not in [x["lien"] for x in r["resultats"] if not x.get("exploration")]
