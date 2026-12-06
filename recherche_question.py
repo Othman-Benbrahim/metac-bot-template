@@ -60,6 +60,13 @@ TITRES = set("minister foreign president prime secretary chancellor king queen g
              "officials department ministry office".split())
 MOIS = set("january february march april may june july august september october november december jan feb mar apr jun "
            "jul aug sep sept oct nov dec monday tuesday wednesday thursday friday saturday sunday".split())
+# adjectifs de nationalité : ne désignent pas un acteur (correction de l'auteur sur « Russian », 2026-12-05)
+NATIONALITES = set("russian ukrainian chinese american iranian israeli palestinian british french german italian spanish "
+                   "japanese korean indian pakistani turkish saudi syrian lebanese iraqi afghan egyptian european african "
+                   "asian arab venezuelan mexican brazilian argentinian canadian australian polish dutch belgian swiss "
+                   "swedish norwegian finnish danish greek hungarian romanian serbian georgian armenian azerbaijani "
+                   "taiwanese vietnamese thai indonesian filipino nigerian ethiopian sudanese yemeni qatari emirati "
+                   "cuban colombian chilean peruvian north south western eastern".split())
 VIDES = set("will the a an of to in on at by for and or is are be as with from before after than more less least "
             "any this that which who what when how many much there their its his her between during end".split())
 
@@ -68,13 +75,23 @@ def decouper(question: str, registre: Path = Path("registre/questions-acteurs.js
     import brique_marche as bm
     from familles_situation import familles
     q = " ".join((question or "").split())
-    objets = []
-    for m in re.finditer(r"\b[A-ZÀ-Ý][\w&'’.-]*", q):           # un nom par mot : les suites (« Foreign Minister Sergey
-        w = re.sub(r"['’]s$", "", m.group(0)).strip(".")        # Lavrov ») ne se retrouvent jamais entières dans un titre
-        if len(w) < 3 or w.lower() in VIDES or w.lower() in TITRES or w.lower() in MOIS or w.isdigit():
-            continue
-        if w.lower() not in [o.lower() for o in objets]:
-            objets.append(w)
+    objets, groupes, courant, fin_prec = [], [], [], -2
+    for m in re.finditer(r"\b[A-ZÀ-Ý][\w&'’.-]*", q):           # un nom par mot (pastilles) ; les mots qui se
+        w = re.sub(r"['’]s$", "", m.group(0)).strip(".")        # suivent forment UNE entité (« Sergey Lavrov »)
+        garde = not (len(w) < 3 or w.lower() in VIDES or w.lower() in TITRES or w.lower() in MOIS
+                     or w.lower() in NATIONALITES or w.isdigit())
+        suite = (q[fin_prec:m.start()].strip() == "" and not re.search(r"['’]s$", q[:fin_prec])) if fin_prec >= 0 else False
+        if garde:
+            if not (suite and courant):
+                courant = []
+                groupes.append(courant)
+            if w.lower() not in [o.lower() for o in objets]:
+                objets.append(w)
+                courant.append(w)
+        else:
+            courant = []
+        fin_prec = m.end()
+    groupes = [g for g in groupes if g]
     fam = familles(q)
     acteurs, sources = [], []
     if registre.exists():
@@ -86,7 +103,8 @@ def decouper(question: str, registre: Path = Path("registre/questions-acteurs.js
             if ri.norme(d.get("titre") or "") == ri.norme(q):
                 acteurs, sources = d.get("acteurs") or [], d.get("sources") or []
                 break
-    return {"question": q, "objets": objets[:8], "familles": fam,
+    return {"question": q, "objets": objets[:8], "groupes": [g for g in groupes if set(g) & set(objets[:8])],
+            "familles": fam,
             "mots_famille": sorted({w for f in fam for w in MOTS_FAMILLE.get(f, "").split()}),
             "echeance": bm.echeance(q, aujourdhui), "acteurs": acteurs, "sources": sources}
 
@@ -130,14 +148,25 @@ def chercher_question(c, question: str, n: int = 200, plongeur=None, stats=None,
     debut = (auj - timedelta(days=RECENT)).isoformat()
     fin = dec["echeance"] or "9999"
     objets_plats = [(o, _plat(o)) for o in dec["objets"]]
+    # 2026-12-06, 7 h 57 (l'auteur : « le moteur va chercher une information sans les mots clés correspondants ») :
+    # une ENTITÉ (« Sergey Lavrov ») compte une fois ; un article doit contenir au moins min(2, nombre d'entités)
+    # entités de la question ; ceux qui les contiennent toutes passent en tête.
+    if dec.get("corrige") or not dec.get("groupes"):
+        entites = [[o] for o in dec["objets"]]
+    else:
+        entites = dec["groupes"]
+    entites_plates = [[_plat(o) for o in g] for g in entites]
+    seuil = min(2, len(entites))
     cue = set(dec["mots_famille"])
     candidats, exclus = [], []
     for lien, titre, d, src, genre, mo, fr, th in lignes:
         jour = (d or "")[:10]
         texte = _plat(f"{titre} {fr} {mo}")
         trouves = [o for o, p in objets_plats if p and p <= texte]
+        n_ent = sum(1 for g in entites_plates if any(p and p <= texte for p in g))
         motif = ("hors de la fenêtre de dates" if jour and (jour < debut or jour > fin) else
-                 "aucun nom de la question" if objets_plats and not trouves else None)
+                 "aucun nom de la question" if entites and n_ent == 0 else
+                 "pas assez de noms de la question" if n_ent < seuil else None)
         if motif:
             exclus.append({"lien": lien, "titre": titre, "date": d, "source": src, "genre": genre, "mots": mo,
                            "titre_fr": fr, "themes": th, "objets_trouves": trouves,
@@ -145,7 +174,8 @@ def chercher_question(c, question: str, n: int = 200, plongeur=None, stats=None,
                            "motif_exclusion": motif, "score_question": 0.0, "raisons": {}})
             continue
         candidats.append({"lien": lien, "titre": titre, "date": d, "source": src, "genre": genre, "mots": mo,
-                          "titre_fr": fr, "themes": th, "objets_trouves": trouves,
+                          "titre_fr": fr, "themes": th, "objets_trouves": trouves, "entites": n_ent,
+                          "toutes": bool(entites) and n_ent == len(entites),
                           "mots_famille_trouves": sorted(cue & texte)})
     sens = {}
     if plongeur and candidats:
@@ -163,14 +193,14 @@ def chercher_question(c, question: str, n: int = 200, plongeur=None, stats=None,
     for x in candidats:
         jour = (x["date"] or "")[:10]
         age = (auj - date.fromisoformat(jour)).days if jour else RECENT
-        parts = {"objets": len(x["objets_trouves"]) / max(1, len(objets_plats)) if objets_plats else 0.5,
+        parts = {"objets": x["entites"] / max(1, len(entites)) if entites else 0.5,
                  "famille": min(1.0, len(x["mots_famille_trouves"]) / 2),
                  "sens": sens.get(x["lien"], 0.0),
                  "source": rb.utilite(x["source"], stats or {}),
                  "fraicheur": max(0.0, 1 - age / RECENT)}
         x["score_question"] = round(sum(poids[k] * v for k, v in parts.items()), 3)
         x["raisons"] = {k: round(v, 2) for k, v in parts.items()}
-    candidats.sort(key=lambda x: x["score_question"], reverse=True)
+    candidats.sort(key=lambda x: (x["toutes"], x["score_question"]), reverse=True)   # toutes les entités d'abord
     garde = candidats[:max(1, min(int(n), 500))]
     exclus.sort(key=lambda x: x["date"] or "", reverse=True)       # les plus récents des exclus
     out, k = [], 0

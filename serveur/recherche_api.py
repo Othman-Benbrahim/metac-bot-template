@@ -351,7 +351,8 @@ def contexte(d: dict) -> dict:
                 pass
         if r.get("exploration"):
             propre["exploration"] = True
-            if r.get("motif_exclusion") in ("hors de la fenêtre de dates", "aucun nom de la question"):
+            if r.get("motif_exclusion") in ("hors de la fenêtre de dates", "aucun nom de la question",
+                                            "pas assez de noms de la question"):
                 propre["motif_exclusion"] = r["motif_exclusion"]
         out["raisons"] = propre
     return out

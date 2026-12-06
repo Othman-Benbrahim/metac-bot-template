@@ -7,7 +7,7 @@ import recherche_question as rq
 def test_decoupage_et_filtres(tmp_path):
     d = rq.decouper("Will Russian Foreign Minister Sergey Lavrov visit Florida in December 2026?", tmp_path / "x.jsonl",
                     date(2026, 12, 5))
-    assert d["objets"] == ["Russian", "Sergey", "Lavrov", "Florida"]
+    assert d["objets"] == ["Sergey", "Lavrov", "Florida"] and d["groupes"] == [["Sergey", "Lavrov"], ["Florida"]]
     assert "rencontre" in d["familles"] and "visit" in d["mots_famille"] and d["echeance"] == "2026-12-31"
     c = ri.ouvrir(tmp_path / "i.sqlite")
     ri.ajouter(c, [
@@ -20,16 +20,16 @@ def test_decoupage_et_filtres(tmp_path):
     r = rq.chercher_question(c, "Will Russian Foreign Minister Sergey Lavrov visit Florida in December 2026?",
                              aujourdhui=date(2026, 12, 5), registre=tmp_path / "x.jsonl")
     liens = [x["lien"] for x in r["resultats"] if not x.get("exploration")]
-    assert liens[0] == "https://a/1" and set(liens) == {"https://a/1", "https://a/2", "https://a/3"}
+    assert liens == ["https://a/1"]                     # Lavrov ET Florida ; « Lavrov » seul ou « Florida » seul : écartés
     explo = [x for x in r["resultats"] if x.get("exploration")]                    # liste courte : un exploratoire
-    assert [x["lien"] for x in explo] == ["https://a/4"] and explo[0]["motif_exclusion"] == "hors de la fenêtre de dates"
+    assert len(explo) == 1 and explo[0]["motif_exclusion"] in ("hors de la fenêtre de dates", "pas assez de noms de la question")
     assert r["resultats"][0]["mots_famille_trouves"] == ["talks", "visit"]
 
 
 def test_sens_facultatif(tmp_path):
     c = ri.ouvrir(tmp_path / "i.sqlite")
-    ri.ajouter(c, [{"lien": "https://a/1", "titre": "Moderna melanoma vaccine filing", "date": "2026-12-03", "genre": "flux"},
-                   {"lien": "https://a/2", "titre": "Moderna earnings", "date": "2026-12-03", "genre": "flux"}])
+    ri.ajouter(c, [{"lien": "https://a/1", "titre": "Moderna FDA melanoma vaccine filing", "date": "2026-12-03", "genre": "flux"},
+                   {"lien": "https://a/2", "titre": "Moderna FDA earnings call", "date": "2026-12-03", "genre": "flux"}])
     plong = lambda ts: [[1.0, 0.0] if ("melanoma" in t.lower() or "fda" in t.lower()) else [0.0, 1.0] for t in ts]  # noqa: E731
     r = rq.chercher_question(c, "Will Moderna's FDA application for melanoma be approved?", plongeur=plong,
                              aujourdhui=date(2026, 12, 5), registre=tmp_path / "x.jsonl")
@@ -50,17 +50,35 @@ def test_liste_des_questions(tmp_path):
 
 def test_pastilles_et_exploration(tmp_path):
     c = ri.ouvrir(tmp_path / "i.sqlite")
-    docs = [{"lien": f"https://a/{i}", "titre": f"Lavrov talks {i}", "date": "2026-12-03", "genre": "flux", "source": "A"}
+    docs = [{"lien": f"https://a/{i}", "titre": f"Lavrov Florida talks {i}", "date": "2026-12-03", "genre": "flux", "source": "A"}
             for i in range(12)]
-    docs += [{"lien": "https://r/1", "titre": "Russian economy slows", "date": "2026-12-04", "genre": "flux", "source": "B"},
-             {"lien": "https://v/1", "titre": "Lavrov old visit", "date": "2026-06-01", "genre": "flux", "source": "B"}]
+    docs += [{"lien": "https://r/1", "titre": "Russian economy slows in Florida", "date": "2026-12-04", "genre": "flux", "source": "B"},
+             {"lien": "https://v/1", "titre": "Lavrov Florida visit rumours", "date": "2026-06-01", "genre": "flux", "source": "B"}]
     ri.ajouter(c, docs)
     q = "Will Russian Foreign Minister Lavrov visit Florida in December 2026?"
     r = rq.chercher_question(c, q, aujourdhui=date(2026, 12, 5), registre=tmp_path / "x.jsonl")
-    assert "https://r/1" in [x["lien"] for x in r["resultats"] if not x.get("exploration")]    # « Russian » suffit
+    assert "https://r/1" not in [x["lien"] for x in r["resultats"] if not x.get("exploration")]  # « Russian » n'est plus un nom
     explo = [x for x in r["resultats"] if x.get("exploration")]
-    assert explo and explo[0]["motif_exclusion"] == "hors de la fenêtre de dates"
+    assert explo and explo[0]["lien"] == "https://r/1" and explo[0]["motif_exclusion"] == "pas assez de noms de la question"
     assert [i for i, x in enumerate(r["resultats"]) if x.get("exploration")][0] == 9          # dixième place
-    r2 = rq.chercher_question(c, q, aujourdhui=date(2026, 12, 5), registre=tmp_path / "x.jsonl", objets=["Lavrov", "Florida"])
-    assert r2["decoupage"]["corrige"] and r2["decoupage"]["objets_lus"] == ["Russian", "Lavrov", "Florida"]
-    assert "https://r/1" not in [x["lien"] for x in r2["resultats"] if not x.get("exploration")]  # retiré : plus retenu
+    r2 = rq.chercher_question(c, q, aujourdhui=date(2026, 12, 5), registre=tmp_path / "x.jsonl", objets=["Lavrov"])
+    assert r2["decoupage"]["corrige"] and r2["decoupage"]["objets_lus"] == ["Lavrov", "Florida"]
+    assert len([x for x in r2["resultats"] if not x.get("exploration")]) == 12                  # un seul nom : il suffit
+
+
+def test_deux_entites_exigees(tmp_path):
+    c = ri.ouvrir(tmp_path / "i.sqlite")
+    ri.ajouter(c, [{"lien": "https://a/1", "titre": "Trump says he will call Putin next week", "date": "2026-12-04", "genre": "flux"},
+                   {"lien": "https://a/2", "titre": "Trump signs tax bill", "date": "2026-12-04", "genre": "flux"},
+                   {"lien": "https://a/3", "titre": "Putin visits Delhi", "date": "2026-12-04", "genre": "flux"},
+                   {"lien": "https://a/4", "titre": "Moderna FDA filing for melanoma vaccine", "date": "2026-12-04", "genre": "flux"},
+                   {"lien": "https://a/5", "titre": "Moderna earnings beat", "date": "2026-12-04", "genre": "flux"}])
+    q = "Will Donald Trump and Vladimir Putin meet in person or talk on the phone before January 1, 2027?"
+    r = rq.chercher_question(c, q, aujourdhui=date(2026, 12, 5), registre=tmp_path / "x.jsonl")
+    assert [x["lien"] for x in r["resultats"] if not x.get("exploration")] == ["https://a/1"]
+    assert {x["motif_exclusion"] for x in r["resultats"] if x.get("exploration")} == {"pas assez de noms de la question"}
+    d = rq.decouper("Will Moderna's FDA application for melanoma be approved?", tmp_path / "x.jsonl")
+    assert d["groupes"] == [["Moderna"], ["FDA"]]
+    r = rq.chercher_question(c, "Will Moderna's FDA application for melanoma be approved?", aujourdhui=date(2026, 12, 5),
+                             registre=tmp_path / "x.jsonl")
+    assert [x["lien"] for x in r["resultats"] if not x.get("exploration")] == ["https://a/4"]
