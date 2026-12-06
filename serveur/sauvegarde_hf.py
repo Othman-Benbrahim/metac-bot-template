@@ -40,8 +40,11 @@ du serveur Oracle et les petits fichiers d'état du relais du bot.
    racine du clone, par exemple :
    `huggingface-cli download {depot} --repo-type dataset --local-dir sauvegarde`
    puis `cp -r sauvegarde/registre sauvegarde/briefs sauvegarde/ecosystemes sauvegarde/donnees sauvegarde/veille ~/alphabet/metac-bot-template/`
-3. Les journaux (`serveur/journaux/`) se recopient dans `~/alphabet/journaux/` si on veut garder l'historique.
-4. Une version antérieure : onglet « Files and versions », historique des commits (ou `--revision <commit>`).
+3. Les fichiers privés de la page de recherche (`serveur/recherche/`) se recopient dans `~/alphabet/recherche/` ;
+   l'index (`index.sqlite.gz`, copie du dimanche) se décompresse au même endroit : `gunzip -k index.sqlite.gz`.
+   Procédure complète : `serveur/RESTAURER.md` du dépôt GitHub.
+4. Les journaux (`serveur/journaux/`) se recopient dans `~/alphabet/journaux/` si on veut garder l'historique.
+5. Une version antérieure : onglet « Files and versions », historique des commits (ou `--revision <commit>`).
 
 Dernière sauvegarde : {date} UTC.
 """
@@ -118,6 +121,32 @@ def ecrire(etat: dict) -> None:
     SORTIE.write_text(json.dumps(etat, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+JOUR_INDEX = 6                                                      # dimanche (UTC)
+
+
+def copie_index(dest: Path, source: Path | None = None) -> Path | None:
+    """Copie cohérente et compressée de l'index de recherche (2026-12-06, plan du second nœud validé à 21 h 10) : l'index
+    garde des articles sortis des flux depuis longtemps ; le reconstruire ne les rendrait pas. Copie par l'API de
+    sauvegarde de SQLite (sûre même si le service écrit pendant ce temps), puis gzip."""
+    import gzip
+    import shutil
+    import sqlite3
+    source = source or BASE / "recherche" / "index.sqlite"
+    if not source.is_file():
+        return None
+    brut = dest.with_suffix("")
+    src, dst = sqlite3.connect(f"file:{source}?mode=ro", uri=True), sqlite3.connect(brut)
+    try:
+        src.backup(dst)
+    finally:
+        src.close()
+        dst.close()
+    with brut.open("rb") as e, gzip.open(dest, "wb", compresslevel=6) as s:
+        shutil.copyfileobj(e, s)
+    brut.unlink()
+    return dest
+
+
 def principal() -> int:
     maintenant = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     jeton, depot = os.environ.get("HF_TOKEN"), os.environ.get("HF_SAUVEGARDE")
@@ -166,9 +195,16 @@ def principal() -> int:
             jug = BASE / "recherche" / nom
             if jug.is_file():
                 ops.append(CommitOperationAdd(path_in_repo=f"serveur/recherche/{nom}", path_or_fileobj=str(jug)))
+        import tempfile
+        tmp_index = tempfile.TemporaryDirectory()
+        if datetime.now(timezone.utc).weekday() == JOUR_INDEX or os.environ.get("SAUVEGARDE_INDEX") == "1":
+            f = copie_index(Path(tmp_index.name) / "index.sqlite.gz")
+            if f:
+                ops.append(CommitOperationAdd(path_in_repo="serveur/recherche/index.sqlite.gz", path_or_fileobj=str(f)))
         ops.append(CommitOperationAdd(path_in_repo="LISEZMOI.md",
                                       path_or_fileobj=LISEZMOI.format(depot=depot, date=maintenant).encode("utf-8")))
         api.create_commit(depot, repo_type="dataset", operations=ops, commit_message=f"notice et état du {maintenant}")
+        tmp_index.cleanup()
     except Exception as e:
         print(f"::error::sauvegarde interrompue ({type(e).__name__}: {str(e)[:200]})")
         ecrire({"date": maintenant, "etat": "échec", "raison": type(e).__name__, "fichiers": n, "octets": o})
