@@ -92,7 +92,7 @@ STATUTS = {
     "resultats-entreprises": ("validee_test", "critère atteint sur les entreprises jamais vues"),
     "series-a-une-date": ("validee_test", "atteint sur une partie des séries (Grand Lac Salé), non sur d'autres"),
     "seuil-statistique": ("rejetee", "non retenue"), "seuil-statistique-commun": ("rejetee", "non retenue"),
-    "seuil-test-reference": ("rejetee", "non retenue"), "seuils-agro": ("non_verifiee", "prêt, jamais lancé (données ERA5-Land disponibles)"),
+    "seuil-test-reference": ("rejetee", "non retenue"), "seuils-agro": ("validee_test", "6/12 : confirmé pour le maïs (Iowa, ρ −0,51 [−0,75 ; −0,14]) ; non confirmé pour le blé (Kansas, Pendjab) ; rien dans le bot"),
     "seuils-de-prix-actions": ("rejetee", "critère non atteint sur les actions"),
     "seuils-de-prix-calibrage": ("validee_test", "−0,206 contre le taux de base, 138 questions"),
     "seuils-de-prix-reference": ("regle", "référence avant tout mécanisme"),

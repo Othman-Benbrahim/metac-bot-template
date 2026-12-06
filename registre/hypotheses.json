@@ -1,13 +1,13 @@
 {
- "genere_le": "2026-12-06T16:33Z",
+ "genere_le": "2026-12-06T16:36Z",
  "note": "Inventaire automatique, à valider par l'auteur. « validée sur Metaculus » reste vide tant qu'aucun effet n'est établi sur les prévisions postées (environ 50 questions résolues : trop peu).",
  "comptes": {
   "close sans verdict": 18,
-  "validée en test": 32,
+  "validée en test": 33,
   "règle ou mesure": 12,
   "rejetée": 78,
   "en test": 20,
-  "non vérifiée": 7
+  "non vérifiée": 6
  },
  "en_service": 28,
  "a_verifier": 0,
@@ -2124,9 +2124,9 @@
    "titre": "Seuils de chaleur des cultures, cohérence sur nos propres mesures",
    "date": "2026-11-21",
    "branche": "domaine/climat-et-agriculture",
-   "statut": "non_verifiee",
-   "libelle": "non vérifiée",
-   "detail": "prêt, jamais lancé (données ERA5-Land disponibles)",
+   "statut": "validee_test",
+   "libelle": "validée en test",
+   "detail": "6/12 : confirmé pour le maïs (Iowa, ρ −0,51 [−0,75 ; −0,14]) ; non confirmé pour le blé (Kansas, Pendjab) ; rien dans le bot",
    "en_service": false,
    "essais": [],
    "doc": "preenregistrements/seuils-agro.md",
