@@ -1,16 +1,16 @@
 {
- "genere_le": "2026-12-06T16:21Z",
+ "genere_le": "2026-12-06T16:33Z",
  "note": "Inventaire automatique, à valider par l'auteur. « validée sur Metaculus » reste vide tant qu'aucun effet n'est établi sur les prévisions postées (environ 50 questions résolues : trop peu).",
  "comptes": {
   "close sans verdict": 18,
-  "validée en test": 31,
-  "règle ou mesure": 11,
-  "rejetée": 73,
-  "en test": 15,
-  "non vérifiée": 19
+  "validée en test": 32,
+  "règle ou mesure": 12,
+  "rejetée": 78,
+  "en test": 20,
+  "non vérifiée": 7
  },
  "en_service": 28,
- "a_verifier": 14,
+ "a_verifier": 0,
  "hypotheses": [
   {
    "id": "a-plus-b",
@@ -221,14 +221,14 @@
    "titre": "Alarme de nuisance sur les étapes actives",
    "date": "2026-11-29",
    "branche": "methodes/calibration-et-agregation",
-   "statut": "non_verifiee",
-   "libelle": "non vérifiée",
-   "detail": "",
+   "statut": "regle",
+   "libelle": "règle ou mesure",
+   "detail": "alarme de suivi : appel à regarder, l'auteur décide",
    "en_service": false,
    "essais": [],
    "doc": "preenregistrements/alarme-nuisance.md",
-   "source": "aucun verdict trouvé",
-   "a_verifier": true
+   "source": "verdict du préenregistrement ou décision de l'auteur",
+   "a_verifier": false
   },
   {
    "id": "alphabet-correction-finale",
@@ -417,14 +417,14 @@
    "titre": "L'actualité d'un compartiment coïncide-t-elle avec un mouvement anormal de ses séries ?",
    "date": "2026-11-25",
    "branche": "methodes/signaux-et-ecosysteme",
-   "statut": "non_verifiee",
-   "libelle": "non vérifiée",
-   "detail": "",
+   "statut": "en_test",
+   "libelle": "en test",
+   "detail": "collecte en cours jusqu'à la date d'arrêt fixée",
    "en_service": false,
    "essais": [],
    "doc": "preenregistrements/briefs-recoupement-etage3.md",
-   "source": "aucun verdict trouvé",
-   "a_verifier": true
+   "source": "verdict du préenregistrement ou décision de l'auteur",
+   "a_verifier": false
   },
   {
    "id": "brique-conflit-prospective",
@@ -519,14 +519,14 @@
    "titre": "Calibration après coup (méthode de Platt) des prévisions binaires publiées",
    "date": "2026-11-28",
    "branche": "methodes/calibration-et-agregation",
-   "statut": "non_verifiee",
-   "libelle": "non vérifiée",
-   "detail": "",
+   "statut": "en_test",
+   "libelle": "en test",
+   "detail": "test unique à 100 questions binaires résolues (une dizaine aujourd'hui)",
    "en_service": false,
    "essais": [],
    "doc": "preenregistrements/calibration-platt.md",
-   "source": "aucun verdict trouvé",
-   "a_verifier": true
+   "source": "verdict du préenregistrement ou décision de l'auteur",
+   "a_verifier": false
   },
   {
    "id": "candidat-parmi-n",
@@ -617,14 +617,14 @@
    "titre": "Taux de base par fiche de la carte",
    "date": "2026-11-24",
    "branche": "methodes/taux-de-base",
-   "statut": "non_verifiee",
-   "libelle": "non vérifiée",
-   "detail": "",
+   "statut": "rejetee",
+   "libelle": "rejetée",
+   "detail": "critère non atteint (F − B = +0,003)",
    "en_service": false,
    "essais": [],
    "doc": "preenregistrements/classe-par-fiche.md",
-   "source": "aucun verdict trouvé",
-   "a_verifier": true
+   "source": "verdict du préenregistrement ou décision de l'auteur",
+   "a_verifier": false
   },
   {
    "id": "classe-reference",
@@ -843,14 +843,14 @@
    "titre": "couverture des fourchettes du bot (questions numériques et de date)",
    "date": "2026-11-18",
    "branche": "domaine/marches-et-statistiques",
-   "statut": "non_verifiee",
-   "libelle": "non vérifiée",
-   "detail": "",
+   "statut": "en_test",
+   "libelle": "en test",
+   "detail": "en attente : moins de 30 questions résolues",
    "en_service": false,
    "essais": [],
    "doc": "preenregistrements/couverture-numerique.md",
-   "source": "aucun verdict trouvé",
-   "a_verifier": true
+   "source": "verdict du préenregistrement ou décision de l'auteur",
+   "a_verifier": false
   },
   {
    "id": "credibilite-acteurs",
@@ -1516,14 +1516,14 @@
    "titre": "Niveau et tendance (filtre de Kalman) contre le modèle actuel des indicateurs lents",
    "date": "2026-11-21",
    "branche": "methodes/signaux-et-ecosysteme",
-   "statut": "non_verifiee",
-   "libelle": "non vérifiée",
-   "detail": "",
+   "statut": "rejetee",
+   "libelle": "rejetée",
+   "detail": "non adopté : Kalman 7 % moins bon (CRPS), intervalle au-dessus de 0",
    "en_service": false,
    "essais": [],
    "doc": "preenregistrements/kalman-indicateurs.md",
-   "source": "aucun verdict trouvé",
-   "a_verifier": true
+   "source": "verdict du préenregistrement ou décision de l'auteur",
+   "a_verifier": false
   },
   {
    "id": "keenable-ombre",
@@ -1633,12 +1633,12 @@
    "branche": "methodes/lecture-des-questions",
    "statut": "non_verifiee",
    "libelle": "non vérifiée",
-   "detail": "",
+   "detail": "prêt, jamais lancé (demande un contrôleur indépendant pour le test à l'aveugle)",
    "en_service": false,
    "essais": [],
    "doc": "preenregistrements/lecture-v3.md",
-   "source": "aucun verdict trouvé",
-   "a_verifier": true
+   "source": "verdict du préenregistrement ou décision de l'auteur",
+   "a_verifier": false
   },
   {
    "id": "m-officiel",
@@ -1808,14 +1808,14 @@
    "titre": "Examen psychométrique des cartes de l'alphabet",
    "date": "2026-11-17",
    "branche": "methodes/jugement-et-alphabet",
-   "statut": "non_verifiee",
-   "libelle": "non vérifiée",
-   "detail": "",
+   "statut": "rejetee",
+   "libelle": "rejetée",
+   "detail": "aucune carte démontrée (42 cases, dont 17 trop petites)",
    "en_service": false,
    "essais": [],
    "doc": "preenregistrements/psychometrie-alphabet.md",
-   "source": "aucun verdict trouvé",
-   "a_verifier": true
+   "source": "verdict du préenregistrement ou décision de l'auteur",
+   "a_verifier": false
   },
   {
    "id": "puits-fait-decisif",
@@ -1864,14 +1864,14 @@
    "titre": "la réciprocité entre États (Rapoport, Axelrod), banc de compréhension",
    "date": "2026-11-19",
    "branche": "methodes/signaux-et-ecosysteme",
-   "statut": "non_verifiee",
-   "libelle": "non vérifiée",
-   "detail": "",
+   "statut": "rejetee",
+   "libelle": "rejetée",
+   "detail": "la réciprocité ne se voit pas à une semaine",
    "en_service": false,
    "essais": [],
    "doc": "preenregistrements/reciprocite-dyades.md",
-   "source": "aucun verdict trouvé",
-   "a_verifier": true
+   "source": "verdict du préenregistrement ou décision de l'auteur",
+   "a_verifier": false
   },
   {
    "id": "reclassement-notes",
@@ -1952,14 +1952,14 @@
    "titre": "Le registre des briques : course et seuil",
    "date": "2026-11-19",
    "branche": "methodes/autres",
-   "statut": "non_verifiee",
-   "libelle": "non vérifiée",
-   "detail": "",
+   "statut": "validee_test",
+   "libelle": "validée en test",
+   "detail": "seuil valide (quotidien, h ≤ 7 j) ; course non tranchée ; en ombre",
    "en_service": false,
    "essais": [],
    "doc": "preenregistrements/registre-briques.md",
-   "source": "aucun verdict trouvé",
-   "a_verifier": true
+   "source": "verdict du préenregistrement ou décision de l'auteur",
+   "a_verifier": false
   },
   {
    "id": "regle-adoption",
@@ -2008,14 +2008,14 @@
    "titre": "Propagation dans le réseau d'acteurs, sur des questions neuves",
    "date": "2026-11-20",
    "branche": "methodes/signaux-et-ecosysteme",
-   "statut": "non_verifiee",
-   "libelle": "non vérifiée",
-   "detail": "",
+   "statut": "rejetee",
+   "libelle": "rejetée",
+   "detail": "non adopté : P − I = +0,013, intervalle [−0,005 ; +0,028]",
    "en_service": false,
    "essais": [],
    "doc": "preenregistrements/reseau-propagation.md",
-   "source": "aucun verdict trouvé",
-   "a_verifier": true
+   "source": "verdict du préenregistrement ou décision de l'auteur",
+   "a_verifier": false
   },
   {
    "id": "resultats-entreprises",
@@ -2126,12 +2126,12 @@
    "branche": "domaine/climat-et-agriculture",
    "statut": "non_verifiee",
    "libelle": "non vérifiée",
-   "detail": "",
+   "detail": "prêt, jamais lancé (données ERA5-Land disponibles)",
    "en_service": false,
    "essais": [],
    "doc": "preenregistrements/seuils-agro.md",
-   "source": "aucun verdict trouvé",
-   "a_verifier": true
+   "source": "verdict du préenregistrement ou décision de l'auteur",
+   "a_verifier": false
   },
   {
    "id": "seuils-de-prix-actions",
@@ -2355,14 +2355,14 @@
    "titre": "observatoire Telegram par les métadonnées (2026-11-18, bot 0.10.250)",
    "date": "2026-11-18",
    "branche": "methodes/signaux-et-ecosysteme",
-   "statut": "non_verifiee",
-   "libelle": "non vérifiée",
-   "detail": "",
+   "statut": "en_test",
+   "libelle": "en test",
+   "detail": "jugement quand 90 jours d'issues seront connus",
    "en_service": false,
    "essais": [],
    "doc": "preenregistrements/telegram-metadonnees.md",
-   "source": "aucun verdict trouvé",
-   "a_verifier": true
+   "source": "verdict du préenregistrement ou décision de l'auteur",
+   "a_verifier": false
   },
   {
    "id": "tendance-attention-large",
@@ -2431,14 +2431,14 @@
    "titre": "Veille anticipée des questions : critère écrit avant toute mesure (2026-11-26)",
    "date": "2026-11-26",
    "branche": "methodes/recherche-et-sources",
-   "statut": "non_verifiee",
-   "libelle": "non vérifiée",
-   "detail": "",
+   "statut": "en_test",
+   "libelle": "en test",
+   "detail": "point prévu vers le 24 décembre (4 semaines d'historique)",
    "en_service": false,
    "essais": [],
    "doc": "preenregistrements/veille-anticipee.md",
-   "source": "aucun verdict trouvé",
-   "a_verifier": true
+   "source": "verdict du préenregistrement ou décision de l'auteur",
+   "a_verifier": false
   },
   {
    "id": "verification-relations",
