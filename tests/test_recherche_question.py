@@ -97,3 +97,21 @@ def test_generiques_et_sans_nom(tmp_path):
     q2 = "Will a US governor, congressperson or cabinet member formally declare a 2028 presidential run?"
     r2 = rq.chercher_question(c, q2, aujourdhui=date(2026, 12, 5), registre=tmp_path / "x.jsonl")
     assert [x["lien"] for x in r2["resultats"] if not x.get("exploration")] == ["https://a/4"]
+
+
+def test_priorite_nom_propre_puis_pays(tmp_path):
+    c = ri.ouvrir(tmp_path / "i.sqlite")
+    docs = [{"lien": f"https://i/{k}", "titre": f"Israel news {k}", "date": "2026-12-04", "genre": "flux"} for k in range(30)]
+    docs += [{"lien": "https://e/1", "titre": "Eisenkot meets Israel coalition partners", "date": "2026-12-04", "genre": "flux"},
+             {"lien": "https://e/2", "titre": "Eisenkot and Bennett: Israel Prime Minister race", "date": "2026-12-03", "genre": "flux"}]
+    ri.ajouter(c, docs)
+    q = "Will Gadi Eisenkot be serving as Prime Minister of Israel on December 31, 2026?"
+    r = rq.chercher_question(c, q, aujourdhui=date(2026, 12, 5), registre=tmp_path / "x.jsonl")
+    pr = r["decoupage"]["priorites"]
+    assert [p["categorie"] for p in pr] == ["nom propre", "pays"] and pr[0]["nom"] == "Gadi Eisenkot"
+    assert pr[0]["poids"] > 2 * pr[1]["poids"]                      # rare et nom propre : bien plus fort qu'« Israel »
+    ri.ajouter(c, [{"lien": "https://e/3", "titre": "Eisenkot unveils economic plan", "date": "2026-12-04", "genre": "flux"}])
+    r = rq.chercher_question(c, q, aujourdhui=date(2026, 12, 5), registre=tmp_path / "x.jsonl")
+    vrais = [x["lien"] for x in r["resultats"] if not x.get("exploration")]
+    assert "https://e/3" in vrais                                    # le nom fort suffit
+    assert not any(l.startswith("https://i/") for l in vrais)       # le pays seul ne suffit pas

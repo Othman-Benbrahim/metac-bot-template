@@ -117,6 +117,39 @@ def _plat(t: str) -> set[str]:
     return ri._plat(t)
 
 
+PAYS_FICHIER = Path(__file__).resolve().parent / "donnees" / "pays.txt"
+FACTEUR = {"nom propre": 1.5, "pays": 1.0, "mot": 0.6}   # 2026-12-06, 8 h 05 (auteur) : nom propre > pays > mot
+
+
+def _pays() -> set[str]:
+    try:
+        return {l.strip() for l in PAYS_FICHIER.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")}
+    except OSError:
+        return set()
+
+
+def priorites(c, entites: list[list[str]], mots_seuls: bool = False) -> list[dict]:
+    """Force de ciblage de chaque entité (2026-12-06, remarque de l'auteur : un pays précise une recherche, un nom
+    propre encore plus) : rareté dans l'index (log de N / nombre d'articles qui la contiennent) × facteur de catégorie
+    (nom propre 1,5 ; pays 1 ; mot 0,6). Les plus fortes d'abord."""
+    import math
+    pays = _pays()
+    n = max(1, c.execute("SELECT COUNT(*) FROM docs").fetchone()[0])
+    out = []
+    for g in entites:
+        nom = " ".join(g)
+        cat = "mot" if mots_seuls else ("pays" if nom.lower() in pays or g[-1].lower() in pays else "nom propre")
+        cle = g[-1] if not (len(g) > 1 and g[-1].lower() in DERNIER_GENERIQUE) else nom
+        try:
+            df = c.execute("SELECT COUNT(*) FROM docs_fts WHERE docs_fts MATCH ?",
+                           ("{titre mots titre_fr} : " + " ".join(f'"{w}"' for w in re.findall(r"\w+", cle)),)).fetchone()[0]
+        except Exception:
+            df = 0
+        rarete = math.log((n + 1) / (df + 1)) + 1
+        out.append({"nom": nom, "categorie": cat, "articles": df, "poids": round(rarete * FACTEUR[cat], 2)})
+    return out
+
+
 EXPLORATION_TOUS = 10     # 2026-12-05, 23 h 36 : un résultat sur 10 vient de l'extérieur des filtres (marqué)
 
 
@@ -170,16 +203,25 @@ def chercher_question(c, question: str, n: int = 200, plongeur=None, stats=None,
         return [_plat(g[-1])]
     entites_plates = [cles(g) for g in entites]
     seuil = min(2, len(entites))
+    mots_seuls = not dec.get("groupes") and not dec.get("corrige")
+    prio = priorites(c, entites, mots_seuls=mots_seuls)
+    poids_ent = [p["poids"] for p in prio]
+    dec["priorites"] = sorted(prio, key=lambda p: -p["poids"])
     cue = set(dec["mots_famille"])
     candidats, exclus = [], []
     for lien, titre, d, src, genre, mo, fr, th in lignes:
         jour = (d or "")[:10]
         texte = _plat(f"{titre} {fr} {mo}")
         trouves = [o for o, p in objets_plats if p and p <= texte]
-        n_ent = sum(1 for g in entites_plates if any(p and p <= texte for p in g))
+        couvre = [i for i, g in enumerate(entites_plates) if any(p and p <= texte for p in g)]
+        n_ent = len(couvre)
+        force = sum(poids_ent[i] for i in couvre) / max(1e-9, sum(poids_ent)) if entites else 1.0
+        # 2026-12-06, 8 h 05 : un article passe s'il porte PLUS de la moitié de la force de ciblage de la question
+        # (« Eisenkot » seul passe, « Israel » seul non ; deux noms de force égale sont exigés ensemble)
         motif = ("hors de la fenêtre de dates" if jour and (jour < debut or jour > fin) else
                  "aucun nom de la question" if entites and n_ent == 0 else
-                 "pas assez de noms de la question" if n_ent < seuil else None)
+                 "pas assez de noms de la question" if (n_ent < seuil if mots_seuls else
+                                                        force <= 0.5 + 1e-9 and n_ent < len(entites)) else None)
         if motif:
             exclus.append({"lien": lien, "titre": titre, "date": d, "source": src, "genre": genre, "mots": mo,
                            "titre_fr": fr, "themes": th, "objets_trouves": trouves,
@@ -188,6 +230,7 @@ def chercher_question(c, question: str, n: int = 200, plongeur=None, stats=None,
             continue
         candidats.append({"lien": lien, "titre": titre, "date": d, "source": src, "genre": genre, "mots": mo,
                           "titre_fr": fr, "themes": th, "objets_trouves": trouves, "entites": n_ent,
+                          "poids_couvert": sum(poids_ent[i] for i in couvre) / max(1e-9, sum(poids_ent)),
                           "toutes": bool(entites) and n_ent == len(entites),
                           "mots_famille_trouves": sorted(cue & texte)})
     sens = {}
@@ -206,7 +249,7 @@ def chercher_question(c, question: str, n: int = 200, plongeur=None, stats=None,
     for x in candidats:
         jour = (x["date"] or "")[:10]
         age = (auj - date.fromisoformat(jour)).days if jour else RECENT
-        parts = {"objets": x["entites"] / max(1, len(entites)) if entites else 0.5,
+        parts = {"objets": x["poids_couvert"] if entites else 0.5,   # part de la FORCE des entités trouvée
                  "famille": min(1.0, len(x["mots_famille_trouves"]) / 2),
                  "sens": sens.get(x["lien"], 0.0),
                  "source": rb.utilite(x["source"], stats or {}),
