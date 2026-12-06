@@ -49,3 +49,11 @@ seuil sur les seuls titres ; le second a été arrêté. Ces étiquettes sont é
 la convention « les critères priment » ne pouvait pas s'appliquer). Correction : les fiches complètes des **mêmes**
 questions sont lues une par une (`completer_reprise_lecture.py`), puis deux nouveaux contrôleurs étiquettent à
 l'aveugle. Le tirage et le modèle ne changent pas.
+
+## Clôture (2026-12-06, 17 h 39, décision de l'auteur) : abandonnée, sans verdict
+Le test demandait de récolter une à une les fiches de 600 questions Metaculus résolues et d'y mesurer un algorithme.
+Depuis le 2026-12-06 (10 h 51), tout algorithme se construit et se mesure sur ForecastBench ou des données publiques,
+jamais sur des données de Metaculus. Le test n'est pas lancé ; aucune étiquette n'a été produite après le gel ; le
+modèle figé (`registre/lecture-petit-modele-v3.pkl`) n'est branché nulle part. La lecture du seuil et de l'échéance
+reste au modèle du bot, comme l'avaient conclu les essais précédents.
+

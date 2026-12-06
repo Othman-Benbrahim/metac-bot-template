@@ -78,7 +78,7 @@ STATUTS = {
     "lecture-regles-famille1": ("rejetee", "critère non atteint sur la date limite"),
     "lecture-reprise-seuil-echeance": ("rejetee", "non atteint, piste « règles » close"),
     "lecture-seuils-famille1": ("rejetee", "non atteint, de peu"),
-    "lecture-syntaxe": ("rejetee", "close pour les marchés seulement"), "lecture-v3": ("non_verifiee", "prêt, jamais lancé (demande un contrôleur indépendant pour le test à l'aveugle)"),
+    "lecture-syntaxe": ("rejetee", "close pour les marchés seulement"), "lecture-v3": ("sans_verdict", "abandonnée le 6/12 (décision de l'auteur, 17 h 39) : contraire à la règle ForecastBench du 6 décembre"),
     "maintien-crise": ("rejetee", "signal de crise non retenu (la brique du maintien, elle, est en service)"),
     "meilleur-modele-ia": ("non_verifiee", "brouillon"), "modeles-ia": ("rejetee", "accélération de 2026 manquée, non branchée"), "modeles-ia-recent": ("rejetee", "ensemble cassé, non branchée"),
     "position-ecosysteme": ("rejetee", "critère non atteint"), "produits": ("rejetee", "non branchée : moins bien que la référence"),

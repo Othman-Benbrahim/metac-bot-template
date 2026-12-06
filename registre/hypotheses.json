@@ -1,13 +1,13 @@
 {
- "genere_le": "2026-12-06T16:36Z",
+ "genere_le": "2026-12-06T16:39Z",
  "note": "Inventaire automatique, à valider par l'auteur. « validée sur Metaculus » reste vide tant qu'aucun effet n'est établi sur les prévisions postées (environ 50 questions résolues : trop peu).",
  "comptes": {
-  "close sans verdict": 18,
+  "close sans verdict": 19,
   "validée en test": 33,
   "règle ou mesure": 12,
   "rejetée": 78,
   "en test": 20,
-  "non vérifiée": 6
+  "non vérifiée": 5
  },
  "en_service": 28,
  "a_verifier": 0,
@@ -1631,9 +1631,9 @@
    "titre": "Lecture du seuil et de l'échéance, version 3, test sur des questions Metaculus résolues jamais vues",
    "date": "2026-12-02",
    "branche": "methodes/lecture-des-questions",
-   "statut": "non_verifiee",
-   "libelle": "non vérifiée",
-   "detail": "prêt, jamais lancé (demande un contrôleur indépendant pour le test à l'aveugle)",
+   "statut": "sans_verdict",
+   "libelle": "close sans verdict",
+   "detail": "abandonnée le 6/12 (décision de l'auteur, 17 h 39) : contraire à la règle ForecastBench du 6 décembre",
    "en_service": false,
    "essais": [],
    "doc": "preenregistrements/lecture-v3.md",
