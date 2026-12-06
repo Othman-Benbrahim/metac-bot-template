@@ -1,0 +1,189 @@
+"""Découverte de sources à partir des questions Metaculus du bot (2026-12-06, plan validé par l'auteur à 8 h 28).
+
+Chaque jour, sur le serveur, sans modèle et sans coût :
+1. pour les questions ouvertes du bot (en priorité celles sans aucun résultat dans nos sources), on prend les noms les
+   plus forts (force de ciblage) et les acteurs / sources qui trancheront (registre questions-acteurs.jsonl) ;
+2. CANDIDATS : le site officiel de chaque acteur (Wikidata, propriété P856) et les sites d'actualité qui parlent le
+   plus du nom fort ces 30 derniers jours (GDELT, requêtes espacées) ;
+3. TRI : robots.txt respecté (politesse.autorise) ; un flux RSS ou Atom lisible (annoncé par la page d'accueil ou à une
+   adresse courante) avec des articles récents ; pas déjà dans le catalogue ni déjà proposé ou refusé ; jamais un site
+   de cotes ou de paris ; au moins un titre récent du flux qui parle du sujet (sauf site officiel d'un acteur) ;
+4. au plus MAX_PAR_JOUR propositions, écrites dans ~/alphabet/recherche/sources-proposees.json (privé), avec quelques
+   titres récents pour juger sur pièce et la question qui les a fait trouver. L'auteur ajoute ou refuse sur sa page.
+On ne garde que des titres et des liens, jamais le texte des articles.
+    uv run python decouverte_sources.py
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+import time
+from collections import Counter
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+from urllib.parse import urljoin, urlparse
+
+import recherche_index as ri
+
+DOSSIER = ri.INDEX.parent
+PROPOSEES = DOSSIER / "sources-proposees.json"
+AJOUTEES = DOSSIER / "sources-ajoutees.json"
+MAX_PAR_JOUR, MAX_QUESTIONS, PAUSE_GDELT = 10, 12, 6.0
+UA = {"User-Agent": "alphabet-situationnel-bot/1.0 (recherche ; GitHub Othman-Benbrahim)"}
+INTERDITS = re.compile(r"polymarket|kalshi|manifold|metaculus|predictit|betfair|oddschecker|bet365|draftkings|"
+                       r"fanduel|smarkets|sportingbet|bwin|unibet|casino|gambl", re.I)
+CHEMINS_FLUX = ("/feed", "/rss", "/rss.xml", "/feed.xml", "/atom.xml", "/index.xml", "/news/rss", "/feeds/rss")
+
+
+def domaine(url: str) -> str:
+    d = urlparse(url if "://" in url else "https://" + url).netloc.lower()
+    return d[4:] if d.startswith("www.") else d
+
+
+def connus(catalogue: Path = Path("veille/catalogue.yaml")) -> set[str]:
+    """Domaines déjà suivis (catalogue des flux de la carte) et déjà proposés ou ajoutés."""
+    out = set()
+    try:
+        for u in re.findall(r"https?://[^\s\"']+", catalogue.read_text(encoding="utf-8")):
+            out.add(domaine(u))
+    except OSError:
+        pass
+    for f in (PROPOSEES, AJOUTEES):
+        try:
+            for x in json.loads(f.read_text(encoding="utf-8")):
+                out.add(x.get("domaine", ""))
+        except (OSError, ValueError):
+            pass
+    return out
+
+
+def site_officiel(client, nom: str) -> str | None:
+    """Site officiel d'un acteur selon Wikidata (P856), ou None."""
+    try:
+        r = client.get("https://www.wikidata.org/w/api.php", params={"action": "wbsearchentities", "search": nom,
+                       "language": "en", "format": "json", "limit": 1}, headers=UA, timeout=20)
+        ids = [x["id"] for x in r.json().get("search", [])]
+        if not ids:
+            return None
+        r = client.get("https://www.wikidata.org/w/api.php", params={"action": "wbgetclaims", "entity": ids[0],
+                       "property": "P856", "format": "json"}, headers=UA, timeout=20)
+        claims = r.json().get("claims", {}).get("P856", [])
+        return claims[0]["mainsnak"]["datavalue"]["value"] if claims else None
+    except Exception:
+        return None
+
+
+def domaines_gdelt(client, nom: str, n: int = 6) -> list[str]:
+    """Sites d'actualité qui parlent le plus de ce nom ces 30 derniers jours (GDELT, liste d'articles)."""
+    try:
+        time.sleep(PAUSE_GDELT)
+        r = client.get("https://api.gdeltproject.org/api/v2/doc/doc", params={"query": f'"{nom}"', "mode": "artlist",
+                       "format": "json", "maxrecords": 75, "timespan": "30d"}, headers=UA, timeout=40)
+        arts = r.json().get("articles") or []
+    except Exception:
+        return []
+    return [d for d, _ in Counter(domaine(a.get("url", "")) for a in arts if a.get("url")).most_common(n)]
+
+
+def trouver_flux(client, site: str) -> tuple[str, list[dict]] | None:
+    """Adresse d'un flux lisible du site et ses articles (titres, liens, jours), ou None. robots.txt respecté."""
+    import collecte_rss
+    import politesse
+    base = site if "://" in site else "https://" + site
+    candidats = []
+    try:
+        if politesse.autorise(client, base):
+            r = client.get(base, headers=UA, timeout=20, follow_redirects=True)
+            for m in re.finditer(r"<link[^>]+>", r.text[:200_000], re.I):
+                t = m.group(0)
+                if re.search(r"application/(rss|atom)\+xml", t, re.I):
+                    h = re.search(r'href=["\']([^"\']+)', t, re.I)
+                    if h:
+                        candidats.append(urljoin(str(r.url), h.group(1)))
+    except Exception:
+        pass
+    candidats += [base.rstrip("/") + c for c in CHEMINS_FLUX]
+    for url in dict.fromkeys(candidats):
+        try:
+            if not politesse.autorise(client, url):
+                continue
+            r = client.get(url, headers=UA, timeout=20, follow_redirects=True)
+            if r.status_code != 200 or b"<" not in r.content[:200]:
+                continue
+            arts = collecte_rss.articles(r.content, titres_seuls=True)
+            if arts:
+                return str(r.url), arts
+        except Exception:
+            continue
+    return None
+
+
+def evaluer(arts: list[dict], cles: list[set[str]], aujourdhui: date) -> dict:
+    recents = [a for a in arts if a.get("jour", "") >= (aujourdhui - timedelta(days=30)).isoformat()]
+    parlants = [a for a in recents if any(k and k <= ri._plat(a.get("titre", "")) for k in cles)]
+    return {"recents": len(recents), "parlants": len(parlants),
+            "exemples": [{"titre": a["titre"][:200], "lien": a.get("lien", ""), "jour": a.get("jour")}
+                         for a in (parlants or recents)[:5]]}
+
+
+def principal(client=None, aujourdhui: date | None = None) -> dict:
+    import httpx
+    import recherche_question as rq
+    auj = aujourdhui or datetime.now(timezone.utc).date()
+    client = client or httpx.Client()
+    c = ri.ouvrir()
+    deja = connus()
+    try:
+        proposees = json.loads(PROPOSEES.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        proposees = []
+    qs = []
+    for l in Path("registre/questions-acteurs.jsonl").read_text(encoding="utf-8").splitlines():
+        try:
+            qs.append(json.loads(l))
+        except ValueError:
+            pass
+    # priorité aux questions sans aucun résultat dans nos sources
+    def sans_resultat(q):
+        r = rq.chercher_question(c, q.get("titre", ""), 50)
+        return not [x for x in r["resultats"] if not x.get("exploration")]
+    qs = sorted(qs, key=lambda q: (not sans_resultat(q), str(q.get("fin") or "")))[:MAX_QUESTIONS]
+    nouvelles, vus = [], set()
+    for q in qs:
+        if len(nouvelles) >= MAX_PAR_JOUR:
+            break
+        r = rq.chercher_question(c, q.get("titre", ""), 1)
+        prio = [p for p in r["decoupage"].get("priorites", []) if p["categorie"] in ("nom propre", "pays")][:2]
+        cles = [ri._plat(p["nom"].split()[-1]) for p in prio]
+        pistes = [(s, "site officiel d'un acteur", n) for n in (q.get("acteurs") or [])[:3] + (q.get("sources") or [])[:2]
+                  if (s := site_officiel(client, n))]
+        for p in prio[:1]:
+            pistes += [(d, f"média qui parle de « {p['nom']} »", p["nom"]) for d in domaines_gdelt(client, p["nom"])]
+        for site, pourquoi, origine in pistes:
+            d = domaine(site)
+            if not d or d in deja or d in vus or INTERDITS.search(d):
+                continue
+            vus.add(d)
+            f = trouver_flux(client, site)
+            if not f:
+                continue
+            url, arts = f
+            ev = evaluer(arts, cles, auj)
+            officiel = pourquoi.startswith("site officiel")
+            if not ev["recents"] or (not officiel and not ev["parlants"]):
+                continue
+            nouvelles.append({"id": d, "domaine": d, "flux": url, "pourquoi": pourquoi, "origine": origine,
+                              "question": q.get("titre", "")[:300], "recents": ev["recents"], "parlants": ev["parlants"],
+                              "exemples": ev["exemples"], "date": auj.isoformat(), "statut": "proposee"})
+            if len(nouvelles) >= MAX_PAR_JOUR:
+                break
+    PROPOSEES.parent.mkdir(parents=True, exist_ok=True)
+    PROPOSEES.write_text(json.dumps(proposees + nouvelles, ensure_ascii=False, indent=1), encoding="utf-8")
+    return {"date": auj.isoformat(), "questions_examinees": len(qs), "nouvelles_propositions": len(nouvelles),
+            "en_attente": sum(1 for x in proposees + nouvelles if x.get("statut") == "proposee")}
+
+
+if __name__ == "__main__":
+    print(json.dumps(principal(), ensure_ascii=False))   # chiffres seulement dans le journal
+    sys.exit(0)

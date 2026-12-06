@@ -261,6 +261,35 @@ def chercher(c: sqlite3.Connection, q: str, n: int = 200, espace: str = "actuali
     return sorted(out, key=lambda x: x["date"] or "", reverse=True)
 
 
+def depuis_sources_ajoutees(fichier: Path | None = None, client=None) -> list[dict]:
+    """Sources ajoutées par l'auteur depuis la page (2026-12-06, découverte de sources) : titres et liens de leur flux,
+    robots.txt respecté. Genre « flux », thème « source ajoutée »."""
+    fichier = fichier or INDEX.parent / "sources-ajoutees.json"
+    try:
+        liste = json.loads(fichier.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    if not liste:
+        return []
+    import httpx
+    import collecte_rss
+    import politesse
+    client = client or httpx.Client()
+    out = []
+    for s in liste:
+        try:
+            if not politesse.autorise(client, s["flux"]):
+                continue
+            r = client.get(s["flux"], headers={"User-Agent": "alphabet-situationnel-bot/1.0 (recherche ; GitHub "
+                                                             "Othman-Benbrahim)"}, timeout=20, follow_redirects=True)
+            for a in collecte_rss.articles(r.content, titres_seuls=True)[:100]:
+                out.append({"lien": a.get("lien"), "titre": a.get("titre"), "date": a.get("jour"), "source": s["domaine"],
+                            "genre": "flux", "themes": "Source ajoutée depuis la page de recherche"})
+        except Exception:
+            continue
+    return out
+
+
 def principal() -> int:
     c = ouvrir()
     par_id, par_titre = themes_des_flux()
@@ -268,6 +297,7 @@ def principal() -> int:
     completer_flux(c, par_titre)
     n += ajouter(c, depuis_briefs(Path("briefs")))
     n += ajouter(c, depuis_veille(Path("veille")))
+    n += ajouter(c, depuis_sources_ajoutees())
     total = c.execute("SELECT COUNT(*) FROM docs").fetchone()[0]
     print(f"index de recherche : {n} nouveaux, {total} au total ({INDEX})")
     return 0

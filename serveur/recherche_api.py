@@ -9,6 +9,8 @@ tunnel chiffré (étape 2), jamais par un port ouvert.
   {"lien", "signal": bruit | doublon | mots_faux | traduction_fausse, "annule": false} → enregistré dans
   ~/alphabet/recherche/jugements.jsonl (hors dépôt public : les requêtes de l'auteur ne sont pas publiées)
 - GET  /api/nuages               (en-tête X-Cle) → {"gauche": [10 termes à noter], "droite": {"termes": [un par question], "off": {famille: [questions sans résultat]}}}
+- GET  /api/sources-proposees     (en-tête X-Cle) → sources proposées par la découverte, en attente de décision
+- POST /api/source                (en-tête X-Cle) {"id", "decision": ajouter | refuser}
 - GET  /api/questions             (en-tête X-Cle) → questions ouvertes du bot à cliquer (titre, échéance, famille)
 - GET  /api/question?q=…        (en-tête X-Cle) → mode question : découpage, filtres, score « utile pour trancher »
 - GET  /api/bilan                (en-tête X-Cle) → ce que disent les notes déjà données (descriptif, privé)
@@ -40,7 +42,9 @@ PORT = int(os.environ.get("ALPHABET_RECHERCHE_PORT") or 8787)
 ORIGINES = {"https://othman-benbrahim.github.io"} | {o for o in (os.environ.get("ALPHABET_RECHERCHE_ORIGINES") or "").split(",") if o}
 JUGEMENTS = ri.INDEX.parent / "jugements.jsonl"
 AFFICHAGES = ri.INDEX.parent / "affichages.jsonl"
-CORRECTIONS = ri.INDEX.parent / "corrections.jsonl"  # 2026-12-05 : découpages corrigés par l'auteur (pastilles)   # 2026-12-05 : résultats montrés (rang), privés comme les notes
+CORRECTIONS = ri.INDEX.parent / "corrections.jsonl"
+SOURCES_PROPOSEES = ri.INDEX.parent / "sources-proposees.json"   # 2026-12-06 : découverte de sources (privé)
+SOURCES_AJOUTEES = ri.INDEX.parent / "sources-ajoutees.json"  # 2026-12-05 : découpages corrigés par l'auteur (pastilles)   # 2026-12-05 : résultats montrés (rang), privés comme les notes
 INCERTAIN = -1                                       # 2026-12-05 : note « je ne sais pas » (titre incompris)
 DEPOT = Path(__file__).resolve().parent.parent
 ORIGINES_NOTE = {"libre", "nuage", "metaculus"}
@@ -102,6 +106,17 @@ def signaux_donnes(liens: set[str], chemin: Path | None = None) -> dict[str, lis
         if actif:
             out.setdefault(lien, []).append(sig)
     return out
+
+
+def _lire_json(f: Path, defaut):
+    try:
+        return json.loads(f.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return defaut
+
+
+def sources_en_attente() -> list[dict]:
+    return [x for x in _lire_json(SOURCES_PROPOSEES, []) if x.get("statut") == "proposee"]
 
 
 def notes_par_question(chemin: Path | None = None) -> dict[str, int]:
@@ -195,6 +210,10 @@ class Gestion(BaseHTTPRequestHandler):
                                                               jour, espace=espace),
                                     "droite": rn.nuage_droite(c, DEPOT / "registre" / "questions-acteurs.jsonl",
                                                               rn.compter_notes(JUGEMENTS))})
+        if u.path == "/api/sources-proposees":
+            if not self._garde():
+                return
+            return self._json(200, {"sources": sources_en_attente()})
         if u.path == "/api/questions":
             if not self._garde():
                 return
@@ -251,7 +270,7 @@ class Gestion(BaseHTTPRequestHandler):
 
     def do_POST(self):
         chemin = urlparse(self.path).path
-        if chemin not in ("/api/jugement", "/api/affichage", "/api/correction"):
+        if chemin not in ("/api/jugement", "/api/affichage", "/api/correction", "/api/source"):
             return self._json(404, {"erreur": "inconnu"})
         if not self._garde():
             return
@@ -259,6 +278,8 @@ class Gestion(BaseHTTPRequestHandler):
             return self._affichage()
         if chemin == "/api/correction":
             return self._correction()
+        if chemin == "/api/source":
+            return self._source()
         try:
             taille = min(int(self.headers.get("Content-Length") or 0), 10_000)
             d = json.loads(self.rfile.read(taille) or b"{}")
@@ -283,6 +304,32 @@ class Gestion(BaseHTTPRequestHandler):
             f.write(json.dumps(ligne, ensure_ascii=False) + "\n")
         self._json(200, {"ok": True})
 
+
+    def _source(self):
+        """Décision de l'auteur sur une source proposée : « ajouter » (elle entre dans l'index au passage suivant) ou
+        « refuser » (jamais reproposée). Fichiers privés : sources-proposees.json, sources-ajoutees.json."""
+        try:
+            taille = min(int(self.headers.get("Content-Length") or 0), 5_000)
+            d = json.loads(self.rfile.read(taille) or b"{}")
+            ident, decision = str(d.get("id") or ""), d.get("decision")
+            assert ident and decision in ("ajouter", "refuser")
+        except Exception:
+            return self._json(400, {"erreur": "décision illisible"})
+        with _verrou:
+            props = _lire_json(SOURCES_PROPOSEES, [])
+            x = next((x for x in props if x.get("id") == ident), None)
+            if not x:
+                return self._json(404, {"erreur": "source inconnue"})
+            x["statut"] = "ajoutee" if decision == "ajouter" else "refusee"
+            x["decision_le"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            SOURCES_PROPOSEES.write_text(json.dumps(props, ensure_ascii=False, indent=1), encoding="utf-8")
+            if decision == "ajouter":
+                aj = _lire_json(SOURCES_AJOUTEES, [])
+                if not any(a.get("domaine") == x["domaine"] for a in aj):
+                    aj.append({"domaine": x["domaine"], "flux": x["flux"], "question": x.get("question", ""),
+                               "ajoutee_le": x["decision_le"]})
+                    SOURCES_AJOUTEES.write_text(json.dumps(aj, ensure_ascii=False, indent=1), encoding="utf-8")
+        self._json(200, {"ok": True, "statut": x["statut"]})
 
     def _correction(self):
         """Découpage corrigé par l'auteur : noms lus dans la question, noms gardés ou ajoutés (privé)."""

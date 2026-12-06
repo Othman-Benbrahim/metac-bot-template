@@ -90,6 +90,8 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 37 * * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh donnees_gjp
 # 2026-12-05 : page de recherche de la carte ; index de nos sources chaque heure, service (127.0.0.1) gardé en marche.
 19 * * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh recherche_index
+# 2026-12-06 : découverte de sources pour les questions du bot (propositions à valider sur la page), chaque jour.
+7 6 * * *     bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh decouverte_sources
 # 2026-12-06 : apprentissage continu du classement en mode question (protocole préenregistré), chaque jour.
 47 5 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh apprentissage_question
 # 2026-12-05 : boucle des notes de la page de recherche, chaque lundi (fichiers privés, sauvegardés sur Hugging Face).
