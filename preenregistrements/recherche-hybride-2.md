@@ -37,4 +37,11 @@ Leçon du contrôle du 7 décembre (accord 23/30, kappa 0,32 ; le juge ignorait 
 4. La précision large est rapportée, sans critère.
 5. Contrôle par l'auteur : 30 titres tirés au hasard, mêmes trois réponses ; accord rapporté, verdict inchangé.
 
+## Ajout du 2026-12-07 à 19 h 45 (avant tout code de mesure et avant le jeu de questions)
+Accord de l'auteur à 19 h 20 sur les reprises et les événements (`preenregistrements/evenements.md`).
+- **Version E** : classement de C, puis regroupement (`evenements.annoter`, reprises et, si fixé, seuil des événements
+  en vigueur le jour du banc) ; seules les têtes de groupe sont gardées ; les 5 premières têtes sont jugées.
+- **Critère 6** : le repli des événements (pas celui des reprises) est désactivé par défaut si précision@5 directe(E)
+  − (C) ≤ −5 points ET borne haute < 0. Sinon il reste. L'écart E − C est rapporté dans tous les cas.
+
 Un seul passage. Coût prévu : moins de 2 $. Résultat : `registre/banc-recherche-hybride-2.json`.

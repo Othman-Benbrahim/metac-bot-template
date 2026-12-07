@@ -410,6 +410,15 @@ class Gestion(BaseHTTPRequestHandler):
         toutes, actifs = rb.lire(JUGEMENTS)      # 2026-12-05 : « bruit » en fin de liste ; tri « utiles » au choix
         res = rb.ordonner(res, rb.stats_sources(c, toutes), actifs, tri)
         res = rbq.cibler(res, rbq.charger(), rbq.cles_texte(q))   # 2026-12-06 : briques, sources ciblées d'abord
+        try:                                     # 2026-12-07 : reprises et événements (evenements.py), repliés par la page
+            import evenements as ev
+            seuil, vecs = ev.seuil_actuel(), None
+            if seuil is not None and espace == "actualite":
+                import recherche_hybride as rh
+                vecs = ev.vecteurs_de(rh.ouvrir_vecteurs(), [r["lien"] for r in res])
+            res = ev.annoter(res, vecs, seuil)
+        except Exception as e:
+            sys.stderr.write(f"regroupement indisponible : {type(e).__name__}\n")
         self._json(200, {"q": q, "resultats": res, "espace": espace, "tri": tri, "moteur": moteur})
 
     def do_POST(self):
