@@ -2882,11 +2882,11 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 1518.0,
+"valeur": 1812.0,
 "age_jours": 0,
-"variation": -7922.0,
-"z": -2.01,
-"anormal": true
+"variation": -7628.0,
+"z": -1.93,
+"anormal": false
 }
 ],
 "attention": []
@@ -4613,9 +4613,9 @@
 "adaptateur": "certificats",
 "source": "nouveaux certificats des laboratoires d'IA (Cert Spotter)",
 "date": "2026-12-04",
-"valeur": 3.0,
+"valeur": 4.0,
 "age_jours": 1,
-"variation": 0.0
+"variation": 1.0
 }
 ],
 "attention": []
@@ -4820,9 +4820,9 @@
 {
 "adaptateur": "feux:LB",
 "source": "feux actifs au Liban (FIRMS)",
-"date": "2026-12-04",
+"date": "2026-12-05",
 "valeur": 0.0,
-"age_jours": 2,
+"age_jours": 1,
 "variation": 0.0,
 "z": 0.0,
 "anormal": false
@@ -4830,9 +4830,9 @@
 {
 "adaptateur": "paire:IL:LB:force",
 "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-"date": "2026-12-04",
+"date": "2026-12-05",
 "valeur": 0.0,
-"age_jours": 2,
+"age_jours": 1,
 "variation": 0.0,
 "z": 0.0,
 "anormal": false
@@ -4974,9 +4974,9 @@
 {
 "adaptateur": "tfr:SPACE OPERATIONS",
 "source": "interdictions de survol pour opérations spatiales (FAA)",
-"date": "2026-12-05",
+"date": "2026-12-06",
 "valeur": 0.0,
-"age_jours": 1,
+"age_jours": 0,
 "variation": 0.0
 }
 ],
@@ -5006,9 +5006,9 @@
 "adaptateur": "certificats",
 "source": "nouveaux certificats des laboratoires d'IA (Cert Spotter)",
 "date": "2026-12-04",
-"valeur": 3.0,
+"valeur": 4.0,
 "age_jours": 2,
-"variation": 0.0
+"variation": 1.0
 }
 ],
 "attention": []
@@ -5207,19 +5207,19 @@
 {
 "adaptateur": "ooni:IR",
 "source": "coupures et censure d'internet en Iran (OONI)",
-"date": "2026-12-04",
-"valeur": 0.21337579617834396,
-"age_jours": 2,
-"variation": 0.04813363093617873,
-"z": 2.58,
-"anormal": true
+"date": "2026-12-05",
+"valeur": 0.2309090909090909,
+"age_jours": 1,
+"variation": 0.01753329473074694,
+"z": 0.96,
+"anormal": false
 },
 {
 "adaptateur": "paire:IL:IR:force",
 "source": "démonstrations de force d'Israël envers l'Iran par jour (GDELT)",
-"date": "2026-12-04",
+"date": "2026-12-05",
 "valeur": 0.0,
-"age_jours": 2,
+"age_jours": 1,
 "variation": 0.0
 }
 ],
@@ -5231,9 +5231,9 @@
 {
 "adaptateur": "feux:LB",
 "source": "feux actifs au Liban (FIRMS)",
-"date": "2026-12-04",
+"date": "2026-12-05",
 "valeur": 0.0,
-"age_jours": 2,
+"age_jours": 1,
 "variation": 0.0,
 "z": 0.0,
 "anormal": false
@@ -5241,9 +5241,9 @@
 {
 "adaptateur": "paire:IL:LB:force",
 "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-"date": "2026-12-04",
+"date": "2026-12-05",
 "valeur": 0.0,
-"age_jours": 2,
+"age_jours": 1,
 "variation": 0.0,
 "z": 0.0,
 "anormal": false
@@ -5260,6 +5260,369 @@
 "source": "nombre de gestes de l'Iran envers Israël (GDELT)",
 "date": "2026-11-16",
 "valeur": 5.0
+}
+]
+},
+"2026-12-07/les-etats-unis-menent-une-nouvelle-frappe-meurtriere-contre.md": {
+"jour": "2026-12-07",
+"url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+"compartiments": [
+{
+"compartiment": "militaire:forces",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "2",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "74 / 250",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-07/la-chine-envoie-des-souris-en-orbite-pour-une-experience-ine.md": {
+"jour": "2026-12-07",
+"url": "https://www.scmp.com/news/china/science/article/3377020/china-sends-mice-orbit-world-first-wireless-brain-experiment",
+"compartiments": [
+{
+"compartiment": "sciences-techniques:recherche",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "4",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-07/medium-suspend-un-compte-ayant-publie-un-faux-echange-macron.md": {
+"jour": "2026-12-07",
+"url": "https://meduza.io/en/news/2026/12/04/blogging-platform-medium-suspends-account-that-posted-a-transcript-of-a-fabricated-conversation-between-macron-and-burnham-discussing-a-blockade-of-kaliningrad-and-crimea",
+"compartiments": [
+{
+"compartiment": "dirigeants-elus:executifs",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-07/un-tiers-des-argentins-en-situation-de-pauvrete-malgre-les-a.md": {
+"jour": "2026-12-07",
+"url": "https://en.mercopress.com/2026/12/07/one-in-three-argentines-is-poor-as-recession-widens-gap-between-macro-figures-and-households?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+"compartiments": [
+{
+"compartiment": "plancher-social:pauvrete",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "economie-entreprises:conjoncture",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "32,3 % / 43 %",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "7,9 % / 33 %",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-07/l-inde-accusee-d-avoir-orchestre-une-attaque-au-pakistan-con.md": {
+"jour": "2026-12-07",
+"url": "https://www.dawn.com/news/2049428/raw-was-the-mastermind-naqvi-says-india-behind-attack-on-reko-diq-mining-project-camp",
+"compartiments": [
+{
+"compartiment": "asie-du-sud:inde_pakistan",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "asie-du-sud:pakistan_interieur",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "8",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-07/retablissement-de-l-electricite-dans-une-centrale-nucleaire.md": {
+"jour": "2026-12-07",
+"url": "https://www.thehindu.com/news/international/power-to-ukraine-nuclear-plant-restored-after-truce-russia/article71784687.ece",
+"compartiments": [
+{
+"compartiment": "russie-ukraine:negociations",
+"series": [
+{
+"adaptateur": "gestes:RUS:UKR",
+"source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+"date": "2026-11-30",
+"valeur": 17.0,
+"age_jours": 7,
+"variation": -21.0,
+"z": -0.67,
+"anormal": false
+},
+{
+"adaptateur": "paire_mois:RU:UA:conflit",
+"source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+"date": "2026-12-01",
+"valeur": 1812.0,
+"age_jours": 6,
+"variation": -7628.0,
+"z": -1.93,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-07/mobilisation-citoyenne-pour-lassainissement-dune-plage-au-to.md": {
+"jour": "2026-12-07",
+"url": "https://fr.allafrica.com/stories/202612060143.html",
+"compartiments": [
+{
+"compartiment": "eau-douce-potable:assainissement",
+"series": [
+{
+"adaptateur": "owid:share-using-safely-managed-sanitation:World",
+"source": "part de la population disposant d'un assainissement géré en toute sécurité, monde (OMS/UNICEF, via Our World in Data)",
+"date": "2024-07-01",
+"valeur": 58.49519,
+"age_jours": 889,
+"variation": 0.694783000000001,
+"z": -2.48,
+"anormal": true
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "2 heures",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-07/commandant-ukrainien-critique-les-limites-du-systeme-starlin.md": {
+"jour": "2026-12-07",
+"url": "https://tass.com/world/2230489",
+"compartiments": [
+{
+"compartiment": "soleil-espace:satellites",
+"series": [
+{
+"adaptateur": "tfr:SPACE OPERATIONS",
+"source": "interdictions de survol pour opérations spatiales (FAA)",
+"date": "2026-12-06",
+"valeur": 0.0,
+"age_jours": 1,
+"variation": 0.0
+}
+],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-07/les-frappes-ukrainiennes-perturbent-l-approvisionnement-ener.md": {
+"jour": "2026-12-07",
+"url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-putin-tries-to-freeze-ukraine-russians-also-face-winter-woes/",
+"compartiments": [],
+"chiffres": [
+{
+"chiffre": "14",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "24 percent",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-07/allemagne-livraison-acceleree-de-missiles-iris-t-slm-a-l-ukr.md": {
+"jour": "2026-12-07",
+"url": "https://www.hartpunkt.de/ukraine-deutschland-liefert-kurzfristig-weitere-flugkoerper-iris-t-slm/",
+"compartiments": [
+{
+"compartiment": "militaire:forces",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-07/divergences-marquees-entre-les-electorats-de-le-pen-et-melon.md": {
+"jour": "2026-12-07",
+"url": "https://legrandcontinent.eu/fr/2026/12/05/les-electorats-de-marine-le-pen-et-de-giorgia-meloni-ont-plus-de-divergences-que-de-points-communs/",
+"compartiments": [
+{
+"compartiment": "dirigeants-elus:parlementaires",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-07/serbie-transition-democratique-en-cours-apres-un-changement.md": {
+"jour": "2026-12-07",
+"url": "https://globalvoices.org/2026/12/05/serbia-has-changed-now-democracy-must-take-root/",
+"compartiments": [
+{
+"compartiment": "politique-interieure:gouvernement",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "16",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-07/eff-analyse-les-enjeux-de-mozfest-2026-sur-les-droits-numeri.md": {
+"jour": "2026-12-07",
+"url": "https://www.eff.org/deeplinks/2026/12/effs-reflections-mozfest-2026",
+"compartiments": [
+{
+"compartiment": "societe-droits:genre_minorites",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "sciences-techniques:ia",
+"series": [
+{
+"adaptateur": "epoch:frontiere",
+"source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY ; série déjà collectée, ajoutée ici le 2026-11-25 d'après les priorités de ",
+"date": "2026-11-01",
+"valeur": 8.0,
+"age_jours": 36,
+"variation": -4.0,
+"z": -2.7,
+"anormal": true
+}
+],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-07/l-immobilier-neuf-britannique-cible-des-flux-financiers-illi.md": {
+"jour": "2026-12-07",
+"url": "https://www.occrp.org/en/feature/bags-of-cash-how-dirty-money-finds-a-home-in-britains-new-build-property-market",
+"compartiments": [
+{
+"compartiment": "economie-entreprises:regles_sectorielles",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-07/trump-demande-une-baisse-massive-des-taux-avant-la-reunion-d.md": {
+"jour": "2026-12-07",
+"url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
+"compartiments": [
+{
+"compartiment": "politique-americaine:executif",
+"series": [
+{
+"adaptateur": "avions:US",
+"source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+"date": "2026-12-07",
+"valeur": 27.0,
+"age_jours": 0,
+"variation": -0.5,
+"z": 0.1,
+"anormal": false
+},
+{
+"adaptateur": "tfr:SECURITY",
+"source": "interdictions de survol de sécurité créées par jour (FAA)",
+"date": "2026-12-06",
+"valeur": 2.0,
+"age_jours": 1,
+"variation": -1.0,
+"z": -0.67,
+"anormal": false
+},
+{
+"adaptateur": "federal_register",
+"source": "textes déposés en inspection publique au Federal Register par jour",
+"date": "2026-12-04",
+"valeur": 107.0,
+"age_jours": 3,
+"variation": -3.0,
+"z": -0.03,
+"anormal": false
+}
+],
+"attention": []
+},
+{
+"compartiment": "inflation-mondiale:statistiques",
+"series": [
+{
+"adaptateur": "calendrier_nbs:ipc",
+"source": "jours avant la prochaine publication prévue de l'inflation chinoise",
+"date": "2026-12-07",
+"valeur": 2.0,
+"age_jours": 0,
+"variation": -1.0
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "3,7 %",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "5,5 %; 3,75 millions",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-07/cinq-enfants-tues-par-un-glissement-de-terrain-en-equateur-l.md": {
+"jour": "2026-12-07",
+"url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+"compartiments": [
+{
+"compartiment": "climat-extremes:tempetes",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "5",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "3",
+"verdict": "non recoupable"
 }
 ]
 }

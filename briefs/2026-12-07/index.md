@@ -1,0 +1,18 @@
+# Briefs du 2026-12-07
+
+- [les-etats-unis-menent-une-nouvelle-frappe-meurtriere-contre](les-etats-unis-menent-une-nouvelle-frappe-meurtriere-contre.md) (mistral/mistral-small-latest)
+- [la-chine-envoie-des-souris-en-orbite-pour-une-experience-ine](la-chine-envoie-des-souris-en-orbite-pour-une-experience-ine.md) (mistral/mistral-small-latest)
+- [medium-suspend-un-compte-ayant-publie-un-faux-echange-macron](medium-suspend-un-compte-ayant-publie-un-faux-echange-macron.md) (mistral/mistral-small-latest)
+- [un-tiers-des-argentins-en-situation-de-pauvrete-malgre-les-a](un-tiers-des-argentins-en-situation-de-pauvrete-malgre-les-a.md) (mistral/mistral-small-latest)
+- [l-inde-accusee-d-avoir-orchestre-une-attaque-au-pakistan-con](l-inde-accusee-d-avoir-orchestre-une-attaque-au-pakistan-con.md) (mistral/mistral-small-latest)
+- [retablissement-de-l-electricite-dans-une-centrale-nucleaire](retablissement-de-l-electricite-dans-une-centrale-nucleaire.md) (gemini/gemini-flash-latest)
+- [mobilisation-citoyenne-pour-lassainissement-dune-plage-au-to](mobilisation-citoyenne-pour-lassainissement-dune-plage-au-to.md) (mistral/mistral-small-latest)
+- [commandant-ukrainien-critique-les-limites-du-systeme-starlin](commandant-ukrainien-critique-les-limites-du-systeme-starlin.md) (mistral/mistral-small-latest)
+- [les-frappes-ukrainiennes-perturbent-l-approvisionnement-ener](les-frappes-ukrainiennes-perturbent-l-approvisionnement-ener.md) (gemini/gemini-flash-latest)
+- [allemagne-livraison-acceleree-de-missiles-iris-t-slm-a-l-ukr](allemagne-livraison-acceleree-de-missiles-iris-t-slm-a-l-ukr.md) (mistral/mistral-small-latest)
+- [divergences-marquees-entre-les-electorats-de-le-pen-et-melon](divergences-marquees-entre-les-electorats-de-le-pen-et-melon.md) (mistral/mistral-small-latest)
+- [serbie-transition-democratique-en-cours-apres-un-changement](serbie-transition-democratique-en-cours-apres-un-changement.md) (mistral/mistral-small-latest)
+- [eff-analyse-les-enjeux-de-mozfest-2026-sur-les-droits-numeri](eff-analyse-les-enjeux-de-mozfest-2026-sur-les-droits-numeri.md) (mistral/mistral-small-latest)
+- [l-immobilier-neuf-britannique-cible-des-flux-financiers-illi](l-immobilier-neuf-britannique-cible-des-flux-financiers-illi.md) (mistral/mistral-small-latest)
+- [trump-demande-une-baisse-massive-des-taux-avant-la-reunion-d](trump-demande-une-baisse-massive-des-taux-avant-la-reunion-d.md) (mistral/mistral-small-latest)
+- [cinq-enfants-tues-par-un-glissement-de-terrain-en-equateur-l](cinq-enfants-tues-par-un-glissement-de-terrain-en-equateur-l.md) (mistral/mistral-small-latest)
