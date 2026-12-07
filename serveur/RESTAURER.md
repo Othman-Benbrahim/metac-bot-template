@@ -42,7 +42,9 @@ qui existent déjà hors d'Oracle :
    (`HF_SAUVEGARDE` et `HF_TOKEN` sont dans `~/alphabet/secrets/env` : `source ~/alphabet/secrets/env` d'abord.)
 6. **Lancer le workflow « Serveur Oracle : planifier »** : il installe la crontab ; le moteur de recherche et le tunnel
    démarrent dans les 5 minutes (le jeton du tunnel est un secret GitHub : le nom recherche.visiondufutur.com suit
-   tout seul, rien à changer chez Cloudflare).
+   tout seul, rien à changer chez Cloudflare). changedetection.io (surveillance des pages qui tranchent) s'installe
+   aussi tout seul au premier passage (`serveur/surveillance_service.sh`, environ 600 Mo) ; ses pages sont recréées
+   par la tâche `surveillance_pages` : rien à restaurer.
 7. **Lettres d'information** : le mot de passe entre Cloudflare et le serveur (`lettres-secret.txt`) n'est jamais
    sauvegardé. Sur la page de recherche, onglet « Lettres d'information » → « Afficher le mot de passe pour
    Cloudflare » : le serveur en crée un nouveau ; le copier dans la variable `SECRET` du programme Cloudflare `lettres`.

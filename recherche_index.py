@@ -303,6 +303,8 @@ def principal() -> int:
         n += ajouter(c, lettres.documents())
         import lecteur_pages                       # 2026-12-07 : pages sans RSS lues comme des flux
         n += ajouter(c, lecteur_pages.documents())
+        import surveillance_pages                  # 2026-12-07 : changements des pages qui tranchent (titres seulement)
+        n += ajouter(c, surveillance_pages.documents())
     except Exception as e:
         print(f"lettres d'information : {type(e).__name__}")
     total = c.execute("SELECT COUNT(*) FROM docs").fetchone()[0]

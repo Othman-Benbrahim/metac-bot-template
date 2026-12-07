@@ -134,3 +134,8 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 
 # 2026-12-07 : pages d'actualité sans flux RSS, toutes les 3 heures (1 h 23, 4 h 23… UTC)
 23 1-22/3 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh pages_sans_flux
+
+# 2026-12-07 (accord de l'auteur, « On l'installe sur Oracle ») : changedetection.io gardé en marche sur 127.0.0.1:5000
+# (installé au premier passage), puis les pages qui tranchent les prochains moments relevées toutes les 3 heures.
+*/5 * * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/surveillance_service.sh
+51 */3 * * *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh surveillance_pages
