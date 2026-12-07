@@ -1,0 +1,40 @@
+# Recherche hybride, second banc : sens seul et mode question assoupli (préenregistrement)
+
+Écrit le 2026-12-07 à 15 h 05 (heure de Paris), AVANT l'existence du jeu de questions utilisé (ForecastBench du
+2026-12-20, archivé par le serveur la nuit suivante) et avant tout code de mesure. Suite du premier banc
+(`preenregistrements/recherche-hybride.md`, verdict du 2026-12-07 : C remplace le mode mots ; C ne remplace pas Q,
++4,7 points [0,0 ; +9,3] ; descriptif : le sens seul B à 17,3 % devant C à 14,3 %). Ordre validé par l'auteur à 12 h 50.
+
+## Versions
+- **Q** : mode question actuel (inchangé).
+- **Q2** : mode question assoupli : les candidats viennent de C (100 premiers, fenêtre de 60 jours et échéance) au lieu
+  du filtre dur « un nom de la question dans le titre » ; le classement de Q (somme pondérée actuelle, briques) est
+  appliqué ensuite à ces candidats.
+- **B** : sens seul (comme au premier banc).
+- **C** : fusion RRF mots + sens (en service dans le mode mots depuis le 2026-12-07).
+
+## Requêtes
+60 questions tirées au hasard (graine 20261220) parmi les questions Polymarket et Kalshi du jeu ForecastBench du
+2026-12-20, titres distincts, jamais vues par aucun banc. Si le jeu n'existe pas (retard de publication), le premier
+jeu publié après le 2026-12-20 est utilisé, sans autre changement.
+
+## Jugement (à l'aveugle, à deux niveaux)
+Union des 5 premiers de chaque version, mélangée, sans indication de version. Pour chaque titre, le juge (chaîne
+`decouverte_ia`, modèle noté) répond :
+- **direct** : l'article informe directement sur l'événement, ses acteurs ou son calendrier ;
+- **indirect** : signal de contexte plausible (escalade, situation voisine qui pèse sur l'issue) ;
+- **non**.
+Leçon du contrôle du 7 décembre (accord 23/30, kappa 0,32 ; le juge ignorait les signaux indirects que l'auteur compte).
+
+## Mesures
+- Précision@5 directe (seuls les « direct » comptent) ; précision@5 large (« direct » ou « indirect »).
+- Intervalles appariés par rééchantillonnage des questions (2 000 tirages, graine 20261220).
+
+## Critères (écrits avant le calcul)
+1. **Q2 remplace Q** si précision@5 directe(Q2) − (Q) ≥ 5 points ET borne basse > 0.
+2. **B remplace C dans le mode mots** si précision@5 directe(B) − (C) ≥ 5 points ET borne basse > 0.
+3. Si Q2 remplace Q, on compare aussi B et Q2 (rapporté, sans critère).
+4. La précision large est rapportée, sans critère.
+5. Contrôle par l'auteur : 30 titres tirés au hasard, mêmes trois réponses ; accord rapporté, verdict inchangé.
+
+Un seul passage. Coût prévu : moins de 2 $. Résultat : `registre/banc-recherche-hybride-2.json`.
