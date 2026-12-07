@@ -96,6 +96,7 @@ def test_traiter_propositions(tmp_path, monkeypatch):
     politesse._ROBOTS.clear()
     monkeypatch.setattr(ds, "PROPOSITIONS", tmp_path / "p.json")
     monkeypatch.setattr(ds, "AJOUTEES", tmp_path / "a.json")
+    monkeypatch.setattr(ds, "VALIDEES", tmp_path / "absent.json")
     cat = tmp_path / "cat.yaml"
     cat.write_text("flux: https://deja.org/rss\n")
     rss = (b'<?xml version="1.0"?><rss><channel><item><title>Central bank holds rates</title>'
@@ -166,3 +167,18 @@ def test_api_briques_et_lettres(tmp_path, monkeypatch):
         assert appel("/api/lettres")[1]["adresses"] == []
     finally:
         srv.shutdown()
+
+
+def test_propositions_validees_reprises_une_fois(tmp_path, monkeypatch):
+    monkeypatch.setattr(ds, "PROPOSITIONS", tmp_path / "p.json")
+    monkeypatch.setattr(ds, "AJOUTEES", tmp_path / "a.json")
+    monkeypatch.setattr(ds, "VALIDEES", tmp_path / "v.json")
+    (tmp_path / "v.json").write_text(json.dumps([{"id": "g1", "url": "https://vide.org", "mots": ["x"]}]))
+
+    class Client:
+        def get(self, url, **k):
+            return types.SimpleNamespace(status_code=404, content=b"", text="", url=url)
+    ds.traiter_propositions(Client(), date(2026, 12, 7), tmp_path / "cat.yaml")
+    ds.traiter_propositions(Client(), date(2026, 12, 8), tmp_path / "cat.yaml")
+    p = json.loads((tmp_path / "p.json").read_text())
+    assert len(p) == 1 and p[0]["id"] == "g1" and p[0]["statut"] == "sans_flux"

@@ -1,0 +1,3 @@
+# Pages d'actualité sans flux RSS, lues comme des flux par le serveur (lecteur_pages.py, toutes les 3 heures).
+# Une page par ligne : adresse de la page de liste | catégorie (facultative). robots.txt est vérifié avant chaque lecture.
+# Les sources proposées sur la page de recherche et marquées « sans flux » sont lues aussi, sans les recopier ici.

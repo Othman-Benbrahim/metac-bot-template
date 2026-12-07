@@ -125,6 +125,7 @@ def trouver_flux(client, site: str) -> tuple[str, list[dict]] | None:
     return None
 
 
+VALIDEES = Path("veille/propositions-validees.json")   # 2026-12-07 : proposées par Claude, validées par l'auteur
 PROPOSITIONS = DOSSIER / "propositions-auteur.json"   # 2026-12-06, 13 h 12 : sources trouvées à la main par l'auteur
 
 
@@ -135,6 +136,13 @@ def traiter_propositions(client, auj: date, catalogue: Path = Path("veille/catal
     lisible, titres de moins de 60 jours."""
     import politesse
     props = _lire(PROPOSITIONS, [])
+    # 2026-12-07 : sources proposées par Claude et validées par l'auteur (fichier public veille/propositions-validees.json),
+    # reprises une fois dans la même file, mêmes contrôles.
+    connues = {x.get("id") for x in props} | {x.get("url") for x in props}
+    for x in _lire(VALIDEES, []):
+        if x.get("id") not in connues and x.get("url") not in connues:
+            props.append({**x, "categorie": x.get("categorie", ""), "statut": "en_attente",
+                          "propose_le": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")})
     attente = [x for x in props if x.get("statut") == "en_attente"]
     if not attente:
         return {"propositions_traitees": 0}
@@ -167,7 +175,7 @@ def traiter_propositions(client, auj: date, catalogue: Path = Path("veille/catal
             if not ouvert:
                 x["statut"], x["raison"] = "refusee", "robots.txt ferme ce site aux robots"
             elif not f:
-                x["statut"], x["raison"] = "sans_flux", "aucun flux RSS trouvé : créer une adresse de lettre ?"
+                x["statut"], x["raison"] = "sans_flux", "aucun flux RSS : la page est lue directement toutes les 3 heures (ou créer une adresse de lettre)"
             elif not recents:
                 x["statut"], x["raison"] = "refusee", "flux trouvé, mais aucun titre depuis 60 jours"
             else:

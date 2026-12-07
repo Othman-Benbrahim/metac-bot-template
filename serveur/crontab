@@ -131,3 +131,6 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 # 2026-12-07 (accord de l'auteur, 8 h 22) : rappels du calendrier (serveur/rappels.txt) et alertes, envoyés sur le
 # téléphone par ntfy toutes les 15 minutes. Hors du verrou des tâches (quelques secondes, ne touche pas au dépôt).
 2,17,32,47 * * * *   cd /home/ubuntu/alphabet/metac-bot-template && source /home/ubuntu/alphabet/secrets/env && uv run python serveur/notifications.py >> /home/ubuntu/alphabet/journaux/notifications.log 2>&1
+
+# 2026-12-07 : pages d'actualité sans flux RSS, toutes les 3 heures (1 h 23, 4 h 23… UTC)
+23 1-22/3 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh pages_sans_flux
