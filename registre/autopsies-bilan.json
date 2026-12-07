@@ -1,0 +1,25 @@
+{
+ "calcule_le": "2026-12-07T10:29Z",
+ "autopsies": 9,
+ "causes": {
+  "malchance": {
+   "n": 4,
+   "gain_moyen": -35.2
+  },
+  "mauvaise_lecture": {
+   "n": 2,
+   "gain_moyen": -12.5
+  },
+  "bonne_prevision": {
+   "n": 3,
+   "gain_moyen": 42.7
+  }
+ },
+ "types_de_pistes": {
+  "recherche": 9,
+  "calibration": 9,
+  "lecture": 6,
+  "autre": 3
+ },
+ "lecture": "Descriptif. Une piste n'est testée (préenregistrée) que si elle revient sur plusieurs questions ; « malchance » et « bonne_prevision » ne demandent aucun changement."
+}
