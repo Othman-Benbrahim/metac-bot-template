@@ -1,8 +1,8 @@
 {
   "a_lire_d_abord": "Orientation : voir README.md et README-alphabet.md (« Orientation actuelle »). Ce qui est POSTÉ : bras M ou A, remplacés par une brique mécanique quand une règle testée s'applique (journaux journal-*.jsonl : seuils, competitions, scrutin, banque-centrale, garde-fou, juge…). EN OMBRE, jamais posté : le bras C et ses variantes. Les diagnostics fidelite_plan, diversite_lectures, invariance_lecteur, preselection_ombre, C_*_sur_B et C_*_sur_C portent sur cette ombre, pas sur la prévision postée.",
-  "lignes": 71,
+  "lignes": 72,
   "lignes_essai_exclues": 9,
-  "questions": 54,
+  "questions": 55,
   "resolues": 9,
   "retouchees": [],
   "dossiers_non_conformes": [
@@ -85,7 +85,7 @@
     "lecture": "entropie basse, états distincts rares ou états nuls quasi constants : le lecteur s'effondre"
   },
   "sorties_illisibles": {
-    "lignes": 62,
+    "lignes": 63,
     "illisibles": 0,
     "part": 0.0,
     "par_modele": {
@@ -96,7 +96,7 @@
         "part": 0.0
       },
       "azure_ai/gpt-5-mini": {
-        "lignes": 51,
+        "lignes": 52,
         "illisibles": 0,
         "etapes": {},
         "part": 0.0
@@ -105,24 +105,24 @@
     "lecture": "part élevée : le modèle échoue au format ; ces lignes n'ont pas de lecture, ce n'est pas un état nul"
   },
   "preselection_ombre": {
-    "questions": 50,
-    "calculees": 50,
+    "questions": 51,
+    "calculees": 51,
     "indisponibles": 0,
-    "recouvrement_moyen": 0.2267,
-    "jaccard_moyen": 0.145,
-    "rang_moyen_evenement": 5.54,
+    "recouvrement_moyen": 0.2287,
+    "jaccard_moyen": 0.146,
+    "rang_moyen_evenement": 5.5294,
     "modeles": [
       "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
     ],
     "lecture": "recouvrement haut et stable : la présélection retrouve le choix du planificateur ; bas : le planificateur voit autre chose que le texte de la question"
   },
   "couts": {
-    "total_usd": 29.34,
+    "total_usd": 29.5,
     "par_modele": {
       "azure_ai/gpt-5-mini": {
-        "questions": 132,
-        "total_usd": 29.34,
-        "moyenne_usd": 0.222
+        "questions": 134,
+        "total_usd": 29.5,
+        "moyenne_usd": 0.22
       }
     },
     "par_jour": {
@@ -145,7 +145,8 @@
       "2026-12-03": 0.44,
       "2026-12-04": 1.99,
       "2026-12-05": 0.52,
-      "2026-12-06": 0.11
+      "2026-12-06": 0.2,
+      "2026-12-07": 0.07
     }
   },
   "negation_A": {
@@ -158,16 +159,16 @@
     "lecture": "incohérence élevée : la probabilité du modèle dépend de la formulation, pas seulement de la situation"
   },
   "fidelite_plan": {
-    "relus": 50,
+    "relus": 51,
     "verdicts": {
-      "non": 50
+      "non": 51
     },
     "types_ecart": {
-      "autre_evenement": 50,
-      "mauvaise_semantique": 19,
+      "autre_evenement": 51,
+      "mauvaise_semantique": 20,
       "evenement_plus_difficile": 1,
       "negation": 3,
-      "mauvaise_fenetre": 12,
+      "mauvaise_fenetre": 13,
       "evenement_plus_facile": 1,
       "autre": 1
     },
@@ -370,13 +371,13 @@
       "dispersion_B_moyenne": 0.0007423624757164913
     },
     "0.10.411": {
-      "lignes": 3,
+      "lignes": 4,
       "statuts": {
-        "sans_vue": 2,
+        "sans_vue": 3,
         "hors_strate": 1
       },
       "classe": {
-        "figee": 3
+        "figee": 4
       },
       "mots_ancres": 2,
       "mots_non_attribues": 0,
@@ -384,8 +385,8 @@
     }
   },
   "effectifs_diagnostics": {
-    "lignes_publiees": 62,
-    "questions_scorees": 54
+    "lignes_publiees": 63,
+    "questions_scorees": 55
   },
   "statuts_exploratoires": {
     "estime": 7,
@@ -499,9 +500,9 @@
   },
   "exploratoire_non_binaire": {
     "note": "hors verdict ; questions non binaires ramenées à une question binaire dérivée (§29)",
-    "questions": 80,
+    "questions": 81,
     "statuts": {
-      "sans_vue": 63,
+      "sans_vue": 64,
       "estime": 7,
       "etat_nul": 4,
       "refuse": 3,
@@ -1125,7 +1126,7 @@
     "refuse": 5,
     "etat_nul": 2,
     "hors_strate": 16,
-    "sans_vue": 36,
+    "sans_vue": 37,
     "estime": 2,
     "hors_alphabet": 1
   },
@@ -1173,7 +1174,7 @@
     "B": 1,
     "C": 0,
     "AB": 0,
-    "M": 36
+    "M": 37
   },
   "regle_arret_M": {
     "n": 1,
@@ -1187,7 +1188,7 @@
   },
   "par_modele": {
     "azure_ai/gpt-5-mini": {
-      "questions": 51,
+      "questions": 52,
       "resolues": 9,
       "C_sur_B_gain_log_moyen": null,
       "C_sur_B_verdict": null
@@ -1211,5 +1212,5 @@
       "C_sur_B_verdict": null
     }
   },
-  "calcule_le": "2026-12-06T09:34:54+00:00"
+  "calcule_le": "2026-12-07T10:38:02+00:00"
 }
