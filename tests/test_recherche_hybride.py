@@ -102,3 +102,20 @@ def test_juger_aveugle():
 def test_vecteurs_depuis(tmp_path):
     c, v = index(tmp_path)
     assert rh.calculer_vecteurs(c, v, plongeur, depuis="2026-11-01") == 4
+
+
+def test_chercher_hybride(tmp_path):
+    c, v = index(tmp_path)
+    rh.calculer_vecteurs(c, v, plongeur)
+    r = rh.chercher_hybride(c, v, "Russia Ukraine ceasefire talks", plongeur, aujourdhui=date(2026, 12, 7))
+    assert r[0]["rang_hybride"] == 1 and r[0]["lien"] in {"https://a/1", "https://a/4"}
+    assert all(x.get("rang_hybride") for x in r)
+    r2 = rh.chercher_hybride(c, v, "Ukraine", plongeur, aujourdhui=date(2026, 12, 7))
+    assert r2[-1]["lien"] == "https://a/5" and "rang_hybride" not in r2[-1]        # ancien article, à la suite
+
+
+def test_ordonner_pertinents():
+    import recherche_boucle as rb
+    res = [{"lien": "b", "date": "2026-01-01", "source": "x"}, {"lien": "a", "date": "2026-12-01", "source": "x"}]
+    assert [r["lien"] for r in rb.ordonner(res, {}, {}, "pertinents")] == ["b", "a"]
+    assert [r["lien"] for r in rb.ordonner(res, {}, {}, "recents")] == ["a", "b"]

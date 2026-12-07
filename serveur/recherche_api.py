@@ -385,9 +385,22 @@ class Gestion(BaseHTTPRequestHandler):
             n = 200
         espace = (p.get("espace") or ["actualite"])[0]
         espace = espace if espace in ri.ESPACES else "actualite"
-        tri = "utiles" if (p.get("tri") or [""])[0] == "utiles" else "recents"
+        tri = (p.get("tri") or [""])[0]
+        tri = tri if tri in ("utiles", "pertinents") else "recents"
         c = ri.ouvrir()
-        res, notes = ri.chercher(c, q, n, espace), notes_donnees(q)
+        res, moteur = None, "index de nos sources (titres et mots-clés)"
+        if espace == "actualite":                # 2026-12-07 : verdict du banc, la recherche hybride remplace les mots
+            try:
+                import recherche_hybride as rh
+                pl = plongeur()
+                v = rh.ouvrir_vecteurs()
+                if pl and v.execute("SELECT 1 FROM vec LIMIT 1").fetchone():
+                    res, moteur = rh.chercher_hybride(c, v, q, pl, n), "index de nos sources (mots + sens, fusion des rangs)"
+            except Exception as e:                # repli : l'ancienne recherche par mots
+                sys.stderr.write(f"recherche hybride indisponible : {type(e).__name__}\n")
+        if res is None:
+            res = ri.chercher(c, q, n, espace)
+        notes = notes_donnees(q)
         sig = signaux_donnes({r["lien"] for r in res})
         for r in res:
             if r["lien"] in notes:
@@ -397,8 +410,7 @@ class Gestion(BaseHTTPRequestHandler):
         toutes, actifs = rb.lire(JUGEMENTS)      # 2026-12-05 : « bruit » en fin de liste ; tri « utiles » au choix
         res = rb.ordonner(res, rb.stats_sources(c, toutes), actifs, tri)
         res = rbq.cibler(res, rbq.charger(), rbq.cles_texte(q))   # 2026-12-06 : briques, sources ciblées d'abord
-        self._json(200, {"q": q, "resultats": res, "espace": espace, "tri": tri,
-                         "moteur": "index de nos sources (titres et mots-clés)"})
+        self._json(200, {"q": q, "resultats": res, "espace": espace, "tri": tri, "moteur": moteur})
 
     def do_POST(self):
         chemin = urlparse(self.path).path

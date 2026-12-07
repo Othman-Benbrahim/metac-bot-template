@@ -83,12 +83,13 @@ def utilite(source: str, st: dict) -> float:
 
 
 def ordonner(res: list[dict], st: dict, signaux: dict, tri: str = "recents") -> list[dict]:
-    """Tri « recents » (par défaut) ou « utiles » ; les articles marqués « bruit » toujours à la fin."""
+    """Tri « recents » (par défaut), « utiles » ou « pertinents » (ordre reçu) ; « bruit » toujours à la fin."""
     for r in res:
         r["utilite"] = round(utilite(r.get("source"), st), 3)
         r["notes_source"] = st.get(r.get("source") or "", [0, 0])[1]
-    cle = (lambda r: (r["utilite"], r.get("date") or "")) if tri == "utiles" else (lambda r: r.get("date") or "")
-    res = sorted(res, key=cle, reverse=True)
+    if tri != "pertinents":                       # 2026-12-07 : « pertinents » garde l'ordre de la recherche hybride
+        cle = (lambda r: (r["utilite"], r.get("date") or "")) if tri == "utiles" else (lambda r: r.get("date") or "")
+        res = sorted(res, key=cle, reverse=True)
     return [r for r in res if "bruit" not in signaux.get(r["lien"], ())] + \
            [r for r in res if "bruit" in signaux.get(r["lien"], ())]
 

@@ -125,10 +125,30 @@ def reclasser(q: str, liens: list[str], fenetre: dict, noter=None, n: int = 50) 
     return [tete[i] for i in ordre] + queue
 
 
+def chercher_hybride(c, v, q: str, plongeur, n: int = 200, jours: int = 60, aujourdhui=None) -> list[dict]:
+    """Version C du banc (verdict du 2026-12-07 : remplace le mode « mots ») : mots en OU classés BM25 et sens, fusion
+    RRF, sur les articles des `jours` derniers jours (conditions du banc) ; puis, à la suite, les résultats plus anciens
+    de l'ancienne recherche par mots (rien de perdu). Chaque résultat porte « rang_hybride » (1, 2, …) ou rien."""
+    from datetime import date, timedelta
+    auj = aujourdhui or date.today()
+    fen = candidats(c, (auj - timedelta(days=jours)).isoformat())
+    ordre = rrf([lexical(c, q, fen), sens(v, q, fen, plongeur)], n=n)
+    mots = mots_requete(q)
+    out = []
+    for i, l in enumerate(ordre, 1):
+        t, d, src, g, fr = fen[l]
+        out.append({"lien": l, "titre": t, "date": d, "source": src, "genre": g, "mots": "", "titre_fr": fr, "themes": "",
+                    "score": round(1.0 / (K_RRF + i), 5), "champ": ri.champ(mots, t, fr, ""), "rang_hybride": i})
+    vus = {x["lien"] for x in out}
+    out += [x for x in ri.chercher(c, q, n) if x["lien"] not in vus and x["lien"] not in fen]
+    return out[:n]
+
+
 def principal(argv: list[str]) -> int:
     if argv[1:2] == ["vecteurs"]:
         import preselection
-        n = calculer_vecteurs(ri.ouvrir(), ouvrir_vecteurs(), preselection.plongeur_fastembed())
+        maxi = int(argv[2]) if len(argv) > 2 else None        # par tranches (tâche horaire), pour ne pas tenir le verrou
+        n = calculer_vecteurs(ri.ouvrir(), ouvrir_vecteurs(), preselection.plongeur_fastembed(), maxi=maxi)
         print(f"vecteurs ajoutés : {n}")
         return 0
     print(__doc__)
