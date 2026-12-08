@@ -4,7 +4,7 @@ Décision de l'auteur du 2026-12-05, 14 h 13 : page à part, protégée par une 
 recopié sur le serveur par l'installateur). Écoute sur 127.0.0.1 seulement : l'accès depuis internet passera par un
 tunnel chiffré (étape 2), jamais par un port ouvert.
 
-- GET  /api/recherche?q=…&n=200&espace=actualite|veille&tri=recents|utiles   (en-tête X-Cle) → {"resultats": [{titre, lien, date, source, genre, score, ciblee}]}
+- GET  /api/recherche?q=…&n=200&espace=actualite|veille|officiel&tri=recents|utiles   (en-tête X-Cle) → {"resultats": [{titre, lien, date, source, genre, score, ciblee}]}
   (2026-12-06, briques : les résultats des sources ciblées par les termes passent en tête, « ciblee » vrai)
 - POST /api/jugement             (en-tête X-Cle) {"q", "lien", "titre", "note": 1 | 0}, ou un signal facultatif
   {"lien", "signal": bruit | doublon | mots_faux | traduction_fausse, "annule": false} → enregistré dans

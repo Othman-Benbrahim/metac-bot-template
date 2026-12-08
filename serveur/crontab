@@ -143,3 +143,6 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 # 2026-12-08 (demande de l'auteur) : veille d'articles sur le serveur, chaque matin à 4 h 37 UTC (5 h 37 à Paris),
 # au lieu de l'horaire GitHub (sauté ou retardé certains jours). Notification ntfy avec le lien du fichier.
 37 4 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh veille_articles
+
+# 2026-12-08 (accord de l'auteur) : dépôts SEC de la veille (index EDGAR publié la nuit, heure de New York), à 7 h 13 UTC.
+13 7 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh depots_sec

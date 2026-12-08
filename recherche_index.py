@@ -238,7 +238,8 @@ def norme(q: str) -> str:
     return " ".join(m.lower() for m in re.findall(r"\w+", q or "", flags=re.UNICODE))
 
 
-ESPACES = {"actualite": ("flux", "brief", ""), "veille": ("veille",)}   # 2026-12-05, 18 h 12 : jamais mélangés (auteur)
+ESPACES = {"actualite": ("flux", "brief", ""), "veille": ("veille",),   # 2026-12-05, 18 h 12 : jamais mélangés (auteur)
+            "officiel": ("officiel",)}                                 # 2026-12-08 : dépôts SEC (depots_sec.py)
 
 
 def chercher(c: sqlite3.Connection, q: str, n: int = 200, espace: str = "actualite") -> list[dict]:
@@ -305,6 +306,8 @@ def principal() -> int:
         n += ajouter(c, lecteur_pages.documents())
         import surveillance_pages                  # 2026-12-07 : changements des pages qui tranchent (titres seulement)
         n += ajouter(c, surveillance_pages.documents())
+        import depots_sec                          # 2026-12-08 : dépôts SEC (introductions en Bourse, fusions)
+        n += ajouter(c, depots_sec.documents())
     except Exception as e:
         print(f"lettres d'information : {type(e).__name__}")
     total = c.execute("SELECT COUNT(*) FROM docs").fetchone()[0]
