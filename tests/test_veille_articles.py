@@ -20,3 +20,13 @@ def test_avis():
 def test_aviser_sans_sujet(monkeypatch):
     monkeypatch.delenv("NTFY_SUJET", raising=False)
     assert va.aviser(3, "2026-12-08", 0).startswith("pas de notification")
+
+
+def test_ticket(monkeypatch):
+    monkeypatch.delenv("VEILLE_JETON_GITHUB", raising=False)
+    assert va.ouvrir_ticket("x", "2026-12-08", 0) == "Rien de retenu : pas de ticket."
+    assert va.ouvrir_ticket("x", "2026-12-08", 3).startswith("pas de ticket")
+    long = "a" * 70000
+    c = va.corps_ticket(long, "2026-12-08")
+    assert len(c) < 60000 and c.endswith("/veille/semaine-2026-12-08.md\n")
+    assert va.corps_ticket("court", "2026-12-08") == "court"

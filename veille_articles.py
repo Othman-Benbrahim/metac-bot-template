@@ -14,8 +14,8 @@ différente ; 2 si elle est dans le titre ; il est retenu à partir de 3 points.
 modifiable à la main. Les articles déjà signalés (veille/vus.json) ne reviennent pas.
 
 Sortie : veille/semaine-<date>.md. Depuis le 2026-12-08 (demande de l'auteur : « passer par le serveur, car parfois GitHub
-est capricieux »), lancée par le serveur Oracle (serveur/taches/veille_articles.sh) ; avec --avis, une notification sur
-le téléphone (ntfy) donne le nombre d'articles et le lien du fichier. Le workflow GitHub reste en secours (manuel).
+est capricieux »), lancée par le serveur Oracle (serveur/taches/veille_articles.sh) ; avec --ticket, le ticket GitHub assigné à l'auteur
+(e-mail) comme avant ; avec --avis, une notification sur le téléphone serveur (ntfy). Le workflow GitHub reste en secours (manuel).
 Rien n'entre dans le bot : c'est une liste de lecture, le tri reste humain.
 
     python veille_articles.py [--jours 8] [--max 20] [--sans-arxiv] [--sans-dair]
@@ -191,7 +191,7 @@ def github(mots: dict[str, list[str]], jours: int) -> list[dict]:
     import os
     debut = (date.today() - timedelta(days=jours)).isoformat()
     h = {"Accept": "application/vnd.github+json"}
-    jeton = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    jeton = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or os.environ.get("VEILLE_JETON_GITHUB")
     if jeton:
         h["Authorization"] = f"Bearer {jeton}"
     # 2026-12-08 : sans jeton (serveur Oracle), l'API de recherche n'accepte que 10 requêtes par minute
@@ -300,6 +300,8 @@ def main() -> int:
     p.add_argument("--sans-github", action="store_true")
     p.add_argument("--sans-zenodo", action="store_true")
     p.add_argument("--avis", action="store_true", help="notification ntfy (NTFY_SUJET) une fois le fichier écrit")
+    p.add_argument("--ticket", action="store_true",
+                   help="ouvre le ticket GitHub assigné à l'auteur (jeton VEILLE_JETON_GITHUB : tickets de ce dépôt seulement)")
     a = p.parse_args()
     mots = lire_mots()
     f_vus = ICI / "vus.json"
@@ -329,9 +331,48 @@ def main() -> int:
     f_vus.write_text(json.dumps(sorted(deja | {x["id"] for x in retenus}), ensure_ascii=False, indent=0) + "\n",
                      encoding="utf-8")
     print(f"{len(articles)} articles lus, {len(retenus)} retenus → veille/semaine-{jour}.md")
+    if a.ticket:
+        print(ouvrir_ticket(texte, jour, len(retenus)))
     if a.avis:
         print(aviser(len(retenus), jour, len(erreurs)))
     return 0
+
+
+DEPOT_API = "https://api.github.com/repos/Othman-Benbrahim/metac-bot-template/issues"
+AUTEUR = "Othman-Benbrahim"
+
+
+def corps_ticket(texte: str, jour: str) -> str:
+    """Un ticket est limité à 65 536 caractères (2026-11-25) : au-delà, début de la liste et lien vers le fichier."""
+    if len(texte) <= 60000:
+        return texte
+    return texte[:58000] + f"\n\n… liste complète : {DEPOT}/semaine-{jour}.md\n"
+
+
+def ouvrir_ticket(texte: str, jour: str, n: int) -> str:
+    """2026-12-08 (choix de l'auteur) : sur le serveur, le ticket (et donc l'e-mail de GitHub) comme avant. Le jeton,
+    créé par l'auteur, ne permet que les tickets de ce dépôt ; il n'est jamais écrit ni affiché."""
+    import os
+    jeton = os.environ.get("VEILLE_JETON_GITHUB", "").strip()
+    if not n:
+        return "Rien de retenu : pas de ticket."
+    if not jeton:
+        return "pas de ticket (VEILLE_JETON_GITHUB absent)"
+    corps = json.dumps({"title": f"Veille du {jour}", "body": corps_ticket(texte, jour), "assignees": [AUTEUR]}).encode()
+    req = urllib.request.Request(DEPOT_API, data=corps, method="POST", headers={
+        **UA, "Accept": "application/vnd.github+json", "Authorization": f"Bearer {jeton}",
+        "Content-Type": "application/json"})
+    for i in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return f"ticket ouvert (n° {json.loads(r.read()).get('number')})"
+        except urllib.error.HTTPError as e:
+            if 400 <= e.code < 500 and e.code != 429:
+                return f"ticket refusé (HTTP {e.code})"
+        except Exception:                                    # noqa: BLE001
+            pass
+        time.sleep(10 * (i + 1))
+    return "ticket non ouvert après 3 essais"
 
 
 DEPOT = "https://github.com/Othman-Benbrahim/metac-bot-template/blob/main/veille"
