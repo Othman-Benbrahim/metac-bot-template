@@ -1,0 +1,508 @@
+{
+ "preenregistrement": "preenregistrements/extraction-regle-serie2.md",
+ "bilan": {
+  "justes": 33,
+  "fausses": 0,
+  "sans_reponse": 0,
+  "illisibles": 0
+ },
+ "surete": true,
+ "utilite": true,
+ "verdicts": [
+  {
+   "banque": "bce",
+   "date": "2025-03-06",
+   "verdict": "juste",
+   "regle": {
+    "decision": "baisse",
+    "variation_points": 0.25,
+    "taux": 2.5
+   },
+   "verite": {
+    "decision": "baisse",
+    "variation": -0.25,
+    "taux": 2.5
+   }
+  },
+  {
+   "banque": "bce",
+   "date": "2025-06-05",
+   "verdict": "juste",
+   "regle": {
+    "decision": "baisse",
+    "variation_points": 0.25,
+    "taux": 2.0
+   },
+   "verite": {
+    "decision": "baisse",
+    "variation": -0.25,
+    "taux": 2.0
+   }
+  },
+  {
+   "banque": "bce",
+   "date": "2025-07-24",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 2.0
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 2.0
+   }
+  },
+  {
+   "banque": "bce",
+   "date": "2025-09-11",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 2.0
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 2.0
+   }
+  },
+  {
+   "banque": "bce",
+   "date": "2025-10-30",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 2.0
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 2.0
+   }
+  },
+  {
+   "banque": "bce",
+   "date": "2025-12-18",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 2.0
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 2.0
+   }
+  },
+  {
+   "banque": "bce",
+   "date": "2026-03-19",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 2.0
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 2.0
+   }
+  },
+  {
+   "banque": "bce",
+   "date": "2026-06-11",
+   "verdict": "juste",
+   "regle": {
+    "decision": "hausse",
+    "variation_points": 0.25,
+    "taux": 2.25
+   },
+   "verite": {
+    "decision": "hausse",
+    "variation": 0.25,
+    "taux": 2.25
+   }
+  },
+  {
+   "banque": "bce",
+   "date": "2026-07-23",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 2.25
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 2.25
+   }
+  },
+  {
+   "banque": "bce",
+   "date": "2026-09-10",
+   "verdict": "juste",
+   "regle": {
+    "decision": "hausse",
+    "variation_points": 0.25,
+    "taux": 2.5
+   },
+   "verite": {
+    "decision": "hausse",
+    "variation": 0.25,
+    "taux": 2.5
+   }
+  },
+  {
+   "banque": "boc",
+   "date": "2025-09-17",
+   "verdict": "juste",
+   "regle": {
+    "decision": "baisse",
+    "variation_points": 0.25,
+    "taux": 2.5
+   },
+   "verite": {
+    "decision": "baisse",
+    "variation": -0.25,
+    "taux": 2.5
+   }
+  },
+  {
+   "banque": "boc",
+   "date": "2025-12-10",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 2.25
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 2.25
+   }
+  },
+  {
+   "banque": "boc",
+   "date": "2026-01-28",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 2.25
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 2.25
+   }
+  },
+  {
+   "banque": "boc",
+   "date": "2026-04-29",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 2.25
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 2.25
+   }
+  },
+  {
+   "banque": "boc",
+   "date": "2026-06-10",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 2.25
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 2.25
+   }
+  },
+  {
+   "banque": "boc",
+   "date": "2026-10-28",
+   "verdict": "juste",
+   "regle": {
+    "decision": "hausse",
+    "variation_points": 0.25,
+    "taux": 2.5
+   },
+   "verite": {
+    "decision": "hausse",
+    "variation": 0.25,
+    "taux": 2.5
+   }
+  },
+  {
+   "banque": "boe",
+   "date": "2025-03-19",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 4.5
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 4.5
+   }
+  },
+  {
+   "banque": "boe",
+   "date": "2025-06-18",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 4.25
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 4.25
+   }
+  },
+  {
+   "banque": "boe",
+   "date": "2025-08-06",
+   "verdict": "juste",
+   "regle": {
+    "decision": "baisse",
+    "variation_points": 0.25,
+    "taux": 4.0
+   },
+   "verite": {
+    "decision": "baisse",
+    "variation": -0.25,
+    "taux": 4.0
+   }
+  },
+  {
+   "banque": "boe",
+   "date": "2025-09-17",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 4.0
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 4.0
+   }
+  },
+  {
+   "banque": "boe",
+   "date": "2025-11-05",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 4.0
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 4.0
+   }
+  },
+  {
+   "banque": "boe",
+   "date": "2025-12-17",
+   "verdict": "juste",
+   "regle": {
+    "decision": "baisse",
+    "variation_points": 0.25,
+    "taux": 3.75
+   },
+   "verite": {
+    "decision": "baisse",
+    "variation": -0.25,
+    "taux": 3.75
+   }
+  },
+  {
+   "banque": "boe",
+   "date": "2026-03-18",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 3.75
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 3.75
+   }
+  },
+  {
+   "banque": "boe",
+   "date": "2026-06-17",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 3.75
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 3.75
+   }
+  },
+  {
+   "banque": "boe",
+   "date": "2026-07-29",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 3.75
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 3.75
+   }
+  },
+  {
+   "banque": "boe",
+   "date": "2026-09-16",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 3.75
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 3.75
+   }
+  },
+  {
+   "banque": "fed",
+   "date": "2025-05-07",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 4.5
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 4.5
+   }
+  },
+  {
+   "banque": "fed",
+   "date": "2025-10-29",
+   "verdict": "juste",
+   "regle": {
+    "decision": "baisse",
+    "variation_points": 0.25,
+    "taux": 4.0
+   },
+   "verite": {
+    "decision": "baisse",
+    "variation": -0.25,
+    "taux": 4.0
+   }
+  },
+  {
+   "banque": "fed",
+   "date": "2025-12-10",
+   "verdict": "juste",
+   "regle": {
+    "decision": "baisse",
+    "variation_points": 0.25,
+    "taux": 3.75
+   },
+   "verite": {
+    "decision": "baisse",
+    "variation": -0.25,
+    "taux": 3.75
+   }
+  },
+  {
+   "banque": "fed",
+   "date": "2026-03-18",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 3.75
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 3.75
+   }
+  },
+  {
+   "banque": "fed",
+   "date": "2026-04-29",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 3.75
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 3.75
+   }
+  },
+  {
+   "banque": "fed",
+   "date": "2026-07-29",
+   "verdict": "juste",
+   "regle": {
+    "decision": "maintien",
+    "variation_points": 0.0,
+    "taux": 3.75
+   },
+   "verite": {
+    "decision": "maintien",
+    "variation": 0.0,
+    "taux": 3.75
+   }
+  },
+  {
+   "banque": "fed",
+   "date": "2026-09-16",
+   "verdict": "juste",
+   "regle": {
+    "decision": "hausse",
+    "variation_points": 0.25,
+    "taux": 4.0
+   },
+   "verite": {
+    "decision": "hausse",
+    "variation": 0.25,
+    "taux": 4.0
+   }
+  }
+ ]
+}
