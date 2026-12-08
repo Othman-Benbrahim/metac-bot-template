@@ -95,6 +95,25 @@ def test_relever():
         assert set(c) == {"titre", "date", "source"} and c["source"] == "www.federalreserve.gov"
 
 
+def test_relever_decision_lue():
+    api = FausseApi()
+    m = {"date": "2026-12-09", "evenement": "réunion du FOMC", "famille": "Banque centrale", "pays": "US"}
+    etat = {"pages": {"u1": {"url": "https://www.federalreserve.gov/x", "moments": [m]}}}
+    lue = {"v": None}
+    api.h["u1"] = [ts(1)]
+    sp.relever(api, etat, datetime(2026, 12, 1, 13, tzinfo=timezone.utc), lambda _: lue["v"])
+    api.h["u1"] = [ts(1), ts(9, 10)]                   # communiqué pas encore publié : alerte ordinaire
+    n, _ = sp.relever(api, etat, datetime(2026, 12, 9, 10, tzinfo=timezone.utc), lambda _: lue["v"])
+    assert len(n) == 1 and "a changé" in n[0]["titre"]
+    lue["v"] = "Fed : statu quo, borne haute de la fourchette à 4,00 %"
+    api.h["u1"] = [ts(1), ts(9, 10), ts(9, 19)]        # moins de 12 h après, mais décision lue : notifiée
+    n, _ = sp.relever(api, etat, datetime(2026, 12, 9, 20, tzinfo=timezone.utc), lambda _: lue["v"])
+    assert len(n) == 1 and n[0]["titre"] == lue["v"]
+    api.h["u1"] = [ts(1), ts(9, 10), ts(9, 19), ts(9, 22)]   # une seule fois par moment
+    n, _ = sp.relever(api, etat, datetime(2026, 12, 9, 23, tzinfo=timezone.utc), lambda _: lue["v"])
+    assert n == []
+
+
 def test_documents(tmp_path):
     f = tmp_path / "e.json"
     f.write_text(json.dumps({"changements": {"https://a.org/#modifiee-1": {"titre": "T", "date": "2026-12-08",

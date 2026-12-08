@@ -85,7 +85,8 @@ def voulues(moments: list[dict], familles: dict[str, list[str]], auj: date) -> l
                 continue
             p = pages.setdefault(u, {"url": u, "moments": []})
             if (m["date"], m["evenement"]) not in [(x["date"], x["evenement"]) for x in p["moments"]]:
-                p["moments"].append({"date": m["date"], "evenement": m["evenement"]})
+                p["moments"].append({"date": m["date"], "evenement": m["evenement"],
+                                     "famille": m.get("famille", ""), "pays": m.get("pays", "")})
     # les plus proches d'abord si la limite est atteinte
     L = sorted(pages.values(), key=lambda p: (max(p["moments"][0]["date"], auj.isoformat()), p["url"]))
     return L[:MAXI]
@@ -169,9 +170,14 @@ def proche(moments: list[dict], quand: datetime) -> dict:
     return venir[0] if venir else moments[-1]
 
 
-def relever(api: Api, etat: dict, maintenant: datetime) -> tuple[list[dict], dict]:
-    """Changements depuis le dernier passage. Une page jamais vue sert de base (pas de notification)."""
+def relever(api: Api, etat: dict, maintenant: datetime, decrire=None) -> tuple[list[dict], dict]:
+    """Changements depuis le dernier passage. Une page jamais vue sert de base (pas de notification).
+
+    `decrire(moment)` (facultatif) rend la décision lue par règle dans le communiqué officiel, ou None. Une décision
+    lue est notifiée une seule fois par moment, même dans les 12 heures d'une alerte précédente (série 2 de la lecture
+    par règle, preenregistrements/extraction-regle-serie2.md : 33 justes sur 33)."""
     vus = etat.setdefault("vus", {})
+    annoncees = etat.setdefault("decisions_annoncees", {})
     alertes_ = etat.setdefault("alertes", {})
     chg = etat.setdefault("changements", {})
     notifs, bilan = [], {"changements": 0, "notifications": 0}
@@ -197,7 +203,20 @@ def relever(api: Api, etat: dict, maintenant: datetime) -> tuple[list[dict], dic
         if nouveaux:
             m = dans_fenetre(info["moments"], datetime.fromtimestamp(nouveaux[-1], timezone.utc))
             dernier = alertes_.get(uuid)
-            if m and (not dernier or maintenant.timestamp() - dernier >= ESPACEMENT_H * 3600):
+            cle_m = f"{m['date']}|{m['evenement']}" if m else ""
+            d = None
+            if m and decrire and m.get("famille") == "Banque centrale" and cle_m not in annoncees:
+                try:
+                    d = decrire(m)
+                except Exception:
+                    d = None
+            if d:
+                annoncees[cle_m] = maintenant.date().isoformat()
+                alertes_[uuid] = maintenant.timestamp()
+                notifs.append({"cle": f"decision:{cle_m}", "titre": d,
+                               "message": f"Lu par règle dans le communiqué officiel ({m['date']}).",
+                               "lien": info["url"], "priorite": 4})
+            elif m and (not dernier or maintenant.timestamp() - dernier >= ESPACEMENT_H * 3600):
                 alertes_[uuid] = maintenant.timestamp()
                 notifs.append({"cle": f"page:{uuid}", "titre": f"La page qui tranchera « {m['evenement']} » a changé",
                                "message": f"Moment du {m['date']}. Page officielle : {urlparse(info['url']).netloc}",
@@ -248,7 +267,8 @@ def principal() -> int:
         except httpx.HTTPError as e:
             print(json.dumps({"erreur": f"changedetection.io injoignable ({type(e).__name__})"}))
             return 0
-        notifs, b2 = relever(api, etat, maintenant)
+        from mise_au_point import extraction_regle as er
+        notifs, b2 = relever(api, etat, maintenant, lambda m: er.decision_annoncee(m, web))
     bilan.update(b2)
     sujet = os.environ.get("NTFY_SUJET", "").strip()
     envoyees = 0

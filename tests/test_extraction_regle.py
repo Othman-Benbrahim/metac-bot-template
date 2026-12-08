@@ -53,3 +53,10 @@ def test_trait_insecable_fed():
 def test_serie2_cas():
     pop = [{"banque": "fed", "date": "2025-03-19"}, {"banque": "fed", "date": "2025-05-07"}]
     assert er.serie2_cas(pop, [{"banque": "fed", "date": "2025-03-19"}]) == [{"banque": "fed", "date": "2025-05-07"}]
+
+
+def test_phrase_decision():
+    assert er.phrase_decision("fed", {"decision": "maintien", "variation_points": 0.0, "taux": 4.0}) == \
+        "Fed : statu quo, borne haute de la fourchette à 4,00 %"
+    assert er.phrase_decision("boe", {"decision": "hausse", "variation_points": 0.25, "taux": 4.0}) == \
+        "Banque d'Angleterre : hausse de 0,25 point, Bank Rate à 4,00 %"

@@ -128,6 +128,69 @@ REPERES = {"fed": ["target range for the federal funds rate", "decided to", "per
 LECTEURS = {"fed": lire_fed, "bce": lire_bce, "boe": lire_boe, "boc": lire_boc}
 
 
+# ---------- notifications des pages qui tranchent (branché après la série 2 réussie) ----------
+BANQUE_PAYS = {"US": "fed", "EA": "bce", "GB": "boe", "CA": "boc"}
+NOM_BANQUE = {"fed": "Fed", "bce": "BCE", "boe": "Banque d'Angleterre", "boc": "Banque du Canada"}
+NOM_TAUX = {"fed": "borne haute de la fourchette", "bce": "taux de dépôt", "boe": "Bank Rate",
+            "boc": "taux directeur"}
+MOTS = {"hausse": "hausse", "baisse": "baisse", "maintien": "statu quo"}
+
+
+def phrase_decision(banque: str, f: dict) -> str:
+    taux = f"{f['taux']:.2f}".replace(".", ",")
+    if f["decision"] == "maintien":
+        return f"{NOM_BANQUE[banque]} : statu quo, {NOM_TAUX[banque]} à {taux} %"
+    pts = f"{f['variation_points']:.2f}".replace(".", ",")
+    return f"{NOM_BANQUE[banque]} : {MOTS[f['decision']]} de {pts} point, {NOM_TAUX[banque]} à {taux} %"
+
+
+def url_communique(banque: str, jour, lire) -> str | None:
+    """Adresse du communiqué de la décision du jour (None s'il n'est pas encore publié ou introuvable)."""
+    from mise_au_point import extraction_population as ep
+    if banque == "fed":
+        return ep.FED_COM.format(jour.strftime("%Y%m%d"))
+    if banque == "boc":
+        return ep.BOC_COM.format(a=jour.year, m=jour.month, j=jour.day)
+    if banque == "boe":
+        return ep.BOE_COM.format(a=jour.year, m=ep.MOIS[jour.month - 1])
+    if banque == "bce":
+        for modele in ep.BCE_LISTES:
+            h = lire(modele.format(a=jour.year))
+            if h and jour in (L := ep.liens_bce(h)):
+                return L[jour]
+    return None
+
+
+def decision_annoncee(moment: dict, client) -> str | None:
+    """Décision lue par règle pour un moment « Banque centrale », ou None (rien de publié, phrase non reconnue)."""
+    import time as _t
+    from datetime import date as _d, timedelta as _td
+    import politesse
+    banque = BANQUE_PAYS.get(moment.get("pays", ""))
+    if not banque:
+        return None
+    jour = _d.fromisoformat(moment["date"])
+
+    def lire(u):
+        if not politesse.autorise(client, u):
+            return None
+        _t.sleep(2)
+        r = client.get(u, headers={"User-Agent": politesse.UA}, timeout=60)
+        return r.text if r.status_code == 200 else None
+
+    url = url_communique(banque, jour, lire)
+    h = lire(url) if url else None
+    if not h:
+        return None
+    if banque == "boe":
+        from mise_au_point.extraction_population import date_boe
+        dd = date_boe(h)
+        if not dd or abs((dd - jour).days) > 2:
+            return None
+    f = LECTEURS[banque](texte(h))
+    return phrase_decision(banque, f) if f else None
+
+
 def juste(f: dict, v: dict) -> bool:
     return (f["decision"] == v["decision"]
             and abs(abs(f["variation_points"]) - abs(float(v["variation"]))) < 1e-6
