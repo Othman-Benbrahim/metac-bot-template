@@ -57,12 +57,17 @@ class FauxLecteur:
 def test_construire_et_tirer(tmp_path):
     pages = {ep.FED_CAL: '<a href="/newsevents/pressreleases/monetary20250917a.htm"></a>'
                          '<a href="/newsevents/pressreleases/monetary20251210a.htm"></a>'
-                         '<a href="/newsevents/pressreleases/monetary20250618a.htm"></a>',
-             ep.FED_TAUX: FED, ep.BOC_TAUX: BOC,
+                         '<a href="/newsevents/pressreleases/monetary20250618a.htm"></a>'
+                         '<a href="/newsevents/pressreleases/monetary20250822a.htm"></a>',
+             ep.FED_TAUX: FED,
+             ep.FED_COM.format("20251210"): "lower the target range for the federal funds rate",
+             ep.FED_COM.format("20250618"): "maintain the target range for the federal\nfunds rate",
+             ep.FED_COM.format("20250822"): "Statement on Longer-Run Goals and Monetary Policy Strategy", ep.BOC_TAUX: BOC,
              ep.BOC_COM.format(a=2025, m=10, j=29): "ok", ep.BOC_COM.format(a=2025, m=7, j=30): "ok"}
     L = ep.construire(FauxLecteur(pages))
     fed = [x for x in L if x["banque"] == "fed"]
-    assert [x["date"] for x in fed] == ["2025-06-18", "2025-12-10"]   # 2025-09-17 déjà essayé : exclu
+    # 2025-09-17 déjà essayé : exclu ; 2025-08-22 (cadre de politique monétaire) : pas une décision de taux
+    assert [x["date"] for x in fed] == ["2025-06-18", "2025-12-10"]
     assert fed[1]["decision"] == "baisse" and fed[1]["taux_apres"] == 3.75 and fed[0]["decision"] == "maintien"
     boc = [x for x in L if x["banque"] == "boc"]
     assert [x["date"] for x in boc] == ["2025-10-29"]                  # la première ligne n'a pas de « avant »
@@ -71,3 +76,9 @@ def test_construire_et_tirer(tmp_path):
     assert ep.lire_csv(f)[0]["banque"] == "boc"
     T = ep.tirer(ep.lire_csv(f))
     assert len(T) == 3 and T == ep.tirer(ep.lire_csv(f))
+
+
+def test_liens_bce_et_date_boe():
+    L = ep.liens_bce('<a href="ecb.mp251030~ab12.en.html">')
+    assert L == {date(2025, 10, 30): "https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.mp251030~ab12.en.html"}
+    assert ep.date_boe("Published on 6 November 2026. At its meeting ending on 4 November 2026") == date(2026, 11, 4)

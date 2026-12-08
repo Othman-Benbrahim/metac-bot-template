@@ -38,7 +38,10 @@ FED_TAUX = "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
 FED_COM = "https://www.federalreserve.gov/newsevents/pressreleases/monetary{}a.htm"
 BCE_TAUX = "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
 BCE_LISTES = ["https://www.ecb.europa.eu/press/pr/date/{a}/html/index.en.html",
-              "https://www.ecb.europa.eu/press/pr/date/{a}/html/index_include.en.html"]
+              "https://www.ecb.europa.eu/press/pr/date/{a}/html/index_include.en.html",
+              "https://www.ecb.europa.eu/press/govcdec/mopo/{a}/html/index.en.html",
+              "https://www.ecb.europa.eu/press/govcdec/mopo/{a}/html/index_include.en.html",
+              "https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html"]
 BOE_TAUX = "https://www.bankofengland.co.uk/boeapps/database/Bank-Rate"
 BOE_COM = "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/{a}/{m}-{a}"
 BOC_TAUX = "https://www.bankofcanada.ca/rates/interest-rates/key-interest-rate/"
@@ -201,13 +204,16 @@ def dates_fed(html: str) -> list[date]:
 
 def liens_bce(html: str) -> dict[date, str]:
     out = {}
-    for chemin, d in re.findall(r"(/press/pr/date/\d{4}/html/ecb\.mp(\d{6})~[0-9a-f]+\.en\.html)", html):
-        out[datetime.strptime(d, "%y%m%d").date()] = "https://www.ecb.europa.eu" + chemin
+    for d, h in re.findall(r"ecb\.mp(\d{6})~([0-9a-f]+)\.", html):
+        j = datetime.strptime(d, "%y%m%d").date()
+        out[j] = f"https://www.ecb.europa.eu/press/pr/date/{j.year}/html/ecb.mp{d}~{h}.en.html"
     return out
 
 
 def date_boe(html: str) -> date | None:
-    m = re.search(r"\b(\d{1,2}) (" + "|".join(MOIS) + r") (20\d\d)\b", html, re.I)
+    """Date de la réunion (« meeting ending on 5 November 2025 »), sinon première date écrite de la page."""
+    jour = r"(\d{1,2}) (" + "|".join(MOIS) + r") (20\d\d)\b"
+    m = re.search(r"meeting ending on " + jour, html, re.I) or re.search(r"\b" + jour, html, re.I)
     if not m:
         return None
     return datetime.strptime(f"{m.group(1)} {m.group(2).capitalize()} {m.group(3)}", "%d %B %Y").date()
@@ -261,7 +267,17 @@ def construire(lec) -> list[dict]:
     # Fed
     cal, tab = lec.lire(FED_CAL), lec.lire(FED_TAUX)
     if cal and tab:
-        ajouter("fed", {d: FED_COM.format(d.strftime("%Y%m%d")) for d in dates_fed(cal)}, taux_fed(tab))
+        urls = {}
+        for d in dates_fed(cal):
+            if not dans_periode(d):
+                continue
+            u = FED_COM.format(d.strftime("%Y%m%d"))
+            h = lec.lire(u)
+            if h and re.search(r"target range for the federal\s+funds rate", h):
+                urls[d] = u
+            else:
+                print(f"  fed {d} : pas un communiqué de décision de taux, écarté")
+        ajouter("fed", urls, taux_fed(tab))
     else:
         print("fed : pages illisibles")
     # BCE
@@ -269,6 +285,8 @@ def construire(lec) -> list[dict]:
     for a in (2025, 2026):
         for modele in BCE_LISTES:
             h = lec.lire(modele.format(a=a))
+            n = len(liens_bce(h)) if h else 0
+            print(f"  bce liste {modele.format(a=a)} : " + (f"{n} liens" if h else "illisible"))
             if h:
                 liens.update(liens_bce(h))
     tab = lec.lire(BCE_TAUX)
@@ -282,6 +300,8 @@ def construire(lec) -> list[dict]:
         h = lec.lire(url)
         if h and (dd := date_boe(h)) and dd.year == d0.year and dd.month == d0.month:
             decs[dd] = url
+        elif h:
+            print(f"  boe {url} : date lue {date_boe(h)}, écartée")
         d0 = (d0.replace(day=1) + timedelta(days=32)).replace(day=1)
     if tab:
         ajouter("boe", decs, taux_boe(tab))
