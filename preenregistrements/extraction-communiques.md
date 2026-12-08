@@ -71,3 +71,13 @@ Accord de l'auteur à 20 h 21. Sources vérifiées une à une avant cet ajout (p
 - **Population** : décisions dont le communiqué officiel est trouvé dans les archives de la banque, du 2025-01-01 au
   2026-11-30 (Banque du Canada : à partir de juin 2025, début de son tableau). Le script qui la dresse et son résultat
   sont enregistrés dans le dépôt avant le tirage.
+
+## Ajout du 2026-12-08 à 20 h 45 (avant le tirage ; l'auteur laisse le choix à Claude à 20 h 43)
+- **Deux citations au lieu d'une** : la BCE écrit la décision et le nouveau taux dans deux phrases distinctes (et,
+  en cas de statu quo, le taux n'est pas dans la phrase de décision). La fiche contient donc `citation_decision` et
+  `citation_taux`, chacune mot pour mot dans le communiqué (20 caractères au moins ; elles peuvent être identiques).
+  Vérification 2 : le taux figure dans `citation_taux`. Vérification 3 : la variation non nulle figure dans l'une des
+  deux citations. Vérifications 1 et 4 inchangées dans leur esprit.
+- **Lecture des nombres** : une forme n'est reconnue que si elle n'est pas collée à d'autres chiffres ni au début
+  d'une fraction (« 4 » n'est pas reconnu dans « 4-1/4 »).
+- Script figé : `lecteur-local/telephone/extraction_serie.py` (commit 707e921).
