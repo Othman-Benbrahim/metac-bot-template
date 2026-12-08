@@ -51,3 +51,23 @@ sinon, la notification actuelle). Sinon, rien n'est branché. Qwen3 1,7 B : mêm
 
 Un seul passage. Coût nul (calcul sur le téléphone). Résultat : `registre/extraction-communiques.json` (fiches,
 vérifications et scores ; jamais le texte des communiqués).
+
+## Ajout du 2026-12-08 à 20 h 40 (avant la constitution de la population et avant tout tirage)
+Accord de l'auteur à 20 h 21. Sources vérifiées une à une avant cet ajout (pages officielles lues le 2026-12-08).
+- **Banque du Japon remplacée par la Banque du Canada** : la Banque du Japon ne publie pas de tableau officiel de
+  l'historique de son taux directeur (sa page de référence s'arrête en 2013), ce qui empêche la vérité « sans Claude ».
+- **Tableaux de vérité et leurs particularités** :
+  - Fed : `federalreserve.gov/monetarypolicy/openmarket.htm`, borne haute du niveau ; dates d'ENTRÉE EN VIGUEUR
+    (lendemain de la décision), changements seulement ;
+  - BCE : `ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html`, taux de la
+    facilité de dépôt ; dates d'entrée en vigueur (environ une semaine après la décision), changements seulement ;
+  - Banque d'Angleterre : `bankofengland.co.uk/boeapps/database/Bank-Rate`, dates de décision, changements seulement ;
+  - Banque du Canada : `bankofcanada.ca/rates/interest-rates/key-interest-rate/`, TOUTES les décisions (statu quo
+    compris), à partir de juin 2025.
+- **Règle de vérité** : taux après une décision du jour J = taux de la dernière ligne du tableau dont la date est
+  ≤ J + 14 jours ; taux avant = celui de la dernière ligne dont la date est < J. Variation = après − avant ;
+  décision = signe de la variation. Une ligne du tableau qui ne se rattache à aucune décision de la population est
+  signalée, pas corrigée à la main.
+- **Population** : décisions dont le communiqué officiel est trouvé dans les archives de la banque, du 2025-01-01 au
+  2026-11-30 (Banque du Canada : à partir de juin 2025, début de son tableau). Le script qui la dresse et son résultat
+  sont enregistrés dans le dépôt avant le tirage.
