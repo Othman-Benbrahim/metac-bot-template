@@ -1,88 +1,46 @@
 {
- "calcule_le": "2026-12-07",
+ "calcule_le": "2026-12-08",
  "fenetre_jours": 7,
  "questions": [
-  {
-   "question_id": "47071",
-   "titre": "How many by-elections will the Liberal Party of Canada win on December 7, 2026?",
-   "url": "https://www.metaculus.com/questions/46813",
-   "echeance": "2026-12-09",
-   "compartiments": [
-    "partis-politiques:systemes_partisans",
-    "politique-interieure:partis"
-   ],
-   "briefs": [
-    {
-     "jour": "2026-11-30",
-     "titre": "Germany’s ruling coalition may face risk of collapse in early December — Bild",
-     "url": "https://tass.com/world/2226895",
-     "fichier": "2026-11-30/germanys-ruling-coalition-may-face-risk-of-collapse-in-early.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "Élections en Espagne : l’union des droites est majoritaire",
-     "url": "https://legrandcontinent.eu/fr/2026/11/29/elections-en-espagne-selon-les-premieres-estimations-la-droite-serait-majoritaire-vox-se-dirige-vers-un-score-record/",
-     "fichier": "2026-11-30/elections-en-espagne-lunion-des-droites-est-majoritaire.md"
-    },
-    {
-     "jour": "2026-12-01",
-     "titre": "La montée des extrêmes a allongé de moitié la formation des gouvernements en Europe de l’Ouest",
-     "url": "https://legrandcontinent.eu/fr/2026/11/30/la-montee-des-extremes-a-allonge-de-moitie-la-formation-des-gouvernements-en-europe-de-louest/",
-     "fichier": "2026-12-01/la-montee-des-extremes-a-allonge-de-moitie-la-formation-des.md"
-    },
-    {
-     "jour": "2026-12-02",
-     "titre": "Espagne : Sanchez quitte la tête du PSOE, droite et extrême droite se préparent au pouvoir",
-     "url": "https://fr.hespress.com/498647-espagne-sanchez-quitte-la-tete-du-psoe-droite-et-extreme-droite-se-preparent-au-pouvoir.html",
-     "fichier": "2026-12-02/espagne-sanchez-quitte-la-tete-du-psoe-droite-et-extreme-dro.md"
-    },
-    {
-     "jour": "2026-12-04",
-     "titre": "PPP dénonce la coupure du micro d’un député et l’ajournement de l’Assemblée nationale pakistanaise",
-     "url": "https://www.dawn.com/news/2049010/ppp-objects-to-naveed-qamars-remarks-being-muted-in-na-proceedings-succumb-to-lack-of-quorum",
-     "fichier": "2026-12-04/ppp-denonce-la-coupure-du-micro-dun-depute-et-lajournement-d.md"
-    }
-   ]
-  },
   {
    "question_id": "47119",
    "titre": "Will President Lee Jae-myung's job approval rating be 42% or higher in Gallup Korea's December 11, 2026 poll?",
    "url": "https://www.metaculus.com/questions/46861",
    "echeance": "2026-12-11",
    "compartiments": [
-    "calendriers-echeances:elections",
-    "dirigeants-elus:executifs"
+    "dirigeants-elus:executifs",
+    "humain:opinion_publique"
    ],
    "briefs": [
     {
-     "jour": "2026-11-30",
-     "titre": "Visite de Shehbaz Sharif à Moscou et perspectives pour le Pakistan",
-     "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
-     "fichier": "2026-11-30/visite-de-shehbaz-sharif-a-moscou-et-perspectives-pour-le-pa.md"
+     "jour": "2026-12-01",
+     "titre": "Milei lance un livre en trois volumes et affirme diriger « le meilleur gouvernement de l’histoire »",
+     "url": "https://en.mercopress.com/2026/12/01/milei-launches-three-volume-book-and-says-he-leads-the-best-government-in-history?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-01/milei-lance-un-livre-en-trois-volumes-et-affirme-diriger-le.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a ‘very big compromise’",
-     "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise",
-     "fichier": "2026-11-30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-fro.md"
+     "jour": "2026-12-02",
+     "titre": "Poutine propose un entretien privé à Pachinian après des négociations officielles",
+     "url": "https://tass.com/politics/2228505",
+     "fichier": "2026-12-02/poutine-propose-un-entretien-prive-a-pachinian-apres-des-neg.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Visite officielle de 4 jours du Premier ministre pakistanais en Russie",
-     "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
-     "fichier": "2026-11-30/visite-officielle-de-4-jours-du-premier-ministre-pakistanais.md"
+     "jour": "2026-12-04",
+     "titre": "Russie intensifie les frappes sur les civils ukrainiens en hiver 2026",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/",
+     "fichier": "2026-12-04/russie-intensifie-les-frappes-sur-les-civils-ukrainiens-en-h.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Guinée: Le pays se dote pour la première fois de son histoire de conseillers régionaux",
-     "url": "https://fr.allafrica.com/stories/202611300178.html",
-     "fichier": "2026-11-30/guinee-le-pays-se-dote-pour-la-premiere-fois-de-son-histoire.md"
+     "jour": "2026-12-04",
+     "titre": "Cour d'appel française confirme la peine de 5 ans de prison pour Sarkozy dans l'affaire libyenne",
+     "url": "https://www.occrp.org/en/news/french-appeals-court-upholds-ex-president-sarkozys-5-year-sentence-over-libyan-funding",
+     "fichier": "2026-12-04/cour-d-appel-francaise-confirme-la-peine-de-5-ans-de-prison.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals",
-     "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-11-30/brazil-to-defend-joint-negotiation-in-montevideo-against-arg.md"
+     "jour": "2026-12-07",
+     "titre": "Medium suspend un compte ayant publié un faux échange Macron-Burnham sur un blocus de Kaliningrad et de la Crimée",
+     "url": "https://meduza.io/en/news/2026/12/04/blogging-platform-medium-suspends-account-that-posted-a-transcript-of-a-fabricated-conversation-between-macron-and-burnham-discussing-a-blockade-of-kaliningrad-and-crimea",
+     "fichier": "2026-12-07/medium-suspend-un-compte-ayant-publie-un-faux-echange-macron.md"
     }
    ]
   },
@@ -97,34 +55,34 @@
    ],
    "briefs": [
     {
-     "jour": "2026-11-30",
-     "titre": "Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a ‘very big compromise’",
-     "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise",
-     "fichier": "2026-11-30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-fro.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "Visite officielle de 4 jours du Premier ministre pakistanais en Russie",
-     "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
-     "fichier": "2026-11-30/visite-officielle-de-4-jours-du-premier-ministre-pakistanais.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals",
-     "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-11-30/brazil-to-defend-joint-negotiation-in-montevideo-against-arg.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "As Russia stalls in Ukraine, Putin escalates against Europe",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/",
-     "fichier": "2026-11-30/as-russia-stalls-in-ukraine-putin-escalates-against-europe.md"
-    },
-    {
      "jour": "2026-12-01",
      "titre": "Kushner interview raises questions over US role in Russia-Ukraine talks",
      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks/",
      "fichier": "2026-12-01/kushner-interview-raises-questions-over-us-role-in-russia-uk.md"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Brésil menace de quitter Mercosur si l'Argentine et l'Uruguay poursuivent leurs accords séparés",
+     "url": "https://en.mercopress.com/2026/12/04/brazil-issues-ultimatum-to-mercosur-partners-on-the-eve-of-a-tense-presidential-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-04/bresil-menace-de-quitter-mercosur-si-l-argentine-et-l-urugua.md"
+    },
+    {
+     "jour": "2026-12-06",
+     "titre": "Le Mercosur s'inquiète des mesures commerciales restrictives de l'UE",
+     "url": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-06/le-mercosur-s-inquiete-des-mesures-commerciales-restrictives.md"
+    },
+    {
+     "jour": "2026-12-07",
+     "titre": "Rétablissement de l'électricité dans une centrale nucléaire ukrainienne",
+     "url": "https://www.thehindu.com/news/international/power-to-ukraine-nuclear-plant-restored-after-truce-russia/article71784687.ece",
+     "fichier": "2026-12-07/retablissement-de-l-electricite-dans-une-centrale-nucleaire.md"
+    },
+    {
+     "jour": "2026-12-08",
+     "titre": "La Russie accuse l'Ukraine d'attaques terroristes pour perturber les négociations de paix de novembre",
+     "url": "https://tass.com/politics/2230855",
+     "fichier": "2026-12-08/la-russie-accuse-l-ukraine-d-attaques-terroristes-pour-pertu.md"
     }
    ]
   },
@@ -134,24 +92,11 @@
    "url": "https://www.metaculus.com/questions/46884",
    "echeance": "2026-12-11",
    "compartiments": [
-    "calendriers-echeances:elections",
     "politique-americaine:congres",
     "politique-interieure:partis",
     "politique-interieure:procedures"
    ],
    "briefs": [
-    {
-     "jour": "2026-11-30",
-     "titre": "Guinée: Le pays se dote pour la première fois de son histoire de conseillers régionaux",
-     "url": "https://fr.allafrica.com/stories/202611300178.html",
-     "fichier": "2026-11-30/guinee-le-pays-se-dote-pour-la-premiere-fois-de-son-histoire.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "Élections en Espagne : l’union des droites est majoritaire",
-     "url": "https://legrandcontinent.eu/fr/2026/11/29/elections-en-espagne-selon-les-premieres-estimations-la-droite-serait-majoritaire-vox-se-dirige-vers-un-score-record/",
-     "fichier": "2026-11-30/elections-en-espagne-lunion-des-droites-est-majoritaire.md"
-    },
     {
      "jour": "2026-12-01",
      "titre": "Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do",
@@ -169,6 +114,18 @@
      "titre": "Espagne : Sanchez quitte la tête du PSOE, droite et extrême droite se préparent au pouvoir",
      "url": "https://fr.hespress.com/498647-espagne-sanchez-quitte-la-tete-du-psoe-droite-et-extreme-droite-se-preparent-au-pouvoir.html",
      "fichier": "2026-12-02/espagne-sanchez-quitte-la-tete-du-psoe-droite-et-extreme-dro.md"
+    },
+    {
+     "jour": "2026-12-02",
+     "titre": "La loi BAAJA sur les permis accélère les projets énergétiques aux États-Unis",
+     "url": "https://www.atlanticcouncil.org/dispatches/experts-react-how-the-just-passed-baaja-permitting-bill-will-change-us-energy/",
+     "fichier": "2026-12-02/la-loi-baaja-sur-les-permis-accelere-les-projets-energetique.md"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "PPP dénonce la coupure du micro d’un député et l’ajournement de l’Assemblée nationale pakistanaise",
+     "url": "https://www.dawn.com/news/2049010/ppp-objects-to-naveed-qamars-remarks-being-muted-in-na-proceedings-succumb-to-lack-of-quorum",
+     "fichier": "2026-12-04/ppp-denonce-la-coupure-du-micro-dun-depute-et-lajournement-d.md"
     }
    ]
   },
@@ -183,34 +140,34 @@
    ],
    "briefs": [
     {
-     "jour": "2026-11-30",
-     "titre": "Visite de Shehbaz Sharif à Moscou et perspectives pour le Pakistan",
-     "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
-     "fichier": "2026-11-30/visite-de-shehbaz-sharif-a-moscou-et-perspectives-pour-le-pa.md"
+     "jour": "2026-12-01",
+     "titre": "Milei lance un livre en trois volumes et affirme diriger « le meilleur gouvernement de l’histoire »",
+     "url": "https://en.mercopress.com/2026/12/01/milei-launches-three-volume-book-and-says-he-leads-the-best-government-in-history?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-01/milei-lance-un-livre-en-trois-volumes-et-affirme-diriger-le.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a ‘very big compromise’",
-     "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise",
-     "fichier": "2026-11-30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-fro.md"
+     "jour": "2026-12-02",
+     "titre": "Poutine propose un entretien privé à Pachinian après des négociations officielles",
+     "url": "https://tass.com/politics/2228505",
+     "fichier": "2026-12-02/poutine-propose-un-entretien-prive-a-pachinian-apres-des-neg.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Visite officielle de 4 jours du Premier ministre pakistanais en Russie",
-     "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
-     "fichier": "2026-11-30/visite-officielle-de-4-jours-du-premier-ministre-pakistanais.md"
+     "jour": "2026-12-04",
+     "titre": "Russie intensifie les frappes sur les civils ukrainiens en hiver 2026",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/",
+     "fichier": "2026-12-04/russie-intensifie-les-frappes-sur-les-civils-ukrainiens-en-h.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Guinée: Le pays se dote pour la première fois de son histoire de conseillers régionaux",
-     "url": "https://fr.allafrica.com/stories/202611300178.html",
-     "fichier": "2026-11-30/guinee-le-pays-se-dote-pour-la-premiere-fois-de-son-histoire.md"
+     "jour": "2026-12-04",
+     "titre": "Une université belge valide le diplôme d'İmamoğlu face à une enquête turque pour faux",
+     "url": "https://www.occrp.org/en/news/belgian-university-backs-imamoglus-degree-amid-forgery-probe-and-backlash-in-turkey",
+     "fichier": "2026-12-04/une-universite-belge-valide-le-diplome-d-imamoglu-face-a-une.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals",
-     "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-11-30/brazil-to-defend-joint-negotiation-in-montevideo-against-arg.md"
+     "jour": "2026-12-04",
+     "titre": "Cour d'appel française confirme la peine de 5 ans de prison pour Sarkozy dans l'affaire libyenne",
+     "url": "https://www.occrp.org/en/news/french-appeals-court-upholds-ex-president-sarkozys-5-year-sentence-over-libyan-funding",
+     "fichier": "2026-12-04/cour-d-appel-francaise-confirme-la-peine-de-5-ans-de-prison.md"
     }
    ]
   },
@@ -225,34 +182,34 @@
    ],
    "briefs": [
     {
-     "jour": "2026-11-30",
-     "titre": "Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a ‘very big compromise’",
-     "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise",
-     "fichier": "2026-11-30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-fro.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "Visite officielle de 4 jours du Premier ministre pakistanais en Russie",
-     "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
-     "fichier": "2026-11-30/visite-officielle-de-4-jours-du-premier-ministre-pakistanais.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals",
-     "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-11-30/brazil-to-defend-joint-negotiation-in-montevideo-against-arg.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "As Russia stalls in Ukraine, Putin escalates against Europe",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/",
-     "fichier": "2026-11-30/as-russia-stalls-in-ukraine-putin-escalates-against-europe.md"
-    },
-    {
      "jour": "2026-12-01",
      "titre": "Kushner interview raises questions over US role in Russia-Ukraine talks",
      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks/",
      "fichier": "2026-12-01/kushner-interview-raises-questions-over-us-role-in-russia-uk.md"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Brésil menace de quitter Mercosur si l'Argentine et l'Uruguay poursuivent leurs accords séparés",
+     "url": "https://en.mercopress.com/2026/12/04/brazil-issues-ultimatum-to-mercosur-partners-on-the-eve-of-a-tense-presidential-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-04/bresil-menace-de-quitter-mercosur-si-l-argentine-et-l-urugua.md"
+    },
+    {
+     "jour": "2026-12-06",
+     "titre": "Le Mercosur s'inquiète des mesures commerciales restrictives de l'UE",
+     "url": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-06/le-mercosur-s-inquiete-des-mesures-commerciales-restrictives.md"
+    },
+    {
+     "jour": "2026-12-07",
+     "titre": "Rétablissement de l'électricité dans une centrale nucléaire ukrainienne",
+     "url": "https://www.thehindu.com/news/international/power-to-ukraine-nuclear-plant-restored-after-truce-russia/article71784687.ece",
+     "fichier": "2026-12-07/retablissement-de-l-electricite-dans-une-centrale-nucleaire.md"
+    },
+    {
+     "jour": "2026-12-08",
+     "titre": "La Russie accuse l'Ukraine d'attaques terroristes pour perturber les négociations de paix de novembre",
+     "url": "https://tass.com/politics/2230855",
+     "fichier": "2026-12-08/la-russie-accuse-l-ukraine-d-attaques-terroristes-pour-pertu.md"
     }
    ]
   },
@@ -266,12 +223,6 @@
     "securite-publique:alertes"
    ],
    "briefs": [
-    {
-     "jour": "2026-11-30",
-     "titre": "Myanmar military strikes kill dozens in Rakhine and Kayah States, residents say",
-     "url": "https://www.thehindu.com/news/international/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say/article71759937.ece",
-     "fichier": "2026-11-30/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-st.md"
-    },
     {
      "jour": "2026-12-01",
      "titre": "Pakistan sees 12% decline in terrorist attacks in November, but KP posts increase by same margin: PICSS",
@@ -295,6 +246,12 @@
      "titre": "Albania’s recent protests sparked misleading claims cross borders and screens",
      "url": "https://globalvoices.org/2026/12/03/albanias-recent-protests-sparked-misleading-claims-cross-borders-and-screens/",
      "fichier": "2026-12-04/albanias-recent-protests-sparked-misleading-claims-cross-bor.md"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Russia-West tensions stronger than during Cuban Missile Crisis, senior legislator says",
+     "url": "https://tass.com/politics/2229201",
+     "fichier": "2026-12-04/russia-west-tensions-stronger-than-during-cuban-missile-cris.md"
     }
    ]
   },
@@ -304,25 +261,12 @@
    "url": "https://www.metaculus.com/questions/46859",
    "echeance": "2026-12-11",
    "compartiments": [
-    "militaire:doctrines",
     "militaire:forces",
     "militaire:technologies",
     "sciences-techniques:recherche",
     "soleil-espace:satellites"
    ],
    "briefs": [
-    {
-     "jour": "2026-11-30",
-     "titre": "Myanmar military strikes kill dozens in Rakhine and Kayah States, residents say",
-     "url": "https://www.thehindu.com/news/international/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say/article71759937.ece",
-     "fichier": "2026-11-30/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-st.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "Strike reported in Yemen's Mocha",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strike-reported-yemens-mocha",
-     "fichier": "2026-11-30/strike-reported-in-yemen-s-mocha.md"
-    },
     {
      "jour": "2026-12-01",
      "titre": "Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do",
@@ -340,6 +284,18 @@
      "titre": "France expels two Russians who flew a drone over Les Invalides in Paris",
      "url": "https://meduza.io/en/news/2026/12/02/france-expels-two-russians-who-flew-a-drone-over-les-invalides-in-paris-home-to-military-and-government-institutions",
      "fichier": "2026-12-02/france-expels-two-russians-who-flew-a-drone-over-les-invalid.md"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Russia-West tensions stronger than during Cuban Missile Crisis, senior legislator says",
+     "url": "https://tass.com/politics/2229201",
+     "fichier": "2026-12-04/russia-west-tensions-stronger-than-during-cuban-missile-cris.md"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Russie intensifie les frappes sur les civils ukrainiens en hiver 2026",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/",
+     "fichier": "2026-12-04/russie-intensifie-les-frappes-sur-les-civils-ukrainiens-en-h.md"
     }
    ]
   },
@@ -354,12 +310,6 @@
     "politique-interieure:procedures"
    ],
    "briefs": [
-    {
-     "jour": "2026-11-30",
-     "titre": "International Court of Justice rules Myanmar committed genocide against the Rohingya people",
-     "url": "https://globalvoices.org/2026/11/27/international-court-of-justice-rules-myanmar-committed-genocide-against-the-rohingya-people/",
-     "fichier": "2026-11-30/international-court-of-justice-rules-myanmar-committed-genoc.md"
-    },
     {
      "jour": "2026-12-01",
      "titre": "Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do",
@@ -383,6 +333,12 @@
      "titre": "Un candidat sud-coréen à un poste ministériel critiqué pour des propos sur les Singapouriens",
      "url": "https://www.scmp.com/week-asia/politics/article/3376927/south-korean-minister-nominee-slammed-calling-singaporeans-worlds-filthiest-people",
      "fichier": "2026-12-04/un-candidat-sud-coreen-a-un-poste-ministeriel-critique-pour.md"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Interview sur les sanctions américaines contre la CPI : analyse des enjeux",
+     "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/de-kruijf-interviewed-on-politicos-brussels-playbook-podcast-on-us-sanctions-against-international-criminal-court/",
+     "fichier": "2026-12-04/interview-sur-les-sanctions-americaines-contre-la-cpi-analys.md"
     }
    ]
   },
@@ -392,22 +348,9 @@
    "url": "https://www.metaculus.com/questions/46834",
    "echeance": "2026-12-12",
    "compartiments": [
-    "militaire:doctrines",
     "militaire:forces"
    ],
    "briefs": [
-    {
-     "jour": "2026-11-30",
-     "titre": "Myanmar military strikes kill dozens in Rakhine and Kayah States, residents say",
-     "url": "https://www.thehindu.com/news/international/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say/article71759937.ece",
-     "fichier": "2026-11-30/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-st.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "Strike reported in Yemen's Mocha",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strike-reported-yemens-mocha",
-     "fichier": "2026-11-30/strike-reported-in-yemen-s-mocha.md"
-    },
     {
      "jour": "2026-12-02",
      "titre": "Fort Hood gunman Nidal Hasan’s execution can proceed, US appeal court rules",
@@ -425,6 +368,18 @@
      "titre": "Russia-West tensions stronger than during Cuban Missile Crisis, senior legislator says",
      "url": "https://tass.com/politics/2229201",
      "fichier": "2026-12-04/russia-west-tensions-stronger-than-during-cuban-missile-cris.md"
+    },
+    {
+     "jour": "2026-12-06",
+     "titre": "Renouveau des combats dans l'est de la RDC près d'Uvira et craintes d'une reprise par les rebelles",
+     "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+     "fichier": "2026-12-06/renouveau-des-combats-dans-l-est-de-la-rdc-pres-d-uvira-et-c.md"
+    },
+    {
+     "jour": "2026-12-07",
+     "titre": "Les États-Unis mènent une nouvelle frappe meurtrière contre un bateau suspect dans la mer des Caraïbes",
+     "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+     "fichier": "2026-12-07/les-etats-unis-menent-une-nouvelle-frappe-meurtriere-contre.md"
     }
    ]
   },
@@ -562,34 +517,34 @@
    ],
    "briefs": [
     {
-     "jour": "2026-11-30",
-     "titre": "Visite de Shehbaz Sharif à Moscou et perspectives pour le Pakistan",
-     "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
-     "fichier": "2026-11-30/visite-de-shehbaz-sharif-a-moscou-et-perspectives-pour-le-pa.md"
+     "jour": "2026-12-01",
+     "titre": "Milei lance un livre en trois volumes et affirme diriger « le meilleur gouvernement de l’histoire »",
+     "url": "https://en.mercopress.com/2026/12/01/milei-launches-three-volume-book-and-says-he-leads-the-best-government-in-history?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-01/milei-lance-un-livre-en-trois-volumes-et-affirme-diriger-le.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a ‘very big compromise’",
-     "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise",
-     "fichier": "2026-11-30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-fro.md"
+     "jour": "2026-12-02",
+     "titre": "Poutine propose un entretien privé à Pachinian après des négociations officielles",
+     "url": "https://tass.com/politics/2228505",
+     "fichier": "2026-12-02/poutine-propose-un-entretien-prive-a-pachinian-apres-des-neg.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Visite officielle de 4 jours du Premier ministre pakistanais en Russie",
-     "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
-     "fichier": "2026-11-30/visite-officielle-de-4-jours-du-premier-ministre-pakistanais.md"
+     "jour": "2026-12-04",
+     "titre": "Russie intensifie les frappes sur les civils ukrainiens en hiver 2026",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/",
+     "fichier": "2026-12-04/russie-intensifie-les-frappes-sur-les-civils-ukrainiens-en-h.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals",
-     "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-11-30/brazil-to-defend-joint-negotiation-in-montevideo-against-arg.md"
+     "jour": "2026-12-04",
+     "titre": "Cour d'appel française confirme la peine de 5 ans de prison pour Sarkozy dans l'affaire libyenne",
+     "url": "https://www.occrp.org/en/news/french-appeals-court-upholds-ex-president-sarkozys-5-year-sentence-over-libyan-funding",
+     "fichier": "2026-12-04/cour-d-appel-francaise-confirme-la-peine-de-5-ans-de-prison.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "As Russia stalls in Ukraine, Putin escalates against Europe",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/",
-     "fichier": "2026-11-30/as-russia-stalls-in-ukraine-putin-escalates-against-europe.md"
+     "jour": "2026-12-07",
+     "titre": "Medium suspend un compte ayant publié un faux échange Macron-Burnham sur un blocus de Kaliningrad et de la Crimée",
+     "url": "https://meduza.io/en/news/2026/12/04/blogging-platform-medium-suspends-account-that-posted-a-transcript-of-a-fabricated-conversation-between-macron-and-burnham-discussing-a-blockade-of-kaliningrad-and-crimea",
+     "fichier": "2026-12-07/medium-suspend-un-compte-ayant-publie-un-faux-echange-macron.md"
     }
    ]
   },
@@ -635,44 +590,45 @@
    ]
   },
   {
-   "question_id": "46891",
-   "titre": "Will Russian Foreign Minister Sergey Lavrov visit Florida in December 2026?",
-   "url": "https://www.metaculus.com/questions/46631",
+   "question_id": "46892",
+   "titre": "Will a US governor, congressperson or cabinet member formally declare a 2028 presidential run before 2027?",
+   "url": "https://www.metaculus.com/questions/46632",
    "echeance": "2027-01-01",
    "compartiments": [
-    "dirigeants-elus:diplomatie_personnelle",
-    "dirigeants-elus:ministres"
+    "dirigeants-elus:mandats_succession",
+    "politique-americaine:congres",
+    "politique-interieure:elections"
    ],
    "briefs": [
     {
-     "jour": "2026-11-30",
-     "titre": "Visite officielle de 4 jours du Premier ministre pakistanais en Russie",
-     "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
-     "fichier": "2026-11-30/visite-officielle-de-4-jours-du-premier-ministre-pakistanais.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals",
-     "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-11-30/brazil-to-defend-joint-negotiation-in-montevideo-against-arg.md"
+     "jour": "2026-12-02",
+     "titre": "La loi BAAJA sur les permis accélère les projets énergétiques aux États-Unis",
+     "url": "https://www.atlanticcouncil.org/dispatches/experts-react-how-the-just-passed-baaja-permitting-bill-will-change-us-energy/",
+     "fichier": "2026-12-02/la-loi-baaja-sur-les-permis-accelere-les-projets-energetique.md"
     },
     {
      "jour": "2026-12-04",
-     "titre": "Russian foreign minister ruled out talks with Macron and Burnham, citing a fake transcript of the two plotting to blockade Kaliningrad and Crimea",
-     "url": "https://meduza.io/en/news/2026/12/04/russian-foreign-minister-ruled-out-talks-with-macron-and-burnham-citing-a-fake-transcript-of-the-two-plotting-to-blockade-kaliningrad-and-crimea",
-     "fichier": "2026-12-04/russian-foreign-minister-ruled-out-talks-with-macron-and-bur.md"
-    },
-    {
-     "jour": "2026-12-04",
-     "titre": "Brésil menace de quitter Mercosur si l'Argentine et l'Uruguay poursuivent leurs accords séparés",
-     "url": "https://en.mercopress.com/2026/12/04/brazil-issues-ultimatum-to-mercosur-partners-on-the-eve-of-a-tense-presidential-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-12-04/bresil-menace-de-quitter-mercosur-si-l-argentine-et-l-urugua.md"
+     "titre": "Une université belge valide le diplôme d'İmamoğlu face à une enquête turque pour faux",
+     "url": "https://www.occrp.org/en/news/belgian-university-backs-imamoglus-degree-amid-forgery-probe-and-backlash-in-turkey",
+     "fichier": "2026-12-04/une-universite-belge-valide-le-diplome-d-imamoglu-face-a-une.md"
     },
     {
      "jour": "2026-12-06",
-     "titre": "Le Mercosur s'inquiète des mesures commerciales restrictives de l'UE",
-     "url": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-12-06/le-mercosur-s-inquiete-des-mesures-commerciales-restrictives.md"
+     "titre": "Le Congrès américain menace les messageries chiffrées via un projet de loi intégré au budget de défense",
+     "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+     "fichier": "2026-12-06/le-congres-americain-menace-les-messageries-chiffrees-via-un.md"
+    },
+    {
+     "jour": "2026-12-08",
+     "titre": "Israël : Gadi Eisenkot affirme pouvoir former le prochain gouvernement",
+     "url": "https://fr.hespress.com/499351-israel-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement.html",
+     "fichier": "2026-12-08/israel-gadi-eisenkot-affirme-pouvoir-former-le-prochain-gouv.md"
+    },
+    {
+     "jour": "2026-12-08",
+     "titre": "Des milliers de manifestants dénoncent les règles électorales au Mexique en 2026",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
+     "fichier": "2026-12-08/des-milliers-de-manifestants-denoncent-les-regles-electorale.md"
     }
    ]
   },
@@ -688,34 +644,34 @@
    ],
    "briefs": [
     {
-     "jour": "2026-11-30",
-     "titre": "Visite de Shehbaz Sharif à Moscou et perspectives pour le Pakistan",
-     "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
-     "fichier": "2026-11-30/visite-de-shehbaz-sharif-a-moscou-et-perspectives-pour-le-pa.md"
+     "jour": "2026-12-01",
+     "titre": "Milei lance un livre en trois volumes et affirme diriger « le meilleur gouvernement de l’histoire »",
+     "url": "https://en.mercopress.com/2026/12/01/milei-launches-three-volume-book-and-says-he-leads-the-best-government-in-history?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-01/milei-lance-un-livre-en-trois-volumes-et-affirme-diriger-le.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a ‘very big compromise’",
-     "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise",
-     "fichier": "2026-11-30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-fro.md"
+     "jour": "2026-12-01",
+     "titre": "Kushner interview raises questions over US role in Russia-Ukraine talks",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks/",
+     "fichier": "2026-12-01/kushner-interview-raises-questions-over-us-role-in-russia-uk.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Visite officielle de 4 jours du Premier ministre pakistanais en Russie",
-     "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
-     "fichier": "2026-11-30/visite-officielle-de-4-jours-du-premier-ministre-pakistanais.md"
+     "jour": "2026-12-01",
+     "titre": "Pentagone envisage un prêt de 15 milliards de dollars à une startup liée à Donald Trump Jr.",
+     "url": "https://www.defenseone.com/business/2026/11/startup-trump-loan-pentagon/417466/",
+     "fichier": "2026-12-01/pentagone-envisage-un-pret-de-15-milliards-de-dollars-a-une.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals",
-     "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-11-30/brazil-to-defend-joint-negotiation-in-montevideo-against-arg.md"
+     "jour": "2026-12-01",
+     "titre": "Un groupe américain demande à la CPI d'émettre des mandats d'arrêt contre Trump et Rubio",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-group-urges-icc-seek-trump-and-rubio-arrest-warrants-over-israels",
+     "fichier": "2026-12-01/un-groupe-americain-demande-a-la-cpi-d-emettre-des-mandats-d.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "As Russia stalls in Ukraine, Putin escalates against Europe",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/",
-     "fichier": "2026-11-30/as-russia-stalls-in-ukraine-putin-escalates-against-europe.md"
+     "jour": "2026-12-02",
+     "titre": "Poutine propose un entretien privé à Pachinian après des négociations officielles",
+     "url": "https://tass.com/politics/2228505",
+     "fichier": "2026-12-02/poutine-propose-un-entretien-prive-a-pachinian-apres-des-neg.md"
     }
    ]
   },
@@ -728,18 +684,6 @@
     "politique-interieure:gouvernement"
    ],
    "briefs": [
-    {
-     "jour": "2026-11-30",
-     "titre": "Hong Kong unveils merger incentives for well-established schools",
-     "url": "https://www.scmp.com/news/hong-kong/education/article/3376302/hong-kong-unveils-merger-incentives-well-established-schools",
-     "fichier": "2026-11-30/hong-kong-unveils-merger-incentives-for-well-established-sch.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
-     "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss",
-     "fichier": "2026-11-30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill.md"
-    },
     {
      "jour": "2026-12-01",
      "titre": "Milei lance un livre en trois volumes et affirme diriger « le meilleur gouvernement de l’histoire »",
@@ -757,6 +701,18 @@
      "titre": "Des députés israéliens négocient avec Eisenkot après une tentative de veto de Bennett",
      "url": "https://www.thehindu.com/news/international/israeli-mps-enter-talks-with-eisenkot-after-their-leader-tried-to-veto-coalition/article71772378.ece",
      "fichier": "2026-12-04/des-deputes-israeliens-negocient-avec-eisenkot-apres-une-ten.md"
+    },
+    {
+     "jour": "2026-12-07",
+     "titre": "Serbie : transition démocratique en cours après un changement de gouvernement",
+     "url": "https://globalvoices.org/2026/12/05/serbia-has-changed-now-democracy-must-take-root/",
+     "fichier": "2026-12-07/serbie-transition-democratique-en-cours-apres-un-changement.md"
+    },
+    {
+     "jour": "2026-12-08",
+     "titre": "Les femmes pêcheuses du Bangladesh exclues des dispositifs officiels malgré leur rôle clé",
+     "url": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state/",
+     "fichier": "2026-12-08/les-femmes-pecheuses-du-bangladesh-exclues-des-dispositifs-o.md"
     }
    ]
   },
@@ -766,23 +722,10 @@
    "url": "https://www.metaculus.com/questions/46765",
    "echeance": "2027-01-01",
    "compartiments": [
-    "militaire:doctrines",
     "militaire:forces",
     "militaire:technologies"
    ],
    "briefs": [
-    {
-     "jour": "2026-11-30",
-     "titre": "Myanmar military strikes kill dozens in Rakhine and Kayah States, residents say",
-     "url": "https://www.thehindu.com/news/international/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say/article71759937.ece",
-     "fichier": "2026-11-30/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-st.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "Strike reported in Yemen's Mocha",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strike-reported-yemens-mocha",
-     "fichier": "2026-11-30/strike-reported-in-yemen-s-mocha.md"
-    },
     {
      "jour": "2026-12-01",
      "titre": "Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do",
@@ -800,6 +743,18 @@
      "titre": "France expels two Russians who flew a drone over Les Invalides in Paris",
      "url": "https://meduza.io/en/news/2026/12/02/france-expels-two-russians-who-flew-a-drone-over-les-invalides-in-paris-home-to-military-and-government-institutions",
      "fichier": "2026-12-02/france-expels-two-russians-who-flew-a-drone-over-les-invalid.md"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Russia-West tensions stronger than during Cuban Missile Crisis, senior legislator says",
+     "url": "https://tass.com/politics/2229201",
+     "fichier": "2026-12-04/russia-west-tensions-stronger-than-during-cuban-missile-cris.md"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Russie intensifie les frappes sur les civils ukrainiens en hiver 2026",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/",
+     "fichier": "2026-12-04/russie-intensifie-les-frappes-sur-les-civils-ukrainiens-en-h.md"
     }
    ]
   },
@@ -814,34 +769,34 @@
    ],
    "briefs": [
     {
-     "jour": "2026-11-30",
-     "titre": "Visite de Shehbaz Sharif à Moscou et perspectives pour le Pakistan",
-     "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
-     "fichier": "2026-11-30/visite-de-shehbaz-sharif-a-moscou-et-perspectives-pour-le-pa.md"
+     "jour": "2026-12-01",
+     "titre": "Milei lance un livre en trois volumes et affirme diriger « le meilleur gouvernement de l’histoire »",
+     "url": "https://en.mercopress.com/2026/12/01/milei-launches-three-volume-book-and-says-he-leads-the-best-government-in-history?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-01/milei-lance-un-livre-en-trois-volumes-et-affirme-diriger-le.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a ‘very big compromise’",
-     "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise",
-     "fichier": "2026-11-30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-fro.md"
+     "jour": "2026-12-02",
+     "titre": "Poutine propose un entretien privé à Pachinian après des négociations officielles",
+     "url": "https://tass.com/politics/2228505",
+     "fichier": "2026-12-02/poutine-propose-un-entretien-prive-a-pachinian-apres-des-neg.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Visite officielle de 4 jours du Premier ministre pakistanais en Russie",
-     "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
-     "fichier": "2026-11-30/visite-officielle-de-4-jours-du-premier-ministre-pakistanais.md"
+     "jour": "2026-12-04",
+     "titre": "Russie intensifie les frappes sur les civils ukrainiens en hiver 2026",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/",
+     "fichier": "2026-12-04/russie-intensifie-les-frappes-sur-les-civils-ukrainiens-en-h.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Guinée: Le pays se dote pour la première fois de son histoire de conseillers régionaux",
-     "url": "https://fr.allafrica.com/stories/202611300178.html",
-     "fichier": "2026-11-30/guinee-le-pays-se-dote-pour-la-premiere-fois-de-son-histoire.md"
+     "jour": "2026-12-04",
+     "titre": "Une université belge valide le diplôme d'İmamoğlu face à une enquête turque pour faux",
+     "url": "https://www.occrp.org/en/news/belgian-university-backs-imamoglus-degree-amid-forgery-probe-and-backlash-in-turkey",
+     "fichier": "2026-12-04/une-universite-belge-valide-le-diplome-d-imamoglu-face-a-une.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals",
-     "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-11-30/brazil-to-defend-joint-negotiation-in-montevideo-against-arg.md"
+     "jour": "2026-12-04",
+     "titre": "Cour d'appel française confirme la peine de 5 ans de prison pour Sarkozy dans l'affaire libyenne",
+     "url": "https://www.occrp.org/en/news/french-appeals-court-upholds-ex-president-sarkozys-5-year-sentence-over-libyan-funding",
+     "fichier": "2026-12-04/cour-d-appel-francaise-confirme-la-peine-de-5-ans-de-prison.md"
     }
    ]
   },
@@ -856,34 +811,34 @@
    ],
    "briefs": [
     {
-     "jour": "2026-11-30",
-     "titre": "Visite de Shehbaz Sharif à Moscou et perspectives pour le Pakistan",
-     "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
-     "fichier": "2026-11-30/visite-de-shehbaz-sharif-a-moscou-et-perspectives-pour-le-pa.md"
+     "jour": "2026-12-01",
+     "titre": "Milei lance un livre en trois volumes et affirme diriger « le meilleur gouvernement de l’histoire »",
+     "url": "https://en.mercopress.com/2026/12/01/milei-launches-three-volume-book-and-says-he-leads-the-best-government-in-history?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-01/milei-lance-un-livre-en-trois-volumes-et-affirme-diriger-le.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a ‘very big compromise’",
-     "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise",
-     "fichier": "2026-11-30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-fro.md"
+     "jour": "2026-12-01",
+     "titre": "Pentagone envisage un prêt de 15 milliards de dollars à une startup liée à Donald Trump Jr.",
+     "url": "https://www.defenseone.com/business/2026/11/startup-trump-loan-pentagon/417466/",
+     "fichier": "2026-12-01/pentagone-envisage-un-pret-de-15-milliards-de-dollars-a-une.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Visite officielle de 4 jours du Premier ministre pakistanais en Russie",
-     "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
-     "fichier": "2026-11-30/visite-officielle-de-4-jours-du-premier-ministre-pakistanais.md"
+     "jour": "2026-12-01",
+     "titre": "Un groupe américain demande à la CPI d'émettre des mandats d'arrêt contre Trump et Rubio",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-group-urges-icc-seek-trump-and-rubio-arrest-warrants-over-israels",
+     "fichier": "2026-12-01/un-groupe-americain-demande-a-la-cpi-d-emettre-des-mandats-d.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals",
-     "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-11-30/brazil-to-defend-joint-negotiation-in-montevideo-against-arg.md"
+     "jour": "2026-12-02",
+     "titre": "Poutine propose un entretien privé à Pachinian après des négociations officielles",
+     "url": "https://tass.com/politics/2228505",
+     "fichier": "2026-12-02/poutine-propose-un-entretien-prive-a-pachinian-apres-des-neg.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "As Russia stalls in Ukraine, Putin escalates against Europe",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/",
-     "fichier": "2026-11-30/as-russia-stalls-in-ukraine-putin-escalates-against-europe.md"
+     "jour": "2026-12-04",
+     "titre": "L’affaire Jensen Huang peut-elle mener à la destitution de Trump ?",
+     "url": "https://legrandcontinent.eu/fr/2026/12/03/laffaire-jensen-huang-peut-elle-mener-a-la-destitution-de-trump/",
+     "fichier": "2026-12-04/laffaire-jensen-huang-peut-elle-mener-a-la-destitution-de-tr.md"
     }
    ]
   },
@@ -898,34 +853,34 @@
    ],
    "briefs": [
     {
-     "jour": "2026-11-30",
-     "titre": "Visite de Shehbaz Sharif à Moscou et perspectives pour le Pakistan",
-     "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
-     "fichier": "2026-11-30/visite-de-shehbaz-sharif-a-moscou-et-perspectives-pour-le-pa.md"
+     "jour": "2026-12-01",
+     "titre": "Milei lance un livre en trois volumes et affirme diriger « le meilleur gouvernement de l’histoire »",
+     "url": "https://en.mercopress.com/2026/12/01/milei-launches-three-volume-book-and-says-he-leads-the-best-government-in-history?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-01/milei-lance-un-livre-en-trois-volumes-et-affirme-diriger-le.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a ‘very big compromise’",
-     "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise",
-     "fichier": "2026-11-30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-fro.md"
+     "jour": "2026-12-01",
+     "titre": "Pentagone envisage un prêt de 15 milliards de dollars à une startup liée à Donald Trump Jr.",
+     "url": "https://www.defenseone.com/business/2026/11/startup-trump-loan-pentagon/417466/",
+     "fichier": "2026-12-01/pentagone-envisage-un-pret-de-15-milliards-de-dollars-a-une.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Visite officielle de 4 jours du Premier ministre pakistanais en Russie",
-     "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
-     "fichier": "2026-11-30/visite-officielle-de-4-jours-du-premier-ministre-pakistanais.md"
+     "jour": "2026-12-01",
+     "titre": "Un groupe américain demande à la CPI d'émettre des mandats d'arrêt contre Trump et Rubio",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-group-urges-icc-seek-trump-and-rubio-arrest-warrants-over-israels",
+     "fichier": "2026-12-01/un-groupe-americain-demande-a-la-cpi-d-emettre-des-mandats-d.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals",
-     "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-11-30/brazil-to-defend-joint-negotiation-in-montevideo-against-arg.md"
+     "jour": "2026-12-02",
+     "titre": "Poutine propose un entretien privé à Pachinian après des négociations officielles",
+     "url": "https://tass.com/politics/2228505",
+     "fichier": "2026-12-02/poutine-propose-un-entretien-prive-a-pachinian-apres-des-neg.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "As Russia stalls in Ukraine, Putin escalates against Europe",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/",
-     "fichier": "2026-11-30/as-russia-stalls-in-ukraine-putin-escalates-against-europe.md"
+     "jour": "2026-12-04",
+     "titre": "L’affaire Jensen Huang peut-elle mener à la destitution de Trump ?",
+     "url": "https://legrandcontinent.eu/fr/2026/12/03/laffaire-jensen-huang-peut-elle-mener-a-la-destitution-de-trump/",
+     "fichier": "2026-12-04/laffaire-jensen-huang-peut-elle-mener-a-la-destitution-de-tr.md"
     }
    ]
   },
@@ -939,12 +894,6 @@
     "politique-interieure:procedures"
    ],
    "briefs": [
-    {
-     "jour": "2026-11-30",
-     "titre": "Indonesians demand justice after teen dies in alleged bullying attack",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
-     "fichier": "2026-11-30/indonesians-demand-justice-after-teen-dies-in-alleged-bullyi.md"
-    },
     {
      "jour": "2026-12-01",
      "titre": "Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do",
@@ -968,6 +917,12 @@
      "titre": "Clashes in Beirut as Hezbollah protests enter third day",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
      "fichier": "2026-12-04/clashes-in-beirut-as-hezbollah-protests-enter-third-day.md"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Attaque à la grenade contre des soldats libanais lors de manifestations du Hezbollah",
+     "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
+     "fichier": "2026-12-04/attaque-a-la-grenade-contre-des-soldats-libanais-lors-de-man.md"
     }
    ]
   },
@@ -981,18 +936,6 @@
    ],
    "briefs": [
     {
-     "jour": "2026-11-30",
-     "titre": "Hong Kong unveils merger incentives for well-established schools",
-     "url": "https://www.scmp.com/news/hong-kong/education/article/3376302/hong-kong-unveils-merger-incentives-well-established-schools",
-     "fichier": "2026-11-30/hong-kong-unveils-merger-incentives-for-well-established-sch.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
-     "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss",
-     "fichier": "2026-11-30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill.md"
-    },
-    {
      "jour": "2026-12-01",
      "titre": "Milei lance un livre en trois volumes et affirme diriger « le meilleur gouvernement de l’histoire »",
      "url": "https://en.mercopress.com/2026/12/01/milei-launches-three-volume-book-and-says-he-leads-the-best-government-in-history?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
@@ -1009,6 +952,18 @@
      "titre": "Des députés israéliens négocient avec Eisenkot après une tentative de veto de Bennett",
      "url": "https://www.thehindu.com/news/international/israeli-mps-enter-talks-with-eisenkot-after-their-leader-tried-to-veto-coalition/article71772378.ece",
      "fichier": "2026-12-04/des-deputes-israeliens-negocient-avec-eisenkot-apres-une-ten.md"
+    },
+    {
+     "jour": "2026-12-07",
+     "titre": "Serbie : transition démocratique en cours après un changement de gouvernement",
+     "url": "https://globalvoices.org/2026/12/05/serbia-has-changed-now-democracy-must-take-root/",
+     "fichier": "2026-12-07/serbie-transition-democratique-en-cours-apres-un-changement.md"
+    },
+    {
+     "jour": "2026-12-08",
+     "titre": "Les femmes pêcheuses du Bangladesh exclues des dispositifs officiels malgré leur rôle clé",
+     "url": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state/",
+     "fichier": "2026-12-08/les-femmes-pecheuses-du-bangladesh-exclues-des-dispositifs-o.md"
     }
    ]
   },
@@ -1022,18 +977,6 @@
    ],
    "briefs": [
     {
-     "jour": "2026-11-30",
-     "titre": "Hong Kong unveils merger incentives for well-established schools",
-     "url": "https://www.scmp.com/news/hong-kong/education/article/3376302/hong-kong-unveils-merger-incentives-well-established-schools",
-     "fichier": "2026-11-30/hong-kong-unveils-merger-incentives-for-well-established-sch.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
-     "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss",
-     "fichier": "2026-11-30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill.md"
-    },
-    {
      "jour": "2026-12-01",
      "titre": "Milei lance un livre en trois volumes et affirme diriger « le meilleur gouvernement de l’histoire »",
      "url": "https://en.mercopress.com/2026/12/01/milei-launches-three-volume-book-and-says-he-leads-the-best-government-in-history?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
@@ -1050,6 +993,18 @@
      "titre": "Des députés israéliens négocient avec Eisenkot après une tentative de veto de Bennett",
      "url": "https://www.thehindu.com/news/international/israeli-mps-enter-talks-with-eisenkot-after-their-leader-tried-to-veto-coalition/article71772378.ece",
      "fichier": "2026-12-04/des-deputes-israeliens-negocient-avec-eisenkot-apres-une-ten.md"
+    },
+    {
+     "jour": "2026-12-07",
+     "titre": "Serbie : transition démocratique en cours après un changement de gouvernement",
+     "url": "https://globalvoices.org/2026/12/05/serbia-has-changed-now-democracy-must-take-root/",
+     "fichier": "2026-12-07/serbie-transition-democratique-en-cours-apres-un-changement.md"
+    },
+    {
+     "jour": "2026-12-08",
+     "titre": "Les femmes pêcheuses du Bangladesh exclues des dispositifs officiels malgré leur rôle clé",
+     "url": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state/",
+     "fichier": "2026-12-08/les-femmes-pecheuses-du-bangladesh-exclues-des-dispositifs-o.md"
     }
    ]
   },
@@ -1059,44 +1014,43 @@
    "url": "https://www.metaculus.com/questions/46223",
    "echeance": "2028-11-08",
    "compartiments": [
-    "calendriers-echeances:elections",
     "dirigeants-elus:mandats_succession",
     "partis-politiques:systemes_partisans",
     "politique-americaine:congres",
     "politique-americaine:executif",
-    "politique-interieure:dirigeants",
+    "politique-interieure:elections",
     "politique-interieure:partis"
    ],
    "briefs": [
-    {
-     "jour": "2026-11-30",
-     "titre": "Guinée: Le pays se dote pour la première fois de son histoire de conseillers régionaux",
-     "url": "https://fr.allafrica.com/stories/202611300178.html",
-     "fichier": "2026-11-30/guinee-le-pays-se-dote-pour-la-premiere-fois-de-son-histoire.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "Germany’s ruling coalition may face risk of collapse in early December — Bild",
-     "url": "https://tass.com/world/2226895",
-     "fichier": "2026-11-30/germanys-ruling-coalition-may-face-risk-of-collapse-in-early.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "Élections en Espagne : l’union des droites est majoritaire",
-     "url": "https://legrandcontinent.eu/fr/2026/11/29/elections-en-espagne-selon-les-premieres-estimations-la-droite-serait-majoritaire-vox-se-dirige-vers-un-score-record/",
-     "fichier": "2026-11-30/elections-en-espagne-lunion-des-droites-est-majoritaire.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
-     "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss",
-     "fichier": "2026-11-30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill.md"
-    },
     {
      "jour": "2026-12-01",
      "titre": "La montée des extrêmes a allongé de moitié la formation des gouvernements en Europe de l’Ouest",
      "url": "https://legrandcontinent.eu/fr/2026/11/30/la-montee-des-extremes-a-allonge-de-moitie-la-formation-des-gouvernements-en-europe-de-louest/",
      "fichier": "2026-12-01/la-montee-des-extremes-a-allonge-de-moitie-la-formation-des.md"
+    },
+    {
+     "jour": "2026-12-01",
+     "titre": "Pentagone envisage un prêt de 15 milliards de dollars à une startup liée à Donald Trump Jr.",
+     "url": "https://www.defenseone.com/business/2026/11/startup-trump-loan-pentagon/417466/",
+     "fichier": "2026-12-01/pentagone-envisage-un-pret-de-15-milliards-de-dollars-a-une.md"
+    },
+    {
+     "jour": "2026-12-01",
+     "titre": "Un groupe américain demande à la CPI d'émettre des mandats d'arrêt contre Trump et Rubio",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-group-urges-icc-seek-trump-and-rubio-arrest-warrants-over-israels",
+     "fichier": "2026-12-01/un-groupe-americain-demande-a-la-cpi-d-emettre-des-mandats-d.md"
+    },
+    {
+     "jour": "2026-12-02",
+     "titre": "Espagne : Sanchez quitte la tête du PSOE, droite et extrême droite se préparent au pouvoir",
+     "url": "https://fr.hespress.com/498647-espagne-sanchez-quitte-la-tete-du-psoe-droite-et-extreme-droite-se-preparent-au-pouvoir.html",
+     "fichier": "2026-12-02/espagne-sanchez-quitte-la-tete-du-psoe-droite-et-extreme-dro.md"
+    },
+    {
+     "jour": "2026-12-02",
+     "titre": "La loi BAAJA sur les permis accélère les projets énergétiques aux États-Unis",
+     "url": "https://www.atlanticcouncil.org/dispatches/experts-react-how-the-just-passed-baaja-permitting-bill-will-change-us-energy/",
+     "fichier": "2026-12-02/la-loi-baaja-sur-les-permis-accelere-les-projets-energetique.md"
     }
    ]
   },
@@ -1110,69 +1064,70 @@
    ],
    "briefs": [
     {
-     "jour": "2026-11-30",
-     "titre": "Visite de Shehbaz Sharif à Moscou et perspectives pour le Pakistan",
-     "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
-     "fichier": "2026-11-30/visite-de-shehbaz-sharif-a-moscou-et-perspectives-pour-le-pa.md"
+     "jour": "2026-12-01",
+     "titre": "Milei lance un livre en trois volumes et affirme diriger « le meilleur gouvernement de l’histoire »",
+     "url": "https://en.mercopress.com/2026/12/01/milei-launches-three-volume-book-and-says-he-leads-the-best-government-in-history?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-01/milei-lance-un-livre-en-trois-volumes-et-affirme-diriger-le.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a ‘very big compromise’",
-     "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise",
-     "fichier": "2026-11-30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-fro.md"
+     "jour": "2026-12-02",
+     "titre": "Poutine propose un entretien privé à Pachinian après des négociations officielles",
+     "url": "https://tass.com/politics/2228505",
+     "fichier": "2026-12-02/poutine-propose-un-entretien-prive-a-pachinian-apres-des-neg.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Visite officielle de 4 jours du Premier ministre pakistanais en Russie",
-     "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
-     "fichier": "2026-11-30/visite-officielle-de-4-jours-du-premier-ministre-pakistanais.md"
+     "jour": "2026-12-04",
+     "titre": "Russie intensifie les frappes sur les civils ukrainiens en hiver 2026",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/",
+     "fichier": "2026-12-04/russie-intensifie-les-frappes-sur-les-civils-ukrainiens-en-h.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals",
-     "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-11-30/brazil-to-defend-joint-negotiation-in-montevideo-against-arg.md"
+     "jour": "2026-12-04",
+     "titre": "Cour d'appel française confirme la peine de 5 ans de prison pour Sarkozy dans l'affaire libyenne",
+     "url": "https://www.occrp.org/en/news/french-appeals-court-upholds-ex-president-sarkozys-5-year-sentence-over-libyan-funding",
+     "fichier": "2026-12-04/cour-d-appel-francaise-confirme-la-peine-de-5-ans-de-prison.md"
     },
     {
-     "jour": "2026-11-30",
-     "titre": "As Russia stalls in Ukraine, Putin escalates against Europe",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/",
-     "fichier": "2026-11-30/as-russia-stalls-in-ukraine-putin-escalates-against-europe.md"
+     "jour": "2026-12-07",
+     "titre": "Medium suspend un compte ayant publié un faux échange Macron-Burnham sur un blocus de Kaliningrad et de la Crimée",
+     "url": "https://meduza.io/en/news/2026/12/04/blogging-platform-medium-suspends-account-that-posted-a-transcript-of-a-fabricated-conversation-between-macron-and-burnham-discussing-a-blockade-of-kaliningrad-and-crimea",
+     "fichier": "2026-12-07/medium-suspend-un-compte-ayant-publie-un-faux-echange-macron.md"
     }
    ]
   },
   {
-   "question_id": "47139",
-   "titre": "By December 11, 2026, will a new four-way (US–Ukraine–Russia–Europe) round of Ukraine peace talks have been publicly given a specific start date on or before December 31, 2026?",
-   "url": "https://www.metaculus.com/questions/46881",
-   "echeance": "2026-12-11",
+   "question_id": "47071",
+   "titre": "How many by-elections will the Liberal Party of Canada win on December 7, 2026?",
+   "url": "https://www.metaculus.com/questions/46813",
+   "echeance": "2026-12-09",
    "compartiments": [
-    "russie-ukraine:negociations"
+    "partis-politiques:systemes_partisans",
+    "politique-interieure:partis"
    ],
    "briefs": [
     {
-     "jour": "2026-11-30",
-     "titre": "Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a ‘very big compromise’",
-     "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise",
-     "fichier": "2026-11-30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-fro.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "As Russia stalls in Ukraine, Putin escalates against Europe",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/",
-     "fichier": "2026-11-30/as-russia-stalls-in-ukraine-putin-escalates-against-europe.md"
-    },
-    {
      "jour": "2026-12-01",
-     "titre": "Kushner interview raises questions over US role in Russia-Ukraine talks",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks/",
-     "fichier": "2026-12-01/kushner-interview-raises-questions-over-us-role-in-russia-uk.md"
+     "titre": "La montée des extrêmes a allongé de moitié la formation des gouvernements en Europe de l’Ouest",
+     "url": "https://legrandcontinent.eu/fr/2026/11/30/la-montee-des-extremes-a-allonge-de-moitie-la-formation-des-gouvernements-en-europe-de-louest/",
+     "fichier": "2026-12-01/la-montee-des-extremes-a-allonge-de-moitie-la-formation-des.md"
     },
     {
-     "jour": "2026-12-07",
-     "titre": "Rétablissement de l'électricité dans une centrale nucléaire ukrainienne",
-     "url": "https://www.thehindu.com/news/international/power-to-ukraine-nuclear-plant-restored-after-truce-russia/article71784687.ece",
-     "fichier": "2026-12-07/retablissement-de-l-electricite-dans-une-centrale-nucleaire.md"
+     "jour": "2026-12-02",
+     "titre": "Espagne : Sanchez quitte la tête du PSOE, droite et extrême droite se préparent au pouvoir",
+     "url": "https://fr.hespress.com/498647-espagne-sanchez-quitte-la-tete-du-psoe-droite-et-extreme-droite-se-preparent-au-pouvoir.html",
+     "fichier": "2026-12-02/espagne-sanchez-quitte-la-tete-du-psoe-droite-et-extreme-dro.md"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "PPP dénonce la coupure du micro d’un député et l’ajournement de l’Assemblée nationale pakistanaise",
+     "url": "https://www.dawn.com/news/2049010/ppp-objects-to-naveed-qamars-remarks-being-muted-in-na-proceedings-succumb-to-lack-of-quorum",
+     "fichier": "2026-12-04/ppp-denonce-la-coupure-du-micro-dun-depute-et-lajournement-d.md"
+    },
+    {
+     "jour": "2026-12-06",
+     "titre": "Dislocation de la coalition politique centristes autour de Macron",
+     "url": "https://legrandcontinent.eu/fr/2026/12/05/lexplosion-de-la-coalition-macron-est-en-cours/",
+     "fichier": "2026-12-06/dislocation-de-la-coalition-politique-centristes-autour-de-m.md"
     }
    ]
   },
@@ -1394,62 +1349,20 @@
    ]
   },
   {
-   "question_id": "46892",
-   "titre": "Will a US governor, congressperson or cabinet member formally declare a 2028 presidential run before 2027?",
-   "url": "https://www.metaculus.com/questions/46632",
+   "question_id": "46891",
+   "titre": "Will Russian Foreign Minister Sergey Lavrov visit Florida in December 2026?",
+   "url": "https://www.metaculus.com/questions/46631",
    "echeance": "2027-01-01",
    "compartiments": [
-    "calendriers-echeances:elections",
-    "dirigeants-elus:mandats_succession",
-    "politique-americaine:congres"
+    "dirigeants-elus:diplomatie_personnelle",
+    "dirigeants-elus:ministres"
    ],
    "briefs": [
-    {
-     "jour": "2026-11-30",
-     "titre": "Guinée: Le pays se dote pour la première fois de son histoire de conseillers régionaux",
-     "url": "https://fr.allafrica.com/stories/202611300178.html",
-     "fichier": "2026-11-30/guinee-le-pays-se-dote-pour-la-premiere-fois-de-son-histoire.md"
-    },
-    {
-     "jour": "2026-12-02",
-     "titre": "La loi BAAJA sur les permis accélère les projets énergétiques aux États-Unis",
-     "url": "https://www.atlanticcouncil.org/dispatches/experts-react-how-the-just-passed-baaja-permitting-bill-will-change-us-energy/",
-     "fichier": "2026-12-02/la-loi-baaja-sur-les-permis-accelere-les-projets-energetique.md"
-    },
     {
      "jour": "2026-12-04",
-     "titre": "Une université belge valide le diplôme d'İmamoğlu face à une enquête turque pour faux",
-     "url": "https://www.occrp.org/en/news/belgian-university-backs-imamoglus-degree-amid-forgery-probe-and-backlash-in-turkey",
-     "fichier": "2026-12-04/une-universite-belge-valide-le-diplome-d-imamoglu-face-a-une.md"
-    },
-    {
-     "jour": "2026-12-06",
-     "titre": "Le Congrès américain menace les messageries chiffrées via un projet de loi intégré au budget de défense",
-     "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-     "fichier": "2026-12-06/le-congres-americain-menace-les-messageries-chiffrees-via-un.md"
-    }
-   ]
-  },
-  {
-   "question_id": "47018",
-   "titre": "What will be the lowest temperature at Summit, Greenland during December 2026?",
-   "url": "https://www.metaculus.com/questions/46761",
-   "echeance": "2027-01-01",
-   "compartiments": [
-    "dirigeants-elus:diplomatie_personnelle"
-   ],
-   "briefs": [
-    {
-     "jour": "2026-11-30",
-     "titre": "Visite officielle de 4 jours du Premier ministre pakistanais en Russie",
-     "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-official-visit-to-russia-scheduled-to-meet-putin",
-     "fichier": "2026-11-30/visite-officielle-de-4-jours-du-premier-ministre-pakistanais.md"
-    },
-    {
-     "jour": "2026-11-30",
-     "titre": "Brazil to defend joint negotiation in Montevideo against Argentina and Uruguay's separate deals",
-     "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-11-30/brazil-to-defend-joint-negotiation-in-montevideo-against-arg.md"
+     "titre": "Russian foreign minister ruled out talks with Macron and Burnham, citing a fake transcript of the two plotting to blockade Kaliningrad and Crimea",
+     "url": "https://meduza.io/en/news/2026/12/04/russian-foreign-minister-ruled-out-talks-with-macron-and-burnham-citing-a-fake-transcript-of-the-two-plotting-to-blockade-kaliningrad-and-crimea",
+     "fichier": "2026-12-04/russian-foreign-minister-ruled-out-talks-with-macron-and-bur.md"
     },
     {
      "jour": "2026-12-04",
@@ -1462,6 +1375,48 @@
      "titre": "Le Mercosur s'inquiète des mesures commerciales restrictives de l'UE",
      "url": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
      "fichier": "2026-12-06/le-mercosur-s-inquiete-des-mesures-commerciales-restrictives.md"
+    },
+    {
+     "jour": "2026-12-08",
+     "titre": "La Russie accuse l'Ukraine d'attaques terroristes pour perturber les négociations de paix de novembre",
+     "url": "https://tass.com/politics/2230855",
+     "fichier": "2026-12-08/la-russie-accuse-l-ukraine-d-attaques-terroristes-pour-pertu.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47082",
+   "titre": "How many Falcon 9 or Falcon Heavy orbital launches will SpaceX have in the second half of December 2026?",
+   "url": "https://www.metaculus.com/questions/46824",
+   "echeance": "2027-01-01",
+   "compartiments": [
+    "sciences-techniques:recherche",
+    "soleil-espace:satellites"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-04",
+     "titre": "The myth of the shutdown‑proof satellite network",
+     "url": "https://restofworld.org/2026/satellite-internet-starlink-shutdown/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+     "fichier": "2026-12-04/the-myth-of-the-shutdownproof-satellite-network.md"
+    },
+    {
+     "jour": "2026-12-06",
+     "titre": "SpaceX lance une fusée transportant des satellites pour une reconnaissance spatiale militaire américaine",
+     "url": "https://tass.com/science/2230231",
+     "fichier": "2026-12-06/spacex-lance-une-fusee-transportant-des-satellites-pour-une.md"
+    },
+    {
+     "jour": "2026-12-07",
+     "titre": "La Chine envoie des souris en orbite pour une expérience inédite de mesure sans fil de l'activité cérébrale",
+     "url": "https://www.scmp.com/news/china/science/article/3377020/china-sends-mice-orbit-world-first-wireless-brain-experiment",
+     "fichier": "2026-12-07/la-chine-envoie-des-souris-en-orbite-pour-une-experience-ine.md"
+    },
+    {
+     "jour": "2026-12-07",
+     "titre": "Commandant ukrainien critique les limites du système Starlink",
+     "url": "https://tass.com/world/2230489",
+     "fichier": "2026-12-07/commandant-ukrainien-critique-les-limites-du-systeme-starlin.md"
     }
    ]
   },
@@ -1516,6 +1471,12 @@
      "titre": "Dangote Petroleum intègre l'indice MSCI Global Standard 15 jours après son introduction en bourse",
      "url": "https://fr.allafrica.com/stories/202612040619.html",
      "fichier": "2026-12-05/dangote-petroleum-integre-l-indice-msci-global-standard-15-j.md"
+    },
+    {
+     "jour": "2026-12-08",
+     "titre": "Annulation du projet de fusion Tesla-SpaceX en raison d'un désaccord sur les valorisations",
+     "url": "https://en.mercopress.com/2026/12/07/tesla-and-spacex-call-off-merger-over-valuation-dispute-sending-tesla-shares-tumbling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-08/annulation-du-projet-de-fusion-tesla-spacex-en-raison-d-un-d.md"
     }
    ]
   },
@@ -1540,6 +1501,87 @@
      "titre": "Dangote Petroleum intègre l'indice MSCI Global Standard 15 jours après son introduction en bourse",
      "url": "https://fr.allafrica.com/stories/202612040619.html",
      "fichier": "2026-12-05/dangote-petroleum-integre-l-indice-msci-global-standard-15-j.md"
+    },
+    {
+     "jour": "2026-12-08",
+     "titre": "Annulation du projet de fusion Tesla-SpaceX en raison d'un désaccord sur les valorisations",
+     "url": "https://en.mercopress.com/2026/12/07/tesla-and-spacex-call-off-merger-over-valuation-dispute-sending-tesla-shares-tumbling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-08/annulation-du-projet-de-fusion-tesla-spacex-en-raison-d-un-d.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47018",
+   "titre": "What will be the lowest temperature at Summit, Greenland during December 2026?",
+   "url": "https://www.metaculus.com/questions/46761",
+   "echeance": "2027-01-01",
+   "compartiments": [
+    "dirigeants-elus:diplomatie_personnelle"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-04",
+     "titre": "Brésil menace de quitter Mercosur si l'Argentine et l'Uruguay poursuivent leurs accords séparés",
+     "url": "https://en.mercopress.com/2026/12/04/brazil-issues-ultimatum-to-mercosur-partners-on-the-eve-of-a-tense-presidential-summit?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-04/bresil-menace-de-quitter-mercosur-si-l-argentine-et-l-urugua.md"
+    },
+    {
+     "jour": "2026-12-06",
+     "titre": "Le Mercosur s'inquiète des mesures commerciales restrictives de l'UE",
+     "url": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-06/le-mercosur-s-inquiete-des-mesures-commerciales-restrictives.md"
+    },
+    {
+     "jour": "2026-12-08",
+     "titre": "La Russie accuse l'Ukraine d'attaques terroristes pour perturber les négociations de paix de novembre",
+     "url": "https://tass.com/politics/2230855",
+     "fichier": "2026-12-08/la-russie-accuse-l-ukraine-d-attaques-terroristes-pour-pertu.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47072",
+   "titre": "How many FOMC members will vote against the monetary policy action announced on December 9, 2026?",
+   "url": "https://www.metaculus.com/questions/46814",
+   "echeance": "2026-12-10",
+   "compartiments": [
+    "politique-interieure:elections"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-08",
+     "titre": "Israël : Gadi Eisenkot affirme pouvoir former le prochain gouvernement",
+     "url": "https://fr.hespress.com/499351-israel-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement.html",
+     "fichier": "2026-12-08/israel-gadi-eisenkot-affirme-pouvoir-former-le-prochain-gouv.md"
+    },
+    {
+     "jour": "2026-12-08",
+     "titre": "Des milliers de manifestants dénoncent les règles électorales au Mexique en 2026",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
+     "fichier": "2026-12-08/des-milliers-de-manifestants-denoncent-les-regles-electorale.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47139",
+   "titre": "By December 11, 2026, will a new four-way (US–Ukraine–Russia–Europe) round of Ukraine peace talks have been publicly given a specific start date on or before December 31, 2026?",
+   "url": "https://www.metaculus.com/questions/46881",
+   "echeance": "2026-12-11",
+   "compartiments": [
+    "russie-ukraine:negociations"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-01",
+     "titre": "Kushner interview raises questions over US role in Russia-Ukraine talks",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks/",
+     "fichier": "2026-12-01/kushner-interview-raises-questions-over-us-role-in-russia-uk.md"
+    },
+    {
+     "jour": "2026-12-07",
+     "titre": "Rétablissement de l'électricité dans une centrale nucléaire ukrainienne",
+     "url": "https://www.thehindu.com/news/international/power-to-ukraine-nuclear-plant-restored-after-truce-russia/article71784687.ece",
+     "fichier": "2026-12-07/retablissement-de-l-electricite-dans-une-centrale-nucleaire.md"
     }
    ]
   },
@@ -1590,19 +1632,25 @@
    ]
   },
   {
-   "question_id": "47072",
-   "titre": "How many FOMC members will vote against the monetary policy action announced on December 9, 2026?",
-   "url": "https://www.metaculus.com/questions/46814",
-   "echeance": "2026-12-10",
+   "question_id": "46886",
+   "titre": "How many votes of no confidence will Thai PM Anutin Charnvirakul receive?",
+   "url": "https://www.metaculus.com/questions/46626",
+   "echeance": "2026-12-23",
    "compartiments": [
-    "calendriers-echeances:elections"
+    "politique-interieure:elections"
    ],
    "briefs": [
     {
-     "jour": "2026-11-30",
-     "titre": "Guinée: Le pays se dote pour la première fois de son histoire de conseillers régionaux",
-     "url": "https://fr.allafrica.com/stories/202611300178.html",
-     "fichier": "2026-11-30/guinee-le-pays-se-dote-pour-la-premiere-fois-de-son-histoire.md"
+     "jour": "2026-12-08",
+     "titre": "Israël : Gadi Eisenkot affirme pouvoir former le prochain gouvernement",
+     "url": "https://fr.hespress.com/499351-israel-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement.html",
+     "fichier": "2026-12-08/israel-gadi-eisenkot-affirme-pouvoir-former-le-prochain-gouv.md"
+    },
+    {
+     "jour": "2026-12-08",
+     "titre": "Des milliers de manifestants dénoncent les règles électorales au Mexique en 2026",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
+     "fichier": "2026-12-08/des-milliers-de-manifestants-denoncent-les-regles-electorale.md"
     }
    ]
   },
@@ -1794,23 +1842,6 @@
    ]
   },
   {
-   "question_id": "46886",
-   "titre": "How many votes of no confidence will Thai PM Anutin Charnvirakul receive?",
-   "url": "https://www.metaculus.com/questions/46626",
-   "echeance": "2026-12-23",
-   "compartiments": [
-    "calendriers-echeances:elections"
-   ],
-   "briefs": [
-    {
-     "jour": "2026-11-30",
-     "titre": "Guinée: Le pays se dote pour la première fois de son histoire de conseillers régionaux",
-     "url": "https://fr.allafrica.com/stories/202611300178.html",
-     "fichier": "2026-11-30/guinee-le-pays-se-dote-pour-la-premiere-fois-de-son-histoire.md"
-    }
-   ]
-  },
-  {
    "question_id": "47079",
    "titre": "Will the UN General Assembly appoint a successor to António Guterres before December 29, 2026?",
    "url": "https://www.metaculus.com/questions/46821",
@@ -1850,14 +1881,14 @@
    "url": "https://www.metaculus.com/questions/46822",
    "echeance": "2026-12-30",
    "compartiments": [
-    "calendriers-echeances:elections"
+    "humain:opinion_publique"
    ],
    "briefs": [
     {
-     "jour": "2026-11-30",
-     "titre": "Guinée: Le pays se dote pour la première fois de son histoire de conseillers régionaux",
-     "url": "https://fr.allafrica.com/stories/202611300178.html",
-     "fichier": "2026-11-30/guinee-le-pays-se-dote-pour-la-premiere-fois-de-son-histoire.md"
+     "jour": "2026-12-08",
+     "titre": "Sondage Eurobazooka : tendances de l’opinion publique dans les 27 États membres de l’UE",
+     "url": "https://legrandcontinent.eu/fr/2026/12/08/sondage-exclusif-les-grandes-tendances-de-lopinion-europeenne-dans-les-27-etats-membres/",
+     "fichier": "2026-12-08/sondage-eurobazooka-tendances-de-lopinion-publique-dans-les.md"
     }
    ]
   },

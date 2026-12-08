@@ -1,0 +1,18 @@
+# Briefs du 2026-12-08
+
+- [trump-menace-de-reduire-l-aide-a-l-ukraine-et-de-modifier-la](trump-menace-de-reduire-l-aide-a-l-ukraine-et-de-modifier-la.md) (mistral/mistral-small-latest)
+- [arrestation-d-un-australien-a-sydney-pour-espionnage-au-prof](arrestation-d-un-australien-a-sydney-pour-espionnage-au-prof.md) (mistral/mistral-small-latest)
+- [dmitri-medvedev-reelu-a-la-tete-du-parti-russie-unie-apres-1](dmitri-medvedev-reelu-a-la-tete-du-parti-russie-unie-apres-1.md) (mistral/mistral-small-latest)
+- [annulation-du-projet-de-fusion-tesla-spacex-en-raison-d-un-d](annulation-du-projet-de-fusion-tesla-spacex-en-raison-d-un-d.md) (mistral/mistral-small-latest)
+- [le-premier-ministre-pakistanais-plaide-pour-une-action-clima](le-premier-ministre-pakistanais-plaide-pour-une-action-clima.md) (mistral/mistral-small-latest)
+- [l-unhrc-demande-a-la-birmanie-de-respecter-l-arret-de-la-cij](l-unhrc-demande-a-la-birmanie-de-respecter-l-arret-de-la-cij.md) (mistral/mistral-small-latest)
+- [israel-gadi-eisenkot-affirme-pouvoir-former-le-prochain-gouv](israel-gadi-eisenkot-affirme-pouvoir-former-le-prochain-gouv.md) (mistral/mistral-small-latest)
+- [la-russie-accuse-l-ukraine-d-attaques-terroristes-pour-pertu](la-russie-accuse-l-ukraine-d-attaques-terroristes-pour-pertu.md) (mistral/mistral-small-latest)
+- [eff-conteste-devant-la-cour-supreme-les-manuvres-d-apple-pou](eff-conteste-devant-la-cour-supreme-les-manuvres-d-apple-pou.md) (mistral/mistral-small-latest)
+- [drones-geran-5-russes-composants-americains-et-production-ma](drones-geran-5-russes-composants-americains-et-production-ma.md) (mistral/mistral-small-latest)
+- [sondage-eurobazooka-tendances-de-lopinion-publique-dans-les](sondage-eurobazooka-tendances-de-lopinion-publique-dans-les.md) (mistral/mistral-small-latest)
+- [les-femmes-pecheuses-du-bangladesh-exclues-des-dispositifs-o](les-femmes-pecheuses-du-bangladesh-exclues-des-dispositifs-o.md) (mistral/mistral-small-latest)
+- [l-inde-face-a-un-dilemme-commercial-avec-la-chine-dependance](l-inde-face-a-un-dilemme-commercial-avec-la-chine-dependance.md) (mistral/mistral-small-latest)
+- [les-laboratoires-du-golfe-entrainent-des-chatbots-ia-sur-les](les-laboratoires-du-golfe-entrainent-des-chatbots-ia-sur-les.md) (mistral/mistral-small-latest)
+- [l-armee-libanaise-disperse-des-partisans-du-hezbollah-avec-d](l-armee-libanaise-disperse-des-partisans-du-hezbollah-avec-d.md) (mistral/mistral-small-latest)
+- [des-milliers-de-manifestants-denoncent-les-regles-electorale](des-milliers-de-manifestants-denoncent-les-regles-electorale.md) (mistral/mistral-small-latest)
