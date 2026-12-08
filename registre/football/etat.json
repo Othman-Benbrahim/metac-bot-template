@@ -1,5 +1,5 @@
 {
- "calcule_le": "2026-12-07",
+ "calcule_le": "2026-12-08",
  "saison": 2026,
  "ligues": {
   "en.1": {
@@ -1122,7 +1122,7 @@
   },
   "es.1": {
    "titre": "2026–27 La Liga",
-   "mise_a_jour": "2026-12-06",
+   "mise_a_jour": "2026-12-07",
    "complete": false,
    "equipes": {
     "ALA": {
@@ -1197,16 +1197,16 @@
     },
     "MAL": {
      "nom": "Málaga",
-     "joues": 14,
+     "joues": 15,
      "points": 5,
-     "elo": 1417.0,
+     "elo": 1411.9,
      "cle": "malaga"
     },
     "OSA": {
      "nom": "Osasuna",
      "joues": 15,
      "points": 19,
-     "elo": 1511.0,
+     "elo": 1511.2,
      "cle": "osasuna"
     },
     "RAC": {
@@ -1227,7 +1227,7 @@
      "nom": "Real Betis",
      "joues": 15,
      "points": 30,
-     "elo": 1660.6,
+     "elo": 1660.7,
      "cle": "betis"
     },
     "RMA": {
@@ -1246,9 +1246,9 @@
     },
     "SEV": {
      "nom": "Sevilla",
-     "joues": 14,
-     "points": 22,
-     "elo": 1551.7,
+     "joues": 15,
+     "points": 25,
+     "elo": 1556.5,
      "cle": "sevilla"
     },
     "VAL": {
@@ -2077,10 +2077,6 @@
     ],
     [
      "SEV",
-     "MAL"
-    ],
-    [
-     "SEV",
      "RAC"
     ],
     [
@@ -2191,16 +2187,16 @@
    "H": 70.0,
    "p_nul": 0.248,
    "controle": {
-    "matchs_classement": 150,
-    "resultats_lus": 150,
-    "restants": 230,
+    "matchs_classement": 151,
+    "resultats_lus": 151,
+    "restants": 229,
     "attendu_total": 380,
-    "resultats_ajoutes_elo": 92
+    "resultats_ajoutes_elo": 93
    }
   },
   "it.1": {
    "titre": "2026–27 Serie A",
-   "mise_a_jour": "2026-12-06",
+   "mise_a_jour": "2026-12-07",
    "complete": false,
    "equipes": {
     "ATA": {
@@ -2219,23 +2215,23 @@
     },
     "CAG": {
      "nom": "Cagliari",
-     "joues": 13,
+     "joues": 14,
      "points": 16,
-     "elo": 1495.1,
+     "elo": 1488.0,
      "cle": "cagliari"
     },
     "COM": {
      "nom": "Como",
      "joues": 14,
      "points": 29,
-     "elo": 1659.9,
+     "elo": 1660.1,
      "cle": "como"
     },
     "FIO": {
      "nom": "Fiorentina",
-     "joues": 13,
-     "points": 9,
-     "elo": 1512.4,
+     "joues": 14,
+     "points": 12,
+     "elo": 1518.7,
      "cle": "fiorentina"
     },
     "FRO": {
@@ -2249,28 +2245,28 @@
      "nom": "Genoa",
      "joues": 14,
      "points": 17,
-     "elo": 1503.4,
+     "elo": 1503.6,
      "cle": "genoa"
     },
     "INT": {
      "nom": "Inter Milan",
      "joues": 14,
      "points": 33,
-     "elo": 1790.8,
+     "elo": 1790.9,
      "cle": "inter"
     },
     "JUV": {
      "nom": "Juventus",
      "joues": 14,
      "points": 24,
-     "elo": 1657.6,
+     "elo": 1657.8,
      "cle": "juventus"
     },
     "LAZ": {
      "nom": "Lazio",
      "joues": 14,
      "points": 36,
-     "elo": 1676.3,
+     "elo": 1676.2,
      "cle": "lazio"
     },
     "LEC": {
@@ -2284,7 +2280,7 @@
      "nom": "AC Milan",
      "joues": 14,
      "points": 33,
-     "elo": 1690.9,
+     "elo": 1691.0,
      "cle": "milan"
     },
     "MON": {
@@ -2312,14 +2308,14 @@
      "nom": "Roma",
      "joues": 14,
      "points": 33,
-     "elo": 1715.3,
+     "elo": 1715.2,
      "cle": "roma"
     },
     "SAS": {
      "nom": "Sassuolo",
-     "joues": 13,
+     "joues": 14,
      "points": 9,
-     "elo": 1476.3,
+     "elo": 1466.1,
      "cle": "sassuolo"
     },
     "TOR": {
@@ -2333,14 +2329,14 @@
      "nom": "Udinese",
      "joues": 14,
      "points": 9,
-     "elo": 1469.9,
+     "elo": 1470.4,
      "cle": "udinese"
     },
     "VEN": {
      "nom": "Venezia",
-     "joues": 13,
-     "points": 7,
-     "elo": 1414.4,
+     "joues": 14,
+     "points": 10,
+     "elo": 1424.5,
      "cle": "venezia"
     }
    },
@@ -2551,10 +2547,6 @@
     ],
     [
      "FIO",
-     "CAG"
-    ],
-    [
-     "FIO",
      "GEN"
     ],
     [
@@ -3304,10 +3296,6 @@
     [
      "VEN",
      "ROM"
-    ],
-    [
-     "VEN",
-     "SAS"
     ],
     [
      "VEN",
@@ -3317,11 +3305,11 @@
    "H": 60.0,
    "p_nul": 0.2408,
    "controle": {
-    "matchs_classement": 138,
-    "resultats_lus": 138,
-    "restants": 242,
+    "matchs_classement": 140,
+    "resultats_lus": 140,
+    "restants": 240,
     "attendu_total": 380,
-    "resultats_ajoutes_elo": 88
+    "resultats_ajoutes_elo": 90
    }
   },
   "de.1": {
