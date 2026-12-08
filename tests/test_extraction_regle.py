@@ -41,3 +41,15 @@ def test_boe_boc():
 
 def test_texte():
     assert er.texte("<p>a&nbsp;b</p><script>x</script> 4&#8211;5") == "a b 4-5"
+
+
+def test_trait_insecable_fed():
+    t = er.texte("<p>the Committee decided to maintain the target range for the federal funds rate at 3\u20111/2 to "
+                 "3\u20113/4 percent.</p>")
+    f = er.lire_fed(t)
+    assert (f["decision"], f["taux"]) == ("maintien", 3.75)
+
+
+def test_serie2_cas():
+    pop = [{"banque": "fed", "date": "2025-03-19"}, {"banque": "fed", "date": "2025-05-07"}]
+    assert er.serie2_cas(pop, [{"banque": "fed", "date": "2025-03-19"}]) == [{"banque": "fed", "date": "2025-05-07"}]

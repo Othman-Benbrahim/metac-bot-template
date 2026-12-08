@@ -5,6 +5,7 @@ des phrases très formatées. Une règle (expression régulière) lit le verbe (
 suivi ; si la phrase n'a pas la forme attendue, la règle ne répond RIEN (jamais de devinette).
 
     uv run python mise_au_point/extraction_regle.py mise_au_point   # serveur : les 20 communiqués de la série 1
+    uv run python mise_au_point/extraction_regle.py serie2          # série 2 préenregistrée : les 33 autres décisions
 
 Mise au point seulement sur les 20 communiqués déjà utilisés (registre/extraction-tirage.csv) ; la mesure se fera sur
 d'autres décisions, après préenregistrement. Les textes restent en mémoire ; seuls les verdicts sont affichés.
@@ -21,6 +22,8 @@ ICI = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ICI))
 
 TIRAGE1 = ICI / "registre" / "extraction-tirage.csv"
+POPULATION = ICI / "registre" / "extraction-population.csv"
+RESULTAT2 = ICI / "registre" / "extraction-regle-serie2.json"
 
 FRACTIONS = {"1/4": 0.25, "1/2": 0.5, "3/4": 0.75, "1/8": 0.125, "3/8": 0.375, "5/8": 0.625, "7/8": 0.875}
 VERBES = {
@@ -34,7 +37,9 @@ NOMBRE = r"\d+(?:\.\d+)?(?:-\d/\d)?|\d/\d"
 def texte(html: str) -> str:
     html = re.sub(r"(?is)<(script|style|nav|header|footer)\b.*?</\1>", " ", html)
     t = html_mod.unescape(re.sub(r"<[^>]+>", " ", html))
-    t = t.replace("’", "'").replace("–", "-").replace("—", "-").replace("−", "-")
+    for c in "‐‑‒–—−":   # traits d'union insécables et tirets (Fed : « 3‑1/2 »)
+        t = t.replace(c, "-")
+    t = t.replace("’", "'").replace("¼", "1/4").replace("½", "1/2").replace("¾", "3/4")
     return re.sub(r"\s+", " ", t.replace("\xa0", " ")).strip()
 
 
@@ -129,34 +134,59 @@ def juste(f: dict, v: dict) -> bool:
             and abs(f["taux"] - float(v["taux_apres"])) < 1e-6)
 
 
-def mise_au_point() -> int:
+def serie2_cas(population: list[dict], deja: list[dict]) -> list[dict]:
+    """Les décisions de la population jamais utilisées (ni tirées en série 1)."""
+    pris = {(c["banque"], c["date"]) for c in deja}
+    return [c for c in population if (c["banque"], c["date"]) not in pris]
+
+
+def mise_au_point(serie2: bool = False) -> int:
+    import json
     from mise_au_point.extraction_population import Lecteur, lire_csv
     lec = Lecteur()
     bilan = {"justes": 0, "fausses": 0, "sans_reponse": 0, "illisibles": 0}
-    for c in lire_csv(TIRAGE1):
+    cas = serie2_cas(lire_csv(POPULATION), lire_csv(TIRAGE1)) if serie2 else lire_csv(TIRAGE1)
+    verdicts = []
+    print(f"{len(cas)} communiqués")
+    for c in cas:
         h = lec.lire(c["url"])
         if not h:
             bilan["illisibles"] += 1
+            verdicts.append({"banque": c["banque"], "date": c["date"], "verdict": "illisible"})
             print(f"{c['banque']} {c['date']} : page illisible")
             continue
         f = LECTEURS[c["banque"]](texte(h))
         if f is None:
             bilan["sans_reponse"] += 1
+            verdicts.append({"banque": c["banque"], "date": c["date"], "verdict": "sans réponse"})
             t = texte(h)
             reperes = ", ".join(f"« {r} » {'oui' if r in t else 'non'}" for r in REPERES[c["banque"]])
             print(f"{c['banque']} {c['date']} : SANS RÉPONSE ({len(t.split())} mots ; {reperes})")
             continue
         ok = juste(f, c)
         bilan["justes" if ok else "fausses"] += 1
+        verdicts.append({"banque": c["banque"], "date": c["date"], "verdict": "juste" if ok else "fausse",
+                         "regle": {k: f[k] for k in ("decision", "variation_points", "taux")},
+                         "verite": {"decision": c["decision"], "variation": float(c["variation"]),
+                                    "taux": float(c["taux_apres"])}})
         print(f"{c['banque']} {c['date']} : {'juste' if ok else 'FAUSSE'}"
               + ("" if ok else f" (règle : {f['decision']} {f['variation_points']} {f['taux']} | vérité : "
                                f"{c['decision']} {c['variation']} {c['taux_apres']})"))
     print(f"BILAN règle seule : {bilan}")
+    if serie2:
+        surete, utilite = bilan["fausses"] == 0, bilan["justes"] >= 30
+        print(f"critères : sûreté {'remplie' if surete else 'ÉCHEC'}, utilité {'remplie' if utilite else 'ÉCHEC'}"
+              f" ({bilan['justes']} justes sur {len(cas)}, seuil 30)")
+        RESULTAT2.write_text(json.dumps({"preenregistrement": "preenregistrements/extraction-regle-serie2.md",
+                                         "bilan": bilan, "surete": surete, "utilite": utilite,
+                                         "verdicts": verdicts}, ensure_ascii=False, indent=1), encoding="utf-8")
     return 0
 
 
 if __name__ == "__main__":
     if sys.argv[1:2] == ["mise_au_point"]:
         sys.exit(mise_au_point())
+    if sys.argv[1:2] == ["serie2"]:
+        sys.exit(mise_au_point(serie2=True))
     print(__doc__)
     sys.exit(1)
