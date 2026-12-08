@@ -10,9 +10,8 @@ on:
   # Reste sur GitHub : elle ouvre un ticket avec le jeton GitHub. Le groupe ci-dessous la fait attendre la fin des bancs.
   # Deux horaires : le second rattrape le premier si GitHub le saute ; il ne fait rien si la veille a déjà été
   # enregistrée dans les 12 dernières heures (pas de second ticket).
-  schedule:
-    - cron: "37 23 * * *"
-    - cron: "37 4 * * *"
+  # 2026-12-08 (demande de l'auteur) : l'horaire passe sur le serveur Oracle (serveur/taches/veille_articles.sh,
+  # notification sur le téléphone). Ce workflow reste en SECOURS, à lancer à la main (il ouvre aussi un ticket).
   workflow_dispatch:
     inputs:
       jours:

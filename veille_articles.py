@@ -13,7 +13,9 @@ Chaque article est noté sur son titre et son résumé : 3 points par expression
 différente ; 2 si elle est dans le titre ; il est retenu à partir de 3 points. Les mots-clés sont dans veille/mots-cles.txt,
 modifiable à la main. Les articles déjà signalés (veille/vus.json) ne reviennent pas.
 
-Sortie : veille/semaine-<date>.md ; dans le workflow, un ticket GitHub assigné à l'auteur (notification par e-mail).
+Sortie : veille/semaine-<date>.md. Depuis le 2026-12-08 (demande de l'auteur : « passer par le serveur, car parfois GitHub
+est capricieux »), lancée par le serveur Oracle (serveur/taches/veille_articles.sh) ; avec --avis, une notification sur
+le téléphone (ntfy) donne le nombre d'articles et le lien du fichier. Le workflow GitHub reste en secours (manuel).
 Rien n'entre dans le bot : c'est une liste de lecture, le tri reste humain.
 
     python veille_articles.py [--jours 8] [--max 20] [--sans-arxiv] [--sans-dair]
@@ -189,13 +191,16 @@ def github(mots: dict[str, list[str]], jours: int) -> list[dict]:
     import os
     debut = (date.today() - timedelta(days=jours)).isoformat()
     h = {"Accept": "application/vnd.github+json"}
-    if os.environ.get("GITHUB_TOKEN"):
-        h["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    jeton = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if jeton:
+        h["Authorization"] = f"Bearer {jeton}"
+    # 2026-12-08 : sans jeton (serveur Oracle), l'API de recherche n'accepte que 10 requêtes par minute
+    pause = 2.5 if jeton else 6.5
     out, termes = [], _termes(mots["fort"])
     for i in range(0, len(termes), 5):
         q = " OR ".join(f'"{t}"' for t in termes[i:i + 5]) + f" in:name,description,topics created:>={debut}"
         out += parser_github(_get_json(f"{GITHUB}?{urllib.parse.urlencode({'q': q, 'per_page': 50, 'sort': 'updated'})}", h))
-        time.sleep(2.5)
+        time.sleep(pause)
     return out
 
 
@@ -278,7 +283,9 @@ def rediger(retenus: list[dict], semaine_dair: str, erreurs: list[str], jours: i
     if not retenus:
         l.append("Rien de retenu cette semaine.")
     for i, a in enumerate(retenus, 1):
+        # 2026-12-08 (demande de l'auteur) : le lien en clair sur sa propre ligne, pour qu'il survive au copier-coller
         l += [f"**{i}. [{a['titre'][:200]}]({a['url']})** — {a['source']}{(' · ' + a['date']) if a['date'] else ''} · score {a['score']}",
+              f"Lien : {a['url']}" if a.get("url") else "Lien : (aucun)",
               f"Mots : {', '.join(a['forts'] + a['faibles'])}", "",
               f"> {a['resume'][:420]}{'…' if len(a['resume']) > 420 else ''}", ""]
     return "\n".join(l)
@@ -292,6 +299,7 @@ def main() -> int:
     p.add_argument("--sans-dair", action="store_true")
     p.add_argument("--sans-github", action="store_true")
     p.add_argument("--sans-zenodo", action="store_true")
+    p.add_argument("--avis", action="store_true", help="notification ntfy (NTFY_SUJET) une fois le fichier écrit")
     a = p.parse_args()
     mots = lire_mots()
     f_vus = ICI / "vus.json"
@@ -321,7 +329,38 @@ def main() -> int:
     f_vus.write_text(json.dumps(sorted(deja | {x["id"] for x in retenus}), ensure_ascii=False, indent=0) + "\n",
                      encoding="utf-8")
     print(f"{len(articles)} articles lus, {len(retenus)} retenus → veille/semaine-{jour}.md")
+    if a.avis:
+        print(aviser(len(retenus), jour, len(erreurs)))
     return 0
+
+
+DEPOT = "https://github.com/Othman-Benbrahim/metac-bot-template/blob/main/veille"
+
+
+def avis(n: int, jour: str, erreurs: int) -> dict | None:
+    """Texte neutre (le sujet ntfy est public ; la veille elle-même est publique dans le dépôt)."""
+    if not n:
+        return None
+    pb = f" ({erreurs} source{'s' if erreurs > 1 else ''} indisponible{'s' if erreurs > 1 else ''})" if erreurs else ""
+    return {"cle": f"rappel:veille:{jour}", "titre": f"Veille du {jour} : {n} article{'s' if n > 1 else ''}{pb}",
+            "message": "Ouvre le fichier et transmets à Claude ceux qui méritent une lecture.",
+            "lien": f"{DEPOT}/semaine-{jour}.md", "priorite": 3}
+
+
+def aviser(n: int, jour: str, erreurs: int) -> str:
+    import os
+    import sys
+    sujet = os.environ.get("NTFY_SUJET", "").strip()
+    a = avis(n, jour, erreurs)
+    if not sujet or a is None:
+        return "pas de notification (rien de retenu ou NTFY_SUJET absent)"
+    sys.path.insert(0, str(Path(__file__).resolve().parent / "serveur"))
+    import notifications
+    try:
+        notifications.publier(sujet, a)
+        return "notification envoyée"
+    except Exception as e:                                   # noqa: BLE001 — la veille est faite, l'avis est accessoire
+        return f"notification non envoyée ({type(e).__name__})"
 
 
 if __name__ == "__main__":

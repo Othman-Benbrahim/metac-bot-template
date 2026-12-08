@@ -44,4 +44,12 @@ Accord de l'auteur à 19 h 20 sur les reprises et les événements (`preenregist
 - **Critère 6** : le repli des événements (pas celui des reprises) est désactivé par défaut si précision@5 directe(E)
   − (C) ≤ −5 points ET borne haute < 0. Sinon il reste. L'écart E − C est rapporté dans tous les cas.
 
+## Ajout du 2026-12-08 à 8 h 05 (avant tout code de mesure ; accord de l'auteur à 8 h 02)
+D'après Basanos (Jamil, Zenodo 10.5281/zenodo.24956798) : **fragilité** de chaque comparaison des critères 1, 2 et 6 =
+nombre minimal de jugements du juge à inverser (direct ↔ non direct) pour que l'écart moyen de précision@5 directe
+franchisse le seuil du critère (5 points, ou −5 pour le critère 6) dans l'autre sens. Calcul exact sur l'estimation
+ponctuelle (chaque inversion d'un article présent dans une seule des deux listes déplace l'écart d'un même pas ; les
+articles présents dans les deux listes ne comptent pas). La borne du bootstrap n'entre pas dans ce calcul. Rapportée à
+côté de chaque verdict, **sans changer aucun critère**.
+
 Un seul passage. Coût prévu : moins de 2 $. Résultat : `registre/banc-recherche-hybride-2.json`.

@@ -1,0 +1,22 @@
+"""2026-12-08 : lien en clair dans la veille d'articles, et notification du serveur. Sans réseau."""
+import veille_articles as va
+
+
+def test_lien_en_clair():
+    a = {"titre": "Un article", "url": "https://arxiv.org/abs/2612.09876", "source": "arXiv", "date": "2026-12-06",
+         "score": 10, "forts": ["ACLED"], "faibles": [], "resume": "Résumé."}
+    t = va.rediger([a], "", [], 2)
+    assert "Lien : https://arxiv.org/abs/2612.09876" in t.splitlines()
+    assert "Lien : (aucun)" in va.rediger([dict(a, url="")], "", [], 2)
+
+
+def test_avis():
+    assert va.avis(0, "2026-12-08", 0) is None
+    n = va.avis(12, "2026-12-08", 1)
+    assert n["titre"] == "Veille du 2026-12-08 : 12 articles (1 source indisponible)"
+    assert n["lien"].endswith("/veille/semaine-2026-12-08.md") and n["cle"].startswith("rappel:")
+
+
+def test_aviser_sans_sujet(monkeypatch):
+    monkeypatch.delenv("NTFY_SUJET", raising=False)
+    assert va.aviser(3, "2026-12-08", 0).startswith("pas de notification")
