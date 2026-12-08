@@ -1,0 +1,23 @@
+{
+ "serie": "extraction-communiques (préenregistrement du 2026-12-08, ajouts de 20 h 40 et 20 h 45)",
+ "passage": "2026-12-08, 21 h 30 à 22 h 14 (heure de Paris), Honor 100, llama.cpp, 4 cœurs, Q4_0, un seul passage",
+ "source": "photos de l'écran envoyées par l'auteur (bilans et lignes non acceptées-justes)",
+ "Qwen3-4B-Q4_0": {
+  "bilan": {"acceptees_justes": 10, "acceptees_fausses": 2, "rejetees": 8, "echecs": 0, "secondes": 2369},
+  "acceptees_fausses": [
+   {"banque": "fed", "date": "2025-03-19", "fiche": "maintien 0 4.25", "verite": "maintien 0 4.5"},
+   {"banque": "fed", "date": "2025-06-18", "fiche": "maintien 0 4.25", "verite": "maintien 0 4.5"}
+  ]
+ },
+ "Qwen3-1.7B-Q4_0": {
+  "bilan": {"acceptees_justes": 5, "acceptees_fausses": 3, "rejetees": 12, "echecs": 0, "secondes": 898},
+  "acceptees_fausses": [
+   {"banque": "fed", "date": "2025-03-19", "fiche": "maintien 0 4.25", "verite": "maintien 0 4.5"},
+   {"banque": "fed", "date": "2025-06-18", "fiche": "maintien 0 4.25", "verite": "maintien 0 4.5"},
+   {"banque": "fed", "date": "2026-10-28", "fiche": "maintien 0 3.75", "verite": "maintien 0 4.0"}
+  ]
+ },
+ "criteres_qwen3_4b": {"surete": "ÉCHEC (2 acceptées fausses)", "utilite": "ÉCHEC (10 sur 20, seuil 18)"},
+ "decision": "rien n'est branché sur les notifications",
+ "cause_des_acceptees_fausses": "la fourchette de la Fed contient les deux bornes ; la vérification 2 acceptait la borne basse"
+}
