@@ -1,0 +1,10 @@
+{
+ "preenregistrement": "preenregistrements/meme-fait-telephone.md",
+ "passage": "2026-12-09, 19 h 40 (Paris), Honor 100, Qwen3-14B-Q4_0, un seul passage",
+ "source": "photo de l'écran envoyée par l'auteur",
+ "bilan": {"paires": 23, "accords": 19, "faux_meme_fait": 3, "invalides": 0},
+ "criteres": {"1_accords_au_moins_20": false, "2_faux_meme_fait_au_plus_1": false},
+ "reperes": {"toujours_oui": "17 accords sur 23 (17 O de l'auteur), 6 faux même fait",
+             "seuil_cosinus_070_seul": "sur les paires au-dessus du seuil, 80 % de O (registre/evenements-seuil.json)"},
+ "decision": "critères non remplis : rien n'est branché"
+}
