@@ -1,0 +1,17 @@
+{
+ "preenregistrement": "preenregistrements/brief-telephone.md",
+ "passage": "2026-12-09, 14 h 05 à 17 h 40 (Paris), Honor 100, llama.cpp 4 cœurs, Qwen3-14B-Q4_0 (choisi par la règle : temps estimé 8,5 min par brief < 25)",
+ "source": "photos de l'écran envoyées par l'auteur (articles 4 à 16 avant la coupure d'Android, 17 à 20 après reprise)",
+ "illisibles": {"nombre": 6, "articles": [1, 2, 3, 6, 8, 12], "media": "aljazeera.com (lues par le serveur, refusées depuis le téléphone)"},
+ "articles_lus": 14,
+ "telephone": {"grilles_valides": 14, "faits_retenus": 42, "chiffres": 16, "non_retrouves": 0, "retires_recopie": 0,
+               "durees_s": [595, 485, 441, 218, 570, 424, 532, 342, 198, 592, 615, 772, 570, 441], "duree_mediane_s": 508.5},
+ "serveur_reference": {"grilles_valides": 14, "chiffres": 16, "non_retrouves": 0,
+                       "modeles": {"mistral/mistral-small-latest": 10, "gemini/gemini-flash-latest": 4}},
+ "criteres": {"1_grilles_valides": "14/14 (seuil 13) : rempli", "2_non_retrouves": "0 % contre 0 % (seuil +5 points) : rempli",
+              "3_recopies": "0 (seuil 3) : rempli", "4_duree_mediane": "8,5 min (seuil 25) : rempli"},
+ "decision": "critères remplis : le téléphone peut devenir un relais des briefs",
+ "limites": ["contrôles mécaniques seulement (la qualité rédactionnelle n'est pas jugée)",
+             "6 pages sur 20 illisibles depuis le téléphone (Al Jazeera) : un relais réel devra traiter ces pages autrement",
+             "passage coupé une fois par Android (téléphone débranché), repris aux articles 17 à 20"]
+}
