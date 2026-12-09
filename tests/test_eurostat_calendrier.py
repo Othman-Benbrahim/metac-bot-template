@@ -33,7 +33,7 @@ class Client:
 
 def test_robots_respecte(tmp_path, monkeypatch):
     monkeypatch.setattr(ce, "SORTIE", tmp_path / "c.csv")
-    c = Client(Rep(200, "User-agent: *\nDisallow: /eurostat/cache/\n"))
+    c = Client(Rep(200, "User-agent: *\nDisallow: /eurostat/o/\n"))
     ce.principal(c)
     assert c.appels == [ce.ROBOTS] and not (tmp_path / "c.csv").exists()
     c = Client(Rep(200, "User-agent: *\nDisallow: /private/\n"))

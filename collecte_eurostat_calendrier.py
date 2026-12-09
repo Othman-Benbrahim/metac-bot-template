@@ -1,7 +1,7 @@
 """Calendrier de publication d'Eurostat (registre des moments de décision, 2026-12-06, accord de l'auteur 19 h 44).
 
-Source officielle prévue pour la lecture automatique : le calendrier internet au format ICS,
-https://ec.europa.eu/eurostat/cache/RELEASE_CALENDAR/calendar_EN.ics (mis à jour par Eurostat à 11 h et 23 h ; page
+Source officielle prévue pour la lecture automatique : le calendrier internet au format ICS (adresse ICS ci-dessous ;
+jusqu'au 9 déc. 2026 https://ec.europa.eu/eurostat/cache/RELEASE_CALENDAR/calendar_EN.ics, devenue introuvable) (mis à jour par Eurostat à 11 h et 23 h ; page
 « Internet calendar » d'Eurostat). robots.txt est lu AVANT chaque téléchargement ; si l'adresse y est interdite, rien
 n'est téléchargé et le fichier précédent est gardé.
 
@@ -19,7 +19,9 @@ from pathlib import Path
 
 import httpx
 
-ICS = "https://ec.europa.eu/eurostat/cache/RELEASE_CALENDAR/calendar_EN.ics"
+# 2026-12-09 : l'ancienne adresse (cache/RELEASE_CALENDAR/calendar_EN.ics) répond 404 depuis le serveur ; flux iCalendar
+# actuel du calendrier de publication (bouton « Want to subscribe? »), thème 0 = tous, catégorie 2 = indicateurs euro.
+ICS = "https://ec.europa.eu/eurostat/o/calendars/eventsIcal?theme=0&category=2"
 ROBOTS = "https://ec.europa.eu/robots.txt"
 AGENT = "alphabet-bot (calendrier)"
 SORTIE = Path("registre") / "calendrier-eurostat.csv"
