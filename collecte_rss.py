@@ -37,6 +37,7 @@ déjà comptés, pour ne pas compter deux fois un article encore présent le len
 from __future__ import annotations
 
 import csv
+import json
 import os
 import hashlib
 import re
@@ -595,6 +596,28 @@ NAVIGATEUR = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/201
               "Accept-Language": "fr,en;q=0.8", "From": "alphabet-situationnel-bot (GitHub Othman-Benbrahim)"}
 
 
+# 2026-12-09 (décision de l'auteur, 19 h 37 : un refus d'adresse cloud peut être contourné quand on n'a pas d'autre
+# moyen ; robots.txt toujours respecté) : le téléphone (connexion domestique) relit chaque soir les flux qui répondent
+# 403 au serveur et dépose une copie réduite (titre, lien, guid, date ; jamais le texte) dans telephone-donnees/flux/
+# (dossier à part, que le téléphone peut écrire avec une copie partielle du dépôt).
+FLUX_TELEPHONE = Path("telephone-donnees") / "flux"
+
+
+def copie_telephone(url: str, maintenant: datetime | None = None, fraicheur_h: int = 36) -> bytes | None:
+    """Copie réduite d'un flux relevée par le téléphone depuis moins de `fraicheur_h` heures, sinon None."""
+    try:
+        idx = json.loads((FLUX_TELEPHONE / "index.json").read_text(encoding="utf-8"))
+        e = idx.get(url)
+        if not e:
+            return None
+        quand = datetime.fromisoformat(e["releve"])
+        if ((maintenant or datetime.now(timezone.utc)) - quand).total_seconds() > fraicheur_h * 3600:
+            return None
+        return (FLUX_TELEPHONE / e["fichier"]).read_bytes()
+    except (OSError, ValueError, KeyError):
+        return None
+
+
 def lire(c: httpx.Client, url: str) -> httpx.Response:
     r = c.get(url)
     if r.status_code in (401, 403, 406, 415, 429) or (r.status_code == 200 and r.content.lstrip()[:15].lower().startswith((b"<!doctype html", b"<html"))):
@@ -740,9 +763,16 @@ def principal() -> int:
                     st.update(famille=famille, dernier_essai=aujourdhui, statut="refuse_robots", articles=0)
                     continue
                 try:
-                    r = lire(c, url)
-                    arts = (articles_oms(r.json()) if "who.int/api/" in url
-                            else articles(r.content, titres_seuls=famille in TITRES_SEULS))
+                    try:
+                        r = lire(c, url)
+                        arts = (articles_oms(r.json()) if "who.int/api/" in url
+                                else articles(r.content, titres_seuls=famille in TITRES_SEULS))
+                    except httpx.HTTPStatusError as e403:
+                        copie = copie_telephone(url) if e403.response.status_code in (401, 403, 429) else None
+                        if copie is None:
+                            raise
+                        arts = articles(copie, titres_seuls=True)
+                        print(f"  flux refusé au serveur, lu par le téléphone : {masque(url)[:70]} ({len(arts)})")
                 except Exception as e:
                     detail = describe(e)
                     if url in _LETTRES:          # un message d'erreur peut citer l'adresse : on n'en garde que le type
