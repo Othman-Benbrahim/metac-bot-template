@@ -45,3 +45,9 @@ et déclarées.
 ## Limite déclarée
 Contrôles mécaniques seulement : ils ne jugent pas si le brief est bien choisi ou bien écrit. Un juge de la qualité
 serait une seconde étape.
+
+## Ajout du 2026-12-09 à 14 h 10 (essai en cours, AUCUN résultat vu)
+L'auteur signale que les pages d'Al Jazeera sont « illisibles » depuis le téléphone (6 articles sur 20 ; le serveur
+les avait lues). Conformément à la règle ci-dessus, elles sont retirées des deux côtés. Lecture du critère 1 fixée
+maintenant : « 18 sur 20 » vaut 90 % des articles lus, arrondi au-dessus (avec 14 articles lus : au moins 13 grilles
+valides). Les critères 2 à 4 (part, seuil absolu, médiane) s'appliquent aux articles lus.
