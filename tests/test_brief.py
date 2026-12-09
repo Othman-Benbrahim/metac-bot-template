@@ -145,3 +145,18 @@ def test_secours_zai_au_format_openai(monkeypatch):
     assert m == "zai/glm-4.7-flash" and vus["model"] == "openai/glm-4.7-flash"
     assert vus["api_base"] == "https://api.z.ai/api/paas/v4" and vus["api_key"] == "cle-de-test"
     assert ("zai/glm-4.7-flash", "ZAI_API_KEY") in brief.RELAIS
+
+
+def test_file_telephone(tmp_path, monkeypatch):
+    """2026-12-09 : file du téléphone (articles au-delà du plafond du serveur), sans texte d'article."""
+    monkeypatch.setattr(b, "DOSSIER", tmp_path)
+    monkeypatch.setattr(b, "FILE_TELEPHONE", tmp_path / "file-telephone.json")
+    items = [{"url": "https://exemple.com/a", "titre": "Le nucléaire militaire en Chine", "resume": "", "date": "",
+              "famille": "chine", "score": 5},
+             {"url": "https://exemple.com/b", "titre": "météo", "resume": ""},
+             {"url": "https://fr.news-pravda.com/x", "titre": "nucléaire", "resume": ""}]
+    assert b.ecrire_file_telephone(items, ROUTAGE, NOMS, "2026-12-09") == 1
+    d = json.loads((tmp_path / "file-telephone.json").read_text(encoding="utf-8"))
+    a = d["articles"][0]
+    assert d["jour"] == "2026-12-09" and a["permis"] == [["militaire:arsenaux_nucleaires", "Arsenaux nucléaires"]]
+    assert a["media"] == "exemple.com" and isinstance(a["pays"], list) and set(a) >= {"classe", "famille", "score", "publie"}

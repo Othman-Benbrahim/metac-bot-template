@@ -37,6 +37,10 @@ import garde_fournisseurs  # noqa: E402  (2026-12-04 : fournisseurs coupés, pla
 
 DOSSIER = ICI / "briefs"
 JOURNAL = DOSSIER / "journal.jsonl"
+# 2026-12-09 (essai préenregistré réussi, preenregistrements/brief-telephone.md ; décision de l'auteur à 17 h 46) : les
+# articles choisis au-delà du plafond du serveur partent dans une file que le téléphone (Qwen3 14 B, lecteur-local
+# telephone/brief_relais.py) traite la nuit, avec la même consigne et les mêmes contrôles ; il écrit dans ce journal.
+FILE_TELEPHONE = DOSSIER / "file-telephone.json"
 # flux de collecte_rss.FLUX, nombre maximal de briefs par famille et par passage. 2026-11-25, 13 h 01 (demande de
 # l'auteur) : regards diversifiés pour limiter le biais occidental des premiers flux — Asie (Dawn, The Diplomat,
 # Korea.net), Afrique (AllAfrica, presse burkinabè et marocaine de « presse »), voix citoyennes du monde entier (Global
@@ -419,11 +423,38 @@ def traiter(item: dict, routage, noms: dict, aujourdhui: str, appel=None, lecteu
             "pays": sorted(pays_b), "publie": date_iso(item.get("date", ""))}
 
 
+def ecrire_file_telephone(items: list[dict], routage, noms: dict, aujourdhui: str) -> int:
+    """File du téléphone : tout ce dont il a besoin pour faire le brief comme traiter() (sauf lire la page)."""
+    import sources_preuve as sp
+    import villes_pays as vp
+    iso2 = {v[1]: v[0] for v in vp.table().values()}
+    file = []
+    for it in items:
+        media = sp.domaine(it["url"])
+        if media in sp.domaines_manipulation():
+            continue
+        perm = candidats(it["titre"] + " " + it.get("resume", ""), routage)
+        if not perm:
+            continue
+        t = it["titre"] + " " + it.get("resume", "")
+        pays = vp.pays(t) | {iso2[i] for m, i in (P_PAYS or []) if m.search(t) and i in iso2}
+        file.append({"url": it["url"], "titre": it["titre"], "resume": it.get("resume", ""), "media": media,
+                     "classe": sp.classe(it["url"], it["titre"]), "famille": it.get("famille", ""),
+                     "score": it.get("score"), "publie": date_iso(it.get("date", "")),
+                     "permis": [[c, noms.get(c, "")] for c in perm], "pays": sorted(pays)})
+    DOSSIER.mkdir(exist_ok=True)
+    FILE_TELEPHONE.write_text(json.dumps({"jour": aujourdhui, "cree": dt.datetime.now(dt.timezone.utc).isoformat(
+        timespec="seconds"), "articles": file}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"file du téléphone : {len(file)} articles")
+    return len(file)
+
+
 def principal() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--max", type=int, default=16)
     ap.add_argument("--url", nargs="*", default=[])
     ap.add_argument("--sec", action="store_true", help="sans appel au modèle : liste seulement ce qui passerait le filtre")
+    ap.add_argument("--file-telephone", type=int, default=0, help="nombre d'articles en plus confiés au téléphone")
     a = ap.parse_args()
     import httpx
 
@@ -458,7 +489,11 @@ def principal() -> int:
                 if comps:
                     files[fam].append(dict(x, famille=fam, score=score(t, comps, P)))
             files[fam] = sorted(files[fam], key=lambda x: -x["score"])[:max(FAMILLES[fam], 5)]
-    items += choisir(files, max(0, a.max - len(items)))
+    n_serveur = max(0, a.max - len(items))
+    tous = choisir(files, n_serveur + max(0, a.file_telephone))
+    items += tous[:n_serveur]
+    if a.file_telephone > 0 and not a.sec:
+        ecrire_file_telephone(tous[n_serveur:], routage, noms, aujourdhui)
     lignes = []
     for it in items[:a.max]:
         if a.sec:
