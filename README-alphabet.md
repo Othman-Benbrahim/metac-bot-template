@@ -229,7 +229,7 @@ s'applique, il ne garde que les résultats datés et antérieurs. Brave Search, 
 recherche générale du bras A suit le même secours. Les tests rétrospectifs n'utilisent qu'Exa et GDELT, les deux
 qu'on sait borner à une date passée.
 
-**Surveillance** (workflow « Santé des modèles », toutes les 3 heures) : chaque modèle des suites est sondé, la liste
+**Surveillance** (tâche serveur `sante_modeles`, toutes les 3 heures ; workflow GitHub supprimé le 2026-12-09) : chaque modèle des suites est sondé, la liste
 des modèles de la passerelle est relue, et une ligne s'ajoute à `registre/sante-modeles.jsonl` si l'état change. Si
 aucun modèle principal ne répond, le workflow passe en rouge et GitHub prévient par e-mail.
 

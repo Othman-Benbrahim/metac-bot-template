@@ -12,7 +12,7 @@ compte personnel hors crédits. Chaque passage d'un fournisseur au suivant se pr
 | Petites tâches (résumés, analyse) | `ALPHABET_PETIT_LLM` | Claude Haiku 4.5, Bedrock | Bedrock tant qu'il reste des crédits, Azure en secours | Azure | OVH | Google |
 | Chercheur (requêtes web) | `ALPHABET_CHERCHEUR` | smart-searcher avec Claude Haiku 4.5, Bedrock | idem | Azure (modèle équivalent du catalogue) | OVH | Google |
 
-Les cases « à choisir » se remplissent avant la bascule, après une sonde (workflow « Santé des modèles »).
+Les cases « à choisir » se remplissent avant la bascule, après une sonde (tâche serveur `sante_modeles`).
 
 ## Règles
 

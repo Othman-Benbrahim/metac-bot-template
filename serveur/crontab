@@ -10,7 +10,7 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 # Failles logicielles (KEV de la CISA, NVD) — transférée le 2026-12-03 depuis collecte_cyber.yaml
 53 5 * * *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_cyber
 
-# Lot 1, transféré le 2026-12-04 depuis GitHub (mêmes horaires ; workflows gardés en secours, lancement à la main)
+# Lot 1, transféré le 2026-12-04 depuis GitHub (mêmes horaires ; workflows gardés en secours, lancement à la main)  (2026-12-09 : workflows d'archive des tâches éprouvées supprimés ; voir claude/menage-github-2026-12-09.md)
 41 */3 * * *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_militaires
 17 5 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_sondages
 17 13 * * 1   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_elections
