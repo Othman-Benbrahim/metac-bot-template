@@ -1,7 +1,11 @@
 """Harnais du bot (2026-12-04, plan de l'auteur du 3 déc. : « déclenché par GitHub en priorité, le serveur prenant le
 relais s'il ne s'enclenche pas »).
 
-GitHub reste le lanceur principal : le veilleur (veilleur.yaml) lance le bot dès qu'une question s'ouvre. Le serveur
+2026-12-09 (décision de l'auteur, après la coupure des workflows du fork par GitHub) : le SERVEUR devient le lanceur
+principal ; le veilleur GitHub n'a plus d'horaire (secours manuel) et le délai passe à 10 minutes. Les garde-fous
+ci-dessous restent tous valables (un passage GitHub lancé à la main garde la priorité).
+
+Avant le 9 déc. : GitHub restait le lanceur principal : le veilleur (veilleur.yaml) lance le bot dès qu'une question s'ouvre. Le serveur
 Oracle ne prend le relais que si une question reste sans prévision trop longtemps alors qu'aucun passage GitHub du bot
 n'est en cours ni en attente (veilleur arrêté, GitHub en panne ou en retard).
 
@@ -37,7 +41,11 @@ INACTIF = 10          # code de sortie de « actif » pour un marqueur inactif (
 DEPOT = os.environ.get("GITHUB_REPOSITORY", "Othman-Benbrahim/metac-bot-template")
 BOT = "run_alphabet_bot.yaml"
 MARQUEUR = Path("registre") / "relais-bot.json"
-DELAI = timedelta(minutes=int(os.environ.get("ALPHABET_RELAIS_DELAI_MIN") or 45))   # attente laissée à GitHub
+# 2026-12-09 (décision de l'auteur : toutes les automatisations par le serveur) : le veilleur GitHub n'a plus d'horaire,
+# le serveur devient le lanceur principal ; 10 minutes (au lieu de 45) laissées à un éventuel passage GitHub manuel.
+# Nouvelle variable (ALPHABET_RELAIS_DELAI_SERVEUR_MIN) : une ancienne ALPHABET_RELAIS_DELAI_MIN restée dans le fichier
+# de clés du serveur (copie des variables du dépôt) ne peut pas ramener l'ancien délai (relecture du 9 déc.).
+DELAI = timedelta(minutes=int(os.environ.get("ALPHABET_RELAIS_DELAI_SERVEUR_MIN") or 10))   # délai avant lancement
 # Validité du marqueur depuis son DERNIER battement (« vu », publié toutes les 5 minutes pendant le bot du serveur ;
 # serveur/relais_bot.sh arrête le bot si le battement échoue 15 minutes) : un serveur éteint en plein relais ne bloque
 # GitHub que 30 minutes au plus (relecture du 4 déc.).

@@ -9,7 +9,7 @@ T = datetime(2026, 12, 4, 12, 0, tzinfo=timezone.utc)
 
 def test_en_attente_laisse_le_temps_a_github():
     qs = [Q(already_forecasted=False, open_time=T - timedelta(minutes=50)),     # en attente
-          Q(already_forecasted=False, open_time=T - timedelta(minutes=20)),     # trop récente : GitHub a le temps
+          Q(already_forecasted=False, open_time=T - timedelta(minutes=5)),      # trop récente (délai de 10 min, 9 déc.)
           Q(already_forecasted=True, open_time=T - timedelta(hours=2)),         # déjà prévue
           Q(already_forecasted=False, open_time=None),
           Q(already_forecasted=False, open_time=(T - timedelta(hours=1)).replace(tzinfo=None))]

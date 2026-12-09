@@ -3,8 +3,8 @@ name: Veilleur du tournoi (lance le bot dès qu'une question s'ouvre)
 # 0.10.278 (décision d'auteur du 2026-11-18, 17 h 12) : jour et nuit, toutes les 15 minutes, aucun coût (veilleur.py).
 # Le déclenchement horaire ne sert qu'à le redémarrer s'il s'est arrêté ; un seul veilleur tourne à la fois.
 on:
-  schedule:
-    - cron: "11 * * * *"
+  # 2026-12-09 (décision de l'auteur, après la coupure des workflows du fork par GitHub) : plus d'horaire ; le serveur
+  # Oracle lance le bot lui-même (serveur/relais_bot.sh, délai ramené à 10 minutes). Lançable à la main en secours.
   workflow_dispatch:
 
 concurrency:

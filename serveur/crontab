@@ -70,6 +70,7 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 5 2 * * 2     bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_annonces_tarifs
 
 # 2026-12-04 : orchestration transférée de GitHub (test du 4 déc. réussi : runs 47332122041 et 47362319388).
+49 1 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh score_alphabet   # 2026-12-09 : venu de GitHub
 53 1 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh briefs
 11 3 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh gdelt_bigquery
 29 3 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_cadrage
@@ -78,8 +79,8 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 50 */3 * * *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh sante_modeles
 17 2 1 * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh publier_hugging_face
 
-# 2026-12-04 : harnais du bot. GitHub lance le bot (veilleur) ; le serveur ne prend le relais que si une question reste
-# 45 minutes sans prévision sans passage GitHub en cours (relais_bot.py, serveur/relais_bot.sh ; propre verrou).
+# 2026-12-04 : harnais du bot (relais_bot.py, serveur/relais_bot.sh ; propre verrou). Depuis le 2026-12-09, le serveur
+# est le lanceur principal : question sans prévision depuis 10 minutes et aucun passage GitHub en cours → le bot.
 7,22,37,52 * * * *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/relais_bot.sh
 
 # 2026-12-04 : place disque et sauvegarde des données sur Hugging Face (chaque nuit), nettoyage (le 2 du mois).

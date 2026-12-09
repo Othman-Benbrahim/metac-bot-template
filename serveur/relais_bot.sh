@@ -13,8 +13,9 @@
 # publié pendant 15 minutes, le bot du serveur est ARRÊTÉ avant que le marqueur n'expire (sinon GitHub pourrait
 # reprendre pendant qu'il tourne encore). Serveur éteint en plein relais : le marqueur expire en 30 minutes au plus.
 #
-# Couper le relais : variable du dépôt ALPHABET_RELAIS=0 (recopiée sur le serveur toutes les 3 heures), ou, tout de
-# suite, un fichier serveur/relais-coupe dans le dépôt. Limite déclarée : si GitHub ne répond pas (API ou git), pas de
+# Couper le relais : tout de suite, un fichier serveur/relais-coupe dans le dépôt (moyen sûr) ; ou la variable du dépôt
+# ALPHABET_RELAIS=0, recopiée sur le serveur par le workflow GitHub « Serveur Oracle : installer » (seulement si GitHub
+# Actions tourne). Limite déclarée : si GitHub ne répond pas (API ou git), pas de
 # relais (le marqueur ne pourrait pas protéger) ; le relais couvre les cas où GitHub répond mais n'a pas lancé le bot.
 set -uo pipefail
 BASE="$HOME/alphabet"; PRINCIPAL="$BASE/metac-bot-template"
@@ -114,9 +115,12 @@ vu_age() { local v; v=$(cat "$VU" 2>/dev/null); case "$v" in ''|*[!0-9]*) v=0;; 
   uv sync --locked -q </dev/null || exit 1
   export LITELLM_LOCAL_MODEL_COST_MAP=True
 
-  # 4. Pas deux relais à moins d'une heure d'intervalle (si le bot du serveur n'a pas pu prévoir, GitHub reprend la main).
-  d=$(cat "$DERNIER" 2>/dev/null); case "$d" in ''|*[!0-9]*) d=0;; esac
-  [ $(( $(date +%s) - d )) -lt 3600 ] && exit 0
+  # 4. Écart entre deux relais. 2026-12-09 (le serveur est devenu le lanceur principal ; relecture indépendante) : compté
+  #    depuis le DÉBUT du bot précédent, 15 minutes après un passage réussi (comme l'ancien veilleur GitHub), 60 minutes
+  #    après un échec (un bot qui plante ne relance pas des appels payants toutes les 15 minutes).
+  #    Fichier : « <début en secondes> <écart en secondes> » (ancien format, un seul nombre : écart de 60 minutes).
+  read -r d e < "$DERNIER" 2>/dev/null; case "${d:-}" in ''|*[!0-9]*) d=0;; esac; case "${e:-}" in ''|*[!0-9]*) e=3600;; esac
+  [ $(( $(date +%s) - d )) -lt "$e" ] && exit 0
   # 5. Horloge synchronisée exigée (le marqueur est daté par le serveur et lu par GitHub).
   [ "$(timedatectl show -p NTPSynchronized --value 2>/dev/null)" = "yes" ] || { echo "horloge non synchronisée : pas de relais"; exit 1; }
 
@@ -143,7 +147,7 @@ vu_age() { local v; v=$(cat "$VU" 2>/dev/null); case "$v" in ''|*[!0-9]*) v=0;; 
   #    Deux gardes indépendantes arrêtent le bot si le dernier marqueur publié a plus de 15 minutes (il en vaut 30) :
   #    celle de ce script (contrôle toutes les 10 s) et celle de relais_bot.lancer_bot, dans l'arbre du bot, qui tient
   #    même si ce script meurt (plus aucun battement → le bot s'arrête de lui-même).
-  date +%s > "$DERNIER"
+  DEBUT=$(date +%s); echo "$DEBUT 3600" > "$DERNIER"     # 60 minutes tant que l'issue n'est pas connue
   setsid timeout -k 2m 120m uv run python relais_bot.py lancer "$MODE" </dev/null &
   BOT=$!
   PROCHAIN=$(( $(date +%s) + 300 ))
@@ -178,7 +182,7 @@ vu_age() { local v; v=$(cat "$VU" 2>/dev/null); case "$v" in ''|*[!0-9]*) v=0;; 
     git commit -q -m "registre : prévisions du $(date -u +%Y-%m-%dT%H:%MZ) (serveur, relais)"
     pousser || CODE=1
   fi
-  date +%s > "$DERNIER"
+  if [ "$CODE" = 0 ]; then echo "$DEBUT 900" > "$DERNIER"; else echo "$(date +%s) 3600" > "$DERNIER"; fi
   echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) fin du relais (code $CODE)"
   exit $CODE
 ) >> "$JOURNAL" 2>&1
