@@ -1,0 +1,231 @@
+{
+ "candidats": [
+  "CRO@5",
+  "CTR@5",
+  "PER@5",
+  "SEU@5"
+ ],
+ "contre_candidate": [
+  "PER@5"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "DHS et CBP ont publié en 2026 des communiqués/rapports signalant des baisses historiques des rencontres (FY2026 / octobre 2026) et des mesures opérationnelles (zéro releases, règles d'application) associées à ces baisses, indiquant qu'une contrainte opérationnelle/politique a réduit les options de franchissement.",
+   "objet": "mesures politiques/opérationnelles de DHS/CBP en 2025–2026 et effet observé sur les totaux mensuels",
+   "source": "DHS newsroom (2026-11-16) ; GAO report (GAO-26-107765, accessible via gao.gov)",
+   "source_url": "https://dhs.gov/news/2026/11/16/under-president-trump-and-secretary-mullin-cbps-nationwide-encounters-october-were ; https://gao.gov/assets/890/886195.pdf",
+   "date_consultation": "2026-12-09",
+   "classe_source": "contemporain",
+   "contre_observation": "Certaines analyses notent que les arrestations entre ports ont atteint un 'plancher' et que depuis ce plancher les variations mensuelles peuvent refléter facteurs saisonniers plus que nouvelles politiques (immigration-analytics, 2026-11-16).",
+   "portee": "substantielle",
+   "test": "double",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "DHS (agence exécutive déclarant effets opérationnels) ; Government Accountability Office (GAO) rapportant analyses et chiffres : producteurs institutionnels distincts"
+   },
+   "passage": [
+    {
+     "localisation": "DHS newsroom, 2026-11-16",
+     "relation": "soutient",
+     "extrait": "CBP’s October encounters reached the lowest level ever to start a fiscal year ... 18th consecutive month of zero releases at the border"
+    },
+    {
+     "localisation": "GAO-26-107765 (mai 2026)",
+     "relation": "soutient",
+     "extrait": "Within DHS, CBP reported an average of about 2.2 million encounters ... more recently, during fiscal year 2025, CBP encounters along the southwest border declined to about 444,000."
+    }
+   ],
+   "a6": "HIE → (la hiérarchie administrative peut soutenir la contrainte mais n'est pas la même chose que la règle opérationnelle) ; INC → (les contraintes opérationnelles impliquent des impacts, pas seulement une incertitude) ; POL → (les décisions politiques de DHS/administration sont le levier de la contrainte) ; SEU → (la contrainte réduit les rencontres mensuelles et donc tend à faire échouer un franchissement du seuil) ; TRC → (les changements techniques/ressources renforcent la contrainte, mais ne suffisent pas seuls)",
+   "force_initiale": "F"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Un fait suffisant établit-il CTR@5 dans la fenêtre ? (question inscrite par le bot)",
+   "si_oui": "CTR@5",
+   "si_non": "indetermine",
+   "resolution": "une source primaire datée qui remplit un marqueur de la carte",
+   "justification": {
+    "oui": "non fournie par le lecteur (inscrite par le bot, 0.10.48) : un fait suffisant établit CTR@5",
+    "non": "non fournie par le lecteur (inscrite par le bot, 0.10.48) : sans ce fait, le codage reste ouvert"
+   }
+  }
+ ],
+ "rejets": {
+  "CRO@5": "[contredit] les faits disponibles montrent une baisse soutenue des rencontres mensuelles 2025–2026, non une croissance accélérée attendue par CROISSANCE",
+  "PER@5": "[marqueur_non_rempli] la périodicité exige au moins trois occurrences datées d'un même état (même phase récurrente) : les éléments trouvés montrent des variations saisonnières mais pas trois retours datés clairs où novembre dépasse systématiquement octobre",
+  "SEU@5": "[contredit] A7 : contre-observation substantielle sur une lecture f"
+ },
+ "_categories_rejet": {
+  "CRO@5": "contredit",
+  "PER@5": "marqueur_non_rempli",
+  "SEU@5": "contredit"
+ },
+ "_details_rejet": {
+  "CRO@5": {
+   "fait_attendu": "une série datée montrant une hausse mesurée qui s'accélère (p.ex. mois consécutifs avec croissance croissante)",
+   "extrait_proche": "[2026-11-16] DHS : \"CBP’s October encounters reached the lowest level ever to start a fiscal year\" (dhs.gov/news/2026/11/16/under-president-trump-and-secretary-mullin-cbps-nationwide-encounters-october-were)"
+  },
+  "PER@5": {
+   "fait_attendu": "au moins trois années où novembre présente le même état (p.ex. novembre > octobre) à intervalles comparables",
+   "extrait_proche": "[2025-12-04] DHS (Nov 2025) : \"November encounters even lower than October’s historic low\" — indique que novembre peut être plus bas que octobre (dhs.gov/news/2025/12/04/border-crossings-once-again-record-low-november-2025)"
+  }
+ },
+ "etat": "[2026-12-09 | 6 jours] CONTRAINTE@5[f]",
+ "disponible_le": "2026-12-09",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@5"
+   ],
+   "requete": "Monthly time series of CBP southwest land border encounters October 2015 to October 2026 CSV",
+   "executee": true,
+   "date_execution": "2026-12-09"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@5"
+   ],
+   "requete": "Trend test for monthly CBP southwest border encounters 2015-2026 (is there a statistically significant upward or downward trend?)",
+   "executee": true,
+   "date_execution": "2026-12-09"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@5"
+   ],
+   "requete": "Historical months where monthly encounters rose then fell sharply within two months in CBP southwest data 2010-2026",
+   "executee": true,
+   "date_execution": "2026-12-09"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "List of CBP or DHS policy or operational changes affecting southwest border enforcement in 2026 (dates and descriptions)",
+   "executee": true,
+   "date_execution": "2026-12-09"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "Correlation between documented policy changes and monthly CBP southwest encounter counts 2019-2026 (which policy shifts preceded sustained drops?)",
+   "executee": true,
+   "date_execution": "2026-12-09"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "Instances where new enforcement or restriction policies did not produce a decline in CBP monthly encounters 2015-2026",
+   "executee": true,
+   "date_execution": "2026-12-09"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@5"
+   ],
+   "requete": "Seasonal pattern analysis of monthly CBP southwest land border encounters 2010-2026 (average by month)",
+   "executee": true,
+   "date_execution": "2026-12-09"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@5"
+   ],
+   "requete": "Average November vs October CBP southwest encounter counts 2010-2025 (how often is November below October?)",
+   "executee": true,
+   "date_execution": "2026-12-09"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PER@5"
+   ],
+   "requete": "Historical occurrences where November encounters increased relative to October for CBP southwest data 2010-2025",
+   "executee": true,
+   "date_execution": "2026-12-09"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@5",
+    "CTR@5"
+   ],
+   "requete": "Does the long-term trend or short-term policy changes better explain month-to-month changes in CBP southwest encounter totals 2015-2026?",
+   "executee": true,
+   "date_execution": "2026-12-09"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@5",
+    "PER@5"
+   ],
+   "requete": "To what extent are month-to-month increases explained by seasonal (November) effects versus secular growth in CBP southwest encounters 2010-2026?",
+   "executee": true,
+   "date_execution": "2026-12-09"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@5",
+    "PER@5"
+   ],
+   "requete": "Have policy or operational changes interacted with seasonal patterns to amplify or dampen November encounter counts in CBP data 2015-2026?",
+   "executee": true,
+   "date_execution": "2026-12-09"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@5 persiste",
+   "semantique": "continue",
+   "temporalite": "generique",
+   "resolution": "OUI si le total mensuel publié par CBP pour novembre 2026 (première publication) est strictement supérieur à 11 000 et est publié avant 2027-01-01 US Eastern time ; sinon NON.",
+   "source_resolution": {
+    "emetteur": "U.S. Customs and Border Protection (CBP)",
+    "document": "page et fichier de 'Southwest Land Border Encounters' sur cbp.gov/newsroom/stats/southwest-land-border-encounters (publication mensuelle des totaux)",
+    "regle_ambiguite": "la résolution prend la première valeur mensuelle publiée par CBP pour novembre 2026 ; l'absence de publication pour novembre 2026 est considérée comme NON."
+   },
+   "vue_exterieure": {
+    "frequence": 0.6666666666666666,
+    "classe_de_reference": "totaux mensuels publiés par U.S. Customs and Border Protection pour les 'Southwest Land Border Encounters' (total mensuel d'« encounters » le long de la frontière terrestre sud‑ouest, selon la définition CBP)",
+    "source": "CBP monthly figures as tabulated in [R2] (table listing monthly Southwest Land Border encounters for Nov 2025–Oct 2026)",
+    "periode": "2025-11 - 2026-10",
+    "disponible_le": "2026-12-09",
+    "classe_alternative": {
+     "frequence": null,
+     "classe_de_reference": "totaux mensuels publiés par U.S. Customs and Border Protection pour les 'Southwest Land Border Encounters' (2010-2026 complet)",
+     "source": "archive mensuelle complète CBP (CSV listée sur cbp.gov/document/stats/southwest-land-border-encounters) — inaccessible pour comptage automatique ici",
+     "pourquoi_ecartee": "l'agrégat complet 2010–2026 n'a pas pu être compté automatiquement (compte programmatique en échec). Sans accès au jeu de données complet et vérifié, un comptage honnête sur toute la période n'est pas possible."
+    },
+    "ecart_critere": "identique : compte mensuel des 'Southwest Land Border Encounters' publié par CBP (la résolution exige le premier total mensuel publié par CBP pour novembre 2026)."
+   }
+  }
+ ],
+ "_reparations": [
+  "SEU@5 : garantie retirée (SEU@5 : garantie.support.disponible_le = date AAAA-MM-JJ)",
+  "SEU@5 : mot non retenu ([contredit] A7 : contre-observation substantielle sur une lecture f)",
+  "CTR@5 : garantie retirée (CTR@5 : garantie.support.type parmi texte, loi, donnee, cas)",
+  "CTR@5 : A7 substantielle sur F → f (force_initiale F)",
+  "question irréparable retirée : CBP publiera-t-il avant le 2027-01-01 (HE) une valeur mensue",
+  "question de discrimination inscrite par le bot sur CTR@5",
+  "liaison retirée, mot absent de l'état : CTR@5 conflit SEU@5",
+  "candidate ajoutée : SEU@5 (rejetée par le lecteur)"
+ ]
+}
