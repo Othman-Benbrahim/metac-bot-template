@@ -1,0 +1,18 @@
+# Briefs du 2026-12-09
+
+- [la-cour-supreme-americaine-examine-les-regles-electorales-de](la-cour-supreme-americaine-examine-les-regles-electorales-de.md) (gemini/gemini-flash-latest)
+- [hyon-lance-un-gpu-rivalisant-avec-les-produits-internationau](hyon-lance-un-gpu-rivalisant-avec-les-produits-internationau.md) (mistral/mistral-small-latest)
+- [atterrissage-a-londres-d-un-vol-officiel-americain-venu-de-r](atterrissage-a-londres-d-un-vol-officiel-americain-venu-de-r.md) (gemini/gemini-flash-latest)
+- [la-cour-constitutionnelle-federale-du-pakistan-rappelle-l-im](la-cour-constitutionnelle-federale-du-pakistan-rappelle-l-im.md) (mistral/mistral-small-latest)
+- [accusations-americaines-de-detournement-de-technologies-nvid](accusations-americaines-de-detournement-de-technologies-nvid.md) (gemini/gemini-flash-latest)
+- [adoption-d-une-loi-americaine-protegeant-les-entreprises-con](adoption-d-une-loi-americaine-protegeant-les-entreprises-con.md) (gemini/gemini-flash-latest)
+- [lancement-d-un-groupe-de-travail-de-l-atlantic-council-sur-l](lancement-d-un-groupe-de-travail-de-l-atlantic-council-sur-l.md) (gemini/gemini-flash-latest)
+- [cisa-alerte-sur-7-vulnerabilites-critiques-dans-malcolm-affe](cisa-alerte-sur-7-vulnerabilites-critiques-dans-malcolm-affe.md) (mistral/mistral-small-latest)
+- [l-ukraine-prepare-un-durcissement-des-exemptions-de-mobilisa](l-ukraine-prepare-un-durcissement-des-exemptions-de-mobilisa.md) (gemini/gemini-flash-latest)
+- [demantelement-d-un-reseau-de-sextorsion-a-abidjan-avec-l-app](demantelement-d-un-reseau-de-sextorsion-a-abidjan-avec-l-app.md) (gemini/gemini-flash-latest)
+- [hommage-et-parcours-du-defenseur-bahreini-des-droits-humains](hommage-et-parcours-du-defenseur-bahreini-des-droits-humains.md) (gemini/gemini-flash-latest)
+- [la-moitie-des-francais-favorables-au-rearmement-allemand](la-moitie-des-francais-favorables-au-rearmement-allemand.md) (mistral/mistral-small-latest)
+- [evacuation-du-ministere-bresilien-des-affaires-etrangeres-ap](evacuation-du-ministere-bresilien-des-affaires-etrangeres-ap.md) (mistral/mistral-small-latest)
+- [condamnation-en-espagne-pour-le-meurtre-d-un-informateur-de](condamnation-en-espagne-pour-le-meurtre-d-un-informateur-de.md) (gemini/gemini-flash-latest)
+- [les-etats-unis-annoncent-de-nouvelles-sanctions-contre-un-re](les-etats-unis-annoncent-de-nouvelles-sanctions-contre-un-re.md) (mistral/mistral-small-latest)
+- [tensions-regionales-sanctions-americaines-accrues-et-tir-hou](tensions-regionales-sanctions-americaines-accrues-et-tir-hou.md) (gemini/gemini-flash-latest)

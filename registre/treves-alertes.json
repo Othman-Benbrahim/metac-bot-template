@@ -1,54 +1,7 @@
 {
- "jour": "2026-12-07",
+ "jour": "2026-12-08",
  "gdelt_lu": true,
- "alertes": [
-  {
-   "guerre": "etats_unis_iran",
-   "jour": "2026-12-07",
-   "sources": {
-    "gdelt": {
-     "n": 7,
-     "moyenne_ref": 1.61
-    }
-   },
-   "statut": "non_filtree",
-   "motif": "aucun titre du puits à lire"
-  },
-  {
-   "guerre": "russie_ukraine",
-   "jour": "2026-12-07",
-   "sources": {
-    "puits": {
-     "n": 3
-    }
-   },
-   "statut": "a_verifier",
-   "modele": "mistral/mistral-small-latest",
-   "titres": [
-    {
-     "titre": "IAEA Director General thanked Russia, Ukraine for local ceasefire",
-     "lien": "https://tass.com/economy/2230189",
-     "source": "tass.com",
-     "jour": "2026-12-05",
-     "classe": "treve_declaree"
-    },
-    {
-     "titre": "Power to Ukraine nuclear plant restored after truce: Russia",
-     "lien": "https://www.thehindu.com/news/international/power-to-ukraine-nuclear-plant-restored-after-truce-russia/article71784687.ece",
-     "source": "thehindu.com",
-     "jour": "2026-12-06",
-     "classe": "treve_declaree"
-    },
-    {
-     "titre": "Europe ready to discuss lifting sanctions on Russia — but only after a ceasefire",
-     "lien": "https://meduza.io/en/news/2026/12/07/europe-ready-to-discuss-lifting-sanctions-on-russia-but-only-after-a-ceasefire",
-     "source": "meduza.io",
-     "jour": "2026-12-07",
-     "classe": "treve_proposee_ou_negociee"
-    }
-   ]
-  }
- ],
+ "alertes": [],
  "seuils": {
   "gdelt": ">= 5 événements 0871 et >= 4.0 x la moyenne des 28 jours",
   "puits": ">= 3 titres distincts sur 3 jours"
