@@ -51,3 +51,9 @@ L'auteur signale que les pages d'Al Jazeera sont « illisibles » depuis le tél
 les avait lues). Conformément à la règle ci-dessus, elles sont retirées des deux côtés. Lecture du critère 1 fixée
 maintenant : « 18 sur 20 » vaut 90 % des articles lus, arrondi au-dessus (avec 14 articles lus : au moins 13 grilles
 valides). Les critères 2 à 4 (part, seuil absolu, médiane) s'appliquent aux articles lus.
+
+## Ajout du 2026-12-09 à 16 h 20 : coupure et reprise
+Le passage a été coupé par Android vers l'article 16 (téléphone débranché ; « tueur de processus fantômes » d'Android
+désactivé ensuite par ADB à 16 h 12). Articles déjà traités (4, 5, 7, 9, 10, 11, 13, 14, 15, 16 ; 1, 2, 3, 6, 8 et 12
+sont les pages illisibles d'Al Jazeera) : leur premier et seul résultat est gardé, relevé sur ~/brief-telephone.txt.
+Reprise des articles 17 à 20 seulement (DEPUIS=17), même script, même modèle. Chaque article reste traité une seule fois.
