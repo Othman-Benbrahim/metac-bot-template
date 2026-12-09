@@ -1,0 +1,36 @@
+name: Ticket de la veille
+
+# 2026-12-09 : la veille tourne sur le serveur Oracle, mais un ticket ouvert avec le jeton personnel de l'auteur ne lui
+# envoie aucun e-mail (GitHub ne notifie jamais quelqu'un de ses propres actions ; ticket n° 220). Le serveur pousse donc
+# seulement veille/semaine-<jour>.md, et ce workflow ouvre le ticket avec le jeton de GitHub Actions (auteur
+# github-actions[bot], assigné à l'auteur : e-mail comme avant). Un seul ticket par jour.
+
+on:
+  push:
+    branches: [main]
+    paths: ["veille/semaine-*.md"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  ticket:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ouvrir le ticket du jour (s'il n'existe pas déjà)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          f=$(ls veille/semaine-*.md 2>/dev/null | sort | tail -1)
+          [ -n "$f" ] || { echo "aucune veille"; exit 0; }
+          jour=$(basename "$f" .md); jour=${jour#semaine-}
+          titre="Veille du $jour"
+          deja=$(gh api "repos/${{ github.repository }}/issues?state=all&creator=app/github-actions&per_page=20" \
+                   --jq ".[] | select(.title == \"$titre\") | .number" | head -1)
+          [ -z "$deja" ] || { echo "ticket déjà ouvert (n° $deja)"; exit 0; }
+          python3 -c "import sys; sys.path.insert(0, '.'); import veille_articles as v; \
+            t = open('$f', encoding='utf-8').read(); open('corps.md', 'w', encoding='utf-8').write(v.corps_ticket(t, '$jour'))"
+          gh issue create --title "$titre" --body-file corps.md --assignee Othman-Benbrahim
