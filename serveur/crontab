@@ -147,3 +147,7 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 
 # 2026-12-08 (accord de l'auteur) : dépôts SEC de la veille (index EDGAR publié la nuit, heure de New York), à 7 h 13 UTC.
 13 7 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh depots_sec
+
+# 2026-12-10 (plan validé par l'auteur, 12 h 16) : veille Bluesky par tranches de 6 heures, sans programme toujours
+# allumé (le flux public garde 36 h et se rejoue depuis le dernier message traité). 2 h 27, 8 h 27, 14 h 27, 20 h 27 à Paris.
+27 1,7,13,19 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_bluesky
