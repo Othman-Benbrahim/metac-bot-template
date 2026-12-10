@@ -1,0 +1,18 @@
+# Briefs du 2026-12-10
+
+- [ukraine-etats-unis-et-europe-evaluent-des-negociations-de-pa](ukraine-etats-unis-et-europe-evaluent-des-negociations-de-pa.md) (mistral/mistral-small-latest)
+- [temoignage-du-haut-commissaire-de-singapour-lors-d-un-proces](temoignage-du-haut-commissaire-de-singapour-lors-d-un-proces.md) (gemini/gemini-flash-latest)
+- [estonie-interdiction-d-achat-immobilier-pour-les-russes-sans](estonie-interdiction-d-achat-immobilier-pour-les-russes-sans.md) (mistral/mistral-small-latest)
+- [le-ministre-de-l-interieur-pakistanais-propose-un-partage-de](le-ministre-de-l-interieur-pakistanais-propose-un-partage-de.md) (mistral/mistral-small-latest)
+- [hausse-des-taux-de-la-fed-face-aux-pressions-politiques](hausse-des-taux-de-la-fed-face-aux-pressions-politiques.md) (gemini/gemini-flash-latest)
+- [moscou-critique-l-attitude-europeenne-vis-a-vis-des-negociat](moscou-critique-l-attitude-europeenne-vis-a-vis-des-negociat.md) (gemini/gemini-flash-latest)
+- [blocage-de-la-revision-commerciale-nord-americaine-et-propos](blocage-de-la-revision-commerciale-nord-americaine-et-propos.md) (gemini/gemini-flash-latest)
+- [appel-d-ong-pour-soumettre-la-future-police-britannique-au-d](appel-d-ong-pour-soumettre-la-future-police-britannique-au-d.md) (gemini/gemini-flash-latest)
+- [enseignements-sur-la-resilience-energetique-d-apres-l-experi](enseignements-sur-la-resilience-energetique-d-apres-l-experi.md) (gemini/gemini-flash-latest)
+- [rejet-du-recours-d-une-enseignante-belge-licenciee-pour-le-p](rejet-du-recours-d-une-enseignante-belge-licenciee-pour-le-p.md) (gemini/gemini-flash-latest)
+- [condamnation-d-un-opposant-azerbaidjanais-a-dix-sept-ans-de](condamnation-d-un-opposant-azerbaidjanais-a-dix-sept-ans-de.md) (gemini/gemini-flash-latest)
+- [adhesion-europeenne-au-retour-du-royaume-uni](adhesion-europeenne-au-retour-du-royaume-uni.md) (gemini/gemini-flash-latest)
+- [javier-milei-conteste-les-statistiques-de-pauvrete-publiees](javier-milei-conteste-les-statistiques-de-pauvrete-publiees.md) (gemini/gemini-flash-latest)
+- [adoption-d-une-loi-sur-le-devoir-de-vigilance-numerique-en-a](adoption-d-une-loi-sur-le-devoir-de-vigilance-numerique-en-a.md) (gemini/gemini-flash-latest)
+- [les-etats-unis-appellent-a-une-treve-de-90-jours-au-soudan](les-etats-unis-appellent-a-une-treve-de-90-jours-au-soudan.md) (gemini/gemini-flash-latest)
+- [affrontements-entre-partisans-du-hezbollah-et-police-antieme](affrontements-entre-partisans-du-hezbollah-et-police-antieme.md) (mistral/mistral-small-latest)

@@ -2882,10 +2882,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 2322.0,
+"valeur": 2542.0,
 "age_jours": 0,
-"variation": -7118.0,
-"z": -1.8,
+"variation": -6898.0,
+"z": -1.74,
 "anormal": false
 }
 ],
@@ -3192,7 +3192,7 @@
 "date": "2026-12-02",
 "valeur": 6.0,
 "age_jours": 0,
-"variation": 5.0
+"variation": 4.0
 },
 {
 "adaptateur": "tribunaux:cadc",
@@ -3302,7 +3302,7 @@
 "date": "2026-12-02",
 "valeur": 6.0,
 "age_jours": 0,
-"variation": 5.0
+"variation": 4.0
 },
 {
 "adaptateur": "tribunaux:cadc",
@@ -3742,7 +3742,11 @@
 "chiffres": [
 {
 "chiffre": "plus de 100",
-"verdict": "non recoupable"
+"verdict": "cohérent avec la série",
+"adaptateur": "cyber_nvd:critiques",
+"source": "failles critiques publiées par mois (NVD du NIST ; note CVSS attribuée avec retard, derniers mois sous-comptés)",
+"date": "2026-10-01",
+"valeur": 97.0
 }
 ]
 },
@@ -4667,7 +4671,11 @@
 },
 {
 "chiffre": "40 % et 90 %",
-"verdict": "non recoupable"
+"verdict": "cohérent avec la série",
+"adaptateur": "cyber_nvd:critiques",
+"source": "failles critiques publiées par mois (NVD du NIST ; note CVSS attribuée avec retard, derniers mois sous-comptés)",
+"date": "2026-11-01",
+"valeur": 39.0
 }
 ]
 },
@@ -4784,11 +4792,7 @@
 "chiffres": [
 {
 "chiffre": "90 jours",
-"verdict": "cohérent avec la série",
-"adaptateur": "cyber_nvd:critiques",
-"source": "failles critiques publiées par mois (NVD du NIST ; note CVSS attribuée avec retard, derniers mois sous-comptés)",
-"date": "2026-10-01",
-"valeur": 93.0
+"verdict": "non recoupable"
 }
 ]
 },
@@ -4910,10 +4914,10 @@
 {
 "adaptateur": "tribunaux:scotus",
 "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
-"date": "2026-12-04",
-"valeur": 11.0,
-"age_jours": 2,
-"variation": 8.0
+"date": "2026-12-06",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0
 },
 {
 "adaptateur": "tribunaux:cadc",
@@ -5382,10 +5386,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 2322.0,
+"valeur": 2542.0,
 "age_jours": 6,
-"variation": -7118.0,
-"z": -1.8,
+"variation": -6898.0,
+"z": -1.74,
 "anormal": false
 }
 ],
@@ -5792,18 +5796,18 @@
 {
 "adaptateur": "tribunaux:scotus",
 "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
-"date": "2026-12-04",
-"valeur": 11.0,
-"age_jours": 4,
-"variation": 8.0
+"date": "2026-12-08",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0
 },
 {
 "adaptateur": "tribunaux:cadc",
 "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
-"date": "2026-12-07",
-"valeur": 3.0,
-"age_jours": 1,
-"variation": 3.0
+"date": "2026-12-08",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": -3.0
 },
 {
 "adaptateur": "proces",
@@ -5935,9 +5939,9 @@
 {
 "adaptateur": "feux:LB",
 "source": "feux actifs au Liban (FIRMS)",
-"date": "2026-12-07",
+"date": "2026-12-08",
 "valeur": 0.0,
-"age_jours": 1,
+"age_jours": 0,
 "variation": 0.0,
 "z": 0.0,
 "anormal": false
@@ -5945,9 +5949,9 @@
 {
 "adaptateur": "paire:IL:LB:force",
 "source": "démonstrations de force d'Israël envers le Liban par jour (GDELT)",
-"date": "2026-12-07",
+"date": "2026-12-08",
 "valeur": 0.0,
-"age_jours": 1,
+"age_jours": 0,
 "variation": 0.0,
 "z": 0.0,
 "anormal": false
@@ -5961,31 +5965,31 @@
 {
 "adaptateur": "manifestations:US",
 "source": "manifestations aux États-Unis (GDELT)",
-"date": "2026-12-07",
-"valeur": 164.0,
-"age_jours": 1,
-"variation": 70.0,
-"z": 1.01,
+"date": "2026-12-08",
+"valeur": 169.0,
+"age_jours": 0,
+"variation": 5.0,
+"z": 0.06,
 "anormal": false
 },
 {
 "adaptateur": "manifestations:IL",
 "source": "manifestations en Israël (GDELT)",
-"date": "2026-12-07",
-"valeur": 31.0,
-"age_jours": 1,
-"variation": 8.0,
-"z": 0.3,
+"date": "2026-12-08",
+"valeur": 43.0,
+"age_jours": 0,
+"variation": 12.0,
+"z": 0.45,
 "anormal": false
 },
 {
 "adaptateur": "hostilites:UA",
 "source": "hostilités en Ukraine (GDELT)",
-"date": "2026-12-07",
-"valeur": 53.0,
-"age_jours": 1,
-"variation": 9.0,
-"z": 0.43,
+"date": "2026-12-08",
+"valeur": 38.0,
+"age_jours": 0,
+"variation": -15.0,
+"z": -0.56,
 "anormal": false
 }
 ],
@@ -6016,18 +6020,18 @@
 {
 "adaptateur": "tribunaux:scotus",
 "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
-"date": "2026-12-04",
-"valeur": 11.0,
-"age_jours": 5,
-"variation": 8.0
+"date": "2026-12-09",
+"valeur": 9.0,
+"age_jours": 0,
+"variation": 9.0
 },
 {
 "adaptateur": "tribunaux:cadc",
 "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
-"date": "2026-12-07",
-"valeur": 3.0,
-"age_jours": 2,
-"variation": 3.0
+"date": "2026-12-09",
+"valeur": 2.0,
+"age_jours": 0,
+"variation": 2.0
 },
 {
 "adaptateur": "proces",
@@ -6054,11 +6058,11 @@
 {
 "adaptateur": "manifestations:US",
 "source": "manifestations par jour aux États-Unis (GDELT)",
-"date": "2026-12-07",
-"valeur": 164.0,
-"age_jours": 2,
-"variation": 70.0,
-"z": 1.01,
+"date": "2026-12-08",
+"valeur": 169.0,
+"age_jours": 1,
+"variation": 5.0,
+"z": 0.06,
 "anormal": false
 }
 ],
@@ -6141,10 +6145,10 @@
 {
 "adaptateur": "certificats",
 "source": "nouveaux certificats des laboratoires d'IA (Cert Spotter)",
-"date": "2026-12-07",
-"valeur": 5.0,
-"age_jours": 2,
-"variation": 0.0
+"date": "2026-12-09",
+"valeur": 6.0,
+"age_jours": 0,
+"variation": 1.0
 }
 ],
 "attention": []
@@ -6155,18 +6159,18 @@
 {
 "adaptateur": "tribunaux:scotus",
 "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
-"date": "2026-12-04",
-"valeur": 11.0,
-"age_jours": 5,
-"variation": 8.0
+"date": "2026-12-09",
+"valeur": 9.0,
+"age_jours": 0,
+"variation": 9.0
 },
 {
 "adaptateur": "tribunaux:cadc",
 "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
-"date": "2026-12-07",
-"valeur": 3.0,
-"age_jours": 2,
-"variation": 3.0
+"date": "2026-12-09",
+"valeur": 2.0,
+"age_jours": 0,
+"variation": 2.0
 },
 {
 "adaptateur": "proces",
@@ -6193,9 +6197,9 @@
 "adaptateur": "congres",
 "source": "réunions de commission du Congrès par date prévue",
 "date": "2026-12-09",
-"valeur": 30.0,
+"valeur": 42.0,
 "age_jours": 0,
-"variation": 26.0
+"variation": 38.0
 }
 ],
 "attention": []
@@ -6258,18 +6262,18 @@
 {
 "adaptateur": "webamon:scans",
 "source": "analyses d'URL suspectes soumises par jour (Webamon, offre gratuite ; comptes seulement)",
-"date": "2026-12-08",
-"valeur": 480473.0,
-"age_jours": 1,
-"variation": 84278.0
+"date": "2026-12-09",
+"valeur": 378379.0,
+"age_jours": 0,
+"variation": -102094.0
 },
 {
 "adaptateur": "webamon:new_domains",
 "source": "nouveaux domaines enregistrés par jour (Webamon ; matière première de l'hameçonnage)",
-"date": "2026-12-08",
-"valeur": 367871.0,
-"age_jours": 1,
-"variation": -57512.0
+"date": "2026-12-09",
+"valeur": 694743.0,
+"age_jours": 0,
+"variation": 326872.0
 },
 {
 "adaptateur": "cyber_kev",
@@ -6458,20 +6462,20 @@
 {
 "adaptateur": "ooni:IR",
 "source": "coupures et censure d'internet en Iran (OONI)",
-"date": "2026-12-07",
-"valeur": 0.11027568922305764,
-"age_jours": 2,
-"variation": -0.07176314572839868,
-"z": -3.62,
+"date": "2026-12-08",
+"valeur": 0.20803782505910165,
+"age_jours": 1,
+"variation": 0.09776213583604401,
+"z": 5.11,
 "anormal": true
 },
 {
 "adaptateur": "paire:IL:IR:force",
 "source": "démonstrations de force d'Israël envers l'Iran par jour (GDELT)",
-"date": "2026-12-07",
-"valeur": 2.0,
-"age_jours": 2,
-"variation": 2.0
+"date": "2026-12-08",
+"valeur": 0.0,
+"age_jours": 1,
+"variation": -2.0
 }
 ],
 "attention": []
@@ -6512,5 +6516,414 @@
 }
 ],
 "chiffres": []
+},
+"2026-12-10/ukraine-etats-unis-et-europe-evaluent-des-negociations-de-pa.md": {
+"jour": "2026-12-10",
+"url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+"compartiments": [
+{
+"compartiment": "russie-ukraine:negociations",
+"series": [
+{
+"adaptateur": "gestes:RUS:UKR",
+"source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+"date": "2026-11-30",
+"valeur": 28.0,
+"age_jours": 10,
+"variation": -10.0,
+"z": -0.32,
+"anormal": false
+},
+{
+"adaptateur": "paire_mois:RU:UA:conflit",
+"source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+"date": "2026-12-01",
+"valeur": 2542.0,
+"age_jours": 9,
+"variation": -6898.0,
+"z": -1.74,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-10/temoignage-du-haut-commissaire-de-singapour-lors-d-un-proces.md": {
+"jour": "2026-12-10",
+"url": "https://www.scmp.com/news/asia/southeast-asia/article/3377505/singapore-envoy-testifies-attack-during-terrifying-malaysia-clinic-robbery",
+"compartiments": [
+{
+"compartiment": "securite-publique:justice",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "49",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "20",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-10/estonie-interdiction-d-achat-immobilier-pour-les-russes-sans.md": {
+"jour": "2026-12-10",
+"url": "https://meduza.io/en/news/2026/12/10/estonia-will-bar-russians-without-residence-permits-from-buying-property-lithuania-and-latvia-have-similar-bans",
+"compartiments": [
+{
+"compartiment": "politique-interieure:procedures",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "71-1",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-10/le-ministre-de-l-interieur-pakistanais-propose-un-partage-de.md": {
+"jour": "2026-12-10",
+"url": "https://www.dawn.com/news/2050250/interior-minister-naqvi-seeks-nfc-share-for-islamabad",
+"compartiments": [
+{
+"compartiment": "politique-interieure:gouvernement",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "asie-du-sud:pakistan_interieur",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-10/hausse-des-taux-de-la-fed-face-aux-pressions-politiques.md": {
+"jour": "2026-12-10",
+"url": "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece",
+"compartiments": [
+{
+"compartiment": "politique-americaine:reserve_federale",
+"series": [
+{
+"adaptateur": "fred:DFF",
+"source": "taux effectif de la Réserve fédérale (FRED)",
+"date": "2026-12-08",
+"valeur": 3.89,
+"age_jours": 2,
+"variation": 0.0
+}
+],
+"attention": [
+{
+"adaptateur": "wikipedia:Fed",
+"source": "pages vues de l'article Fed (relevées pour les bancs)",
+"date": "2026-08-15",
+"valeur": 8.0,
+"age_jours": 117,
+"variation": -7.0,
+"z": -0.94,
+"anormal": false
+}
+]
+},
+{
+"compartiment": "inflation-mondiale:banques_centrales",
+"series": [
+{
+"adaptateur": "fred:DFF",
+"source": "taux effectif de la Réserve fédérale (FRED)",
+"date": "2026-12-08",
+"valeur": 3.89,
+"age_jours": 2,
+"variation": 0.0
+},
+{
+"adaptateur": "fred:ECBDFR",
+"source": "taux de dépôt de la BCE (FRED)",
+"date": "2026-12-09",
+"valeur": 2.5,
+"age_jours": 1,
+"variation": 0.0
+},
+{
+"adaptateur": "fred:DFEDTARU",
+"source": "borne haute de la fourchette cible de la Fed (FRED DFEDTARU)",
+"date": "2026-12-09",
+"valeur": 4.0,
+"age_jours": 1,
+"variation": 0.0
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "4.00 and 4.25%",
+"verdict": "cohérent avec la série",
+"adaptateur": "fred:DFF",
+"source": "taux effectif de la Réserve fédérale (FRED)",
+"date": "2026-12-08",
+"valeur": 3.89
+}
+]
+},
+"2026-12-10/moscou-critique-l-attitude-europeenne-vis-a-vis-des-negociat.md": {
+"jour": "2026-12-10",
+"url": "https://tass.com/politics/2232173",
+"compartiments": [
+{
+"compartiment": "russie-ukraine:negociations",
+"series": [
+{
+"adaptateur": "gestes:RUS:UKR",
+"source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+"date": "2026-11-30",
+"valeur": 28.0,
+"age_jours": 10,
+"variation": -10.0,
+"z": -0.32,
+"anormal": false
+},
+{
+"adaptateur": "paire_mois:RU:UA:conflit",
+"source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+"date": "2026-12-01",
+"valeur": 2542.0,
+"age_jours": 9,
+"variation": -6898.0,
+"z": -1.74,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-10/blocage-de-la-revision-commerciale-nord-americaine-et-propos.md": {
+"jour": "2026-12-10",
+"url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/skinny-deals-are-the-path-forward-for-the-us-mexico-economic-relationship/",
+"compartiments": [
+{
+"compartiment": "politique-americaine:commerce",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "37,1 %",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "82 %",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "74 000",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-10/appel-d-ong-pour-soumettre-la-future-police-britannique-au-d.md": {
+"jour": "2026-12-10",
+"url": "https://www.eff.org/deeplinks/2026/12/eff-and-11-civil-society-groups-urge-government-protect-transparency-uk-launches",
+"compartiments": [
+{
+"compartiment": "politique-interieure:gouvernement",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "securite-publique:justice",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "11",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "23(3)",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-10/enseignements-sur-la-resilience-energetique-d-apres-l-experi.md": {
+"jour": "2026-12-10",
+"url": "https://defence24.com/technology/power-in-independence-key-takeaways-from-the-energy-resilience-congress-2026",
+"compartiments": [
+{
+"compartiment": "infrastructures-critiques:attaques",
+"series": [
+{
+"adaptateur": "urgences:7500",
+"source": "aéronefs affichant le code 7500 (intervention illicite), moyenne par jour (adsb.fi)",
+"date": "2026-12-10",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0
+}
+],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-10/rejet-du-recours-d-une-enseignante-belge-licenciee-pour-le-p.md": {
+"jour": "2026-12-10",
+"url": "https://fr.hespress.com/499744-belgique-le-recours-dune-enseignante-licenciee-pour-avoir-porte-le-voile-rejete.html",
+"compartiments": [],
+"chiffres": []
+},
+"2026-12-10/condamnation-d-un-opposant-azerbaidjanais-a-dix-sept-ans-de.md": {
+"jour": "2026-12-10",
+"url": "https://www.occrp.org/en/news/azerbaijani-opposition-leader-sentenced-to-17-years-in-jail",
+"compartiments": [
+{
+"compartiment": "securite-publique:justice",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "dirigeants-elus:justice_immunites",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "17",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-10/adhesion-europeenne-au-retour-du-royaume-uni.md": {
+"jour": "2026-12-10",
+"url": "https://legrandcontinent.eu/fr/2026/12/09/plus-des-deux-tiers-des-europeens-veulent-le-retour-du-royaume-uni-dans-lunion/",
+"compartiments": [
+{
+"compartiment": "humain:opinion_publique",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "70 %",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-10/javier-milei-conteste-les-statistiques-de-pauvrete-publiees.md": {
+"jour": "2026-12-10",
+"url": "https://en.mercopress.com/2026/12/09/milei-accuses-catholic-university-of-politicising-poverty-data-and-calls-its-director-a-liar?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+"compartiments": [
+{
+"compartiment": "dirigeants-elus:executifs",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "plancher-social:pauvrete",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "43.4%",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "32.3%",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-10/adoption-d-une-loi-sur-le-devoir-de-vigilance-numerique-en-a.md": {
+"jour": "2026-12-10",
+"url": "https://globalvoices.org/2026/12/08/australias-digital-duty-of-care-laws-censorship-or-safety/",
+"compartiments": [
+{
+"compartiment": "information-cyber:censure",
+"series": [
+{
+"adaptateur": "ooni:IR",
+"source": "mesures OONI de censure en Iran",
+"date": "2026-12-08",
+"valeur": 0.20803782505910165,
+"age_jours": 2,
+"variation": 0.09776213583604401,
+"z": 5.11,
+"anormal": true
+},
+{
+"adaptateur": "ooni:RU",
+"source": "mesures OONI de censure en Russie",
+"date": "2026-12-08",
+"valeur": 0.35413333333333336,
+"age_jours": 2,
+"variation": 0.0007067599067599462,
+"z": 0.08,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "5%",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "16",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-10/les-etats-unis-appellent-a-une-treve-de-90-jours-au-soudan.md": {
+"jour": "2026-12-10",
+"url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+"compartiments": [],
+"chiffres": [
+{
+"chiffre": "90",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "58,000",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-10/affrontements-entre-partisans-du-hezbollah-et-police-antieme.md": {
+"jour": "2026-12-10",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
+"compartiments": [
+{
+"compartiment": "politique-interieure:contestation",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "77",
+"verdict": "non recoupable"
+}
+]
 }
 }
