@@ -209,6 +209,15 @@ compartiments:
   - Chine (prêts, infrastructures, minerais), Russie (sécurité au Sahel), États-Unis, France (retrait du Sahel), Turquie,
     Émirats (ports, Soudan)
   - voir la fiche Afrique subsaharienne pour le détail
+  - 'ports chinois : des entreprises d''État chinoises sont constructeurs, financeurs ou exploitants dans 78 ports de 32
+    pays africains, sur 231 ports commerciaux du continent (Afrique de l''Ouest 35, de l''Est 17, australe 15, du Nord 11) ;
+    concessions d''exploitation dans 10 ports ; 36 de ces 78 ports ont reçu des escales ou des exercices de la marine
+    chinoise (55 escales et 19 exercices depuis 2000) (Paul Nantulya, Centre d''études stratégiques de l''Afrique,
+    « Mapping China''s Strategic Port Development in Africa », 10 mars 2025, mis à jour le 3 juin 2026 :
+    https://africacenter.org/spotlight/china-port-development-africa/ ; carte envoyée par l''auteur le 2026-12-10)'
+  - 'mécanisme : constructeur, financeur et exploitant peuvent être le même groupe chinois (Lekki, Nigeria : construit par
+    CHEC, prêt de la China Development Bank, 54 % des parts, bail de 16 ans) ; l''exploitant décide de l''attribution des
+    quais, de l''accord des escales et des tarifs préférentiels (même source)'
   niveau:
     espace: continent
     temps: années
@@ -285,3 +294,9 @@ ponts:
   vers: afrique-subsaharienne:puissances_exterieures
   nature: les puissances extérieures au sud du Sahara
   type: meme
+- depuis: puissances_continent
+  vers: transport-maritime:ports
+  nature: 78 ports africains construits, financés ou exploités par des entreprises d'État chinoises
+- depuis: puissances_continent
+  vers: militaire:bases_projection
+  nature: ports commerciaux à double usage et escales de la marine chinoise (Doraleh, Djibouti)
