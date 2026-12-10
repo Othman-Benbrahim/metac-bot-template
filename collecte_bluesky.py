@@ -325,7 +325,9 @@ def candidats_sites(c, auj: date, deja: set[str]) -> list[tuple[str, int]]:
     for d, k in c.execute("SELECT domaine, COUNT(DISTINCT compte) FROM cite WHERE jour >= ? GROUP BY domaine "
                           "HAVING COUNT(DISTINCT compte) >= ? ORDER BY 2 DESC", (depuis, SEUIL_COMPTES)):
         racine = ".".join(d.split(".")[-2:])
-        if d in deja or racine in deja or ECARTES.search(d) or d in RACCOURCISSEURS or INTERDITS.search(d):
+        import puits
+        if (d in deja or racine in deja or ECARTES.search(d) or d in RACCOURCISSEURS or INTERDITS.search(d)
+                or puits.satirique(d)):
             continue
         out.append((d, k))
     return out

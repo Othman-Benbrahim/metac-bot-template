@@ -147,6 +147,18 @@ def normaliser(r: dict) -> dict:
     return {**r, "n": noms, "p": sorted(pays), "type": etiquette(r.get("d", "")).get("type", "")}
 
 
+# 2026-12-10 (décision de l'auteur, 15 h 48 : « aucun intérêt ») : sites satiriques écartés à la lecture du puits (donc
+# du moteur, des briefs et des sources proposées) ; les lignes déjà écrites restent, elles ne sont plus rendues.
+SATIRE = {"der-postillon.com", "legorafi.fr", "theonion.com", "babylonbee.com", "nordpresse.be", "lercio.it",
+          "elmundotoday.com", "thebeaverton.com", "waterfordwhispersnews.com", "newsthump.com", "titanic-magazin.de",
+          "dailymash.co.uk", "speld.nl", "theshovel.com.au", "clickhole.com", "nordpresse.com"}
+
+
+def satirique(dom: str) -> bool:
+    d = (dom or "").lower().removeprefix("www.")
+    return d in SATIRE or any(d.endswith("." + s) for s in SATIRE)
+
+
 def charger(depuis: date, jusqu: date, dossier: Path = DOSSIER) -> list[dict]:
     out, m = [], date(depuis.year, depuis.month, 1)
     while m <= jusqu:
@@ -158,7 +170,7 @@ def charger(depuis: date, jusqu: date, dossier: Path = DOSSIER) -> list[dict]:
                         r = json.loads(l)
                     except ValueError:
                         continue
-                    if depuis.isoformat() <= r["j"] <= jusqu.isoformat():
+                    if depuis.isoformat() <= r["j"] <= jusqu.isoformat() and not satirique(r.get("d", "")):
                         out.append(normaliser(r))
         m = date(m.year + (m.month == 12), m.month % 12 + 1, 1)
     return out

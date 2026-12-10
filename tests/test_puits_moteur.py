@@ -62,3 +62,28 @@ def test_puits_verse_dans_l_actualite(tmp_path, monkeypatch):
     assert "puits" in ri.ESPACES["actualite"]
     assert "https://p.org/1" in rh.candidats(c, "2026-12-01")
     assert [r["lien"] for r in ri.chercher(c, "Rotterdam")] == ["https://p.org/1"] if hasattr(ri, "chercher") else True
+
+
+def test_satire_ecartee_du_puits_et_de_l_index(tmp_path, monkeypatch):
+    import gzip
+    import json
+    import puits
+    d = tmp_path / "puits"
+    d.mkdir()
+    with gzip.open(d / "2026-12.jsonl.gz", "wt") as f:
+        for u, dom in (("https://www.der-postillon.com/a", "der-postillon.com"), ("https://p.org/1", "p.org")):
+            f.write(json.dumps({"j": "2026-12-09", "u": u, "t": "Titre " + dom, "d": dom, "n": []}) + "\n")
+    from datetime import date
+    assert [r["d"] for r in puits.charger(date(2026, 12, 1), date(2026, 12, 10), d)] == ["p.org"]
+    assert puits.satirique("www.der-postillon.com") and not puits.satirique("postillon.org")
+    c = ri.ouvrir(tmp_path / "i.sqlite")
+    ri.ajouter(c, [{"lien": "https://www.der-postillon.com/a", "titre": "Satire Merkel", "date": "2026-12-09",
+                    "source": "der-postillon.com", "genre": "puits"}])
+    monkeypatch.setattr(ri, "ouvrir", lambda *a, **k: c)
+    monkeypatch.setattr(ri, "depuis_puits", lambda c_: [])
+    try:
+        ri.principal()
+    except Exception:
+        pass
+    assert c.execute("SELECT COUNT(*) FROM docs WHERE source = 'der-postillon.com'").fetchone()[0] == 0
+    assert c.execute("SELECT COUNT(*) FROM docs_fts WHERE docs_fts MATCH 'Merkel'").fetchone()[0] == 0

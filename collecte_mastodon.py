@@ -97,7 +97,8 @@ def noter_liens(c, base: str, liens: list[dict]) -> list[dict]:
         if c.execute("SELECT 1 FROM vu WHERE url = ?", (url,)).fetchone():
             continue
         c.execute("INSERT INTO vu VALUES (?, ?)", (url, date.today().isoformat()))
-        if (x.get("title") or "").strip() and not cb.INTERDITS.search(dom):
+        import puits
+        if (x.get("title") or "").strip() and not cb.INTERDITS.search(dom) and not puits.satirique(dom):
             nouveaux.append(x)
     c.commit()
     return nouveaux
@@ -134,7 +135,9 @@ def candidats(c, auj: date, deja: set[str]) -> list[tuple[str, int]]:
     for d, k in c.execute("SELECT domaine, SUM(comptes) FROM lien WHERE jour >= ? GROUP BY domaine HAVING SUM(comptes) >= ? "
                           "ORDER BY 2 DESC", (depuis, SEUIL_COMPTES)):
         racine = ".".join(d.split(".")[-2:])
-        if d in deja or racine in deja or cb.ECARTES.search(d) or d in cb.RACCOURCISSEURS or cb.INTERDITS.search(d):
+        import puits
+        if (d in deja or racine in deja or cb.ECARTES.search(d) or d in cb.RACCOURCISSEURS or cb.INTERDITS.search(d)
+                or puits.satirique(d)):
             continue
         out.append((d, int(k)))
     return out

@@ -308,6 +308,14 @@ def depuis_puits(c: sqlite3.Connection, marge_jours: int = 3, aujourdhui: date |
 def principal() -> int:
     c = ouvrir()
     n_puits = ajouter(c, depuis_puits(c))
+    import puits     # 2026-12-10 : sites satiriques retirés de l'index s'ils y étaient déjà entrés
+    for d in puits.SATIRE:
+        for rowid, titre, mots, fr in c.execute(
+                "SELECT rowid, titre, mots, titre_fr FROM docs WHERE genre = 'puits' AND (source = ? OR source LIKE ?)",
+                (d, "%." + d)).fetchall():
+            c.execute("INSERT INTO docs_fts(docs_fts, rowid, titre, mots, titre_fr) VALUES('delete', ?, ?, ?, ?)",
+                      (rowid, titre, mots or "", fr or ""))
+            c.execute("DELETE FROM docs WHERE rowid = ?", (rowid,))
     # titres du puits jamais traduits (trop nombreux pour le service de traduction) : '' et non NULL
     c.execute("UPDATE docs SET titre_fr = '' WHERE genre = 'puits' AND titre_fr IS NULL")
     c.commit()
