@@ -1,0 +1,270 @@
+{
+ "candidats": [
+  "CRO@8",
+  "EME@8",
+  "INC@8"
+ ],
+ "contre_candidate": [
+  "INC@8"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 8,
+   "intensite": "f",
+   "fait": "Depuis 2022 l'UE a multiplié les séries de paquets de sanctions contre la Russie : la chronologie publique liste de nombreuses adoptions (14ème–21ème packages entre 2024 et 2026, puis un « listing package » en octobre 2026), montrant une accumulation rapide de mesures depuis février 2022.",
+   "objet": "nombre et fréquence des paquets de sanctions de l'UE contre la Russie (2014–2026)",
+   "source": "Commission européenne / Taxation & Customs (chronologie et note, 2026-04-23) ; Consilium timeline (s.d.)",
+   "source_url": "https://consilium.europa.eu/en/policies/sanctions-against-russia/timeline-sanctions-against-russia",
+   "date_consultation": "2026-12-10",
+   "classe_source": "contemporain",
+   "contre_observation": "L'adoption de nouveaux paquets reste soumise à l'unanimité des États membres et des obstacles politiques ponctuels (ex. blocages passés) ; l'existence d'adoptions successives n'implique pas automatiquement une cadence ininterrompue.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un document institutionnel de la Commission (service de la Commission européenne) ; et la timeline/communiqué du Consilium : deux producteurs institutionnels distincts."
+   },
+   "passage": [
+    {
+     "localisation": "Commission (Taxation & Customs), 2026-04-23, chronologie",
+     "relation": "soutient",
+     "extrait": "Since March 2014, the EU has progressively imposed restrictive measures... After 24 February 2022, in response to Russia’s military aggression against Ukraine, the EU massively expanded the sanctions."
+    },
+    {
+     "localisation": "Consilium timeline (s.d.), entrées 2024–2026",
+     "relation": "soutient",
+     "extrait": "21st package of sanctions against Russia ... Measures adopted include: sanctions against 48 individuals and 170 entities ... (liste des paquets et dates : 2024–2026)."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "le nombre de paquets adoptés est une grandeur mesurable ; la série datée des adoptions montre une accélération après 2022 (augmentation de la fréquence des paquets).",
+    "support": {
+     "type": "texte",
+     "reference": "Commission européenne — chronologie des mesures (Taxation & Customs) ; Consilium — timeline des sanctions",
+     "disponible_le": "2026-04-23"
+    },
+    "attendu": "une série datée d'adoptions rapprochées (plusieurs paquets en 2024–2026) indiquant une hausse de la fréquence des paquets.",
+    "contredirait": "la démonstration que le rythme est stationnaire ou en net ralentissement (série de dates montrant une baisse du taux d'adoption)."
+   },
+   "option": {
+    "acteur": "Council / Commission",
+    "avant": "adopter des paquets à un rythme soutenu",
+    "apres": "faire face à des exigences d'unanimité et à des blocages ponctuels qui peuvent ralentir l'adoption"
+   }
+  },
+  {
+   "carte": "INC",
+   "strate": 8,
+   "intensite": "f",
+   "fait": "Les négociations sur le 22ème paquet ont connu des discussions prolongées et des blocages en COREPER (9 décembre 2026 n'a pas abouti) ; des États membres ont exprimé des réserves sur des éléments antérieurs de paquets (ex. blocages répétés de certains États pour des paquets précédents), indiquant que des désaccords d'États membres ont retardé ou modifié des adoptions.",
+   "objet": "incertitude et désaccord inter-États retardant l'adoption de paquets de sanctions",
+   "source": "Agence Europe (09/12/2026) ; Squire Patton Boggs (analyse, s.d.) ; étude Europarl (2025-11-21) citant blocages passés",
+   "source_url": "https://agenceurope.eu/en/bulletin/article/14000/30/eu-countries-could-agree-on-22nd-sanctions-package-on-friday-11-december",
+   "date_consultation": "2026-12-10",
+   "classe_source": "contemporain",
+   "contre_observation": "L'Irish Presidency a indiqué que les textes étaient « balanced » et espérait un accord rapide (Agence Europe note l'espoir d'accords le 11 déc et une adoption ministérielle potentielle le 14 déc), ce qui montre l'existence d'efforts de convergence et n'exclut pas une résolution rapide.",
+   "portee": "substantielle",
+   "force_initiale": "F",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Agence Europe (agence d'information) ; Squire Patton Boggs (cabinet d'avocats/analyste) ; Europarl (étude institutionnelle) : producteurs distincts, rapportant le même phénomène d'objections/délais."
+   },
+   "passage": [
+    {
+     "localisation": "Agence Europe, 09/12/2026, article",
+     "relation": "soutient",
+     "extrait": "The Committee of Permanent Representatives (Coreper) continued discussions on the 22nd package of sanctions against Russia, on Wednesday 9 December, but did not reach an agreement. Revised texts were presented following further consultations with the Member States. The Irish Presidency ... hopes…"
+    },
+    {
+     "localisation": "Squire Patton Boggs insight (s.d.), section \"Background\"",
+     "relation": "soutient",
+     "extrait": "the 21st package ... was adopted six weeks after the Commission announced it and after objections from several Member States, reported to number at least six, had twice pushed back its approval."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "l'existence d'objections formelles et de reports dans COREPER/Council (acteurs agissant en attente ou cherchant concessions) est le marqueur attendu d'une incertitude organisationnelle qui structure la conduite (report de décision, concessions).",
+    "support": {
+     "type": "texte",
+     "reference": "Agence Europe article (09/12/2026) ; Squire Patton Boggs analysis (s.d.) ; Europarl study (2025-11-21) décrivant blocages antérieurs",
+     "disponible_le": "2026-12-09"
+    },
+    "attendu": "décisions reportées, textes amendés sous pression d'États membres, ressources diplomatiques dépensées pour lever les objections.",
+    "contredirait": "une adoption formelle rapide et unanime sans amendement ni réserve documentés."
+   },
+   "option": {
+    "acteur": "Member States / Presidency (Ireland)",
+    "avant": "conclure une adoption rapide par consensus",
+    "apres": "négocier concessions, retirer éléments contestés ou reporter l'adoption"
+   },
+   "a6": "CTR@8 : → (l'absence d'adoption formelle montre que la contrainte juridique produite par l'acte du Conseil n'existe pas encore) ; EME@8 : → (la décision n'est pas le produit d'une régularité spontanée mais d'un processus piloté et amendé par des acteurs centraux, contredisant l'émergence sans prescription)."
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Les textes du 22ème paquet ont-ils été formellement adoptés par le Conseil de l'Union européenne avant le 1er janvier 2027 ?",
+   "si_oui": "CRO@8",
+   "si_non": "INC@8",
+   "resolution": "publication officielle d'un communiqué du Conseil (Consilium press release) ou d'un acte juridique (Council decision/regulation) daté ≤2026-12-31 confirmant l'adoption du 22ème paquet ; à défaut, l'absence de tel acte dans les sites officiels du Consilium/Commission et la persistance des comptes rendus de COREPER/Presidency signalant non-adoption indiqueraient le non.",
+   "justification": {
+    "oui": "une adoption formelle augmenterait le compteur des paquets (corroborant la lecture 'croissance' par addition d'un paquet supplémentaire) et résoudrait l'incertitude actuelle liée aux négociations.",
+    "non": "l'absence d'adoption formelle attestée maintiendrait le marqueur d'incertitude (décision reportée, objections persistantes) et conforterait la lecture INC@8."
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "EME@8": "[contredit] [contredit] Des faits de la situation montrent un pilotage centralisé et des décisions explicites du European Council / Presidency qui prescrivent ou orchestrent les sanctions, ce qui contredit l'idée d'une régularité apparaissant sans prescription centrale."
+ },
+ "_categories_rejet": {
+  "EME@8": "contredit"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-10 | 22 jours] CROISSANCE@8[f] + INCERTITUDE@8[f]",
+ "disponible_le": "2026-12-10",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@8"
+   ],
+   "requete": "Dates of EU Council adoptions of sanctions packages targeting Russia 2014-2026 and intervals between consecutive adoptions (chronology, list of package numbers and adoption dates)",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@8"
+   ],
+   "requete": "To what extent have Council adoptions historically followed a pattern of 'additional packages because many prior packages exist' (cumulative pressure) versus being triggered by discrete external events? (evidence 2014-2026)",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@8"
+   ],
+   "requete": "Cases 2014-2026 where the EU had already adopted many prior sanctions measures but the Council nonetheless postponed or rejected an additional package despite accumulation of prior measures",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@8"
+   ],
+   "requete": "Instances 2014-2026 where a new EU sanctions package was adopted after rapid emergence of a clear political consensus among member states (joint statements, Presidency declarations) rather than because of cumulative prior packages",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@8"
+   ],
+   "requete": "Are Council adoptions of sanctions packages 2014-2026 more frequently preceded by explicit political consensus-building actions (Presidency statements, coordinated ministerial pushes) than by gradual accumulation of prior measures?",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@8"
+   ],
+   "requete": "Examples 2014-2026 where a broad apparent political consensus among member states emerged but the Council failed to adopt a sanctions package or adoption was blocked/delayed",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@8"
+   ],
+   "requete": "Instances 2014-2026 where member-state disagreements or requests for amendments (procedural or political uncertainty) delayed Council adoption of an EU sanctions package against Russia",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@8"
+   ],
+   "requete": "Were delays in Council adoption of sanctions packages 2014-2026 more often attributable to inter-member-state uncertainty/disagreement than to legal/technical drafting issues?",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@8"
+   ],
+   "requete": "Cases 2014-2026 where, despite significant member-state disagreement or uncertainty, the Council nevertheless adopted a sanctions package rapidly",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@8",
+    "EME@8"
+   ],
+   "requete": "For 2014-2026 adoptions, which explanatory factor better predicts adoption timing: cumulative number/growth of prior sanctions packages or rapid emergence of political consensus following specific events?",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@8",
+    "INC@8"
+   ],
+   "requete": "For 2014-2026 cases, are adoption delays more strongly associated with the 'growth/cumulative' dynamic (policy saturation issues) or with active member-state uncertainty/disagreement?",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@8",
+    "INC@8"
+   ],
+   "requete": "For Council decisions 2014-2026, when political consensus emerges, how often is it nevertheless undermined by residual member-state uncertainty leading to postponement of adoption?",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@8 apparait",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "Dire OUI si, avant le 1er janvier 2027, un acte formel du Conseil de l'Union européenne (p.ex. décision ou règlement du Conseil, ou communiqué officiel du Conseil indiquant l'adoption) est publié et enregistré dans la base 'sanctions_ue' comme adoption du 22e train (programme RUS).",
+   "source_resolution": {
+    "emetteur": "Council of the European Union (Conseil de l'Union européenne)",
+    "document": "Acte formel d'adoption (Council Decision/Council Regulation) ou communiqué officiel du Conseil indiquant que le 22e train de sanctions présenté le 23/11/2026 a été adopté",
+    "regle_ambiguite": "Ne pas compter les seules propositions de la Commission ; compter uniquement les actes formels signés/publiés par le Conseil ou les enregistrements officiels de désignations dans 'sanctions_ue' explicitement datés comme décisions du Conseil. Les amendements ultérieurs adoptés par le Conseil qui se réfèrent au même train (22e) sont acceptés."
+   },
+   "vue_exterieure": {
+    "frequence": 0.9432947433304968,
+    "classe_de_reference": "fenêtres de 22 jours couvrant la période allant de la date d'information (2026-12-10) jusqu'à la date butoir (2026-12-31 inclus), évaluant si au moins un acte formel d'adoption du Conseil relatif au 22e train de sanctions (programme RUS) est enregistré dans chaque fenêtre",
+    "source": "Commission européenne, liste consolidée des sanctions financières — désignations en vigueur · programme RUS (https://data.europa.eu/data/datasets/consolidated-list-of-persons-groups-and-entities-subject-to-eu-financial-sanctions)",
+    "periode": "2024-2026",
+    "disponible_le": "2026-07-13",
+    "classe_alternative": null,
+    "motif_sans_alternative": "compte calculé sur une seule série du catalogue ; pas de seconde classe",
+    "ecart_critere": "identique : la série 'sanctions_ue' enregistre les décisions/désignations liées au programme RUS avec date, permettant de détecter la publication/entrée en vigueur d'un acte du Conseil adoptant le 22e train."
+   },
+   "programmation": {
+    "qui": "Council of the European Union (Council/Ministers), via the Irish Presidency and COREPER acting to submit a text for formal adoption",
+    "engagement": "The European Commission formally presented a proposed package on 23 November 2026; COREPER discussed the texts on 9 December 2026 and the Irish Presidency indicated texts were 'balanced' and hoped for agreement at the COREPER/Council meetings scheduled soon thereafter (public Commission statement 23 Nov 2026; EC midday briefing 25 Nov 2026; press reporting COREPER meetings 9 Dec 2026)."
+   }
+  }
+ ],
+ "_reparations": []
+}
