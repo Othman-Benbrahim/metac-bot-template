@@ -1,0 +1,386 @@
+{
+ "candidats": [
+  "COM@5",
+  "EME@5",
+  "POL@5",
+  "HIE@5"
+ ],
+ "contre_candidate": [
+  "POL@5"
+ ],
+ "mots": [
+  {
+   "carte": "HIE",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "La pratique constitutionnelle et les analyses contemporaines confirment que la nomination du Secrétaire général dépend de la recommandation du Conseil de sécurité puis de la nomination de l'Assemblée générale ; la décision du Conseil exige neuf votes y compris les voix concourantes des membres permanents (ex. Security Council Report, rapport spécial sur la nomination du SG ; CIC 2026 note le rôle de 'gatekeeping' du Conseil).",
+   "objet": "procédure d'investiture du SG de l'ONU",
+   "source": "Special Research Report No.3: Appointment of the UN Secretary-General (Security Council Report, 2021-01-11) ; Selecting the Next United Nations Secretary-General (Center on International Cooperation, 2026-09-21)",
+   "source_url": "https://securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/appointing_un_sg_report.pdf",
+   "date_consultation": "2026-12-10",
+   "classe_source": "contemporain",
+   "contre_observation": "En 1950 la réélection de Trygve Lie a été empêchée par l'URSS, et son mandat fut finalement prolongé par l'Assemblée générale sans recommandation du Conseil ; cet exemple historique montre que l'absence de recommandation n'empêche pas formellement une suite institutionnelle (référence historique citée dans le rapport du SCR).",
+   "portee": "marginale",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un rapport spécialisé du Security Council Report et une analyse académique/centre de recherche (CIC) : deux producteurs indépendants fournissant la même lecture du rôle gatekeeping du Conseil",
+    "source_urls": [
+     "https://securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/appointing_un_sg_report.pdf",
+     "https://cic.nyu.edu/resources/selecting-the-next-united-nations-secretary-general-power-legitimacy-and-the-design-of-the-un-highest-office"
+    ]
+   },
+   "passage": [
+    {
+     "localisation": "appointing_un_sg_report.pdf, §(Summary)",
+     "relation": "soutient",
+     "extrait": "The decision of the Security Council to recommend a candidate to the General Assembly is traditionally taken by resolution ... requires 'an affirmative vote of nine members including the concurring votes of permanent members'."
+    },
+    {
+     "localisation": "CIC resource, §1",
+     "relation": "soutient",
+     "extrait": "This means the appointee must be acceptable to the Security Council’s permanent members, yet credible to the membership that gives the office political authority. The Council’s recommendation is therefore decisive and has granted the Council a gatekeeping function."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "la règle de procédure (prérequis de la recommandation du Conseil puis vote de l'Assemblée) confère au Conseil de sécurité le pouvoir effectif de filtrage ; l'acceptabilité par les P5 est une condition nécessaire formelle pour la recommandation.",
+    "support": {
+     "type": "texte",
+     "reference": "Special Research Report No.3: Appointment of the UN Secretary-General (Security Council Report, 2021); CIC analysis (2026)",
+     "disponible_le": "2021-01-11"
+    },
+    "attendu": "la persistance de la hiérarchie institutionnelle : le Conseil identifie et recommande un nom, que l'Assemblée générale entérine ; l'issue de la sélection est donc un transfert d'autorité dans le cadre hiérarchique décrit.",
+    "contredirait": "une nomination de l'Assemblée générale sans recommandation du Conseil (exception historique de 1950) ou une réforme procédurale modifiant le rôle du Conseil."
+   }
+  },
+  {
+   "carte": "COM",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Des blocs régionaux ont historiquement exprimé des endorsements collectifs pour certains candidats (ex. le bloc africain a officiellement soutenu Kurt Waldheim en 1976 selon le New York Times), illustrant l'existence d'endorsements collectifs de la part d'États membres.",
+   "objet": "endorsements régionaux de candidats au poste de SG",
+   "source": "Echeverria Indicates Readiness To Take Waldheirn's Post at U.N. (The New York Times, 1976-10-19) ; Security Council Report (appointing_un_sg_report.pdf) mentionne aussi les endorsements régionaux et pratiques d'appui collectif.",
+   "source_url": "https://nytimes.com/1976/10/19/archives/echeverria-indicates-readiness-to-take-waldheims-post-at-u-n.html",
+   "date_consultation": "2026-12-10",
+   "classe_source": "contemporain",
+   "contre_observation": "Il existe des cas où un fort soutien de groupes d'États n'a pas conduit à une recommandation du Conseil (ex. blocages et véto ; voir 1996 où le Conseil n'a pas pu nommer Boutros Boutros‑Ghali pour un second mandat en raison d'un vote négatif d'un membre permanent).",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un quotidien international (NYT) et un rapport spécialisé (Security Council Report) documentent indépendamment l'existence d'endorsements régionaux",
+    "source_urls": [
+     "https://nytimes.com/1976/10/19/archives/echeverria-indicates-readiness-to-take-waldheims-post-at-u-n.html",
+     "https://securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/appointing_un_sg_report.pdf"
+    ]
+   },
+   "passage": [
+    {
+     "localisation": "NYT article (1976-10-19), §1-3",
+     "relation": "soutient",
+     "extrait": "The African bloc has already formally endorsed Mr. Waldheim for re-election."
+    },
+    {
+     "localisation": "appointing_un_sg_report.pdf, §(history)",
+     "relation": "soutient",
+     "extrait": "Regional organisations have also sometimes chosen to endorse candidates from their region."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "les groupements régionaux peuvent coordonner et exprimer un soutien collectif, fournissant une légitimité et un appui public à un candidat.",
+    "support": {
+     "type": "texte",
+     "reference": "NYT 1976 ; Security Council Report (appointing_un_sg_report.pdf)",
+     "disponible_le": "1976-10-19"
+    },
+    "attendu": "des endorsements publics ou formels d'un groupe d'États renforcent la visibilité et la crédibilité d'un candidat au niveau de l'Assemblée et peuvent influencer la dynamique des consultations informelles au Conseil.",
+    "contredirait": "l'absence totale d'actions coordonnées ou de déclarations collectives par des groupes d'États en faveur d'un candidat."
+   }
+  },
+  {
+   "carte": "EME",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Des candidats 'dark horse' ou émergents ont remporté la sélection après qu'un consensus ait émergé dans le processus informel de 'straw polls' (ex. Javier Pérez de Cuéllar a émergé comme candidat acceptable après impasse entre candidats établis selon des comptes rendus historiques).",
+   "objet": "apparition d'un consensus autour d'un candidat tardif",
+   "source": "Two-term UN Secretary-General Javier Pérez de Cuéllar dies at 100 (PBS, 2020-03-05) ; Security Council Report (historique du processus, mention des straw polls et de l'émergence de candidats compromis).",
+   "source_url": "https://pbs.org/newshour/world/two-term-un-secretary-general-javier-perez-de-cuellar-dies-at-100",
+   "date_consultation": "2026-12-10",
+   "classe_source": "contemporain",
+   "contre_observation": "Des candidatures tardives ou de dernier moment ont parfois échoué ou été retirées avant la recommandation (ex. cas de retraits tardifs documentés où un entrant s'est retiré en faveur d'un candidat soutenu par l'organe régional).",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un article de presse (PBS) et un rapport spécialisé (Security Council Report) décrivent indépendamment des cas d'émergence de compromis via straw polls",
+    "source_urls": [
+     "https://pbs.org/newshour/world/two-term-un-secretary-general-javier-perez-de-cuellar-dies-at-100",
+     "https://securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/appointing_un_sg_report.pdf"
+    ]
+   },
+   "passage": [
+    {
+     "localisation": "PBS (2020-03-05), §2",
+     "relation": "soutient",
+     "extrait": "When he began his tenure ... he was a little-known Peruvian who was a compromise candidate at a time when the United Nations was held in low esteem."
+    },
+    {
+     "localisation": "appointing_un_sg_report.pdf, §(straw polls history)",
+     "relation": "soutient",
+     "extrait": "The straw-ballot process ... allowed votes to be cast informally ... Eventually Javier Pérez de Cuéllar (Peru) emerged as an acceptable candidate."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "les processus informels (straw polls) permettent l'émergence d'un candidat de compromis non prescrit par un centre ; la convergence des votes produit une régularité d'acceptation sans prescription centrale.",
+    "support": {
+     "type": "texte",
+     "reference": "PBS (retrospective on Pérez de Cuéllar) ; Security Council Report (straw polls description)",
+     "disponible_le": "2020-03-05"
+    },
+    "attendu": "qu'une convergence progressive et non planifiée conduise à la mise en avant d'un candidat tardif acceptable pour un nombre suffisant de membres du Conseil.",
+    "contredirait": "le cas où tous les entrants tardifs sont éliminés sans consolidation d'un consensus."
+   }
+  },
+  {
+   "carte": "POL",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Les compétitions pour le poste de Secrétaire général ont été fréquemment déterminées par l'équilibre géopolitique et l'usage du veto par les membres permanents ; en 1996 le Conseil n'a pas pu recommander Boutros Boutros‑Ghali pour un second mandat après un vote négatif d'un membre permanent (communiqué du Secrétariat, 1996-11-19).",
+   "objet": "influence des grands acteurs et usage du veto sur la sélection du SG",
+   "source": "UN press release: SECURITY COUNCIL FAILS TO NOMINATE SECRETARY-GENERAL FOR SECOND TERM (1996-11-19) ; 'Selecting the Next United Nations Secretary-General' (CIC, 2026-09-21) et historique d'usage du veto (résumés disponibles).",
+   "source_url": "https://un.org/press/en/1996/19961119.sg2030.html",
+   "date_consultation": "2026-12-10",
+   "classe_source": "contemporain",
+   "contre_observation": "Il existe des épisodes où l'alignement géopolitique n'a pas prédit exactement l'issue (analyses empiriques montrent des cas de coalitions trans-blocs influant sur les décisions), mais ces cas n'annulent pas la centralité des P5 dans la sélection.",
+   "portee": "marginale",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "communiqué officiel de l'ONU et analyse académique/think tank (CIC) fournissent chacun une lecture consistante sur le rôle décisif des P5 et du veto",
+    "source_urls": [
+     "https://un.org/press/en/1996/19961119.sg2030.html",
+     "https://cic.nyu.edu/resources/selecting-the-next-united-nations-secretary-general-power-legitimacy-and-the-design-of-the-un-highest-office"
+    ]
+   },
+   "passage": [
+    {
+     "localisation": "UN press release (1996-11-19), §1",
+     "relation": "soutient",
+     "extrait": "In a vote taken by secret ballot, the draft resolution received 14 votes in favour, 1 vote against ... Since the negative vote was cast by a permanent member, the draft resolution was not adopted."
+    },
+    {
+     "localisation": "CIC resource, §1",
+     "relation": "soutient",
+     "extrait": "This means the appointee must be acceptable to the Security Council’s permanent members ... The Council’s recommendation is therefore decisive and has granted the Council a gatekeeping function."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "les intérêts des grandes puissances et le droit de veto structurent les possibilités effectives de recommandation ; un veto d'un permanent peut bloquer une recommandation même en présence d'une majorité.",
+    "support": {
+     "type": "texte",
+     "reference": "UN press release (1996-11-19) ; CIC analysis (2026-09-21)",
+     "disponible_le": "1996-11-19"
+    },
+    "attendu": "des blocages ou des ajustements de candidatures en fonction des sensibilités des P5 ; la négociation autour de postes et de concessions peut infléchir les votes des permanents.",
+    "contredirait": "une procédure où les P5 n'auraient plus de capacité effective de veto sur la recommandation."
+   },
+   "a6": "POL@5 : CTR → (le rôle des P5 fonctionne comme une contrainte institutionnelle qui borne les options disponibles, le veto bloque une recomposition ouverte) ; SEU → (aucun seuil unique de vote des membres non-P5 ne suffit à contraindre la dynamique des P5 ; l'issue tient aux préférences des permanents plutôt qu'à un franchissement collectif observable)."
+  }
+ ],
+ "liaisons": [
+  "COM@5 appui HIE@5",
+  "EME@5 appui HIE@5",
+  "POL@5 conflit HIE@5"
+ ],
+ "preuves_liaisons": [
+  "COM@5 appui HIE@5 : Security Council Report (appointing_un_sg_report.pdf, 2021) décrit comment les consultations des présidents d'organe et les endorsements régionaux sont transmis au Conseil, influençant la dynamique des recommandations (source: https://securitycouncilreport.org/atf/cf/%7B65BFCF9B-",
+  "EME@5 appui HIE@5 : historique des 'straw polls' (SCR) et cas de Javier Pérez de Cuéllar montrent qu'un candidat émergent peut rassembler un consensus suffisant au Conseil pour être recommandé (voir appointing_un_sg_report.pdf et retrospective PBS sur Pérez de Cuéllar : https://pbs.org/newshour/worl",
+  "POL@5 conflit HIE@5 : communiqué de l'ONU (1996-11-19) montrant que le vote négatif d'un membre permanent a empêché la recommandation d'un candidat, illustrant le conflit entre dynamique institutionnelle de recommandation et blocage géopolitique (https://un.org/press/en/1996/19961119.sg2030.html)."
+ ],
+ "questions": [
+  {
+   "question": "Le Conseil de sécurité aura-t-il, d'ici le 2026-12-31, recommandé un candidat au poste de Secrétaire général sans veto d'un membre permanent (permettant à l'Assemblée générale de procéder à la nomination) ?",
+   "si_oui": "HIE@5",
+   "si_non": "POL@5",
+   "resolution": "communicés officiels du Conseil de sécurité et du président de l'Assemblée générale datés au plus tard le 2026-12-31 ; procès-verbaux officiels et le communiqué de recommandation (ou l'annonce d'absence de recommandation) publieront la décision.",
+   "justification": {
+    "oui": "une recommandation claire et adoptée par le Conseil (9+ voix sans veto) est la preuve directe que la hiérarchie institutionnelle a été mise en œuvre et que l'issue suit le processus (confirme HIE persiste).",
+    "non": "l'absence de recommandation ou l'annonce publique d'un veto empêchant la recommandation montrera que les logiques géopolitiques (veto, P5) ont bloqué la procédure telle qu'attendue (attribuable à POL)."
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {},
+ "etat": "[2026-12-10 | 22 jours] HIÉRARCHIE@5[f] + COMMUNAUTÉ@5[f] + ÉMERGENCE@5[f] + POLARITÉ@5[f]",
+ "disponible_le": "2026-12-10",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "COM@5"
+   ],
+   "requete": "Frequency of unified regional or bloc endorsements for a single UN Secretary-General candidate, 1945-2020",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "COM@5"
+   ],
+   "requete": "Cases where broad member-state coalition endorsements increased a candidate's chance of Security Council recommendation, 1970-2020",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "COM@5"
+   ],
+   "requete": "Instances where a candidate had strong member-state coalition support but failed to receive a Security Council recommendation, 1970-2020",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@5"
+   ],
+   "requete": "Historical instances where a previously low-profile or late-emerging diplomat won the UN Secretary-General selection, 1945-2020",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@5"
+   ],
+   "requete": "Cases where an emergent consensus around a new candidate overcame initial preferences of permanent Security Council members, 1970-2020",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@5"
+   ],
+   "requete": "Instances where a late-emerging candidacy collapsed before Security Council recommendation, 1970-2020",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@5"
+   ],
+   "requete": "Frequency of UN Secretary-General choices influenced by balancing between geopolitical poles (e.g., Cold War blocs, regional rivalries), 1945-2020",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@5"
+   ],
+   "requete": "Cases where competition between major geopolitical actors produced vetoes or blocked candidates in the Security Council, 1970-2020",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@5"
+   ],
+   "requete": "Instances where geopolitical bloc alignment did not predict the Security Council recommendation outcome, 1970-2020",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "COM@5",
+    "EME@5"
+   ],
+   "requete": "Comparative cases where broad member-state coalition endorsement versus a late-emergent consensus determined the Security Council recommendation, 1970-2020",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "COM@5",
+    "POL@5"
+   ],
+   "requete": "Comparative cases where member-state coalition support versus geopolitical bloc balance determined the Security Council recommendation, 1970-2020",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@5",
+    "POL@5"
+   ],
+   "requete": "Comparative cases where a late-emergent candidacy versus major-power geopolitical alignment determined the Security Council recommendation, 1970-2020",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "HIÉRARCHIE@5 persiste",
+   "semantique": "presence",
+   "temporalite": "generique",
+   "resolution": "Dire OUI si, dans la fenêtre 2026-12-10 → 2027-01-01, Wikidata liste Lana Nusseibeh comme titulaire (y compris en qualité d'acting) du poste 'Secretary-General of the United Nations' ; dire NON sinon (y compris si aucune sélection n'a eu lieu en 2026).",
+   "source_resolution": {
+    "emetteur": "Wikidata (source primaire attendue pour la liste des titulaires) ; United Nations — communiqué officiel (source secondaire pour confirmation)",
+    "document": "Wikidata item for 'Secretary-General of the United Nations' / UN press release announcing the appointment",
+    "regle_ambiguite": "On considérera la nomination effective si une source autorisée (Wikidata reflétant une annonce officielle, ou directement le site/communiqué des Nations Unies) indique Lana Nusseibeh comme titulaire à une date incluse dans la fenêtre. Un mandat par intérim/acting est accepté comme qualification."
+   },
+   "vue_exterieure": {
+    "frequence": 0.0003714710252600297,
+    "classe_de_reference": "fenêtres de 22 jours couvrant la période 2026-12-10 à 2027-01-01 (1 fenêtre)",
+    "source": "Wikidata — titulaires du poste Q81066 (Secretary-General of the United Nations) (https://www.wikidata.org/wiki/Q81066)",
+    "periode": "1945-2026",
+    "disponible_le": "2017-01-01",
+    "classe_alternative": null,
+    "motif_sans_alternative": "compte calculé sur une seule série du catalogue ; pas de seconde classe",
+    "ecart_critere": "identique : le jeu 'titulaires du poste' indique directement qui est titulaire (nom et dates), ce qui correspond exactement au critère « personne sélectionnée comme Secrétaire général(e) des Nations Unies par le processus de 2026 »"
+   }
+  }
+ ],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "POL@5",
+   "vers": "cible",
+   "extrait": "The decision of the Security Council to recommend a candidate to the General Assembly is traditionally taken by resolution. It is a matter of substance which, under Article 27 paragraph 3 of the Charter, requires “an affirmative vote of nine members including the concurring votes of permanent members”.",
+   "source": "https://securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/appointing_un_sg_report.pdf"
+  },
+  {
+   "instruction": "lien",
+   "de": "COM@5",
+   "vers": "cible",
+   "extrait": "No other candidate received an endorsement by any United Nations member state, regarded as a prerequisite for serious consideration.",
+   "source": "https://nytimes.com/2021/06/08/world/americas/united-nations-secretary-general-antonio-guterres.html"
+  },
+  {
+   "instruction": "lien",
+   "de": "HIE@5",
+   "vers": "cible",
+   "extrait": "The constitutional gate has not moved since 1946. General Assembly resolution 11(I) of 24 January 1946 itself encouraged this configuration, inviting the Security Council to propose only one candidate and recommending that the General Assembly avoid debates on the nomination. The office derived legitimacy from broad acclamation around a single candidate, so that the Secretary-General would not enter office as the openly contested choice of one bloc against another.",
+   "source": "https://cic.nyu.edu/resources/selecting-the-next-united-nations-secretary-general-power-legitimacy-and-the-design-of-the-un-highest-office"
+  },
+  {
+   "instruction": "lien",
+   "de": "EME@5",
+   "vers": "cible",
+   "extrait": "The two candidates were asked to suspend their candidacies while the viability of other candidates was considered in a series of straw polls.",
+   "source": "https://securitycouncilreport.org/atf/cf/%7B65BFCF9B-6D27-4E9C-8CD3-CF6E4FF96FF9%7D/appointing_un_sg_report.pdf"
+  }
+ ]
+}
