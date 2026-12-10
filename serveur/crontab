@@ -161,3 +161,6 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 
 # 2026-12-10 (choix de l'auteur, 15 h 26) : veille Mastodon par les tendances, toutes les 3 heures (≈ 5 min).
 47 1-22/3 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_mastodon
+
+# 2026-12-10 (accord de l'auteur, 16 h 08) : veille Hacker News toutes les 3 heures (≈ 1 min).
+17 2-23/3 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_hackernews
