@@ -35,3 +35,12 @@ def test_criteres():
     r = pm.criteres(par_q)
     assert len(r["questions_gagnees"]) == 12 and r["questions_perdues"] == ["99"]
     assert r["verdict_puits_en_service"] and set(r["mesures"]) == {"C", "CP"}
+
+
+def test_matrice_par_lots(tmp_path):
+    import numpy as np
+    v = rh.ouvrir_vecteurs(tmp_path / "v.sqlite")
+    liens = [f"https://x/{i}" for i in range(2500)]
+    v.executemany("INSERT INTO vec VALUES (?, ?)", [(l, np.ones(4, dtype=np.float16).tobytes()) for l in liens])
+    garde, m = rh.matrice(v, liens + ["https://absent"])
+    assert len(garde) == 2500 and m.shape == (2500, 4)

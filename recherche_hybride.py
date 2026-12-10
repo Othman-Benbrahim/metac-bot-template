@@ -66,7 +66,10 @@ def candidats(c, depuis: str, fin: str = "9999", genres=("flux", "brief", "")) -
 
 def matrice(v, liens: list[str]):
     import numpy as np
-    vus = dict(v.execute(f"SELECT lien, v FROM vec WHERE lien IN ({','.join('?' * len(liens))})", liens)) if liens else {}
+    vus = {}
+    for i in range(0, len(liens), 900):            # 2026-12-10 : par lots (limite de variables SQL ; fenêtre du puits)
+        part = liens[i:i + 900]
+        vus.update(v.execute(f"SELECT lien, v FROM vec WHERE lien IN ({','.join('?' * len(part))})", part))
     garde = [l for l in liens if l in vus]
     if not garde:
         return [], np.zeros((0, 1), dtype=np.float32)

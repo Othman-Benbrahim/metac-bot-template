@@ -133,7 +133,8 @@ def principal() -> int:
     copie_i, copie_v = dossier / "index-puits-essai.sqlite", dossier / "vecteurs-puits-essai.sqlite"
     try:
         cp = copier(ri.INDEX, copie_i)
-        vp = copier(rh.VECTEURS, copie_v)
+        # les vecteurs du puits déjà calculés lors d'un passage interrompu avant tout jugement sont gardés (50 min)
+        vp = sqlite3.connect(copie_v) if copie_v.exists() else copier(rh.VECTEURS, copie_v)
         lignes = puits.charger(DEBUT, FIN)
         n = verser(cp, docs_puits(lignes))
         print(f"puits : {len(lignes)} lignes lues, {n} documents nouveaux dans la copie", flush=True)
@@ -150,8 +151,9 @@ def principal() -> int:
                                                   "questions_sans_rien_dans_la_fenetre", "modeles")},
                          ensure_ascii=False))
     finally:
-        for f in (copie_i, copie_v):
-            f.unlink(missing_ok=True)
+        copie_i.unlink(missing_ok=True)
+        if SORTIE.exists():
+            copie_v.unlink(missing_ok=True)
     return 0
 
 
