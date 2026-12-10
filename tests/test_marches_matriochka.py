@@ -32,3 +32,21 @@ def test_couche_gardee_seulement_si_elle_bat_le_parent():
     ch = mm.choisir_couches(reg, sel)
     gardees = {"/".join(map(str, k)) for k in ch["gardees"]}
     assert "tous/crypto" in gardees and "tous/indices" in gardees
+
+
+def test_brique_continuite_branchee_identique_au_banc():
+    import math
+    import seuils_prix as sp
+    s0, k, sig, t = 100.0, 110.0, 0.5, 30 / 365
+    for nu, N in ((None, 252), (5.0, 365)):
+        st = sig * math.sqrt(t)
+        banc = mm.proba_base("touche", math.log(k / s0), st, sig / math.sqrt(N), nu, True)
+        brique = sp.p_atteint_avant(s0, k, sig, t, nu, N)
+        assert abs(banc - brique) < 1e-12
+    assert sp.p_atteint_avant(s0, k, sig, t) > sp.p_atteint_avant(s0, k, sig, t, None, 252)
+
+
+def test_continuite_seulement_si_jugee_a_la_cloture():
+    import seuils_prix as sp
+    assert sp.JUGE_A_LA_CLOTURE.search("Will Bitcoin close above $120,000 on any day before March?")
+    assert not sp.JUGE_A_LA_CLOTURE.search("Will Bitcoin reach $120,000 before March?")

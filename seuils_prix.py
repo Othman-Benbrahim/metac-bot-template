@@ -48,6 +48,15 @@ PETROLE_WTI_DANS_LE_BOT = True    # avenant WTI (seuils-de-prix-wti.md) : critè
 # fourchettes des questions numériques restent normales (« queues épaisses » déjà rejetées sur les fourchettes).
 QUEUES_EPAISSES_DANS_LE_BOT = True
 HORIZON_MAX_STUDENT = 120     # jours
+# 2026-12-10 : essai préenregistré marches-matriochka (preenregistrements/marches-matriochka.md), confirmation A sur
+# 9 actifs neufs jamais utilisés (registre/marches-matriochka-a.json) : la correction de continuité C1 gagne
+# (−0,0110 [−0,0126 ; −0,0094]) et bat les recalages C2 et C3 ; formule fixe, aucun paramètre réglé.
+# Relecture indépendante (même soir) : l'essai jugeait sur les CLÔTURES ; les vraies questions « reach / hit » se
+# jugent le plus souvent sur le plus haut ou le plus bas de séance, où la brique est déjà plutôt trop prudente (95 vraies
+# questions : 21,6 % annoncé, 27,4 % réalisé). La correction ne s'applique donc qu'aux questions jugées sur la clôture.
+CONTINUITE_DANS_LE_BOT = True
+JUGE_A_LA_CLOTURE = re.compile(r"\b(close[sd]?|closing|settle[sd]?|settlement)\b", re.I)
+BGK = 0.5826
 NU_V2 = {"SP500": {7: 5.4, 30: 6.4, 90: 5.4}, "NASDAQCOM": {7: 6.8, 30: 8.0, 90: 12.0}, "DJIA": {7: 5.2, 30: 6.0, 90: 4.2},
          "CBBTCUSD": {7: 4.6, 30: 5.0, 90: 4.4}, "CBETHUSD": {7: 4.4, 30: 5.4, 90: 5.0},
          "DCOILBRENTEU": {7: 7.8, 30: 6.6, 90: 4.4}, "DCOILWTICO": {7: 7.4, 30: 5.8, 90: 4.2}}
@@ -83,13 +92,19 @@ def p_a_la_date(s0: float, k: float, sigma: float, t_ans: float, au_dessus: bool
     return p if au_dessus else 1 - p
 
 
-def p_atteint_avant(s0: float, k: float, sigma: float, t_ans: float, nu: float | None = None) -> float:
-    """Probabilité de toucher k avant la date (principe de réflexion) ; 1 si k est déjà franchi (Student si nu)."""
+def p_atteint_avant(s0: float, k: float, sigma: float, t_ans: float, nu: float | None = None,
+                    jours_par_an: int | None = None) -> float:
+    """Probabilité de toucher k avant la date (principe de réflexion) ; 1 si k est déjà franchi (Student si nu).
+    Si jours_par_an est donné : correction de continuité de Broadie, Glasserman et Kou (1997) — la question se juge
+    sur les clôtures quotidiennes, pas en continu ; le seuil est éloigné de 0,5826 × σ / √(jours par an)."""
     if s0 == k:
         return 1.0
     if t_ans <= 0 or sigma <= 0:
         return 0.0
-    return min(1.0, 2 * repartition(-abs(math.log(k / s0)) / (sigma * math.sqrt(t_ans)), nu))
+    ecart = abs(math.log(k / s0))
+    if jours_par_an and CONTINUITE_DANS_LE_BOT:
+        ecart += BGK * sigma / math.sqrt(jours_par_an)
+    return min(1.0, 2 * repartition(-ecart / (sigma * math.sqrt(t_ans)), nu))
 
 
 @lru_cache(maxsize=1)
@@ -188,9 +203,9 @@ def estimer(titre: str, jour: str, fin: str) -> dict | None:
         s0, pts, source = f["prix"], pts + [f["jour"]], f"API Ninjas ({f.get('bourse') or ''} {f.get('contrat') or ''})".strip()
     t = max(annees(jour, fin), 1 / 365)
     nu = nu_seuil(q["actif"], t)
-    p = p_a_la_date(s0, q["k"], sigma, t, q["au_dessus"], nu) if q["type"] == "date" else p_atteint_avant(s0, q["k"], sigma, t, nu)
+    p = p_a_la_date(s0, q["k"], sigma, t, q["au_dessus"], nu) if q["type"] == "date" else p_atteint_avant(s0, q["k"], sigma, t, nu, ACTIFS[q["actif"]][1] if JUGE_A_LA_CLOTURE.search(titre) else None)
     return {**q, "p": min(0.99, max(0.01, p)), "dernier_prix": s0, "date_prix": pts[-1], "sigma_annuel": round(sigma, 4), "source_prix": source,
-            "echeance": fin, "duree_ans": round(t, 4), "loi": f"Student {nu}" if nu else "normale"}
+            "echeance": fin, "duree_ans": round(t, 4), "loi": (f"Student {nu}" if nu else "normale") + (", continuité (clôtures)" if q["type"] == "touche" and CONTINUITE_DANS_LE_BOT and JUGE_A_LA_CLOTURE.search(titre) else "")}
 
 
 def sens_texte(e: dict) -> str:

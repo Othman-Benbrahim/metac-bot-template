@@ -57,3 +57,21 @@ ou infirme la couche « actif » le 31/03/2027. Résultat publié tel quel, sur 
   C1 à C3 s'y construisent sur la loi normale. Familles : Nikkei → indices ; litecoin, bitcoin cash → cryptomonnaies ;
   gaz naturel → pétrole et énergie ; taux de change → couches communes seulement.
 
+
+## Compte rendu de la confirmation A et de la relecture (2026-12-10, soir)
+- Passe unique (22 h 53) : 246 224 questions sur les 9 actifs neufs. Les trois bras gagnent : C1 −0,0110
+  [−0,0126 ; −0,0094] ; C2 = C3 −0,0079 [−0,0096 ; −0,0061] (aucune couche sous « tous actifs » n'a battu la couche
+  commune sur 2021-2022 : la matriochka s'est arrêtée au premier niveau).
+- C1 retenu plutôt que C2 et C3 : formule sans paramètre, sans effet sur les questions « à la date », que le recalage
+  dégrade (+0,0059) ; sur les « atteint avant » hors taux de change, C2 ferait un peu mieux que C1 (−0,0450 contre
+  −0,0429). Limite : le recalage a été réglé sur des probabilités de Student puis appliqué à des probabilités normales.
+- Relecture indépendante : « pas prêt » pour un branchement général. Les questions fabriquées se jugent sur les
+  clôtures ; les vraies questions « reach / hit » se jugent le plus souvent sur le plus haut ou le plus bas de séance,
+  où la brique est plutôt trop prudente (contrôle exploratoire, non préenregistré : 95 vraies questions, 21,6 % annoncé,
+  27,4 % réalisé ; C1 y ferait moins bien, +0,031 [−0,000 ; +0,067]).
+- Décision : C1 n'est branché QUE pour les questions dont le titre dit qu'elles se jugent sur la clôture (close,
+  closing, settle) ; les autres questions « atteint avant » gardent la brique telle quelle. Piste ouverte : un essai
+  préenregistré sur les questions jugées au plus haut ou au plus bas de séance (il faut des cours avec plus haut et plus
+  bas quotidiens, absents de FRED).
+- Un excès de confiance résiduel subsiste après C1 sur les questions fabriquées (90-100 % : 91,6 % annoncé, 88,2 %
+  réalisé).
