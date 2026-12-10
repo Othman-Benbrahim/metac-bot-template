@@ -335,6 +335,8 @@ def principal() -> int:
         n += ajouter(c, surveillance_pages.documents())
         import depots_sec                          # 2026-12-08 : dépôts SEC (introductions en Bourse, fusions)
         n += ajouter(c, depots_sec.documents())
+        import officiels_index                     # 2026-12-10 : Federal Register, Congrès, tribunaux, Conseil, élections
+        n += ajouter(c, officiels_index.documents())
     except Exception as e:
         print(f"lettres d'information : {type(e).__name__}")
     total = c.execute("SELECT COUNT(*) FROM docs").fetchone()[0]
