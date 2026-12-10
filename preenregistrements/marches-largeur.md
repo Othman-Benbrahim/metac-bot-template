@@ -72,3 +72,11 @@ l'essai.
 - Holm : valeur p bilatérale tirée du rééchantillonnage (deux fois la plus petite des parts de tirages au-dessus et
   au-dessous de 0), seuil 0,05 ; un bras gagne si sa valeur p corrigée est sous 0,05 ET sa différence moyenne sous 0.
 
+
+## Étape suivante (validée par l'auteur le 2026-12-10 à 22 h 02, après l'épreuve seulement)
+Si un bras gagne et entre dans le bot : réévaluation mensuelle « champion contre challenger ». Chaque mois, les
+paramètres sont réglés à nouveau sur tout le passé connu (challenger) ; le mois suivant, challenger et version en place
+(champion) sont jugés sur les questions fabriquées de ce mois ; le challenger ne remplace le champion que s'il gagne.
+Rappel : un « recalage en continu sur les erreurs passées » des fourchettes de prix a déjà été essayé et rejeté
+(inventaire des hypothèses du 2026-12-06) ; ici on ne corrige pas les erreurs, on règle à nouveau les mêmes paramètres.
+Le protocole détaillé sera écrit et validé avant de tourner. Coût nul (calcul sur le serveur).
