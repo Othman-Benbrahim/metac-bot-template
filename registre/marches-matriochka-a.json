@@ -1,0 +1,268 @@
+{
+ "preenregistrement": "preenregistrements/marches-matriochka.md",
+ "calcule": "2026-12-10T21:53Z",
+ "reglage": {
+  "journal_couches": [
+   {
+    "couche": "tous/crypto",
+    "delta": 0.0027,
+    "ic": [
+     0.00136,
+     0.004
+    ],
+    "n": 13216,
+    "gardee": false
+   },
+   {
+    "couche": "tous/energie",
+    "delta": -0.00041,
+    "ic": [
+     -0.00329,
+     0.00266
+    ],
+    "n": 9152,
+    "gardee": false
+   },
+   {
+    "couche": "tous/indices",
+    "delta": 5e-05,
+    "ic": [
+     -0.00028,
+     0.00032
+    ],
+    "n": 13648,
+    "gardee": false
+   }
+  ],
+  "couches_gardees": [
+   "tous"
+  ],
+  "global": [
+   0.10164477515535203,
+   0.8182775276746787
+  ],
+  "n_reglage": 92080,
+  "n_choix": 36016
+ },
+ "confirmation": "A, actifs neufs",
+ "actifs_manquants": [],
+ "questions": 246224,
+ "mois": 132,
+ "pertes": {
+  "R": 0.33778,
+  "C1": 0.3268,
+  "C2": 0.32992,
+  "C3": 0.32992
+ },
+ "bras": [
+  {
+   "id": "C1",
+   "nom": "Correction de continuité",
+   "delta": -0.01098,
+   "ic": [
+    -0.01255,
+    -0.00942
+   ],
+   "p": 0.0,
+   "p_holm": 0.0,
+   "gagne": true
+  },
+  {
+   "id": "C2",
+   "nom": "Continuité + recalage global",
+   "delta": -0.00786,
+   "ic": [
+    -0.0096,
+    -0.00609
+   ],
+   "p": 0.0,
+   "p_holm": 0.0,
+   "gagne": true
+  },
+  {
+   "id": "C3",
+   "nom": "Continuité + recalage en matriochka",
+   "delta": -0.00786,
+   "ic": [
+    -0.0096,
+    -0.00609
+   ],
+   "p": 0.0,
+   "p_holm": 0.0,
+   "gagne": true
+  }
+ ],
+ "par_actif": {
+  "CBBCHUSD": {
+   "C1": -0.02359,
+   "C2": -0.02154,
+   "C3": -0.02154
+  },
+  "CBLTCUSD": {
+   "C1": -0.02159,
+   "C2": -0.02128,
+   "C3": -0.02128
+  },
+  "DEXCAUS": {
+   "C1": -0.00168,
+   "C2": 0.00337,
+   "C3": 0.00337
+  },
+  "DEXJPUS": {
+   "C1": -0.00186,
+   "C2": 0.00055,
+   "C3": 0.00055
+  },
+  "DEXSZUS": {
+   "C1": -0.00154,
+   "C2": 0.00318,
+   "C3": 0.00318
+  },
+  "DEXUSEU": {
+   "C1": -0.00124,
+   "C2": 0.00329,
+   "C3": 0.00329
+  },
+  "DEXUSUK": {
+   "C1": -0.00155,
+   "C2": 0.00187,
+   "C3": 0.00187
+  },
+  "DHHNGSP": {
+   "C1": -0.03351,
+   "C2": -0.02852,
+   "C3": -0.02852
+  },
+  "NIKKEI225": {
+   "C1": -0.00629,
+   "C2": -0.00457,
+   "C3": -0.00457
+  }
+ },
+ "calibration_touche": {
+  "R": [
+   {
+    "tranche": "0-10 %",
+    "n": 57105,
+    "p_moyenne": 0.0112,
+    "part_oui": 0.0139
+   },
+   {
+    "tranche": "10-20 %",
+    "n": 6996,
+    "p_moyenne": 0.1476,
+    "part_oui": 0.1286
+   },
+   {
+    "tranche": "20-30 %",
+    "n": 5702,
+    "p_moyenne": 0.2507,
+    "part_oui": 0.2027
+   },
+   {
+    "tranche": "30-40 %",
+    "n": 5675,
+    "p_moyenne": 0.3485,
+    "part_oui": 0.2724
+   },
+   {
+    "tranche": "40-50 %",
+    "n": 5815,
+    "p_moyenne": 0.4507,
+    "part_oui": 0.3513
+   },
+   {
+    "tranche": "50-60 %",
+    "n": 6738,
+    "p_moyenne": 0.5506,
+    "part_oui": 0.4298
+   },
+   {
+    "tranche": "60-70 %",
+    "n": 7013,
+    "p_moyenne": 0.6515,
+    "part_oui": 0.5262
+   },
+   {
+    "tranche": "70-80 %",
+    "n": 7641,
+    "p_moyenne": 0.7518,
+    "part_oui": 0.6074
+   },
+   {
+    "tranche": "80-90 %",
+    "n": 10125,
+    "p_moyenne": 0.8533,
+    "part_oui": 0.7159
+   },
+   {
+    "tranche": "90-100 %",
+    "n": 10302,
+    "p_moyenne": 0.9414,
+    "part_oui": 0.8241
+   }
+  ],
+  "C3": [
+   {
+    "tranche": "0-10 %",
+    "n": 55443,
+    "p_moyenne": 0.014,
+    "part_oui": 0.0118
+   },
+   {
+    "tranche": "10-20 %",
+    "n": 7606,
+    "p_moyenne": 0.1484,
+    "part_oui": 0.1128
+   },
+   {
+    "tranche": "20-30 %",
+    "n": 6820,
+    "p_moyenne": 0.2504,
+    "part_oui": 0.1934
+   },
+   {
+    "tranche": "30-40 %",
+    "n": 7013,
+    "p_moyenne": 0.3491,
+    "part_oui": 0.2776
+   },
+   {
+    "tranche": "40-50 %",
+    "n": 7661,
+    "p_moyenne": 0.4513,
+    "part_oui": 0.3766
+   },
+   {
+    "tranche": "50-60 %",
+    "n": 9020,
+    "p_moyenne": 0.5503,
+    "part_oui": 0.4906
+   },
+   {
+    "tranche": "60-70 %",
+    "n": 10186,
+    "p_moyenne": 0.6512,
+    "part_oui": 0.5993
+   },
+   {
+    "tranche": "70-80 %",
+    "n": 9564,
+    "p_moyenne": 0.7487,
+    "part_oui": 0.7291
+   },
+   {
+    "tranche": "80-90 %",
+    "n": 9504,
+    "p_moyenne": 0.8461,
+    "part_oui": 0.8399
+   },
+   {
+    "tranche": "90-100 %",
+    "n": 295,
+    "p_moyenne": 0.9065,
+    "part_oui": 0.8847
+   }
+  ]
+ }
+}
