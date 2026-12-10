@@ -1,4 +1,5 @@
-"""Seuils de prix : probabilités log-normales sans dérive (référence preenregistrements/seuils-de-prix-reference.md).
+"""Seuils de prix : marche au hasard des log-prix sans dérive (référence preenregistrements/seuils-de-prix-reference.md) ;
+loi de Student pour les seuils des sept actifs FRED jusqu'à 120 jours depuis le 2026-12-10 (marches-largeur.md).
 
 Aucune cote de marché ni volatilité implicite : seulement l'historique des prix. Rien n'entre dans le bot à ce stade.
 """
@@ -40,26 +41,55 @@ for _s, _rx in ACTIONS.items():
 ACTIONS_DANS_LE_BOT = False
 PETROLE_WTI_DANS_LE_BOT = True    # avenant WTI (seuils-de-prix-wti.md) : critère atteint (−0,298), relecture indépendante « prêt » le 2026-11-29
 
+# 2026-12-10 : essai préenregistré marches-largeur (preenregistrements/marches-largeur.md, une seule passe, résultat
+# registre/marches-largeur.json) : V2 « queues épaisses » gagne contre la loi normale (−0,0047 [−0,0065 ; −0,0030],
+# 72 784 questions fabriquées de 2023 à 2026). Loi de Student ramenée à une variance 1, degrés de liberté par actif et
+# par horizon (7, 30, 90 jours) réglés sur 2015-2022 ; l'horizon le plus proche est pris. Seuils seulement : les
+# fourchettes des questions numériques restent normales (« queues épaisses » déjà rejetées sur les fourchettes).
+QUEUES_EPAISSES_DANS_LE_BOT = True
+HORIZON_MAX_STUDENT = 120     # jours
+NU_V2 = {"SP500": {7: 5.4, 30: 6.4, 90: 5.4}, "NASDAQCOM": {7: 6.8, 30: 8.0, 90: 12.0}, "DJIA": {7: 5.2, 30: 6.0, 90: 4.2},
+         "CBBTCUSD": {7: 4.6, 30: 5.0, 90: 4.4}, "CBETHUSD": {7: 4.4, 30: 5.4, 90: 5.0},
+         "DCOILBRENTEU": {7: 7.8, 30: 6.6, 90: 4.4}, "DCOILWTICO": {7: 7.4, 30: 5.8, 90: 4.2}}
+
+
+def nu_seuil(serie: str, t_ans: float) -> float | None:
+    """Degrés de liberté de la loi de Student pour un seuil de prix, ou None (loi normale)."""
+    jours = t_ans * 365
+    # Relecture indépendante (2026-12-10) : l'essai ne couvre que 7, 30 et 90 jours, et le gain est nul à 90 jours ;
+    # au-delà de 120 jours, on garde la loi normale (choix prudent, pas exigé par le préenregistrement).
+    if not QUEUES_EPAISSES_DANS_LE_BOT or serie not in NU_V2 or jours > HORIZON_MAX_STUDENT:
+        return None
+    return NU_V2[serie][min(NU_V2[serie], key=lambda h: abs(h - jours))]
+
+
+def repartition(z: float, nu: float | None) -> float:
+    """Fonction de répartition de la loi normale, ou de Student à variance 1 si nu est donné."""
+    if nu is None:
+        return phi(z)
+    from scipy.special import stdtr
+    return float(stdtr(nu, z / math.sqrt((nu - 2) / nu)))
+
 
 def phi(x: float) -> float:
     return 0.5 * (1 + math.erf(x / math.sqrt(2)))
 
 
-def p_a_la_date(s0: float, k: float, sigma: float, t_ans: float, au_dessus: bool = True) -> float:
-    """Probabilité d'être au-dessus (ou au-dessous) de k à la date, marche log-normale sans dérive."""
+def p_a_la_date(s0: float, k: float, sigma: float, t_ans: float, au_dessus: bool = True, nu: float | None = None) -> float:
+    """Probabilité d'être au-dessus (ou au-dessous) de k à la date, marche log-normale sans dérive (Student si nu)."""
     if t_ans <= 0 or sigma <= 0:
         return 1.0 if (s0 > k) == au_dessus else 0.0
-    p = phi(math.log(s0 / k) / (sigma * math.sqrt(t_ans)))
+    p = repartition(math.log(s0 / k) / (sigma * math.sqrt(t_ans)), nu)
     return p if au_dessus else 1 - p
 
 
-def p_atteint_avant(s0: float, k: float, sigma: float, t_ans: float) -> float:
-    """Probabilité de toucher k avant la date (principe de réflexion) ; 1 si k est déjà franchi."""
+def p_atteint_avant(s0: float, k: float, sigma: float, t_ans: float, nu: float | None = None) -> float:
+    """Probabilité de toucher k avant la date (principe de réflexion) ; 1 si k est déjà franchi (Student si nu)."""
     if s0 == k:
         return 1.0
     if t_ans <= 0 or sigma <= 0:
         return 0.0
-    return min(1.0, 2 * phi(-abs(math.log(k / s0)) / (sigma * math.sqrt(t_ans))))
+    return min(1.0, 2 * repartition(-abs(math.log(k / s0)) / (sigma * math.sqrt(t_ans)), nu))
 
 
 @lru_cache(maxsize=1)
@@ -157,9 +187,10 @@ def estimer(titre: str, jour: str, fin: str) -> dict | None:
             return None
         s0, pts, source = f["prix"], pts + [f["jour"]], f"API Ninjas ({f.get('bourse') or ''} {f.get('contrat') or ''})".strip()
     t = max(annees(jour, fin), 1 / 365)
-    p = p_a_la_date(s0, q["k"], sigma, t, q["au_dessus"]) if q["type"] == "date" else p_atteint_avant(s0, q["k"], sigma, t)
+    nu = nu_seuil(q["actif"], t)
+    p = p_a_la_date(s0, q["k"], sigma, t, q["au_dessus"], nu) if q["type"] == "date" else p_atteint_avant(s0, q["k"], sigma, t, nu)
     return {**q, "p": min(0.99, max(0.01, p)), "dernier_prix": s0, "date_prix": pts[-1], "sigma_annuel": round(sigma, 4), "source_prix": source,
-            "echeance": fin, "duree_ans": round(t, 4)}
+            "echeance": fin, "duree_ans": round(t, 4), "loi": f"Student {nu}" if nu else "normale"}
 
 
 def sens_texte(e: dict) -> str:

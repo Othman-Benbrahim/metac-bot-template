@@ -60,3 +60,19 @@ def test_bootstrap_signe():
     qs = [{"mois": f"2023-{m:02d}", "y": 1, "p": {"B0": 0.5, "V1": 0.7}} for m in range(1, 13) for _ in range(3)]
     r = ml.bootstrap(qs, "V1")
     assert r["delta"] < 0 and r["ic"][1] < 0 and r["p"] == 0.0
+
+
+def test_brique_seuils_student_branchee():
+    import seuils_prix as sp
+    assert sp.nu_seuil("SP500", 30 / 365) == 6.4 and sp.nu_seuil("SP500", 100 / 365) == 5.4
+    assert sp.nu_seuil("SP500", 200 / 365) is None
+    assert sp.nu_seuil("NVDA", 30 / 365) is None
+    # même calcul que le banc (V2) : queues plus épaisses loin du seuil, symétrie conservée
+    n = sp.p_a_la_date(100, 130, 0.3, 30 / 365)
+    s = sp.p_a_la_date(100, 130, 0.3, 30 / 365, nu=4.0)
+    assert s > n
+    p_bas = sp.p_a_la_date(100, 100 / 1.1, 0.3, 30 / 365, au_dessus=False, nu=5.0)
+    p_haut = sp.p_a_la_date(100, 110, 0.3, 30 / 365, au_dessus=True, nu=5.0)
+    assert abs(p_bas - p_haut) < 1e-12
+    z = -0.4
+    assert abs(sp.repartition(z, 6.4) - ml.t_unitaire_cdf(z, 6.4)) < 1e-12

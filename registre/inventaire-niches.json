@@ -1,0 +1,282 @@
+{
+ "questions_lues_hors_metaculus": 17708,
+ "pistes": {
+  "tribunaux": {
+   "n": 240,
+   "couches": {
+    "cour suprême des États-Unis": {
+     "n": 72,
+     "part_oui": 0.514,
+     "horizon_median_jours": 137.0,
+     "sources": {
+      "gjopen": 45,
+      "manifold": 25,
+      "polymarket": 2
+     },
+     "annees": "2016-2026",
+     "exemples": [
+      "SCOTUS strikes down Trump's Birthright Citizenship EO?",
+      "SCOTUS bars counting mail ballots after election day?",
+      "Will a new Supreme Court Justice be appointed before 20 January 2017?"
+     ]
+    },
+    "inculpation, procès, condamnation": {
+     "n": 104,
+     "part_oui": 0.375,
+     "horizon_median_jours": 27.0,
+     "sources": {
+      "manifold": 96,
+      "gjopen": 5,
+      "polymarket": 3
+     },
+     "annees": "2015-2025",
+     "exemples": [
+      "Andrew Tate guilty of human trafficking in 2024?",
+      "Will Yoon be sentenced to prison in 2025?",
+      "Any Tesla arsonist found guilty in 2025?"
+     ]
+    },
+    "décision d'un juge ou d'une cour (autres)": {
+     "n": 38,
+     "part_oui": 0.316,
+     "horizon_median_jours": 48.5,
+     "sources": {
+      "manifold": 33,
+      "polymarket": 3,
+      "gjopen": 2
+     },
+     "annees": "2016-2026",
+     "exemples": [
+      "Will the International Court of Justice win the Nobel Peace Prize in 2026?",
+      "Will the Court Force Trump to Refund Tariffs?",
+      "Will Chris Hill win the 2026 Collin County Judge election?"
+     ]
+    },
+    "procès civil, accord amiable": {
+     "n": 26,
+     "part_oui": 0.308,
+     "horizon_median_jours": 50.0,
+     "sources": {
+      "manifold": 22,
+      "gjopen": 2,
+      "polymarket": 1,
+      "cset": 1
+     },
+     "annees": "2017-2026",
+     "exemples": [
+      "Will Pxie and Destiny settle their lawsuit by the end of 2025?",
+      "Will Crude Oil (CL) settle at >$84 in June?",
+      "Before 1 July 2018, will Uber, or any of its subsidiaries, agree to a settlement or be found liable for trade "
+     ]
+    }
+   }
+  },
+  "congres": {
+   "n": 120,
+   "couches": {
+    "nomination confirmée par le Sénat": {
+     "n": 4,
+     "part_oui": 0.75,
+     "horizon_median_jours": 32.5,
+     "sources": {
+      "gjopen": 3,
+      "manifold": 1
+     },
+     "annees": "2016-2023",
+     "exemples": [
+      "Will Rex Tillerson be confirmed by the Senate as secretary of state before 30 April 2017?",
+      "Will Ketanji Brown Jackson be confirmed by the Senate before 1 May 2022?",
+      "Will >= 510 of Biden's political appointees be confirmed by the Senate by the end of 2022?"
+     ]
+    },
+    "budget, plafond de la dette, paralysie": {
+     "n": 40,
+     "part_oui": 0.425,
+     "horizon_median_jours": 39.0,
+     "sources": {
+      "manifold": 34,
+      "gjopen": 5,
+      "infer": 1
+     },
+     "annees": "2015-2026",
+     "exemples": [
+      "Will the U.S. Congress pass a budget reconciliation bill before 1 July 2025?",
+      "Will Musk pay the salaries of TSA agents during shutdown?",
+      "Will there be a partial or full government shutdown in the United States before the end of the year?"
+     ]
+    },
+    "vote d'un texte (chambre, Sénat, loi)": {
+     "n": 12,
+     "part_oui": 0.5,
+     "horizon_median_jours": 31.5,
+     "sources": {
+      "manifold": 7,
+      "gjopen": 3,
+      "polymarket": 2
+     },
+     "annees": "2015-2026",
+     "exemples": [
+      "Senate pass act to buy ≥1m Bitcoin?",
+      "Will the Senate pass the SAVE America Act (H.R. 7296)?",
+      "Will both houses of Congress pass legislation lifting or relaxing the oil-export ban before 1 April 2016?"
+     ]
+    },
+    "Congrès, autres": {
+     "n": 64,
+     "part_oui": 0.359,
+     "horizon_median_jours": 10.0,
+     "sources": {
+      "manifold": 54,
+      "gjopen": 8,
+      "polymarket": 2
+     },
+     "annees": "2015-2025",
+     "exemples": [
+      "Will Ghislaine Maxwell testify before Congress in 2025?",
+      "Lee Jae-myung impeached in 2025?",
+      "Will Brazil's President Dilma Rousseff resign or be impeached before 1 April 2016?"
+     ]
+    }
+   }
+  },
+  "regles_federales": {
+   "n": 38,
+   "couches": {
+    "agence fédérale : règle, approbation": {
+     "n": 12,
+     "part_oui": 0.083,
+     "horizon_median_jours": 144.0,
+     "sources": {
+      "manifold": 6,
+      "gjopen": 5,
+      "infer": 1
+     },
+     "annees": "2017-2025",
+     "exemples": [
+      "Will the FDA have authorized a medical device that incorporates LLM-based functionality by 31 March 2026?",
+      "Before 1 October 2017, will the FDA approve the sale of a gene-therapy treatment for inherited diseases?",
+      "Before 1 January 2018, will the FCC cease to regulate broadband service providers as common carriers under Tit"
+     ]
+    },
+    "décret présidentiel": {
+     "n": 7,
+     "part_oui": 0.429,
+     "horizon_median_jours": 34,
+     "sources": {
+      "manifold": 4,
+      "gjopen": 3
+     },
+     "annees": "2020-2023",
+     "exemples": [
+      "Before 14 August 2021, will an executive order be signed or federal legislation become law that would forgive ",
+      "Before 1 January 2022, will an executive order be signed or federal legislation become law that would limit or",
+      "Before 1 November 2022, will an executive order be signed or federal legislation become law that would forgive"
+     ]
+    },
+    "droits de douane, tarifs": {
+     "n": 7,
+     "part_oui": 0.571,
+     "horizon_median_jours": 110,
+     "sources": {
+      "gjopen": 3,
+      "manifold": 2,
+      "polymarket": 2
+     },
+     "annees": "2018-2026",
+     "exemples": [
+      "Trump impose large tariffs in first year?",
+      "Will US tariffs go up in 2025 iff Trump wins? (Up if Trump wins, or down if not.)",
+      "US x China tariff agreement by December 31?"
+     ]
+    },
+    "réglementation (autres)": {
+     "n": 12,
+     "part_oui": 0.25,
+     "horizon_median_jours": 139.5,
+     "sources": {
+      "manifold": 10,
+      "infer": 1,
+      "cset": 1
+     },
+     "annees": "2022-2025",
+     "exemples": [
+      "Will the U.S. federal government enact legislation that substantively regulates or authorizes regulation of ar",
+      "Will the majority of Swiss voters accept the Adoption of the Regulation on the European Border and Coast Guard",
+      "Will Kalshi receive regulatory approval for any election markets before the end of 2022?"
+     ]
+    }
+   }
+  },
+  "statistiques_publiees": {
+   "n": 142,
+   "couches": {
+    "inflation": {
+     "n": 34,
+     "part_oui": 0.441,
+     "horizon_median_jours": 32.0,
+     "sources": {
+      "manifold": 24,
+      "gjopen": 5,
+      "polymarket": 4,
+      "cset": 1
+     },
+     "annees": "2016-2026",
+     "exemples": [
+      "If Trump wins the election will the inflation rate in 2025 be below 2.5% (Current 2.5%)?",
+      "Will Jerome Powell say \"inflation\" 50 or more times during the May meeting?",
+      "Will inflation reach more than 4% in 2025?"
+     ]
+    },
+    "emploi, chômage": {
+     "n": 12,
+     "part_oui": 0.333,
+     "horizon_median_jours": 110.0,
+     "sources": {
+      "manifold": 8,
+      "gjopen": 3,
+      "infer": 1
+     },
+     "annees": "2019-2026",
+     "exemples": [
+      "Will China’s official youth unemployment rate fall below 15% in any monthly report released by 31 July 2026?",
+      "Will the monthly U.S. civilian unemployment rate (U3) reach or exceed 4.0% for any month before 1 November 202",
+      "Will the unemployment rate for the United Arab Emirates (UAE) exceed 5.00% in 2020?"
+     ]
+    },
+    "PIB, récession": {
+     "n": 32,
+     "part_oui": 0.469,
+     "horizon_median_jours": 101.5,
+     "sources": {
+      "manifold": 20,
+      "gjopen": 8,
+      "infer": 2,
+      "polymarket": 2
+     },
+     "annees": "2016-2026",
+     "exemples": [
+      "Will the US enter a recession by the end of 2024?",
+      "Will there be a US recession by EOY2025?",
+      "Will the US enter a recession by end of 2025? (Two quarters negative GDP growth)"
+     ]
+    },
+    "taux directeurs": {
+     "n": 64,
+     "part_oui": 0.328,
+     "horizon_median_jours": 45.0,
+     "sources": {
+      "polymarket": 35,
+      "manifold": 23,
+      "gjopen": 6
+     },
+     "annees": "2017-2026",
+     "exemples": [
+      "Will Fed cut interest rates 0 times in 2024?",
+      "Will Fed cut interest rates 1 time in 2024?",
+      "Will 1 Fed rate cut happen in 2025?"
+     ]
+    }
+   }
+  }
+ }
+}

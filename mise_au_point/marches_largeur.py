@@ -331,8 +331,8 @@ def vraies_questions(actifs: dict[str, Actif]) -> dict:
 
 
 def a_probas(a: Actif, i: int, hd: int, hr: int, x: float, forme: str, e: dict) -> dict:
-    sauve2, sauve5 = dict(a.nu2), dict(a.nu5)
-    a.nu2[hd], a.nu5[hd] = a.nu2[hr], a.nu5[hr]
+    sauve2, sauve5 = a.nu2, a.nu5
+    a.nu2, a.nu5 = {**a.nu2, hd: a.nu2[hr]}, {**a.nu5, hd: a.nu5[hr]}
     try:
         return a.probas(i, hd, x, forme, e)
     finally:

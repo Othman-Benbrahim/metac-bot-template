@@ -80,3 +80,17 @@ paramètres sont réglés à nouveau sur tout le passé connu (challenger) ; le 
 Rappel : un « recalage en continu sur les erreurs passées » des fourchettes de prix a déjà été essayé et rejeté
 (inventaire des hypothèses du 2026-12-06) ; ici on ne corrige pas les erreurs, on règle à nouveau les mêmes paramètres.
 Le protocole détaillé sera écrit et validé avant de tourner. Coût nul (calcul sur le serveur).
+
+## Compte rendu de la passe et de la relecture (2026-12-10, soir)
+- Passe unique de l'épreuve : 22 h 08 (heure de Paris ; 21:08Z dans le JSON), sans relance (`--refaire` jamais
+  utilisé). La section « Étape suivante » a été écrite et validée AVANT, à 22 h 02 ; « après l'épreuve seulement » veut
+  dire qu'elle ne s'appliquera qu'après. Avant la passe, un seul essai de fonctionnement a tourné, sur la période de
+  réglage (départs avant 2023) uniquement.
+- Vérification secondaire : 150 lignes (142 questions distinctes), et non 77 comme écrit plus haut (77 venait d'un autre
+  décompte, celui de la famille « Marché, prix » du 05/12 ; la lecture du calibrage d'origine, reprise ici, en reconnaît 150) ; descriptive, sans critère.
+- Relecture indépendante (agent sans part au calcul) : « prêt », aucun problème bloquant ; réglage refait avec données
+  coupées au 31/12/2022 identique ; brique branchée identique au banc (écart 2·10⁻¹⁴ sur 3 000 questions).
+- Branchement : V2 pour les seuils des sept actifs FRED ; loi normale gardée au-delà de 120 jours (prudence, gain nul à
+  90 jours) et pour les fourchettes numériques et les actions. Avec la borne du bot [0,01 ; 0,99], le gain attendu est
+  −0,0040 [−0,0057 ; −0,0022].
+

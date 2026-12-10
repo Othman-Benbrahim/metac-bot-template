@@ -105,7 +105,7 @@ def _briques(titre: str, jour: dt.date, fin: str) -> list[tuple[str, str, dict |
     import rencontres_regle as rr, sommets_regle as so, justice_regle as jr
     j = jour.isoformat()
     essais = [
-        ("prix", "seuils de prix : marche aléatoire log-normale calibrée sur la volatilité à 30 jours (FRED)",
+        ("prix", "seuils de prix : marche aléatoire des log-prix calibrée sur la volatilité à 30 jours (FRED), loi de Student jusqu'à 120 jours",
          lambda: spx.estimer(titre, j, spx.echeance(titre, j) or fin)),
         ("evenements", "événements comptés : taux mesuré sur la série du compte", lambda: evr.estimer(titre, j, fin, 0.5)),
         ("maintien", "maintien au pouvoir : tables de mortalité et de départs (Archigos)",
@@ -286,7 +286,7 @@ def construire(titre: str, fin: str, jour: dt.date | None = None, qid: str | Non
         if e:
             D["prix"] = {"actif": e["actif"], "valeur": e["dernier_prix"], "date_donnee": e["date_prix"],
                          "volatilite_annuelle_30j": e["sigma_annuel"], "seuil": e["k"], "source": e.get("source_prix", "FRED") + ", " + e["actif"], "source_volatilite": "FRED",
-                         "regle_entree": "R-prix"}
+                         "loi": e.get("loi", "normale"), "regle_entree": "R-prix"}
         elif q and q["actif"] in spx.ACTIONS and not spx.ACTIONS_DANS_LE_BOT:
             D["prix"] = silence("hors_domaine", actif=q["actif"],
                                 motif="actions non branchées (preenregistrements/seuils-de-prix-actions.md)")
