@@ -16,3 +16,8 @@
 - [adoption-d-une-loi-sur-le-devoir-de-vigilance-numerique-en-a](adoption-d-une-loi-sur-le-devoir-de-vigilance-numerique-en-a.md) (gemini/gemini-flash-latest)
 - [les-etats-unis-appellent-a-une-treve-de-90-jours-au-soudan](les-etats-unis-appellent-a-une-treve-de-90-jours-au-soudan.md) (gemini/gemini-flash-latest)
 - [affrontements-entre-partisans-du-hezbollah-et-police-antieme](affrontements-entre-partisans-du-hezbollah-et-police-antieme.md) (mistral/mistral-small-latest)
+- [congress-drops-plan-to-merge-us-and-israeli-military-element](congress-drops-plan-to-merge-us-and-israeli-military-element.md) (telephone/Qwen3-14B-Q4_0)
+- [hong-kong-government-whistle-blowers-shouldnt-need-to-turn-t](hong-kong-government-whistle-blowers-shouldnt-need-to-turn-t.md) (telephone/Qwen3-14B-Q4_0)
+- [us-house-passes-chinese-car-ban-after-lengthy-negotiations](us-house-passes-chinese-car-ban-after-lengthy-negotiations.md) (telephone/Qwen3-14B-Q4_0)
+- [us-federal-reserve-raises-rates-by-quarter-percentage-point](us-federal-reserve-raises-rates-by-quarter-percentage-point.md) (telephone/Qwen3-14B-Q4_0)
+- [zelensky-says-trump-administration-doesnt-want-ukraine-to-wi](zelensky-says-trump-administration-doesnt-want-ukraine-to-wi.md) (telephone/Qwen3-14B-Q4_0)
