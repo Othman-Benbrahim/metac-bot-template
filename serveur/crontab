@@ -151,3 +151,7 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 # 2026-12-10 (plan validé par l'auteur, 12 h 16) : veille Bluesky par tranches de 6 heures, sans programme toujours
 # allumé (le flux public garde 36 h et se rejoue depuis le dernier message traité). 2 h 27, 8 h 27, 14 h 27, 20 h 27 à Paris.
 27 1,7,13,19 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_bluesky
+
+# 2026-12-10 (accord de l'auteur, 12 h 12) : workflow « carte » de lecteur-local lancé par le serveur à heure fixe
+# (8 h 20, 10 h 20 après le relais des briefs du téléphone, 20 h 20 à Paris). Hors du verrou des tâches (un appel).
+20 7,9,19 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/declencher_carte.sh
