@@ -1,0 +1,237 @@
+{
+ "candidats": [
+  "CRO@6",
+  "CTR@6",
+  "PRO@6"
+ ],
+ "contre_candidate": [
+  "CTR@6"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le 17 novembre 2026 NIKE déclare engager des 'actions ciblées' pour repositionner Nike Sportswear, Jordan et Greater China, et précise que ces actions 'will pressure revenue through FY27 and into FY28' — une action managériale datée indiquant une pression attendue sur le chiffre d'affaires sur la période ciblée.",
+   "objet": "actions de repositionnement produit / stratégie commerciale et effet attendu sur le chiffre d'affaires (Sep-Nov 2026 trimestre)",
+   "source": "NIKE, Inc. - EX-99.1 - 8-K (Investor Day press release, 2026-11-17) ; Earnings call transcript / report (independent media) covering Q1 FY27 (Oct 2026)",
+   "source_url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000207/q2fy27exhibit991investorday.htm ; https://investing.com/news/transcripts/earnings-call-transcript-nike-posts-q1-2026-eps-beat-shares-sink-on-weak-sales-93CH-4928594",
+   "date_consultation": "2026-12-10",
+   "classe_source": "contemporain",
+   "contre_observation": "Il s'agit de décisions stratégiques de management (choix de portefeuille) et non d'une règle légale impérative : elles restreignent des options commerciales mais ne constituent pas un plafond réglementaire formel.",
+   "portee": "marginale",
+   "test": "paille",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Présentation officielle NIKE (Investor Day EX-99.1) et compte rendu indépendant / transcript de l'appel de résultats — deux producteurs distincts (émetteur officiel et média)."
+   },
+   "passage": [
+    {
+     "localisation": "EX-99.1 - 8-K Investor Day (2026-11-17), §1",
+     "relation": "soutient",
+     "extrait": "The Company is reaffirming its guidance for fiscal 2027... Portfolio Actions: We expect targeted actions to strengthen Nike Sportswear, Jordan and Greater China to pressure revenue through FY27 and into FY28."
+    },
+    {
+     "localisation": "Earnings call transcript (investing.com, Oct 2026), paragraphe résumé",
+     "relation": "soutient",
+     "extrait": "Management said fiscal 2027 revenue is expected to decline in the high single-digit range... the effects will likely continue into fiscal 2028."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "Des décisions de repositionnement de portefeuille (réduction de l'assortiment, réaffectation des ressources) peuvent limiter volontairement certains canaux et volumes sur une période donnée, retirant des options de croissance immédiate.",
+    "support": {
+     "type": "texte",
+     "reference": "NIKE Investor Day EX-99.1 (2026-11-17)",
+     "disponible_le": "2026-11-17"
+    },
+    "attendu": "une pression à la baisse sur le chiffre d'affaires corrélée aux actions déclarées",
+    "contredirait": "une hausse de revenus expliquée exclusivement par autres facteurs sans lien avec les actions présentées"
+   },
+   "option": {
+    "acteur": "NIKE management",
+    "avant": "poursuivre ventes et promotions à plein régime",
+    "apres": "mettre en œuvre des changements de portefeuille susceptibles de réduire certaines ventes à court terme"
+   }
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Les communications officielles et pièces de NIKE pour le trimestre Sep-Nov 2026 indiquent-elles explicitement que les actions de repositionnement (Nike Sportswear, Jordan, Greater China) ont réduit ou 'pressured' le chiffre d'affaires du trimestre (i.e. que la baisse de revenus est intentionnelle et liée à ces actions) ?",
+   "si_oui": "CTR@6",
+   "si_non": "CRO@6",
+   "resolution": "Lecture du communiqué officiel couvrant Q2 FY2027 (NIKE 8-K / press release) et du commentaire de la direction dans l'earnings release / earnings call. Une mention datée dans ces documents liant la baisse de revenus aux actions de repositionnement répondrait 'oui'.",
+   "justification": {
+    "oui": "Si le communiqué officiel lie explicitement la baisse de revenus du trimestre aux actions de repositionnement, cela remplit le marqueur observable d'une contrainte active → CTR@6.",
+    "non": "Si le communiqué n'établit pas ce lien et met en avant d'autres facteurs, l'hypothèse d'une option de croissance non contrainte reste possible → CRO@6."
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "CRO@6": "[contredit] Les communications contemporaines et la guidance management indiquent une pression à la baisse sur le chiffre d'affaires pour FY27 et au-delà ; cela contredit le marqueur observable d'une dynamique de croissance sur la période Sep-Nov 2026.",
+  "PRO@6": "[marqueur_non_rempli] Les séries chiffrées existent, mais les comparaisons robustes requises par le marqueur (au moins deux grandeurs mesurables suivies proprement à deux dates comparables) ne sont pas présentées de manière fiable pour la période Sep-Nov 2026 dans les sources consultées."
+ },
+ "etat": "[2026-12-10 | 7 jours] CONTRAINTE@6[f]",
+ "disponible_le": "2026-12-10",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Nike revenue and gross-margin trend Sep-Nov 2026 and prior four quarters (quarterly revenue, gross margin, and operating margin data)",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "CTR@6"
+   ],
+   "requete": "Compare instances where Nike revenue growth correlated with EPS changes versus instances where cost or guidance constraints dominated (historical quarters 2005-2026)",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6",
+    "PRO@6"
+   ],
+   "requete": "Cases where Nike posted revenue growth but GAAP diluted EPS fell or failed to rise due to share-count, one-offs or accounting adjustments (historical quarters 2005-2026)",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Nike announced guidance, cost pressures (COGS, freight, SG&A) and FX/one-time charge disclosures affecting Sep-Nov 2026 quarter (press releases, 10-Q/10-K notes around Q2 periods)",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "PRO@6"
+   ],
+   "requete": "Historical comparison of the impact on Nike's GAAP EPS of cost/guidance shocks versus share-count and stock-based compensation changes (2005-2026)",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6",
+    "CRO@6"
+   ],
+   "requete": "Quarters where rising costs or negative guidance did not depress Nike's GAAP EPS because revenue/mix improvements offset them (2005-2026)",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "Nike quarterly diluted shares outstanding, stock-based compensation and notable accounting adjustments and their reported effect on GAAP diluted EPS (2010-2026)",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PRO@6",
+    "CRO@6"
+   ],
+   "requete": "How often were Nike EPS changes driven primarily by share-count or accounting adjustments rather than by revenue/margin changes (historical quarters 2005-2026)",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PRO@6",
+    "CTR@6"
+   ],
+   "requete": "Instances where share-count adjustments or one-offs produced EPS improvements that ran counter to adverse guidance or cost pressures at Nike (2005-2026)",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "CTR@6"
+   ],
+   "requete": "Historical Nike quarters where strong top-line growth still produced weak EPS because of binding constraints (inventory, costs, FX) (2005-2026)",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "PRO@6"
+   ],
+   "requete": "Historical Nike quarters where EPS movements were attributable to share-count/one-offs rather than to underlying revenue/margin changes (2005-2026)",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "PRO@6"
+   ],
+   "requete": "Historical Nike quarters where accounting/share-count effects counteracted or amplified the effect of cost/guidance changes on GAAP EPS (2005-2026)",
+   "executee": true,
+   "date_execution": "2026-12-10"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "La résolution dira OUI si, dans le communiqué officiel couvrant Q2 FY2027, NIKE publie un EPS GAAP dilué strictement supérieur à $0.33.",
+   "source_resolution": {
+    "emetteur": "NIKE, Inc. (investors.nike.com et dépôts SEC)",
+    "document": "communiqué trimestriel officiel couvrant Q2 FY2027 (premier communiqué officiel de résultats trimestriels pour Q2 FY2027) ou l'8‑K/press release associé",
+    "regle_ambiguite": "On retient la valeur initialement publiée comme EPS GAAP dilué pour l'intégralité du trimestre dans ce communiqué/8‑K ; les mesures non‑GAAP, estimations ou corrections publiées ultérieurement ne sont pas prises en compte."
+   },
+   "vue_exterieure": {
+    "frequence": 0.875,
+    "classe_de_reference": "paires de trimestres consécutifs (transition EPS GAAP dilué du trimestre t au trimestre t+1) pour lesquelles l'EPS dilué du trimestre t+1 satisfait la progression minimale requise, définie par le rapport seuil / dernière_valeur_connue",
+    "source": "YCharts (table « NIKE EPS Diluted (Quarterly) » pour les trimestres 08/2020‑08/2026) complété par BusinessQuant et le 10‑Q de NIKE (voir [R1],[R2],[R3])",
+    "periode": "2005-2026",
+    "disponible_le": "2026-12-10",
+    "classe_alternative": {
+     "frequence": null,
+     "classe_de_reference": "paires de trimestres consécutifs (transition EPS GAAP dilué t→t+1) comptées sur la série officielle complète 2005‑2026 tirée des dépôts SEC / archive investisseurs de NIKE",
+     "source": "NIKE, Inc. investor relations / dépôts SEC (historique trimestriel complet 2005‑2026)",
+     "pourquoi_ecartee": "non utilisée car les sources accessibles dans la recherche ([R1],[R2],[R3]) fournissaient une série trimestrielle complète utile seulement à partir de 08/2020; je n'ai pas pu reconstituer honnêtement la série complète 2005‑2026 à partir des résultats fournis."
+    },
+    "ecart_critere": "La classe compte transitions historiques où EPS_{t+1} >= (0.33 / EPS_dilute_dernier_connu) * EPS_t (seuil relatif ≈ 0.6875 * EPS_t). La résolution de la question demande si EPS_Q2FY2027 est strictement > $0.33 (condition absolue). Les deux ne sont pas identiques : la classe mesure une progression relative d'un trimestre à l'autre, alors que la résolution porte sur une valeur absolue pour un trimestre futur."
+   },
+   "programmation": {
+    "qui": "NIKE, Inc. (investor relations / management)",
+    "engagement": "Nike a publié un calendrier de publication indiquant la diffusion des résultats du deuxième trimestre fiscal 2027 le 17 décembre 2026 (communiqué/IR calendar)."
+   }
+  }
+ ],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "CTR@6",
+   "vers": "cible",
+   "extrait": "Diluted earnings per share was $0.48",
+   "source": "https://sec.gov/Archives/edgar/data/320187/000032018726000184/q1fy27exhibit991er.htm"
+  }
+ ]
+}
