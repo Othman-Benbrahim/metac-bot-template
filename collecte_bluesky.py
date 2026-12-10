@@ -46,15 +46,19 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 REG = Path("registre")
-COMPTES = REG / "bluesky-comptes.csv"
-RELEVES = REG / "bluesky-releves.csv"
-DOSSIER = REG / "bluesky"
+# 2026-12-10, après le premier passage (≈ 460 messages par seconde au rattrapage, soit ≈ 16 min pour 3 heures) : la
+# collecte tourne HORS du verrou commun des tâches (serveur/bluesky.sh, son propre verrou) et écrit ses fichiers
+# publics dans ~/alphabet/bluesky/public ; une tâche courte les recopie dans registre/ et les publie.
+PUBLIC = Path(os.environ.get("BLUESKY_PUBLIC") or REG)
+COMPTES = PUBLIC / "bluesky-comptes.csv"
+RELEVES = PUBLIC / "bluesky-releves.csv"
+DOSSIER = PUBLIC / "bluesky"
 PRIVE = Path(os.environ.get("BLUESKY_PRIVE") or Path.home() / "alphabet" / "bluesky")
 JETSTREAM = "wss://jetstream2.us-east.bsky.network/subscribe"
 API = "https://public.api.bsky.app/xrpc/"
 TRANCHE_DEPART_H = 6
 LOOKBACK_H = 35               # le flux garde 36 h ; on reste une heure en dessous
-BUDGET_S = 30 * 60           # le verrou commun des tâches est tenu pendant le passage : au-delà, la suite au passage suivant
+BUDGET_S = 40 * 60           # au-delà, la suite au passage suivant (hors du verrou commun depuis le 2026-12-10)
 SEUIL_COMPTES, FENETRE_JOURS, MAX_PROPOSITIONS = 20, 7, 5
 MAX_RACCOURCIS = 300
 MIN_COMPTES_JOUR = 2          # sites gardés dans le fichier public d'un jour : cités par au moins 2 comptes ce jour-là
@@ -68,7 +72,9 @@ ECARTES = re.compile(r"(^|\.)(bsky\.app|bsky\.social|youtube\.com|youtu\.be|twit
                      r"discord\.gg|discord\.com|twitch\.tv|spotify\.com|soundcloud\.com|giphy\.com|tenor\.com|"
                      r"linktr\.ee|patreon\.com|ko-fi\.com|vimeo\.com|music\.apple\.com|podcasts\.apple\.com|"
                      r"mastodon\.social|tumblr\.com|pinterest\.com|imgur\.com|gofundme\.com|linkedin\.com|"
-                     r"google\.com|goo\.gl|apple\.com|amazon\.com|ebay\.com|etsy\.com|wikipedia\.org)$")
+                     r"google\.com|goo\.gl|apple\.com|amazon\.com|ebay\.com|etsy\.com|wikipedia\.org|klipy\.com|"
+                     r"flickr\.com|deviantart\.com|itch\.io|steampowered\.com|bandcamp\.com|archive\.org|"
+                     r"archive\.ph|archive\.today)$|^(static|cdn|media|img|images|i|v)\.")   # 2026-12-10 : hébergeurs d'images
 INTERDITS = re.compile(r"polymarket|kalshi|manifold|metaculus|predictit|betfair|oddschecker|bet365|draftkings|"
                        r"fanduel|smarkets|casino|gambl", re.I)
 CHAMPS_COMPTES = ["handle", "did", "groupe", "origine", "ajoute_le", "statut", "dernier_message"]
@@ -418,6 +424,7 @@ class Tranche:
         self.raccourcis: list[tuple[str, str, str]] = []
         self.cites: list[tuple[str, str, str]] = []      # (jour, did cité, did suivi qui cite)
         self.lus = 0
+        self.coupures = 0
         self.premier = self.dernier = 0
 
     def traiter(self, e: dict) -> None:
@@ -480,21 +487,34 @@ def lire_flux(tranche: Tranche, curseur_us: int, jusqu_us: int, budget_s: float 
            f"&cursor={curseur_us}")
 
     async def boucle():
-        dernier, fin = curseur_us, time.monotonic() + budget_s
-        async with websockets.connect(url, open_timeout=30, max_size=2**22, user_agent_header=politesse.UA) as ws:
-            while time.monotonic() < fin:
-                try:
-                    brut = await asyncio.wait_for(ws.recv(), timeout=60)
-                except asyncio.TimeoutError:
-                    return dernier, False
-                e = json.loads(brut)
-                us = int(e.get("time_us") or 0)
-                if us <= curseur_us:
-                    continue
-                tranche.traiter(e)
-                dernier = max(dernier, us)
-                if us >= jusqu_us:
-                    return dernier, True
+        # 2026-12-10 : le flux coupe parfois la connexion pendant un long rattrapage (premier passage : coupure après
+        # 6 min) ; on se reconnecte au dernier message traité, 5 fois au plus.
+        dernier, fin, coupures = curseur_us, time.monotonic() + budget_s, 0
+        while time.monotonic() < fin:
+            url = (f"{JETSTREAM}?wantedCollections=app.bsky.feed.post&wantedCollections=app.bsky.feed.repost"
+                   f"&cursor={dernier}")
+            try:
+                async with websockets.connect(url, open_timeout=30, max_size=2**22,
+                                              user_agent_header=politesse.UA) as ws:
+                    while time.monotonic() < fin:
+                        try:
+                            brut = await asyncio.wait_for(ws.recv(), timeout=60)
+                        except asyncio.TimeoutError:
+                            return dernier, False
+                        e = json.loads(brut)
+                        us = int(e.get("time_us") or 0)
+                        if us <= dernier:
+                            continue
+                        tranche.traiter(e)
+                        dernier = us
+                        if us >= jusqu_us:
+                            return dernier, True
+            except websockets.exceptions.ConnectionClosed:
+                coupures += 1
+                tranche.coupures = coupures
+                if coupures > 5:
+                    raise
+                await asyncio.sleep(5)
         return dernier, False
     return asyncio.run(boucle())
 
@@ -509,13 +529,17 @@ def _lire_json(f: Path, defaut):
 
 
 def noter_releve(r: dict) -> None:
-    neuf = not RELEVES.exists()
+    try:
+        anciens = list(csv.DictReader(RELEVES.open(encoding="utf-8")))
+    except OSError:
+        anciens = []
+    champs = list(dict.fromkeys([k for x in anciens for k in x] + list(r)))
     RELEVES.parent.mkdir(parents=True, exist_ok=True)
-    with RELEVES.open("a", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(r))
-        if neuf:
-            w.writeheader()
-        w.writerow(r)
+    with RELEVES.open("w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=champs, restval="")
+        w.writeheader()
+        for x in anciens + [r]:
+            w.writerow(x)
 
 
 def principal() -> int:
@@ -578,7 +602,8 @@ def principal() -> int:
          "debut": datetime.fromtimestamp(curseur / 1e6, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
          "fin": datetime.fromtimestamp(dernier / 1e6, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
          "messages_lus": t.lus, "messages_comptes_suivis": len(t.messages), "a_jour": a_jour,
-         "trou_s": round(trou_s), "duree_s": round(time.monotonic() - t0), "erreur": erreur}
+         "trou_s": round(trou_s), "duree_s": round(time.monotonic() - t0), "erreur": erreur,
+         "coupures": t.coupures}
     noter_releve(r)
     print(json.dumps({**r, "comptes_suivis": sum(1 for x in comptes if x.get("statut") == "actif"),
                       "comptes_semes_essayes": semes, "comptes_ajoutes": len(ajoutes), "sites_proposes": len(proposes),

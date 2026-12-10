@@ -77,3 +77,12 @@ def test_extension_seulement_identifiants_domaine(monkeypatch):
              for d in ("did:plc:j", "did:plc:p")}
     cites["did:plc:seul"] = [["2026-12-05", "did:plc:r"]] * 9                         # un seul compte qui cite
     assert cb.etendre_comptes(None, comptes, cites, date(2026, 12, 10)) == ["journal.example"]
+
+
+def test_releves_colonne_ajoutee(tmp_path, monkeypatch):
+    import csv
+    monkeypatch.setattr(cb, "RELEVES", tmp_path / "r.csv")
+    cb.noter_releve({"releve": "a", "messages_lus": 1})
+    cb.noter_releve({"releve": "b", "messages_lus": 2, "coupures": 3})
+    L = list(csv.DictReader((tmp_path / "r.csv").open()))
+    assert [(x["releve"], x["coupures"]) for x in L] == [("a", ""), ("b", "3")]
