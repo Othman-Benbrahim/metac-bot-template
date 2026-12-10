@@ -62,6 +62,15 @@ SERIES = {
     "PZINCUSDM": "prix mondial du zinc (FMI), mensuel (matières stratégiques) ; 0.10.389",
     "PWHEAMTUSDM": "prix mondial du blé (FMI), mensuel (alimentation mondiale) ; 0.10.389",
     "PMAIZMTUSDM": "prix mondial du maïs (FMI), mensuel (alimentation mondiale) ; 0.10.389",
+    # 2026-12-10 (préenregistrement marches-matriochka.md, validé à 22 h 38) : actifs neufs pour la confirmation A
+    "NIKKEI225": "indice Nikkei 225, quotidien (laboratoire des marchés, confirmation)",
+    "CBLTCUSD": "cours du litecoin (Coinbase), quotidien (laboratoire des marchés, confirmation)",
+    "CBBCHUSD": "cours du bitcoin cash (Coinbase), quotidien (laboratoire des marchés, confirmation)",
+    "DEXUSEU": "dollars pour un euro, quotidien (laboratoire des marchés, confirmation)",
+    "DEXJPUS": "yens pour un dollar, quotidien (laboratoire des marchés, confirmation)",
+    "DEXUSUK": "dollars pour une livre, quotidien (laboratoire des marchés, confirmation)",
+    "DEXCAUS": "dollars canadiens pour un dollar, quotidien (laboratoire des marchés, confirmation)",
+    "DEXSZUS": "francs suisses pour un dollar, quotidien (laboratoire des marchés, confirmation)",
 }
 
 
