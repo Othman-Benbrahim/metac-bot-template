@@ -21,3 +21,8 @@
 - [us-house-passes-chinese-car-ban-after-lengthy-negotiations](us-house-passes-chinese-car-ban-after-lengthy-negotiations.md) (telephone/Qwen3-14B-Q4_0)
 - [us-federal-reserve-raises-rates-by-quarter-percentage-point](us-federal-reserve-raises-rates-by-quarter-percentage-point.md) (telephone/Qwen3-14B-Q4_0)
 - [zelensky-says-trump-administration-doesnt-want-ukraine-to-wi](zelensky-says-trump-administration-doesnt-want-ukraine-to-wi.md) (telephone/Qwen3-14B-Q4_0)
+- [suspect-in-hungarian-central-bank-case-arrested-in-moscow-po](suspect-in-hungarian-central-bank-case-arrested-in-moscow-po.md) (telephone/Qwen3-14B-Q4_0)
+- [putin-vows-full-takeover-of-ukraines-zaporizhzhia-region](putin-vows-full-takeover-of-ukraines-zaporizhzhia-region.md) (telephone/Qwen3-14B-Q4_0)
+- [disciplinary-proceedings-cannot-be-initiated-one-year-after](disciplinary-proceedings-cannot-be-initiated-one-year-after.md) (telephone/Qwen3-14B-Q4_0)
+- [ppp-says-pm-phoned-bilawal-thanked-him-for-appreciating-govt](ppp-says-pm-phoned-bilawal-thanked-him-for-appreciating-govt.md) (telephone/Qwen3-14B-Q4_0)
+- [naqvi-urges-political-parties-to-reach-consensus-on-system-r](naqvi-urges-political-parties-to-reach-consensus-on-system-r.md) (telephone/Qwen3-14B-Q4_0)
