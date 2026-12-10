@@ -1,10 +1,10 @@
 {
  "w": 0.15,
- "questions_au_journal": 28,
- "resolues": 5,
- "ecart_moyen": -0.0005,
+ "questions_au_journal": 30,
+ "resolues": 6,
+ "ecart_moyen": -0.0238,
  "e_processus": {
-  "richesse": 1.0,
+  "richesse": 1.0049,
   "seuil": 20.0,
   "atteint_a": null,
   "trajet": [
@@ -12,7 +12,8 @@
    1.0,
    1.0,
    1.0,
-   1.0
+   1.0,
+   1.0049
   ]
  },
  "verdict": "en cours",
@@ -61,6 +62,15 @@
    "p_bot_gagnante": 0.07,
    "p_melange_gagnante": 0.0895,
    "ecart": -0.2457
+  },
+  {
+   "question_id": "47071",
+   "titre": "How many by-elections will the Liberal Party of Canada win on December 7, 2026?",
+   "n_options": 7,
+   "constatee_le": "2026-12-10T03:33:12+00:00",
+   "p_bot_gagnante": 0.0713,
+   "p_melange_gagnante": 0.082,
+   "ecart": -0.1404
   }
  ],
  "note": "écart = perte(mélange) − perte(bot) sur l'option gagnante ; négatif : le mélange aide"
