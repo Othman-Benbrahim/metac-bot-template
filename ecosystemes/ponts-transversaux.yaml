@@ -417,3 +417,8 @@ ponts:
 # ---------- puissance de corrosion (veille de l'auteur, 2026-11-22, 16 h 37 ; Dabila, Escudier, Marti, Sciences Po)
 - {de: classes-sociales:classes_populaires, vers: reseaux-sociaux:corrosion, canal: comportement, nature: "phase 1 : le citoyen désabusé par le déclassement et l'insécurité, première cible de la corrosion"}
 - {de: plancher-social:inegalites, vers: reseaux-sociaux:corrosion, canal: economie, nature: "l'écart entre promesses démocratiques et résultats, réservoir de griefs exploitables"}
+# ---------- « exploité, pas fabriqué » (veille de l'auteur, 2026-12-10, 20 h 54 ; conférence de l'ECST du 18 nov. 2026 sur
+# la vague de manifestations de l'automne 2026 en Italie, Pologne et France) ; les trois ponts sont déclarés, non mesurés
+- {de: inflation-mondiale:prix_conso, vers: politique-interieure:contestation, canal: economie, nature: "griefs intérieurs (vie chère, carburant, budgets publics) à l'origine des manifestations ; déclarée, non mesurée"}
+- {de: information-cyber:recits, vers: politique-interieure:contestation, canal: information, nature: "réseaux d'influence étrangers : amplifient une contestation née d'un grief réel, ne la créent pas ; sans grief, pas d'effet ; déclarée, non mesurée"}
+- {de: infrastructures-critiques:attaques, vers: securite-publique:polices, canal: conflit, nature: "les sabotages dispersent l'attention et les moyens de sécurité (effet négatif sur leur disponibilité) ; déclarée, non mesurée"}
