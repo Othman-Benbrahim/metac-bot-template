@@ -88,8 +88,9 @@ def candidats_titres(c: sqlite3.Connection, jours: int = 30, min_docs: int = 3, 
     compte: Counter = Counter()
     milieu: Counter = Counter()
     forme: dict[str, str] = {}
-    for titre, fr in c.execute("SELECT titre, COALESCE(titre_fr, '') FROM docs WHERE genre IN ('flux', 'brief') "
-                               "AND date >= ?", (debut.isoformat(),)):
+    genres = ri.ESPACES["actualite"]                       # 2026-12-10 : puits compris
+    for titre, fr in c.execute(f"SELECT titre, COALESCE(titre_fr, '') FROM docs WHERE genre IN ({','.join('?' * len(genres))}) "
+                               "AND date >= ?", (*genres, debut.isoformat())):
         vus = set()
         for t in (titre, fr):
             longs = [w for w in (t or "").split() if len(w) > 3]

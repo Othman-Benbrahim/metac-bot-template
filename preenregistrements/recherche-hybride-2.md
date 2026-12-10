@@ -53,3 +53,10 @@ articles présents dans les deux listes ne comptent pas). La borne du bootstrap 
 côté de chaque verdict, **sans changer aucun critère**.
 
 Un seul passage. Coût prévu : moins de 2 $. Résultat : `registre/banc-recherche-hybride-2.json`.
+
+## Précision du 2026-12-10 (avant tout calcul du banc 2)
+
+Depuis le 10 décembre, le puits (registre/puits) est dans l'espace « actualité » de l'index en service (essai
+préenregistré réussi, preenregistrements/puits-moteur.md : précision@5 de 22,3 % à 35,7 %). Le banc 2 tournera donc sur
+l'index avec le puits pour toutes ses versions ; il rapporte en plus, sans critère, la version sans le puits (genres
+flux, brief, vide) pour confirmer l'écart sur des questions neuves, comme prévu par ce préenregistrement-là.

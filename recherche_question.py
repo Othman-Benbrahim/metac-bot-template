@@ -220,11 +220,17 @@ def chercher_question(c, question: str, n: int = 200, plongeur=None, stats=None,
     if not mots:
         return {"decoupage": dec, "resultats": []}
     expr = "{titre mots titre_fr} : (" + " OR ".join(f'"{m}"' for m in mots[:20]) + ")"
-    lignes = c.execute("SELECT d.lien, d.titre, d.date, d.source, d.genre, COALESCE(d.mots, ''), COALESCE(d.titre_fr, ''), "
-                       "COALESCE(d.themes, '') FROM docs_fts JOIN docs d ON d.rowid = docs_fts.rowid WHERE docs_fts "
-                       "MATCH ? AND d.genre IN ('flux', 'brief') LIMIT 600", (expr,)).fetchall()
     debut = (auj - timedelta(days=RECENT)).isoformat()
     fin = dec["echeance"] or "9999"
+    # 2026-12-10 : le puits entre dans l'espace « actualité » (≈ 4 000 articles par jour) ; les 600 lus sont désormais
+    # les mieux classés (BM25) de la fenêtre élargie d'un jour de chaque côté (les exclus « hors fenêtre » restent montrés),
+    # et non 600 pris au hasard de l'index.
+    genres = ri.ESPACES["actualite"]
+    marge_debut = (date.fromisoformat(debut) - timedelta(days=1)).isoformat()
+    lignes = c.execute("SELECT d.lien, d.titre, d.date, d.source, d.genre, COALESCE(d.mots, ''), COALESCE(d.titre_fr, ''), "
+                       "COALESCE(d.themes, '') FROM docs_fts JOIN docs d ON d.rowid = docs_fts.rowid WHERE docs_fts "
+                       f"MATCH ? AND d.genre IN ({','.join('?' * len(genres))}) AND substr(COALESCE(d.date, ''), 1, 10) >= ? "
+                       "ORDER BY bm25(docs_fts) LIMIT 600", (expr, *genres, marge_debut)).fetchall()
     objets_plats = [(o, _plat(o)) for o in dec["objets"]]
     prof = profil(c, dec)
     entites, entites_plates, poids_ent = prof["entites"], prof["entites_plates"], prof["poids"]

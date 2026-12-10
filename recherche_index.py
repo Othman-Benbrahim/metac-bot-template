@@ -18,6 +18,7 @@ import json
 import os
 import re
 import sqlite3
+from datetime import date, timedelta
 import sys
 from pathlib import Path
 
@@ -238,7 +239,7 @@ def norme(q: str) -> str:
     return " ".join(m.lower() for m in re.findall(r"\w+", q or "", flags=re.UNICODE))
 
 
-ESPACES = {"actualite": ("flux", "brief", ""), "veille": ("veille",),   # 2026-12-05, 18 h 12 : jamais mélangés (auteur)
+ESPACES = {"actualite": ("flux", "brief", "", "puits"), "veille": ("veille",),   # 2026-12-05, 18 h 12 : jamais mélangés (auteur)
             "officiel": ("officiel",)}                                 # 2026-12-08 : dépôts SEC (depots_sec.py)
 
 
@@ -291,8 +292,26 @@ def depuis_sources_ajoutees(fichier: Path | None = None, client=None) -> list[di
     return out
 
 
+def depuis_puits(c: sqlite3.Connection, marge_jours: int = 3, aujourdhui: date | None = None) -> list[dict]:
+    """2026-12-10 (essai préenregistré réussi, preenregistrements/puits-moteur.md ; accord de l'auteur, 10 h 01) : les
+    articles du puits (registre/puits, collecte_rss) dans l'espace « actualité ». Lien, titre, date de publication, site,
+    noms propres ; jamais le texte. Reprend depuis le dernier jour du puits déjà indexé (moins une marge), tout le puits
+    la première fois."""
+    import puits
+    auj = aujourdhui or date.today()
+    dernier = c.execute("SELECT MAX(substr(date, 1, 10)) FROM docs WHERE genre = 'puits'").fetchone()[0]
+    debut = date.fromisoformat(dernier) - timedelta(days=marge_jours) if dernier else date(2026, 1, 1)
+    return [{"lien": r.get("u"), "titre": r.get("t"), "date": r.get("j"), "source": r.get("d", ""), "genre": "puits",
+             "mots": " ".join(r.get("n") or [])} for r in puits.charger(debut, auj)]
+
+
 def principal() -> int:
     c = ouvrir()
+    n_puits = ajouter(c, depuis_puits(c))
+    # titres du puits jamais traduits (trop nombreux pour le service de traduction) : '' et non NULL
+    c.execute("UPDATE docs SET titre_fr = '' WHERE genre = 'puits' AND titre_fr IS NULL")
+    c.commit()
+    print(f"puits : {n_puits} nouveaux")
     par_id, par_titre = themes_des_flux()
     n = ajouter(c, depuis_veille_flux(REG / "veille-flux.json", par_id))
     completer_flux(c, par_titre)

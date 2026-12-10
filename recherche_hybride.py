@@ -57,7 +57,7 @@ def calculer_vecteurs(c, v, plongeur, lot: int = 256, maxi: int | None = None, d
     return n
 
 
-def candidats(c, depuis: str, fin: str = "9999", genres=("flux", "brief", "")) -> dict[str, tuple]:
+def candidats(c, depuis: str, fin: str = "9999", genres=ri.ESPACES["actualite"]) -> dict[str, tuple]:
     """Documents de la fenêtre : lien → (titre, date, source, genre, titre_fr)."""
     q = (f"SELECT lien, titre, date, source, genre, COALESCE(titre_fr, '') FROM docs WHERE genre IN "
          f"({','.join('?' * len(genres))}) AND substr(COALESCE(date, ''), 1, 10) >= ? AND substr(COALESCE(date, ''), 1, 10) <= ?")

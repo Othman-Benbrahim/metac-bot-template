@@ -30,7 +30,9 @@ def test_sens_facultatif(tmp_path):
     c = ri.ouvrir(tmp_path / "i.sqlite")
     ri.ajouter(c, [{"lien": "https://a/1", "titre": "Moderna FDA melanoma vaccine filing", "date": "2026-12-03", "genre": "flux"},
                    {"lien": "https://a/2", "titre": "Moderna FDA earnings call", "date": "2026-12-03", "genre": "flux"}])
-    plong = lambda ts: [[1.0, 0.0] if ("melanoma" in t.lower() or "fda" in t.lower()) else [0.0, 1.0] for t in ts]  # noqa: E731
+    plong = lambda ts: [[1.0, 0.0] if "melanoma" in t.lower() else [0.0, 1.0] for t in ts]  # noqa: E731
+    # 2026-12-10 : les candidats arrivent classés BM25 (puits en service) ; l'ancien plongeur donnait le même vecteur aux
+    # deux titres (« FDA »), et l'égalité se tranchait par l'ordre d'insertion
     r = rq.chercher_question(c, "Will Moderna's FDA application for melanoma be approved?", plongeur=plong,
                              aujourdhui=date(2026, 12, 5), registre=tmp_path / "x.jsonl")
     assert r["sens"] and r["resultats"][0]["lien"] == "https://a/1"

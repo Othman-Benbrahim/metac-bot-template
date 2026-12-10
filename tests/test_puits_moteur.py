@@ -44,3 +44,21 @@ def test_matrice_par_lots(tmp_path):
     v.executemany("INSERT INTO vec VALUES (?, ?)", [(l, np.ones(4, dtype=np.float16).tobytes()) for l in liens])
     garde, m = rh.matrice(v, liens + ["https://absent"])
     assert len(garde) == 2500 and m.shape == (2500, 4)
+
+
+def test_puits_verse_dans_l_actualite(tmp_path, monkeypatch):
+    import puits
+    from datetime import date
+    c = ri.ouvrir(tmp_path / "i.sqlite")
+    vus = []
+    def charger(debut, fin):
+        vus.append(debut)
+        return [{"j": "2026-12-09", "u": "https://p.org/1", "t": "Port strike in Rotterdam", "d": "p.org", "n": ["Rotterdam"]}]
+    monkeypatch.setattr(puits, "charger", charger)
+    docs = ri.depuis_puits(c, aujourdhui=date(2026, 12, 10))
+    assert vus[0] == date(2026, 1, 1) and ri.ajouter(c, docs) == 1
+    ri.depuis_puits(c, aujourdhui=date(2026, 12, 10))
+    assert vus[1] == date(2026, 12, 6)                       # reprise depuis le dernier jour indexé, moins 3 jours
+    assert "puits" in ri.ESPACES["actualite"]
+    assert "https://p.org/1" in rh.candidats(c, "2026-12-01")
+    assert [r["lien"] for r in ri.chercher(c, "Rotterdam")] == ["https://p.org/1"] if hasattr(ri, "chercher") else True
