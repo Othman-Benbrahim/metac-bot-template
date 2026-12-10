@@ -1,0 +1,37 @@
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "mise_au_point"))
+
+import puits_moteur as pm  # noqa: E402
+import recherche_hybride as rh  # noqa: E402
+import recherche_index as ri  # noqa: E402
+
+
+def test_copie_et_versement_sans_toucher_l_original(tmp_path):
+    c = ri.ouvrir(tmp_path / "i.sqlite")
+    ri.ajouter(c, [{"lien": "https://a.fr/1", "titre": "Article du flux", "date": "2026-12-01", "source": "A",
+                    "genre": "flux"}])
+    cp = pm.copier(tmp_path / "i.sqlite", tmp_path / "copie.sqlite")
+    lignes = [{"j": "2026-12-02", "u": "https://b.org/x", "t": "Port of Baltimore volumes rise", "d": "b.org",
+               "n": ["Baltimore"]},
+              {"j": "2026-12-02", "u": "https://a.fr/1", "t": "Doublon", "d": "a.fr", "n": []},
+              {"j": "2026-12-03", "u": "https://b.org/x", "t": "Port of Baltimore volumes rise", "d": "b.org", "n": []}]
+    assert pm.verser(cp, pm.docs_puits(lignes)) == 1
+    assert cp.execute("SELECT genre, titre_fr, mots FROM docs WHERE lien='https://b.org/x'").fetchone() == ("puits", "", "Baltimore")
+    assert cp.execute("SELECT genre FROM docs WHERE lien='https://a.fr/1'").fetchone() == ("flux",)
+    assert c.execute("SELECT COUNT(*) FROM docs").fetchone()[0] == 1      # l'index en service n'a pas bougé
+    q = {"question": "Baltimore port container volume", "fin": "2027-01-01"}
+    fen_p, fen_c = pm.fenetre(cp, q, pm.GENRES_CP), pm.fenetre(c, q, pm.GENRES_C)
+    assert set(fen_p) == {"https://a.fr/1", "https://b.org/x"} and set(fen_c) == {"https://a.fr/1"}
+    assert rh.lexical(cp, q["question"], fen_p) == ["https://b.org/x"]
+    assert pm.fenetre(cp, {"question": "x", "fin": "2026-11-01"}, pm.GENRES_CP) == {}   # échéance avant la fenêtre
+
+
+def test_criteres():
+    def q(i, c, p):
+        return {"id": str(i), "top": {"C": ["c"], "CP": ["p"]}, "jugements": {"c": c, "p": p}}
+    par_q = [q(i, False, True) for i in range(12)] + [q(20 + i, False, False) for i in range(20)] + [q(99, True, False)]
+    r = pm.criteres(par_q)
+    assert len(r["questions_gagnees"]) == 12 and r["questions_perdues"] == ["99"]
+    assert r["verdict_puits_en_service"] and set(r["mesures"]) == {"C", "CP"}
