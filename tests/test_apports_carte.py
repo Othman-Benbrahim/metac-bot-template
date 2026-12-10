@@ -1,6 +1,6 @@
 import importlib
 import sys
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 
 import pytest
 
@@ -9,9 +9,10 @@ api = importlib.import_module("recherche_api")
 
 
 def test_valider_apport():
-    futur = (date.today() + timedelta(days=40)).isoformat()
+    auj = datetime.now(timezone.utc).date()      # même horloge que le code (UTC) : le test échouait entre minuit et 1 h
+    futur = (auj + timedelta(days=40)).isoformat()
     x = api.valider_apport({"cible": "noeud:ormuz:blocus", "type": "evolution", "valeur": "s_intensifie"})
-    assert x["echeance"] == (date.today() + timedelta(days=30)).isoformat()
+    assert x["echeance"] == (auj + timedelta(days=30)).isoformat()
     assert api.valider_apport({"cible": "hyp:banque-centrale", "type": "chiffre", "valeur": 70,
                                "texte": "La Fed baisse ses taux en janvier", "echeance": futur})["valeur"] == 70
     assert api.valider_apport({"cible": "hyp:x", "type": "statut", "statut_propose": "rejetee", "texte": "vu le banc"})
