@@ -65,6 +65,19 @@ def lire_rappels(texte: str, maintenant: datetime | None = None) -> list[dict]:
     return out
 
 
+SEUIL_TELEPHONE_H = 30
+
+
+def dernier_depot_telephone(depot: Path) -> datetime | None:
+    import subprocess
+    try:
+        t = subprocess.run(["git", "-C", str(depot), "log", "-1", "--author=Téléphone", "--format=%ct"],
+                           capture_output=True, text=True, timeout=30).stdout.strip()
+        return datetime.fromtimestamp(int(t), timezone.utc) if t else None
+    except (OSError, ValueError, subprocess.SubprocessError):
+        return None
+
+
 def alertes(maintenant: datetime, depot: Path = DEPOT, restauration: dict | None = None) -> list[dict]:
     out = []
 
@@ -89,6 +102,15 @@ def alertes(maintenant: datetime, depot: Path = DEPOT, restauration: dict | None
     if d.get("alerte"):
         out.append({"cle": "alerte:disque", "titre": "Disque du serveur au-dessus de 80 %",
                     "message": f"{100 * d.get('part_utilisee', 0):.0f} % utilisés."})
+    # 2026-12-10 (demande de l'auteur : « que cette situation ne se répète pas ») : Termux du téléphone vidé sans que
+    # personne ne le voie. Le téléphone dépose chaque jour (briefs le matin, flux le soir) sous l'auteur git
+    # « Téléphone (briefs) » ; plus rien depuis 30 heures → alerte, avec la page des commandes du téléphone.
+    dernier = dernier_depot_telephone(depot)
+    if dernier is not None and (maintenant - dernier).total_seconds() / 3600 > SEUIL_TELEPHONE_H:
+        h = int((maintenant - dernier).total_seconds() // 3600)
+        out.append({"cle": "alerte:telephone", "titre": "Le téléphone ne dépose plus rien",
+                    "message": f"Dernier dépôt il y a {h} h ({dernier:%d/%m %H:%M} UTC). Vérifier Termux sur le téléphone.",
+                    "lien": "https://othman-benbrahim.github.io/lecteur-local/tel.html"})
     if restauration and restauration.get("reussi") is False:
         out.append({"cle": f"alerte:restauration:{restauration.get('date', '')[:10]}", "titre": "Essai de restauration échoué",
                     "message": f"{restauration.get('echecs', '?')} vérification(s) en échec.", "lien": ACTIONS_LECTEUR})

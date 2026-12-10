@@ -56,3 +56,15 @@ def test_publier_json(monkeypatch):
     no.publier("sujet-secret", {"cle": "rappel:x", "titre": "Rappel", "message": "Relevé é", "lien": "https://a"})
     assert vus["corps"] == {"topic": "sujet-secret", "title": "Rappel", "message": "Relevé é", "priority": 3,
                             "tags": ["bell"], "click": "https://a"}
+
+
+def test_alerte_telephone_muet(tmp_path, monkeypatch):
+    from datetime import datetime, timezone
+    m = datetime(2026, 12, 11, 12, 0, tzinfo=timezone.utc)
+    monkeypatch.setattr(no, "dernier_depot_telephone", lambda d: datetime(2026, 12, 9, 8, 16, tzinfo=timezone.utc))
+    a = [x for x in no.alertes(m, tmp_path) if x["cle"] == "alerte:telephone"]
+    assert a and "51 h" in a[0]["message"] and a[0]["lien"].endswith("tel.html")
+    monkeypatch.setattr(no, "dernier_depot_telephone", lambda d: datetime(2026, 12, 11, 8, 0, tzinfo=timezone.utc))
+    assert not [x for x in no.alertes(m, tmp_path) if x["cle"] == "alerte:telephone"]
+    monkeypatch.setattr(no, "dernier_depot_telephone", lambda d: None)
+    assert not [x for x in no.alertes(m, tmp_path) if x["cle"] == "alerte:telephone"]
