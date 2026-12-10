@@ -254,6 +254,18 @@ def adapter(modele: str, kw: dict | None = None, env=os.environ, garde: bool = T
         dep = m.split("/", 1)[1]
         m = f"openai/{dep}"
         kw.update(base_url=base, api_key=env.get("AZURE_AI_API_KEY"))
+    if m.startswith("ovh/"):
+        # 2026-12-10 (rappel décidé par l'auteur le 25/11 : bascule Azure → OVH AI Endpoints) : préfixe à part, avec
+        # l'adresse et la clé OVH passées explicitement ; il ne se mélange pas avec les modèles Ollama « openai/… », qui
+        # passent par la passerelle OPENAI_API_BASE.
+        if not (env.get("OVH_AI_ENDPOINTS_ACCESS_TOKEN") or "").strip():
+            raise ValueError("OVH_AI_ENDPOINTS_ACCESS_TOKEN vide : créer le secret du dépôt")
+        m = "openai/" + m.split("/", 1)[1]
+        kw.update(base_url=re.sub(r"/(responses|chat/completions)/?$", "",
+                                  (env.get("OVH_AI_ENDPOINTS_BASE") or OVH_BASE).strip().rstrip("/")),
+                  api_key=env.get("OVH_AI_ENDPOINTS_ACCESS_TOKEN"))
+        if m.rsplit("/", 1)[-1].lower().startswith("gpt-oss"):
+            kw.setdefault("reasoning_effort", "low")     # comme pour OpenRouter : sinon le raisonnement mange la réponse
     nom = m.rsplit("/", 1)[-1].lower()
     if m.startswith("openrouter/") and nom.startswith("gpt-oss"):
         kw.setdefault("reasoning_effort", "low")   # 2026-11-25 : sinon le raisonnement mange la réponse (relais des briefs)
@@ -326,10 +338,24 @@ def passagere(r: dict) -> bool:
 # change le modèle ; « 0 » l'éteint. Le contradicteur ne prend jamais le même modèle que le principal retenu.
 SECOURS_OPENROUTER = "openrouter/openai/gpt-oss-120b"
 
+# 2026-12-10 (rappel décidé par l'auteur le 25/11 : les crédits Azure expirent vers le 14/12) : OVH AI Endpoints EN
+# SECOURS, derrière les modèles de la variable du rôle (donc derrière Azure), quand la clé OVH_AI_ENDPOINTS_ACCESS_TOKEN
+# est présente. La bascule se fait seule : le bot sonde chaque modèle de la suite et prend le premier qui répond.
+# Contradicteur d'une autre famille que le principal (Mistral). ALPHABET_SECOURS_OVH_<RÔLE> change le modèle ; « 0 »
+# l'éteint. Identifiants du catalogue OVH (relevé du 8/12/2026) ; un identifiant faux est simplement sauté à la sonde.
+OVH_BASE = "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1"
+SECOURS_OVH = {"principal": "ovh/gpt-oss-120b", "petit": "ovh/gpt-oss-120b",
+               "contradicteur": "ovh/Mistral-Small-3.2-24B-Instruct-2506"}
+
 
 def suite_role(role: str, env=os.environ) -> list[str]:
     # 2026-12-04 : les modèles d'un fournisseur coupé (garde_fournisseurs) sont retirés de la suite, sans être sondés.
     s = [m for m in suite(env.get(ROLES[role])) if garde_fournisseurs.autorise(m, env)[0]]
+    ovh = (env.get(f"ALPHABET_SECOURS_OVH_{role.upper()}") or SECOURS_OVH[role]).strip()
+    # le rôle est configuré (même si tous ses modèles viennent d'être coupés par la garde, ex. plafond Mistral atteint)
+    if (suite(env.get(ROLES[role])) and (env.get("OVH_AI_ENDPOINTS_ACCESS_TOKEN") or "").strip() and ovh != "0"
+            and ovh not in s and garde_fournisseurs.autorise(ovh, env)[0]):
+        s.append(ovh)
     sec = (env.get("ALPHABET_SECOURS_OPENROUTER") or SECOURS_OPENROUTER).strip()
     if (s and env.get("OPENROUTER_API_KEY") and sec != "0" and sec not in s
             and garde_fournisseurs.autorise(sec, env)[0]):

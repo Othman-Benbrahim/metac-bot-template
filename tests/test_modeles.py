@@ -234,3 +234,33 @@ def test_secours_openrouter_en_dernier():
     choix, essais = asyncio.run(am.choisir(env, appel=appel2))
     assert choix == {"principal": "azure_ai/gpt-5-mini", "petit": "azure_ai/gpt-5-mini", "contradicteur": "azure_ai/grok-4.7"}
     assert am.SECOURS_OPENROUTER not in [e["modele"] for e in essais]
+
+
+def test_secours_ovh_derriere_azure_et_adresse_a_part():
+    env = {"ALPHABET_LLM": "azure_ai/gpt-5-mini", "ALPHABET_CONTRADICTEUR": "azure_ai/DeepSeek-V3.2",
+           "OPENAI_API_BASE": "http://passerelle-ollama:11434/v1"}
+    assert am.suite_role("principal", env) == ["azure_ai/gpt-5-mini"]                  # sans clé OVH : rien ne change
+    env["OVH_AI_ENDPOINTS_ACCESS_TOKEN"] = "o"
+    assert am.suite_role("principal", env) == ["azure_ai/gpt-5-mini", "ovh/gpt-oss-120b"]
+    assert am.suite_role("contradicteur", env)[-1] == am.SECOURS_OVH["contradicteur"]
+    assert am.suite_role("petit", env) == []                                            # le petit retombe sur le principal
+    assert am.suite_role("principal", {**env, "ALPHABET_SECOURS_OVH_PRINCIPAL": "0"}) == ["azure_ai/gpt-5-mini"]
+    assert am.suite_role("principal", {**env, "ALPHABET_LLM": "openrouter/x/y"}) == ["ovh/gpt-oss-120b"]   # rôle coupé
+    m, kw = am.adapter("ovh/x", {}, {**env, "OVH_AI_ENDPOINTS_BASE": am.OVH_BASE + "/chat/completions"})
+    assert kw["base_url"] == am.OVH_BASE
+    m, kw = am.adapter("ovh/gpt-oss-120b", {}, env)
+    assert m == "openai/gpt-oss-120b" and kw["base_url"] == am.OVH_BASE and kw["api_key"] == "o"
+    assert kw["reasoning_effort"] == "low"
+    m, kw = am.adapter("openai/glm-5.3:cloud", {}, env)                                 # Ollama : passerelle, pas OVH
+    assert "base_url" not in kw
+    try:
+        am.adapter("ovh/gpt-oss-120b", {}, {})
+        assert False, "clé OVH vide acceptée"
+    except ValueError:
+        pass
+
+
+def test_relais_transmet_la_cle_ovh(monkeypatch):
+    import relais_bot as rb
+    out = rb.environnement_du_bot({"OVH_AI_ENDPOINTS_ACCESS_TOKEN": "o", "ALPHABET_LLM": "azure_ai/gpt-5-mini"})
+    assert out["OVH_AI_ENDPOINTS_ACCESS_TOKEN"] == "o"

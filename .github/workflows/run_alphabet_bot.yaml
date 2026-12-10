@@ -119,6 +119,12 @@ jobs:
           NVIDIA_NIM_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           AZURE_AI_API_KEY: ${{ secrets.AZURE_AI_API_KEY }}
           AZURE_AI_API_BASE: ${{ secrets.AZURE_AI_API_BASE || vars.AZURE_AI_API_BASE }}
+          # 2026-12-10 : OVH AI Endpoints en secours derrière Azure (crédits Azure jusqu'au ~14/12) ; sans clé, rien ne change
+          OVH_AI_ENDPOINTS_ACCESS_TOKEN: ${{ secrets.OVH_AI_ENDPOINTS_ACCESS_TOKEN }}
+          OVH_AI_ENDPOINTS_BASE: ${{ vars.OVH_AI_ENDPOINTS_BASE }}
+          ALPHABET_SECOURS_OVH_PRINCIPAL: ${{ vars.ALPHABET_SECOURS_OVH_PRINCIPAL }}
+          ALPHABET_SECOURS_OVH_PETIT: ${{ vars.ALPHABET_SECOURS_OVH_PETIT }}
+          ALPHABET_SECOURS_OVH_CONTRADICTEUR: ${{ vars.ALPHABET_SECOURS_OVH_CONTRADICTEUR }}
           OPENAI_API_BASE: ${{ vars.ALPHABET_API_BASE }}
           ASKNEWS_CLIENT_ID: ${{ secrets.ASKNEWS_CLIENT_ID }}
           ASKNEWS_SECRET: ${{ secrets.ASKNEWS_SECRET }}
