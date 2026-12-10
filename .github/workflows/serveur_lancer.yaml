@@ -38,7 +38,7 @@ jobs:
             bilan=''; echecs=0
             for t in $TACHE; do
               bash serveur/tache.sh \$t; c=\$?
-              echo; echo \"##### \$t (code \$c) : fin du journal\"; tail -n 25 ~/alphabet/journaux/\$t.log
+              echo; echo \"##### \$t (code \$c) : fin du journal\"; tail -n 120 ~/alphabet/journaux/\$t.log
               bilan=\"\$bilan\n\$t : \$( [ \$c = 0 ] && echo réussie || echo ÉCHEC )\"; [ \$c = 0 ] || echecs=1
             done
             echo; echo '##### BILAN'; printf \"\$bilan\n\"
