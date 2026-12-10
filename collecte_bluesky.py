@@ -332,16 +332,24 @@ def candidats_sites(c, auj: date, deja: set[str]) -> list[tuple[str, int]]:
 
 
 def proposer_sites(client, c, auj: date) -> list[str]:
+    return proposer(client, auj, lambda deja: candidats_sites(c, auj, deja),
+                    lambda k: f"cité sur Bluesky par {k} comptes différents en {FENETRE_JOURS} jours", "bluesky")
+
+
+def proposer(client, auj: date, candidats, pourquoi, origine: str, prive: Path | None = None) -> list[str]:
+    """Commun à Bluesky et Mastodon : candidats(deja) → [(domaine, compte)] ; propose au plus MAX_PROPOSITIONS sites
+    dont le flux est lisible (robots.txt vérifié par trouver_flux) et qui ont publié dans la semaine."""
     import decouverte_sources as ds
+    prive = prive or PRIVE
     deja = ds.connus() | domaines_sources(auj)
     try:
         proposees = json.loads(ds.PROPOSEES.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         proposees = []
     deja |= {x.get("domaine", "") for x in proposees}
-    rejets = _lire_json(PRIVE / "sites-sans-flux.json", {})
+    rejets = _lire_json(prive / "sites-sans-flux.json", {})
     nouvelles = []
-    for d, k in candidats_sites(c, auj, deja):
+    for d, k in candidats(deja):
         if len(nouvelles) >= MAX_PROPOSITIONS:
             break
         if rejets.get(d, "") > (auj - timedelta(days=30)).isoformat():
@@ -355,16 +363,16 @@ def proposer_sites(client, c, auj: date) -> list[str]:
         if not recents:                           # flux sans article de la semaine : pas proposé, réessayé dans 30 jours
             rejets[d] = auj.isoformat()
             continue
-        nouvelles.append({"id": d, "domaine": d, "flux": url, "pourquoi": f"cité sur Bluesky par {k} comptes différents en "
-                          f"{FENETRE_JOURS} jours", "origine": "bluesky", "question": "", "recents": len(recents),
-                          "parlants": None, "questions_couvertes": 0,
+        nouvelles.append({"id": d, "domaine": d, "flux": url, "pourquoi": pourquoi(k), "origine": origine,
+                          "question": "", "recents": len(recents), "parlants": None, "questions_couvertes": 0,
                           "exemples": [{"titre": a.get("titre", "")[:200], "lien": a.get("lien", ""), "jour": a.get("jour")}
                                        for a in recents[:5]], "date": auj.isoformat(),
                           "statut": "proposee"})
     if nouvelles:
         ds.PROPOSEES.parent.mkdir(parents=True, exist_ok=True)
         ds.PROPOSEES.write_text(json.dumps(proposees + nouvelles, ensure_ascii=False, indent=1), encoding="utf-8")
-    (PRIVE / "sites-sans-flux.json").write_text(json.dumps(rejets, ensure_ascii=False), encoding="utf-8")
+    prive.mkdir(parents=True, exist_ok=True)
+    (prive / "sites-sans-flux.json").write_text(json.dumps(rejets, ensure_ascii=False), encoding="utf-8")
     return [x["domaine"] for x in nouvelles]
 
 
