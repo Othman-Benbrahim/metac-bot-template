@@ -16,3 +16,8 @@
 - [l-impact-involontaire-de-poutine-et-trump-sur-l-energie-en-e](l-impact-involontaire-de-poutine-et-trump-sur-l-energie-en-e.md) (gemini/gemini-flash-latest)
 - [contre-lidee-dune-course-a-lia-a-somme-nulle-entre-les-etats](contre-lidee-dune-course-a-lia-a-somme-nulle-entre-les-etats.md) (mistral/mistral-small-latest)
 - [fin-du-statut-de-protection-temporaire-americain-pour-les-li](fin-du-statut-de-protection-temporaire-americain-pour-les-li.md) (gemini/gemini-flash-latest)
+- [hamas-says-new-government-doesnt-change-israels-settler-colo](hamas-says-new-government-doesnt-change-israels-settler-colo.md) (telephone/Qwen3-14B-Q4_0)
+- [netanyahu-is-the-master-of-the-political-comeback-will-this](netanyahu-is-the-master-of-the-political-comeback-will-this.md) (telephone/Qwen3-14B-Q4_0)
+- [salman-rushdies-attacker-sentenced-to-10-years-in-federal-pr](salman-rushdies-attacker-sentenced-to-10-years-in-federal-pr.md) (telephone/Qwen3-14B-Q4_0)
+- [spain-seeks-28-years-for-man-accused-of-letting-stranger-rap](spain-seeks-28-years-for-man-accused-of-letting-stranger-rap.md) (telephone/Qwen3-14B-Q4_0)
+- [brazil-may-break-g20-consensus-in-miami-and-line-up-with-chi](brazil-may-break-g20-consensus-in-miami-and-line-up-with-chi.md) (telephone/Qwen3-14B-Q4_0)
