@@ -44,5 +44,36 @@ dérive NASDAQ comprise) sur des questions de seuil de prix ?
 cloud, rien à installer sur le serveur ». Constat d'après validation, avant tout calcul : l'espace de travail ne peut pas
 joindre Hugging Face, d'où viennent les poids des trois modèles ; le lieu d'exécution est soumis à l'auteur.)
 
-## Précisions techniques
-À écrire après la décision sur le lieu d'exécution, avant tout calcul.
+Lieu d'exécution : espace de travail cloud, comme validé ; l'auteur a autorisé huggingface.co et hf.co (2026-12-11,
+20 h 25-20 h 29) ; accès vérifié à 20 h 30 par le téléchargement d'un fichier de poids, sans aucun calcul.
+
+## Précisions techniques (écrites avant tout calcul ; elles ne changent pas la procédure)
+- Environnement à part (Python 3.12, PyTorch pour processeur, paquets chronos-forecasting, timesfm[torch], tsicl) dans le
+  dossier temporaire de la session ; poids téléchargés là, effacés après la passe. Rien dans le dépôt du bot hormis le
+  programme et le résultat.
+- Données : clôtures NASDAQCOM, CBBTCUSD, CBETHUSD (registre/fred.csv) ; NIKKEI225 (registre/humeur-indices.csv) ;
+  valeurs > 0.
+- Départs : premier jour coté de chaque semaine ISO à partir du 2023-01-02, avec au moins 512 clôtures avant (le jour
+  du départ compris). Issue : dernière clôture au plus tard à départ + h jours civils (marches_largeur.issues) ; départs
+  dont l'échéance dépasse la dernière donnée exclus.
+- Questions : seuil K = clôture du départ × (1 ± x), x ∈ {2, 5, 10, 20 %} ; « + » : au-dessus à l'échéance, « − » :
+  au-dessous.
+- Brique : seuils_prix.estimer tel qu'en service (Student V2, dérive NASDAQ), fiche « lue par le modèle » (forme
+  « date », jugée à la clôture), date d'information = lendemain du départ (la clôture du départ est connue), échéance =
+  départ + h. Le Nikkei n'est pas couvert par estimer : mêmes formules (p_a_la_date, volatilité des 30 derniers
+  rendements, 252 jours par an, nu_seuil — loi normale si le Nikkei n'a pas de degré de liberté réglé), sans dérive.
+  Probabilités bornées à [0,01 ; 0,99] comme en service.
+- Concurrents : contexte = les 512 dernières clôtures (jour du départ compris) ; longueur de prévision = nombre de pas de
+  la série entre le départ et la clôture de l'issue ; quantiles lus au dernier pas.
+  - TS-ICL : tsicl-v2.ckpt, composant de prévision, quantiles 0,01 à 0,99, valeurs dénormalisées.
+  - Chronos-Bolt Small : quantiles 0,1 à 0,9 ; au-delà de 64 pas, prolongement fait par la bibliothèque elle-même.
+  - TimesFM 2.5 (200M) : tête de quantiles continue, quantiles 0,1 à 0,9, contexte maximal 512.
+- Quantiles → probabilité : répartition F(K) par interpolation linéaire entre les couples (valeur du quantile, niveau),
+  prolongement linéaire au-delà des quantiles extrêmes (pente des deux quantiles les plus proches), bornée à
+  [0,001 ; 0,999] ; « au-dessus » = 1 − F(K).
+- Perte : −ln p (marches_largeur.perte, borne 0,001). δ = moyenne, par question, de perte(concurrent) − perte(brique).
+- Rééchantillonnage : blocs = mois du départ ; 2 000 tirages ; graine 20261211 ; IC à 95 % (2,5e–97,5e centiles) ;
+  p = part des tirages ≥ 0 ; Holm sur les trois concurrents.
+- Confirmation (si victoire) : départs à partir du 2024-12-01 (Chronos-Bolt) ou du 2025-10-01 (TimesFM 2.5) ; δ < 0,
+  borne haute de l'IC à 90 % (95e centile) < 0, p de Holm < 0,05 sur les concurrents à confirmer.
+- Programme : mise_au_point/modeles_fondation_prix.py ; résultat : registre/modeles-fondation-prix.json.
