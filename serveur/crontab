@@ -56,6 +56,7 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 5 23 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_tfr
 11 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_veille
 17 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_fred
+52 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh agitation_chronos3   # 2026-12-11 : agitation de la brique des prix par Chronos-3, après les cours
 47 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh apprentissage_marches   # 2026-12-11 : champion et challengers, réglages réappris chaque mois
 37 3 * * 0   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh micro_hypotheses   # 2026-12-11 : lot hebdomadaire des micro-hypothèses de la carte (dimanche)
 17 5 * * 0   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh hypotheses_actualite   # 2026-12-11 : lot hebdomadaire des hypothèses d'actualité (dimanche, après les micro-hypothèses)

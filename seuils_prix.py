@@ -272,6 +272,12 @@ def estimer(titre: str, jour: str, fin: str, lecture: dict | None = None) -> dic
         vs = None
     if vs:
         sigma = vs
+    # agitation par Chronos-3 (essai chronos3-agitation, bras « seul », accord de l'auteur 2026-12-11 21 h 58) : seulement
+    # pour les formes testées (« à la date », ou « touche » jugée aux clôtures ; jamais la séance), horizon ≤ 90 jours,
+    # actifs testés, table calculée sur la même dernière clôture que la brique ; sinon les 30 derniers jours, comme avant
+    vc = vol_chronos3(q["actif"], pts[-1], fin, t) if (q["type"] == "date" or cloture) else None
+    if vc:
+        sigma = vc
     # dérive (NASDAQ, essai marches-familles) : seuil déplacé de −m en log, comme dans l'essai ; si la dérive fait
     # franchir le seuil, on le place au prix (probabilité de toucher = 1, bornée à 0,99), comme dans l'essai
     m = derive_ciblage(q["actif"], jour) if t * 365 <= 90 else 0.0     # relecture : horizons testés jusqu'à 90 jours
@@ -281,7 +287,75 @@ def estimer(titre: str, jour: str, fin: str, lecture: dict | None = None) -> dic
     p = p_a_la_date(s0, k, sigma, t, q["au_dessus"], nu) if q["type"] == "date" else p_atteint_avant(s0, k, sigma, t, nu, ACTIFS[q["actif"]][1] if cloture else None)
     return {**q, "p": min(0.99, max(0.01, p)), "dernier_prix": s0, "date_prix": pts[-1], "sigma_annuel": round(sigma, 4), "source_prix": source,
             "echeance": fin, "duree_ans": round(t, 4), "loi": (f"Student {nu}" if nu else "normale") + (", continuité (clôtures)" if q["type"] == "touche" and CONTINUITE_DANS_LE_BOT and cloture else "")
-            + (", volatilité de séance (Parkinson, Coinbase)" if vs else "") + (f", dérive des fonds à volatilité cible ({m:+.2e}, négligeable)" if m else "")}
+            + (", volatilité de séance (Parkinson, Coinbase)" if vs else "") + (", agitation Chronos-3" if vc else "") + (f", dérive des fonds à volatilité cible ({m:+.2e}, négligeable)" if m else "")}
+
+
+AGITATION_CHRONOS3_DANS_LE_BOT = True
+AGITATION_CHRONOS3 = Path("registre") / "agitation-chronos3.json"
+ACTIFS_CHRONOS3 = {"NASDAQCOM", "CBBTCUSD", "CBETHUSD"}     # testés dans l'essai et couverts par la brique
+
+
+@lru_cache(maxsize=1)
+def _table_chronos3() -> dict:
+    try:
+        import json
+        d = json.loads(AGITATION_CHRONOS3.read_text(encoding="utf-8"))
+        a = d.get("actifs") if isinstance(d, dict) else None
+        return a if isinstance(a, dict) else {}
+    except Exception:
+        return {}
+
+
+@lru_cache(maxsize=1)
+def feries_nasdaq() -> frozenset[str]:
+    """Jours ouvrés sans cotation : passés (jours de semaine absents des clôtures du NASDAQ) et à venir (calendrier
+    publié du Nasdaq, 2026-2027)."""
+    pts = [j for j, _ in points("NASDAQCOM")]
+    out = set(FERIES_NASDAQ_A_VENIR)
+    if pts:
+        from datetime import timedelta
+        vus, d = set(pts), date.fromisoformat(pts[0])
+        while d.isoformat() <= pts[-1]:
+            if d.weekday() < 5 and d.isoformat() not in vus:
+                out.add(d.isoformat())
+            d += timedelta(days=1)
+    return frozenset(out)
+
+
+FERIES_NASDAQ_A_VENIR = ("2026-01-01", "2026-01-19", "2026-02-16", "2026-04-03", "2026-05-25", "2026-06-19",
+                         "2026-07-03", "2026-09-07", "2026-11-26", "2026-12-25", "2027-01-01", "2027-01-18",
+                         "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06",
+                         "2027-11-25", "2027-12-24", "2028-01-17", "2028-02-21", "2028-04-14", "2028-05-29",
+                         "2028-06-19", "2028-07-04", "2028-09-04", "2028-11-23", "2028-12-25")
+
+
+def vol_chronos3(actif: str, derniere: str, fin: str, t_ans: float) -> float | None:
+    """Volatilité annualisée lue dans la table de Chronos-3 (agitation_chronos3.py), ou None (jamais d'exception : la
+    brique retombe alors sur les 30 derniers jours). Pas = jours de cotation entre la dernière clôture et l'échéance
+    (jours ouvrés hors fériés pour le NASDAQ, jours civils pour les cryptos), comme le nombre de clôtures de l'essai ;
+    volatilité = σ_horizon(pas) / √t, t comme dans la brique."""
+    try:
+        if not AGITATION_CHRONOS3_DANS_LE_BOT or actif not in ACTIFS_CHRONOS3 or t_ans <= 0 or t_ans * 365 > 90:
+            return None
+        e = _table_chronos3().get(actif)
+        if not isinstance(e, dict) or e.get("derniere_cloture") != derniere:
+            return None
+        from datetime import timedelta
+        d0, d1 = date.fromisoformat(derniere[:10]), date.fromisoformat(fin[:10])
+        if actif == "NASDAQCOM":
+            import numpy as np
+            pas = int(np.busday_count(d0 + timedelta(days=1), d1 + timedelta(days=1), holidays=sorted(feries_nasdaq())))
+        else:
+            pas = (d1 - d0).days
+        s = e.get("sigma_horizon")
+        if not isinstance(s, list) or pas < 1 or pas > len(s):
+            return None
+        v = float(s[pas - 1])
+        if not math.isfinite(v) or v <= 1e-4:
+            return None
+        return v / math.sqrt(t_ans)
+    except Exception:
+        return None
 
 
 # 2026-12-11 (décision de l'auteur, 12 h 21) : essai préenregistré marches-familles, critère atteint pour UNE famille :
