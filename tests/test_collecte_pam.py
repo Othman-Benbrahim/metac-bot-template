@@ -33,3 +33,18 @@ def test_adaptateur_pression(tmp_path):
     assert ad.lire("pam:pression", tmp_path) == [("2024-03-15", 20.0)]
     assert ad.lire("pam:pression:KEN", tmp_path) == [("2024-03-15", 20.0)]
     assert ad.lire("pam:pression:ETH", tmp_path) == []
+
+
+def test_mois_incomplet_ecarte(tmp_path):
+    import gzip
+    import adaptateurs as ad
+    d = tmp_path / "pam" / "annees"
+    d.mkdir(parents=True)
+    with gzip.open(d / "2024.csv.gz", "wt", encoding="utf-8", newline="") as g:
+        w = csv.writer(g)
+        w.writerow(cp.CHAMPS)
+        for an, mois, n, prix in ((2023, "03", 10, 100.0), (2023, "04", 10, 100.0), (2024, "03", 10, 110.0), (2024, "04", 3, 300.0)):
+            for i in range(n):
+                w.writerow([f"{an}-{mois}", "KEN", f"D{i}", "KG", "KES", prix, "", 3])
+    s = ad.lire("pam:pression", tmp_path)
+    assert s == [("2024-03-15", 10.0)]       # avril 2024 : 3 séries seulement, écarté (et sous le minimum de 5)

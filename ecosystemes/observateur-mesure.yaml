@@ -75,7 +75,7 @@ compartiments:
   - source: passages de PortWatch à Ormuz (série commencée en pleine crise)
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:ormuz:navires
+    adaptateur: portwatch_long:ormuz:navires
 - id: lecteurs_ia
   nom: Modèles de langue comme lecteurs
   organisation: technique

@@ -213,11 +213,11 @@ compartiments:
   - source: pétroliers à Bab-el-Mandeb (IMF PortWatch)
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:bab_el_mandeb:petroliers
+    adaptateur: portwatch_long:bab_el_mandeb:petroliers
   - source: porte-conteneurs à Suez (IMF PortWatch)
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:suez:porte_conteneurs
+    adaptateur: portwatch_long:suez:porte_conteneurs
   - source: avis aux navigateurs (NGA) — fermé le 2026-12-04, site de la NGA introuvable depuis l'extérieur
     statut: fermee
     fichier: collecte_avis_navigation.py

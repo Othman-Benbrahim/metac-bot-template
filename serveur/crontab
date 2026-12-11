@@ -46,6 +46,7 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 53 21 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_violationswatch
 59 21 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_calendrier_nbs
 5 22 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_portwatch
+5 4,10,16 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_portwatch   # 2026-12-11 (accord de l'auteur, 20 h 07) : historique plus vite, 4 lectures par jour
 17 22 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_telegram
 35 22 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_certificats
 41 22 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_routines

@@ -202,7 +202,7 @@ compartiments:
   - source: passages au canal de Panama (IMF PortWatch)
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:panama:navires
+    adaptateur: portwatch_long:panama:navires
 - id: refroidissement
   nom: Refroidissement des machines
   organisation: technique

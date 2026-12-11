@@ -223,7 +223,7 @@ compartiments:
   - source: IMF PortWatch (porte-conteneurs à Malacca)
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:malacca:porte_conteneurs
+    adaptateur: portwatch_long:malacca:porte_conteneurs
 - id: recits
   nom: Récits et attention
   organisation: ideologie

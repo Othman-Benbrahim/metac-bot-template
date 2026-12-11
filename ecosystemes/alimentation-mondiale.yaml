@@ -206,7 +206,7 @@ compartiments:
   - source: IMF PortWatch (navires au Bosphore, sortie de la mer Noire)
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:bosphore:navires
+    adaptateur: portwatch_long:bosphore:navires
 - id: prix
   organisation: economie
   nom: Prix alimentaires mondiaux

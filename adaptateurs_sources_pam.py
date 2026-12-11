@@ -5,7 +5,8 @@ l'auteur du 2026-12-11, 18 h 01).
                             variation sur 12 mois du prix médian de détail en monnaie locale, en % ;
 « pam:pression:<ISO3> »   : idem pour un pays.
 Une série n'entre dans un mois que si elle a un prix ce mois-ci et 12 mois avant. Au moins 5 séries par mois (monde) ou
-2 (pays). Lecture seule, aucun réseau. Point daté du 15 du mois.
+2 (pays), et au moins la moitié du nombre habituel de séries (mois récents incomplets écartés). Lecture seule, aucun
+réseau. Point daté du 15 du mois.
 """
 from __future__ import annotations
 
@@ -44,7 +45,16 @@ def pam(reg: Path, quoi: str = "pression", pays: str | None = None) -> list[tupl
             if p0 and p0 > 0:
                 par_mois.setdefault(mois, []).append(100 * (p / p0 - 1))
     mini = 2 if pays else 5
-    return sorted((f"{m}-15", round(statistics.median(v), 4)) for m, v in par_mois.items() if len(v) >= mini)
+    # 2026-12-11 : les derniers mois arrivent incomplets (27 séries en décembre contre ~1 300 d'habitude, médiane faussée à
+    # +142 %) ; un mois n'entre que s'il a au moins la moitié des séries de la médiane des 12 mois précédents.
+    M = sorted(par_mois)
+    out = []
+    for i, m in enumerate(M):
+        n = len(par_mois[m])
+        avant = [len(par_mois[x]) for x in M[max(0, i - 12):i]]
+        if n >= mini and (not avant or n >= 0.5 * statistics.median(avant)):
+            out.append((f"{m}-15", round(statistics.median(par_mois[m]), 4)))
+    return out
 
 
 _ad.ADAPTATEURS["pam"] = pam

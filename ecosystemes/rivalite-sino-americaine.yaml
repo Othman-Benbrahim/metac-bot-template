@@ -54,7 +54,7 @@ compartiments:
   - source: IMF PortWatch, porte-conteneurs à Malacca
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:malacca:porte_conteneurs
+    adaptateur: portwatch_long:malacca:porte_conteneurs
   - source: sanctions et boycotts chinois visant les États-Unis par jour (GDELT)
     statut: collecte
     adaptateur: sanctions_chine:US
@@ -127,7 +127,7 @@ compartiments:
   - source: IMF PortWatch, pétroliers à Malacca
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:malacca:petroliers
+    adaptateur: portwatch_long:malacca:petroliers
   - source: prix du Brent (FRED)
     statut: collecte
     fichier: collecte_fred.py
@@ -171,7 +171,7 @@ compartiments:
   - source: IMF PortWatch, navires dans le détroit de Taïwan
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:taiwan:navires
+    adaptateur: portwatch_long:taiwan:navires
   - source: violations aériennes (rapports publics)
     statut: collecte
     fichier: collecte_violationswatch.py
@@ -390,7 +390,7 @@ compartiments:
   - source: IMF PortWatch, navires dans le détroit de Taïwan
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:taiwan:navires
+    adaptateur: portwatch_long:taiwan:navires
 - id: atomique
   geopolitique:
     pays: [CHN, USA]

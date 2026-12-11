@@ -224,7 +224,7 @@ compartiments:
   - source: IMF PortWatch (porte-conteneurs à Suez)
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:suez:porte_conteneurs
+    adaptateur: portwatch_long:suez:porte_conteneurs
 - id: budget
   nom: Politique budgétaire
   organisation: statut

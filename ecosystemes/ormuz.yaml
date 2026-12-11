@@ -48,7 +48,7 @@ compartiments:
   - source: IMF PortWatch (pétroliers par jour dans le détroit)
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:ormuz:petroliers
+    adaptateur: portwatch_long:ormuz:petroliers
     habitude: portwatch_ref:ormuz:petroliers
 - id: navigation
   nom: Navigation commerciale
@@ -88,7 +88,7 @@ compartiments:
   - source: IMF PortWatch (navires par jour)
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:ormuz:navires
+    adaptateur: portwatch_long:ormuz:navires
     habitude: portwatch_ref:ormuz:navires
   - source: avis aux navigateurs (NGA) — fermé le 2026-12-04, site de la NGA introuvable depuis l'extérieur
     statut: fermee

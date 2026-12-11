@@ -49,6 +49,10 @@ DYADES_DEBUT, DYADES_FIN, DYADES_N = "2023-01-01", "2026-10-31", 40
 # (gdelt-dyades.json reste figé pour lui) : les paires citées dans les fiches (« gestes:A:B »), deux ans glissants.
 DYADES_CARTE = Path("registre/gdelt-dyades-carte.json")
 DYADES_CARTE_SEMAINES = 104
+# 2026-12-11 (accord de l'auteur, 20 h 07 : reconstitution de l'historique) : mêmes paires de la carte, de février 2015
+# (début de la table des événements GDELT 2) jusqu'à la veille de la fenêtre glissante ; requête lancée une fois.
+DYADES_CARTE_LONG = Path("registre/gdelt-dyades-carte-long.json")
+DYADES_LONG_DEBUT = "2015-02-19"
 # 0.10.463 (décision de l'auteur, 2026-11-22, 19 h 41) : observation de l'état avant pour H2 (signal × terrain).
 # Manifestations (CAMEO, code racine 14) par pays du lieu de l'action (codes FIPS 10-4) et par semaine, avec le total
 # des événements du même pays et de la même semaine (dénominateur : volume de couverture). Observation 2015-2021,
@@ -59,7 +63,7 @@ MANIFS_DEBUT, MANIFS_FIN = "2015-02-19", "2026-11-21"
 MANIFS_RECENTES = Path("registre/gdelt-manifestations-recentes.csv")
 MANIFS_COURT_SEMAINES = 62
 PLAFOND_REQUETE_GO = {"nuit": 25.0, "court": 5.0, "bancs": 120.0, "comptes": 120.0, "comptes_jeu": 120.0,
-                     "comptes_metaculus_2025": 120.0, "dyades": 120.0, "dyades_carte": 90.0, "manifestations": 150.0,
+                     "comptes_metaculus_2025": 120.0, "dyades": 120.0, "dyades_carte": 90.0, "dyades_carte_long": 300.0, "manifestations": 150.0,
                      "manifestations_court": 10.0}
 PLAFOND_MOIS_GO = 800.0
 PAR_QUESTION = 15
@@ -362,7 +366,7 @@ def sql_dyades_carte(paires: list[tuple[str, str]]) -> str:
   ORDER BY n DESC LIMIT {DYADES_N})""", f"""paires AS (SELECT * FROM UNNEST([{liste}]))""")
 
 
-def mode_dyades(client=None, carte: bool = False) -> int:
+def mode_dyades(client=None, carte: bool = False, long: bool = False) -> int:
     from google.cloud import bigquery
     if client is None:
         from google.oauth2 import service_account
@@ -379,6 +383,9 @@ def mode_dyades(client=None, carte: bool = False) -> int:
             return 0
         texte = sql_dyades_carte(paires)
         assert "UNNEST" in texte, "remplacement de la clause des paires raté"
+        if long:
+            d1 = (hier - timedelta(weeks=DYADES_CARTE_SEMAINES) - timedelta(days=1)).isoformat()
+            d0, sortie, cle = DYADES_LONG_DEBUT, DYADES_CARTE_LONG, "dyades_carte_long"
     params = [bigquery.ScalarQueryParameter("d0", "STRING", d0),
               bigquery.ScalarQueryParameter("d1", "STRING", d1)]
     essai = client.query(texte, job_config=bigquery.QueryJobConfig(dry_run=True, use_query_cache=False,
@@ -476,7 +483,7 @@ def principal(mode: str) -> int:
         print("::warning::GCP_SA_KEY ou GCP_PROJET absent : GDELT par BigQuery sauté.")
         return 0
     try:
-        return (mode_manifestations() if mode == "manifestations" else mode_manifestations(court=True) if mode == "manifestations_court" else mode_dyades() if mode == "dyades" else mode_dyades(carte=True) if mode == "dyades_carte" else mode_bancs() if mode == "bancs" else mode_comptes() if mode == "comptes"
+        return (mode_manifestations() if mode == "manifestations" else mode_manifestations(court=True) if mode == "manifestations_court" else mode_dyades() if mode == "dyades" else mode_dyades(carte=True) if mode == "dyades_carte" else mode_dyades(carte=True, long=True) if mode == "dyades_carte_long" else mode_bancs() if mode == "bancs" else mode_comptes() if mode == "comptes"
                 else mode_comptes_jeu() if mode == "comptes_jeu"
                 else mode_comptes_jeu(True, "metaculus", COMPTES_META_2025, mode) if mode == "comptes_metaculus_2025"
                 else mode_tournoi(mode))
@@ -488,6 +495,7 @@ def principal(mode: str) -> int:
 if __name__ == "__main__":
     a = argparse.ArgumentParser()
     a.add_argument("--mode", choices=["nuit", "court", "bancs", "comptes", "comptes_jeu",
-                                           "comptes_metaculus_2025", "dyades", "dyades_carte", "manifestations", "manifestations_court"],
+                                           "comptes_metaculus_2025", "dyades", "dyades_carte", "dyades_carte_long", "manifestations",
+                                           "manifestations_court"],
                    default="nuit")
     sys.exit(principal(a.parse_args().mode))

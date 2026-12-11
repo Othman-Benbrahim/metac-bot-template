@@ -32,6 +32,7 @@ ATTENTION = Path.home() / "alphabet/recherche/attention.json"
 PROBABLES = Path("registre/questions-probables")
 MAX_SUJETS, MAX_SOURCES, MAX_CIBLES, MAX_GABARITS = 40, 3, 6, 30
 MAX_FAMILLES, MAX_PROPOSITIONS, JOURS_RECURRENCE, RECURRENCE_MIN = 20, 15, 28, 2
+MAX_RELECTURES = 40     # relecture des gabarits par un modèle plus grand (ajout validé par l'auteur le 2026-12-11, 19 h 59)
 GENERIQUES = {"avec", "dans", "pour", "sans", "sous", "leur", "leurs", "entre", "apres", "avant", "contre", "plus",
               "monde", "mondial", "mondiale", "general", "generale", "national", "nationale", "public", "publique",
               "politique", "economie", "systeme", "the", "and", "with", "from", "that", "this", "will", "world", "global",
@@ -197,6 +198,27 @@ def valider_proposition(rep: dict) -> dict | None:
     return d
 
 
+def relire_gabarit(cle: str, gab: dict, noms: dict, noms_fiches: dict, compteur, famille: bool, agent) -> list[dict] | None:
+    """Relecture par un modèle plus grand : garde ou retire chaque cible. None si pas de réponse exploitable."""
+    fiche, _, fam = cle.partition("|")
+    if famille:
+        quoi = f"la famille d'événements « {cle} » (exemple : « {gab.get('exemple')} ») est COUVERTE par ces compartiments"
+    else:
+        quoi = (f"quand monte un sujet d'actualité de la fiche « {noms_fiches.get(fiche, fiche)} »"
+                + (f" (événement de la famille « {fam} »)" if fam else "") + f", par exemple « {gab.get('exemple')} », "
+                "les séries de ces compartiments réagissent dans les semaines ou les mois qui suivent")
+    lignes = "\n".join(f"- {c['id']} : {noms.get(c['id'], c['id'])} (sens attendu : {c['sens']})" for c in gab["cibles"])
+    texte = (f"Un petit modèle propose ce gabarit : {quoi}.\n{lignes}\nPour chaque compartiment, dis s'il faut le GARDER "
+             "(lien direct et plausible) ou le RETIRER (sans lien, trop indirect, mauvaise région ou mauvais pays). "
+             'Réponds en JSON : {"cibles": [{"id": "...", "garde": true, "raison": "quelques mots"}]}')
+    d = agent([{"role": "system", "content": "Tu es un relecteur exigeant et bref. Tu réponds en français."},
+               {"role": "user", "content": texte}], compteur)
+    if not isinstance(d.get("cibles"), list):
+        return None
+    ok = {str(x.get("id")) for x in d["cibles"] if isinstance(x, dict) and x.get("garde") is True}
+    return [c for c in gab["cibles"] if c["id"] in ok]
+
+
 def testable_le(n_total: int, pas: str, auj: date) -> str | None:
     """Date où l'historique commun atteindra 2 × 24 couples (coupure propre possible)."""
     manque = 2 * mh.N_MIN - n_total
@@ -207,7 +229,7 @@ def testable_le(n_total: int, pas: str, auj: date) -> str | None:
 
 # ------------------------------------------------------------------ lot
 def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIER, auj: date | None = None,
-        sujets_lot: list[dict] | None = None, fabrique_modele=PetitModele) -> dict:
+        sujets_lot: list[dict] | None = None, fabrique_modele=PetitModele, relire: bool = True) -> dict:
     auj = auj or datetime.now(timezone.utc).date()
     jour = auj.isoformat()
     s = ec.assembler(ec.charger(dossier_carte, automatique=False))
@@ -235,7 +257,7 @@ def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIE
 
     def sources_de(sj: dict) -> list[str]:
         f = sj.get("famille")
-        if sj.get("type") == "moment" and f and FAM.get(f, {}).get("cibles"):      # table famille → compartiment d'abord
+        if sj.get("type") == "moment" and f and FAM.get(f, {}).get("relu") and FAM[f].get("cibles"):   # famille relue d'abord
             return [c["id"] for c in FAM[f]["cibles"] if c["id"] in avec_serie][:MAX_SOURCES]
         return rattacher(sj, noeuds, avec_serie, noms_fiches)
 
@@ -295,6 +317,30 @@ def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIE
             erreur = str(e)[:300]
         for fch, obj in ((f_gab, G), (f_fam, FAM), (f_prop, FAITES)):
             fch.write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
+    # relecture de chaque nouveau gabarit (et ligne de la table famille) avant usage, par le relais des modèles gratuits
+    # (ajout validé par l'auteur le 2026-12-11 à 19 h 59) ; un gabarit non relu n'est pas utilisé (lignes grises).
+    relus = 0
+    if relire:
+        import micro_hypotheses as _mh
+        cpt = None
+        try:
+            import decouverte_ia as dia
+            cpt = dia.Compteur()
+        except Exception:
+            pass
+        for nom_table, table, est_famille in (("gabarits", G, False), ("familles", FAM, True)):
+            for k, gab in table.items():
+                if gab.get("relu") or relus >= MAX_RELECTURES or cpt is None:
+                    continue
+                garde = relire_gabarit(k, gab, noms, noms_fiches, cpt, est_famille, _mh.agent)
+                relus += 1
+                if garde is None:
+                    continue                                   # pas de réponse : relu au lot suivant
+                gab["propose"] = gab.get("propose", gab["cibles"])
+                gab["cibles"], gab["relu"] = garde, jour
+        f_gab.write_text(json.dumps(G, ensure_ascii=False, indent=1), encoding="utf-8")
+        f_fam.write_text(json.dumps(FAM, ensure_ascii=False, indent=1), encoding="utf-8")
+    rattaches = [(sj, src) for sj in SJ for src in sources_de(sj)]
     # hypothèses
     lignes, H, vus = [], [], set()
     for sj, src in rattaches:
@@ -302,6 +348,9 @@ def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIE
         base = {"sujet": sj.get("nom"), "sujet_id": sj.get("id"), "rapport": sj.get("rapport"), "gabarit": k, "de": src}
         if k not in G:
             lignes.append({**base, "vers": None, "couleur": "gris", "raison": "pas encore de gabarit"})
+            continue
+        if not G[k].get("relu"):
+            lignes.append({**base, "vers": None, "couleur": "gris", "raison": "gabarit en attente de relecture"})
             continue
         for c in G[k]["cibles"]:
             a, b = src, c["id"]
@@ -384,7 +433,7 @@ def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIE
          "gabarits_en_attente": len([k for k in manquants if k not in G]), "appels_modele": appels, "erreur_modele": erreur,
          "testees_cette_semaine": len(H), "compte": compte, "nouveaux_verts": len(nouveaux_verts),
          "fichier_verts": f"verts-{jour}.txt" if nouveaux_verts else None,
-         "familles": len(FAM), "sujets_hors_carte": len(hors), "sujets_recurrents": len(recurrents),
+         "familles": len(FAM), "gabarits_relus_ce_lot": relus, "sujets_hors_carte": len(hors), "sujets_recurrents": len(recurrents),
          "propositions": propositions, "fichier_propositions": f"propositions-{jour}.txt" if propositions else None,
          "a_chercher": sorted(a_chercher), "lignes": lignes}
     (DOSSIER / f"lot-{jour}.json").write_text(json.dumps(R, ensure_ascii=False, indent=1), encoding="utf-8")

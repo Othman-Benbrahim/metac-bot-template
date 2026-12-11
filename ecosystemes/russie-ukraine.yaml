@@ -361,7 +361,7 @@ compartiments:
   - source: IMF PortWatch, navires au Bosphore
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:bosphore:navires
+    adaptateur: portwatch_long:bosphore:navires
 - id: relief_fleuves
   geopolitique:
     pays: [UKR]

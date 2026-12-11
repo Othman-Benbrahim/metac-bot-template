@@ -114,11 +114,11 @@ compartiments:
   - source: IMF PortWatch (porte-conteneurs dans le détroit de Malacca)
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:malacca:porte_conteneurs
+    adaptateur: portwatch_long:malacca:porte_conteneurs
   - source: IMF PortWatch (porte-conteneurs dans le détroit de Taïwan)
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:taiwan:porte_conteneurs
+    adaptateur: portwatch_long:taiwan:porte_conteneurs
 - id: consommation
   geopolitique:
     pays: [CHN]
@@ -326,7 +326,7 @@ compartiments:
   - source: IMF PortWatch (pétroliers dans le détroit de Malacca)
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:malacca:petroliers
+    adaptateur: portwatch_long:malacca:petroliers
   - source: anomalie de température à Shanghai (demande d'énergie, GHCN-Daily)
     statut: collecte
     fichier: collecte_meteo.py

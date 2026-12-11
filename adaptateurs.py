@@ -50,12 +50,23 @@ def ooni(reg: Path, pays: str) -> list[tuple[str, float]]:
             a = j.setdefault(r["jour"], [0.0, 0.0])
             a[0] += float(r["anomalies"] or 0)
             a[1] += float(r["mesures"] or 0)
+    # 2026-12-11 (reconstitution de l'historique, collecte_historique.py) : jours d'avant notre collecte, depuis 2016
+    h: dict[str, list[float]] = {}
+    for r in _csv(reg, "ooni-historique.csv"):
+        if r["pays"] == pays and r["jour"] not in j:
+            a = h.setdefault(r["jour"], [0.0, 0.0])
+            a[0] += float(r["anomalies"] or 0)
+            a[1] += float(r["mesures"] or 0)
+    j.update(h)
     return sorted((d, a / m) for d, (a, m) in j.items() if m > 0)
 
 
 def feux(reg: Path, pays: str) -> list[tuple[str, float]]:
-    """Détections de feux actifs (FIRMS) par jour pour un pays."""
-    return sorted((r["jour"], float(r["detections"] or 0)) for r in _csv(reg, "feux.csv") if r["pays"] == pays)
+    """Détections de feux actifs (FIRMS) par jour pour un pays ; 2026-12-11 : complétées avant notre collecte par
+    l'archive annuelle de FIRMS (feux-historique.csv, collecte_historique.py)."""
+    d = {r["jour"]: float(r["detections"] or 0) for r in _csv(reg, "feux-historique.csv") if r["pays"] == pays}
+    d.update({r["jour"]: float(r["detections"] or 0) for r in _csv(reg, "feux.csv") if r["pays"] == pays})   # le jour l'emporte
+    return sorted(d.items())
 
 
 def sanctions(reg: Path, pays: str) -> list[tuple[str, float]]:
@@ -85,24 +96,36 @@ def gestes(reg: Path, a: str, b: str, categorie: str = "n") -> list[tuple[str, f
     # 2026-12-04 : le fichier de la carte (paires des fiches, deux ans glissants, mis à jour chaque semaine) d'abord ;
     # à défaut, le fichier figé du banc de réciprocité (40 paires les plus actives, jusqu'au 31/10/2026).
     from datetime import date as _d, timedelta as _td
-    for nom in ("gdelt-dyades-carte.json", "gdelt-dyades.json"):
+    # 2026-12-11 : historique long des paires de la carte (2015 → début de la fenêtre glissante), puis la fenêtre
+    # glissante de deux ans, qui l'emporte ; à défaut, le fichier figé du banc de réciprocité.
+    serie: dict[str, float] = {}
+    for nom in ("gdelt-dyades-carte-long.json", "gdelt-dyades-carte.json"):
         f = reg / nom
-        if f.exists():
-            js = json.loads(f.read_text(encoding="utf-8"))
-            s = js["sens"].get(f"{a}>{b}")
-            if not s:
-                continue
-            serie = {k: float(v.get(categorie, 0)) for k, v in s.items()}
-            if nom == "gdelt-dyades-carte.json" and js.get("debut") and js.get("fin"):
-                # semaines sans aucun événement : 0 (absentes du résultat de BigQuery, pas manquantes), du premier lundi
-                # de la période à la dernière semaine complète
-                j = _d.fromisoformat(js["debut"])
-                j += _td(days=(7 - j.weekday()) % 7)
-                fin = _d.fromisoformat(js["fin"])
-                while j + _td(days=6) <= fin:
-                    serie.setdefault(j.isoformat(), 0.0)
-                    j += _td(days=7)
-            return sorted(serie.items())
+        if not f.exists():
+            continue
+        js = json.loads(f.read_text(encoding="utf-8"))
+        s = js["sens"].get(f"{a}>{b}")
+        if s is None and not js["sens"]:
+            continue
+        part = {k: float(v.get(categorie, 0)) for k, v in (s or {}).items()}
+        if js.get("debut") and js.get("fin"):
+            # semaines sans aucun événement : 0 (absentes du résultat de BigQuery, pas manquantes), du premier lundi
+            # de la période à la dernière semaine complète
+            j = _d.fromisoformat(js["debut"])
+            j += _td(days=(7 - j.weekday()) % 7)
+            fin = _d.fromisoformat(js["fin"])
+            while j + _td(days=6) <= fin:
+                part.setdefault(j.isoformat(), 0.0)
+                j += _td(days=7)
+        if s is not None or serie:
+            serie.update(part)
+    if serie:
+        return sorted(serie.items())
+    f = reg / "gdelt-dyades.json"
+    if f.exists():
+        s = json.loads(f.read_text(encoding="utf-8"))["sens"].get(f"{a}>{b}")
+        if s:
+            return sorted((k, float(v.get(categorie, 0))) for k, v in s.items())
     return []
 
 

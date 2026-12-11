@@ -41,3 +41,10 @@ def test_testable_le_et_proposition():
     assert p["piste_exploitable"] and not p["nouvelle_fiche"]
     assert ha.valider_proposition({"compartiment": "C", "url": "http://x"})["piste_exploitable"] is False
     assert ha.valider_proposition({"fiche": "f"}) is None
+
+
+def test_relire_gabarit_garde_et_retire():
+    gab = {"cibles": [{"id": "a:x", "sens": "+"}, {"id": "b:y", "sens": "?"}], "exemple": "S"}
+    agent = lambda m, c: {"cibles": [{"id": "a:x", "garde": True}, {"id": "b:y", "garde": False}]}   # noqa: E731
+    assert ha.relire_gabarit("f", gab, {}, {}, None, False, agent) == [{"id": "a:x", "sens": "+"}]
+    assert ha.relire_gabarit("f", gab, {}, {}, None, True, lambda m, c: {}) is None

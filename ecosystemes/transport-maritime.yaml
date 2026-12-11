@@ -50,15 +50,15 @@ compartiments:
   - source: IMF PortWatch, porte-conteneurs à Suez
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:suez:porte_conteneurs
+    adaptateur: portwatch_long:suez:porte_conteneurs
   - source: IMF PortWatch, navires à Bab-el-Mandeb
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:bab_el_mandeb:navires
+    adaptateur: portwatch_long:bab_el_mandeb:navires
   - source: IMF PortWatch, navires à Panama
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:panama:navires
+    adaptateur: portwatch_long:panama:navires
 - id: contournement
   nom: Routes de contournement
   organisation: technique
@@ -76,7 +76,7 @@ compartiments:
   - source: IMF PortWatch, navires au cap de Bonne-Espérance
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:bonne_esperance:navires
+    adaptateur: portwatch_long:bonne_esperance:navires
 - id: flottes
   nom: Flottes et armateurs
   organisation: economie
@@ -115,7 +115,7 @@ compartiments:
   - source: IMF PortWatch, pétroliers à Malacca
     statut: collecte
     fichier: collecte_portwatch.py
-    adaptateur: portwatch:malacca:petroliers
+    adaptateur: portwatch_long:malacca:petroliers
   - source: actions d'États occidentaux contre la flotte fantôme russe par mois (relevé juridique européen et jeu Bischoff réunis)
     statut: collecte
     fichier: collecte_zenodo.py
