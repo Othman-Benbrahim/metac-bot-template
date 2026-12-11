@@ -1,0 +1,376 @@
+{
+ "preenregistrement": "preenregistrements/marches-seance.md",
+ "calcule": "2026-12-11T00:17Z",
+ "reglage": {
+  "journal_couches": [
+   {
+    "couche": "tous/BCH-USD",
+    "delta": -0.00298,
+    "ic": [
+     -0.00607,
+     4e-05
+    ],
+    "n": 3296,
+    "gardee": false
+   },
+   {
+    "couche": "tous/BTC-USD",
+    "delta": 0.00016,
+    "ic": [
+     -0.00178,
+     0.0019
+    ],
+    "n": 3296,
+    "gardee": false
+   },
+   {
+    "couche": "tous/ETH-USD",
+    "delta": 9e-05,
+    "ic": [
+     -0.00033,
+     0.00048
+    ],
+    "n": 3304,
+    "gardee": false
+   },
+   {
+    "couche": "tous/LTC-USD",
+    "delta": -0.00101,
+    "ic": [
+     -0.00366,
+     0.00161
+    ],
+    "n": 3296,
+    "gardee": false
+   }
+  ],
+  "couches_gardees": [
+   "tous"
+  ],
+  "global": [
+   0.18224397058201047,
+   0.7435764106590148
+  ],
+  "n_reglage": 28144,
+  "n_choix": 13192
+ },
+ "questions": 26800,
+ "mois": 47,
+ "pertes": {
+  "R": 0.51305,
+  "D1": 0.50441,
+  "D2": 0.50686,
+  "D3": 0.50686
+ },
+ "part_oui": 0.5766,
+ "p_moyennes": {
+  "R": 0.55,
+  "D1": 0.5712,
+  "D2": 0.5691,
+  "D3": 0.5691
+ },
+ "bras": [
+  {
+   "id": "D1",
+   "nom": "Volatilité de séance (Parkinson)",
+   "delta": -0.00864,
+   "ic": [
+    -0.01214,
+    -0.00551
+   ],
+   "p": 0.0,
+   "p_holm": 0.0,
+   "gagne": true
+  },
+  {
+   "id": "D2",
+   "nom": "Recalage global",
+   "delta": -0.00619,
+   "ic": [
+    -0.01374,
+    0.00052
+   ],
+   "p": 0.081,
+   "p_holm": 0.162,
+   "gagne": false
+  },
+  {
+   "id": "D3",
+   "nom": "Recalage en matriochka",
+   "delta": -0.00619,
+   "ic": [
+    -0.01374,
+    0.00052
+   ],
+   "p": 0.081,
+   "p_holm": 0.162,
+   "gagne": false
+  }
+ ],
+ "par_actif_horizon": {
+  "BCH-USD 7 j": {
+   "D1": -0.01046,
+   "D2": -0.00725,
+   "D3": -0.00725
+  },
+  "BCH-USD 30 j": {
+   "D1": -0.00684,
+   "D2": -0.00392,
+   "D3": -0.00392
+  },
+  "BCH-USD 90 j": {
+   "D1": -0.00184,
+   "D2": 0.00164,
+   "D3": 0.00164
+  },
+  "BTC-USD 7 j": {
+   "D1": -0.01021,
+   "D2": -0.00987,
+   "D3": -0.00987
+  },
+  "BTC-USD 30 j": {
+   "D1": -0.01552,
+   "D2": -0.01426,
+   "D3": -0.01426
+  },
+  "BTC-USD 90 j": {
+   "D1": -0.0132,
+   "D2": -0.01228,
+   "D3": -0.01228
+  },
+  "ETH-USD 7 j": {
+   "D1": -0.01301,
+   "D2": -0.00677,
+   "D3": -0.00677
+  },
+  "ETH-USD 30 j": {
+   "D1": -0.01418,
+   "D2": -0.0076,
+   "D3": -0.0076
+  },
+  "ETH-USD 90 j": {
+   "D1": -0.00941,
+   "D2": -0.00384,
+   "D3": -0.00384
+  },
+  "LTC-USD 7 j": {
+   "D1": -0.00429,
+   "D2": -0.00632,
+   "D3": -0.00632
+  },
+  "LTC-USD 30 j": {
+   "D1": -0.00247,
+   "D2": -0.00336,
+   "D3": -0.00336
+  },
+  "LTC-USD 90 j": {
+   "D1": -0.00195,
+   "D2": -3e-05,
+   "D3": -3e-05
+  }
+ },
+ "calibration": {
+  "R": [
+   {
+    "tranche": "0-10 %",
+    "n": 3357,
+    "p_moyenne": 0.0362,
+    "part_oui": 0.0995
+   },
+   {
+    "tranche": "10-20 %",
+    "n": 1824,
+    "p_moyenne": 0.1488,
+    "part_oui": 0.2357
+   },
+   {
+    "tranche": "20-30 %",
+    "n": 1696,
+    "p_moyenne": 0.2503,
+    "part_oui": 0.3084
+   },
+   {
+    "tranche": "30-40 %",
+    "n": 1853,
+    "p_moyenne": 0.35,
+    "part_oui": 0.3686
+   },
+   {
+    "tranche": "40-50 %",
+    "n": 2011,
+    "p_moyenne": 0.4503,
+    "part_oui": 0.5142
+   },
+   {
+    "tranche": "50-60 %",
+    "n": 2284,
+    "p_moyenne": 0.5506,
+    "part_oui": 0.56
+   },
+   {
+    "tranche": "60-70 %",
+    "n": 2707,
+    "p_moyenne": 0.6524,
+    "part_oui": 0.6583
+   },
+   {
+    "tranche": "70-80 %",
+    "n": 3469,
+    "p_moyenne": 0.7518,
+    "part_oui": 0.7584
+   },
+   {
+    "tranche": "80-90 %",
+    "n": 4361,
+    "p_moyenne": 0.8522,
+    "part_oui": 0.8544
+   },
+   {
+    "tranche": "90-100 %",
+    "n": 3238,
+    "p_moyenne": 0.9328,
+    "part_oui": 0.9364
+   }
+  ],
+  "D1": [
+   {
+    "tranche": "0-10 %",
+    "n": 2899,
+    "p_moyenne": 0.038,
+    "part_oui": 0.0831
+   },
+   {
+    "tranche": "10-20 %",
+    "n": 1666,
+    "p_moyenne": 0.1497,
+    "part_oui": 0.2011
+   },
+   {
+    "tranche": "20-30 %",
+    "n": 1680,
+    "p_moyenne": 0.2503,
+    "part_oui": 0.2887
+   },
+   {
+    "tranche": "30-40 %",
+    "n": 1807,
+    "p_moyenne": 0.3501,
+    "part_oui": 0.3475
+   },
+   {
+    "tranche": "40-50 %",
+    "n": 1933,
+    "p_moyenne": 0.4502,
+    "part_oui": 0.4532
+   },
+   {
+    "tranche": "50-60 %",
+    "n": 2323,
+    "p_moyenne": 0.5514,
+    "part_oui": 0.5484
+   },
+   {
+    "tranche": "60-70 %",
+    "n": 2743,
+    "p_moyenne": 0.6518,
+    "part_oui": 0.6391
+   },
+   {
+    "tranche": "70-80 %",
+    "n": 3528,
+    "p_moyenne": 0.7524,
+    "part_oui": 0.7381
+   },
+   {
+    "tranche": "80-90 %",
+    "n": 4578,
+    "p_moyenne": 0.8519,
+    "part_oui": 0.8438
+   },
+   {
+    "tranche": "90-100 %",
+    "n": 3643,
+    "p_moyenne": 0.9338,
+    "part_oui": 0.9319
+   }
+  ],
+  "D3": [
+   {
+    "tranche": "0-10 %",
+    "n": 1996,
+    "p_moyenne": 0.0443,
+    "part_oui": 0.0746
+   },
+   {
+    "tranche": "10-20 %",
+    "n": 1514,
+    "p_moyenne": 0.1511,
+    "part_oui": 0.142
+   },
+   {
+    "tranche": "20-30 %",
+    "n": 1676,
+    "p_moyenne": 0.2507,
+    "part_oui": 0.2393
+   },
+   {
+    "tranche": "30-40 %",
+    "n": 1927,
+    "p_moyenne": 0.3523,
+    "part_oui": 0.3108
+   },
+   {
+    "tranche": "40-50 %",
+    "n": 2399,
+    "p_moyenne": 0.4518,
+    "part_oui": 0.4093
+   },
+   {
+    "tranche": "50-60 %",
+    "n": 2896,
+    "p_moyenne": 0.5516,
+    "part_oui": 0.548
+   },
+   {
+    "tranche": "60-70 %",
+    "n": 3634,
+    "p_moyenne": 0.6524,
+    "part_oui": 0.6533
+   },
+   {
+    "tranche": "70-80 %",
+    "n": 4520,
+    "p_moyenne": 0.7511,
+    "part_oui": 0.7746
+   },
+   {
+    "tranche": "80-90 %",
+    "n": 4895,
+    "p_moyenne": 0.8488,
+    "part_oui": 0.8889
+   },
+   {
+    "tranche": "90-100 %",
+    "n": 1343,
+    "p_moyenne": 0.9187,
+    "part_oui": 0.9643
+   }
+  ]
+ },
+ "verification_secondaire_vraies_questions": {
+  "n": 84,
+  "part_oui": 0.2619,
+  "p_moyennes": {
+   "R": 0.2131,
+   "D1": 0.2242,
+   "D2": 0.2579,
+   "D3": 0.2579
+  },
+  "pertes": {
+   "R": 0.33756,
+   "D1": 0.33084,
+   "D2": 0.34144,
+   "D3": 0.34144
+  }
+ }
+}
