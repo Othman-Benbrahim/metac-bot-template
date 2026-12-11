@@ -38,3 +38,27 @@ le bot.
 
 **Limite connue** : avec cette coupure, il y a environ deux fois moins de départs qu'à l'étape 1 (13 mois au lieu de 22).
 Les questions à 90 jours s'arrêtent aux départs de septembre 2026.
+
+## Précisions techniques (écrites le 2026-12-12 vers 0 h 30, avant tout calcul de score ; elles ne changent pas la procédure)
+- Environnement à part de l'espace de travail (torch 2.9.1, transformers 5.27.1, chronos-forecasting 3.0.0) ; poids
+  amazon/chronos-2 (Chronos2Pipeline, quantiles 0,01 à 0,99) et amazon/chronos-3-small.
+- Or : le cours quotidien n'est lisible que sur le serveur (clé Twelve Data) ; dans l'espace de travail seule la série
+  mensuelle existe, ce n'est pas une série quotidienne → l'or est écarté du réentraînement (constat avant tout calcul).
+  Séries d'entraînement : micro_boursieres.CIBLES par micro_boursieres.cours_cible, valeurs jusqu'au 2025-10-31 inclus,
+  séries quotidiennes d'au moins 1 000 valeurs, histoire entière.
+- Réentraînement : Chronos2Pipeline.fit avec les réglages par défaut de la bibliothèque (réentraînement complet,
+  taux d'apprentissage 1e-6, 1 000 pas), sauf le lot : 16 séries au lieu de 256, car la machine n'a que 7 Go de mémoire
+  (un lot de 64 a été tué faute de mémoire ; un essai de vitesse sur des séries synthétiques, sans score, donne 4,6 s par
+  pas au lot de 16). prediction_length 64, context_length 512 (le contexte des bras), graine torch 20261211. Pas de
+  jeu de validation.
+- Lecture de l'agitation pour les trois modèles : comme l'étape 1 (mise_au_point/chronos3_agitation.py, bras « seul ») :
+  512 dernières clôtures, `predict` avec `cross_learning=False`, un appel par (actif, horizon) à la longueur la plus
+  longue du lot, quantiles 16 % et 84 % du prix interpolés au pas de l'issue, σ = (ln q84 − ln q16) / 2 / √t.
+  Brique : chronos3_agitation.proba (même calcul que l'étape 1, seule la volatilité remplacée).
+- Départs : premier jour coté de chaque semaine ISO à partir du 2025-11-03 ; issue par marches_largeur.issues ; départs
+  dont l'échéance dépasse la dernière donnée exclus. Une question n'entre que si les trois modèles donnent une
+  probabilité.
+- δ = moyenne par question de perte(bras) − perte(tenant) ; blocs = mois du départ ; 2 000 tirages ; graine 20261211 ;
+  IC à 95 % ; p = part des tirages ≥ 0 ; Holm sur les deux bras. Si les deux bras gagnent, « le meilleur » = le δ le
+  plus bas.
+- Programme : mise_au_point/chronos2_reentraine_agitation.py ; résultat : registre/chronos2-reentraine-agitation.json.
