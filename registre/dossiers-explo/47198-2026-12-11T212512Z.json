@@ -1,0 +1,271 @@
+{
+ "candidats": [
+  "CTR@10",
+  "SEU@10",
+  "PRO@10"
+ ],
+ "contre_candidate": [
+  "SEU@10"
+ ],
+ "mots": [
+  {
+   "carte": "SEU",
+   "strate": 10,
+   "intensite": "f",
+   "fait": "2026-12-10 — NASA indique que le 8 déc. 2026 Voyager 1 a repris l'envoi de données d'ingénierie après que l'équipe ait réinitialisé le Flight Data Subsystem (FDS) et ait correctement réglé des \"state vectors\" mal configurés qui avaient interrompu la transmission.",
+   "objet": "rétablissement de la télémétrie d'ingénierie par réinitialisation et correctif d'état onboard",
+   "source": "NASA Science blog (2026-12-10) ; CNN (2026-12-11)",
+   "source_url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again",
+   "date_consultation": "2026-12-11",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "NASA Science blog, paragraphe principal",
+     "relation": "soutient",
+     "extrait": "On Dec. 8, NASA’s Voyager 1 resumed sending engineering data to Earth. ... The telemetry resumed coming to Earth after the team reset the flight data subsystem (FDS) ... and properly set the FDS state vectors, a list of settings that had become misconfigured, leading to an error that interrupted…"
+    },
+    {
+     "localisation": "CNN article, titre et 1er paragraphe",
+     "relation": "soutient",
+     "extrait": "Voyager 1 is sending data again after a concerning three-week hiatus during which it returned only an empty \"carrier signal\" ... the mission team resumed returning engineering data on Dec. 8 after a reset of the FDS."
+    }
+   ],
+   "test": "pistolet",
+   "contre_observation": "La NASA indique simultanément que le vaisseau est maintenu dans un mode opérationnel qui ne renvoie pas de données scientifiques pour l'instant (science data paused).",
+   "portee": "substantielle",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un communiqué officiel NASA (mission/JPL) et des comptes rendus médiatiques indépendants (ex. CNN) rapportent la même information technique."
+   },
+   "garantie": {
+    "mecanisme": "une mauvaise configuration des \"state vectors\" du Flight Data Subsystem a provoqué une erreur d'empaquetage des données ; la réinitialisation et le réglage correct des vecteurs ont rétabli le flux de télémétrie d'ingénierie.",
+    "support": {
+     "type": "texte",
+     "reference": "NASA Science blog update, 2026-12-10",
+     "disponible_le": "2026-12-10"
+    },
+    "attendu": "après commande de réinitialisation et correction des vecteurs d'état, des paquets de télémétrie d'ingénierie lisibles sont détectés sur Terre.",
+    "contredirait": "des tentatives de reset répétées sans restauration de la télémétrie (ex.: cas où seul le carrier reste)."
+   },
+   "option": {
+    "acteur": "équipe de mission JPL",
+    "avant": "absence de télémétrie lisible (seulement carrier)",
+    "apres": "réception de télémétrie d'ingénierie après commandes de reset et correction d'état"
+   },
+   "a6": "CTR@10 : (absence de preuve que DSN ou ressources ont bloqué la restauration) ; POL@10 : (non pertinent ici, il s'agit d'un état logiciel interne) ; TRA@10 : (TRA n'est pas examinée dans cette étape) ; TRC@10 : (contradiction technique non montrée par les faits).",
+   "source_urls": [
+    "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again",
+    "http://edition.cnn.com/2026/12/11/science/voyager-1-data-glitch-fix-troubleshooting"
+   ],
+   "force_initiale": "F"
+  },
+  {
+   "carte": "PRO",
+   "strate": 10,
+   "intensite": "f",
+   "fait": "2026-12-10 et antérieur — la NASA note que cet incident était la troisième fois (1981, 2023, 2026) où Voyager 1 a cessé d'envoyer des données tout en continuant un \"carrier\" ; des récédents montrent que des resets du système de télémétrie ont rétabli la transmission dans le passé (ex. récupération de la télémétrie de Voyager 2 en 2010 après reset).",
+   "objet": "antécédents historiques et fréquence de rétablissements rapides de télémétrie via reset/commandes",
+   "source": "NASA Science blog (2026-12-10) ; JPL / mise à jour Voyager 2 (2010)",
+   "source_url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again",
+   "date_consultation": "2026-12-11",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "NASA Science blog, paragraphe historique",
+     "relation": "soutient",
+     "extrait": "Twice before in the mission’s history — in 1981 and 2023 — Voyager 1 stopped sending data but continued to transmit a carrier signal."
+    },
+    {
+     "localisation": "JPL news (2010), réouverture Voyager 2",
+     "relation": "soutient",
+     "extrait": "Engineers successfully reset a computer onboard Voyager 2 ... and the spacecraft resumed sending properly formatted science data back to Earth on Sunday, May 23."
+    }
+   ],
+   "test": "double",
+   "contre_observation": "Des cas historiques (ex. Pioneer 10) montrent que certains véhicules anciens ont connaît des pannes permanentes liées à la dégradation cumulée du matériel, ce qui limite la généralisabilité des rétablissements.",
+   "portee": "substantielle",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "documentation officielle JPL/NASA et comptes rendus médiatiques et archives de mission montrent des antécédents indépendants."
+   },
+   "a6": "CRO@10 : (pas traité ici) ; HIE@10 : (hiérarchie des acteurs de missions non requise pour cette lecture) ; (la preuve historique renforce SEU@10, elle ne remplace pas le fait technique rapporté).",
+   "source_urls": [
+    "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again",
+    "https://jpl.nasa.gov/news/engineers-diagnosing-voyager-2-data-system-update (2010)"
+   ],
+   "force_initiale": "F"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Le 2026-12-23, Voyager 1 renvoyait-elle des données scientifiques (science data) vers la Terre ?",
+   "si_oui": "indetermine",
+   "si_non": "SEU@10",
+   "resolution": "communiqué officiel de la mission Voyager / mise à jour NASA ou JPL datée au plus tard 2026-12-27 indiquant explicitement la reprise (ou l'absence de reprise) des données scientifiques.",
+   "justification": {
+    "oui": "la reprise de données scientifiques montrerait que la restauration a franchi l'étape suivante (science data resumed), ce qui changerait l'interprétation technique au-delà de la simple restauration de la télémétrie d'ingénierie.",
+    "non": "l'absence confirmée de données scientifiques maintiendrait la lecture selon laquelle seule la télémétrie d'ingénierie a été rétablie (SEU@10), comme indiqué par la mise à jour NASA du 2026-12-10."
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "CTR@10": "[marqueur_non_rempli] les résultats fournis ne donnent pas de fait montrant que des contraintes de ressources (DSN, indisponibilités d'antennes ou planification) ont retardé ou empêché la restauration de la télémétrie de Voyager 1 pour l'incident de novembre-décembre 2026."
+ },
+ "etat": "[2026-12-11 | 16 jours] SEUIL@10[f] + PROPORTION@10[f]",
+ "disponible_le": "2026-12-11",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "cases of deep-space probes that lost telemetry due to onboard data-packaging or computer faults and later had telemetry restored by ground commands or resets 1970..2026",
+   "executee": true,
+   "date_execution": "2026-12-11"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "how often did resource and scheduling constraints (DSN availability, antenna failures) delay or prevent prompt telemetry recovery for interplanetary probes 1970..2026",
+   "executee": true,
+   "date_execution": "2026-12-11"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "examples where engineers attempted resets but telemetry was not restored and only carrier or no signal remained for deep-space probes 1970..2026",
+   "executee": true,
+   "date_execution": "2026-12-11"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "SEU@10"
+   ],
+   "requete": "incidents where spacecraft entered an operational mode threshold and temporarily stopped sending science data but resumed after commanded mode changes or state fixes 1970..2026",
+   "executee": true,
+   "date_execution": "2026-12-11"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "SEU@10"
+   ],
+   "requete": "evidence that misconfigured onboard state vectors or flight-data-subsystem states cause temporary loss of telemetry and are often corrected by state resets 1970..2026",
+   "executee": true,
+   "date_execution": "2026-12-11"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "SEU@10"
+   ],
+   "requete": "cases where misconfigured onboard state prevented any data restoration despite repeated recovery attempts 1970..2026",
+   "executee": true,
+   "date_execution": "2026-12-11"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PRO@10"
+   ],
+   "requete": "historical frequency of deep-space probes with intermittent telemetry issues being resolved within weeks versus becoming permanent losses 1970..2026",
+   "executee": true,
+   "date_execution": "2026-12-11"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PRO@10"
+   ],
+   "requete": "statistics comparing short-term vs long-term telemetry recoveries across probes of similar age and architecture 1970..2026",
+   "executee": true,
+   "date_execution": "2026-12-11"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PRO@10"
+   ],
+   "requete": "examples where telemetry outages on old probes became permanent because of cumulative hardware degradation 1970..2026",
+   "executee": true,
+   "date_execution": "2026-12-11"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@10",
+    "SEU@10"
+   ],
+   "requete": "relative roles of ground-side resets/resource constraints versus onboard operational-mode thresholds in successful telemetry recoveries for deep-space probes 1970..2026",
+   "executee": true,
+   "date_execution": "2026-12-11"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@10",
+    "PRO@10"
+   ],
+   "requete": "does DSN/resource availability or probe age-related degradation better predict permanent telemetry loss for long-duration missions 1970..2026",
+   "executee": true,
+   "date_execution": "2026-12-11"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "SEU@10",
+    "PRO@10"
+   ],
+   "requete": "do misconfigured onboard state vectors or probe hardware age more often explain temporary versus permanent telemetry loss in deep-space probes 1970..2026",
+   "executee": true,
+   "date_execution": "2026-12-11"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "TRANSFORMATION@10 apparait",
+   "semantique": "presence",
+   "temporalite": "generique",
+   "resolution": "On dira OUI si, au 2026-12-23, une source crédible (ex. NASA/JPL) rapporte que Voyager 1 renvoie des données d'ingénierie exploitables, ou déclare que « les données » ont été restaurées sans préciser que seules des données scientifiques ont repris.",
+   "source_resolution": {
+    "emetteur": "NASA (Jet Propulsion Laboratory / NASA Science blog)",
+    "document": "ex. « NASA’s Voyager 1 Sending Data to Earth Again » (NASA Science blog, rapport du rétablissement du 8 déc. 2026) et articles JPL/NASA antérieurs (résolution d'avril 2024)",
+    "regle_ambiguite": "compte comme ‘Usable engineering data restored’ toute annonce explicite de rétablissement de la télémétrie d'ingénierie (telemetry/engineering data) ou toute annonce indiquant que « les données » ont été restaurées sans préciser que seules des données scientifiques ont repris. La réception de la seule porteuse (carrier) ne suffit pas."
+   },
+   "vue_exterieure": {
+    "frequence": 0.003842643738892358,
+    "classe_de_reference": "resumed sending engineering data to Earth",
+    "source": "comptage d'occurrences dans les documents cités [R1],[R2],[R3]",
+    "periode": "1970-2026",
+    "disponible_le": "2026-12-11",
+    "classe_alternative": null,
+    "motif_sans_alternative": "les sources fournies ([R1],[R2],[R3]) sont limitées et non exhaustives pour un registre historique complet ; j'ai donc compté uniquement les occurrences explicitement mentionnées dans ces sources.",
+    "ecart_critere": "la classe compte occurrences historiques où une sonde deep-space a repris l'envoi de télémétrie d'ingénierie ; le critère de résolution porte sur un cas unique (Voyager 1 au 2026-12-23). Assimilation : conceptuellement identique (télémétrie d'ingénierie restaurée), mais la fréquence estime la fréquence historique d'événements analogues, pas la probabilité pour Voyager 1 à une date donnée."
+   }
+  }
+ ],
+ "programme": [
+  {
+   "instruction": "bloque",
+   "de": "SEU@10",
+   "extrait": "a list of settings that had become misconfigured, leading to an error that interrupted data transmission.",
+   "source": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again"
+  },
+  {
+   "instruction": "lien",
+   "de": "PRO@10",
+   "vers": "cible",
+   "extrait": "The telemetry resumed coming to Earth after the team reset the flight data subsystem (FDS), which is an onboard computer that packages the spacecraft’s engineering and science data before it is transmitted to Earth. In addition, the team properly set the FDS state vectors, a list of settings that had become misconfigured, leading to an error that interrupted data transmission.",
+   "source": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again"
+  }
+ ]
+}
