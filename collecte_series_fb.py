@@ -78,7 +78,11 @@ def principal(tout: bool = False) -> int:
             for sid in sorted(ids[src]):
                 if (src, sid) in deja:
                     continue
-                url = f"{FRED}?id={sid}" if src == "fred" else sid
+                if src == "fred":
+                    url = f"{FRED}?id={sid}"
+                else:                                   # robots.txt de l'API réellement appelée (pas de la page web)
+                    p_, d_, s_ = sid.rstrip("/").split("db.nomics.world/")[1].split("/", 2)
+                    url = DBN.format(p=p_, d=d_, s=s_)
                 if not politesse.autorise(c, url):
                     print("refusé par robots.txt :", url)
                     continue
