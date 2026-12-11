@@ -36,3 +36,26 @@ def test_nu_seulement_bitcoin_ether_et_120_jours():
 
 def test_touche_plus_probable_avec_plus_de_volatilite():
     assert ms.p_touche(math.log(1.1), 0.8, 30, None) > ms.p_touche(math.log(1.1), 0.4, 30, None)
+
+
+def test_brique_vol_seance_identique_au_banc(tmp_path, monkeypatch):
+    import seuils_prix as sp
+    d = _serie(120)
+    f = tmp_path / "ohlc.csv"
+    lignes = ["produit,jour,ouverture,haut,bas,cloture"]
+    jours = [f"2026-{1 + k // 28:02d}-{1 + k % 28:02d}" for k in range(120)]
+    for j, h, b, c in zip(jours, d["haut"], d["bas"], d["cloture"]):
+        lignes.append(f"BTC-USD,{j},{c},{h},{b},{c}")
+    f.write_text("\n".join(lignes) + "\n")
+    monkeypatch.setattr(sp, "OHLC", f)
+    sp._bougies.cache_clear()
+    i = 100
+    attendu = ms.vols({**d, "jours": jours}, i)[1]
+    assert abs(sp.vol_seance("CBBTCUSD", jours[i + 1]) - attendu) < 1e-12
+    assert sp.vol_seance("SP500", jours[i + 1]) is None
+    sp._bougies.cache_clear()
+
+
+def test_garde_fous_branchement():
+    import seuils_prix as sp
+    assert sp.HORIZON_MAX_STUDENT == 120

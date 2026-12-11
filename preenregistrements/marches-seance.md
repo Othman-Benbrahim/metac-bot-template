@@ -53,3 +53,16 @@ Branchement seulement après relecture indépendante, et seulement pour les ques
   et l'éther dont le titre ne contient pas « close », « closing », « settle » ; cours de départ et volatilités tirés de
   Coinbase au jour d'information.
 
+## Compte rendu de la passe et de la relecture (2026-12-11, nuit)
+- Passe unique (1 h 17) : 26 800 questions, 47 mois. D1 −0,0086 [−0,0121 ; −0,0055], Holm 0,000 : gagne, sur les
+  quatre cryptomonnaies et les trois horizons (surtout bitcoin et éther, −0,009 à −0,016). D2 = D3 (aucune couche sous
+  « tous actifs » gardée) : −0,0062 [−0,0137 ; +0,0005], non significatif. D2 a été réglé sur 2015-2022 comme D3.
+- Vérification secondaire (84 vraies questions, descriptive) : D1 0,331 contre R 0,338 ; D1 reste un peu trop prudent
+  (22,4 % annoncé, 26,2 % réalisé) ; D2 et D3 y font moins bien que R.
+- Relecture indépendante : « prêt ». Garde-fous ajoutés : volatilité de séance seulement jusqu'à 120 jours ; repli sur
+  la volatilité des clôtures si celle de séance dépasse 3 fois celle-ci (bougies aberrantes de 2017) ; repli aussi si
+  les bougies manquent ou datent de plus de 5 jours.
+- Branché pour le bitcoin et l'éther, questions « atteint avant » non jugées à la clôture.
+- Limites : une seule place de marché (Coinbase), journées UTC ; d'autres places ou indices composites ont d'autres plus
+  hauts.
+

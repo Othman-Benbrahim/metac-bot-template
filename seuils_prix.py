@@ -1,7 +1,9 @@
 """Seuils de prix : marche au hasard des log-prix sans dérive (référence preenregistrements/seuils-de-prix-reference.md) ;
-loi de Student pour les seuils des sept actifs FRED jusqu'à 120 jours depuis le 2026-12-10 (marches-largeur.md).
+loi de Student pour les seuils des sept actifs FRED jusqu'à 120 jours depuis le 2026-12-10 (marches-largeur.md) ;
+correction de continuité pour les seuils « atteints avant » jugés à la clôture (marches-matriochka.md) ; volatilité de
+séance (Parkinson, bougies Coinbase) pour ceux jugés au plus haut ou au plus bas, bitcoin et éther (marches-seance.md).
 
-Aucune cote de marché ni volatilité implicite : seulement l'historique des prix. Rien n'entre dans le bot à ce stade.
+Aucune cote de marché ni volatilité implicite : seulement l'historique des prix. Brique en service dans le bot.
 """
 from __future__ import annotations
 
@@ -180,6 +182,44 @@ def lire(titre: str) -> dict | None:
     return {"actif": a, "k": k, "type": typ, "au_dessus": (not bas) if bas != haut else True}
 
 
+# 2026-12-11 : essai préenregistré marches-seance (preenregistrements/marches-seance.md, une seule passe, résultat
+# registre/marches-seance.json) : pour les questions « atteint avant » jugées au plus haut ou au plus bas de séance, la
+# volatilité tirée de l'amplitude des 30 dernières journées (Parkinson, 1980) gagne : −0,0086 [−0,0121 ; −0,0055],
+# sur les quatre cryptomonnaies et les trois horizons. Bougies Coinbase (registre/coinbase-ohlc.csv) ; bitcoin et éther.
+VOL_SEANCE_DANS_LE_BOT = True
+PRODUITS_COINBASE = {"CBBTCUSD": "BTC-USD", "CBETHUSD": "ETH-USD"}
+OHLC = Path("registre") / "coinbase-ohlc.csv"
+
+
+@lru_cache(maxsize=1)
+def _bougies() -> dict:
+    out: dict[str, list] = {}
+    if not OHLC.exists():
+        return out
+    for r in csv.DictReader(OHLC.open(encoding="utf-8")):
+        try:
+            h, b = float(r["haut"]), float(r["bas"])
+        except (TypeError, ValueError):
+            continue
+        if h > 0 and b > 0 and h >= b:
+            out.setdefault(r["produit"], []).append((r["jour"], h, b))
+    for v in out.values():
+        v.sort()
+    return out
+
+
+def vol_seance(serie: str, avant: str, n: int = 30) -> float | None:
+    """Volatilité annuelle de Parkinson sur les n dernières journées STRICTEMENT antérieures à `avant` (comme etat),
+    ou None (actif sans bougies, ou bougies trop anciennes)."""
+    p = PRODUITS_COINBASE.get(serie)
+    if not p or not VOL_SEANCE_DANS_LE_BOT:
+        return None
+    v = [x for x in _bougies().get(p, []) if x[0] < avant][-n:]
+    if len(v) < n or (date.fromisoformat(avant) - date.fromisoformat(v[-1][0])).days > FRAICHEUR_JOURS:
+        return None
+    return math.sqrt(sum(math.log(h / b) ** 2 for _, h, b in v) / n / (4 * math.log(2))) * math.sqrt(365)
+
+
 def estimer(titre: str, jour: str, fin: str) -> dict | None:
     """Probabilité du modèle pour une question de seuil de prix, à la date d'information `jour`, échéance `fin`
     (AAAA-MM-JJ). None si la question n'est pas reconnue ou si les prix manquent ou sont trop anciens."""
@@ -203,9 +243,19 @@ def estimer(titre: str, jour: str, fin: str) -> dict | None:
         s0, pts, source = f["prix"], pts + [f["jour"]], f"API Ninjas ({f.get('bourse') or ''} {f.get('contrat') or ''})".strip()
     t = max(annees(jour, fin), 1 / 365)
     nu = nu_seuil(q["actif"], t)
+    seance = q["type"] == "touche" and not JUGE_A_LA_CLOTURE.search(titre) and t * 365 <= HORIZON_MAX_STUDENT
+    vs = vol_seance(q["actif"], jour) if seance else None
+    # Garde-fous de la relecture indépendante (2026-12-11) : horizons au-delà de 120 jours non testés (essai : 7, 30,
+    # 90 jours) ; une bougie aberrante (le fichier en contient deux, en 2017) ferait exploser la volatilité pendant
+    # 30 jours : au-delà de 3 fois la volatilité des clôtures, on garde celle des clôtures.
+    if vs and vs > 3 * sigma:
+        vs = None
+    if vs:
+        sigma = vs
     p = p_a_la_date(s0, q["k"], sigma, t, q["au_dessus"], nu) if q["type"] == "date" else p_atteint_avant(s0, q["k"], sigma, t, nu, ACTIFS[q["actif"]][1] if JUGE_A_LA_CLOTURE.search(titre) else None)
     return {**q, "p": min(0.99, max(0.01, p)), "dernier_prix": s0, "date_prix": pts[-1], "sigma_annuel": round(sigma, 4), "source_prix": source,
-            "echeance": fin, "duree_ans": round(t, 4), "loi": (f"Student {nu}" if nu else "normale") + (", continuité (clôtures)" if q["type"] == "touche" and CONTINUITE_DANS_LE_BOT and JUGE_A_LA_CLOTURE.search(titre) else "")}
+            "echeance": fin, "duree_ans": round(t, 4), "loi": (f"Student {nu}" if nu else "normale") + (", continuité (clôtures)" if q["type"] == "touche" and CONTINUITE_DANS_LE_BOT and JUGE_A_LA_CLOTURE.search(titre) else "")
+            + (", volatilité de séance (Parkinson, Coinbase)" if vs else "")}
 
 
 def sens_texte(e: dict) -> str:
