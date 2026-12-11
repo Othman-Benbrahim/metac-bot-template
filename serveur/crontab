@@ -59,6 +59,7 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 37 3 * * 0   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh micro_hypotheses   # 2026-12-11 : lot hebdomadaire des micro-hypothèses de la carte (dimanche)
 17 5 * * 0   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh hypotheses_actualite   # 2026-12-11 : lot hebdomadaire des hypothèses d'actualité (dimanche, après les micro-hypothèses)
 17 6 * * 0   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh micro_boursieres   # 2026-12-11 : lot hebdomadaire des micro-hypothèses boursières (dimanche)
+47 4 3 * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_pam   # 2026-12-11 : prix alimentaires du PAM, une fois par mois (le 3)
 23 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_meteo
 29 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_eia
 35 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_ouvertes
