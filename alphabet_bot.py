@@ -1127,7 +1127,7 @@ class AlphabetBot(FallTemplateBot2026):
         except Exception as ex:
             rep, motif = "", f"modèle injoignable ({type(ex).__name__})"
         if rep:
-            lecture, motif = le.analyser(rep, code, titre, f"{titre}\n{criteres}\n{petits}", jour, res)
+            lecture, motif = le.analyser(rep, code, titre, f"{titre}\n{criteres}\n{petits}", jour, res, criteres)
         ligne = {"version_bot": ap.VERSION_BOT, "question_id": str(question.id_of_question or question.id_of_post or ""),
                  "url": question.page_url or "", "titre": titre, "date_information": jour, "candidat": code, "lecture": lecture, "motif": motif, "reponse": (rep or "")[:2000]}
         ligne["sceau"] = ap.sceau(ligne)

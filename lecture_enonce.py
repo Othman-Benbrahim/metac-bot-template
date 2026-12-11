@@ -112,7 +112,14 @@ def _json(rep: str) -> dict | None:
     return None
 
 
-def analyser(rep: str, code: str, titre: str, texte: str, jour: str, resolution: str | None) -> tuple[dict | None, str]:
+# Garde-fou décidé par l'auteur (2026-12-11, 7 h 11) : une question « restera au-dessus / ne passera jamais sous » lue
+# à tort comme « atteint avant » donnerait une fiche cohérente et un chiffre inversé, sans que le code le voie. Ces mots
+# dans l'énoncé ne LISENT rien : ils font seulement taire la brique (la prévision du bot part).
+VETO_RESTE = re.compile(r"\b(stays?|staying|remains?|remaining|never)\b", re.I)
+
+
+def analyser(rep: str, code: str, titre: str, texte: str, jour: str, resolution: str | None,
+             criteres: str | None = None) -> tuple[dict | None, str]:
     """Fiche du modèle vérifiée par le code → (lecture au format de seuils_prix.lire + « juge », motif) ;
     (None, motif du refus) sinon. `texte` : titre, critères et petits caractères (dates citées)."""
     d = _json(rep)
@@ -123,6 +130,9 @@ def analyser(rep: str, code: str, titre: str, texte: str, jour: str, resolution:
     if d.get("actif") != code:
         return None, "actif différent du repérage"
     f, j, s = d.get("forme"), d.get("juge"), d.get("sens")
+    # titre et critères seulement : les petits caractères disent souvent « if the source remains unavailable »
+    if VETO_RESTE.search(titre + "\n" + (criteres if criteres is not None else texte)):
+        return None, "énoncé avec stay / remain / never : brique tue (garde-fou)"
     if f == "reste":
         return None, "question « reste au-dessus / au-dessous » : hors du modèle"
     if f not in FORMES or j not in JUGES or s not in SENS:
@@ -157,5 +167,10 @@ def analyser(rep: str, code: str, titre: str, texte: str, jour: str, resolution:
     proches = citees + ([date.fromisoformat(resolution[:10])] if resolution else [])
     if citees and not any(abs((fin - c).days) <= 1 for c in proches):
         return None, "échéance éloignée de toutes les dates du texte"
+    if not citees:
+        # deuxième relecture (2026-12-11) : sans date complète dans le texte (« by end of 2027 »), l'échéance doit
+        # tomber à un jour près de la résolution prévue ; sans résolution connue, refus
+        if not resolution or abs((fin - date.fromisoformat(resolution[:10])).days) > 1:
+            return None, "échéance sans date du texte ni résolution proche"
     return {"actif": code, "k": k, "type": "date" if f == "a_la_date" else "touche", "au_dessus": s == "au_dessus",
             "juge": j, "echeance": fin.isoformat(), "lu_par": "modele"}, "lue"

@@ -202,3 +202,24 @@ def test_bot_modele_injoignable(monkeypatch, tmp_path):
     assert asyncio.run(bot._lecture_prix(_question(), "2026-12-11")) is None
     j = json.loads((tmp_path / "journal-lecture-prix.jsonl").read_text())
     assert j["motif"].startswith("modèle injoignable")
+
+
+def test_echeance_sans_date_complete_doit_coller_a_la_resolution():
+    T = "Will Bitcoin reach $150,000 by end of 2027?"
+    ok, _ = le.analyser(fiche(echeance="2027-12-31"), "CBBTCUSD", T, T, "2026-12-11", "2028-01-01")
+    ko, m = le.analyser(fiche(echeance="2027-06-30"), "CBBTCUSD", T, T, "2026-12-11", "2028-01-01")
+    sans, m2 = le.analyser(fiche(echeance="2027-12-31"), "CBBTCUSD", T, T, "2026-12-11", None)
+    assert ok and ko is None and sans is None and m == m2 == "échéance sans date du texte ni résolution proche"
+
+
+@pytest.mark.parametrize("mot", ["stay above", "remains above", "never falls below", "Will BTC STAY over"])
+def test_garde_fou_stay_remain_never(mot):
+    T = f"Will Bitcoin {mot} $150,000 before March 1, 2027?"
+    l, m = le.analyser(fiche(), "CBBTCUSD", T, T, "2026-12-11", "2027-03-01")
+    assert l is None and m == "énoncé avec stay / remain / never : brique tue (garde-fou)"
+
+
+def test_garde_fou_ignore_les_petits_caracteres():
+    texte = TITRE + "\n" + CRIT + "\nIf the source remains unavailable, another exchange is used."
+    l, _ = le.analyser(fiche(), "CBBTCUSD", TITRE, texte, "2026-12-11", "2027-03-01", CRIT)
+    assert l is not None
