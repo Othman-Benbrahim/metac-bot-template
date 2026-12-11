@@ -1,0 +1,221 @@
+{
+ "preenregistrement": "preenregistrements/marches-bots.md",
+ "partie_a": {
+  "A1_tendance_NASDAQCOM": {
+   "pente": -0.00022184203194916947,
+   "ic": [
+    -0.005164243223223929,
+    0.005523853324161526
+   ],
+   "p": 0.5325,
+   "n": 2747,
+   "sens_attendu": "positif",
+   "p_holm": 1.0,
+   "tient": false
+  },
+  "A2_cible_vol_NASDAQCOM": {
+   "pente": 0.0077295359971356215,
+   "ic": [
+    -0.009343314336352496,
+    0.027466895091666544
+   ],
+   "p": 0.214,
+   "n": 2747,
+   "sens_attendu": "positif",
+   "p_holm": 1.0,
+   "tient": false
+  },
+  "A3_ventes_forcees_agitation_NASDAQCOM": {
+   "pente": 1.09941933490353,
+   "ic": [
+    0.5462145447604652,
+    1.65844939620363
+   ],
+   "p": 0.0,
+   "n": 2747,
+   "sens_attendu": "positif",
+   "p_holm": 0.0,
+   "tient": true
+  },
+  "A1_tendance_NIKKEI225": {
+   "pente": 0.0012079295512831955,
+   "ic": [
+    -0.0025159126751319407,
+    0.005388391604470578
+   ],
+   "p": 0.287,
+   "n": 2667,
+   "sens_attendu": "positif",
+   "p_holm": 1.0,
+   "tient": false
+  },
+  "A2_cible_vol_NIKKEI225": {
+   "pente": -0.016037831014059478,
+   "ic": [
+    -0.03608990283158023,
+    0.002833157444046823
+   ],
+   "p": 0.9475,
+   "n": 2667,
+   "sens_attendu": "positif",
+   "p_holm": 1.0,
+   "tient": false
+  },
+  "A3_ventes_forcees_agitation_NIKKEI225": {
+   "pente": 1.3500110970296346,
+   "ic": [
+    0.7468308030020206,
+    1.9196474220793105
+   ],
+   "p": 0.0,
+   "n": 2667,
+   "sens_attendu": "positif",
+   "p_holm": 0.0,
+   "tient": true
+  },
+  "A1_tendance_CBBTCUSD": {
+   "pente": 0.01301045969720412,
+   "ic": [
+    -0.02066038313985886,
+    0.04538554091083208
+   ],
+   "p": 0.225,
+   "n": 2529,
+   "sens_attendu": "positif",
+   "p_holm": 1.0,
+   "tient": false
+  },
+  "A2_cible_vol_CBBTCUSD": {
+   "pente": -0.011602979112401202,
+   "ic": [
+    -0.04365552566100253,
+    0.018622893908261454
+   ],
+   "p": 0.773,
+   "n": 2529,
+   "sens_attendu": "positif",
+   "p_holm": 1.0,
+   "tient": false
+  },
+  "A3_ventes_forcees_agitation_CBBTCUSD": {
+   "pente": 0.4194260548092773,
+   "ic": [
+    -0.10047362421748844,
+    0.9045758014524695
+   ],
+   "p": 0.056,
+   "n": 2529,
+   "sens_attendu": "positif",
+   "p_holm": 0.616,
+   "tient": false
+  },
+  "A5_financement_CBBTCUSD": {
+   "pente": -3.5541826013703552,
+   "ic": [
+    -18.768712452051012,
+    6.050761064274055
+   ],
+   "p": 0.26,
+   "n": 2529,
+   "sens_attendu": "negatif",
+   "p_holm": 1.0,
+   "tient": false
+  },
+  "A6_financement_agitation_CBBTCUSD": {
+   "pente": 158.30516344693194,
+   "ic": [
+    120.71905650912824,
+    211.75406757863576
+   ],
+   "p": 0.0,
+   "n": 2529,
+   "sens_attendu": "positif",
+   "p_holm": 0.0,
+   "tient": true
+  },
+  "A1_tendance_CBETHUSD": {
+   "pente": -0.006066725816167241,
+   "ic": [
+    -0.05826398168854513,
+    0.04893845984609519
+   ],
+   "p": 0.5845,
+   "n": 2529,
+   "sens_attendu": "positif",
+   "p_holm": 1.0,
+   "tient": false
+  },
+  "A2_cible_vol_CBETHUSD": {
+   "pente": 0.0009699132499695405,
+   "ic": [
+    -0.04209335324119756,
+    0.046648766549168684
+   ],
+   "p": 0.487,
+   "n": 2529,
+   "sens_attendu": "positif",
+   "p_holm": 1.0,
+   "tient": false
+  },
+  "A3_ventes_forcees_agitation_CBETHUSD": {
+   "pente": 0.4946500689051162,
+   "ic": [
+    0.01054901479144985,
+    0.9684610763497609
+   ],
+   "p": 0.023,
+   "n": 2529,
+   "sens_attendu": "positif",
+   "p_holm": 0.276,
+   "tient": false
+  },
+  "A5_financement_CBETHUSD": {
+   "pente": 6.893384090749636,
+   "ic": [
+    -1.710688638283806,
+    15.491325091809047
+   ],
+   "p": 0.9455,
+   "n": 2529,
+   "sens_attendu": "negatif",
+   "p_holm": 1.0,
+   "tient": false
+  },
+  "A6_financement_agitation_CBETHUSD": {
+   "pente": 111.24535863602223,
+   "ic": [
+    56.43322601913121,
+    176.8573270956574
+   ],
+   "p": 0.0,
+   "n": 2529,
+   "sens_attendu": "positif",
+   "p_holm": 0.0,
+   "tient": true
+  },
+  "A4_reequilibrage_NASDAQCOM": {
+   "pente": -0.1267089658044566,
+   "ic": [
+    -0.2173124560086105,
+    -0.030245666371257775
+   ],
+   "p": 0.0045,
+   "n": 131,
+   "sens_attendu": "negatif",
+   "p_holm": 0.0585,
+   "tient": false
+  }
+ },
+ "partie_b": {
+  "questions": 99344,
+  "perte_reference": 0.4498677036042731,
+  "delta_foule": 0.030448051306765676,
+  "ic": [
+   0.02098762344565056,
+   0.041785997808574844
+  ],
+  "p": 1.0,
+  "tient": false
+ },
+ "calcule": "2026-12-11T08:27Z"
+}
