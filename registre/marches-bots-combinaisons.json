@@ -1,0 +1,782 @@
+{
+ "preenregistrement": "preenregistrements/marches-bots-combinaisons.md",
+ "categories": {
+  "NASDAQCOM": {
+   "combinaisons_essayees": 89,
+   "retenue": {
+    "direction": [
+     "tendance_tmix",
+     "cible_vol_60"
+    ],
+    "agitation": [
+     "ventes_forcees_20"
+    ],
+    "delta_selection": -9.861203770241585e-05
+   },
+   "epreuve": {
+    "questions": 26128,
+    "perte_reference": 0.3360656872114146,
+    "delta": -0.00010710940826359297,
+    "ic": [
+     -0.0002918850875831843,
+     6.54043845639981e-05
+    ],
+    "p": 0.112
+   },
+   "epreuve_par_annee_montre": {
+    "2016": 0.00039284747031237584,
+    "2017": -4.3941800577556835e-05,
+    "2018": 9.93341833027702e-05,
+    "2019": -0.0003073228119694489,
+    "2020": -0.0011581778051966164,
+    "2021": 0.00014863583401872083,
+    "2022": 0.00022551621227604872,
+    "2023": -8.713981524096947e-05,
+    "2024": -0.0003611599921304294,
+    "2025": -0.0001366569954076777,
+    "2026": 9.862882724164968e-05
+   },
+   "classement_selection_10_premieres_montre": [
+    {
+     "direction": [
+      "tendance_tmix",
+      "cible_vol_60"
+     ],
+     "agitation": [
+      "ventes_forcees_20"
+     ],
+     "delta_selection": -9.861203770241585e-05
+    },
+    {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_20"
+     ],
+     "delta_selection": -9.820642268676161e-05
+    },
+    {
+     "direction": [
+      "cible_vol_60"
+     ],
+     "agitation": [
+      "ventes_forcees_20"
+     ],
+     "delta_selection": -9.505148114221085e-05
+    },
+    {
+     "direction": [
+      "tendance_t252",
+      "cible_vol_60"
+     ],
+     "agitation": [
+      "ventes_forcees_20"
+     ],
+     "delta_selection": -9.237853785914665e-05
+    },
+    {
+     "direction": [
+      "tendance_tmix"
+     ],
+     "agitation": [
+      "ventes_forcees_20"
+     ],
+     "delta_selection": -9.189974580662368e-05
+    },
+    {
+     "direction": [
+      "tendance_t252"
+     ],
+     "agitation": [
+      "ventes_forcees_20"
+     ],
+     "delta_selection": -9.08460219601733e-05
+    },
+    {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_60"
+     ],
+     "delta_selection": -8.303104911078282e-05
+    },
+    {
+     "direction": [
+      "tendance_tmix",
+      "cible_vol_60"
+     ],
+     "agitation": [
+      "ventes_forcees_60"
+     ],
+     "delta_selection": -8.263741077196243e-05
+    },
+    {
+     "direction": [
+      "cible_vol_60"
+     ],
+     "agitation": [
+      "ventes_forcees_60"
+     ],
+     "delta_selection": -7.988738295657131e-05
+    },
+    {
+     "direction": [
+      "tendance_t252",
+      "cible_vol_60"
+     ],
+     "agitation": [
+      "ventes_forcees_60"
+     ],
+     "delta_selection": -7.72194665722813e-05
+    }
+   ],
+   "familles_seules_selection_montre": [
+    {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_20"
+     ],
+     "delta_selection": -9.820642268676161e-05
+    },
+    {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_60"
+     ],
+     "delta_selection": -8.303104911078282e-05
+    },
+    {
+     "direction": [
+      "cible_vol_60"
+     ],
+     "agitation": [],
+     "delta_selection": 3.1665712181606943e-06
+    },
+    {
+     "direction": [
+      "tendance_t252"
+     ],
+     "agitation": [],
+     "delta_selection": 7.398324918143582e-06
+    },
+    {
+     "direction": [
+      "tendance_tmix"
+     ],
+     "agitation": [],
+     "delta_selection": 7.715518111783716e-06
+    },
+    {
+     "direction": [
+      "tendance_t63"
+     ],
+     "agitation": [],
+     "delta_selection": 7.47334497659051e-05
+    },
+    {
+     "direction": [
+      "cible_vol_20"
+     ],
+     "agitation": [],
+     "delta_selection": 0.0001123739590828011
+    },
+    {
+     "direction": [
+      "tendance_t21"
+     ],
+     "agitation": [],
+     "delta_selection": 0.00013740810546119077
+    },
+    {
+     "direction": [
+      "reequilibrage"
+     ],
+     "agitation": [],
+     "delta_selection": 0.0007782322861392425
+    }
+   ],
+   "questions_selection": 9376,
+   "nu": {
+    "7": 11.0,
+    "30": 10.0,
+    "90": 8.200000000000006
+   },
+   "p_holm": 0.336,
+   "gagne": false
+  },
+  "NIKKEI225": {
+   "combinaisons_essayees": 44,
+   "retenue": {
+    "direction": [
+     "tendance_tmix"
+    ],
+    "agitation": [],
+    "delta_selection": -0.0006100992036865089
+   },
+   "epreuve": {
+    "questions": 25392,
+    "perte_reference": 0.3407582453361504,
+    "delta": 0.00010490867728749221,
+    "ic": [
+     -0.00030094895598086987,
+     0.000518640916323587
+    ],
+    "p": 0.692
+   },
+   "epreuve_par_annee_montre": {
+    "2016": -9.759403624919943e-06,
+    "2017": -0.00118423617749129,
+    "2018": 0.0010492059273584098,
+    "2019": 0.0003324304525469326,
+    "2020": 0.00039291055115919733,
+    "2021": 0.00029155653010125255,
+    "2022": 0.0004156574442043573,
+    "2023": -3.780487236400311e-05,
+    "2024": -5.830844330184373e-06,
+    "2025": -0.00022627594976646002,
+    "2026": 0.0001882859558602364
+   },
+   "classement_selection_10_premieres_montre": [
+    {
+     "direction": [
+      "tendance_tmix"
+     ],
+     "agitation": [],
+     "delta_selection": -0.0006100992036865089
+    },
+    {
+     "direction": [
+      "tendance_tmix",
+      "cible_vol_60"
+     ],
+     "agitation": [],
+     "delta_selection": -0.000522259652185425
+    },
+    {
+     "direction": [
+      "tendance_tmix",
+      "cible_vol_20"
+     ],
+     "agitation": [],
+     "delta_selection": -0.0004165027455479495
+    },
+    {
+     "direction": [
+      "tendance_tmix"
+     ],
+     "agitation": [
+      "ventes_forcees_20"
+     ],
+     "delta_selection": -0.0003256658659166913
+    },
+    {
+     "direction": [
+      "tendance_tmix"
+     ],
+     "agitation": [
+      "ventes_forcees_60"
+     ],
+     "delta_selection": -0.00025362905010674553
+    },
+    {
+     "direction": [
+      "tendance_t63"
+     ],
+     "agitation": [],
+     "delta_selection": -0.00025348945579261375
+    },
+    {
+     "direction": [
+      "tendance_tmix",
+      "cible_vol_60"
+     ],
+     "agitation": [
+      "ventes_forcees_20"
+     ],
+     "delta_selection": -0.00023650670823253538
+    },
+    {
+     "direction": [
+      "tendance_t63",
+      "cible_vol_60"
+     ],
+     "agitation": [],
+     "delta_selection": -0.00023642978781691576
+    },
+    {
+     "direction": [
+      "tendance_tmix",
+      "cible_vol_60"
+     ],
+     "agitation": [
+      "ventes_forcees_60"
+     ],
+     "delta_selection": -0.00016206268315111603
+    },
+    {
+     "direction": [
+      "tendance_tmix",
+      "cible_vol_20"
+     ],
+     "agitation": [
+      "ventes_forcees_20"
+     ],
+     "delta_selection": -0.00012751038767472148
+    }
+   ],
+   "familles_seules_selection_montre": [
+    {
+     "direction": [
+      "tendance_tmix"
+     ],
+     "agitation": [],
+     "delta_selection": -0.0006100992036865089
+    },
+    {
+     "direction": [
+      "tendance_t63"
+     ],
+     "agitation": [],
+     "delta_selection": -0.00025348945579261375
+    },
+    {
+     "direction": [
+      "tendance_t252"
+     ],
+     "agitation": [],
+     "delta_selection": -0.00010810922244075781
+    },
+    {
+     "direction": [
+      "cible_vol_60"
+     ],
+     "agitation": [],
+     "delta_selection": 0.00010946423903057628
+    },
+    {
+     "direction": [
+      "cible_vol_20"
+     ],
+     "agitation": [],
+     "delta_selection": 0.00020726888850964691
+    },
+    {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_20"
+     ],
+     "delta_selection": 0.000285537898162894
+    },
+    {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_60"
+     ],
+     "delta_selection": 0.00035702341943244227
+    },
+    {
+     "direction": [
+      "tendance_t21"
+     ],
+     "agitation": [],
+     "delta_selection": 0.0005414627751298329
+    }
+   ],
+   "questions_selection": 9136,
+   "nu": {
+    "7": 5.800000000000003,
+    "30": 5.200000000000003,
+    "90": 5.000000000000003
+   },
+   "p_holm": 1.0,
+   "gagne": false
+  },
+  "CBBTCUSD": {
+   "combinaisons_essayees": 179,
+   "retenue": {
+    "direction": [],
+    "agitation": [
+     "financement"
+    ],
+    "delta_selection": -0.0006463699052315074
+   },
+   "epreuve": {
+    "questions": 13424,
+    "perte_reference": 0.5271069053939115,
+    "delta": 1.7389797916922248e-05,
+    "ic": [
+     -0.0004569209734030909,
+     0.0005125423773337843
+    ],
+    "p": 0.503
+   },
+   "epreuve_par_annee_montre": {
+    "2023": 0.000272282404024388,
+    "2024": -0.0001703933508743621,
+    "2025": -0.000448810485167052,
+    "2026": 0.000497614472879267
+   },
+   "classement_selection_10_premieres_montre": [
+    {
+     "direction": [],
+     "agitation": [
+      "financement"
+     ],
+     "delta_selection": -0.0006463699052315074
+    },
+    {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_60",
+      "financement"
+     ],
+     "delta_selection": -0.000644501286145106
+    },
+    {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_20",
+      "financement"
+     ],
+     "delta_selection": -0.0006214379082760133
+    },
+    {
+     "direction": [
+      "cible_vol_60"
+     ],
+     "agitation": [
+      "financement"
+     ],
+     "delta_selection": -0.0005831299354241063
+    },
+    {
+     "direction": [
+      "cible_vol_60"
+     ],
+     "agitation": [
+      "ventes_forcees_60",
+      "financement"
+     ],
+     "delta_selection": -0.0005807360097810093
+    },
+    {
+     "direction": [
+      "cible_vol_60"
+     ],
+     "agitation": [
+      "ventes_forcees_20",
+      "financement"
+     ],
+     "delta_selection": -0.0005591416251938861
+    },
+    {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_60"
+     ],
+     "delta_selection": -1.0901872060252335e-06
+    },
+    {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_20"
+     ],
+     "delta_selection": 2.4749445780016365e-05
+    },
+    {
+     "direction": [
+      "cible_vol_60"
+     ],
+     "agitation": [
+      "ventes_forcees_60"
+     ],
+     "delta_selection": 6.130917168554856e-05
+    },
+    {
+     "direction": [
+      "cible_vol_60"
+     ],
+     "agitation": [],
+     "delta_selection": 6.190728090733853e-05
+    }
+   ],
+   "familles_seules_selection_montre": [
+    {
+     "direction": [],
+     "agitation": [
+      "financement"
+     ],
+     "delta_selection": -0.0006463699052315074
+    },
+    {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_60"
+     ],
+     "delta_selection": -1.0901872060252335e-06
+    },
+    {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_20"
+     ],
+     "delta_selection": 2.4749445780016365e-05
+    },
+    {
+     "direction": [
+      "cible_vol_60"
+     ],
+     "agitation": [],
+     "delta_selection": 6.190728090733853e-05
+    },
+    {
+     "direction": [
+      "tendance_t252"
+     ],
+     "agitation": [],
+     "delta_selection": 0.001156847706011835
+    },
+    {
+     "direction": [
+      "cible_vol_20"
+     ],
+     "agitation": [],
+     "delta_selection": 0.001947954946914704
+    },
+    {
+     "direction": [
+      "tendance_t21"
+     ],
+     "agitation": [],
+     "delta_selection": 0.002782608648029814
+    },
+    {
+     "direction": [
+      "tendance_tmix"
+     ],
+     "agitation": [],
+     "delta_selection": 0.004015832910618922
+    },
+    {
+     "direction": [
+      "financement"
+     ],
+     "agitation": [],
+     "delta_selection": 0.008465879228695362
+    },
+    {
+     "direction": [
+      "tendance_t63"
+     ],
+     "agitation": [],
+     "delta_selection": 0.010732254546057638
+    }
+   ],
+   "questions_selection": 3104,
+   "nu": {
+    "7": 4.200000000000002,
+    "30": 6.200000000000004,
+    "90": 4.400000000000002
+   },
+   "p_holm": 1.0,
+   "gagne": false
+  },
+  "CBETHUSD": {
+   "combinaisons_essayees": 179,
+   "retenue": {
+    "direction": [],
+    "agitation": [
+     "financement"
+    ],
+    "delta_selection": -0.0006052283316801821
+   },
+   "epreuve": {
+    "questions": 13376,
+    "perte_reference": 0.5682735174925226,
+    "delta": -0.00035830617071643884,
+    "ic": [
+     -0.000831709996836319,
+     0.0001720172324623888
+    ],
+    "p": 0.079
+   },
+   "epreuve_par_annee_montre": {
+    "2023": -0.00043904006568081644,
+    "2024": -0.0002625384604664424,
+    "2025": -0.000789053220372917,
+    "2026": 0.00015030387580433245
+   },
+   "classement_selection_10_premieres_montre": [
+    {
+     "direction": [],
+     "agitation": [
+      "financement"
+     ],
+     "delta_selection": -0.0006052283316801821
+    },
+    {
+     "direction": [
+      "tendance_t21"
+     ],
+     "agitation": [
+      "financement"
+     ],
+     "delta_selection": -0.0006046062978183559
+    },
+    {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_20",
+      "financement"
+     ],
+     "delta_selection": -0.0005478034881541781
+    },
+    {
+     "direction": [
+      "tendance_t21"
+     ],
+     "agitation": [
+      "ventes_forcees_20",
+      "financement"
+     ],
+     "delta_selection": -0.0005458750223839311
+    },
+    {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_60",
+      "financement"
+     ],
+     "delta_selection": -0.0005190167820146583
+    },
+    {
+     "direction": [
+      "tendance_t21"
+     ],
+     "agitation": [
+      "ventes_forcees_60",
+      "financement"
+     ],
+     "delta_selection": -0.0005181554470339724
+    },
+    {
+     "direction": [
+      "tendance_t63"
+     ],
+     "agitation": [
+      "financement"
+     ],
+     "delta_selection": -0.0004919110035590043
+    },
+    {
+     "direction": [
+      "tendance_tmix"
+     ],
+     "agitation": [
+      "financement"
+     ],
+     "delta_selection": -0.0004337730652516173
+    },
+    {
+     "direction": [
+      "tendance_t63"
+     ],
+     "agitation": [
+      "ventes_forcees_20",
+      "financement"
+     ],
+     "delta_selection": -0.00042991109909565713
+    },
+    {
+     "direction": [
+      "tendance_t63"
+     ],
+     "agitation": [
+      "ventes_forcees_60",
+      "financement"
+     ],
+     "delta_selection": -0.00040734169963102946
+    }
+   ],
+   "familles_seules_selection_montre": [
+    {
+     "direction": [],
+     "agitation": [
+      "financement"
+     ],
+     "delta_selection": -0.0006052283316801821
+    },
+    {
+     "direction": [
+      "tendance_t21"
+     ],
+     "agitation": [],
+     "delta_selection": -9.770479811007254e-07
+    },
+    {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_20"
+     ],
+     "delta_selection": 4.596749475213586e-05
+    },
+    {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_60"
+     ],
+     "delta_selection": 5.8754012307120546e-05
+    },
+    {
+     "direction": [
+      "tendance_t63"
+     ],
+     "agitation": [],
+     "delta_selection": 0.00011659046102650429
+    },
+    {
+     "direction": [
+      "tendance_tmix"
+     ],
+     "agitation": [],
+     "delta_selection": 0.0001729268278379168
+    },
+    {
+     "direction": [
+      "financement"
+     ],
+     "agitation": [],
+     "delta_selection": 0.00031979597525349027
+    },
+    {
+     "direction": [
+      "cible_vol_60"
+     ],
+     "agitation": [],
+     "delta_selection": 0.0010958627464435619
+    },
+    {
+     "direction": [
+      "tendance_t252"
+     ],
+     "agitation": [],
+     "delta_selection": 0.0016676696004606136
+    },
+    {
+     "direction": [
+      "cible_vol_20"
+     ],
+     "agitation": [],
+     "delta_selection": 0.0018351889151476438
+    }
+   ],
+   "questions_selection": 3088,
+   "nu": {
+    "7": 4.600000000000002,
+    "30": 7.000000000000004,
+    "90": 5.400000000000003
+   },
+   "p_holm": 0.316,
+   "gagne": false
+  }
+ },
+ "calcule": "2026-12-11T11:10Z"
+}
