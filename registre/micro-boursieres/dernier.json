@@ -1,0 +1,27 @@
+{
+ "preenregistrement": "preenregistrements/micro-hypotheses-boursieres.md",
+ "date": "2026-12-11",
+ "calcule": "2026-12-11T17:05Z",
+ "sources": 152,
+ "cibles": [
+  "CBBTCUSD",
+  "CBETHUSD",
+  "DCOILBRENTEU",
+  "DCOILWTICO",
+  "DGS10",
+  "DJIA",
+  "NASDAQCOM",
+  "NIKKEI225",
+  "OR",
+  "SP500"
+ ],
+ "testees": 3040,
+ "compte": {
+  "vert": 0,
+  "rouge": 1740,
+  "gris": 1300
+ },
+ "deja_mesurees": 0,
+ "niveau2_pertinentes": 0,
+ "fichier_verts": null
+}
