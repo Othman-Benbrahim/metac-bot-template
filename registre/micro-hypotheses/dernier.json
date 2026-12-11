@@ -1,0 +1,34 @@
+{
+ "preenregistrement": "preenregistrements/micro-hypotheses.md",
+ "date": "2026-12-11",
+ "calcule": "2026-12-11T15:20Z",
+ "compartiments_avec_serie": 245,
+ "compartiments": 886,
+ "lot1": {
+  "relation": {
+   "testees": 217,
+   "decouverte": 10,
+   "tiennent": 5
+  },
+  "pont": {
+   "testees": 164,
+   "decouverte": 5,
+   "tiennent": 3
+  },
+  "angle_mort": {
+   "testees": 19876,
+   "decouverte": 24,
+   "tiennent": 5
+  }
+ },
+ "lot2_chaines": {
+  "testees": 0,
+  "decouverte": 0,
+  "tiennent": 0
+ },
+ "verifiees": 2,
+ "contestees": 2,
+ "angles_morts_nouveaux": 5,
+ "mesures_manquantes_cherchees": 20,
+ "appels_agents": 25
+}
