@@ -24,6 +24,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import seuils_prix as sp  # noqa: E402
 from mise_au_point import marches_largeur as ml  # noqa: E402
 
+import functools  # noqa: E402
+sp.series = functools.lru_cache(maxsize=1)(sp.series)    # lecture du fichier une seule fois (même calcul, plus rapide)
+
 ACTIFS = ("NASDAQCOM", "NIKKEI225", "CBBTCUSD", "CBETHUSD")
 DEBUT, CONTEXTE, GRAINE, TIRAGES = "2023-01-02", 512, 20261211, 2000
 NIVEAUX_10 = [round(0.1 * k, 1) for k in range(1, 10)]
