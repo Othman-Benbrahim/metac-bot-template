@@ -1,0 +1,254 @@
+# Chaînons environnement-humain de l'écosystème « économie et entreprises » (2026-12-11).
+# Hypothèse de l'auteur (6 h 48) : entre une condition et un mouvement (jusqu'aux marchés) passent des humains — corps,
+# perception, jugement, biais, émotion, imitation — eux-mêmes pris dans un environnement (météo, lumière, pollution,
+# catastrophes, calendrier, milieu médiatique). On relève le maximum de ces chaînons et on les recoupe.
+# Chaîne lue pour chaque relation : environnement → corps et perception → jugement et décision → collectif → effet.
+# statut : documente = étude publiée, source donnée ; hypothese = mécanisme plausible proposé par Claude, NON sourcé,
+#          à vérifier ; contre = étude publiée qui ne trouve PAS l'effet (gardée exprès).
+# Ce fichier est hors du chargeur de la carte (ecosystemes/*.yaml) : rien ne change dans la carte ni dans le bot.
+
+ecosysteme: economie-entreprises
+
+relations:
+  - de: dirigeants_entreprise
+    vers: entreprises
+    environnement: [catastrophes vécues dans l'enfance du dirigeant, milieu médiatique des affaires]
+    humain: [excès de confiance, goût du risque façonné par l'histoire personnelle]
+    decision: investir plus, acquérir, s'endetter
+    collectif: imitation entre dirigeants d'un même secteur (hypothèse)
+    statut: documente
+    sources:
+      - "Malmendier et Tate (2005), CEO Overconfidence and Corporate Investment, Journal of Finance"
+      - "Bernile, Bhagwat et Rau (2017), What Doesn't Kill You Will Only Make You More Risk-Loving: Early-Life Disasters and CEO Behavior, Journal of Finance 72(1)"
+
+  - de: conjoncture
+    vers: immobilier_consommation
+    environnement: [météo du jour de l'achat, saison, température]
+    humain: [biais de projection (on croit que l'état présent durera), humeur]
+    decision: achats de voitures décapotables ou à quatre roues motrices selon le temps du jour ; vêtements chauds commandés un jour froid puis renvoyés
+    collectif: agrégation des achats mal calés sur la saison
+    statut: documente
+    sources:
+      - "Busse, Pope, Pope et Silva-Risso (2015), The Psychological Effect of Weather on Car Purchases, Quarterly Journal of Economics 130(1)"
+      - "Conlin, O'Donoghue et Vogelsang (2007), Projection Bias in Catalog Orders, American Economic Review 97(4)"
+
+  - de: conjoncture
+    vers: immobilier_consommation
+    environnement: [camp politique au pouvoir, milieu médiatique partisan]
+    humain: [perception partisane de l'économie]
+    decision: les attentes déclarées basculent avec l'élection ; les dépenses, elles, bougent peu
+    collectif: indices de confiance des ménages qui sautent sans effet réel proportionné
+    statut: contre
+    sources:
+      - "Mian, Sufi et Khoshkhou (2023), Partisan Bias, Economic Expectations, and Household Spending, Review of Economics and Statistics 105(3)"
+    note: le maillon « jugement → décision » peut se rompre ; un sondage de confiance n'est pas un comportement
+
+  - de: conjoncture
+    vers: immobilier_consommation
+    environnement: [prix immobiliers dans les villes où vivent ses amis]
+    humain: [attentes formées par l'expérience des proches]
+    decision: acheter plus tôt, plus grand, payer plus cher
+    collectif: contagion des attentes par les réseaux d'amitié entre régions
+    statut: documente
+    sources:
+      - "Bailey, Cao, Kuchler et Stroebel (2018), The Economic Effects of Social Networks: Evidence from the Housing Market, Journal of Political Economy 126(6)"
+
+  - de: conjoncture
+    vers: defaillances
+    environnement: [temps gris et sans soleil dans la ville du prêteur]
+    humain: [humeur du chargé de crédit, prudence ou laxisme]
+    decision: accorder ou refuser un prêt ; les prêts accordés par beau temps font défaut plus souvent
+    collectif: qualité moyenne du crédit d'une région qui dépend en partie de son ciel
+    statut: documente
+    sources:
+      - "Cortés, Duchin et Sosyura (2016), Clouded Judgment: The Role of Sentiment in Credit Origination, Journal of Financial Economics 121(2)"
+
+  - de: defaillances
+    vers: finance_entreprise
+    environnement: [annonces de faillites très médiatisées]
+    humain: [heuristique de disponibilité (ce qu'on voit souvent paraît fréquent), aversion à la perte]
+    decision: les prêteurs resserrent au-delà de ce que justifie le risque réel
+    collectif: resserrement du crédit qui se propage, faillites suivantes plus probables
+    statut: hypothese
+
+  - de: industrie_manufacturiere
+    vers: conjoncture
+    environnement: [chaleur dans les ateliers]
+    humain: [fatigue, baisse de productivité, absentéisme les jours chauds]
+    decision: production horaire en baisse ; recours au climatiseur quand il existe
+    collectif: production industrielle des pays chauds sensible aux vagues de chaleur
+    statut: documente
+    sources:
+      - "Somanathan, Somanathan, Sudarshan et Tewari (2021), The Impact of Temperature on Productivity and Labor Supply: Evidence from Indian Manufacturing, Journal of Political Economy 129(6)"
+
+  - de: industrie_manufacturiere
+    vers: conjoncture
+    environnement: [chocs de température dans les établissements américains]
+    humain: []
+    decision: ventes des établissements
+    collectif: aucun effet net trouvé sur les ventes
+    statut: contre
+    sources:
+      - "Addoum, Ng et Ortiz-Bobea (2020), Temperature Shocks and Establishment Sales, Review of Financial Studies 33(3)"
+    note: ce qui vaut dans un atelier indien sans climatisation ne vaut pas forcément pour une entreprise américaine
+
+  - de: services
+    vers: conjoncture
+    environnement: [particules fines]
+    humain: [baisse de rendement même à l'intérieur, à des niveaux sous les normes]
+    decision: travail plus lent (ouvriers payés à la pièce)
+    collectif: productivité du travail sensible à la qualité de l'air
+    statut: documente
+    sources:
+      - "Chang, Graff Zivin, Gross et Neidell (2016), Particulate Pollution and the Productivity of Pear Packers, American Economic Journal: Economic Policy 8(3)"
+
+  - de: echanges
+    vers: industrie_manufacturiere
+    environnement: [histoire commune, religion, guerres passées entre deux pays]
+    humain: [confiance ou méfiance envers l'autre peuple, stéréotypes]
+    decision: commercer et investir plus avec les peuples jugés fiables
+    collectif: échanges et investissements bilatéraux en partie expliqués par la confiance héritée
+    statut: documente
+    sources:
+      - "Guiso, Sapienza et Zingales (2009), Cultural Biases in Economic Exchange?, Quarterly Journal of Economics 124(3)"
+
+  - de: regles_sectorielles
+    vers: entreprises
+    environnement: [catastrophe ou scandale très visible (accident, marée noire, krach)]
+    humain: [émotion collective, demande de punition, besoin de « faire quelque chose »]
+    decision: régulateurs et élus durcissent les règles dans la foulée
+    collectif: fenêtre politique ouverte par l'événement, refermée quand l'attention retombe
+    statut: hypothese
+    note: proche de la notion d'« événement focalisant » en science politique ; source à ajouter avant usage
+
+  - de: investissement_ia
+    vers: conjoncture
+    environnement: [récit dominant dans la presse et les réseaux, démonstrations spectaculaires]
+    humain: [peur de rater le train, imitation, extrapolation des tendances récentes]
+    decision: investir parce que les concurrents investissent
+    collectif: vague d'investissement portée par un récit qui se propage comme une épidémie
+    statut: hypothese
+    note: cadre général chez Shiller (Narrative Economics, 2019) ; pas d'étude propre à l'IA relevée ici
+
+  - de: agriculture
+    vers: industrie_manufacturiere
+    environnement: [sécheresse, chaleur, prix des engrais]
+    humain: [agriculteurs qui extrapolent la dernière saison]
+    decision: choix des cultures de l'année suivante calé sur les prix de l'année passée
+    collectif: cycles de surproduction et de pénurie
+    statut: hypothese
+    note: le « cycle du porc » (modèle de la toile d'araignée) est classique ; source précise à ajouter
+
+  - de: finance_entreprise
+    vers: marches_actions
+    environnement: [jour de la semaine, nombre d'annonces le même jour]
+    humain: [attention limitée des investisseurs]
+    decision: réaction plus lente aux résultats publiés le vendredi ou noyés parmi beaucoup d'autres
+    collectif: le prix rattrape l'information sur plusieurs semaines
+    statut: documente
+    sources:
+      - "DellaVigna et Pollet (2009), Investor Inattention and Friday Earnings Announcements, Journal of Finance 64(2)"
+      - "Hirshleifer, Lim et Teoh (2009), Driven to Distraction: Extraneous Events and Underreaction to Earnings News, Journal of Finance 64(5)"
+
+  - de: defaillances
+    vers: marches_actions
+    environnement: [titres alarmistes]
+    humain: [pessimisme dans le ton des médias]
+    decision: ventes le lendemain d'une presse pessimiste, puis retour
+    collectif: baisse passagère de l'indice
+    statut: documente
+    sources:
+      - "Tetlock (2007), Giving Content to Investor Sentiment: The Role of Media in the Stock Market, Journal of Finance 62(3)"
+
+  - de: investissement_ia
+    vers: marches_actions
+    environnement: [titres qui font la une, records de prix]
+    humain: [attention attirée par ce qui brille, ancrage sur l'ancien plus haut]
+    decision: les particuliers achètent ce dont on parle ; hésitation près du record de l'année
+    collectif: concentration de l'achat sur quelques titres, réaction lente près des records
+    statut: documente
+    sources:
+      - "Barber et Odean (2008), All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors, Review of Financial Studies 21(2)"
+      - "George et Hwang (2004), The 52-Week High and Momentum Investing, Journal of Finance 59(5)"
+
+ponts_vers_marches:
+  - de: politique-americaine:reserve_federale
+    environnement: [heure et forme de l'annonce, conférence de presse]
+    humain: [lecture du ton plus que du chiffre, surprise par rapport à l'attendu]
+    statut: hypothese
+  - de: energie-mondiale:prix
+    environnement: [prix à la pompe vus chaque semaine]
+    humain: [inflation perçue plus forte que l'inflation mesurée, colère]
+    statut: hypothese
+  - de: crises-bancaires:marches
+    environnement: [files devant les agences, rumeurs en ligne]
+    humain: [peur, course aux guichets, imitation]
+    statut: hypothese
+    note: la course aux guichets est un équilibre de croyances (Diamond et Dybvig, 1983) ; à relier à humain:contagion_complexe
+  - de: politique-americaine:executif
+    environnement: [messages présidentiels imprévisibles]
+    humain: [incertitude, report des décisions]
+    statut: hypothese
+
+mecanismes_absents_de_la_carte:
+  # Chaînes environnement → humain → marchés documentées, sans relation ni pont correspondant dans la carte.
+  - id: soleil_humeur
+    chaine: ensoleillement du matin dans la ville de la bourse → humeur → achats → rendement du jour
+    statut: documente
+    sources: ["Hirshleifer et Shumway (2003), Good Day Sunshine: Stock Returns and the Weather, Journal of Finance 58(3)"]
+    compartiment_propose: soleil-espace ou climat → economie-entreprises:marches_actions
+  - id: meteo_gerants
+    chaine: ciel couvert là où travaillent les gérants de fonds → pessimisme → ventes des gérants
+    statut: documente
+    sources: ["Goetzmann, Kim, Kumar et Wang (2015), Weather-Induced Mood, Institutional Investors, and Stock Returns, Review of Financial Studies 28(1)"]
+  - id: pollution_investisseurs
+    chaine: pollution de l'air à Manhattan → humeur, aversion au risque → rendement du S&P 500
+    statut: documente
+    sources: ["Heyes, Neidell et Saberian (2016), The Effect of Air Pollution on Investor Behavior: Evidence from the S&P 500, NBER w22753"]
+  - id: nuits_longues
+    chaine: raccourcissement des jours en automne → dépression saisonnière → aversion au risque → rendements saisonniers
+    statut: documente
+    sources: ["Kamstra, Kramer et Levi (2003), Winter Blues: A SAD Stock Market Cycle, American Economic Review 93(1)"]
+  - id: defaites_sportives
+    chaine: défaite de l'équipe nationale en match à élimination → humeur nationale → baisse de la bourse du pays le lendemain
+    statut: documente
+    sources: ["Edmans, García et Norli (2007), Sports Sentiment and Stock Returns, Journal of Finance 62(4)"]
+    compartiment_propose: competitions-culture:psychologie → economie-entreprises:marches_actions
+  - id: catastrophes_aeriennes
+    chaine: accident d'avion très médiatisé → peur, anxiété → baisse du marché sans lien économique
+    statut: documente
+    sources: ["Kaplanski et Levy (2010), Sentiment and Stock Prices: The Case of Aviation Disasters, Journal of Financial Economics 95(2)"]
+  - id: ramadan
+    chaine: mois de Ramadan → solidarité, humeur collective → rendements plus élevés dans les pays à majorité musulmane
+    statut: documente
+    sources: ["Bialkowski, Etebari et Wisniewski (2012), Fast Profits: Investor Sentiment and Stock Returns during Ramadan, Journal of Banking & Finance 36(3)"]
+  - id: peur_recherches
+    chaine: recherches en ligne de mots de peur (récession, chômage, faillite) → sentiment des ménages → retournements de court terme
+    statut: documente
+    sources: ["Da, Engelberg et Gao (2015), The Sum of All FEARS: Investor Sentiment and Asset Prices, Review of Financial Studies 28(1)"]
+  - id: sentiment_general
+    chaine: climat d'enthousiasme ou de pessimisme → plus fort effet sur les titres difficiles à évaluer (petits, jeunes, non rentables)
+    statut: documente
+    sources: ["Baker et Wurgler (2006), Investor Sentiment and the Cross-Section of Stock Returns, Journal of Finance 61(4)"]
+
+recoupements:
+  # Points où plusieurs chaînons convergent. Premier relevé, à compléter quand les autres écosystèmes seront faits.
+  - point: humeur collective d'une place financière
+    arrivent: [soleil_humeur, meteo_gerants, pollution_investisseurs, nuits_longues, defaites_sportives, catastrophes_aeriennes, ramadan]
+    lecture: sept conditions d'environnement différentes agissent sur le même maillon humain, l'humeur des investisseurs d'un lieu donné ; c'est un nœud que la carte ne contient pas
+    proposition: créer un compartiment « humeur des places financières » relié à humain:risque_percu et à marches_actions
+  - point: attention des investisseurs
+    arrivent: [finance_entreprise→marches_actions (vendredi), investissement_ia→marches_actions (ce qui brille), peur_recherches, defaillances→marches_actions (médias)]
+    lecture: l'attention est une ressource limitée ; quand un grand événement l'absorbe, les autres informations passent moins vite dans les prix
+    relie_a: [humain:disponibilite, humain:agenda, humain:amplification_algorithmique]
+  - point: jugement des preneurs de décision économique (prêteurs, dirigeants, régulateurs)
+    arrivent: [conjoncture→defaillances (ciel du prêteur), dirigeants_entreprise→entreprises (passé du dirigeant), regles_sectorielles→entreprises (émotion après catastrophe)]
+    lecture: l'environnement agit aussi loin des marchés, sur les décisions qui fabriquent les résultats des entreprises
+  - point: corps des travailleurs
+    arrivent: [industrie_manufacturiere→conjoncture (chaleur), services→conjoncture (particules)]
+    lecture: chaleur et pollution passent par la productivité ; l'effet dépend du climatiseur et du pays (étude contraire aux États-Unis)
+
+limites:
+  - deux études « contre » sont gardées : le maillon jugement → décision ou environnement → ventes ne tient pas partout
+  - plusieurs effets de marché documentés sont petits et certains ont été discutés après publication ; aucun n'a été mesuré ici
+  - les chaînons « hypothese » sont des propositions de Claude, sans source ; ils ne servent à rien tant qu'ils ne sont pas sourcés ou testés
