@@ -1,0 +1,212 @@
+{
+ "preenregistrement": "preenregistrements/marches-humeur.md",
+ "au_critere": {
+  "M1_pluie_new_york_nasdaq": {
+   "effet": -3.5050630869443936e-05,
+   "ic": [
+    -0.000764741323950994,
+    0.0007116112334060306
+   ],
+   "p": 0.4585,
+   "jours_pluie": 1531,
+   "jours_secs": 3778,
+   "periode": [
+    "2004-01-02",
+    "2025-02-05"
+   ],
+   "p_holm": 1.0,
+   "tient": false
+  },
+  "M2_pluie_tokyo_nikkei": {
+   "effet": 0.0005268375260574049,
+   "ic": [
+    -0.0002923147334866124,
+    0.001360788455677168
+   ],
+   "p": 0.9025,
+   "jours_pluie": 1478,
+   "jours_secs": 3504,
+   "periode": [
+    "2004-01-05",
+    "2025-08-22"
+   ],
+   "p_holm": 1.0,
+   "tient": false
+  },
+  "M3_changement_heure_nasdaq": {
+   "effet": -0.001679290177720605,
+   "ic": [
+    -0.0065914224508175885,
+    0.0023089438118977035
+   ],
+   "p": 0.221,
+   "jours": 52,
+   "autres_lundis": 1173,
+   "periode": [
+    "2001-01-02",
+    "2026-12-10"
+   ],
+   "p_holm": 1.0,
+   "tient": false
+  },
+  "M4_nuits_nasdaq": {
+   "sad": 3.8044296896677846e-05,
+   "ic_sad": [
+    -0.0002799677257796955,
+    0.00033444334704353597
+   ],
+   "p": 0.426,
+   "automne": -0.0003396441000049456,
+   "ic_automne": [
+    -0.0012048084608154157,
+    0.000523418873128406
+   ],
+   "jours": 5773,
+   "periode": [
+    "2004-01-02",
+    "2026-12-10"
+   ],
+   "p_holm": 1.0,
+   "tient": false
+  },
+  "M4_nuits_nikkei": {
+   "sad": 0.00017683254858187337,
+   "ic_sad": [
+    -0.0002627681561138957,
+    0.0005852633233482956
+   ],
+   "p": 0.222,
+   "automne": -0.0002098126430280868,
+   "ic_automne": [
+    -0.0011885558682841043,
+    0.0008093301496674737
+   ],
+   "jours": 5613,
+   "periode": [
+    "2004-01-05",
+    "2026-12-10"
+   ],
+   "p_holm": 1.0,
+   "tient": false
+  },
+  "M5_eliminations_japon_nikkei": {
+   "effet": -0.0006756378097001897,
+   "moyenne_lendemains": -0.00038127944682364654,
+   "moyenne_tous_jours": 0.0002943583628765431,
+   "p": 0.43945,
+   "evenements": [
+    {
+     "date": "2010-06-29",
+     "adversaire": "Paraguay",
+     "tournoi": "FIFA World Cup",
+     "score": "0-0 (tirs au but)",
+     "jour_bourse": "2010-06-30",
+     "rendement": -0.019842040151634342
+    },
+    {
+     "date": "2015-01-23",
+     "adversaire": "United Arab Emirates",
+     "tournoi": "AFC Asian Cup",
+     "score": "1-1 (tirs au but)",
+     "jour_bourse": "2015-01-26",
+     "rendement": -0.0024716802933998183
+    },
+    {
+     "date": "2018-07-02",
+     "adversaire": "Belgium",
+     "tournoi": "FIFA World Cup",
+     "score": "2-3",
+     "jour_bourse": "2018-07-03",
+     "rendement": -0.0012106208558938917
+    },
+    {
+     "date": "2019-02-01",
+     "adversaire": "Qatar",
+     "tournoi": "AFC Asian Cup",
+     "score": "1-3",
+     "jour_bourse": "2019-02-04",
+     "rendement": 0.004577644478035659
+    },
+    {
+     "date": "2022-12-05",
+     "adversaire": "Croatia",
+     "tournoi": "FIFA World Cup",
+     "score": "1-1 (tirs au but)",
+     "jour_bourse": "2022-12-06",
+     "rendement": 0.0023505443873299736
+    },
+    {
+     "date": "2024-02-03",
+     "adversaire": "Iran",
+     "tournoi": "AFC Asian Cup",
+     "score": "1-2",
+     "jour_bourse": "2024-02-05",
+     "rendement": 0.00540986295992301
+    },
+    {
+     "date": "2026-06-29",
+     "adversaire": "Brazil",
+     "tournoi": "FIFA World Cup",
+     "score": "1-2",
+     "jour_bourse": "2026-06-30",
+     "rendement": 0.008517333347873886
+    }
+   ],
+   "periode": [
+    "2008-01-04",
+    "2026-12-10"
+   ],
+   "p_holm": 1.0,
+   "tient": false
+  }
+ },
+ "montres_non_comptes": {
+  "M1_pluie_new_york_sp500_2016": {
+   "effet": 0.0002518533506711313,
+   "ic": [
+    -0.0007306194901711394,
+    0.0013406123872900814
+   ],
+   "p": 0.6695,
+   "jours_pluie": 614,
+   "jours_secs": 1434,
+   "periode": [
+    "2016-12-13",
+    "2025-02-05"
+   ]
+  },
+  "M3_changement_heure_sp500_2016": {
+   "effet": -0.003481076117321116,
+   "ic": [
+    -0.012911602288841051,
+    0.002740211719820263
+   ],
+   "p": 0.217,
+   "jours": 21,
+   "autres_lundis": 449,
+   "periode": [
+    "2016-12-13",
+    "2026-12-09"
+   ]
+  },
+  "M4_nuits_sp500_2016": {
+   "sad": 7.576659518278502e-05,
+   "ic_sad": [
+    -0.0002671595246030198,
+    0.00040432038328180257
+   ],
+   "p": 0.3435,
+   "automne": -0.0002957542339940017,
+   "ic_automne": [
+    -0.0012119755216312164,
+    0.000604020081041462
+   ],
+   "jours": 2511,
+   "periode": [
+    "2016-12-13",
+    "2026-12-09"
+   ]
+  }
+ },
+ "calcule": "2026-12-11T06:49Z"
+}
