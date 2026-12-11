@@ -54,7 +54,8 @@ def questions() -> list[dict]:
             if x.get("source") not in ("fred", "dbnomics"):
                 continue
             cle = x["id"] if x["source"] == "fred" else x["url"]
-            for rd in ast.literal_eval(x["resolution_dates"]):
+            rds = x["resolution_dates"]  # liste déjà décodée dans certains lots, texte dans d'autres (plantage au chargement,
+            for rd in (ast.literal_eval(rds) if isinstance(rds, str) else rds):  # avant tout calcul, 2026-12-11)
                 y = issues.get((lot, x["id"], rd))
                 if y is not None:
                     out.append({"lot": lot, "source": x["source"], "serie": cle, "gel": x["freeze_datetime"][:10],

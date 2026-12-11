@@ -20,7 +20,7 @@ def test_energinet_moyenne_quotidienne():
 
 
 def test_lichess_tableau():
-    html = ("<tr><td>2026 - 11</td><td>30.1 GB</td><td>98,765,432</td></tr>"
-            "<tr><td>2026 - 10</td><td>29.9 GB</td><td>97,000,001</td></tr>")
+    html = ("lichess_db_standard_rated_2026-11.pgn.zst 98765432\n"
+            "lichess_db_standard_rated_2026-10.pgn.zst 97,000,001\n\nautre ligne 12\n")
     assert cr.parties_lichess(html) == {("parties_classees", "2026-11"): 98765432.0,
                                         ("parties_classees", "2026-10"): 97000001.0}

@@ -38,7 +38,7 @@ CONCEPT_IA = "C154945302"
 IODA = "https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/country/{p}"
 PAYS_IODA = ["UA", "RU", "IR", "IQ", "SY", "LB", "SD", "ET", "MM", "VE", "CN", "IN", "PK", "AF", "YE", "LY", "CU",
              "BY", "KP", "TR", "EG", "IL", "PS", "SO", "ML", "BF", "NE", "HT", "NG", "KE"]
-LICHESS = "https://database.lichess.org/"
+LICHESS = "https://database.lichess.org/standard/counts.txt"
 
 
 # ------------------------------------------------------------------ fichiers
@@ -61,10 +61,15 @@ def ecrire(source: str, d: dict[tuple[str, str], float]) -> None:
 def obtenir(c: httpx.Client, url: str, params: dict | None = None):
     if not politesse.autorise(c, url):
         raise PermissionError(f"robots.txt : {url}")
-    for essai in range(4):
+    for essai in range(6):
         r = c.get(url, params=params)
         if r.status_code in (429, 502, 503, 504):
-            time.sleep(5 * (essai + 1))
+            # 2026-12-11 : Energinet a répondu 429 au premier lot → on respecte Retry-After, sinon attente croissante
+            try:
+                attente = float(r.headers.get("Retry-After") or 0)
+            except ValueError:
+                attente = 0.0
+            time.sleep(min(max(attente, 15 * (essai + 1)), 300))
             continue
         r.raise_for_status()
         return r
@@ -124,7 +129,7 @@ def energinet(c: httpx.Client, d: dict) -> dict:
                                                      "filter": json.dumps({"PriceArea": ["DK1", "DK2"]})})
             d.update(jours_energinet(r.json().get("records") or []))
             a = b
-            time.sleep(1)
+            time.sleep(10)
     return d
 
 
@@ -148,13 +153,20 @@ def openalex(c: httpx.Client, d: dict) -> dict:
 def ioda(c: httpx.Client, d: dict) -> dict:
     an_courant = date.today().year
     for p in PAYS_IODA:
-        faits = {j[:4] for (s, j) in d if s == f"bgp:{p}"}
-        for an in range(2022, an_courant + 1):
-            if str(an) in faits and an < an_courant:
+        mois_faits = {j[:7] for (s, j) in d if s == f"bgp:{p}"}
+        maintenant = datetime.now(timezone.utc)
+        # 2026-12-11 : une année entière avec maxPoints → 400 au premier lot ; la sonde (un jour, sans maxPoints)
+        # répond 200 → requêtes mensuelles sans maxPoints (≈ 8 640 points de 5 min), le mois courant et le
+        # précédent toujours relus
+        for an, m in [(a, mm) for a in range(2022, an_courant + 1) for mm in range(1, 13)]:
+            debut = datetime(an, m, 1, tzinfo=timezone.utc)
+            if debut >= maintenant:
+                break
+            suivant = datetime(an + (m == 12), m % 12 + 1, 1, tzinfo=timezone.utc)
+            if f"{an}-{m:02d}" in mois_faits and suivant < maintenant - timedelta(days=31):
                 continue
-            t0 = int(datetime(an, 1, 1, tzinfo=timezone.utc).timestamp())
-            t1 = int(min(datetime(an + 1, 1, 1, tzinfo=timezone.utc), datetime.now(timezone.utc)).timestamp())
-            r = obtenir(c, IODA.format(p=p), {"from": t0, "until": t1, "datasource": "bgp", "maxPoints": 400})
+            t0, t1 = int(debut.timestamp()), int(min(suivant, maintenant).timestamp())
+            r = obtenir(c, IODA.format(p=p), {"from": t0, "until": t1, "datasource": "bgp"})
             for bloc in (r.json().get("data") or [[]])[0]:
                 pas, depart = int(bloc.get("step") or 0), int(bloc.get("from") or 0)
                 par_jour: dict[str, list[float]] = {}
@@ -164,16 +176,21 @@ def ioda(c: httpx.Client, d: dict) -> dict:
                     j = datetime.fromtimestamp(depart + k * pas, tz=timezone.utc).date().isoformat()
                     par_jour.setdefault(j, []).append(float(v))
                 for j, vs in par_jour.items():
-                    d[(f"bgp:{p}", j)] = sum(vs) / len(vs)
+                    if debut.date().isoformat() <= j < suivant.date().isoformat():  # jours entiers du mois seulement
+                        d[(f"bgp:{p}", j)] = sum(vs) / len(vs)
             time.sleep(1)
     return d
 
 
-def parties_lichess(html: str) -> dict[tuple[str, str], float]:
-    """Tableau de la page d'accueil : « 2026 - 11 … 98,765,432 » (mois, parties)."""
+def parties_lichess(texte: str) -> dict[tuple[str, str], float]:
+    """2026-12-11 : la page d'accueil remplit son tableau en JavaScript (0 valeur au premier lot) → fichier texte
+    standard/counts.txt, une ligne par mois : « lichess_db_standard_rated_2024-11.pgn.zst 93123456 »."""
     out = {}
-    for an, mois, n in re.findall(r"(\d{4})\s*-\s*(\d{2})</td>.*?<td[^>]*>[^<]*</td>\s*<td[^>]*>([\d,]+)</td>", html, re.S):
-        out[("parties_classees", f"{an}-{mois}")] = float(n.replace(",", ""))
+    for ligne in texte.splitlines():
+        m = re.search(r"(\d{4})-(\d{2})\.pgn", ligne)
+        n = re.findall(r"\b\d[\d,]*\b", ligne[m.end():] if m else "")
+        if m and n:
+            out[("parties_classees", f"{m.group(1)}-{m.group(2)}")] = float(n[-1].replace(",", ""))
     return out
 
 
