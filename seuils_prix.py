@@ -272,10 +272,45 @@ def estimer(titre: str, jour: str, fin: str, lecture: dict | None = None) -> dic
         vs = None
     if vs:
         sigma = vs
-    p = p_a_la_date(s0, q["k"], sigma, t, q["au_dessus"], nu) if q["type"] == "date" else p_atteint_avant(s0, q["k"], sigma, t, nu, ACTIFS[q["actif"]][1] if cloture else None)
+    # dérive (NASDAQ, essai marches-familles) : seuil déplacé de −m en log, comme dans l'essai ; si la dérive fait
+    # franchir le seuil, on le place au prix (probabilité de toucher = 1, bornée à 0,99), comme dans l'essai
+    m = derive_ciblage(q["actif"], jour)
+    k = q["k"] * math.exp(-m)
+    if q["type"] == "touche" and (k - s0) * (q["k"] - s0) < 0:
+        k = s0
+    p = p_a_la_date(s0, k, sigma, t, q["au_dessus"], nu) if q["type"] == "date" else p_atteint_avant(s0, k, sigma, t, nu, ACTIFS[q["actif"]][1] if cloture else None)
     return {**q, "p": min(0.99, max(0.01, p)), "dernier_prix": s0, "date_prix": pts[-1], "sigma_annuel": round(sigma, 4), "source_prix": source,
             "echeance": fin, "duree_ans": round(t, 4), "loi": (f"Student {nu}" if nu else "normale") + (", continuité (clôtures)" if q["type"] == "touche" and CONTINUITE_DANS_LE_BOT and cloture else "")
-            + (", volatilité de séance (Parkinson, Coinbase)" if vs else "")}
+            + (", volatilité de séance (Parkinson, Coinbase)" if vs else "") + (f", dérive des fonds à volatilité cible ({m:+.2e})" if m else "")}
+
+
+# 2026-12-11 (décision de l'auteur, 12 h 21) : essai préenregistré marches-familles, critère atteint pour UNE famille :
+# NASDAQ, flux du ciblage de volatilité (fenêtre 60 jours) utilisé pour la direction (écart de perte −0,000006
+# [−0,000011 ; −0,000002], Holm 0,03 ; registre/marches-familles.json). Paramètres FIGÉS, réglés sur 2004-2011 :
+# exposition = min(2 ; 10 % / volatilité annualisée des 60 dernières clôtures) ; flux = variation relative de
+# l'exposition d'un jour à l'autre ; z = (flux − moyenne) / écart-type ; dérive du log-prix (appliquée une fois) = B1 × z.
+DERIVE_CIBLAGE_NASDAQ = True
+CIBLAGE_MOYENNE, CIBLAGE_ECART, CIBLAGE_B1 = 8.639858949337459e-05, 0.021592498408878457, 6.663356163644866e-06
+
+
+def derive_ciblage(actif: str, jour: str) -> float:
+    """Dérive du log-prix tirée du flux des fonds à volatilité cible (NASDAQ seulement) ; 0 sinon ou si les cours
+    manquent, sont trop anciens ou trop courts."""
+    if not DERIVE_CIBLAGE_NASDAQ or actif != "NASDAQCOM":
+        return 0.0
+    pts = [(j, v) for j, v in points(actif) if j < jour and v > 0]
+    if len(pts) < 62 or (date.fromisoformat(jour) - date.fromisoformat(pts[-1][0])).days > FRAICHEUR_JOURS:
+        return 0.0
+    lp = [math.log(v) for _, v in pts[-62:]]
+    r = [b - a for a, b in zip(lp, lp[1:])]                      # 61 rendements
+    def vol(x):
+        m = sum(x) / len(x)
+        return math.sqrt(sum((y - m) ** 2 for y in x) / (len(x) - 1)) * math.sqrt(252)
+    v1, v0 = vol(r[-60:]), vol(r[:60])
+    if v1 <= 0 or v0 <= 0:
+        return 0.0
+    e1, e0 = min(2.0, 0.10 / v1), min(2.0, 0.10 / v0)
+    return CIBLAGE_B1 * ((e1 / e0 - 1) - CIBLAGE_MOYENNE) / CIBLAGE_ECART
 
 
 def sens_texte(e: dict) -> str:
