@@ -5,11 +5,14 @@ Essai préenregistré preenregistrements/chronos3-agitation.md (validé par l'au
 Accord de l'auteur pour l'intégration (2026-12-11, 21 h 58), avec exception pour le poids de PyTorch sur le serveur.
 
 Même calcul que l'essai : Chronos-3 Small (Apache 2.0), les 512 dernières clôtures, `predict` avec
-`cross_learning=False` ; pour chaque pas k (1 à 90) : appel avec la longueur k (comme l'essai, qui demandait la longueur
-de l'échéance) et σ_horizon(k) = (ln q84 − ln q16) / 2 au dernier pas, quantiles interpolés entre les niveaux du
+`cross_learning=False` ; pour chaque pas k (1 à 90) : appel avec la longueur k et σ_horizon(k) = (ln q84 − ln q16) / 2 au dernier pas, quantiles interpolés entre les niveaux du
 modèle. Actifs testés ET couverts par la brique : NASDAQCOM, CBBTCUSD, CBETHUSD. La brique n'emploie
 la table que si elle a été calculée sur la même dernière clôture qu'elle, et pour des horizons de 90 jours au plus
 (horizons testés : 7, 30, 90 jours).
+Écart connu avec l'essai (relecture indépendante, 2e passage) : l'essai faisait un appel par lot de départs, à la longueur
+la plus longue du lot (NASDAQ : 5, 22, 63 pas), et lisait parfois 1 à 4 pas avant la fin de l'appel (NASDAQ : dernier pas
+lu dans 82 % des cas à 7 jours, 41 % à 30 jours, 30 % à 90 jours ; cryptos : toujours le dernier pas). Ce choix du lot
+n'est pas reproductible question par question ; la table lit toujours le dernier pas d'un appel à la bonne longueur.
 
 Lancé sur le serveur, dans un environnement à part installé une fois par serveur/chronos3_installer.sh (PyTorch pour
 processeur 2.9.1, transformers 5.27.1, chronos-forecasting 3.0.0, numpy 2.3.5 : versions de l'essai) :
@@ -54,8 +57,8 @@ def principal() -> dict:
         if len(pts) < CONTEXTE:
             continue
         cible = np.asarray([v for _, v in pts[-CONTEXTE:]], dtype=float)
-        # relecture indépendante : les quantiles au pas k dépendent de la longueur demandée ; l'essai demandait la
-        # longueur de l'échéance (Hmax du lot) et lisait le dernier pas → ici, un appel par longueur k, dernier pas lu
+        # relecture indépendante : les quantiles au pas k dépendent de la longueur demandée → un appel par longueur k,
+        # dernier pas lu (écart avec l'essai : voir l'en-tête)
         sig = []
         for k in range(1, PAS_MAX + 1):
             y = pipe.predict([{"target": cible}], prediction_length=k, cross_learning=False)[0]
