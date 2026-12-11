@@ -57,23 +57,34 @@ def verifier(pipe, niveaux, dossier: Path) -> float:
     import seuils_prix as sp
     from agitation_chronos3 import ACTIFS, CONTEXTE, sigmas
     from chronos3_onnx import Chronos3Onnx
-    port, pire = Chronos3Onnx(str(dossier / "chronos3_small.onnx"), niveaux), 0.0
-    for a in ACTIFS:
+    port, pire, cas = Chronos3Onnx(str(dossier / "chronos3_small.onnx"), niveaux), 0.0, 0
+    essais = [(a, n, k) for a in ACTIFS for n, ks in ((CONTEXTE, (1, 7, 30, 90)), (501, (7,)), (1025, (7,))) for k in ks]
+    # la longueur de production (512) et deux longueurs non multiples de 4 ou de 16 (relecture indépendante)
+    for a, longueur, k in essais:
         pts = [v for _, v in sp.points(a) if v > 0]
-        if len(pts) < CONTEXTE:
+        if len(pts) < longueur:
             continue
-        cible = np.asarray(pts[-CONTEXTE:], dtype=float)
-        for k in (1, 7, 30, 90):
-            ref = pipe.predict([{"target": cible}], prediction_length=k, cross_learning=False)[0][0].numpy()
-            s_ref = sigmas(ref[:, -1:], np.asarray(niveaux))[0]
-            s_p = sigmas(port.predict(cible, k)[:, -1:], np.asarray(niveaux))[0]
-            pire = max(pire, abs(s_p - s_ref) / s_ref)
-    return pire
+        cible = np.asarray(pts[-longueur:], dtype=float)
+        cas += 1
+        ref = pipe.predict([{"target": cible}], prediction_length=k, cross_learning=False)[0][0].numpy()
+        s_ref = sigmas(ref[:, -1:], np.asarray(niveaux))[0]
+        s_p = sigmas(port.predict(cible, k)[:, -1:], np.asarray(niveaux))[0]
+        pire = max(pire, abs(s_p - s_ref) / s_ref)
+    return pire if cas else float("inf")                    # aucun cas contrôlé = échec
 
 
 if __name__ == "__main__":
+    # export dans un dossier provisoire ; déplacé vers le dossier final seulement si le contrôle réussit (relecture)
+    import shutil
     d = Path(sys.argv[1])
-    pipe, niveaux = exporter(d)
-    e = verifier(pipe, niveaux, d)
-    print(f"export : {d} ; écart relatif max sur σ (portage contre bibliothèque) = {e:.2e}")
-    sys.exit(0 if e <= 1e-3 else 1)
+    prov = d.with_name(d.name + ".provisoire")
+    shutil.rmtree(prov, ignore_errors=True)
+    pipe, niveaux = exporter(prov)
+    e = verifier(pipe, niveaux, prov)
+    print(f"export : {prov} ; écart relatif max sur σ (portage contre bibliothèque) = {e:.2e}")
+    if e > 1e-3:
+        shutil.rmtree(prov, ignore_errors=True)
+        sys.exit(1)
+    shutil.rmtree(d, ignore_errors=True)
+    prov.rename(d)
+    print(f"installé : {d}")

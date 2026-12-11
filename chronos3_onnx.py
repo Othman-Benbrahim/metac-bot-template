@@ -27,14 +27,19 @@ class Chronos3Onnx:
         self.niveaux = np.asarray(niveaux, dtype=float)
 
     def _reseau(self, contexte: np.ndarray, n_patchs: int) -> np.ndarray:
-        """contexte (2, T) → quantiles (2, niveaux, n_patchs·16), monotones (cummax refait ici, hors du graphe)."""
+        """contexte (2, T) → quantiles (2, niveaux, n_patchs·16), monotones (cummax refait ici, hors du graphe).
+        Relecture indépendante : l'export a figé la branche « longueur multiple de 16 » de la découpe en patchs → on
+        remplit à gauche avec des NaN jusqu'au multiple de 16, ce que fait la découpe d'origine (équivalent vérifié)."""
+        reste = (-contexte.shape[1]) % PATCH
+        if reste:
+            contexte = np.concatenate([np.full((contexte.shape[0], reste), np.nan), contexte], axis=1)
         fc = np.full((contexte.shape[0], n_patchs * PATCH), np.nan, dtype=np.float32)
         q = self.session.run(None, {"context": contexte.astype(np.float32), "future_covariates": fc})[0]
         return np.maximum.accumulate(q, axis=1)
 
     def predict(self, cible: np.ndarray, longueur: int) -> np.ndarray:
         """(niveaux, longueur) : quantiles de la série ``cible`` (1-d, NaN admis) sur ``longueur`` pas."""
-        x = np.asarray(cible, dtype=np.float64)[-CONTEXTE_MODELE:]
+        x = np.asarray(cible, dtype=np.float32).astype(np.float64)[-CONTEXTE_MODELE:]  # la bibliothèque lit en float32
         if not np.isfinite(x).any():
             return np.zeros((len(self.niveaux), longueur))
         observes = np.isfinite(x)

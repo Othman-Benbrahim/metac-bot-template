@@ -56,3 +56,53 @@ def test_serie_vide_et_trop_longue():
     assert np.allclose(p.predict(np.full(512, np.nan), 5), 0)
     with pytest.raises(ValueError):
         p.predict(np.linspace(1.5, 2.5, 512), 2000)
+
+
+class SessionExigeante:
+    """Comme le réseau exporté : refuse un contexte dont la longueur n'est pas un multiple de 16 ; sortie qui varie
+    le long de l'horizon (pas t → t), pour vérifier l'ordre moyenne par groupe de 4 puis négation."""
+    def __init__(self):
+        self.longueurs = []
+
+    def run(self, _, entrees):
+        ctx, fc = entrees["context"], entrees["future_covariates"]
+        assert ctx.shape[1] % 16 == 0
+        self.longueurs.append(ctx.shape[1])
+        H = fc.shape[1]
+        derniere = np.nan_to_num(ctx[:, -1])[:, None, None]
+        pas = np.arange(H, dtype=np.float32)[None, None, :]
+        pente = (np.asarray(NIV, dtype=np.float32)[None, :, None] - 0.5) * 10
+        return [(derniere + pas + pente).astype(np.float32)]
+
+
+def port_exigeant():
+    p = c3.Chronos3Onnx.__new__(c3.Chronos3Onnx)
+    p.session, p.niveaux = SessionExigeante(), np.asarray(NIV)
+    return p
+
+
+def test_longueurs_non_multiples_remplies_a_gauche():
+    for n in (501, 513, 1023, 1025, 1500):
+        p = port_exigeant()
+        p.predict(np.linspace(100.5, 120.5, n), 7)
+        assert p.session.longueurs[0] % 16 == 0
+
+
+def test_ordre_moyenne_puis_negation():
+    p = port_exigeant()
+    x = np.linspace(100.5, 120.5, 512)
+    q = p.predict(x, 3)
+    # direct : pas suréchantillonnés 0..11, moyenne par 4 → 1,5 ; 5,5 ; 9,5 au-dessus de 120,5
+    # miroir : −(−120,5 + t + pente) → 120,5 − t ; moyenne des deux → 120,5 + pente (pente retournée identique)
+    assert np.allclose(q[1], [120.5, 120.5, 120.5])
+    p2 = port_exigeant()
+    x0 = np.concatenate([[0.0], np.linspace(100.5, 120.5, 511)])   # minimum exactement 0 → pas de miroir
+    q0 = p2.predict(x0, 3)
+    assert np.allclose(q0[1], [122.0, 126.0, 130.0])
+
+
+def test_signe_mixte_sans_coupure():
+    p = port_exigeant()
+    x = np.linspace(-5.5, 5.5, 512)
+    q = p.predict(x, 2)
+    assert (q < 0).any() or np.allclose(q[1], 5.5)
