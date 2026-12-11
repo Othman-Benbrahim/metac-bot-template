@@ -14,9 +14,9 @@ la plus longue du lot (NASDAQ : 5, 22, 63 pas), et lisait parfois 1 à 4 pas ava
 lu dans 82 % des cas à 7 jours, 41 % à 30 jours, 30 % à 90 jours ; cryptos : toujours le dernier pas). Ce choix du lot
 n'est pas reproductible question par question ; la table lit toujours le dernier pas d'un appel à la bonne longueur.
 
-Lancé sur le serveur, dans un environnement à part installé une fois par serveur/chronos3_installer.sh (PyTorch pour
-processeur 2.9.1, transformers 5.27.1, chronos-forecasting 3.0.0, numpy 2.3.5 : versions de l'essai) :
-    PYTHONPATH=. ~/venv-chronos3/bin/python agitation_chronos3.py
+Lancé sur le serveur, sans PyTorch (demande de l'auteur, 23 h 17) : ONNX Runtime + numpy, dans un environnement à part
+installé une fois par serveur/chronos3_installer.sh, qui exporte aussi le réseau dans ~/modeles/chronos3 :
+    PYTHONPATH=. ~/venv-chronos3-onnx/bin/python agitation_chronos3.py
 Écrit registre/agitation-chronos3.json (petit fichier ; le bot n'a pas besoin de PyTorch).
 """
 from __future__ import annotations
@@ -34,6 +34,7 @@ ACTIFS = ("NASDAQCOM", "CBBTCUSD", "CBETHUSD")
 CONTEXTE, PAS_MAX = 512, 90
 SORTIE = Path("registre/agitation-chronos3.json")
 MODELE = "amazon/chronos-3-small"
+DOSSIER_ONNX = Path.home() / "modeles" / "chronos3"
 
 
 def sigmas(q: np.ndarray, niveaux: np.ndarray) -> list[float]:
@@ -46,11 +47,14 @@ def sigmas(q: np.ndarray, niveaux: np.ndarray) -> list[float]:
 
 
 def principal() -> dict:
-    import torch
-    from chronos import BaseChronosPipeline
-    pipe = BaseChronosPipeline.from_pretrained(MODELE, device_map="cpu", torch_dtype=torch.float32)
-    niveaux = np.asarray([float(x) for x in pipe.quantiles])
-    R = {"modele": MODELE, "calcule": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+    # 2026-12-11 (demande de l'auteur, 23 h 17) : ONNX Runtime au lieu de PyTorch — le réseau exporté une fois par
+    # serveur/chronos3_installer.sh, la logique de Chronos3Pipeline.predict portée en numpy (chronos3_onnx.py ; écart
+    # relatif ≤ 5e-5 sur σ, registre/chronos3-onnx-equivalence.json)
+    from chronos3_onnx import Chronos3Onnx
+    info = json.loads((DOSSIER_ONNX / "niveaux.json").read_text(encoding="utf-8"))
+    niveaux = np.asarray(info["niveaux"], dtype=float)
+    pipe = Chronos3Onnx(str(DOSSIER_ONNX / "chronos3_small.onnx"), list(niveaux))
+    R = {"modele": MODELE, "moteur": "onnxruntime", "calcule": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
          "essai": "preenregistrements/chronos3-agitation.md", "actifs": {}}
     for a in ACTIFS:
         pts = [(j, v) for j, v in sp.points(a) if v > 0]
@@ -61,8 +65,7 @@ def principal() -> dict:
         # dernier pas lu (écart avec l'essai : voir l'en-tête)
         sig = []
         for k in range(1, PAS_MAX + 1):
-            y = pipe.predict([{"target": cible}], prediction_length=k, cross_learning=False)[0]
-            sig.append(sigmas(y.detach().cpu().numpy()[0][:, k - 1:k], niveaux)[0])
+            sig.append(sigmas(pipe.predict(cible, k)[:, k - 1:k], niveaux)[0])
         R["actifs"][a] = {"derniere_cloture": pts[-1][0], "sigma_horizon": sig}
         print(f"{a} : clôture du {pts[-1][0]}, σ à 1/30/90 pas = "
               f"{R['actifs'][a]['sigma_horizon'][0]:.4f} / {R['actifs'][a]['sigma_horizon'][29]:.4f} / "
