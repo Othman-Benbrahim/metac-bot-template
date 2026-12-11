@@ -1,0 +1,134 @@
+{
+ "liban-institutions:force_armee>humain:passage_acte": {
+  "couleur": "rouge",
+  "date": "2026-12-11",
+  "sens": "+",
+  "delai": "84 jours",
+  "r_d": 0.271,
+  "r_c": 0.0,
+  "n": [
+   45,
+   0
+  ]
+ },
+ "liban-institutions:force_armee>crises-bancaires:confiance": {
+  "couleur": "rouge",
+  "date": "2026-12-11",
+  "sens": "+",
+  "delai": "14 jours",
+  "r_d": 0.333,
+  "r_c": 0.0,
+  "n": [
+   51,
+   0
+  ]
+ },
+ "iran-nucleaire:russie_chine>iran-nucleaire:sismicite": {
+  "couleur": "rouge",
+  "date": "2026-12-11",
+  "sens": "-",
+  "delai": "42 jours",
+  "r_d": -0.301,
+  "r_c": 0.0,
+  "n": [
+   49,
+   0
+  ]
+ },
+ "politique-americaine:reserve_federale>politique-americaine:congres": {
+  "couleur": "rouge",
+  "date": "2026-12-11",
+  "sens": "+",
+  "delai": "7 jours",
+  "r_d": 0.24,
+  "r_c": 0.0,
+  "n": [
+   49,
+   0
+  ]
+ },
+ "politique-americaine:reserve_federale>politique-americaine:elections": {
+  "couleur": "rouge",
+  "date": "2026-12-11",
+  "sens": "+",
+  "delai": "immédiat",
+  "r_d": 0.048,
+  "r_c": 0.0,
+  "n": [
+   62,
+   0
+  ]
+ },
+ "infrastructures-critiques:chaleur_tempetes>infrastructures-critiques:physique_espace": {
+  "couleur": "rouge",
+  "date": "2026-12-11",
+  "sens": "+",
+  "delai": "49 jours",
+  "r_d": 0.045,
+  "r_c": null,
+  "n": [
+   878,
+   0
+  ]
+ },
+ "infrastructures-critiques:chaleur_tempetes>climat-extremes:secheresses": {
+  "couleur": "rouge",
+  "date": "2026-12-11",
+  "sens": "+",
+  "delai": "immédiat",
+  "r_d": 0.117,
+  "r_c": null,
+  "n": [
+   885,
+   0
+  ]
+ },
+ "politique-americaine:elections>politique-americaine:congres": {
+  "couleur": "rouge",
+  "date": "2026-12-11",
+  "sens": "+",
+  "delai": "84 jours",
+  "r_d": 0.315,
+  "r_c": 0.0,
+  "n": [
+   48,
+   0
+  ]
+ },
+ "politique-americaine:elections>politique-americaine:reserve_federale": {
+  "couleur": "rouge",
+  "date": "2026-12-11",
+  "sens": "+",
+  "delai": "77 jours",
+  "r_d": 0.254,
+  "r_c": 0.0,
+  "n": [
+   57,
+   0
+  ]
+ },
+ "migrations-demographie:economie>climat-extremes:secheresses": {
+  "couleur": "rouge",
+  "date": "2026-12-11",
+  "sens": "+",
+  "delai": "150 jours",
+  "r_d": 0.233,
+  "r_c": null,
+  "n": [
+   90,
+   0
+  ]
+ },
+ "humain:indices>humain:nous_eux": {
+  "couleur": "rouge",
+  "date": "2026-12-11",
+  "sens": "-",
+  "delai": "7 jours",
+  "r_d": -0.3,
+  "r_c": 0.0,
+  "n": [
+   25,
+   0
+  ]
+ }
+}

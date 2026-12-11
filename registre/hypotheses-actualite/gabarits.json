@@ -1,0 +1,525 @@
+{
+ "liban-institutions": {
+  "cibles": [
+   {
+    "id": "liban-institutions:force_armee",
+    "sens": "+"
+   },
+   {
+    "id": "liban-institutions:exterieur",
+    "sens": "+"
+   },
+   {
+    "id": "liban-institutions:internet_information",
+    "sens": "+"
+   },
+   {
+    "id": "guerre-levant:liban",
+    "sens": "+"
+   },
+   {
+    "id": "humain:passage_acte",
+    "sens": "?"
+   },
+   {
+    "id": "crises-bancaires:confiance",
+    "sens": "?"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Forces armées et groupe armé",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+ },
+ "dette-emergents": {
+  "cibles": [
+   {
+    "id": "dette-emergents:dette_publique",
+    "sens": "+"
+   },
+   {
+    "id": "dette-emergents:inflation_locale",
+    "sens": "+"
+   },
+   {
+    "id": "dette-emergents:matieres_premieres",
+    "sens": "+"
+   },
+   {
+    "id": "dette-emergents:monnaies",
+    "sens": "+"
+   },
+   {
+    "id": "dette-emergents:politique_interieure",
+    "sens": "+"
+   },
+   {
+    "id": "dette-emergents:recoltes_catastrophes",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Récoltes et catastrophes naturelles",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+ },
+ "iran-nucleaire": {
+  "cibles": [
+   {
+    "id": "iran-nucleaire:etats_unis",
+    "sens": "+"
+   },
+   {
+    "id": "iran-nucleaire:negociations",
+    "sens": "+"
+   },
+   {
+    "id": "iran-nucleaire:pouvoir_iranien",
+    "sens": "+"
+   },
+   {
+    "id": "iran-nucleaire:russie_chine",
+    "sens": "+"
+   },
+   {
+    "id": "iran-nucleaire:sanctions",
+    "sens": "-"
+   },
+   {
+    "id": "iran-nucleaire:sismicite",
+    "sens": "?"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Russie et Chine",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+ },
+ "energie-mondiale": {
+  "cibles": [
+   {
+    "id": "energie-mondiale:production",
+    "sens": "+"
+   },
+   {
+    "id": "energie-mondiale:prix",
+    "sens": "+"
+   },
+   {
+    "id": "energie-mondiale:demande",
+    "sens": "+"
+   },
+   {
+    "id": "energie-mondiale:stocks",
+    "sens": "?"
+   },
+   {
+    "id": "energie-mondiale:transport",
+    "sens": "+"
+   },
+   {
+    "id": "energie-mondiale:climat",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Transport",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+ },
+ "politique-americaine": {
+  "cibles": [
+   {
+    "id": "politique-americaine:executif",
+    "sens": "+"
+   },
+   {
+    "id": "politique-americaine:congres",
+    "sens": "+"
+   },
+   {
+    "id": "politique-americaine:elections",
+    "sens": "+"
+   },
+   {
+    "id": "politique-americaine:entourage",
+    "sens": "+"
+   },
+   {
+    "id": "politique-americaine:reserve_federale",
+    "sens": "+"
+   },
+   {
+    "id": "politique-americaine:sanctions",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Réserve fédérale (institution)",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+ },
+ "rivalite-sino-americaine": {
+  "cibles": [
+   {
+    "id": "rivalite-sino-americaine:commerce",
+    "sens": "+"
+   },
+   {
+    "id": "rivalite-sino-americaine:energie",
+    "sens": "+"
+   },
+   {
+    "id": "rivalite-sino-americaine:finance",
+    "sens": "+"
+   },
+   {
+    "id": "rivalite-sino-americaine:technologie",
+    "sens": "+"
+   },
+   {
+    "id": "rivalite-sino-americaine:detroit_relief",
+    "sens": "+"
+   },
+   {
+    "id": "rivalite-sino-americaine:diplomatie",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Énergie et sécurité des approvisionnements",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+ },
+ "epidemies": {
+  "cibles": [
+   {
+    "id": "epidemies:economie",
+    "sens": "-"
+   },
+   {
+    "id": "epidemies:milieu",
+    "sens": "+"
+   },
+   {
+    "id": "eau-moyen-orient:climat_regime",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:secheresses",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:feux",
+    "sens": "+"
+   },
+   {
+    "id": "migrations-demographie:climat_milieu",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Économie (fermetures, chaînes d'approvisionnement)",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+ },
+ "russie-ukraine": {
+  "cibles": [
+   {
+    "id": "russie-ukraine:economie_russe",
+    "sens": "+"
+   },
+   {
+    "id": "russie-ukraine:economie_ukraine",
+    "sens": "+"
+   },
+   {
+    "id": "russie-ukraine:front",
+    "sens": "+"
+   },
+   {
+    "id": "russie-ukraine:mer_noire",
+    "sens": "+"
+   },
+   {
+    "id": "russie-ukraine:negociations",
+    "sens": "?"
+   },
+   {
+    "id": "russie-ukraine:sanctions",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Économie et infrastructures ukrainiennes",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+ },
+ "surveillance-espionnage": {
+  "cibles": [
+   {
+    "id": "surveillance-espionnage:cibles",
+    "sens": "+"
+   },
+   {
+    "id": "surveillance-espionnage:espionnage_etats",
+    "sens": "+"
+   },
+   {
+    "id": "surveillance-espionnage:industrie_intrusion",
+    "sens": "+"
+   },
+   {
+    "id": "surveillance-espionnage:biometrie",
+    "sens": "+"
+   },
+   {
+    "id": "surveillance-espionnage:contre_mesures",
+    "sens": "?"
+   },
+   {
+    "id": "surveillance-espionnage:courtiers_donnees",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Les surveillés (journalistes, élus, opposants, particuliers)",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+ },
+ "inflation-mondiale": {
+  "cibles": [
+   {
+    "id": "inflation-mondiale:banques_centrales",
+    "sens": "+"
+   },
+   {
+    "id": "inflation-mondiale:prix_conso",
+    "sens": "+"
+   },
+   {
+    "id": "inflation-mondiale:monnaies",
+    "sens": "+"
+   },
+   {
+    "id": "inflation-mondiale:energie",
+    "sens": "+"
+   },
+   {
+    "id": "inflation-mondiale:approvisionnement",
+    "sens": "+"
+   },
+   {
+    "id": "inflation-mondiale:budget",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Banques centrales",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+ },
+ "monnaie-pouvoir": {
+  "cibles": [
+   {
+    "id": "monnaie-pouvoir:banques_centrales_puissance",
+    "sens": "+"
+   },
+   {
+    "id": "monnaie-pouvoir:dollar_reserve",
+    "sens": "+"
+   },
+   {
+    "id": "monnaie-pouvoir:monnaies_numeriques",
+    "sens": "?"
+   },
+   {
+    "id": "inflation-mondiale:monnaies",
+    "sens": "-"
+   },
+   {
+    "id": "crises-bancaires:depots",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Banques centrales comme acteurs de puissance",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+ },
+ "infrastructures-critiques": {
+  "cibles": [
+   {
+    "id": "infrastructures-critiques:chaleur_tempetes",
+    "sens": "+"
+   },
+   {
+    "id": "infrastructures-critiques:demande",
+    "sens": "+"
+   },
+   {
+    "id": "infrastructures-critiques:physique_espace",
+    "sens": "+"
+   },
+   {
+    "id": "infrastructures-critiques:reseaux",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:secheresses",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:feux",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Chaleur, tempêtes et extrêmes",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+ },
+ "elections-amerique-latine|Élection": {
+  "cibles": [
+   {
+    "id": "elections-amerique-latine:economie",
+    "sens": "+"
+   },
+   {
+    "id": "elections-amerique-latine:recoltes_exports",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:exportations",
+    "sens": "?"
+   },
+   {
+    "id": "inflation-mondiale:monnaies",
+    "sens": "+"
+   },
+   {
+    "id": "migrations-demographie:economie",
+    "sens": "+"
+   },
+   {
+    "id": "humain:attente",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "2026 Indonesian vice-presidential election",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+ },
+ "politique-americaine|Élection": {
+  "cibles": [
+   {
+    "id": "politique-americaine:elections",
+    "sens": "+"
+   },
+   {
+    "id": "politique-americaine:entourage",
+    "sens": "+"
+   },
+   {
+    "id": "politique-americaine:executif",
+    "sens": "+"
+   },
+   {
+    "id": "politique-americaine:congres",
+    "sens": "+"
+   },
+   {
+    "id": "politique-americaine:reserve_federale",
+    "sens": "?"
+   },
+   {
+    "id": "politique-americaine:sanctions",
+    "sens": "?"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "2026 Indonesian vice-presidential election",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+ },
+ "migrations-demographie": {
+  "cibles": [
+   {
+    "id": "migrations-demographie:economie",
+    "sens": "+"
+   },
+   {
+    "id": "migrations-demographie:climat_milieu",
+    "sens": "+"
+   },
+   {
+    "id": "eau-moyen-orient:climat_regime",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:secheresses",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:activite",
+    "sens": "?"
+   },
+   {
+    "id": "humain:attente",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Écarts de revenus et emploi",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+ },
+ "ormuz": {
+  "cibles": [
+   {
+    "id": "ormuz:droit",
+    "sens": "+"
+   },
+   {
+    "id": "ormuz:flux_energie",
+    "sens": "+"
+   },
+   {
+    "id": "ormuz:prix",
+    "sens": "+"
+   },
+   {
+    "id": "ormuz:force",
+    "sens": "+"
+   },
+   {
+    "id": "ormuz:navigation",
+    "sens": "+"
+   },
+   {
+    "id": "ormuz:recits",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Droit et conventions",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+ },
+ "humain": {
+  "cibles": [
+   {
+    "id": "humain:indices",
+    "sens": "+"
+   },
+   {
+    "id": "humain:stress_chronique",
+    "sens": "+"
+   },
+   {
+    "id": "humain:risque_percu",
+    "sens": "+"
+   },
+   {
+    "id": "humain:polarisation",
+    "sens": "+"
+   },
+   {
+    "id": "humain:nous_eux",
+    "sens": "+"
+   },
+   {
+    "id": "humain:contagion_complexe",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Indices du milieu des secondes aux minutes (chaleur, bruit, visages, symboles vus, amorçage)",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+ }
+}
