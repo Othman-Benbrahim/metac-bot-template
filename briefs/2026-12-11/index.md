@@ -31,3 +31,8 @@
 - [widows-inheritance-is-a-right-not-a-favour-lhc-rules](widows-inheritance-is-a-right-not-a-favour-lhc-rules.md) (telephone/Qwen3-14B-Q4_0)
 - [na-calls-for-relief-to-sugarcane-growers](na-calls-for-relief-to-sugarcane-growers.md) (telephone/Qwen3-14B-Q4_0)
 - [australia-backs-pakistans-counterterror-efforts](australia-backs-pakistans-counterterror-efforts.md) (telephone/Qwen3-14B-Q4_0)
+- [govt-opposition-express-willingness-for-talks-but-continue-t](govt-opposition-express-willingness-for-talks-but-continue-t.md) (telephone/Qwen3-14B-Q4_0)
+- [trump-says-will-extend-china-trade-truce](trump-says-will-extend-china-trade-truce.md) (telephone/Qwen3-14B-Q4_0)
+- [nobel-peace-prize-laureate-pillay-urges-europe-to-give-pract](nobel-peace-prize-laureate-pillay-urges-europe-to-give-pract.md) (telephone/Qwen3-14B-Q4_0)
+- [iranian-province-closes-schools-universities-to-save-energy](iranian-province-closes-schools-universities-to-save-energy.md) (telephone/Qwen3-14B-Q4_0)
+- [india-trusted-partner-says-canadas-vision-document-carney-to](india-trusted-partner-says-canadas-vision-document-carney-to.md) (telephone/Qwen3-14B-Q4_0)
