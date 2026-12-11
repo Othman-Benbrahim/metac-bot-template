@@ -65,4 +65,7 @@ autorisée par l'auteur. Le verdict sera celui du critère, sans commentaire qui
   la dérive prévue des 5 jours (appliquée une fois, pas multipliée par l'horizon) et la volatilité multipliée par
   l'agitation prévue. Perte logarithmique bornée à [0,001 ; 0,999], tirage par blocs mensuels ; la foule tient si la
   différence de perte est < 0 avec un intervalle à 95 % entièrement < 0.
+- Forme « atteint avant » avec dérive (loi de Student) : réflexion sur la distance au seuil diminuée de la dérive
+  (distance |x − m| si la dérive ne franchit pas le seuil, sinon probabilité 1). Précision ajoutée avant l'arrivée des
+  données de la collecte.
 - Calcul : mise_au_point/marches_bots.py ; résultat registre/marches-bots.json ; une seule passe.
