@@ -168,8 +168,18 @@ def montant(t: str) -> float | None:
     return x * (1e3 if s.lower() == "k" else 1e6 if s.lower() == "m" else 1)
 
 
+# 2026-12-11 (décision de l'auteur, 6 h 39) : dans le bot, la forme d'une question de prix est lue par le modèle
+# (lecture_enonce.py). Le bot met LECTURE_PAR_LE_MODELE à True et dépose chaque fiche vérifiée dans LECTURES_MODELE
+# (clé : titre) ; lire() ne rend alors QUE ces fiches, jamais une lecture par mots-clés (dossier interne compris).
+LECTURE_PAR_LE_MODELE = False
+LECTURES_MODELE: dict[str, dict | None] = {}
+
+
 def lire(titre: str) -> dict | None:
-    """Actif, seuil, type (« date » ou « touche ») et sens ; None si la question n'est pas reconnue sans ambiguïté."""
+    """Actif, seuil, type (« date » ou « touche ») et sens ; None si la question n'est pas reconnue sans ambiguïté.
+    Si LECTURE_PAR_LE_MODELE : la fiche lue par le modèle pour ce titre, ou None."""
+    if LECTURE_PAR_LE_MODELE:
+        return LECTURES_MODELE.get(titre)
     a, k = actif(titre), montant(titre)
     if not a or not k:
         return None
@@ -220,10 +230,15 @@ def vol_seance(serie: str, avant: str, n: int = 30) -> float | None:
     return math.sqrt(sum(math.log(h / b) ** 2 for _, h, b in v) / n / (4 * math.log(2))) * math.sqrt(365)
 
 
-def estimer(titre: str, jour: str, fin: str) -> dict | None:
+def estimer(titre: str, jour: str, fin: str, lecture: dict | None = None) -> dict | None:
     """Probabilité du modèle pour une question de seuil de prix, à la date d'information `jour`, échéance `fin`
-    (AAAA-MM-JJ). None si la question n'est pas reconnue ou si les prix manquent ou sont trop anciens."""
-    q = lire(titre)
+    (AAAA-MM-JJ). None si la question n'est pas reconnue ou si les prix manquent ou sont trop anciens.
+    `lecture` (2026-12-11, décision de l'auteur) : fiche lue par le modèle (lecture_enonce.analyser) ; c'est elle qui
+    donne l'actif, le seuil, la forme, le sens et la règle de jugement (clôture ou séance) — aucun mot-clé de forme.
+    Sans `lecture` (bancs hors ligne), lecture du titre par mots-clés comme avant."""
+    q = lecture if lecture is not None else lire(titre)
+    if q and q.get("lu_par") == "modele":
+        fin = q["echeance"]          # l'échéance lue par le modèle, pas celle devinée dans le titre
     if not q or not fin or fin <= jour or (q["actif"] in ACTIONS and not ACTIONS_DANS_LE_BOT) \
             or (q["actif"] == "DCOILWTICO" and not PETROLE_WTI_DANS_LE_BOT):
         return None
@@ -241,9 +256,14 @@ def estimer(titre: str, jour: str, fin: str) -> dict | None:
         if not f or not (0 <= (date.fromisoformat(jour) - date.fromisoformat(f["jour"])).days <= FRAICHEUR_JOURS):
             return None
         s0, pts, source = f["prix"], pts + [f["jour"]], f"API Ninjas ({f.get('bourse') or ''} {f.get('contrat') or ''})".strip()
+    if q.get("lu_par") == "modele" and q["type"] == "touche" and (q["k"] < s0) == q["au_dessus"] and q["k"] != s0:
+        # relecture indépendante (2026-12-11) : « atteint avant » dont le sens contredit la position du prix (seuil
+        # déjà franchi, ou fiche mal lue) : la formule symétrique ne le verrait pas → pas de brique
+        return None
     t = max(annees(jour, fin), 1 / 365)
     nu = nu_seuil(q["actif"], t)
-    seance = q["type"] == "touche" and not JUGE_A_LA_CLOTURE.search(titre) and t * 365 <= HORIZON_MAX_STUDENT
+    cloture = (q["juge"] == "cloture") if "juge" in q else bool(JUGE_A_LA_CLOTURE.search(titre))
+    seance = q["type"] == "touche" and not cloture and t * 365 <= HORIZON_MAX_STUDENT
     vs = vol_seance(q["actif"], jour) if seance else None
     # Garde-fous de la relecture indépendante (2026-12-11) : horizons au-delà de 120 jours non testés (essai : 7, 30,
     # 90 jours) ; une bougie aberrante (le fichier en contient deux, en 2017) ferait exploser la volatilité pendant
@@ -252,9 +272,9 @@ def estimer(titre: str, jour: str, fin: str) -> dict | None:
         vs = None
     if vs:
         sigma = vs
-    p = p_a_la_date(s0, q["k"], sigma, t, q["au_dessus"], nu) if q["type"] == "date" else p_atteint_avant(s0, q["k"], sigma, t, nu, ACTIFS[q["actif"]][1] if JUGE_A_LA_CLOTURE.search(titre) else None)
+    p = p_a_la_date(s0, q["k"], sigma, t, q["au_dessus"], nu) if q["type"] == "date" else p_atteint_avant(s0, q["k"], sigma, t, nu, ACTIFS[q["actif"]][1] if cloture else None)
     return {**q, "p": min(0.99, max(0.01, p)), "dernier_prix": s0, "date_prix": pts[-1], "sigma_annuel": round(sigma, 4), "source_prix": source,
-            "echeance": fin, "duree_ans": round(t, 4), "loi": (f"Student {nu}" if nu else "normale") + (", continuité (clôtures)" if q["type"] == "touche" and CONTINUITE_DANS_LE_BOT and JUGE_A_LA_CLOTURE.search(titre) else "")
+            "echeance": fin, "duree_ans": round(t, 4), "loi": (f"Student {nu}" if nu else "normale") + (", continuité (clôtures)" if q["type"] == "touche" and CONTINUITE_DANS_LE_BOT and cloture else "")
             + (", volatilité de séance (Parkinson, Coinbase)" if vs else "")}
 
 

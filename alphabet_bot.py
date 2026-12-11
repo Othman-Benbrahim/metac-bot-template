@@ -172,6 +172,10 @@ class AlphabetBot(FallTemplateBot2026):
             import dossier_interne as din
             auj = datetime.now(timezone.utc).date()
             fin = q_fin(question) or (auj + timedelta(days=90)).isoformat()
+            try:   # 2026-12-11 : fiche du modèle avant le dossier (sinon la rubrique prix resterait vide)
+                await self._lecture_prix(question, auj.isoformat())
+            except Exception as ex:
+                logger.warning("lecture du seuil de prix : non faite (%s)", type(ex).__name__)
             D = await asyncio.to_thread(din.construire, question.question_text or "", fin, auj)
             R = din.pour_recherche(D)
             morceaux = []
@@ -575,7 +579,7 @@ class AlphabetBot(FallTemplateBot2026):
             if e is not None:
                 e.setdefault("famille", nom)
             return e
-        sp_ = _tag(self._seuil_de_prix(question, q, r.p_poste), "prix")
+        sp_ = _tag(await self._seuil_de_prix(question, q, r.p_poste), "prix")
         # 0.10.494 (décision de l'auteur du 2026-11-24, 15 h 15) : événements comptés (violence entre deux gouvernements,
         # séismes de magnitude 6), mélange d'un quart en log-cote avec la prévision du bot, déplacement plafonné à 15
         # points ; calibrage sur 54 questions résolues (registre/calibrage-evenements.json). Scellé dans
@@ -1099,14 +1103,51 @@ class AlphabetBot(FallTemplateBot2026):
             logger.warning("événement compté : non appliqué (%s)", type(ex).__name__)
             return None
 
-    def _seuil_de_prix(self, question, q, p_pipeline: float) -> dict | None:
-        """Modèle de seuil de prix (seuils_prix.estimer) ; None si la question n'est pas reconnue, si les prix manquent,
-        ou si l'écriture du journal échoue (on poste alors la prévision du pipeline)."""
+    async def _lecture_prix(self, question, jour: str) -> dict | None:
+        """2026-12-11 (décision de l'auteur, 6 h 39) : la forme d'une question de seuil de prix est lue PAR LE MODÈLE
+        (lecture_enonce.py), jamais par des mots-clés ; le code vérifie la fiche. Toute lecture tentée est scellée dans
+        journal-lecture-prix.jsonl (fiche retenue ou motif du refus)."""
+        import lecture_enonce as le
+        import seuils_prix as spx
+        spx.LECTURE_PAR_LE_MODELE = True     # plus aucune lecture de forme par mots-clés dans ce processus
+        titre = question.question_text or ""
+        criteres, petits = question.resolution_criteria or "", question.fine_print or ""
+        fin_q = question.scheduled_resolution_time or question.close_time
+        res = fin_q.astimezone(timezone.utc).date().isoformat() if fin_q else None
+        cle = (titre, criteres, petits, res)        # deux questions de même titre (tournois différents) : deux lectures
+        if cle in self.__dict__.setdefault("_lectures_prix", {}):
+            spx.LECTURES_MODELE[titre] = self._lectures_prix[cle]
+            return self._lectures_prix[cle]
+        code = le.candidat(titre)
+        if code is None:
+            return None
+        lecture, motif = None, "réponse vide"
+        try:
+            rep = await self._llm(le.consigne(titre, criteres, petits, jour, code))
+        except Exception as ex:
+            rep, motif = "", f"modèle injoignable ({type(ex).__name__})"
+        if rep:
+            lecture, motif = le.analyser(rep, code, titre, f"{titre}\n{criteres}\n{petits}", jour, res)
+        ligne = {"version_bot": ap.VERSION_BOT, "question_id": str(question.id_of_question or question.id_of_post or ""),
+                 "url": question.page_url or "", "titre": titre, "date_information": jour, "candidat": code, "lecture": lecture, "motif": motif, "reponse": (rep or "")[:2000]}
+        ligne["sceau"] = ap.sceau(ligne)
+        with open(ap.registre_ecrivable() / "journal-lecture-prix.jsonl", "a", encoding="utf-8", newline="\n") as f:
+            f.write(json.dumps(ligne, ensure_ascii=False, sort_keys=True, default=str) + "\n")
+        logger.info("lecture du seuil de prix par le modèle : %s (%s)", "retenue" if lecture else "refusée", motif)
+        self._lectures_prix[cle] = spx.LECTURES_MODELE[titre] = lecture   # refus compris : une lecture par question
+        return lecture
+
+    async def _seuil_de_prix(self, question, q, p_pipeline: float) -> dict | None:
+        """Modèle de seuil de prix (seuils_prix.estimer) sur la fiche lue par le modèle (_lecture_prix) ; None si la
+        question n'est pas candidate, si la fiche est refusée, si les prix manquent, ou si l'écriture du journal échoue
+        (on poste alors la prévision du pipeline)."""
         try:
             import seuils_prix as spx
             jour = datetime.now(timezone.utc).date().isoformat()
-            fin = spx.echeance(question.question_text or "", jour) or q.resolution.isoformat()
-            e = spx.estimer(question.question_text or "", jour, fin)
+            lecture = await self._lecture_prix(question, jour)
+            if lecture is None:
+                return None
+            e = spx.estimer(question.question_text or "", jour, lecture["echeance"], lecture)
             if e is None or not self._porte("prix", question, q):
                 return None
             ligne = {"version_bot": ap.VERSION_BOT, "question_id": str(q.id), "url": q.url, "titre": q.titre,
@@ -1115,7 +1156,8 @@ class AlphabetBot(FallTemplateBot2026):
             with open(ap.registre_ecrivable() / "journal-seuils.jsonl", "a", encoding="utf-8", newline="\n") as f:
                 f.write(json.dumps(ligne, ensure_ascii=False, sort_keys=True, default=str) + "\n")
             sens = spx.sens_texte(e)
-            forme = ("at the stated date" if e["type"] == "date" else "at any time before the deadline")
+            forme = ("at the stated date" if e["type"] == "date" else "at any time before the deadline") + \
+                    (", judged on closes" if e.get("juge") == "cloture" else ", judged intraday" if e.get("juge") == "seance" else "")
             e["texte"] = (f"\n\nPrice-threshold rule (coded): last known price {e['dernier_prix']:,.2f} on {e['date_prix']} ({e.get('source_prix', 'FRED')}), "
                           f"30-day annualised volatility {e['sigma_annuel']:.0%}, threshold {e['k']:,.2f} ({sens}, {forme}), "
                           f"deadline {e['echeance']}; driftless lognormal model gives {e['p']:.1%}.")
