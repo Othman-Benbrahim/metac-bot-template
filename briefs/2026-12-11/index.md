@@ -1,0 +1,18 @@
+# Briefs du 2026-12-11
+
+- [reprise-des-discussions-americano-sud-coreennes-sur-les-sous](reprise-des-discussions-americano-sud-coreennes-sur-les-sous.md) (gemini/gemini-flash-latest)
+- [echange-entre-trump-et-xi-apres-la-mort-d-un-cuisinier-chino](echange-entre-trump-et-xi-apres-la-mort-d-un-cuisinier-chino.md) (gemini/gemini-flash-latest)
+- [retrospective-sur-les-manifestations-de-la-place-bolotnaia-e](retrospective-sur-les-manifestations-de-la-place-bolotnaia-e.md) (gemini/gemini-flash-latest)
+- [un-seisme-modere-reveille-la-peur-au-venezuela-sans-faire-de](un-seisme-modere-reveille-la-peur-au-venezuela-sans-faire-de.md) (gemini/gemini-flash-latest)
+- [pakistan-remise-du-rapport-d-enquete-sur-la-centrale-de-neel](pakistan-remise-du-rapport-d-enquete-sur-la-centrale-de-neel.md) (gemini/gemini-flash-latest)
+- [inde-et-royaume-uni-liberent-50-000-litres-de-whisky-ecossai](inde-et-royaume-uni-liberent-50-000-litres-de-whisky-ecossai.md) (mistral/mistral-small-latest)
+- [effondrement-de-la-ueno-bank-et-chute-du-gouvernement-pena-a](effondrement-de-la-ueno-bank-et-chute-du-gouvernement-pena-a.md) (mistral/mistral-small-latest)
+- [l-allemagne-prepare-le-lancement-de-satellites-de-surveillan](l-allemagne-prepare-le-lancement-de-satellites-de-surveillan.md) (gemini/gemini-flash-latest)
+- [les-revendications-de-victoires-militaires-russes-contestees](les-revendications-de-victoires-militaires-russes-contestees.md) (gemini/gemini-flash-latest)
+- [expulsion-vers-le-bresil-d-un-trafiquant-de-drogue-apres-une](expulsion-vers-le-bresil-d-un-trafiquant-de-drogue-apres-une.md) (gemini/gemini-flash-latest)
+- [l-eff-propose-la-loi-vppa-de-1988-comme-modele-pour-la-confi](l-eff-propose-la-loi-vppa-de-1988-comme-modele-pour-la-confi.md) (gemini/gemini-flash-latest)
+- [contrat-de-maintenance-decennal-pour-les-avions-typhoon-de-l](contrat-de-maintenance-decennal-pour-les-avions-typhoon-de-l.md) (gemini/gemini-flash-latest)
+- [poursuite-de-l-offensive-en-ukraine-et-rappel-de-la-puissanc](poursuite-de-l-offensive-en-ukraine-et-rappel-de-la-puissanc.md) (gemini/gemini-flash-latest)
+- [l-impact-involontaire-de-poutine-et-trump-sur-l-energie-en-e](l-impact-involontaire-de-poutine-et-trump-sur-l-energie-en-e.md) (gemini/gemini-flash-latest)
+- [contre-lidee-dune-course-a-lia-a-somme-nulle-entre-les-etats](contre-lidee-dune-course-a-lia-a-somme-nulle-entre-les-etats.md) (mistral/mistral-small-latest)
+- [fin-du-statut-de-protection-temporaire-americain-pour-les-li](fin-du-statut-de-protection-temporaire-americain-pour-les-li.md) (gemini/gemini-flash-latest)

@@ -1,25 +1,37 @@
 {
- "genere_le": "2026-12-10",
+ "genere_le": "2026-12-11",
  "compartiments_sans_serie": [
   [
    "dirigeants-elus:executifs",
-   17
+   20
   ],
   [
    "politique-interieure:gouvernement",
-   17
+   20
   ],
   [
    "politique-interieure:contestation",
-   12
+   13
   ],
   [
    "militaire:forces",
-   12
+   13
   ],
   [
    "securite-publique:justice",
-   10
+   11
+  ],
+  [
+   "politique-interieure:partis",
+   9
+  ],
+  [
+   "asie-du-sud:pakistan_interieur",
+   9
+  ],
+  [
+   "politique-interieure:procedures",
+   8
   ],
   [
    "militaire:technologies",
@@ -30,11 +42,7 @@
    7
   ],
   [
-   "politique-interieure:partis",
-   7
-  ],
-  [
-   "asie-du-sud:pakistan_interieur",
+   "politique-interieure:elections",
    7
   ],
   [
@@ -42,19 +50,15 @@
    6
   ],
   [
-   "politique-interieure:procedures",
-   6
-  ],
-  [
    "partis-politiques:systemes_partisans",
    6
   ],
   [
-   "politique-interieure:elections",
+   "dirigeants-elus:diplomatie_personnelle",
    6
   ],
   [
-   "dirigeants-elus:diplomatie_personnelle",
+   "securite-publique:alertes",
    6
   ],
   [
@@ -66,15 +70,11 @@
    5
   ],
   [
-   "securite-publique:alertes",
+   "dirigeants-elus:justice_immunites",
    5
   ],
   [
    "sciences-techniques:recherche",
-   4
-  ],
-  [
-   "dirigeants-elus:justice_immunites",
    4
   ],
   [
@@ -95,6 +95,10 @@
   ],
   [
    "dirigeants-elus:departs",
+   3
+  ],
+  [
+   "politique-americaine:poursuites_personnalites",
    3
   ],
   [
@@ -134,10 +138,6 @@
    2
   ],
   [
-   "politique-americaine:poursuites_personnalites",
-   2
-  ],
-  [
    "securite-europeenne:otan_ue",
    2
   ],
@@ -154,6 +154,10 @@
    2
   ],
   [
+   "militaire:industrie_armement",
+   2
+  ],
+  [
    "societe-droits:genre_minorites",
    2
   ],
@@ -163,6 +167,10 @@
   ],
   [
    "plancher-social:pauvrete",
+   2
+  ],
+  [
+   "securite-publique:prisons",
    2
   ],
   [
@@ -199,10 +207,6 @@
   ],
   [
    "crime-organise:traite",
-   1
-  ],
-  [
-   "militaire:industrie_armement",
    1
   ],
   [
@@ -298,7 +302,11 @@
    1
   ],
   [
-   "securite-publique:prisons",
+   "calendriers-echeances:dates_limites",
+   1
+  ],
+  [
+   "securite-publique:sanctions",
    1
   ]
  ]

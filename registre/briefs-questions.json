@@ -1,5 +1,5 @@
 {
- "calcule_le": "2026-12-10",
+ "calcule_le": "2026-12-11",
  "fenetre_jours": 7,
  "questions": [
   {
@@ -256,6 +256,48 @@
    ]
   },
   {
+   "question_id": "47157",
+   "titre": "Will a bill on the oath to the King be introduced in Quebec's National Assembly on or before December 11, 2026?",
+   "url": "https://www.metaculus.com/questions/46899",
+   "echeance": "2026-12-11",
+   "compartiments": [
+    "politique-americaine:congres",
+    "politique-interieure:procedures"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-05",
+     "titre": "Un juge ukrainien demande sa démission après des questions sur ses biens",
+     "url": "https://www.occrp.org/en/news/ukrainian-judge-seeks-to-resign-after-asset-questions",
+     "fichier": "2026-12-05/un-juge-ukrainien-demande-sa-demission-apres-des-questions-s.md"
+    },
+    {
+     "jour": "2026-12-06",
+     "titre": "Le Congrès américain menace les messageries chiffrées via un projet de loi intégré au budget de défense",
+     "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+     "fichier": "2026-12-06/le-congres-americain-menace-les-messageries-chiffrees-via-un.md"
+    },
+    {
+     "jour": "2026-12-09",
+     "titre": "Adoption d'une loi américaine protégeant les entreprises contre les jugements russes liés aux sanctions",
+     "url": "https://tass.com/world/2231571",
+     "fichier": "2026-12-09/adoption-d-une-loi-americaine-protegeant-les-entreprises-con.md"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "Estonie : interdiction d'achat immobilier pour les Russes sans titre de séjour",
+     "url": "https://meduza.io/en/news/2026/12/10/estonia-will-bar-russians-without-residence-permits-from-buying-property-lithuania-and-latvia-have-similar-bans",
+     "fichier": "2026-12-10/estonie-interdiction-d-achat-immobilier-pour-les-russes-sans.md"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "Congress drops plan to merge US and Israeli military elements, with caveats",
+     "url": "https://www.middleeasteye.net/news/congress-drops-plan-to-merge-us-and-israeli-military-elements-caveats",
+     "fichier": "2026-12-10/congress-drops-plan-to-merge-us-and-israeli-military-element.md"
+    }
+   ]
+  },
+  {
    "question_id": "47109",
    "titre": "How many combat clashes will Ukraine's General Staff report for 10 December 2026?",
    "url": "https://www.metaculus.com/questions/46851",
@@ -389,6 +431,7 @@
    "url": "https://www.metaculus.com/questions/46901",
    "echeance": "2026-12-12",
    "compartiments": [
+    "calendriers-echeances:dates_limites",
     "dirigeants-elus:departs",
     "organisations-internationales:justice_internationale",
     "politique-interieure:procedures"
@@ -423,6 +466,49 @@
      "titre": "L'UNHRC demande à la Birmanie de respecter l'arrêt de la CIJ sur le génocide des Rohingyas",
      "url": "https://www.thehindu.com/news/international/unhrc-adopts-call-for-myanmar-to-comply-with-icj-genocide-ruling/article71789829.ece",
      "fichier": "2026-12-08/l-unhrc-demande-a-la-birmanie-de-respecter-l-arret-de-la-cij.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47160",
+   "titre": "Will a federal funding lapse (shutdown) be in effect at 12:00 p.m. EST on December 12, 2026?",
+   "url": "https://www.metaculus.com/questions/46902",
+   "echeance": "2026-12-12",
+   "compartiments": [
+    "calendriers-echeances:dates_limites",
+    "politique-americaine:congres",
+    "politique-interieure:procedures"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-05",
+     "titre": "Un juge ukrainien demande sa démission après des questions sur ses biens",
+     "url": "https://www.occrp.org/en/news/ukrainian-judge-seeks-to-resign-after-asset-questions",
+     "fichier": "2026-12-05/un-juge-ukrainien-demande-sa-demission-apres-des-questions-s.md"
+    },
+    {
+     "jour": "2026-12-06",
+     "titre": "Le Congrès américain menace les messageries chiffrées via un projet de loi intégré au budget de défense",
+     "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+     "fichier": "2026-12-06/le-congres-americain-menace-les-messageries-chiffrees-via-un.md"
+    },
+    {
+     "jour": "2026-12-09",
+     "titre": "Adoption d'une loi américaine protégeant les entreprises contre les jugements russes liés aux sanctions",
+     "url": "https://tass.com/world/2231571",
+     "fichier": "2026-12-09/adoption-d-une-loi-americaine-protegeant-les-entreprises-con.md"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "Estonie : interdiction d'achat immobilier pour les Russes sans titre de séjour",
+     "url": "https://meduza.io/en/news/2026/12/10/estonia-will-bar-russians-without-residence-permits-from-buying-property-lithuania-and-latvia-have-similar-bans",
+     "fichier": "2026-12-10/estonie-interdiction-d-achat-immobilier-pour-les-russes-sans.md"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "Congress drops plan to merge US and Israeli military elements, with caveats",
+     "url": "https://www.middleeasteye.net/news/congress-drops-plan-to-merge-us-and-israeli-military-elements-caveats",
+     "fichier": "2026-12-10/congress-drops-plan-to-merge-us-and-israeli-military-element.md"
     }
    ]
   },
@@ -464,6 +550,49 @@
      "titre": "L'Ukraine prépare un durcissement des exemptions de mobilisation militaire",
      "url": "https://defence24.com/armed-forces/volunteers-arent-enough-ukraine-is-seeking-mobilisation-reserves",
      "fichier": "2026-12-09/l-ukraine-prepare-un-durcissement-des-exemptions-de-mobilisa.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47158",
+   "titre": "What will be the next U.S. federal funding deadline set by appropriations legislation enacted by 11:59 p.m. ET on December 11, 2026?",
+   "url": "https://www.metaculus.com/questions/46900",
+   "echeance": "2026-12-12",
+   "compartiments": [
+    "calendriers-echeances:dates_limites",
+    "politique-americaine:congres",
+    "politique-interieure:procedures"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-05",
+     "titre": "Un juge ukrainien demande sa démission après des questions sur ses biens",
+     "url": "https://www.occrp.org/en/news/ukrainian-judge-seeks-to-resign-after-asset-questions",
+     "fichier": "2026-12-05/un-juge-ukrainien-demande-sa-demission-apres-des-questions-s.md"
+    },
+    {
+     "jour": "2026-12-06",
+     "titre": "Le Congrès américain menace les messageries chiffrées via un projet de loi intégré au budget de défense",
+     "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+     "fichier": "2026-12-06/le-congres-americain-menace-les-messageries-chiffrees-via-un.md"
+    },
+    {
+     "jour": "2026-12-09",
+     "titre": "Adoption d'une loi américaine protégeant les entreprises contre les jugements russes liés aux sanctions",
+     "url": "https://tass.com/world/2231571",
+     "fichier": "2026-12-09/adoption-d-une-loi-americaine-protegeant-les-entreprises-con.md"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "Estonie : interdiction d'achat immobilier pour les Russes sans titre de séjour",
+     "url": "https://meduza.io/en/news/2026/12/10/estonia-will-bar-russians-without-residence-permits-from-buying-property-lithuania-and-latvia-have-similar-bans",
+     "fichier": "2026-12-10/estonie-interdiction-d-achat-immobilier-pour-les-russes-sans.md"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "Congress drops plan to merge US and Israeli military elements, with caveats",
+     "url": "https://www.middleeasteye.net/news/congress-drops-plan-to-merge-us-and-israeli-military-elements-caveats",
+     "fichier": "2026-12-10/congress-drops-plan-to-merge-us-and-israeli-military-element.md"
     }
    ]
   },
@@ -630,6 +759,47 @@
      "titre": "Dario Amodei renouvelle son appel à freiner le développement de l'IA",
      "url": "https://legrandcontinent.eu/fr/2026/12/03/dario-amodei-appelle-de-nouveau-a-ralentir-le-developpement-de-lia/",
      "fichier": "2026-12-05/dario-amodei-renouvelle-son-appel-a-freiner-le-developpement.md"
+    }
+   ]
+  },
+  {
+   "question_id": "43329",
+   "titre": "Will the sitting U.S. president’s net worth reach ≥4x its value before they became president at any point in the following years? (2025-2026)",
+   "url": "https://www.metaculus.com/questions/43325",
+   "echeance": "2027-01-01",
+   "compartiments": [
+    "dirigeants-elus:executifs"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-04",
+     "titre": "Russie intensifie les frappes sur les civils ukrainiens en hiver 2026",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/",
+     "fichier": "2026-12-04/russie-intensifie-les-frappes-sur-les-civils-ukrainiens-en-h.md"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Cour d'appel française confirme la peine de 5 ans de prison pour Sarkozy dans l'affaire libyenne",
+     "url": "https://www.occrp.org/en/news/french-appeals-court-upholds-ex-president-sarkozys-5-year-sentence-over-libyan-funding",
+     "fichier": "2026-12-04/cour-d-appel-francaise-confirme-la-peine-de-5-ans-de-prison.md"
+    },
+    {
+     "jour": "2026-12-07",
+     "titre": "Medium suspend un compte ayant publié un faux échange Macron-Burnham sur un blocus de Kaliningrad et de la Crimée",
+     "url": "https://meduza.io/en/news/2026/12/04/blogging-platform-medium-suspends-account-that-posted-a-transcript-of-a-fabricated-conversation-between-macron-and-burnham-discussing-a-blockade-of-kaliningrad-and-crimea",
+     "fichier": "2026-12-07/medium-suspend-un-compte-ayant-publie-un-faux-echange-macron.md"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "Javier Milei conteste les statistiques de pauvreté publiées par l'Université catholique d'Argentine",
+     "url": "https://en.mercopress.com/2026/12/09/milei-accuses-catholic-university-of-politicising-poverty-data-and-calls-its-director-a-liar?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-10/javier-milei-conteste-les-statistiques-de-pauvrete-publiees.md"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "Putin Vows Full Takeover of Ukraine’s Zaporizhzhia Region",
+     "url": "https://www.themoscowtimes.com/2026/12/09/putin-vows-full-takeover-of-ukraines-zaporizhzhia-region-a812488",
+     "fichier": "2026-12-10/putin-vows-full-takeover-of-ukraines-zaporizhzhia-region.md"
     }
    ]
   },
@@ -851,7 +1021,8 @@
    "echeance": "2027-01-01",
    "compartiments": [
     "dirigeants-elus:executifs",
-    "dirigeants-elus:mandats_succession"
+    "dirigeants-elus:mandats_succession",
+    "guerre-levant:israel"
    ],
    "briefs": [
     {
@@ -1143,6 +1314,7 @@
    "url": "https://www.metaculus.com/questions/43322",
    "echeance": "2028-10-01",
    "compartiments": [
+    "calendriers-echeances:banques_centrales",
     "inflation-mondiale:banques_centrales",
     "politique-americaine:reserve_federale",
     "politique-interieure:gouvernement"
@@ -1268,110 +1440,78 @@
    ]
   },
   {
-   "question_id": "47157",
-   "titre": "Will a bill on the oath to the King be introduced in Quebec's National Assembly on or before December 11, 2026?",
-   "url": "https://www.metaculus.com/questions/46899",
+   "question_id": "43330",
+   "titre": "Will the sitting U.S. president’s net worth reach ≥4x its value before they became president at any point in the following years? (2027-2028)",
+   "url": "https://www.metaculus.com/questions/43325",
+   "echeance": "2029-01-01",
+   "compartiments": [
+    "dirigeants-elus:executifs"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-04",
+     "titre": "Russie intensifie les frappes sur les civils ukrainiens en hiver 2026",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/",
+     "fichier": "2026-12-04/russie-intensifie-les-frappes-sur-les-civils-ukrainiens-en-h.md"
+    },
+    {
+     "jour": "2026-12-04",
+     "titre": "Cour d'appel française confirme la peine de 5 ans de prison pour Sarkozy dans l'affaire libyenne",
+     "url": "https://www.occrp.org/en/news/french-appeals-court-upholds-ex-president-sarkozys-5-year-sentence-over-libyan-funding",
+     "fichier": "2026-12-04/cour-d-appel-francaise-confirme-la-peine-de-5-ans-de-prison.md"
+    },
+    {
+     "jour": "2026-12-07",
+     "titre": "Medium suspend un compte ayant publié un faux échange Macron-Burnham sur un blocus de Kaliningrad et de la Crimée",
+     "url": "https://meduza.io/en/news/2026/12/04/blogging-platform-medium-suspends-account-that-posted-a-transcript-of-a-fabricated-conversation-between-macron-and-burnham-discussing-a-blockade-of-kaliningrad-and-crimea",
+     "fichier": "2026-12-07/medium-suspend-un-compte-ayant-publie-un-faux-echange-macron.md"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "Javier Milei conteste les statistiques de pauvreté publiées par l'Université catholique d'Argentine",
+     "url": "https://en.mercopress.com/2026/12/09/milei-accuses-catholic-university-of-politicising-poverty-data-and-calls-its-director-a-liar?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-10/javier-milei-conteste-les-statistiques-de-pauvrete-publiees.md"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "Putin Vows Full Takeover of Ukraine’s Zaporizhzhia Region",
+     "url": "https://www.themoscowtimes.com/2026/12/09/putin-vows-full-takeover-of-ukraines-zaporizhzhia-region-a812488",
+     "fichier": "2026-12-10/putin-vows-full-takeover-of-ukraines-zaporizhzhia-region.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47139",
+   "titre": "By December 11, 2026, will a new four-way (US–Ukraine–Russia–Europe) round of Ukraine peace talks have been publicly given a specific start date on or before December 31, 2026?",
+   "url": "https://www.metaculus.com/questions/46881",
    "echeance": "2026-12-11",
    "compartiments": [
-    "politique-americaine:congres",
-    "politique-interieure:procedures"
+    "russie-ukraine:negociations"
    ],
    "briefs": [
     {
-     "jour": "2026-12-05",
-     "titre": "Un juge ukrainien demande sa démission après des questions sur ses biens",
-     "url": "https://www.occrp.org/en/news/ukrainian-judge-seeks-to-resign-after-asset-questions",
-     "fichier": "2026-12-05/un-juge-ukrainien-demande-sa-demission-apres-des-questions-s.md"
-    },
-    {
-     "jour": "2026-12-06",
-     "titre": "Le Congrès américain menace les messageries chiffrées via un projet de loi intégré au budget de défense",
-     "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-     "fichier": "2026-12-06/le-congres-americain-menace-les-messageries-chiffrees-via-un.md"
-    },
-    {
-     "jour": "2026-12-09",
-     "titre": "Adoption d'une loi américaine protégeant les entreprises contre les jugements russes liés aux sanctions",
-     "url": "https://tass.com/world/2231571",
-     "fichier": "2026-12-09/adoption-d-une-loi-americaine-protegeant-les-entreprises-con.md"
+     "jour": "2026-12-07",
+     "titre": "Rétablissement de l'électricité dans une centrale nucléaire ukrainienne",
+     "url": "https://www.thehindu.com/news/international/power-to-ukraine-nuclear-plant-restored-after-truce-russia/article71784687.ece",
+     "fichier": "2026-12-07/retablissement-de-l-electricite-dans-une-centrale-nucleaire.md"
     },
     {
      "jour": "2026-12-10",
-     "titre": "Estonie : interdiction d'achat immobilier pour les Russes sans titre de séjour",
-     "url": "https://meduza.io/en/news/2026/12/10/estonia-will-bar-russians-without-residence-permits-from-buying-property-lithuania-and-latvia-have-similar-bans",
-     "fichier": "2026-12-10/estonie-interdiction-d-achat-immobilier-pour-les-russes-sans.md"
-    }
-   ]
-  },
-  {
-   "question_id": "47160",
-   "titre": "Will a federal funding lapse (shutdown) be in effect at 12:00 p.m. EST on December 12, 2026?",
-   "url": "https://www.metaculus.com/questions/46902",
-   "echeance": "2026-12-12",
-   "compartiments": [
-    "politique-americaine:congres",
-    "politique-interieure:procedures"
-   ],
-   "briefs": [
-    {
-     "jour": "2026-12-05",
-     "titre": "Un juge ukrainien demande sa démission après des questions sur ses biens",
-     "url": "https://www.occrp.org/en/news/ukrainian-judge-seeks-to-resign-after-asset-questions",
-     "fichier": "2026-12-05/un-juge-ukrainien-demande-sa-demission-apres-des-questions-s.md"
-    },
-    {
-     "jour": "2026-12-06",
-     "titre": "Le Congrès américain menace les messageries chiffrées via un projet de loi intégré au budget de défense",
-     "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-     "fichier": "2026-12-06/le-congres-americain-menace-les-messageries-chiffrees-via-un.md"
-    },
-    {
-     "jour": "2026-12-09",
-     "titre": "Adoption d'une loi américaine protégeant les entreprises contre les jugements russes liés aux sanctions",
-     "url": "https://tass.com/world/2231571",
-     "fichier": "2026-12-09/adoption-d-une-loi-americaine-protegeant-les-entreprises-con.md"
+     "titre": "Ukraine, États-Unis et Europe évaluent des négociations de paix avec la Russie",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+     "fichier": "2026-12-10/ukraine-etats-unis-et-europe-evaluent-des-negociations-de-pa.md"
     },
     {
      "jour": "2026-12-10",
-     "titre": "Estonie : interdiction d'achat immobilier pour les Russes sans titre de séjour",
-     "url": "https://meduza.io/en/news/2026/12/10/estonia-will-bar-russians-without-residence-permits-from-buying-property-lithuania-and-latvia-have-similar-bans",
-     "fichier": "2026-12-10/estonie-interdiction-d-achat-immobilier-pour-les-russes-sans.md"
-    }
-   ]
-  },
-  {
-   "question_id": "47158",
-   "titre": "What will be the next U.S. federal funding deadline set by appropriations legislation enacted by 11:59 p.m. ET on December 11, 2026?",
-   "url": "https://www.metaculus.com/questions/46900",
-   "echeance": "2026-12-12",
-   "compartiments": [
-    "politique-americaine:congres",
-    "politique-interieure:procedures"
-   ],
-   "briefs": [
-    {
-     "jour": "2026-12-05",
-     "titre": "Un juge ukrainien demande sa démission après des questions sur ses biens",
-     "url": "https://www.occrp.org/en/news/ukrainian-judge-seeks-to-resign-after-asset-questions",
-     "fichier": "2026-12-05/un-juge-ukrainien-demande-sa-demission-apres-des-questions-s.md"
-    },
-    {
-     "jour": "2026-12-06",
-     "titre": "Le Congrès américain menace les messageries chiffrées via un projet de loi intégré au budget de défense",
-     "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-     "fichier": "2026-12-06/le-congres-americain-menace-les-messageries-chiffrees-via-un.md"
-    },
-    {
-     "jour": "2026-12-09",
-     "titre": "Adoption d'une loi américaine protégeant les entreprises contre les jugements russes liés aux sanctions",
-     "url": "https://tass.com/world/2231571",
-     "fichier": "2026-12-09/adoption-d-une-loi-americaine-protegeant-les-entreprises-con.md"
+     "titre": "Moscou critique l'attitude européenne vis-à-vis des négociations sur l'Ukraine",
+     "url": "https://tass.com/politics/2232173",
+     "fichier": "2026-12-10/moscou-critique-l-attitude-europeenne-vis-a-vis-des-negociat.md"
     },
     {
      "jour": "2026-12-10",
-     "titre": "Estonie : interdiction d'achat immobilier pour les Russes sans titre de séjour",
-     "url": "https://meduza.io/en/news/2026/12/10/estonia-will-bar-russians-without-residence-permits-from-buying-property-lithuania-and-latvia-have-similar-bans",
-     "fichier": "2026-12-10/estonie-interdiction-d-achat-immobilier-pour-les-russes-sans.md"
+     "titre": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost",
+     "url": "https://meduza.io/en/feature/2026/12/09/zelensky-says-trump-administration-doesn-t-want-ukraine-to-win-the-war-because-it-fears-what-would-happen-if-russia-lost",
+     "fichier": "2026-12-10/zelensky-says-trump-administration-doesnt-want-ukraine-to-wi.md"
     }
    ]
   },
@@ -1412,41 +1552,6 @@
    ]
   },
   {
-   "question_id": "43329",
-   "titre": "Will the sitting U.S. president’s net worth reach ≥4x its value before they became president at any point in the following years? (2025-2026)",
-   "url": "https://www.metaculus.com/questions/43325",
-   "echeance": "2027-01-01",
-   "compartiments": [
-    "dirigeants-elus:executifs"
-   ],
-   "briefs": [
-    {
-     "jour": "2026-12-04",
-     "titre": "Russie intensifie les frappes sur les civils ukrainiens en hiver 2026",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/",
-     "fichier": "2026-12-04/russie-intensifie-les-frappes-sur-les-civils-ukrainiens-en-h.md"
-    },
-    {
-     "jour": "2026-12-04",
-     "titre": "Cour d'appel française confirme la peine de 5 ans de prison pour Sarkozy dans l'affaire libyenne",
-     "url": "https://www.occrp.org/en/news/french-appeals-court-upholds-ex-president-sarkozys-5-year-sentence-over-libyan-funding",
-     "fichier": "2026-12-04/cour-d-appel-francaise-confirme-la-peine-de-5-ans-de-prison.md"
-    },
-    {
-     "jour": "2026-12-07",
-     "titre": "Medium suspend un compte ayant publié un faux échange Macron-Burnham sur un blocus de Kaliningrad et de la Crimée",
-     "url": "https://meduza.io/en/news/2026/12/04/blogging-platform-medium-suspends-account-that-posted-a-transcript-of-a-fabricated-conversation-between-macron-and-burnham-discussing-a-blockade-of-kaliningrad-and-crimea",
-     "fichier": "2026-12-07/medium-suspend-un-compte-ayant-publie-un-faux-echange-macron.md"
-    },
-    {
-     "jour": "2026-12-10",
-     "titre": "Javier Milei conteste les statistiques de pauvreté publiées par l'Université catholique d'Argentine",
-     "url": "https://en.mercopress.com/2026/12/09/milei-accuses-catholic-university-of-politicising-poverty-data-and-calls-its-director-a-liar?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-12-10/javier-milei-conteste-les-statistiques-de-pauvrete-publiees.md"
-    }
-   ]
-  },
-  {
    "question_id": "46891",
    "titre": "Will Russian Foreign Minister Sergey Lavrov visit Florida in December 2026?",
    "url": "https://www.metaculus.com/questions/46631",
@@ -1483,48 +1588,43 @@
    ]
   },
   {
-   "question_id": "43330",
-   "titre": "Will the sitting U.S. president’s net worth reach ≥4x its value before they became president at any point in the following years? (2027-2028)",
-   "url": "https://www.metaculus.com/questions/43325",
-   "echeance": "2029-01-01",
+   "question_id": "47026",
+   "titre": "Will the Fed raise its median projection for the year-end 2027 federal funds rate above 4.3% before December 10, 2026?",
+   "url": "https://www.metaculus.com/questions/46769",
+   "echeance": "2026-12-11",
    "compartiments": [
-    "dirigeants-elus:executifs"
+    "calendriers-echeances:banques_centrales",
+    "inflation-mondiale:banques_centrales",
+    "monnaie-pouvoir:banques_centrales_puissance",
+    "politique-americaine:reserve_federale"
    ],
    "briefs": [
     {
      "jour": "2026-12-04",
-     "titre": "Russie intensifie les frappes sur les civils ukrainiens en hiver 2026",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/",
-     "fichier": "2026-12-04/russie-intensifie-les-frappes-sur-les-civils-ukrainiens-en-h.md"
-    },
-    {
-     "jour": "2026-12-04",
-     "titre": "Cour d'appel française confirme la peine de 5 ans de prison pour Sarkozy dans l'affaire libyenne",
-     "url": "https://www.occrp.org/en/news/french-appeals-court-upholds-ex-president-sarkozys-5-year-sentence-over-libyan-funding",
-     "fichier": "2026-12-04/cour-d-appel-francaise-confirme-la-peine-de-5-ans-de-prison.md"
-    },
-    {
-     "jour": "2026-12-07",
-     "titre": "Medium suspend un compte ayant publié un faux échange Macron-Burnham sur un blocus de Kaliningrad et de la Crimée",
-     "url": "https://meduza.io/en/news/2026/12/04/blogging-platform-medium-suspends-account-that-posted-a-transcript-of-a-fabricated-conversation-between-macron-and-burnham-discussing-a-blockade-of-kaliningrad-and-crimea",
-     "fichier": "2026-12-07/medium-suspend-un-compte-ayant-publie-un-faux-echange-macron.md"
+     "titre": "Stabilité du secteur corporate russe selon la Banque centrale de Russie",
+     "url": "https://tass.com/economy/2229807",
+     "fichier": "2026-12-04/stabilite-du-secteur-corporate-russe-selon-la-banque-central.md"
     },
     {
      "jour": "2026-12-10",
-     "titre": "Javier Milei conteste les statistiques de pauvreté publiées par l'Université catholique d'Argentine",
-     "url": "https://en.mercopress.com/2026/12/09/milei-accuses-catholic-university-of-politicising-poverty-data-and-calls-its-director-a-liar?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-12-10/javier-milei-conteste-les-statistiques-de-pauvrete-publiees.md"
+     "titre": "Hausse des taux de la Fed face aux pressions politiques",
+     "url": "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece",
+     "fichier": "2026-12-10/hausse-des-taux-de-la-fed-face-aux-pressions-politiques.md"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "US Federal Reserve raises rates by quarter percentage point, sees multiple hikes in 2027",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377490/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027",
+     "fichier": "2026-12-10/us-federal-reserve-raises-rates-by-quarter-percentage-point.md"
     }
    ]
   },
   {
-   "question_id": "47072",
-   "titre": "How many FOMC members will vote against the monetary policy action announced on December 9, 2026?",
-   "url": "https://www.metaculus.com/questions/46814",
-   "echeance": "2026-12-10",
+   "question_id": "46886",
+   "titre": "How many votes of no confidence will Thai PM Anutin Charnvirakul receive?",
+   "url": "https://www.metaculus.com/questions/46626",
+   "echeance": "2026-12-23",
    "compartiments": [
-    "inflation-mondiale:banques_centrales",
-    "politique-americaine:reserve_federale",
     "politique-interieure:elections"
    ],
    "briefs": [
@@ -1541,39 +1641,39 @@
      "fichier": "2026-12-08/des-milliers-de-manifestants-denoncent-les-regles-electorale.md"
     },
     {
-     "jour": "2026-12-10",
-     "titre": "Hausse des taux de la Fed face aux pressions politiques",
-     "url": "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece",
-     "fichier": "2026-12-10/hausse-des-taux-de-la-fed-face-aux-pressions-politiques.md"
+     "jour": "2026-12-11",
+     "titre": "Rétrospective sur les manifestations de la place Bolotnaïa en 2011",
+     "url": "https://meduza.io/en/feature/2026/12/10/fifteen-years-ago-russia-witnessed-the-most-remarkable-wave-of-civic-protest-in-its-recent-history-this-was-the-bolotnaya-square-movement",
+     "fichier": "2026-12-11/retrospective-sur-les-manifestations-de-la-place-bolotnaia-e.md"
     }
    ]
   },
   {
-   "question_id": "47139",
-   "titre": "By December 11, 2026, will a new four-way (US–Ukraine–Russia–Europe) round of Ukraine peace talks have been publicly given a specific start date on or before December 31, 2026?",
-   "url": "https://www.metaculus.com/questions/46881",
-   "echeance": "2026-12-11",
+   "question_id": "47193",
+   "titre": "Will the French Parliament pass the 2027 national budget by vote before 2027?",
+   "url": "https://www.metaculus.com/questions/46939",
+   "echeance": "2027-01-01",
    "compartiments": [
-    "russie-ukraine:negociations"
+    "politique-interieure:elections"
    ],
    "briefs": [
     {
-     "jour": "2026-12-07",
-     "titre": "Rétablissement de l'électricité dans une centrale nucléaire ukrainienne",
-     "url": "https://www.thehindu.com/news/international/power-to-ukraine-nuclear-plant-restored-after-truce-russia/article71784687.ece",
-     "fichier": "2026-12-07/retablissement-de-l-electricite-dans-une-centrale-nucleaire.md"
+     "jour": "2026-12-08",
+     "titre": "Israël : Gadi Eisenkot affirme pouvoir former le prochain gouvernement",
+     "url": "https://fr.hespress.com/499351-israel-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement.html",
+     "fichier": "2026-12-08/israel-gadi-eisenkot-affirme-pouvoir-former-le-prochain-gouv.md"
     },
     {
-     "jour": "2026-12-10",
-     "titre": "Ukraine, États-Unis et Europe évaluent des négociations de paix avec la Russie",
-     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
-     "fichier": "2026-12-10/ukraine-etats-unis-et-europe-evaluent-des-negociations-de-pa.md"
+     "jour": "2026-12-08",
+     "titre": "Des milliers de manifestants dénoncent les règles électorales au Mexique en 2026",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
+     "fichier": "2026-12-08/des-milliers-de-manifestants-denoncent-les-regles-electorale.md"
     },
     {
-     "jour": "2026-12-10",
-     "titre": "Moscou critique l'attitude européenne vis-à-vis des négociations sur l'Ukraine",
-     "url": "https://tass.com/politics/2232173",
-     "fichier": "2026-12-10/moscou-critique-l-attitude-europeenne-vis-a-vis-des-negociat.md"
+     "jour": "2026-12-11",
+     "titre": "Rétrospective sur les manifestations de la place Bolotnaïa en 2011",
+     "url": "https://meduza.io/en/feature/2026/12/10/fifteen-years-ago-russia-witnessed-the-most-remarkable-wave-of-civic-protest-in-its-recent-history-this-was-the-bolotnaya-square-movement",
+     "fichier": "2026-12-11/retrospective-sur-les-manifestations-de-la-place-bolotnaia-e.md"
     }
    ]
   },
@@ -1603,31 +1703,6 @@
      "titre": "La Russie accuse l'Ukraine d'attaques terroristes pour perturber les négociations de paix de novembre",
      "url": "https://tass.com/politics/2230855",
      "fichier": "2026-12-08/la-russie-accuse-l-ukraine-d-attaques-terroristes-pour-pertu.md"
-    }
-   ]
-  },
-  {
-   "question_id": "47026",
-   "titre": "Will the Fed raise its median projection for the year-end 2027 federal funds rate above 4.3% before December 10, 2026?",
-   "url": "https://www.metaculus.com/questions/46769",
-   "echeance": "2026-12-11",
-   "compartiments": [
-    "inflation-mondiale:banques_centrales",
-    "monnaie-pouvoir:banques_centrales_puissance",
-    "politique-americaine:reserve_federale"
-   ],
-   "briefs": [
-    {
-     "jour": "2026-12-04",
-     "titre": "Stabilité du secteur corporate russe selon la Banque centrale de Russie",
-     "url": "https://tass.com/economy/2229807",
-     "fichier": "2026-12-04/stabilite-du-secteur-corporate-russe-selon-la-banque-central.md"
-    },
-    {
-     "jour": "2026-12-10",
-     "titre": "Hausse des taux de la Fed face aux pressions politiques",
-     "url": "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece",
-     "fichier": "2026-12-10/hausse-des-taux-de-la-fed-face-aux-pressions-politiques.md"
     }
    ]
   },
@@ -1678,29 +1753,6 @@
    ]
   },
   {
-   "question_id": "46886",
-   "titre": "How many votes of no confidence will Thai PM Anutin Charnvirakul receive?",
-   "url": "https://www.metaculus.com/questions/46626",
-   "echeance": "2026-12-23",
-   "compartiments": [
-    "politique-interieure:elections"
-   ],
-   "briefs": [
-    {
-     "jour": "2026-12-08",
-     "titre": "Israël : Gadi Eisenkot affirme pouvoir former le prochain gouvernement",
-     "url": "https://fr.hespress.com/499351-israel-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement.html",
-     "fichier": "2026-12-08/israel-gadi-eisenkot-affirme-pouvoir-former-le-prochain-gouv.md"
-    },
-    {
-     "jour": "2026-12-08",
-     "titre": "Des milliers de manifestants dénoncent les règles électorales au Mexique en 2026",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
-     "fichier": "2026-12-08/des-milliers-de-manifestants-denoncent-les-regles-electorale.md"
-    }
-   ]
-  },
-  {
    "question_id": "47125",
    "titre": "What will the ONS's first estimate of month-on-month UK GDP growth be for October 2026?",
    "url": "https://www.metaculus.com/questions/46867",
@@ -1731,6 +1783,23 @@
      "titre": "Le tournoi de football de l'Atush Cup 2026 instrumentalisé par les médias d'État chinois",
      "url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove/",
      "fichier": "2026-12-06/le-tournoi-de-football-de-l-atush-cup-2026-instrumentalise-p.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47192",
+   "titre": "Will the EU formally adopt a 22nd package of sanctions against Russia before January 1, 2027?",
+   "url": "https://www.metaculus.com/questions/46938",
+   "echeance": "2027-01-01",
+   "compartiments": [
+    "monnaie-pouvoir:sanctions_financieres"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-09",
+     "titre": "Les États-Unis annoncent de nouvelles sanctions contre un réseau de transport maritime lié à l’Iran",
+     "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+     "fichier": "2026-12-09/les-etats-unis-annoncent-de-nouvelles-sanctions-contre-un-re.md"
     }
    ]
   },
