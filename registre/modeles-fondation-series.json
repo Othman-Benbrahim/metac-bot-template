@@ -1,0 +1,46 @@
+{
+ "preenregistrement": "preenregistrements/modeles-fondation-series.md",
+ "questions": 1400,
+ "ecartees": {
+  "série absente": 1236
+ },
+ "par_source": {
+  "fred": 1400,
+  "dbnomics": 0
+ },
+ "brier_frequence": 0.24846297432790013,
+ "concurrents": {
+  "chronos_bolt": {
+   "brier": 0.24429347515007968,
+   "questions": 1400,
+   "series": 159,
+   "delta": -0.004169499177820499,
+   "ic": [
+    -0.020759288618576874,
+    0.01209045110578767
+   ],
+   "p": 0.3065,
+   "delta_fred": -0.0041694991778205,
+   "delta_dbnomics": null,
+   "p_holm": 0.613,
+   "bat_la_frequence": false
+  },
+  "timesfm_2p5": {
+   "brier": 0.2497560690661876,
+   "questions": 1400,
+   "series": 159,
+   "delta": 0.001293094738287384,
+   "ic": [
+    -0.012357907880906413,
+    0.013872892892683503
+   ],
+   "p": 0.581,
+   "delta_fred": 0.0012930947382873833,
+   "delta_dbnomics": null,
+   "p_holm": 0.613,
+   "bat_la_frequence": false
+  }
+ },
+ "verdict": "aucun modèle ne bat la fréquence passée : dossier fermé",
+ "duree_s": 1240
+}
