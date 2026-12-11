@@ -1,0 +1,18 @@
+# Préenregistrement : les seuils ronds (marches-chiffres-ronds, 2026-12-11)
+
+Statut : VALIDÉ par l'auteur le 2026-12-11 à 2 h 46, avant tout calcul (validation groupée des quatre pistes).
+
+## Règles communes
+Règles communes : référence R = la brique des seuils de prix en service ; perte logarithmique ; écart à R ; intervalle à
+95 % par blocs (mois de départ), 2 000 tirages, graine fixée ; Holm sur les bras d'un même essai ; probabilités bornées
+à [0,001 ; 0,999] ; une seule passe ; relecture indépendante avant tout branchement ; résultat publié tel quel sur la page
+du laboratoire. Aucune cote de marché, aucune prévision de foule, aucune volatilité implicite.
+
+## Plan
+- Hypothèse : les ordres automatiques s'accumulent sur les chiffres ronds ; un seuil rond n'est pas touché au même
+  rythme qu'un seuil quelconque à la même distance (Osler, 2003, marché des changes). Sens non supposé.
+- Questions « atteint avant » en séance (bougies Coinbase : bitcoin, éther, litecoin, bitcoin cash), seuils RONDS les
+  plus proches entre 2 et 20 % du cours (bitcoin : multiples de 5 000 $ ; éther : 500 $ ; litecoin : 10 $ ; bitcoin
+  cash : 50 $), et seuils TÉMOINS à la même distance mais décalés d'un demi-pas (non ronds).
+- Bras O1 : R corrigé d'un facteur sur la cote pour les seuils ronds, exp(γ), γ réglé sur 2016-2020.
+- Épreuve 2023 à aujourd'hui sur les seuils ronds ; lecture descriptive de la différence ronds / témoins.
