@@ -25,8 +25,13 @@ Texte proposé puis validé par l'auteur le 2026-12-11 à 16 h 46 (« Je valide 
 ## pas la procédure)
 - Cibles disponibles : NASDAQCOM et NIKKEI225 (registre/humeur-indices.csv), SP500 et DJIA (depuis fin 2016),
   CBBTCUSD (2015), CBETHUSD (2016), DCOILWTICO et DCOILBRENTEU (2015) — registre/fred.csv ; taux à 10 ans DGS10
-  (registre/bots-taux.csv). L'or n'est pas collecté aujourd'hui : il n'est pas dans ce lot (on l'ajoutera quand une série
-  publique gratuite sera collectée).
+  (registre/bots-taux.csv). L'or (ajout validé par l'auteur le 2026-12-11 à 17 h 02, avant tout calcul) : cours quotidien XAU/USD lu à la demande
+  chez Twelve Data (offre gratuite, un appel par lot, essai du 2026-12-11 : 5 000 jours depuis le 2007-10-23 ; aucun
+  cours écrit dans le dépôt), au pas semaine comme les autres cibles, avec le banc des seuils en second niveau (réglage
+  sur 2022 et avant, épreuve depuis 2023). À défaut (appel en échec) : prix mensuel de la Banque mondiale (Pink Sheet,
+  registre/matieres/banque-mondiale-mensuel.csv, série « Gold », depuis 1960), alors au pas mois seulement (sources
+  regroupées au mois, retards 1 à 3 mois) et sans banc. (Correction du 2026-12-11, 16 h 58 : j'avais d'abord écrit à
+  tort que l'or n'était pas collecté.)
 - Mesures : rendement logarithmique hebdomadaire (dernière clôture de la semaine ISO ; pour DGS10, variation du taux en
   points) = direction ; sa valeur absolue = agitation.
 - Sources : la première série utilisable de chaque compartiment de la carte (règle des micro-hypothèses), plus les séries

@@ -18,18 +18,20 @@ import subprocess
 import time
 import unicodedata
 import urllib.request
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import adaptateurs as ad
 import calibrer as cb
 import ecosystemes as ec
+import micro_boursieres as mbo
 import micro_hypotheses as mh
 
 DOSSIER = Path("registre/hypotheses-actualite")
 ATTENTION = Path.home() / "alphabet/recherche/attention.json"
 PROBABLES = Path("registre/questions-probables")
 MAX_SUJETS, MAX_SOURCES, MAX_CIBLES, MAX_GABARITS = 40, 3, 6, 30
+MAX_FAMILLES, MAX_PROPOSITIONS, JOURS_RECURRENCE, RECURRENCE_MIN = 20, 15, 28, 2
 GENERIQUES = {"avec", "dans", "pour", "sans", "sous", "leur", "leurs", "entre", "apres", "avant", "contre", "plus",
               "monde", "mondial", "mondiale", "general", "generale", "national", "nationale", "public", "publique",
               "politique", "economie", "systeme", "the", "and", "with", "from", "that", "this", "will", "world", "global",
@@ -169,6 +171,40 @@ def valider_gabarit(rep: dict, avec_serie: set[str]) -> list[dict]:
     return out[:MAX_CIBLES]
 
 
+def question_famille(famille: str, exemple: dict) -> str:
+    """Table famille → compartiment (ajout validé à 16 h 43) : même partie fixe que les gabarits (liste en cache)."""
+    return (f"Autre tâche, même liste. Famille d'événements du calendrier : « {famille} » (exemple : « {exemple.get('nom')} »). "
+            "Quels compartiments de la liste (au plus 3) COUVRENT directement ce type d'événement (pas ses conséquences) ? "
+            'Réponds en JSON : {"cibles": [{"id": "fiche:compartiment", "sens": "?"}]}')
+
+
+def question_proposition(sujet: dict) -> str:
+    """Proposition de catégorie pour un sujet récurrent hors carte (ajout validé à 16 h 43, pistes de sources : 16 h 43)."""
+    return (f"Autre tâche. Ce sujet revient dans l'actualité mais ne touche aucun compartiment de la liste : « {sujet.get('nom')} »"
+            f" (mots : {', '.join((sujet.get('mots') or [])[:6])}). Propose où l'ajouter à la carte : une fiche existante (préfixe "
+            "d'un identifiant de la liste) ou une nouvelle fiche, un nom de compartiment, et UNE série chronologique publique, "
+            "gratuite, mise à jour au moins chaque mois, qui le mesurerait. N'invente pas d'identifiant : si tu n'en connais pas "
+            'de sûr, laisse vide. Réponds en JSON : {"fiche": "id-de-fiche", "nouvelle_fiche": false, "compartiment": "nom", '
+            '"serie": "nom", "source": "organisme", "identifiant": "code", "url": "https://...", "certitude": "haute|moyenne|faible"}')
+
+
+def valider_proposition(rep: dict) -> dict | None:
+    d = {k: str(rep.get(k) or "")[:200] for k in ("fiche", "compartiment", "serie", "source", "identifiant", "url", "certitude")}
+    if not d["compartiment"]:
+        return None
+    d["nouvelle_fiche"] = bool(rep.get("nouvelle_fiche"))
+    d["piste_exploitable"] = bool(d["identifiant"] and d["url"].startswith("https://") and d["certitude"] in ("haute", "moyenne"))
+    return d
+
+
+def testable_le(n_total: int, pas: str, auj: date) -> str | None:
+    """Date où l'historique commun atteindra 2 × 24 couples (coupure propre possible)."""
+    manque = 2 * mh.N_MIN - n_total
+    if manque <= 0:
+        return None
+    return (auj + timedelta(days=manque * (7 if pas == "semaine" else 31))).isoformat()
+
+
 # ------------------------------------------------------------------ lot
 def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIER, auj: date | None = None,
         sujets_lot: list[dict] | None = None, fabrique_modele=PetitModele) -> dict:
@@ -193,27 +229,72 @@ def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIE
                 de, vers = rel.split(">")
                 contestees.add((f"{theme}:{de}", f"{theme}:{vers}"))
     SJ = sujets_lot if sujets_lot is not None else sujets(auj)
-    rattaches = [(sj, src) for sj in SJ for src in rattacher(sj, noeuds, avec_serie, noms_fiches)]
-    # gabarits manquants → petit modèle (au plus MAX_GABARITS par lot)
-    manquants = {}
-    for sj, src in rattaches:
-        k = cle_gabarit(sj, src)
-        if k not in G and k not in manquants:
-            manquants[k] = (sj, src)
-    appels, erreur = 0, None
-    if modele and manquants:
+    f_fam, f_nr, f_prop = DOSSIER / "familles.json", DOSSIER / "non-rattaches.jsonl", DOSSIER / "propositions-faites.json"
+    FAM = json.loads(f_fam.read_text(encoding="utf-8")) if f_fam.exists() else {}
+    FAITES = json.loads(f_prop.read_text(encoding="utf-8")) if f_prop.exists() else {}
+
+    def sources_de(sj: dict) -> list[str]:
+        f = sj.get("famille")
+        if sj.get("type") == "moment" and f and FAM.get(f, {}).get("cibles"):      # table famille → compartiment d'abord
+            return [c["id"] for c in FAM[f]["cibles"] if c["id"] in avec_serie][:MAX_SOURCES]
+        return rattacher(sj, noeuds, avec_serie, noms_fiches)
+
+    def manquants_gabarits(R_):
+        m = {}
+        for sj, src in R_:
+            k = cle_gabarit(sj, src)
+            if k not in G and k not in m:
+                m[k] = (sj, src)
+        return m
+
+    rattaches = [(sj, src) for sj in SJ for src in sources_de(sj)]
+    fam_manquantes = {}
+    for sj in SJ:
+        f = sj.get("famille")
+        if sj.get("type") == "moment" and f and f not in FAM and f not in fam_manquantes:
+            fam_manquantes[f] = sj
+    # récurrence des sujets hors carte (au moins RECURRENCE_MIN lots sur JOURS_RECURRENCE jours)
+    lies_ids = {sj.get("id") for sj, _ in rattaches}
+    hors = [sj for sj in SJ if sj.get("id") not in lies_ids]
+    hist = [json.loads(l) for l in f_nr.read_text(encoding="utf-8").splitlines() if l.strip()] if f_nr.exists() else []
+    hist = [h for h in hist if h.get("date") != jour]
+    depuis = (auj - timedelta(days=JOURS_RECURRENCE)).isoformat()
+    vu = {}
+    for h in hist:
+        if h["date"] >= depuis:
+            vu.setdefault(h["id"], set()).add(h["date"])
+    recurrents = [sj for sj in hors if len(vu.get(sj.get("id"), set()) | {jour}) >= RECURRENCE_MIN and sj.get("id") not in FAITES]
+    with open(f_nr, "w", encoding="utf-8") as f:
+        for h in hist + [{"date": jour, "id": sj.get("id"), "nom": sj.get("nom"), "type": sj.get("type")} for sj in hors]:
+            if h["date"] >= (auj - timedelta(days=90)).isoformat():
+                f.write(json.dumps(h, ensure_ascii=False) + "\n")
+    manquants = manquants_gabarits(rattaches)
+    appels, erreur, propositions = 0, None, []
+    if modele and (manquants or fam_manquantes or recurrents):
         liste = sorted((i, noms[i]) for i in avec_serie)
         try:
             with fabrique_modele() as pm:
                 syst = consigne_gabarits(liste)
+                for f, sj in list(fam_manquantes.items())[:MAX_FAMILLES]:
+                    c = valider_gabarit(pm.demander(syst, question_famille(f, sj)), avec_serie)[:MAX_SOURCES]
+                    FAM[f] = {"cibles": c, "date": jour, "exemple": sj.get("nom"), "modele": MODELE_FICHIER}
+                rattaches = [(sj, src) for sj in SJ for src in sources_de(sj)]
+                manquants = manquants_gabarits(rattaches)
                 for k, (sj, src) in list(manquants.items())[:MAX_GABARITS]:
                     cibles = valider_gabarit(pm.demander(syst, question_gabarit(k, sj, noms_fiches, noms[src])), avec_serie)
                     if cibles:
                         G[k] = {"cibles": cibles, "date": jour, "exemple": sj.get("nom"), "modele": MODELE_FICHIER}
+                lies_ids = {sj.get("id") for sj, _ in rattaches}
+                for sj in [s_ for s_ in recurrents if s_.get("id") not in lies_ids][:MAX_PROPOSITIONS]:
+                    pr = valider_proposition(pm.demander(syst, question_proposition(sj)))
+                    if pr:
+                        propositions.append({"sujet": sj.get("nom"), "sujet_id": sj.get("id"), **pr})
+                        FAITES[sj.get("id")] = jour
                 appels = pm.appels
         except Exception as e:                                 # pas de modèle : les clés restent en attente (gris)
             erreur = str(e)[:300]
-        f_gab.write_text(json.dumps(G, ensure_ascii=False, indent=1), encoding="utf-8")
+        for fch, obj in ((f_gab, G), (f_fam, FAM), (f_prop, FAITES)):
+            fch.write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
     # hypothèses
     lignes, H, vus = [], [], set()
     for sj, src in rattaches:
@@ -243,18 +324,45 @@ def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIE
             h = {"de": a, "vers": b, "_L": L}
             H.append(h)
     mh.tester(S, H)
+    # lignes grises « séries trop courtes » : second lot en coupure propre (ajout validé à 16 h 43, voie b), retards 0 à 12,
+    # sa propre correction de Benjamini-Hochberg
+    G2 = []
+    for h in H:
+        if h.get("n_d", 0) < mh.N_MIN and h.get("pas"):
+            G2.append({"pas": h["pas"], "_src": S.groupe(h["de"], h["pas"]),
+                       "_cib": (lambda g: {b: g[b] - g[a] for a, b in zip(sorted(g), sorted(g)[1:])})(S.groupe(h["vers"], h["pas"])),
+                       "_h": h})
+    mbo.tester_lot(G2, retards={"semaine": mh.RETARD_MAX, "mois": mh.RETARD_MAX}, k_min=0)
+    a_chercher = set()
+    for g in G2:
+        h = g["_h"]
+        h["coupure"], h["n_total"] = g["coupure"], g["n_total"]
+        if g["couleur"] != "gris":
+            h.update(tient=g["tient"], decouverte_ok=g["decouverte_ok"], k=g["k"], r_d=g["r_d"], n_d=g["n_d"],
+                     r_c=g.get("r_c", 0.0), n_c=g.get("n_c", 0), sens=g["sens"])
+        else:
+            for nid in (h["de"], h["vers"]):
+                if not any(j[:4] <= mh.FIN_DECOUVERTE for j, _ in S.s[nid][1]):
+                    a_chercher.add(nid)
+    (DOSSIER / "a-chercher.json").write_text(json.dumps(sorted(a_chercher), ensure_ascii=False, indent=1), encoding="utf-8")
     for h in H:
         L = h.pop("_L")
         if h.get("n_d", 0) < mh.N_MIN:
-            couleur, raison = "gris", "séries trop courtes"
+            couleur = "gris"
+            quand = testable_le(h.get("n_total", 0), h.get("pas") or "mois", auj) if h.get("pas") else None
+            raison = " ; ".join(x for x in (
+                "série plus ancienne cherchée" if (h["de"] in a_chercher or h["vers"] in a_chercher) else "",
+                f"testable le {quand}" if quand else ("pas de période commune" if not h.get("pas") else "")) if x) \
+                or "séries trop courtes"
         elif h["tient"] and (L["attendu"] == "?" or L["attendu"] == h["sens"]):
-            couleur, raison = "vert", ""
+            couleur, raison = "vert", "coupure propre" if h.get("coupure") else ""
         else:
             couleur = "rouge"
             raison = ("sens contraire à l'attendu" if h["tient"] else
-                      "confirmation échouée" if h["decouverte_ok"] else "découverte échouée")
+                      "confirmation échouée" if h["decouverte_ok"] else "découverte échouée") \
+                + (" (coupure propre)" if h.get("coupure") else "")
         sens = ("+" if h["r_d"] > 0 else "-") if h.get("r_d") and couleur != "gris" else None
-        L.update(couleur=couleur, raison=raison, sens=sens, delai=mh.delai_texte(h["k"], h["pas"]) if sens else None,
+        L.update(couleur=couleur, raison=raison, sens=sens, coupure=bool(h.get("coupure")), delai=mh.delai_texte(h["k"], h["pas"]) if sens else None,
                  r_d=round(h.get("r_d", 0.0), 3), r_c=round(h.get("r_c", 0.0), 3) if "r_c" in h else None,
                  n=[h.get("n_d", 0), h.get("n_c", 0)])
         lignes.append(L)
@@ -264,23 +372,69 @@ def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIE
     for L in lignes:
         L["nom_de"], L["nom_vers"] = noms.get(L["de"]), noms.get(L["vers"]) if L.get("vers") else None
     nouveaux_verts = [L for L in lignes if L["couleur"] == "vert" and not L.get("deja_mesuree")]
-    texte = texte_verts(jour, nouveaux_verts)
+    pistes = pistes_mesures(a_chercher, noms)
     if nouveaux_verts:
-        (DOSSIER / f"verts-{jour}.txt").write_text(texte, encoding="utf-8")
+        (DOSSIER / f"verts-{jour}.txt").write_text(texte_verts(jour, nouveaux_verts, pistes), encoding="utf-8")
+    if propositions:
+        (DOSSIER / f"propositions-{jour}.txt").write_text(texte_propositions(jour, propositions), encoding="utf-8")
     compte = {c: sum(L["couleur"] == c for L in lignes) for c in ("vert", "rouge", "gris")}
     R = {"preenregistrement": "preenregistrements/hypotheses-actualite.md", "date": jour,
          "calcule": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "sujets": len(SJ),
          "sujets_rattaches": len({sj.get("id") for sj, _ in rattaches}), "gabarits": len(G),
          "gabarits_en_attente": len([k for k in manquants if k not in G]), "appels_modele": appels, "erreur_modele": erreur,
          "testees_cette_semaine": len(H), "compte": compte, "nouveaux_verts": len(nouveaux_verts),
-         "fichier_verts": f"verts-{jour}.txt" if nouveaux_verts else None, "lignes": lignes}
+         "fichier_verts": f"verts-{jour}.txt" if nouveaux_verts else None,
+         "familles": len(FAM), "sujets_hors_carte": len(hors), "sujets_recurrents": len(recurrents),
+         "propositions": propositions, "fichier_propositions": f"propositions-{jour}.txt" if propositions else None,
+         "a_chercher": sorted(a_chercher), "lignes": lignes}
     (DOSSIER / f"lot-{jour}.json").write_text(json.dumps(R, ensure_ascii=False, indent=1), encoding="utf-8")
     (DOSSIER / "dernier.json").write_text(json.dumps({k: v for k, v in R.items() if k != "lignes"}, ensure_ascii=False,
                                                      indent=1), encoding="utf-8")
     return R
 
 
-def texte_verts(jour: str, verts: list[dict]) -> str:
+def pistes_mesures(compartiments: set[str], noms: dict) -> list[dict]:
+    """Pistes de sources (ajout de l'auteur, 16 h 43) : propositions sûres du chercheur de mesure pour ces compartiments."""
+    f = Path("registre/micro-hypotheses/mesures-manquantes.jsonl")
+    if not f.exists():
+        return []
+    out = []
+    for l in f.read_text(encoding="utf-8").splitlines():
+        if not l.strip():
+            continue
+        m = json.loads(l)
+        if m.get("compartiment") in compartiments and m.get("identifiant") and m.get("certitude") in ("haute", "moyenne") \
+                and str(m.get("url", "")).startswith("https://"):
+            out.append({**m, "nom": noms.get(m["compartiment"], m["compartiment"])})
+    return out
+
+
+def texte_pistes(pistes: list[dict]) -> list[str]:
+    if not pistes:
+        return []
+    t = ["Pistes de sources (proposées par le chercheur de mesure, à vérifier) :"]
+    for m in pistes:
+        t.append(f"- {m['nom']} : {m.get('serie')} — {m.get('source')} ({m.get('identifiant')}) {m.get('url')} [{m.get('certitude')}]")
+    return t + [""]
+
+
+def texte_propositions(jour: str, P: list[dict]) -> str:
+    """Fichier hebdomadaire des propositions de catégories (ajout validé à 16 h 43). Rien n'entre dans la carte sans l'auteur."""
+    t = [f"Hypothèses d'actualité — propositions de catégories pour la carte — semaine du {jour}",
+         f"Sujets en pic au moins {RECURRENCE_MIN} semaines sur {JOURS_RECURRENCE // 7}, qui ne touchent aucun compartiment mesuré.",
+         "Propositions du petit modèle ; rien n'entre dans la carte sans l'accord de l'auteur.", ""]
+    for i, p in enumerate(P, 1):
+        t += [f"{i}. {p['sujet']}",
+              f"   où : {'nouvelle fiche ' if p['nouvelle_fiche'] else 'fiche '}{p['fiche'] or '?'} ; compartiment : {p['compartiment']}"]
+        if p["piste_exploitable"]:
+            t.append(f"   piste de source : {p['serie']} — {p['source']} ({p['identifiant']}) {p['url']} [{p['certitude']}]")
+        else:
+            t.append("   piste de source : aucune sûre")
+        t.append("")
+    return "\n".join(t) + "\n"
+
+
+def texte_verts(jour: str, verts: list[dict], pistes: list[dict] | None = None) -> str:
     """Fichier texte de la semaine (ajout de l'auteur, 16 h 27) : à envoyer à Claude pour la seconde étape."""
     t = [f"Hypothèses d'actualité — première étape franchie — semaine du {jour}",
          "Procédure : preenregistrements/hypotheses-actualite.md (validée le 2026-12-11).",
@@ -292,10 +446,12 @@ def texte_verts(jour: str, verts: list[dict]) -> str:
               f"   séries : {L['serie_de']} → {L['serie_vers']}",
               f"   sens trouvé : {'même sens' if L['sens'] == '+' else 'sens opposé'} (attendu : {L['attendu']}) ; "
               f"délai : {L['delai']}",
-              f"   r découverte {L['r_d']:+.3f}, r confirmation {L['r_c']:+.3f} ; couples {L['n'][0]} et {L['n'][1]}", ""]
+              f"   r découverte {L['r_d']:+.3f}, r confirmation {L['r_c']:+.3f} ; couples {L['n'][0]} et {L['n'][1]}"
+              + (" ; coupure propre (test plus faible)" if L.get("coupure") else ""), ""]
     if not verts:
         t.append("Aucune nouvelle hypothèse verte cette semaine.")
-    return "\n".join(t) + "\n"
+    t += [""] + texte_pistes(pistes or [])
+    return "\n".join(t).rstrip() + "\n"
 
 
 if __name__ == "__main__":

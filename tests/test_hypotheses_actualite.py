@@ -30,3 +30,14 @@ def test_texte_verts():
     t = ha.texte_verts("2026-12-13", [L])
     assert "1. A → B" in t and "sens opposé" in t and "x:1 → y:2" in t
     assert "Aucune nouvelle" in ha.texte_verts("2026-12-13", [])
+
+
+def test_testable_le_et_proposition():
+    from datetime import date
+    assert ha.testable_le(48, "semaine", date(2026, 12, 13)) is None
+    assert ha.testable_le(40, "semaine", date(2026, 12, 13)) == "2027-02-07"
+    p = ha.valider_proposition({"fiche": "f", "compartiment": "C", "identifiant": "X", "url": "https://x.org",
+                                "certitude": "haute"})
+    assert p["piste_exploitable"] and not p["nouvelle_fiche"]
+    assert ha.valider_proposition({"compartiment": "C", "url": "http://x"})["piste_exploitable"] is False
+    assert ha.valider_proposition({"fiche": "f"}) is None

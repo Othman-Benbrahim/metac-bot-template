@@ -166,10 +166,11 @@ def relecteur(h: dict, noms: dict, compteur) -> dict:
     return {"avis": avis, "explication": str(d.get("explication") or "")[:400]}
 
 
-def chercheur(nid: str, noeud: dict, compteur) -> dict:
+def chercheur(nid: str, noeud: dict, compteur, ancienne: bool = False) -> dict:
     texte = (f"Compartiment d'une carte des écosystèmes : « {noeud.get('nom', nid)} » ({nid}).\n"
              "Propose UNE série chronologique publique, gratuite et sans inscription payante, mise à jour au moins "
-             "chaque mois, qui mesurerait ce compartiment. Donne la source, l'identifiant exact de la série (par exemple "
+             "chaque mois, qui mesurerait ce compartiment"
+             + (" et dont l'historique commence AVANT 2022 (la série actuelle est trop récente)" if ancienne else "") + ". Donne la source, l'identifiant exact de la série (par exemple "
              "un code FRED) et l'adresse. Si tu n'en connais pas de sûre, dis-le. Réponds en JSON : "
              '{"serie": "nom", "source": "organisme", "identifiant": "code", "url": "https://...", "certitude": "haute|moyenne|faible"}')
     d = agent([{"role": "system", "content": "Tu es un documentaliste prudent ; tu n'inventes pas d'identifiant."},
@@ -259,11 +260,21 @@ def lot(reg: Path = ad.REG, agents: bool = True, dossier_carte: Path = ec.DOSSIE
     # mesures manquantes
     f_mm = DOSSIER / "mesures-manquantes.jsonl"
     faits = {json.loads(l)["compartiment"] for l in f_mm.read_text(encoding="utf-8").splitlines() if l.strip()} if f_mm.exists() else set()
-    sans = [nid for nid in sorted(noeuds) if nid not in S.s and nid not in faits][:MAX_CHERCHEUR] if agents else []
+    # 2026-12-11, 16 h 43 (ajout validé, hypotheses-actualite.md, voie a) : d'abord les compartiments dont la série est trop
+    # récente pour les hypothèses d'actualité (série remontant avant 2022), puis ceux sans série ; plafond commun.
+    f_ac = Path("registre/hypotheses-actualite/a-chercher.json")
+    deja_anc = {json.loads(l)["compartiment"] for l in f_mm.read_text(encoding="utf-8").splitlines()
+                if l.strip() and json.loads(l).get("but") == "serie_ancienne"} if f_mm.exists() else set()
+    prio = [nid for nid in (json.loads(f_ac.read_text(encoding="utf-8")) if f_ac.exists() else [])
+            if nid in noeuds and nid not in deja_anc] if agents else []
+    sans = [nid for nid in sorted(noeuds) if nid not in S.s and nid not in faits] if agents else []
+    travail = ([(nid, True) for nid in prio] + [(nid, False) for nid in sans])[:MAX_CHERCHEUR]
     with open(f_mm, "a", encoding="utf-8") as f:
-        for nid in sans:
-            f.write(json.dumps({"compartiment": nid, "nom": noms[nid], "date": jour, **chercheur(nid, noeuds[nid], cpt)},
+        for nid, anc in travail:
+            f.write(json.dumps({"compartiment": nid, "nom": noms[nid], "date": jour,
+                                **({"but": "serie_ancienne"} if anc else {}), **chercheur(nid, noeuds[nid], cpt, anc)},
                                ensure_ascii=False) + "\n")
+    sans = [nid for nid, _ in travail]
     def resume(L):
         return {"testees": len(L), "decouverte": sum(h["decouverte_ok"] for h in L), "tiennent": sum(h["tient"] for h in L)}
     R = {"preenregistrement": "preenregistrements/micro-hypotheses.md", "date": jour,
