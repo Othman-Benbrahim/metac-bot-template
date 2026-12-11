@@ -71,6 +71,9 @@ SERIES = {
     "DEXUSUK": "dollars pour une livre, quotidien (laboratoire des marchés, confirmation)",
     "DEXCAUS": "dollars canadiens pour un dollar, quotidien (laboratoire des marchés, confirmation)",
     "DEXSZUS": "francs suisses pour un dollar, quotidien (laboratoire des marchés, confirmation)",
+    # 2026-12-11 (validé par l'auteur à 2 h 03) : causes des marchés d'actions sur la carte
+    "T10Y3M": "pente de la courbe des taux, 10 ans moins 3 mois, quotidien (marchés d'actions)",
+    "BAA10Y": "écart de crédit Baa sur le Trésor à 10 ans, quotidien (marchés d'actions)",
 }
 
 

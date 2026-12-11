@@ -16,6 +16,9 @@
   "dette-emergents:matieres_premieres": [
    "petrole"
   ],
+  "economie-entreprises:marches_actions": [
+   "actions"
+  ],
   "energie-mondiale:prix": [
    "petrole"
   ],
@@ -47,9 +50,10 @@
    "nom": "Décisions et conventions",
    "distance": 1,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [
     "sanctions:RU"
    ],
@@ -70,7 +74,8 @@
      "energie-mondiale:production → dette-emergents:matieres_premieres (pont influence, ?)"
     ],
     [
-     "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)"
+     "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -79,9 +84,10 @@
    "nom": "Production",
    "distance": 1,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [
     "owid:installed-solar-pv-capacity:World",
     "owid:cumulative-installed-wind-energy-capacity-gigawatts:World",
@@ -103,7 +109,8 @@
      "energie-mondiale:production → dette-emergents:matieres_premieres (pont influence, ?)"
     ],
     [
-     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)"
+     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -112,9 +119,10 @@
    "nom": "Récits et anticipations",
    "distance": 1,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [
     "wikipedia:Petroleum"
    ],
@@ -135,7 +143,8 @@
      "energie-mondiale:prix → dette-emergents:matieres_premieres (pont influence, ?)"
     ],
     [
-     "energie-mondiale:recits → energie-mondiale:prix (relation, heures)"
+     "energie-mondiale:recits → energie-mondiale:prix (relation, heures)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -144,9 +153,10 @@
    "nom": "Stocks",
    "distance": 1,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [
     "eia:WCESTUS1:var52",
     "eia:WCSSTUS1"
@@ -168,7 +178,8 @@
      "energie-mondiale:prix → dette-emergents:matieres_premieres (pont influence, ?)"
     ],
     [
-     "energie-mondiale:stocks → energie-mondiale:prix (relation, semaines)"
+     "energie-mondiale:stocks → energie-mondiale:prix (relation, semaines)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -177,9 +188,10 @@
    "nom": "Transport",
    "distance": 1,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 7,
+   "recoupement": 8,
    "series_collectees": [
     "portwatch:bab_el_mandeb:petroliers"
    ],
@@ -200,7 +212,8 @@
      "energie-mondiale:prix → dette-emergents:matieres_premieres (pont influence, ?)"
     ],
     [
-     "energie-mondiale:transport → energie-mondiale:prix (relation, jours)"
+     "energie-mondiale:transport → energie-mondiale:prix (relation, jours)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -245,9 +258,10 @@
    "nom": "Flux d'énergie",
    "distance": 1,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 4,
+   "recoupement": 5,
    "series_collectees": [
     "portwatch:ormuz:petroliers"
    ],
@@ -265,11 +279,12 @@
     ],
     [
      "ormuz:flux_energie → ormuz:prix (relation, jours)",
-     "ormuz:prix → energie-mondiale:prix (pont meme, ?)"
+     "ormuz:prix → energie-mondiale:prix (pont meme, ?)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ],
     [
      "ormuz:flux_energie → ormuz:prix (relation, jours)",
-     "ormuz:prix → inflation-mondiale:energie (pont meme, ?)"
+     "ormuz:prix → energie-mondiale:prix (pont meme, ?)"
     ]
    ]
   },
@@ -278,9 +293,10 @@
    "nom": "Récits et attention",
    "distance": 1,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 4,
+   "recoupement": 5,
    "series_collectees": [
     "telegram:farsna",
     "wikipedia:Strait of Hormuz"
@@ -300,11 +316,12 @@
     ],
     [
      "ormuz:recits → ormuz:prix (relation, heures)",
-     "ormuz:prix → energie-mondiale:prix (pont meme, ?)"
+     "ormuz:prix → energie-mondiale:prix (pont meme, ?)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ],
     [
      "ormuz:recits → ormuz:prix (relation, heures)",
-     "ormuz:prix → inflation-mondiale:energie (pont meme, ?)"
+     "ormuz:prix → energie-mondiale:prix (pont meme, ?)"
     ]
    ]
   },
@@ -313,11 +330,12 @@
    "nom": "Exécutif",
    "distance": 1,
    "familles": [
+    "actions",
     "crypto",
     "marche (nom)",
     "petrole"
    ],
-   "recoupement": 7,
+   "recoupement": 8,
    "series_collectees": [
     "avions:US",
     "tfr:SECURITY",
@@ -393,9 +411,10 @@
    "nom": "Climat et saisons",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [
     "meteo:berlin",
     "meteo:houston"
@@ -417,7 +436,8 @@
     ],
     [
      "energie-mondiale:climat → energie-mondiale:production (relation, jours)",
-     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)"
+     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -426,11 +446,12 @@
    "nom": "Passage à l'acte collectif (manifestation, émeute, violence, vote sanction)",
    "distance": 2,
    "familles": [
+    "actions",
     "crypto",
     "marche (nom)",
     "petrole"
    ],
-   "recoupement": 5,
+   "recoupement": 6,
    "series_collectees": [
     "manifestations:US",
     "manifestations:IL",
@@ -455,6 +476,43 @@
     ],
     [
      "humain:passage_acte → humain:disponibilite (relation, jours)",
+     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
+     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "humain:symboles",
+   "nom": "Symboles et métaphores (vermine, souillure, terre sacrée, drapeau, anniversaire)",
+   "distance": 2,
+   "familles": [
+    "actions",
+    "crypto",
+    "marche (nom)"
+   ],
+   "recoupement": 4,
+   "series_collectees": [
+    "memoire:RU:proche7",
+    "memoire:RU"
+   ],
+   "niche": [
+    "memoire"
+   ],
+   "premier_delai": "jours",
+   "rapide": true,
+   "rang": 7.0,
+   "chemins": [
+    [
+     "humain:symboles → humain:disponibilite (relation, jours)",
+     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)"
+    ],
+    [
+     "humain:symboles → humain:disponibilite (relation, jours)",
+     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
+     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
+    ],
+    [
+     "humain:symboles → humain:disponibilite (relation, jours)",
      "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
      "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
     ]
@@ -495,13 +553,45 @@
    ]
   },
   {
+   "compartiment": "crises-bancaires:depots",
+   "nom": "Dépôts et liquidité des banques",
+   "distance": 1,
+   "familles": [
+    "actions",
+    "crypto",
+    "marche (nom)"
+   ],
+   "recoupement": 4,
+   "series_collectees": [
+    "fred:DPSACBW027SBOG:var52"
+   ],
+   "niche": [],
+   "premier_delai": "jours",
+   "rapide": true,
+   "rang": 6.5,
+   "chemins": [
+    [
+     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)"
+    ],
+    [
+     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
+     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
+    ],
+    [
+     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
+     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
+    ]
+   ]
+  },
+  {
    "compartiment": "energie-mondiale:demande",
    "nom": "Demande",
    "distance": 1,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [
     "eia:WRPUPUS2"
    ],
@@ -520,7 +610,8 @@
      "energie-mondiale:prix → dette-emergents:matieres_premieres (pont influence, ?)"
     ],
     [
-     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)"
+     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -529,11 +620,12 @@
    "nom": "Disponibilité (ce qui vient à l'esprit : récent, saillant, chargé d'émotion)",
    "distance": 1,
    "familles": [
+    "actions",
     "crypto",
     "marche (nom)",
     "petrole"
    ],
-   "recoupement": 5,
+   "recoupement": 6,
    "series_collectees": [
     "ouvert:attention_crise"
    ],
@@ -562,9 +654,10 @@
    "nom": "Monnaies et dollar",
    "distance": 1,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 4,
+   "recoupement": 5,
    "series_collectees": [
     "fred:DTWEXBGS"
    ],
@@ -580,10 +673,12 @@
     ],
     [
      "inflation-mondiale:monnaies → inflation-mondiale:energie (relation, jours à semaines)",
-     "inflation-mondiale:energie → energie-mondiale:prix (pont meme, ?)"
+     "inflation-mondiale:energie → energie-mondiale:prix (pont meme, ?)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ],
     [
-     "inflation-mondiale:monnaies → inflation-mondiale:energie (relation, jours à semaines)"
+     "inflation-mondiale:monnaies → inflation-mondiale:energie (relation, jours à semaines)",
+     "inflation-mondiale:energie → energie-mondiale:prix (pont meme, ?)"
     ]
    ]
   },
@@ -592,9 +687,10 @@
    "nom": "Navigation commerciale",
    "distance": 1,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [
     "portwatch:ormuz:navires"
    ],
@@ -612,12 +708,12 @@
     ],
     [
      "ormuz:navigation → energie-mondiale:transport (pont meme, ?)",
-     "energie-mondiale:transport → energie-mondiale:prix (relation, jours)"
+     "energie-mondiale:transport → energie-mondiale:prix (relation, jours)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ],
     [
-     "ormuz:navigation → transport-maritime:detroits (pont meme, ?)",
-     "transport-maritime:detroits → flux-mondiaux:noeuds_passages (pont meme, ?)",
-     "flux-mondiaux:noeuds_passages → flux-mondiaux:flux_energie (relation, jours à semaines)"
+     "ormuz:navigation → energie-mondiale:transport (pont meme, ?)",
+     "energie-mondiale:transport → energie-mondiale:prix (relation, jours)"
     ]
    ]
   },
@@ -626,11 +722,12 @@
    "nom": "Réserve fédérale (institution)",
    "distance": 1,
    "familles": [
+    "actions",
     "crypto",
     "marche (nom)",
     "petrole"
    ],
-   "recoupement": 5,
+   "recoupement": 6,
    "series_collectees": [
     "fred:DFF",
     "wikipedia:Fed"
@@ -660,11 +757,12 @@
    "nom": "Sanctions",
    "distance": 1,
    "familles": [
+    "actions",
     "crypto",
     "marche (nom)",
     "petrole"
    ],
-   "recoupement": 8,
+   "recoupement": 9,
    "series_collectees": [
     "sanctions:RU",
     "sanctions_chine:UA",
@@ -693,42 +791,6 @@
      "russie-ukraine:sanctions → union-europeenne:sanctions_ue (pont meme, ?)",
      "union-europeenne:sanctions_ue → crises-bancaires:cryptomonnaies (pont influence, ?)",
      "crises-bancaires:cryptomonnaies → crises-bancaires:seuils_de_prix (relation, jours)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "humain:symboles",
-   "nom": "Symboles et métaphores (vermine, souillure, terre sacrée, drapeau, anniversaire)",
-   "distance": 2,
-   "familles": [
-    "crypto",
-    "marche (nom)"
-   ],
-   "recoupement": 3,
-   "series_collectees": [
-    "memoire:RU:proche7",
-    "memoire:RU"
-   ],
-   "niche": [
-    "memoire"
-   ],
-   "premier_delai": "jours",
-   "rapide": true,
-   "rang": 6.5,
-   "chemins": [
-    [
-     "humain:symboles → humain:disponibilite (relation, jours)",
-     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)"
-    ],
-    [
-     "humain:symboles → humain:disponibilite (relation, jours)",
-     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
-     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
-    ],
-    [
-     "humain:symboles → humain:disponibilite (relation, jours)",
-     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
-     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
     ]
    ]
   },
@@ -763,6 +825,78 @@
     [
      "ormuz:force → ormuz:navigation (relation, heures)",
      "ormuz:navigation → ormuz:prix (relation, jours à semaines)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "politique-americaine:congres",
+   "nom": "Congrès",
+   "distance": 2,
+   "familles": [
+    "actions",
+    "marche (nom)",
+    "petrole"
+   ],
+   "recoupement": 3,
+   "series_collectees": [
+    "congres"
+   ],
+   "niche": [
+    "congres"
+   ],
+   "premier_delai": "semaines à mois",
+   "rapide": true,
+   "rang": 6.5,
+   "chemins": [
+    [
+     "politique-americaine:congres → politique-americaine:budget (relation, semaines à mois)",
+     "politique-americaine:budget → politique-americaine:reserve_federale (relation, mois)",
+     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
+    ],
+    [
+     "politique-americaine:congres → politique-americaine:executif (relation, semaines à mois)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "politique-americaine:congres → politique-americaine:executif (relation, semaines à mois)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "politique-americaine:entourage",
+   "nom": "Entourage et coalition de soutien",
+   "distance": 2,
+   "familles": [
+    "actions",
+    "marche (nom)",
+    "petrole"
+   ],
+   "recoupement": 3,
+   "series_collectees": [
+    "tfr:VIP",
+    "congres:nominations"
+   ],
+   "niche": [
+    "congres",
+    "tfr"
+   ],
+   "premier_delai": "semaines",
+   "rapide": true,
+   "rang": 6.5,
+   "chemins": [
+    [
+     "politique-americaine:entourage → politique-americaine:executif (relation, semaines)",
+     "politique-americaine:executif → politique-americaine:reserve_federale (relation, semaines à mois)",
+     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
+    ],
+    [
+     "politique-americaine:entourage → politique-americaine:executif (relation, semaines)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "politique-americaine:entourage → politique-americaine:executif (relation, semaines)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
     ]
    ]
   },
@@ -878,44 +1012,15 @@
    ]
   },
   {
-   "compartiment": "crises-bancaires:depots",
-   "nom": "Dépôts et liquidité des banques",
-   "distance": 1,
-   "familles": [
-    "crypto",
-    "marche (nom)"
-   ],
-   "recoupement": 3,
-   "series_collectees": [
-    "fred:DPSACBW027SBOG:var52"
-   ],
-   "niche": [],
-   "premier_delai": "jours",
-   "rapide": true,
-   "rang": 6.0,
-   "chemins": [
-    [
-     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)"
-    ],
-    [
-     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
-     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
-    ],
-    [
-     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
-     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
-    ]
-   ]
-  },
-  {
    "compartiment": "amerique-latine:venezuela",
    "nom": "Venezuela après l'intervention américaine",
    "distance": 2,
    "familles": [
+    "actions",
     "marche (nom)",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [
     "ucdp_mois:VEN"
    ],
@@ -936,8 +1041,8 @@
      "energie-mondiale:production → dette-emergents:matieres_premieres (pont influence, ?)"
     ],
     [
-     "amerique-latine:venezuela → energie-mondiale:production (pont influence, ?)",
-     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)"
+     "amerique-latine:venezuela → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -946,9 +1051,10 @@
    "nom": "Saisons anormales",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [
     "meteo:berlin",
     "meteo:delhi",
@@ -975,7 +1081,76 @@
     ],
     [
      "climat-extremes:saisons → energie-mondiale:demande (pont influence, ?)",
-     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)"
+     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "crises-bancaires:confiance",
+   "nom": "Confiance et panique",
+   "distance": 2,
+   "familles": [
+    "actions",
+    "crypto",
+    "marche (nom)"
+   ],
+   "recoupement": 4,
+   "series_collectees": [
+    "fred:VIXCLS"
+   ],
+   "niche": [],
+   "premier_delai": "heures",
+   "rapide": true,
+   "rang": 6.0,
+   "chemins": [
+    [
+     "crises-bancaires:confiance → crises-bancaires:depots (relation, heures)",
+     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)"
+    ],
+    [
+     "crises-bancaires:confiance → crises-bancaires:depots (relation, heures)",
+     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
+     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
+    ],
+    [
+     "crises-bancaires:confiance → crises-bancaires:depots (relation, heures)",
+     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
+     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "crises-bancaires:regulateurs",
+   "nom": "Régulateurs et prêteurs en dernier ressort",
+   "distance": 2,
+   "familles": [
+    "actions",
+    "crypto",
+    "marche (nom)"
+   ],
+   "recoupement": 4,
+   "series_collectees": [
+    "fred:DFF"
+   ],
+   "niche": [],
+   "premier_delai": "jours",
+   "rapide": true,
+   "rang": 6.0,
+   "chemins": [
+    [
+     "crises-bancaires:regulateurs → crises-bancaires:depots (relation, jours)",
+     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)"
+    ],
+    [
+     "crises-bancaires:regulateurs → crises-bancaires:depots (relation, jours)",
+     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
+     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
+    ],
+    [
+     "crises-bancaires:regulateurs → crises-bancaires:depots (relation, jours)",
+     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
+     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
     ]
    ]
   },
@@ -984,9 +1159,10 @@
    "nom": "Activité économique",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [
     "feux:CN",
     "feries_chine"
@@ -1010,7 +1186,8 @@
     ],
     [
      "economie-chinoise:activite → energie-mondiale:demande (pont influence, ?)",
-     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)"
+     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -1019,9 +1196,10 @@
    "nom": "Demande de matières premières",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [
     "portwatch:malacca:petroliers",
     "meteo:shanghai"
@@ -1045,7 +1223,8 @@
     ],
     [
      "economie-chinoise:matieres_premieres → energie-mondiale:demande (pont influence, ?)",
-     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)"
+     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -1054,9 +1233,10 @@
    "nom": "Yémen et mer Rouge",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [
     "portwatch:bab_el_mandeb:petroliers",
     "portwatch:suez:porte_conteneurs",
@@ -1079,12 +1259,12 @@
     ],
     [
      "guerre-levant:yemen → energie-mondiale:transport (pont influence, ?)",
-     "energie-mondiale:transport → energie-mondiale:prix (relation, jours)"
+     "energie-mondiale:transport → energie-mondiale:prix (relation, jours)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ],
     [
-     "guerre-levant:yemen → transport-maritime:detroits (pont meme, ?)",
-     "transport-maritime:detroits → flux-mondiaux:noeuds_passages (pont meme, ?)",
-     "flux-mondiaux:noeuds_passages → flux-mondiaux:flux_energie (relation, jours à semaines)"
+     "guerre-levant:yemen → energie-mondiale:transport (pont influence, ?)",
+     "energie-mondiale:transport → energie-mondiale:prix (relation, jours)"
     ]
    ]
   },
@@ -1093,10 +1273,11 @@
    "nom": "Agenda des organisations (l'attention rare des décideurs ; routines hors crise)",
    "distance": 2,
    "familles": [
+    "actions",
     "marche (nom)",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [
     "federal_register:Presidential Document"
    ],
@@ -1118,8 +1299,51 @@
      "energie-mondiale:production → dette-emergents:matieres_premieres (pont influence, ?)"
     ],
     [
-     "humain:agenda → energie-mondiale:decisions (pont influence, ?)",
-     "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)"
+     "humain:agenda → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "information-cyber:cyber",
+   "nom": "Cyberattaques (effets publics)",
+   "distance": 2,
+   "familles": [
+    "actions",
+    "crypto",
+    "marche (nom)"
+   ],
+   "recoupement": 4,
+   "series_collectees": [
+    "webamon:scans",
+    "webamon:new_domains",
+    "cyber_kev",
+    "cyber_kev:rancongiciel",
+    "cyber_nvd",
+    "cyber_nvd:critiques"
+   ],
+   "niche": [
+    "cyber_kev",
+    "cyber_nvd",
+    "webamon"
+   ],
+   "premier_delai": null,
+   "rapide": false,
+   "rang": 6.0,
+   "chemins": [
+    [
+     "information-cyber:cyber → crises-bancaires:depots (pont influence, ?)",
+     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)"
+    ],
+    [
+     "information-cyber:cyber → crises-bancaires:depots (pont influence, ?)",
+     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
+     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
+    ],
+    [
+     "information-cyber:cyber → crises-bancaires:depots (pont influence, ?)",
+     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
+     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
     ]
    ]
   },
@@ -1128,9 +1352,10 @@
    "nom": "Réseaux et leurs interdépendances",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [
     "ooni:IR"
    ],
@@ -1153,7 +1378,8 @@
     ],
     [
      "infrastructures-critiques:reseaux → eau-moyen-orient:dessalement (pont influence, ?)",
-     "eau-moyen-orient:dessalement → energie-mondiale:prix (pont influence, ?)"
+     "eau-moyen-orient:dessalement → energie-mondiale:prix (pont influence, ?)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -1162,9 +1388,10 @@
    "nom": "Sanctions",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 5,
+   "recoupement": 6,
    "series_collectees": [
     "sanctions:IR"
    ],
@@ -1182,12 +1409,12 @@
     ],
     [
      "iran-nucleaire:sanctions → energie-mondiale:decisions (pont influence, ?)",
-     "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)"
+     "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ],
     [
      "iran-nucleaire:sanctions → energie-mondiale:decisions (pont influence, ?)",
-     "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)",
-     "energie-mondiale:prix → inflation-mondiale:energie (pont meme, ?)"
+     "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)"
     ]
    ]
   },
@@ -1196,11 +1423,12 @@
    "nom": "Budget et dette fédérale",
    "distance": 2,
    "familles": [
+    "actions",
     "crypto",
     "marche (nom)",
     "petrole"
    ],
-   "recoupement": 5,
+   "recoupement": 6,
    "series_collectees": [
     "fred:DGS10",
     "federal_register:tous:Securities and Exchange"
@@ -1225,68 +1453,6 @@
      "politique-americaine:budget → politique-americaine:reserve_federale (relation, mois)",
      "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)",
      "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "politique-americaine:congres",
-   "nom": "Congrès",
-   "distance": 2,
-   "familles": [
-    "marche (nom)",
-    "petrole"
-   ],
-   "recoupement": 2,
-   "series_collectees": [
-    "congres"
-   ],
-   "niche": [
-    "congres"
-   ],
-   "premier_delai": "semaines à mois",
-   "rapide": true,
-   "rang": 6.0,
-   "chemins": [
-    [
-     "politique-americaine:congres → politique-americaine:budget (relation, semaines à mois)",
-     "politique-americaine:budget → politique-americaine:reserve_federale (relation, mois)",
-     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
-    ],
-    [
-     "politique-americaine:congres → politique-americaine:executif (relation, semaines à mois)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "politique-americaine:entourage",
-   "nom": "Entourage et coalition de soutien",
-   "distance": 2,
-   "familles": [
-    "marche (nom)",
-    "petrole"
-   ],
-   "recoupement": 2,
-   "series_collectees": [
-    "tfr:VIP",
-    "congres:nominations"
-   ],
-   "niche": [
-    "congres",
-    "tfr"
-   ],
-   "premier_delai": "semaines",
-   "rapide": true,
-   "rang": 6.0,
-   "chemins": [
-    [
-     "politique-americaine:entourage → politique-americaine:executif (relation, semaines)",
-     "politique-americaine:executif → politique-americaine:reserve_federale (relation, semaines à mois)",
-     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
-    ],
-    [
-     "politique-americaine:entourage → politique-americaine:executif (relation, semaines)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
     ]
    ]
   },
@@ -1372,9 +1538,10 @@
    "nom": "Énergie et eau des centres de données",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [
     "fred:DHHNGSP",
     "meteo:houston"
@@ -1397,7 +1564,8 @@
     ],
     [
      "sciences-techniques:energie_eau → energie-mondiale:demande (pont influence, ?)",
-     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)"
+     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -1406,9 +1574,10 @@
    "nom": "Détroits et canaux (le système des goulets)",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [
     "portwatch:suez:porte_conteneurs",
     "portwatch:bab_el_mandeb:navires",
@@ -1428,11 +1597,12 @@
     ],
     [
      "transport-maritime:detroits → energie-mondiale:transport (pont meme, ?)",
-     "energie-mondiale:transport → energie-mondiale:prix (relation, jours)"
+     "energie-mondiale:transport → energie-mondiale:prix (relation, jours)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ],
     [
-     "transport-maritime:detroits → flux-mondiaux:noeuds_passages (pont meme, ?)",
-     "flux-mondiaux:noeuds_passages → flux-mondiaux:flux_energie (relation, jours à semaines)"
+     "transport-maritime:detroits → energie-mondiale:transport (pont meme, ?)",
+     "energie-mondiale:transport → energie-mondiale:prix (relation, jours)"
     ]
    ]
   },
@@ -1506,6 +1676,81 @@
      "economie-chinoise:exportations → economie-chinoise:activite (relation, semaines à mois)",
      "economie-chinoise:activite → energie-mondiale:demande (pont influence, ?)",
      "energie-mondiale:demande → rivalite-sino-americaine:energie (pont meme, ?)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "inflation-mondiale:prix_conso",
+   "nom": "Prix à la consommation",
+   "distance": 3,
+   "familles": [
+    "actions",
+    "marche (nom)",
+    "petrole"
+   ],
+   "recoupement": 3,
+   "series_collectees": [
+    "fred:CPIAUCSL:var12",
+    "nowcast:variation_mensuelle:CPI"
+   ],
+   "niche": [
+    "nowcast"
+   ],
+   "premier_delai": "semaines",
+   "rapide": true,
+   "rang": 6.0,
+   "chemins": [
+    [
+     "inflation-mondiale:prix_conso → inflation-mondiale:banques_centrales (relation, semaines)",
+     "inflation-mondiale:banques_centrales → politique-americaine:reserve_federale (pont meme, ?)",
+     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
+    ],
+    [
+     "inflation-mondiale:prix_conso → inflation-mondiale:banques_centrales (relation, semaines)",
+     "inflation-mondiale:banques_centrales → economie-entreprises:defaillances (pont influence, ?)",
+     "economie-entreprises:defaillances → economie-entreprises:marches_actions (relation, mois)"
+    ],
+    [
+     "inflation-mondiale:prix_conso → inflation-mondiale:banques_centrales (relation, semaines)",
+     "inflation-mondiale:banques_centrales → inflation-mondiale:monnaies (relation, jours)",
+     "inflation-mondiale:monnaies → inflation-mondiale:energie (relation, jours à semaines)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "inflation-mondiale:statistiques",
+   "nom": "Statistiques officielles (convention)",
+   "distance": 3,
+   "familles": [
+    "actions",
+    "marche (nom)",
+    "petrole"
+   ],
+   "recoupement": 3,
+   "series_collectees": [
+    "calendrier_nbs:ipc"
+   ],
+   "niche": [
+    "calendrier_nbs"
+   ],
+   "premier_delai": "jours",
+   "rapide": true,
+   "rang": 6.0,
+   "chemins": [
+    [
+     "inflation-mondiale:statistiques → inflation-mondiale:banques_centrales (relation, jours)",
+     "inflation-mondiale:banques_centrales → politique-americaine:reserve_federale (pont meme, ?)",
+     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
+    ],
+    [
+     "inflation-mondiale:statistiques → inflation-mondiale:banques_centrales (relation, jours)",
+     "inflation-mondiale:banques_centrales → economie-entreprises:defaillances (pont influence, ?)",
+     "economie-entreprises:defaillances → economie-entreprises:marches_actions (relation, mois)"
+    ],
+    [
+     "inflation-mondiale:statistiques → inflation-mondiale:banques_centrales (relation, jours)",
+     "inflation-mondiale:banques_centrales → inflation-mondiale:monnaies (relation, jours)",
+     "inflation-mondiale:monnaies → inflation-mondiale:energie (relation, jours à semaines)"
     ]
    ]
   },
@@ -1588,10 +1833,11 @@
    "nom": "Banques centrales comme acteurs de puissance",
    "distance": 1,
    "familles": [
+    "actions",
     "crypto",
     "marche (nom)"
    ],
-   "recoupement": 4,
+   "recoupement": 5,
    "series_collectees": [
     "fred:DFF"
    ],
@@ -1612,114 +1858,6 @@
     [
      "monnaie-pouvoir:banques_centrales_puissance → politique-americaine:reserve_federale (pont meme, ?)",
      "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)",
-     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "crises-bancaires:confiance",
-   "nom": "Confiance et panique",
-   "distance": 2,
-   "familles": [
-    "crypto",
-    "marche (nom)"
-   ],
-   "recoupement": 3,
-   "series_collectees": [
-    "fred:VIXCLS"
-   ],
-   "niche": [],
-   "premier_delai": "heures",
-   "rapide": true,
-   "rang": 5.5,
-   "chemins": [
-    [
-     "crises-bancaires:confiance → crises-bancaires:depots (relation, heures)",
-     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)"
-    ],
-    [
-     "crises-bancaires:confiance → crises-bancaires:depots (relation, heures)",
-     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
-     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
-    ],
-    [
-     "crises-bancaires:confiance → crises-bancaires:depots (relation, heures)",
-     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
-     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "crises-bancaires:regulateurs",
-   "nom": "Régulateurs et prêteurs en dernier ressort",
-   "distance": 2,
-   "familles": [
-    "crypto",
-    "marche (nom)"
-   ],
-   "recoupement": 3,
-   "series_collectees": [
-    "fred:DFF"
-   ],
-   "niche": [],
-   "premier_delai": "jours",
-   "rapide": true,
-   "rang": 5.5,
-   "chemins": [
-    [
-     "crises-bancaires:regulateurs → crises-bancaires:depots (relation, jours)",
-     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)"
-    ],
-    [
-     "crises-bancaires:regulateurs → crises-bancaires:depots (relation, jours)",
-     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
-     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
-    ],
-    [
-     "crises-bancaires:regulateurs → crises-bancaires:depots (relation, jours)",
-     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
-     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "information-cyber:cyber",
-   "nom": "Cyberattaques (effets publics)",
-   "distance": 2,
-   "familles": [
-    "crypto",
-    "marche (nom)"
-   ],
-   "recoupement": 3,
-   "series_collectees": [
-    "webamon:scans",
-    "webamon:new_domains",
-    "cyber_kev",
-    "cyber_kev:rancongiciel",
-    "cyber_nvd",
-    "cyber_nvd:critiques"
-   ],
-   "niche": [
-    "cyber_kev",
-    "cyber_nvd",
-    "webamon"
-   ],
-   "premier_delai": null,
-   "rapide": false,
-   "rang": 5.5,
-   "chemins": [
-    [
-     "information-cyber:cyber → crises-bancaires:depots (pont influence, ?)",
-     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)"
-    ],
-    [
-     "information-cyber:cyber → crises-bancaires:depots (pont influence, ?)",
-     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
-     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
-    ],
-    [
-     "information-cyber:cyber → crises-bancaires:depots (pont influence, ?)",
-     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
      "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
     ]
    ]
@@ -1755,6 +1893,82 @@
     [
      "ormuz:milieu → ormuz:flux_energie (relation, permanent)",
      "ormuz:flux_energie → ormuz:prix (relation, jours)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "politique-americaine:elections",
+   "nom": "Élections et opinion",
+   "distance": 2,
+   "familles": [
+    "actions",
+    "marche (nom)",
+    "petrole"
+   ],
+   "recoupement": 3,
+   "series_collectees": [
+    "elections:US",
+    "manifestations:US"
+   ],
+   "niche": [
+    "elections",
+    "manifestations"
+   ],
+   "premier_delai": "mois",
+   "rapide": false,
+   "rang": 5.5,
+   "chemins": [
+    [
+     "politique-americaine:elections → politique-americaine:executif (relation, mois)",
+     "politique-americaine:executif → politique-americaine:reserve_federale (relation, semaines à mois)",
+     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
+    ],
+    [
+     "politique-americaine:elections → politique-americaine:executif (relation, mois)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "politique-americaine:elections → politique-americaine:executif (relation, mois)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "politique-americaine:tribunaux",
+   "nom": "Tribunaux",
+   "distance": 2,
+   "familles": [
+    "actions",
+    "marche (nom)",
+    "petrole"
+   ],
+   "recoupement": 3,
+   "series_collectees": [
+    "tribunaux:scotus",
+    "tribunaux:cadc",
+    "proces",
+    "proces:bloque"
+   ],
+   "niche": [
+    "proces",
+    "tribunaux"
+   ],
+   "premier_delai": "jours à mois",
+   "rapide": false,
+   "rang": 5.5,
+   "chemins": [
+    [
+     "politique-americaine:tribunaux → politique-americaine:executif (relation, jours à mois)",
+     "politique-americaine:executif → politique-americaine:reserve_federale (relation, semaines à mois)",
+     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
+    ],
+    [
+     "politique-americaine:tribunaux → politique-americaine:executif (relation, jours à mois)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "politique-americaine:tribunaux → politique-americaine:executif (relation, jours à mois)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
     ]
    ]
   },
@@ -1809,6 +2023,41 @@
    ]
   },
   {
+   "compartiment": "securite-europeenne:etats_unis",
+   "nom": "Relation avec les États-Unis",
+   "distance": 2,
+   "familles": [
+    "actions",
+    "marche (nom)",
+    "petrole"
+   ],
+   "recoupement": 3,
+   "series_collectees": [
+    "gestes:USA:DEU"
+   ],
+   "niche": [
+    "gestes"
+   ],
+   "premier_delai": null,
+   "rapide": false,
+   "rang": 5.5,
+   "chemins": [
+    [
+     "securite-europeenne:etats_unis → politique-americaine:executif (pont meme, ?)",
+     "politique-americaine:executif → politique-americaine:reserve_federale (relation, semaines à mois)",
+     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
+    ],
+    [
+     "securite-europeenne:etats_unis → politique-americaine:executif (pont meme, ?)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "securite-europeenne:etats_unis → politique-americaine:executif (pont meme, ?)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
+    ]
+   ]
+  },
+  {
    "compartiment": "energie-mondiale:climat_regime",
    "nom": "Climat (régime de long terme)",
    "distance": 3,
@@ -1844,69 +2093,6 @@
    ]
   },
   {
-   "compartiment": "inflation-mondiale:prix_conso",
-   "nom": "Prix à la consommation",
-   "distance": 3,
-   "familles": [
-    "marche (nom)",
-    "petrole"
-   ],
-   "recoupement": 2,
-   "series_collectees": [
-    "fred:CPIAUCSL:var12",
-    "nowcast:variation_mensuelle:CPI"
-   ],
-   "niche": [
-    "nowcast"
-   ],
-   "premier_delai": "semaines",
-   "rapide": true,
-   "rang": 5.5,
-   "chemins": [
-    [
-     "inflation-mondiale:prix_conso → inflation-mondiale:banques_centrales (relation, semaines)",
-     "inflation-mondiale:banques_centrales → politique-americaine:reserve_federale (pont meme, ?)",
-     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
-    ],
-    [
-     "inflation-mondiale:prix_conso → inflation-mondiale:banques_centrales (relation, semaines)",
-     "inflation-mondiale:banques_centrales → inflation-mondiale:monnaies (relation, jours)",
-     "inflation-mondiale:monnaies → inflation-mondiale:energie (relation, jours à semaines)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "inflation-mondiale:statistiques",
-   "nom": "Statistiques officielles (convention)",
-   "distance": 3,
-   "familles": [
-    "marche (nom)",
-    "petrole"
-   ],
-   "recoupement": 2,
-   "series_collectees": [
-    "calendrier_nbs:ipc"
-   ],
-   "niche": [
-    "calendrier_nbs"
-   ],
-   "premier_delai": "jours",
-   "rapide": true,
-   "rang": 5.5,
-   "chemins": [
-    [
-     "inflation-mondiale:statistiques → inflation-mondiale:banques_centrales (relation, jours)",
-     "inflation-mondiale:banques_centrales → politique-americaine:reserve_federale (pont meme, ?)",
-     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
-    ],
-    [
-     "inflation-mondiale:statistiques → inflation-mondiale:banques_centrales (relation, jours)",
-     "inflation-mondiale:banques_centrales → inflation-mondiale:monnaies (relation, jours)",
-     "inflation-mondiale:monnaies → inflation-mondiale:energie (relation, jours à semaines)"
-    ]
-   ]
-  },
-  {
    "compartiment": "infrastructures-critiques:attaques",
    "nom": "Attaques et sabotages (effets publics)",
    "distance": 3,
@@ -1932,6 +2118,37 @@
     ],
     [
      "infrastructures-critiques:attaques → infrastructures-critiques:reseaux (relation, heures)",
+     "infrastructures-critiques:reseaux → eau-moyen-orient:dessalement (pont influence, ?)",
+     "eau-moyen-orient:dessalement → energie-mondiale:prix (pont influence, ?)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "infrastructures-critiques:cascades",
+   "nom": "Défaillances en cascade",
+   "distance": 3,
+   "familles": [
+    "actions",
+    "petrole"
+   ],
+   "recoupement": 2,
+   "series_collectees": [
+    "urgences:7700"
+   ],
+   "niche": [
+    "urgences"
+   ],
+   "premier_delai": null,
+   "rapide": true,
+   "rang": 5.5,
+   "chemins": [
+    [
+     "infrastructures-critiques:cascades → economie-entreprises:conjoncture (pont influence, ?)",
+     "economie-entreprises:conjoncture → economie-entreprises:defaillances (relation, trimestres)",
+     "economie-entreprises:defaillances → economie-entreprises:marches_actions (relation, mois)"
+    ],
+    [
+     "infrastructures-critiques:cascades → infrastructures-critiques:reseaux (relation, heures)",
      "infrastructures-critiques:reseaux → eau-moyen-orient:dessalement (pont influence, ?)",
      "eau-moyen-orient:dessalement → energie-mondiale:prix (pont influence, ?)"
     ]
@@ -1978,9 +2195,10 @@
    "nom": "Accès à l'électricité",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [
     "owid:share-of-the-population-with-access-to-electricity:Sub-Saharan Africa (WB)"
    ],
@@ -2000,7 +2218,8 @@
     ],
     [
      "afrique-subsaharienne:acces_electricite → energie-mondiale:demande (pont influence, ?)",
-     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)"
+     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -2009,11 +2228,12 @@
    "nom": "Banques centrales",
    "distance": 2,
    "familles": [
+    "actions",
     "crypto",
     "marche (nom)",
     "petrole"
    ],
-   "recoupement": 7,
+   "recoupement": 8,
    "series_collectees": [
     "fred:DFF",
     "fred:ECBDFR",
@@ -2045,9 +2265,10 @@
    "nom": "Demande et charge",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [
     "fred:DHHNGSP"
    ],
@@ -2067,103 +2288,8 @@
     ],
     [
      "infrastructures-critiques:demande → energie-mondiale:demande (pont influence, ?)",
-     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "politique-americaine:elections",
-   "nom": "Élections et opinion",
-   "distance": 2,
-   "familles": [
-    "marche (nom)",
-    "petrole"
-   ],
-   "recoupement": 2,
-   "series_collectees": [
-    "elections:US",
-    "manifestations:US"
-   ],
-   "niche": [
-    "elections",
-    "manifestations"
-   ],
-   "premier_delai": "mois",
-   "rapide": false,
-   "rang": 5.0,
-   "chemins": [
-    [
-     "politique-americaine:elections → politique-americaine:executif (relation, mois)",
-     "politique-americaine:executif → politique-americaine:reserve_federale (relation, semaines à mois)",
-     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
-    ],
-    [
-     "politique-americaine:elections → politique-americaine:executif (relation, mois)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "politique-americaine:tribunaux",
-   "nom": "Tribunaux",
-   "distance": 2,
-   "familles": [
-    "marche (nom)",
-    "petrole"
-   ],
-   "recoupement": 2,
-   "series_collectees": [
-    "tribunaux:scotus",
-    "tribunaux:cadc",
-    "proces",
-    "proces:bloque"
-   ],
-   "niche": [
-    "proces",
-    "tribunaux"
-   ],
-   "premier_delai": "jours à mois",
-   "rapide": false,
-   "rang": 5.0,
-   "chemins": [
-    [
-     "politique-americaine:tribunaux → politique-americaine:executif (relation, jours à mois)",
-     "politique-americaine:executif → politique-americaine:reserve_federale (relation, semaines à mois)",
-     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
-    ],
-    [
-     "politique-americaine:tribunaux → politique-americaine:executif (relation, jours à mois)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "securite-europeenne:etats_unis",
-   "nom": "Relation avec les États-Unis",
-   "distance": 2,
-   "familles": [
-    "marche (nom)",
-    "petrole"
-   ],
-   "recoupement": 2,
-   "series_collectees": [
-    "gestes:USA:DEU"
-   ],
-   "niche": [
-    "gestes"
-   ],
-   "premier_delai": null,
-   "rapide": false,
-   "rang": 5.0,
-   "chemins": [
-    [
-     "securite-europeenne:etats_unis → politique-americaine:executif (pont meme, ?)",
-     "politique-americaine:executif → politique-americaine:reserve_federale (relation, semaines à mois)",
-     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
-    ],
-    [
-     "securite-europeenne:etats_unis → politique-americaine:executif (pont meme, ?)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
+     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -2361,6 +2487,52 @@
    ]
   },
   {
+   "compartiment": "humain:croyance_complot",
+   "nom": "Croyance en des forces cachées (complots, pouvoirs occultes mondiaux)",
+   "distance": 3,
+   "familles": [
+    "actions",
+    "marche (nom)",
+    "petrole"
+   ],
+   "recoupement": 3,
+   "series_collectees": [
+    "pol_complot",
+    "uscinski:pensee",
+    "uscinski:groupes:Freemasons",
+    "uscinski:groupes:The Government",
+    "uscinski:europe:Control World:Germany",
+    "uscinski:europe:Control World:Italy",
+    "uscinski:europe:Control World:Poland",
+    "ouvert:attention_complot"
+   ],
+   "niche": [
+    "ouvert",
+    "pol_complot",
+    "uscinski"
+   ],
+   "premier_delai": "mois",
+   "rapide": false,
+   "rang": 5.0,
+   "chemins": [
+    [
+     "humain:croyance_complot → humain:passage_acte (relation, mois)",
+     "humain:passage_acte → humain:disponibilite (relation, jours)",
+     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)"
+    ],
+    [
+     "humain:croyance_complot → politique-americaine:elections (pont influence, ?)",
+     "politique-americaine:elections → politique-americaine:executif (relation, mois)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "humain:croyance_complot → politique-americaine:elections (pont influence, ?)",
+     "politique-americaine:elections → politique-americaine:executif (relation, mois)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
+    ]
+   ]
+  },
+  {
    "compartiment": "humain:foules_identite",
    "nom": "Foules et identité collective (modèle de l'identité sociale)",
    "distance": 3,
@@ -2439,6 +2611,42 @@
    ]
   },
   {
+   "compartiment": "humain:polarisation",
+   "nom": "Polarisation (écart entre camps, liens transversaux perdus, blocage)",
+   "distance": 3,
+   "familles": [
+    "actions",
+    "petrole"
+   ],
+   "recoupement": 3,
+   "series_collectees": [
+    "ouvert:polarisation_chambre"
+   ],
+   "niche": [
+    "ouvert"
+   ],
+   "premier_delai": null,
+   "rapide": false,
+   "rang": 5.0,
+   "chemins": [
+    [
+     "humain:polarisation → politique-americaine:congres (pont influence, ?)",
+     "politique-americaine:congres → politique-americaine:executif (relation, semaines à mois)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "humain:polarisation → humain:agenda (relation, mois)",
+     "humain:agenda → energie-mondiale:decisions (pont influence, ?)",
+     "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)"
+    ],
+    [
+     "humain:polarisation → politique-americaine:congres (pont influence, ?)",
+     "politique-americaine:congres → politique-americaine:executif (relation, semaines à mois)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
+    ]
+   ]
+  },
+  {
    "compartiment": "humain:treve",
    "nom": "Trêve et coopération (vivre et laisser vivre, contact, intérêts communs, temps qui efface)",
    "distance": 3,
@@ -2464,27 +2672,41 @@
    ]
   },
   {
-   "compartiment": "infrastructures-critiques:cascades",
-   "nom": "Défaillances en cascade",
+   "compartiment": "information-cyber:recits",
+   "nom": "Récits et désinformation",
    "distance": 3,
    "familles": [
+    "actions",
+    "marche (nom)",
     "petrole"
    ],
-   "recoupement": 1,
+   "recoupement": 3,
    "series_collectees": [
-    "urgences:7700"
+    "recit_russe:MD",
+    "rss_region:REG_ORG_EUR_EU:verification"
    ],
    "niche": [
-    "urgences"
+    "recit_russe",
+    "rss_region"
    ],
-   "premier_delai": "heures",
-   "rapide": true,
+   "premier_delai": null,
+   "rapide": false,
    "rang": 5.0,
    "chemins": [
     [
-     "infrastructures-critiques:cascades → infrastructures-critiques:reseaux (relation, heures)",
-     "infrastructures-critiques:reseaux → eau-moyen-orient:dessalement (pont influence, ?)",
-     "eau-moyen-orient:dessalement → energie-mondiale:prix (pont influence, ?)"
+     "information-cyber:recits → humain:symboles (pont influence, ?)",
+     "humain:symboles → humain:disponibilite (relation, jours)",
+     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)"
+    ],
+    [
+     "information-cyber:recits → information-cyber:politiques_anti_desinformation (relation, années)",
+     "information-cyber:politiques_anti_desinformation → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "information-cyber:recits → information-cyber:politiques_anti_desinformation (relation, années)",
+     "information-cyber:politiques_anti_desinformation → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
     ]
    ]
   },
@@ -2667,9 +2889,10 @@
    "nom": "Raffinage",
    "distance": 1,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [],
    "niche": [],
    "premier_delai": "semaines",
@@ -2686,7 +2909,8 @@
      "energie-mondiale:prix → dette-emergents:matieres_premieres (pont influence, ?)"
     ],
     [
-     "energie-mondiale:raffinage → energie-mondiale:prix (relation, semaines)"
+     "energie-mondiale:raffinage → energie-mondiale:prix (relation, semaines)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -2751,6 +2975,37 @@
    ]
   },
   {
+   "compartiment": "calendriers-echeances:elections",
+   "nom": "Échéances électorales",
+   "distance": 3,
+   "familles": [
+    "actions",
+    "petrole"
+   ],
+   "recoupement": 2,
+   "series_collectees": [
+    "elections:US"
+   ],
+   "niche": [
+    "elections"
+   ],
+   "premier_delai": null,
+   "rapide": false,
+   "rang": 4.5,
+   "chemins": [
+    [
+     "calendriers-echeances:elections → politique-americaine:elections (pont meme, ?)",
+     "politique-americaine:elections → politique-americaine:executif (relation, mois)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "calendriers-echeances:elections → politique-americaine:elections (pont meme, ?)",
+     "politique-americaine:elections → politique-americaine:executif (relation, mois)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
+    ]
+   ]
+  },
+  {
    "compartiment": "guerre-levant:iran",
    "nom": "Iran et son réseau régional",
    "distance": 3,
@@ -2785,104 +3040,34 @@
    ]
   },
   {
-   "compartiment": "humain:croyance_complot",
-   "nom": "Croyance en des forces cachées (complots, pouvoirs occultes mondiaux)",
+   "compartiment": "migrations-demographie:migrations",
+   "nom": "Migrations",
    "distance": 3,
    "familles": [
-    "marche (nom)",
+    "actions",
     "petrole"
    ],
    "recoupement": 2,
    "series_collectees": [
-    "pol_complot",
-    "uscinski:pensee",
-    "uscinski:groupes:Freemasons",
-    "uscinski:groupes:The Government",
-    "uscinski:europe:Control World:Germany",
-    "uscinski:europe:Control World:Italy",
-    "uscinski:europe:Control World:Poland",
-    "ouvert:attention_complot"
+    "acaps_risques:UA",
+    "ucdp:Sudan"
    ],
    "niche": [
-    "ouvert",
-    "pol_complot",
-    "uscinski"
-   ],
-   "premier_delai": "mois",
-   "rapide": false,
-   "rang": 4.5,
-   "chemins": [
-    [
-     "humain:croyance_complot → humain:passage_acte (relation, mois)",
-     "humain:passage_acte → humain:disponibilite (relation, jours)",
-     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)"
-    ],
-    [
-     "humain:croyance_complot → politique-americaine:elections (pont influence, ?)",
-     "politique-americaine:elections → politique-americaine:executif (relation, mois)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "humain:polarisation",
-   "nom": "Polarisation (écart entre camps, liens transversaux perdus, blocage)",
-   "distance": 3,
-   "familles": [
-    "petrole"
-   ],
-   "recoupement": 2,
-   "series_collectees": [
-    "ouvert:polarisation_chambre"
-   ],
-   "niche": [
-    "ouvert"
-   ],
-   "premier_delai": "mois",
-   "rapide": false,
-   "rang": 4.5,
-   "chemins": [
-    [
-     "humain:polarisation → humain:agenda (relation, mois)",
-     "humain:agenda → energie-mondiale:decisions (pont influence, ?)",
-     "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)"
-    ],
-    [
-     "humain:polarisation → politique-americaine:congres (pont influence, ?)",
-     "politique-americaine:congres → politique-americaine:executif (relation, semaines à mois)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "information-cyber:recits",
-   "nom": "Récits et désinformation",
-   "distance": 3,
-   "familles": [
-    "marche (nom)",
-    "petrole"
-   ],
-   "recoupement": 2,
-   "series_collectees": [
-    "recit_russe:MD",
-    "rss_region:REG_ORG_EUR_EU:verification"
-   ],
-   "niche": [
-    "recit_russe",
-    "rss_region"
+    "acaps_risques",
+    "ucdp"
    ],
    "premier_delai": null,
    "rapide": false,
    "rang": 4.5,
    "chemins": [
     [
-     "information-cyber:recits → humain:symboles (pont influence, ?)",
-     "humain:symboles → humain:disponibilite (relation, jours)",
-     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)"
+     "migrations-demographie:migrations → politique-americaine:elections (pont influence, ?)",
+     "politique-americaine:elections → politique-americaine:executif (relation, mois)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
     ],
     [
-     "information-cyber:recits → information-cyber:politiques_anti_desinformation (relation, années)",
-     "information-cyber:politiques_anti_desinformation → politique-americaine:executif (pont influence, ?)",
+     "migrations-demographie:migrations → politique-americaine:elections (pont influence, ?)",
+     "politique-americaine:elections → politique-americaine:executif (relation, mois)",
      "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
     ]
    ]
@@ -2892,10 +3077,11 @@
    "nom": "Dépenses militaires",
    "distance": 3,
    "familles": [
+    "actions",
     "marche (nom)",
     "petrole"
    ],
-   "recoupement": 4,
+   "recoupement": 5,
    "series_collectees": [
     "owid:military-expenditure-share-gdp:moyenne",
     "owid:military-expenditure-share-gdp:POL"
@@ -2916,9 +3102,40 @@
      "energie-mondiale:demande → cycles-biogeochimiques:combustion (pont meme, ?)"
     ],
     [
-     "militaire:depenses → asie-du-nord-est:japon (pont influence, ?)",
-     "asie-du-nord-est:japon → energie-mondiale:demande (pont influence, ?)",
-     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)"
+     "militaire:depenses → politique-americaine:budget (pont meme, ?)",
+     "politique-americaine:budget → politique-americaine:reserve_federale (relation, mois)",
+     "politique-americaine:reserve_federale → economie-entreprises:marches_actions (pont influence, ?)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "surveillance-espionnage:renseignement_etats",
+   "nom": "Renseignement d'État et lois de surveillance",
+   "distance": 3,
+   "familles": [
+    "actions",
+    "petrole"
+   ],
+   "recoupement": 2,
+   "series_collectees": [
+    "rss_matiere:interceptions"
+   ],
+   "niche": [
+    "rss_matiere"
+   ],
+   "premier_delai": null,
+   "rapide": false,
+   "rang": 4.5,
+   "chemins": [
+    [
+     "surveillance-espionnage:renseignement_etats → politique-americaine:congres (pont influence, ?)",
+     "politique-americaine:congres → politique-americaine:executif (relation, semaines à mois)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "surveillance-espionnage:renseignement_etats → politique-americaine:congres (pont influence, ?)",
+     "politique-americaine:congres → politique-americaine:executif (relation, semaines à mois)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
     ]
    ]
   },
@@ -2927,9 +3144,10 @@
    "nom": "Conflits et sécurité des approvisionnements",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 4,
+   "recoupement": 5,
    "series_collectees": [],
    "niche": [],
    "premier_delai": "heures à jours",
@@ -2943,12 +3161,108 @@
     ],
     [
      "energie-mondiale:conflits → energie-mondiale:transport (relation, heures à jours)",
-     "energie-mondiale:transport → energie-mondiale:prix (relation, jours)"
+     "energie-mondiale:transport → energie-mondiale:prix (relation, jours)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ],
     [
      "energie-mondiale:conflits → energie-mondiale:transport (relation, heures à jours)",
-     "energie-mondiale:transport → energie-mondiale:prix (relation, jours)",
-     "energie-mondiale:prix → inflation-mondiale:energie (pont meme, ?)"
+     "energie-mondiale:transport → energie-mondiale:prix (relation, jours)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "humain:amplification_algorithmique",
+   "nom": "Amplification algorithmique (peu de plateformes pour beaucoup de lecteurs)",
+   "distance": 2,
+   "familles": [
+    "actions",
+    "crypto",
+    "marche (nom)"
+   ],
+   "recoupement": 4,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": "jours",
+   "rapide": true,
+   "rang": 4.0,
+   "chemins": [
+    [
+     "humain:amplification_algorithmique → humain:disponibilite (relation, jours)",
+     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)"
+    ],
+    [
+     "humain:amplification_algorithmique → humain:disponibilite (relation, jours)",
+     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
+     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
+    ],
+    [
+     "humain:amplification_algorithmique → humain:disponibilite (relation, jours)",
+     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
+     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "humain:convergence_editoriale",
+   "nom": "Convergence éditoriale (peu de propriétaires pour beaucoup de titres)",
+   "distance": 2,
+   "familles": [
+    "actions",
+    "crypto",
+    "marche (nom)"
+   ],
+   "recoupement": 4,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": "jours",
+   "rapide": true,
+   "rang": 4.0,
+   "chemins": [
+    [
+     "humain:convergence_editoriale → humain:disponibilite (relation, jours)",
+     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)"
+    ],
+    [
+     "humain:convergence_editoriale → humain:disponibilite (relation, jours)",
+     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
+     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
+    ],
+    [
+     "humain:convergence_editoriale → humain:disponibilite (relation, jours)",
+     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
+     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "humain:marche_cognitif",
+   "nom": "Marché cognitif (offre d'information sans filtre, concurrence entre médias et entre croyances)",
+   "distance": 2,
+   "familles": [
+    "actions",
+    "crypto",
+    "marche (nom)"
+   ],
+   "recoupement": 4,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": "jours",
+   "rapide": true,
+   "rang": 4.0,
+   "chemins": [
+    [
+     "humain:marche_cognitif → humain:disponibilite (relation, jours)",
+     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)"
+    ],
+    [
+     "humain:marche_cognitif → humain:disponibilite (relation, jours)",
+     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
+     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
+    ],
+    [
+     "humain:marche_cognitif → humain:disponibilite (relation, jours)",
+     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
+     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
     ]
    ]
   },
@@ -3011,31 +3325,6 @@
      "transport-maritime:detroit_ormuz → ormuz:navigation (pont meme, ?)",
      "ormuz:navigation → ormuz:prix (relation, jours à semaines)",
      "ormuz:prix → inflation-mondiale:energie (pont meme, ?)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "calendriers-echeances:elections",
-   "nom": "Échéances électorales",
-   "distance": 3,
-   "familles": [
-    "petrole"
-   ],
-   "recoupement": 1,
-   "series_collectees": [
-    "elections:US"
-   ],
-   "niche": [
-    "elections"
-   ],
-   "premier_delai": null,
-   "rapide": false,
-   "rang": 4.0,
-   "chemins": [
-    [
-     "calendriers-echeances:elections → politique-americaine:elections (pont meme, ?)",
-     "politique-americaine:elections → politique-americaine:executif (relation, mois)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
     ]
    ]
   },
@@ -3142,6 +3431,41 @@
    ]
   },
   {
+   "compartiment": "inflation-mondiale:budget",
+   "nom": "Politique budgétaire",
+   "distance": 3,
+   "familles": [
+    "actions",
+    "marche (nom)",
+    "petrole"
+   ],
+   "recoupement": 3,
+   "series_collectees": [
+    "fred:DGS10"
+   ],
+   "niche": [],
+   "premier_delai": "mois",
+   "rapide": false,
+   "rang": 4.0,
+   "chemins": [
+    [
+     "inflation-mondiale:budget → inflation-mondiale:banques_centrales (relation, mois)",
+     "inflation-mondiale:banques_centrales → politique-americaine:reserve_federale (pont meme, ?)",
+     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
+    ],
+    [
+     "inflation-mondiale:budget → inflation-mondiale:banques_centrales (relation, mois)",
+     "inflation-mondiale:banques_centrales → economie-entreprises:defaillances (pont influence, ?)",
+     "economie-entreprises:defaillances → economie-entreprises:marches_actions (relation, mois)"
+    ],
+    [
+     "inflation-mondiale:budget → inflation-mondiale:banques_centrales (relation, mois)",
+     "inflation-mondiale:banques_centrales → inflation-mondiale:monnaies (relation, jours)",
+     "inflation-mondiale:monnaies → inflation-mondiale:energie (relation, jours à semaines)"
+    ]
+   ]
+  },
+  {
    "compartiment": "information-cyber:infrastructure",
    "nom": "Infrastructure physique d'internet",
    "distance": 3,
@@ -3189,33 +3513,6 @@
      "iran-nucleaire:negociations → iran-nucleaire:sanctions (relation, mois)",
      "iran-nucleaire:sanctions → energie-mondiale:decisions (pont influence, ?)",
      "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "migrations-demographie:migrations",
-   "nom": "Migrations",
-   "distance": 3,
-   "familles": [
-    "petrole"
-   ],
-   "recoupement": 1,
-   "series_collectees": [
-    "acaps_risques:UA",
-    "ucdp:Sudan"
-   ],
-   "niche": [
-    "acaps_risques",
-    "ucdp"
-   ],
-   "premier_delai": null,
-   "rapide": false,
-   "rang": 4.0,
-   "chemins": [
-    [
-     "migrations-demographie:migrations → politique-americaine:elections (pont influence, ?)",
-     "politique-americaine:elections → politique-americaine:executif (relation, mois)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
     ]
    ]
   },
@@ -3274,6 +3571,31 @@
    ]
   },
   {
+   "compartiment": "sciences-techniques:course_etats",
+   "nom": "Course entre États",
+   "distance": 3,
+   "familles": [
+    "actions"
+   ],
+   "recoupement": 1,
+   "series_collectees": [
+    "gestes:USA:CHN"
+   ],
+   "niche": [
+    "gestes"
+   ],
+   "premier_delai": "mois",
+   "rapide": false,
+   "rang": 4.0,
+   "chemins": [
+    [
+     "sciences-techniques:course_etats → sciences-techniques:capitaux (relation, mois)",
+     "sciences-techniques:capitaux → economie-entreprises:investissement_ia (pont meme, ?)",
+     "economie-entreprises:investissement_ia → economie-entreprises:marches_actions (relation, mois)"
+    ]
+   ]
+  },
+  {
    "compartiment": "sciences-techniques:ia",
    "nom": "Intelligence artificielle (modèles, laboratoires, produits)",
    "distance": 3,
@@ -3299,38 +3621,14 @@
    ]
   },
   {
-   "compartiment": "surveillance-espionnage:renseignement_etats",
-   "nom": "Renseignement d'État et lois de surveillance",
-   "distance": 3,
-   "familles": [
-    "petrole"
-   ],
-   "recoupement": 1,
-   "series_collectees": [
-    "rss_matiere:interceptions"
-   ],
-   "niche": [
-    "rss_matiere"
-   ],
-   "premier_delai": null,
-   "rapide": false,
-   "rang": 4.0,
-   "chemins": [
-    [
-     "surveillance-espionnage:renseignement_etats → politique-americaine:congres (pont influence, ?)",
-     "politique-americaine:congres → politique-americaine:executif (relation, semaines à mois)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
-    ]
-   ]
-  },
-  {
    "compartiment": "eau-moyen-orient:dessalement",
    "nom": "Dessalement",
    "distance": 1,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [],
    "niche": [],
    "premier_delai": null,
@@ -3347,7 +3645,8 @@
      "energie-mondiale:prix → dette-emergents:matieres_premieres (pont influence, ?)"
     ],
     [
-     "eau-moyen-orient:dessalement → energie-mondiale:prix (pont influence, ?)"
+     "eau-moyen-orient:dessalement → energie-mondiale:prix (pont influence, ?)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -3356,11 +3655,12 @@
    "nom": "Sanctions de l'Union (instrument)",
    "distance": 1,
    "familles": [
+    "actions",
     "crypto",
     "marche (nom)",
     "petrole"
    ],
-   "recoupement": 5,
+   "recoupement": 6,
    "series_collectees": [],
    "niche": [],
    "premier_delai": null,
@@ -3381,95 +3681,24 @@
    ]
   },
   {
-   "compartiment": "humain:amplification_algorithmique",
-   "nom": "Amplification algorithmique (peu de plateformes pour beaucoup de lecteurs)",
+   "compartiment": "sciences-techniques:capitaux",
+   "nom": "Capitaux et valorisations",
    "distance": 2,
    "familles": [
-    "crypto",
-    "marche (nom)"
+    "actions"
    ],
-   "recoupement": 3,
-   "series_collectees": [],
+   "recoupement": 1,
+   "series_collectees": [
+    "fred:DGS10"
+   ],
    "niche": [],
-   "premier_delai": "jours",
-   "rapide": true,
+   "premier_delai": null,
+   "rapide": false,
    "rang": 3.5,
    "chemins": [
     [
-     "humain:amplification_algorithmique → humain:disponibilite (relation, jours)",
-     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)"
-    ],
-    [
-     "humain:amplification_algorithmique → humain:disponibilite (relation, jours)",
-     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
-     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
-    ],
-    [
-     "humain:amplification_algorithmique → humain:disponibilite (relation, jours)",
-     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
-     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "humain:convergence_editoriale",
-   "nom": "Convergence éditoriale (peu de propriétaires pour beaucoup de titres)",
-   "distance": 2,
-   "familles": [
-    "crypto",
-    "marche (nom)"
-   ],
-   "recoupement": 3,
-   "series_collectees": [],
-   "niche": [],
-   "premier_delai": "jours",
-   "rapide": true,
-   "rang": 3.5,
-   "chemins": [
-    [
-     "humain:convergence_editoriale → humain:disponibilite (relation, jours)",
-     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)"
-    ],
-    [
-     "humain:convergence_editoriale → humain:disponibilite (relation, jours)",
-     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
-     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
-    ],
-    [
-     "humain:convergence_editoriale → humain:disponibilite (relation, jours)",
-     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
-     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "humain:marche_cognitif",
-   "nom": "Marché cognitif (offre d'information sans filtre, concurrence entre médias et entre croyances)",
-   "distance": 2,
-   "familles": [
-    "crypto",
-    "marche (nom)"
-   ],
-   "recoupement": 3,
-   "series_collectees": [],
-   "niche": [],
-   "premier_delai": "jours",
-   "rapide": true,
-   "rang": 3.5,
-   "chemins": [
-    [
-     "humain:marche_cognitif → humain:disponibilite (relation, jours)",
-     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)"
-    ],
-    [
-     "humain:marche_cognitif → humain:disponibilite (relation, jours)",
-     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
-     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
-    ],
-    [
-     "humain:marche_cognitif → humain:disponibilite (relation, jours)",
-     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
-     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
+     "sciences-techniques:capitaux → economie-entreprises:investissement_ia (pont meme, ?)",
+     "economie-entreprises:investissement_ia → economie-entreprises:marches_actions (relation, mois)"
     ]
    ]
   },
@@ -3533,35 +3762,6 @@
      "humain:croyances → calendriers-echeances:fetes (pont meme, ?)",
      "calendriers-echeances:fetes → energie-mondiale:demande (pont influence, ?)",
      "energie-mondiale:demande → energie-mondiale:prix (relation, mois)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "inflation-mondiale:budget",
-   "nom": "Politique budgétaire",
-   "distance": 3,
-   "familles": [
-    "marche (nom)",
-    "petrole"
-   ],
-   "recoupement": 2,
-   "series_collectees": [
-    "fred:DGS10"
-   ],
-   "niche": [],
-   "premier_delai": "mois",
-   "rapide": false,
-   "rang": 3.5,
-   "chemins": [
-    [
-     "inflation-mondiale:budget → inflation-mondiale:banques_centrales (relation, mois)",
-     "inflation-mondiale:banques_centrales → politique-americaine:reserve_federale (pont meme, ?)",
-     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
-    ],
-    [
-     "inflation-mondiale:budget → inflation-mondiale:banques_centrales (relation, mois)",
-     "inflation-mondiale:banques_centrales → inflation-mondiale:monnaies (relation, jours)",
-     "inflation-mondiale:monnaies → inflation-mondiale:energie (relation, jours à semaines)"
     ]
    ]
   },
@@ -3845,6 +4045,25 @@
    ]
   },
   {
+   "compartiment": "economie-entreprises:finance_entreprise",
+   "nom": "Finance d'entreprise",
+   "distance": 1,
+   "familles": [
+    "actions"
+   ],
+   "recoupement": 1,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": "jours",
+   "rapide": true,
+   "rang": 3.0,
+   "chemins": [
+    [
+     "economie-entreprises:finance_entreprise → economie-entreprises:marches_actions (relation, jours)"
+    ]
+   ]
+  },
+  {
    "compartiment": "afrique-subsaharienne:ressources",
    "nom": "Ressources du sous-sol (or, uranium, cobalt, coltan)",
    "distance": 2,
@@ -3879,9 +4098,10 @@
    "nom": "Japon (réarmement, gouvernement Takaichi)",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [],
    "niche": [],
    "premier_delai": null,
@@ -3899,7 +4119,8 @@
     ],
     [
      "asie-du-nord-est:japon → energie-mondiale:demande (pont influence, ?)",
-     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)"
+     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -3908,9 +4129,10 @@
    "nom": "Fêtes religieuses et jours fériés",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [],
    "niche": [],
    "premier_delai": null,
@@ -3928,7 +4150,8 @@
     ],
     [
      "calendriers-echeances:fetes → energie-mondiale:demande (pont influence, ?)",
-     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)"
+     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -3937,9 +4160,10 @@
    "nom": "Énergie et minerais",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 4,
+   "recoupement": 5,
    "series_collectees": [],
    "niche": [],
    "premier_delai": null,
@@ -3952,12 +4176,12 @@
     ],
     [
      "canada:energie_minerais_can → energie-mondiale:production (pont influence, ?)",
-     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)"
+     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ],
     [
      "canada:energie_minerais_can → energie-mondiale:production (pont influence, ?)",
-     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)",
-     "energie-mondiale:prix → inflation-mondiale:energie (pont meme, ?)"
+     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)"
     ]
    ]
   },
@@ -3966,9 +4190,10 @@
    "nom": "Tempêtes et pluies extrêmes",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 4,
+   "recoupement": 5,
    "series_collectees": [],
    "niche": [],
    "premier_delai": null,
@@ -3981,12 +4206,44 @@
     ],
     [
      "climat-extremes:tempetes → energie-mondiale:production (pont influence, ?)",
-     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)"
+     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ],
     [
      "climat-extremes:tempetes → energie-mondiale:production (pont influence, ?)",
-     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)",
-     "energie-mondiale:prix → inflation-mondiale:energie (pont meme, ?)"
+     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "dette-emergents:banques",
+   "nom": "Banques locales",
+   "distance": 2,
+   "familles": [
+    "actions",
+    "crypto",
+    "marche (nom)"
+   ],
+   "recoupement": 4,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": null,
+   "rapide": false,
+   "rang": 3.0,
+   "chemins": [
+    [
+     "dette-emergents:banques → crises-bancaires:depots (pont meme, ?)",
+     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)"
+    ],
+    [
+     "dette-emergents:banques → crises-bancaires:depots (pont meme, ?)",
+     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
+     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
+    ],
+    [
+     "dette-emergents:banques → crises-bancaires:depots (pont meme, ?)",
+     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
+     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
     ]
    ]
   },
@@ -3995,9 +4252,10 @@
    "nom": "Extraction (mines, pétrole, gaz)",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 4,
+   "recoupement": 5,
    "series_collectees": [],
    "niche": [],
    "premier_delai": null,
@@ -4010,12 +4268,12 @@
     ],
     [
      "economie-entreprises:extraction → energie-mondiale:production (pont meme, ?)",
-     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)"
+     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ],
     [
      "economie-entreprises:extraction → energie-mondiale:production (pont meme, ?)",
-     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)",
-     "energie-mondiale:prix → inflation-mondiale:energie (pont meme, ?)"
+     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)"
     ]
    ]
   },
@@ -4024,9 +4282,10 @@
    "nom": "Nucléaire civil",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [],
    "niche": [],
    "premier_delai": "mois",
@@ -4044,7 +4303,8 @@
     ],
     [
      "energie-mondiale:nucleaire_civil → energie-mondiale:demande (relation, mois)",
-     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)"
+     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -4053,9 +4313,10 @@
    "nom": "Émissions et accords climatiques",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 4,
+   "recoupement": 5,
    "series_collectees": [],
    "niche": [],
    "premier_delai": null,
@@ -4069,12 +4330,12 @@
     ],
     [
      "environnement-dechets:climat_politique → energie-mondiale:decisions (pont influence, ?)",
-     "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)"
+     "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ],
     [
      "environnement-dechets:climat_politique → energie-mondiale:decisions (pont influence, ?)",
-     "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)",
-     "energie-mondiale:prix → inflation-mondiale:energie (pont meme, ?)"
+     "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)"
     ]
    ]
   },
@@ -4083,9 +4344,10 @@
    "nom": "Demande (électrification, numérique et IA, défense)",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [],
    "niche": [],
    "premier_delai": null,
@@ -4103,7 +4365,8 @@
     ],
     [
      "minerais-critiques:demande → energie-mondiale:demande (pont influence, ?)",
-     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)"
+     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -4112,9 +4375,10 @@
    "nom": "Électricité nucléaire",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [],
    "niche": [],
    "premier_delai": null,
@@ -4132,7 +4396,8 @@
     ],
     [
      "nucleaire-radiologique:electricite → energie-mondiale:production (pont meme, ?)",
-     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)"
+     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -4141,9 +4406,10 @@
    "nom": "Barrages et irrigation",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 4,
+   "recoupement": 5,
    "series_collectees": [],
    "niche": [],
    "premier_delai": null,
@@ -4156,12 +4422,44 @@
     ],
     [
      "oceans-et-fleuves:barrages → energie-mondiale:production (pont influence, ?)",
-     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)"
+     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ],
     [
      "oceans-et-fleuves:barrages → energie-mondiale:production (pont influence, ?)",
-     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)",
-     "energie-mondiale:prix → inflation-mondiale:energie (pont meme, ?)"
+     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "psyche:emotions",
+   "nom": "Émotions",
+   "distance": 2,
+   "familles": [
+    "actions",
+    "crypto",
+    "marche (nom)"
+   ],
+   "recoupement": 4,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": null,
+   "rapide": false,
+   "rang": 3.0,
+   "chemins": [
+    [
+     "psyche:emotions → humain:disponibilite (pont influence, ?)",
+     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)"
+    ],
+    [
+     "psyche:emotions → humain:disponibilite (pont influence, ?)",
+     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
+     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
+    ],
+    [
+     "psyche:emotions → humain:disponibilite (pont influence, ?)",
+     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
+     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
     ]
    ]
   },
@@ -4170,9 +4468,10 @@
    "nom": "Électrification des véhicules",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [],
    "niche": [],
    "premier_delai": null,
@@ -4190,7 +4489,8 @@
     ],
     [
      "transports-villes:electrification → energie-mondiale:demande (pont influence, ?)",
-     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)"
+     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -4199,9 +4499,10 @@
    "nom": "Voitures, camions, trafic routier",
    "distance": 2,
    "familles": [
+    "actions",
     "petrole"
    ],
-   "recoupement": 6,
+   "recoupement": 7,
    "series_collectees": [],
    "niche": [],
    "premier_delai": null,
@@ -4219,7 +4520,8 @@
     ],
     [
      "transports-villes:route → energie-mondiale:demande (pont influence, ?)",
-     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)"
+     "energie-mondiale:demande → energie-mondiale:prix (relation, mois)",
+     "energie-mondiale:prix → economie-entreprises:marches_actions (pont influence, ?)"
     ]
    ]
   },
@@ -4357,12 +4659,37 @@
    ]
   },
   {
-   "compartiment": "dette-emergents:banques",
-   "nom": "Banques locales",
+   "compartiment": "migrations-demographie:natalite_vieillissement",
+   "nom": "Natalité et vieillissement",
+   "distance": 3,
+   "familles": [
+    "actions"
+   ],
+   "recoupement": 1,
+   "series_collectees": [
+    "wdi:monde:part65",
+    "wdi:monde:part0014"
+   ],
+   "niche": [],
+   "premier_delai": null,
+   "rapide": false,
+   "rang": 3.0,
+   "chemins": [
+    [
+     "migrations-demographie:natalite_vieillissement → economie-entreprises:conjoncture (pont influence, ?)",
+     "economie-entreprises:conjoncture → economie-entreprises:defaillances (relation, trimestres)",
+     "economie-entreprises:defaillances → economie-entreprises:marches_actions (relation, mois)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "arctique:groenland",
+   "nom": "Groenland",
    "distance": 2,
    "familles": [
-    "crypto",
-    "marche (nom)"
+    "actions",
+    "marche (nom)",
+    "petrole"
    ],
    "recoupement": 3,
    "series_collectees": [],
@@ -4372,18 +4699,48 @@
    "rang": 2.5,
    "chemins": [
     [
-     "dette-emergents:banques → crises-bancaires:depots (pont meme, ?)",
-     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)"
+     "arctique:groenland → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → politique-americaine:reserve_federale (relation, semaines à mois)",
+     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
     ],
     [
-     "dette-emergents:banques → crises-bancaires:depots (pont meme, ?)",
-     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
-     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
+     "arctique:groenland → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
     ],
     [
-     "dette-emergents:banques → crises-bancaires:depots (pont meme, ?)",
-     "crises-bancaires:depots → crises-bancaires:marches (relation, jours)",
-     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
+     "arctique:groenland → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "dirigeants-elus:executifs",
+   "nom": "Chefs d'État et de gouvernement",
+   "distance": 2,
+   "familles": [
+    "actions",
+    "marche (nom)",
+    "petrole"
+   ],
+   "recoupement": 3,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": null,
+   "rapide": false,
+   "rang": 2.5,
+   "chemins": [
+    [
+     "dirigeants-elus:executifs → politique-americaine:executif (pont meme, ?)",
+     "politique-americaine:executif → politique-americaine:reserve_federale (relation, semaines à mois)",
+     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
+    ],
+    [
+     "dirigeants-elus:executifs → politique-americaine:executif (pont meme, ?)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "dirigeants-elus:executifs → politique-americaine:executif (pont meme, ?)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
     ]
    ]
   },
@@ -4420,12 +4777,13 @@
    ]
   },
   {
-   "compartiment": "psyche:emotions",
-   "nom": "Émotions",
+   "compartiment": "information-cyber:langage_performatif",
+   "nom": "Langage performatif (dire, c'est faire)",
    "distance": 2,
    "familles": [
-    "crypto",
-    "marche (nom)"
+    "actions",
+    "marche (nom)",
+    "petrole"
    ],
    "recoupement": 3,
    "series_collectees": [],
@@ -4435,18 +4793,48 @@
    "rang": 2.5,
    "chemins": [
     [
-     "psyche:emotions → humain:disponibilite (pont influence, ?)",
-     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)"
+     "information-cyber:langage_performatif → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → politique-americaine:reserve_federale (relation, semaines à mois)",
+     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
     ],
     [
-     "psyche:emotions → humain:disponibilite (pont influence, ?)",
-     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
-     "crises-bancaires:marches → crises-bancaires:cryptomonnaies (relation, jours)"
+     "information-cyber:langage_performatif → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
     ],
     [
-     "psyche:emotions → humain:disponibilite (pont influence, ?)",
-     "humain:disponibilite → crises-bancaires:marches (pont influence, ?)",
-     "crises-bancaires:marches → crises-bancaires:seuils_de_prix (relation, jours)"
+     "information-cyber:langage_performatif → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "information-cyber:politiques_anti_desinformation",
+   "nom": "Politiques de lutte contre la désinformation (lois, agences, régulation)",
+   "distance": 2,
+   "familles": [
+    "actions",
+    "marche (nom)",
+    "petrole"
+   ],
+   "recoupement": 3,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": null,
+   "rapide": false,
+   "rang": 2.5,
+   "chemins": [
+    [
+     "information-cyber:politiques_anti_desinformation → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → politique-americaine:reserve_federale (relation, semaines à mois)",
+     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
+    ],
+    [
+     "information-cyber:politiques_anti_desinformation → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "information-cyber:politiques_anti_desinformation → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
     ]
    ]
   },
@@ -4511,6 +4899,38 @@
     [
      "transport-maritime:droit → russie-ukraine:sanctions (pont meme, ?)",
      "russie-ukraine:sanctions → russie-ukraine:economie_russe (relation, mois à années)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "amerique-latine:usa_chine_latam",
+   "nom": "États-Unis et Chine sur le continent",
+   "distance": 3,
+   "familles": [
+    "actions",
+    "petrole"
+   ],
+   "recoupement": 4,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": "mois",
+   "rapide": false,
+   "rang": 2.5,
+   "chemins": [
+    [
+     "amerique-latine:usa_chine_latam → amerique-latine:venezuela (relation, mois)",
+     "amerique-latine:venezuela → energie-mondiale:production (pont influence, ?)",
+     "energie-mondiale:production → dette-emergents:matieres_premieres (pont influence, ?)"
+    ],
+    [
+     "amerique-latine:usa_chine_latam → amerique-latine:venezuela (relation, mois)",
+     "amerique-latine:venezuela → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "amerique-latine:usa_chine_latam → amerique-latine:venezuela (relation, mois)",
+     "amerique-latine:venezuela → energie-mondiale:production (pont influence, ?)",
+     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)"
     ]
    ]
   },
@@ -4603,6 +5023,33 @@
    ]
   },
   {
+   "compartiment": "politique-americaine:etats_federes",
+   "nom": "États fédérés",
+   "distance": 3,
+   "familles": [
+    "actions",
+    "petrole"
+   ],
+   "recoupement": 2,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": "jours à semaines",
+   "rapide": true,
+   "rang": 2.5,
+   "chemins": [
+    [
+     "politique-americaine:etats_federes → politique-americaine:tribunaux (relation, jours à semaines)",
+     "politique-americaine:tribunaux → politique-americaine:executif (relation, jours à mois)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "politique-americaine:etats_federes → politique-americaine:tribunaux (relation, jours à semaines)",
+     "politique-americaine:tribunaux → politique-americaine:executif (relation, jours à mois)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
+    ]
+   ]
+  },
+  {
    "compartiment": "transport-maritime:climat",
    "nom": "Climat et eau des canaux",
    "distance": 3,
@@ -4653,54 +5100,40 @@
    ]
   },
   {
-   "compartiment": "arctique:groenland",
-   "nom": "Groenland",
-   "distance": 2,
+   "compartiment": "economie-entreprises:defaillances",
+   "nom": "Défaillances d'entreprises",
+   "distance": 1,
    "familles": [
-    "marche (nom)",
-    "petrole"
+    "actions"
    ],
-   "recoupement": 2,
+   "recoupement": 1,
    "series_collectees": [],
    "niche": [],
-   "premier_delai": null,
+   "premier_delai": "mois",
    "rapide": false,
    "rang": 2.0,
    "chemins": [
     [
-     "arctique:groenland → politique-americaine:executif (pont influence, ?)",
-     "politique-americaine:executif → politique-americaine:reserve_federale (relation, semaines à mois)",
-     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
-    ],
-    [
-     "arctique:groenland → politique-americaine:executif (pont influence, ?)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
+     "economie-entreprises:defaillances → economie-entreprises:marches_actions (relation, mois)"
     ]
    ]
   },
   {
-   "compartiment": "dirigeants-elus:executifs",
-   "nom": "Chefs d'État et de gouvernement",
-   "distance": 2,
+   "compartiment": "economie-entreprises:investissement_ia",
+   "nom": "Investissement dans l'IA et les centres de données",
+   "distance": 1,
    "familles": [
-    "marche (nom)",
-    "petrole"
+    "actions"
    ],
-   "recoupement": 2,
+   "recoupement": 1,
    "series_collectees": [],
    "niche": [],
-   "premier_delai": null,
+   "premier_delai": "mois",
    "rapide": false,
    "rang": 2.0,
    "chemins": [
     [
-     "dirigeants-elus:executifs → politique-americaine:executif (pont meme, ?)",
-     "politique-americaine:executif → politique-americaine:reserve_federale (relation, semaines à mois)",
-     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
-    ],
-    [
-     "dirigeants-elus:executifs → politique-americaine:executif (pont meme, ?)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
+     "economie-entreprises:investissement_ia → economie-entreprises:marches_actions (relation, mois)"
     ]
    ]
   },
@@ -4726,89 +5159,6 @@
      "flux-mondiaux:corridor_imec → transport-maritime:detroit_ormuz (pont influence, ?)",
      "transport-maritime:detroit_ormuz → ormuz:navigation (pont meme, ?)",
      "ormuz:navigation → ormuz:prix (relation, jours à semaines)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "information-cyber:langage_performatif",
-   "nom": "Langage performatif (dire, c'est faire)",
-   "distance": 2,
-   "familles": [
-    "marche (nom)",
-    "petrole"
-   ],
-   "recoupement": 2,
-   "series_collectees": [],
-   "niche": [],
-   "premier_delai": null,
-   "rapide": false,
-   "rang": 2.0,
-   "chemins": [
-    [
-     "information-cyber:langage_performatif → politique-americaine:executif (pont influence, ?)",
-     "politique-americaine:executif → politique-americaine:reserve_federale (relation, semaines à mois)",
-     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
-    ],
-    [
-     "information-cyber:langage_performatif → politique-americaine:executif (pont influence, ?)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "information-cyber:politiques_anti_desinformation",
-   "nom": "Politiques de lutte contre la désinformation (lois, agences, régulation)",
-   "distance": 2,
-   "familles": [
-    "marche (nom)",
-    "petrole"
-   ],
-   "recoupement": 2,
-   "series_collectees": [],
-   "niche": [],
-   "premier_delai": null,
-   "rapide": false,
-   "rang": 2.0,
-   "chemins": [
-    [
-     "information-cyber:politiques_anti_desinformation → politique-americaine:executif (pont influence, ?)",
-     "politique-americaine:executif → politique-americaine:reserve_federale (relation, semaines à mois)",
-     "politique-americaine:reserve_federale → crises-bancaires:marches (pont influence, ?)"
-    ],
-    [
-     "information-cyber:politiques_anti_desinformation → politique-americaine:executif (pont influence, ?)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "amerique-latine:usa_chine_latam",
-   "nom": "États-Unis et Chine sur le continent",
-   "distance": 3,
-   "familles": [
-    "petrole"
-   ],
-   "recoupement": 3,
-   "series_collectees": [],
-   "niche": [],
-   "premier_delai": "mois",
-   "rapide": false,
-   "rang": 2.0,
-   "chemins": [
-    [
-     "amerique-latine:usa_chine_latam → amerique-latine:venezuela (relation, mois)",
-     "amerique-latine:venezuela → energie-mondiale:production (pont influence, ?)",
-     "energie-mondiale:production → dette-emergents:matieres_premieres (pont influence, ?)"
-    ],
-    [
-     "amerique-latine:usa_chine_latam → amerique-latine:venezuela (relation, mois)",
-     "amerique-latine:venezuela → energie-mondiale:production (pont influence, ?)",
-     "energie-mondiale:production → energie-mondiale:prix (relation, semaines à mois)"
-    ],
-    [
-     "amerique-latine:usa_chine_latam → amerique-latine:venezuela (relation, mois)",
-     "amerique-latine:venezuela → politique-americaine:executif (pont influence, ?)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
     ]
    ]
   },
@@ -4840,6 +5190,38 @@
      "asie-du-nord-est:chine_japon → asie-du-nord-est:japon (relation, années)",
      "asie-du-nord-est:japon → energie-mondiale:demande (pont influence, ?)",
      "energie-mondiale:demande → rivalite-sino-americaine:energie (pont meme, ?)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "calendriers-echeances:dates_limites",
+   "nom": "Dates limites des questions (convention)",
+   "distance": 3,
+   "familles": [
+    "actions",
+    "petrole"
+   ],
+   "recoupement": 3,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": null,
+   "rapide": false,
+   "rang": 2.0,
+   "chemins": [
+    [
+     "calendriers-echeances:dates_limites → humain:agenda (pont influence, ?)",
+     "humain:agenda → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "calendriers-echeances:dates_limites → humain:agenda (pont influence, ?)",
+     "humain:agenda → energie-mondiale:decisions (pont influence, ?)",
+     "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)"
+    ],
+    [
+     "calendriers-echeances:dates_limites → humain:agenda (pont influence, ?)",
+     "humain:agenda → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
     ]
    ]
   },
@@ -5032,6 +5414,38 @@
    ]
   },
   {
+   "compartiment": "humain:reseaux_discrets",
+   "nom": "Réseaux discrets à pignon sur rue (sociétés initiatiques, clubs d'influence) — EN OMBRE",
+   "distance": 3,
+   "familles": [
+    "actions",
+    "petrole"
+   ],
+   "recoupement": 3,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": "mois",
+   "rapide": false,
+   "rang": 2.0,
+   "chemins": [
+    [
+     "humain:reseaux_discrets → humain:agenda (relation, mois)",
+     "humain:agenda → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "humain:reseaux_discrets → humain:agenda (relation, mois)",
+     "humain:agenda → energie-mondiale:decisions (pont influence, ?)",
+     "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)"
+    ],
+    [
+     "humain:reseaux_discrets → humain:agenda (relation, mois)",
+     "humain:agenda → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
+    ]
+   ]
+  },
+  {
    "compartiment": "infrastructures-critiques:eau_refroidissement",
    "nom": "Eau de refroidissement et de production",
    "distance": 3,
@@ -5049,6 +5463,38 @@
      "infrastructures-critiques:eau_refroidissement → infrastructures-critiques:reseaux (relation, jours)",
      "infrastructures-critiques:reseaux → eau-moyen-orient:dessalement (pont influence, ?)",
      "eau-moyen-orient:dessalement → energie-mondiale:prix (pont influence, ?)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "medias-diffusion:television",
+   "nom": "Télévision",
+   "distance": 3,
+   "familles": [
+    "actions",
+    "petrole"
+   ],
+   "recoupement": 3,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": null,
+   "rapide": false,
+   "rang": 2.0,
+   "chemins": [
+    [
+     "medias-diffusion:television → humain:agenda (pont influence, ?)",
+     "humain:agenda → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "medias-diffusion:television → humain:agenda (pont influence, ?)",
+     "humain:agenda → energie-mondiale:decisions (pont influence, ?)",
+     "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)"
+    ],
+    [
+     "medias-diffusion:television → humain:agenda (pont influence, ?)",
+     "humain:agenda → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
     ]
    ]
   },
@@ -5115,27 +5561,6 @@
    ]
   },
   {
-   "compartiment": "politique-americaine:etats_federes",
-   "nom": "États fédérés",
-   "distance": 3,
-   "familles": [
-    "petrole"
-   ],
-   "recoupement": 1,
-   "series_collectees": [],
-   "niche": [],
-   "premier_delai": "jours à semaines",
-   "rapide": true,
-   "rang": 2.0,
-   "chemins": [
-    [
-     "politique-americaine:etats_federes → politique-americaine:tribunaux (relation, jours à semaines)",
-     "politique-americaine:tribunaux → politique-americaine:executif (relation, jours à mois)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
-    ]
-   ]
-  },
-  {
    "compartiment": "rivalite-sino-americaine:economie_chine",
    "nom": "Économie chinoise exposée",
    "distance": 3,
@@ -5163,6 +5588,27 @@
      "rivalite-sino-americaine:economie_chine → rivalite-sino-americaine:diplomatie (relation, mois)",
      "rivalite-sino-americaine:diplomatie → rivalite-sino-americaine:taiwan (relation, semaines)",
      "rivalite-sino-americaine:taiwan → rivalite-sino-americaine:energie (relation, jours)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "sciences-techniques:attentes",
+   "nom": "Attentes et engouement",
+   "distance": 3,
+   "familles": [
+    "actions"
+   ],
+   "recoupement": 1,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": "semaines",
+   "rapide": true,
+   "rang": 2.0,
+   "chemins": [
+    [
+     "sciences-techniques:attentes → sciences-techniques:capitaux (relation, semaines)",
+     "sciences-techniques:capitaux → economie-entreprises:investissement_ia (pont meme, ?)",
+     "economie-entreprises:investissement_ia → economie-entreprises:marches_actions (relation, mois)"
     ]
    ]
   },
@@ -5249,6 +5695,26 @@
    ]
   },
   {
+   "compartiment": "economie-entreprises:conjoncture",
+   "nom": "Conjoncture générale",
+   "distance": 2,
+   "familles": [
+    "actions"
+   ],
+   "recoupement": 1,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": "trimestres",
+   "rapide": false,
+   "rang": 1.5,
+   "chemins": [
+    [
+     "economie-entreprises:conjoncture → economie-entreprises:defaillances (relation, trimestres)",
+     "economie-entreprises:defaillances → economie-entreprises:marches_actions (relation, mois)"
+    ]
+   ]
+  },
+  {
    "compartiment": "rivalite-sino-americaine:atomique",
    "nom": "Dissuasion nucléaire (niveau institutionnel)",
    "distance": 2,
@@ -5265,6 +5731,53 @@
     [
      "rivalite-sino-americaine:atomique → rivalite-sino-americaine:taiwan (relation, permanent)",
      "rivalite-sino-americaine:taiwan → rivalite-sino-americaine:energie (relation, jours)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "sciences-techniques:gouvernance_labos",
+   "nom": "Statut et gouvernance des laboratoires (structure, introduction en bourse)",
+   "distance": 2,
+   "familles": [
+    "actions"
+   ],
+   "recoupement": 1,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": null,
+   "rapide": false,
+   "rang": 1.5,
+   "chemins": [
+    [
+     "sciences-techniques:gouvernance_labos → economie-entreprises:finance_entreprise (pont influence, ?)",
+     "economie-entreprises:finance_entreprise → economie-entreprises:marches_actions (relation, jours)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "arctique:ressources_arctique",
+   "nom": "Ressources (gaz, minerais, pêche)",
+   "distance": 3,
+   "familles": [
+    "actions",
+    "petrole"
+   ],
+   "recoupement": 2,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": "années",
+   "rapide": false,
+   "rang": 1.5,
+   "chemins": [
+    [
+     "arctique:ressources_arctique → arctique:groenland (relation, années)",
+     "arctique:groenland → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "arctique:ressources_arctique → arctique:groenland (relation, années)",
+     "arctique:groenland → politique-americaine:executif (pont influence, ?)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
     ]
    ]
   },
@@ -5296,32 +5809,6 @@
    ]
   },
   {
-   "compartiment": "calendriers-echeances:dates_limites",
-   "nom": "Dates limites des questions (convention)",
-   "distance": 3,
-   "familles": [
-    "petrole"
-   ],
-   "recoupement": 2,
-   "series_collectees": [],
-   "niche": [],
-   "premier_delai": null,
-   "rapide": false,
-   "rang": 1.5,
-   "chemins": [
-    [
-     "calendriers-echeances:dates_limites → humain:agenda (pont influence, ?)",
-     "humain:agenda → energie-mondiale:decisions (pont influence, ?)",
-     "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)"
-    ],
-    [
-     "calendriers-echeances:dates_limites → humain:agenda (pont influence, ?)",
-     "humain:agenda → politique-americaine:executif (pont influence, ?)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
-    ]
-   ]
-  },
-  {
    "compartiment": "corruption:grande_corruption",
    "nom": "Grande corruption et captation de l'État",
    "distance": 3,
@@ -5348,27 +5835,28 @@
    ]
   },
   {
-   "compartiment": "humain:reseaux_discrets",
-   "nom": "Réseaux discrets à pignon sur rue (sociétés initiatiques, clubs d'influence) — EN OMBRE",
+   "compartiment": "dirigeants-elus:entourage",
+   "nom": "Entourage (conseillers, famille au pouvoir, cercles)",
    "distance": 3,
    "familles": [
+    "actions",
     "petrole"
    ],
    "recoupement": 2,
    "series_collectees": [],
    "niche": [],
-   "premier_delai": "mois",
+   "premier_delai": null,
    "rapide": false,
    "rang": 1.5,
    "chemins": [
     [
-     "humain:reseaux_discrets → humain:agenda (relation, mois)",
-     "humain:agenda → energie-mondiale:decisions (pont influence, ?)",
-     "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)"
+     "dirigeants-elus:entourage → politique-americaine:entourage (pont meme, ?)",
+     "politique-americaine:entourage → politique-americaine:executif (relation, semaines)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
     ],
     [
-     "humain:reseaux_discrets → humain:agenda (relation, mois)",
-     "humain:agenda → politique-americaine:executif (pont influence, ?)",
+     "dirigeants-elus:entourage → politique-americaine:entourage (pont meme, ?)",
+     "politique-americaine:entourage → politique-americaine:executif (relation, semaines)",
      "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
     ]
    ]
@@ -5400,32 +5888,6 @@
    ]
   },
   {
-   "compartiment": "medias-diffusion:television",
-   "nom": "Télévision",
-   "distance": 3,
-   "familles": [
-    "petrole"
-   ],
-   "recoupement": 2,
-   "series_collectees": [],
-   "niche": [],
-   "premier_delai": null,
-   "rapide": false,
-   "rang": 1.5,
-   "chemins": [
-    [
-     "medias-diffusion:television → humain:agenda (pont influence, ?)",
-     "humain:agenda → energie-mondiale:decisions (pont influence, ?)",
-     "energie-mondiale:decisions → energie-mondiale:prix (relation, jours)"
-    ],
-    [
-     "medias-diffusion:television → humain:agenda (pont influence, ?)",
-     "humain:agenda → politique-americaine:executif (pont influence, ?)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
-    ]
-   ]
-  },
-  {
    "compartiment": "nucleaire-radiologique:recits",
    "nom": "Récits et peur",
    "distance": 3,
@@ -5452,6 +5914,60 @@
    ]
   },
   {
+   "compartiment": "politique-americaine:regles_electorales",
+   "nom": "Règles électorales et découpages (convention)",
+   "distance": 3,
+   "familles": [
+    "actions",
+    "petrole"
+   ],
+   "recoupement": 2,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": "années",
+   "rapide": false,
+   "rang": 1.5,
+   "chemins": [
+    [
+     "politique-americaine:regles_electorales → politique-americaine:elections (relation, années)",
+     "politique-americaine:elections → politique-americaine:executif (relation, mois)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "politique-americaine:regles_electorales → politique-americaine:elections (relation, années)",
+     "politique-americaine:elections → politique-americaine:executif (relation, mois)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "politique-interieure:dirigeants",
+   "nom": "Dirigeants et élus (rôle public)",
+   "distance": 3,
+   "familles": [
+    "actions",
+    "petrole"
+   ],
+   "recoupement": 2,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": null,
+   "rapide": false,
+   "rang": 1.5,
+   "chemins": [
+    [
+     "politique-interieure:dirigeants → dirigeants-elus:executifs (pont meme, ?)",
+     "dirigeants-elus:executifs → politique-americaine:executif (pont meme, ?)",
+     "politique-americaine:executif → economie-entreprises:marches_actions (pont influence, ?)"
+    ],
+    [
+     "politique-interieure:dirigeants → dirigeants-elus:executifs (pont meme, ?)",
+     "dirigeants-elus:executifs → politique-americaine:executif (pont meme, ?)",
+     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
+    ]
+   ]
+  },
+  {
    "compartiment": "antarctique:presences",
    "nom": "Stations et présences (Chine, Russie)",
    "distance": 3,
@@ -5469,27 +5985,6 @@
      "antarctique:presences → rivalite-sino-americaine:alliances (pont influence, ?)",
      "rivalite-sino-americaine:alliances → rivalite-sino-americaine:taiwan (relation, mois)",
      "rivalite-sino-americaine:taiwan → rivalite-sino-americaine:energie (relation, jours)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "arctique:ressources_arctique",
-   "nom": "Ressources (gaz, minerais, pêche)",
-   "distance": 3,
-   "familles": [
-    "petrole"
-   ],
-   "recoupement": 1,
-   "series_collectees": [],
-   "niche": [],
-   "premier_delai": "années",
-   "rapide": false,
-   "rang": 1.0,
-   "chemins": [
-    [
-     "arctique:ressources_arctique → arctique:groenland (relation, années)",
-     "arctique:groenland → politique-americaine:executif (pont influence, ?)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
     ]
    ]
   },
@@ -5641,23 +6136,44 @@
    ]
   },
   {
-   "compartiment": "dirigeants-elus:entourage",
-   "nom": "Entourage (conseillers, famille au pouvoir, cercles)",
+   "compartiment": "economie-entreprises:industrie_manufacturiere",
+   "nom": "Industrie manufacturière et construction",
    "distance": 3,
    "familles": [
-    "petrole"
+    "actions"
    ],
    "recoupement": 1,
    "series_collectees": [],
    "niche": [],
-   "premier_delai": null,
+   "premier_delai": "trimestres",
    "rapide": false,
    "rang": 1.0,
    "chemins": [
     [
-     "dirigeants-elus:entourage → politique-americaine:entourage (pont meme, ?)",
-     "politique-americaine:entourage → politique-americaine:executif (relation, semaines)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
+     "economie-entreprises:industrie_manufacturiere → economie-entreprises:conjoncture (relation, trimestres)",
+     "economie-entreprises:conjoncture → economie-entreprises:defaillances (relation, trimestres)",
+     "economie-entreprises:defaillances → economie-entreprises:marches_actions (relation, mois)"
+    ]
+   ]
+  },
+  {
+   "compartiment": "economie-entreprises:services",
+   "nom": "Services (secteur tertiaire)",
+   "distance": 3,
+   "familles": [
+    "actions"
+   ],
+   "recoupement": 1,
+   "series_collectees": [],
+   "niche": [],
+   "premier_delai": "trimestres",
+   "rapide": false,
+   "rang": 1.0,
+   "chemins": [
+    [
+     "economie-entreprises:services → economie-entreprises:conjoncture (relation, trimestres)",
+     "economie-entreprises:conjoncture → economie-entreprises:defaillances (relation, trimestres)",
+     "economie-entreprises:defaillances → economie-entreprises:marches_actions (relation, mois)"
     ]
    ]
   },
@@ -6082,48 +6598,6 @@
    ]
   },
   {
-   "compartiment": "politique-americaine:regles_electorales",
-   "nom": "Règles électorales et découpages (convention)",
-   "distance": 3,
-   "familles": [
-    "petrole"
-   ],
-   "recoupement": 1,
-   "series_collectees": [],
-   "niche": [],
-   "premier_delai": "années",
-   "rapide": false,
-   "rang": 1.0,
-   "chemins": [
-    [
-     "politique-americaine:regles_electorales → politique-americaine:elections (relation, années)",
-     "politique-americaine:elections → politique-americaine:executif (relation, mois)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
-    ]
-   ]
-  },
-  {
-   "compartiment": "politique-interieure:dirigeants",
-   "nom": "Dirigeants et élus (rôle public)",
-   "distance": 3,
-   "familles": [
-    "petrole"
-   ],
-   "recoupement": 1,
-   "series_collectees": [],
-   "niche": [],
-   "premier_delai": null,
-   "rapide": false,
-   "rang": 1.0,
-   "chemins": [
-    [
-     "politique-interieure:dirigeants → dirigeants-elus:executifs (pont meme, ?)",
-     "dirigeants-elus:executifs → politique-americaine:executif (pont meme, ?)",
-     "politique-americaine:executif → politique-americaine:energie (relation, semaines)"
-    ]
-   ]
-  },
-  {
    "compartiment": "psyche:inconscient_defenses",
    "nom": "Inconscient et mécanismes de défense",
    "distance": 3,
@@ -6230,10 +6704,10 @@
   }
  ],
  "bilan": {
-  "cibles": 13,
-  "compartiments_en_amont": 215,
-  "avec_serie_collectee": 102,
-  "avec_serie_niche": 86,
-  "rapides": 73
+  "cibles": 14,
+  "compartiments_en_amont": 226,
+  "avec_serie_collectee": 105,
+  "avec_serie_niche": 87,
+  "rapides": 75
  }
 }

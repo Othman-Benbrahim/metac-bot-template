@@ -218,6 +218,39 @@ compartiments:
   traces:
   - source: OMC, statistiques du commerce (données publiques)
     statut: a_brancher
+- id: marches_actions
+  nom: Marchés d'actions (indices et amplitude des mouvements)
+  organisation: economie
+  elements:
+  - indices américains suivis par la brique des seuils de prix (S&P 500, Nasdaq Composite, Dow Jones)
+  - 'ajouté le 2026-12-11 (exploration « amont des marchés », validée par l''auteur à 2 h 03) : la carte n''avait aucun
+    compartiment pour les actions ; ses causes connues y sont reliées, toutes déclarées, non mesurées'
+  niveau:
+    espace: monde
+    temps: jours
+    vitesse: heures
+    taille: macro
+  traces:
+  - source: FRED, S&P 500 quotidien
+    statut: collecte
+    fichier: collecte_fred.py
+    adaptateur: fred:SP500
+  - source: FRED, Nasdaq Composite quotidien
+    statut: collecte
+    fichier: collecte_fred.py
+    adaptateur: fred:NASDAQCOM
+  - source: FRED, Dow Jones quotidien
+    statut: collecte
+    fichier: collecte_fred.py
+    adaptateur: fred:DJIA
+  - source: FRED, pente de la courbe des taux (10 ans moins 3 mois) ; inversion avant les récessions (Estrella et Mishkin, 1998)
+    statut: collecte
+    fichier: collecte_fred.py
+    adaptateur: fred:T10Y3M
+  - source: FRED, écart de crédit des entreprises notées Baa sur le Trésor à 10 ans (Gilchrist et Zakrajšek, 2012)
+    statut: collecte
+    fichier: collecte_fred.py
+    adaptateur: fred:BAA10Y
 relations:
 - de: agriculture
   fondement: lien
@@ -355,6 +388,36 @@ relations:
   coupure: inconnue
   statut: a_verifier
   texte: la conjoncture porte la consommation et l'immobilier
+- de: finance_entreprise
+  fondement: causalite_sociale
+  vers: marches_actions
+  effet: +
+  delai: jours
+  force: moyenne
+  coupure: inconnue
+  statut: a_verifier
+  source: littérature des annonces de résultats ; brique « résultats d'entreprises » du bot (EDGAR)
+  texte: des résultats au-dessus des attentes font monter le titre et l'indice (publications trimestrielles)
+- de: defaillances
+  fondement: causalite_sociale
+  vers: marches_actions
+  effet: '-'
+  delai: mois
+  force: faible
+  coupure: inconnue
+  statut: a_verifier
+  source: à sourcer
+  texte: une vague de défaillances fait baisser les actions et augmente l'amplitude des mouvements
+- de: investissement_ia
+  fondement: causalite_sociale
+  vers: marches_actions
+  effet: +
+  delai: mois
+  force: moyenne
+  coupure: inconnue
+  statut: a_verifier
+  source: constat de structure, à sourcer
+  texte: quelques très grandes entreprises liées à l'IA pèsent lourd dans les indices ; cette concentration amplifie les mouvements
 ponts:
 - depuis: agriculture
   vers: alimentation-mondiale:cultures
