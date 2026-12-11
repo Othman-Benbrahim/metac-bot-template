@@ -56,3 +56,21 @@ Procédure proposée puis validée par l'auteur le 2026-12-11 à 16 h 23 (« Oui
   semaine ; ceux de plus d'un mois passent dans les archives numérotées en bas de page.
 - Rythme : un lot par semaine sur le serveur (dimanche, 5 h 17 UTC, après les micro-hypothèses).
 - Code : hypotheses_actualite.py ; installation du petit modèle : serveur/petit_modele.sh.
+
+## Ajouts validés par l'auteur le 2026-12-11 à 16 h 43 (avant tout lot réel)
+Constat de l'essai (faux modèle, données locales, sans verdict) : beaucoup de lignes grises (séries commencées après
+2022, donc sans période de découverte) et 16 sujets sur 40 seulement rattachés à la carte.
+1. Sortie des lignes grises « série trop récente » :
+   a. le chercheur de mesure (agent des micro-hypothèses) cherche en priorité, pour ces compartiments, une série publique
+      qui remonte avant 2022 ;
+   b. à défaut, coupure propre à la paire : l'historique commun est coupé en deux moitiés égales (découverte, puis
+      confirmation), au moins 24 couples de chaque côté ; le tableau marque ces lignes « coupure propre » (test plus
+      faible). Chaque ligne grise affiche sa sortie : « série plus ancienne cherchée » ou « testable le … ».
+2. Table famille → compartiment : écrite une fois par le petit modèle, comme les gabarits (une famille de sujet
+   — élection, sommet, banque centrale… — vers les compartiments de la carte qui la couvrent), vérifiée par Python, puis
+   appliquée mécaniquement avant le rattachement par mots.
+3. Fichier hebdomadaire des propositions de catégories (téléchargeable sur la page, archivé comme le fichier des
+   vertes) : sujets non rattachés qui reviennent (au moins 2 semaines en pic sur 4) ; le petit modèle propose une
+   fiche, un nom de compartiment et une série publique possible. Rien n'entre dans la carte sans l'accord de l'auteur.
+4. Ajout de l'auteur : les fichiers téléchargeables donnent aussi les pistes de sources proposées, quand il y en a et
+   qu'elles sont exploitables (publiques, gratuites, conformes aux règles de l'auteur sur les sources).
