@@ -1,0 +1,32 @@
+import hypotheses_actualite as ha
+
+
+def test_valider_gabarit_garde_les_cibles_connues():
+    rep = {"cibles": [{"id": "a:x", "sens": "+"}, {"id": "a:x", "sens": "-"}, {"id": "b:y", "sens": "−"},
+                      {"id": "inconnu:z", "sens": "+"}, {"id": "c:w", "sens": "monte"}, "rien"]}
+    assert ha.valider_gabarit(rep, {"a:x", "b:y", "c:w"}) == [
+        {"id": "a:x", "sens": "+"}, {"id": "b:y", "sens": "-"}, {"id": "c:w", "sens": "?"}]
+    assert ha.valider_gabarit({}, {"a:x"}) == []
+
+
+def test_rattacher_theme_et_mots():
+    noeuds = {"f:banques": {"nom": "Banques centrales", "theme": "f", "acteurs": [{"nom": "Federal Reserve (Fed)"}]},
+              "f:pluie": {"nom": "Pluie", "theme": "f", "acteurs": []}}
+    avec = {"f:banques", "f:pluie"}
+    assert ha.rattacher({"id": "theme:f:pluie"}, noeuds, avec, {}) == ["f:pluie"]
+    assert ha.rattacher({"id": "theme:f:absent"}, noeuds, avec, {}) == []
+    assert ha.rattacher({"id": "moment:x", "nom": "Federal Reserve meeting", "mots": ["Fed"]}, noeuds, avec, {}) == ["f:banques"]
+    assert ha.rattacher({"id": "moment:y", "nom": "Élection", "mots": ["vote"]}, noeuds, avec, {}) == []
+
+
+def test_cle_gabarit():
+    assert ha.cle_gabarit({"type": "moment", "famille": "Banque centrale"}, "f:banques") == "f|Banque centrale"
+    assert ha.cle_gabarit({"type": "theme"}, "f:banques") == "f"
+
+
+def test_texte_verts():
+    L = {"nom_de": "A", "nom_vers": "B", "sujet": "S", "rapport": 3.0, "gabarit": "f", "serie_de": "x:1",
+         "serie_vers": "y:2", "sens": "-", "attendu": "-", "delai": "30 jours", "r_d": -0.41, "r_c": -0.3, "n": [80, 30]}
+    t = ha.texte_verts("2026-12-13", [L])
+    assert "1. A → B" in t and "sens opposé" in t and "x:1 → y:2" in t
+    assert "Aucune nouvelle" in ha.texte_verts("2026-12-13", [])
