@@ -51,3 +51,42 @@ def test_estimer_emploie_la_table(tmp_path, monkeypatch):
     sp._table_chronos3.cache_clear()
     assert "agitation Chronos-3" in avec["loi"] and "agitation Chronos-3" not in sans["loi"]
     assert avec["p"] != sans["p"]
+
+
+def test_garde_fous_supplementaires(tmp_path, monkeypatch):
+    f = tmp_path / "agitation-chronos3.json"
+    monkeypatch.setattr(sp, "AGITATION_CHRONOS3", f)
+    for contenu in ("[]", '{"actifs": []}', '{"actifs": {"CBBTCUSD": "x"}}',
+                    '{"actifs": {"CBBTCUSD": {"derniere_cloture": "2026-12-10", "sigma_horizon": [null, "a"]}}}',
+                    '{"actifs": {"CBBTCUSD": {"derniere_cloture": "2026-12-10", "sigma_horizon": [NaN, 0.0]}}}', "pas du json"):
+        f.write_text(contenu, encoding="utf-8")
+        sp._table_chronos3.cache_clear()
+        assert sp.vol_chronos3("CBBTCUSD", "2026-12-10", "2026-12-11", 1 / 365) is None
+    _table(tmp_path, monkeypatch, "CBBTCUSD", "2026-12-10", [0.1] * 90)
+    assert sp.vol_chronos3("CBBTCUSD", "2026-12-10", "2026-12-10", 1 / 365) is None            # pas < 1
+    assert sp.vol_chronos3("CBBTCUSD", "2026-12-10", "2026-12-17T12:00:00", 6 / 365) is not None   # heure ignorée
+    sp._table_chronos3.cache_clear()
+
+
+def test_ferie_nasdaq_compte_comme_dans_l_essai(tmp_path, monkeypatch):
+    sig = [0.01 * (k + 1) for k in range(90)]
+    _table(tmp_path, monkeypatch, "NASDAQCOM", "2026-12-23", sig)              # Noël férié le 2026-12-25
+    sp.feries_nasdaq.cache_clear()
+    t = sp.annees("2026-12-24", "2026-12-30")
+    assert math.isclose(sp.vol_chronos3("NASDAQCOM", "2026-12-23", "2026-12-30", t), sig[3] / math.sqrt(t))   # 24, 28, 29, 30
+    sp._table_chronos3.cache_clear()
+
+
+def test_touche_jugee_sur_la_seance_jamais_chronos(tmp_path, monkeypatch):
+    pts = sp.points("NASDAQCOM")
+    derniere = pts[-1][0]
+    from datetime import date, timedelta
+    jour = (date.fromisoformat(derniere) + timedelta(days=1)).isoformat()
+    fin = (date.fromisoformat(derniere) + timedelta(days=30)).isoformat()
+    _table(tmp_path, monkeypatch, "NASDAQCOM", derniere, [0.2] * 90)
+    seance = sp.estimer("", jour, fin, {"actif": "NASDAQCOM", "k": pts[-1][1] * 1.1, "type": "touche", "au_dessus": True,
+                                        "juge": "seance", "lu_par": "modele", "echeance": fin})
+    cloture = sp.estimer("", jour, fin, {"actif": "NASDAQCOM", "k": pts[-1][1] * 1.1, "type": "touche", "au_dessus": True,
+                                         "juge": "cloture", "lu_par": "modele", "echeance": fin})
+    sp._table_chronos3.cache_clear()
+    assert "agitation Chronos-3" not in seance["loi"] and "agitation Chronos-3" in cloture["loi"]

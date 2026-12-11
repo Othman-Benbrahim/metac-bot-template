@@ -5,13 +5,15 @@ Essai préenregistré preenregistrements/chronos3-agitation.md (validé par l'au
 Accord de l'auteur pour l'intégration (2026-12-11, 21 h 58), avec exception pour le poids de PyTorch sur le serveur.
 
 Même calcul que l'essai : Chronos-3 Small (Apache 2.0), les 512 dernières clôtures, `predict` avec
-`cross_learning=False` ; pour chaque pas k (1 à 90) : σ_horizon(k) = (ln q84 − ln q16) / 2, quantiles interpolés entre
-les niveaux du modèle. Actifs testés ET couverts par la brique : NASDAQCOM, CBBTCUSD, CBETHUSD. La brique n'emploie
+`cross_learning=False` ; pour chaque pas k (1 à 90) : appel avec la longueur k (comme l'essai, qui demandait la longueur
+de l'échéance) et σ_horizon(k) = (ln q84 − ln q16) / 2 au dernier pas, quantiles interpolés entre les niveaux du
+modèle. Actifs testés ET couverts par la brique : NASDAQCOM, CBBTCUSD, CBETHUSD. La brique n'emploie
 la table que si elle a été calculée sur la même dernière clôture qu'elle, et pour des horizons de 90 jours au plus
 (horizons testés : 7, 30, 90 jours).
 
-Lancé sur le serveur, dans un environnement à part (PyTorch, chronos-forecasting 3.0.0) :
-    uv run --with chronos-forecasting==3.0.0 python agitation_chronos3.py
+Lancé sur le serveur, dans un environnement à part installé une fois par serveur/chronos3_installer.sh (PyTorch pour
+processeur 2.9.1, transformers 5.27.1, chronos-forecasting 3.0.0, numpy 2.3.5 : versions de l'essai) :
+    PYTHONPATH=. ~/venv-chronos3/bin/python agitation_chronos3.py
 Écrit registre/agitation-chronos3.json (petit fichier ; le bot n'a pas besoin de PyTorch).
 """
 from __future__ import annotations
@@ -52,8 +54,13 @@ def principal() -> dict:
         if len(pts) < CONTEXTE:
             continue
         cible = np.asarray([v for _, v in pts[-CONTEXTE:]], dtype=float)
-        y = pipe.predict([{"target": cible}], prediction_length=PAS_MAX, cross_learning=False)[0]
-        R["actifs"][a] = {"derniere_cloture": pts[-1][0], "sigma_horizon": sigmas(y.detach().cpu().numpy()[0], niveaux)}
+        # relecture indépendante : les quantiles au pas k dépendent de la longueur demandée ; l'essai demandait la
+        # longueur de l'échéance (Hmax du lot) et lisait le dernier pas → ici, un appel par longueur k, dernier pas lu
+        sig = []
+        for k in range(1, PAS_MAX + 1):
+            y = pipe.predict([{"target": cible}], prediction_length=k, cross_learning=False)[0]
+            sig.append(sigmas(y.detach().cpu().numpy()[0][:, k - 1:k], niveaux)[0])
+        R["actifs"][a] = {"derniere_cloture": pts[-1][0], "sigma_horizon": sig}
         print(f"{a} : clôture du {pts[-1][0]}, σ à 1/30/90 pas = "
               f"{R['actifs'][a]['sigma_horizon'][0]:.4f} / {R['actifs'][a]['sigma_horizon'][29]:.4f} / "
               f"{R['actifs'][a]['sigma_horizon'][89]:.4f}")

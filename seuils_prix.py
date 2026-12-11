@@ -273,9 +273,9 @@ def estimer(titre: str, jour: str, fin: str, lecture: dict | None = None) -> dic
     if vs:
         sigma = vs
     # agitation par Chronos-3 (essai chronos3-agitation, bras « seul », accord de l'auteur 2026-12-11 21 h 58) : seulement
-    # sans volatilité de séance (essai jugé aux clôtures), horizon ≤ 90 jours, actifs testés, table calculée sur la
-    # même dernière clôture que la brique ; sinon les 30 derniers jours, comme avant
-    vc = None if vs else vol_chronos3(q["actif"], pts[-1], fin, t)
+    # pour les formes testées (« à la date », ou « touche » jugée aux clôtures ; jamais la séance), horizon ≤ 90 jours,
+    # actifs testés, table calculée sur la même dernière clôture que la brique ; sinon les 30 derniers jours, comme avant
+    vc = vol_chronos3(q["actif"], pts[-1], fin, t) if (q["type"] == "date" or cloture) else None
     if vc:
         sigma = vc
     # dérive (NASDAQ, essai marches-familles) : seuil déplacé de −m en log, comme dans l'essai ; si la dérive fait
@@ -299,31 +299,62 @@ ACTIFS_CHRONOS3 = {"NASDAQCOM", "CBBTCUSD", "CBETHUSD"}     # testés dans l'ess
 def _table_chronos3() -> dict:
     try:
         import json
-        return json.loads(AGITATION_CHRONOS3.read_text(encoding="utf-8")).get("actifs") or {}
-    except (OSError, ValueError):
+        d = json.loads(AGITATION_CHRONOS3.read_text(encoding="utf-8"))
+        a = d.get("actifs") if isinstance(d, dict) else None
+        return a if isinstance(a, dict) else {}
+    except Exception:
         return {}
 
 
+@lru_cache(maxsize=1)
+def feries_nasdaq() -> frozenset[str]:
+    """Jours ouvrés sans cotation : passés (jours de semaine absents des clôtures du NASDAQ) et à venir (calendrier
+    publié du Nasdaq, 2026-2027)."""
+    pts = [j for j, _ in points("NASDAQCOM")]
+    out = set(FERIES_NASDAQ_A_VENIR)
+    if pts:
+        from datetime import timedelta
+        vus, d = set(pts), date.fromisoformat(pts[0])
+        while d.isoformat() <= pts[-1]:
+            if d.weekday() < 5 and d.isoformat() not in vus:
+                out.add(d.isoformat())
+            d += timedelta(days=1)
+    return frozenset(out)
+
+
+FERIES_NASDAQ_A_VENIR = ("2026-01-01", "2026-01-19", "2026-02-16", "2026-04-03", "2026-05-25", "2026-06-19",
+                         "2026-07-03", "2026-09-07", "2026-11-26", "2026-12-25", "2027-01-01", "2027-01-18",
+                         "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06",
+                         "2027-11-25", "2027-12-24")
+
+
 def vol_chronos3(actif: str, derniere: str, fin: str, t_ans: float) -> float | None:
-    """Volatilité annualisée lue dans la table de Chronos-3 (agitation_chronos3.py), ou None. Pas = jours de cotation
-    entre la dernière clôture et l'échéance (jours ouvrés pour le NASDAQ, jours civils pour les cryptos), comme le
-    nombre de clôtures de l'essai ; volatilité = σ_horizon(pas) / √t, t comme dans la brique."""
-    if not AGITATION_CHRONOS3_DANS_LE_BOT or actif not in ACTIFS_CHRONOS3 or t_ans * 365 > 90:
+    """Volatilité annualisée lue dans la table de Chronos-3 (agitation_chronos3.py), ou None (jamais d'exception : la
+    brique retombe alors sur les 30 derniers jours). Pas = jours de cotation entre la dernière clôture et l'échéance
+    (jours ouvrés hors fériés pour le NASDAQ, jours civils pour les cryptos), comme le nombre de clôtures de l'essai ;
+    volatilité = σ_horizon(pas) / √t, t comme dans la brique."""
+    try:
+        if not AGITATION_CHRONOS3_DANS_LE_BOT or actif not in ACTIFS_CHRONOS3 or t_ans <= 0 or t_ans * 365 > 90:
+            return None
+        e = _table_chronos3().get(actif)
+        if not isinstance(e, dict) or e.get("derniere_cloture") != derniere:
+            return None
+        from datetime import timedelta
+        d0, d1 = date.fromisoformat(derniere[:10]), date.fromisoformat(fin[:10])
+        if actif == "NASDAQCOM":
+            import numpy as np
+            pas = int(np.busday_count(d0 + timedelta(days=1), d1 + timedelta(days=1), holidays=sorted(feries_nasdaq())))
+        else:
+            pas = (d1 - d0).days
+        s = e.get("sigma_horizon")
+        if not isinstance(s, list) or pas < 1 or pas > len(s):
+            return None
+        v = float(s[pas - 1])
+        if not math.isfinite(v) or v <= 1e-4:
+            return None
+        return v / math.sqrt(t_ans)
+    except Exception:
         return None
-    e = _table_chronos3().get(actif)
-    if not e or e.get("derniere_cloture") != derniere:
-        return None
-    from datetime import timedelta
-    d0, d1 = date.fromisoformat(derniere), date.fromisoformat(fin)
-    if actif == "NASDAQCOM":
-        import numpy as np
-        pas = int(np.busday_count(d0 + timedelta(days=1), d1 + timedelta(days=1)))
-    else:
-        pas = (d1 - d0).days
-    s = e.get("sigma_horizon") or []
-    if pas < 1 or pas > len(s) or t_ans <= 0:
-        return None
-    return float(s[pas - 1]) / math.sqrt(t_ans)
 
 
 # 2026-12-11 (décision de l'auteur, 12 h 21) : essai préenregistré marches-familles, critère atteint pour UNE famille :
