@@ -21,3 +21,8 @@
 - [salman-rushdies-attacker-sentenced-to-10-years-in-federal-pr](salman-rushdies-attacker-sentenced-to-10-years-in-federal-pr.md) (telephone/Qwen3-14B-Q4_0)
 - [spain-seeks-28-years-for-man-accused-of-letting-stranger-rap](spain-seeks-28-years-for-man-accused-of-letting-stranger-rap.md) (telephone/Qwen3-14B-Q4_0)
 - [brazil-may-break-g20-consensus-in-miami-and-line-up-with-chi](brazil-may-break-g20-consensus-in-miami-and-line-up-with-chi.md) (telephone/Qwen3-14B-Q4_0)
+- [trump-says-us-will-extend-china-trade-truce-ahead-of-g20-mee](trump-says-us-will-extend-china-trade-truce-ahead-of-g20-mee.md) (telephone/Qwen3-14B-Q4_0)
+- [ukraine-launches-its-largest-attack-on-russias-taganrog-sinc](ukraine-launches-its-largest-attack-on-russias-taganrog-sinc.md) (telephone/Qwen3-14B-Q4_0)
+- [putin-says-russia-spared-coca-colas-assets-from-state-takeov](putin-says-russia-spared-coca-colas-assets-from-state-takeov.md) (telephone/Qwen3-14B-Q4_0)
+- [putin-demands-macron-and-british-prime-minister-andy-burnham](putin-demands-macron-and-british-prime-minister-andy-burnham.md) (telephone/Qwen3-14B-Q4_0)
+- [moscow-protests-japans-plan-to-deploy-hypersonic-missiles-ne](moscow-protests-japans-plan-to-deploy-hypersonic-missiles-ne.md) (telephone/Qwen3-14B-Q4_0)
