@@ -168,6 +168,7 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 # 2026-12-10 (accord de l'auteur, 20 h 17) : portail Current events de Wikipédia, chaque jour (≈ 1 min).
 53 5 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_current_events
 23 4 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_coinbase
+17 6 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_marches_bots   # 2026-12-11 : partie 2 de marches-agitation (taux de financement quotidien)
 33 4 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_stablecoins
 41 5 * * 1   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_calendrier_ff
 41 20 * * 6  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_calendrier_ff
