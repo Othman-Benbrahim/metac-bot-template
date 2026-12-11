@@ -1,0 +1,274 @@
+"""Automate des micro-hypothèses de la carte (preenregistrements/micro-hypotheses.md, validé par l'auteur le 2026-12-11
+à 14 h 40). Un lot par semaine sur le serveur.
+
+    uv run python micro_hypotheses.py            # lot complet (tests + agents)
+    uv run python micro_hypotheses.py --sans-agents
+
+Sortes : relations existantes (fiches et ponts) ; chaînes A → C issues de A → B et B → C confirmées (second lot, avec
+sa propre correction) ; angles morts (paires de compartiments à série sans lien). Test : variations d'une période à
+l'autre ; découverte (2022 et avant) puis confirmation (2023 et après) ; Benjamini-Hochberg à 5 %.
+Droits sur la carte : registre/micro-hypotheses/carte-auto.json (lu par ecosystemes.charger) — statut vérifié /
+contesté des relations « à vérifier », relations « ombre » pour les angles morts d'une même fiche. Rien n'entre dans le bot.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import math
+from datetime import date, datetime, timezone
+from pathlib import Path
+from statistics import NormalDist
+
+import numpy as np
+
+import adaptateurs as ad
+import calibrer as cb
+import ecosystemes as ec
+
+DOSSIER = Path("registre/micro-hypotheses")
+FIN_DECOUVERTE = "2022"
+RETARD_MAX, N_MIN, Q = 12, 24, 0.05
+RETARD_CHAINE_MAX = 24
+MAX_CHERCHEUR, MAX_RELECTEUR = 20, 40
+N = NormalDist()
+
+
+# ------------------------------------------------------------------ séries alignées
+class Series:
+    def __init__(self, noeuds: dict, reg: Path):
+        self.s = {nid: cb.premiere_serie(n, reg) for nid, n in noeuds.items()}
+        self.s = {k: v for k, v in self.s.items() if v[0]}
+        self._g = {}
+
+    def groupe(self, nid: str, pas: str) -> dict[str, float]:
+        if (nid, pas) not in self._g:
+            self._g[(nid, pas)] = cb.regrouper(self.s[nid][1], pas)
+        return self._g[(nid, pas)]
+
+    def paire(self, a: str, b: str):
+        sa, sb = self.s[a][1], self.s[b][1]
+        pas = "semaine" if max(cb.pas_jours(sa), cb.pas_jours(sb)) <= 10 else "mois"
+        ga, gb = self.groupe(a, pas), self.groupe(b, pas)
+        cles = sorted(set(ga) & set(gb))
+        if len(cles) < 3:
+            return None
+        x, y = np.array([ga[k] for k in cles]), np.array([gb[k] for k in cles])
+        return [k[:4] for k in cles[1:]], np.diff(x), np.diff(y), pas
+
+
+def r_retard(an: list[str], x: np.ndarray, y: np.ndarray, k: int, periode: str) -> tuple[float, int]:
+    """Corrélation de x(t) avec y(t + k), t et t + k dans la période (« d » : ≤ 2022 ; « c » : ≥ 2023)."""
+    n = len(x)
+    if k >= n:
+        return 0.0, 0
+    a = np.array(an)
+    dedans = (a <= FIN_DECOUVERTE) if periode == "d" else (a > FIN_DECOUVERTE)
+    ok = dedans[: n - k] & dedans[k:]
+    xa, yb = x[: n - k][ok], y[k:][ok]
+    if len(xa) < N_MIN or xa.std() == 0 or yb.std() == 0:
+        return 0.0, len(xa)
+    return float(np.corrcoef(xa, yb)[0, 1]), len(xa)
+
+
+def p_de(r: float, n: int, unilateral: bool) -> float:
+    if n < N_MIN:
+        return 1.0
+    z = math.atanh(max(-0.999999, min(0.999999, r))) * math.sqrt(n - 3)
+    return (1 - N.cdf(z)) if unilateral else 2 * (1 - N.cdf(abs(z)))
+
+
+def bh(ps: list[float], q: float = Q) -> list[bool]:
+    """Benjamini-Hochberg : quelles hypothèses survivent."""
+    m = len(ps)
+    if not m:
+        return []
+    ordre = sorted(range(m), key=lambda i: ps[i])
+    seuil = 0
+    for rang, i in enumerate(ordre, 1):
+        if ps[i] <= q * rang / m:
+            seuil = rang
+    garde = set(ordre[:seuil])
+    return [i in garde for i in range(m)]
+
+
+def tester(S: Series, H: list[dict]) -> list[dict]:
+    """Découverte puis confirmation pour une liste d'hypothèses (un lot, une correction)."""
+    for h in H:
+        al = S.paire(h["de"], h["vers"])
+        h["pas"] = al[3] if al else None
+        if not al:
+            h.update(p_d=1.0, r_d=0.0, n_d=0)
+            continue
+        an, x, y, _ = al
+        if h.get("k_fixe") is not None:
+            r, n = r_retard(an, x, y, h["k_fixe"], "d")
+            h.update(k=h["k_fixe"], r_d=r, n_d=n, p_d=p_de(r, n, False))
+        else:
+            best = max((r_retard(an, x, y, k, "d") + (k,) for k in range(RETARD_MAX + 1)), key=lambda t: abs(t[0]))
+            r, n, k = best
+            h.update(k=k, r_d=r, n_d=n, p_d=min(1.0, p_de(r, n, False) * (RETARD_MAX + 1)))
+        h["_al"] = al
+    s1 = bh([h["p_d"] for h in H])
+    surv = [h for h, ok in zip(H, s1) if ok]
+    ids_surv = {id(h) for h in surv}
+    for h in surv:
+        an, x, y, _ = h["_al"]
+        r, n = r_retard(an, x, y, h["k"], "c")
+        sens = 1 if h["r_d"] > 0 else -1
+        h.update(r_c=r, n_c=n, p_c=p_de(sens * r, n, True))
+    s2 = bh([h["p_c"] for h in surv])
+    for h, ok in zip(surv, s2):
+        h["tient"] = bool(ok)
+    for h in H:
+        h.pop("_al", None)
+        h.setdefault("tient", False)
+        h["decouverte_ok"] = id(h) in ids_surv
+        if h["tient"]:
+            h["sens"] = "+" if h["r_d"] > 0 else "-"
+    return H
+
+
+def delai_texte(k: int, pas: str) -> str:
+    j = k * (7 if pas == "semaine" else 30)
+    return "immédiat" if j == 0 else f"{j} jours"
+
+
+# ------------------------------------------------------------------ agents (modèles gratuits)
+def agent(messages: list[dict], compteur) -> dict:
+    import decouverte_ia as dia
+    try:
+        return dia.demander(messages, compteur) or {}
+    except Exception:
+        return {}
+
+
+def relecteur(h: dict, noms: dict, compteur) -> dict:
+    texte = (f"Deux séries mesurées bougent ensemble avec un décalage de {delai_texte(h['k'], h['pas'])} :\n"
+             f"- A : {noms.get(h['de'], h['de'])} (série {h['serie_de']})\n- B : {noms.get(h['vers'], h['vers'])} (série {h['serie_vers']})\n"
+             f"Sens : quand A varie, B varie ensuite dans le sens {'identique' if h['sens'] == '+' else 'opposé'}.\n"
+             "Sans recalculer, dis s'il existe un mécanisme plausible de A vers B, ou si c'est probablement une cause "
+             "commune ou une coïncidence. Réponds en JSON : "
+             '{"avis": "mecanisme_plausible|cause_commune|coincidence|inconnu", "explication": "une ou deux phrases"}')
+    d = agent([{"role": "system", "content": "Tu es un relecteur prudent et bref. Tu réponds en français."},
+               {"role": "user", "content": texte}], compteur)
+    avis = d.get("avis") if d.get("avis") in ("mecanisme_plausible", "cause_commune", "coincidence") else "inconnu"
+    return {"avis": avis, "explication": str(d.get("explication") or "")[:400]}
+
+
+def chercheur(nid: str, noeud: dict, compteur) -> dict:
+    texte = (f"Compartiment d'une carte des écosystèmes : « {noeud.get('nom', nid)} » ({nid}).\n"
+             "Propose UNE série chronologique publique, gratuite et sans inscription payante, mise à jour au moins "
+             "chaque mois, qui mesurerait ce compartiment. Donne la source, l'identifiant exact de la série (par exemple "
+             "un code FRED) et l'adresse. Si tu n'en connais pas de sûre, dis-le. Réponds en JSON : "
+             '{"serie": "nom", "source": "organisme", "identifiant": "code", "url": "https://...", "certitude": "haute|moyenne|faible"}')
+    d = agent([{"role": "system", "content": "Tu es un documentaliste prudent ; tu n'inventes pas d'identifiant."},
+               {"role": "user", "content": texte}], compteur)
+    return {k: str(d.get(k) or "")[:300] for k in ("serie", "source", "identifiant", "url", "certitude")}
+
+
+# ------------------------------------------------------------------ lot
+def lot(reg: Path = ad.REG, agents: bool = True, dossier_carte: Path = ec.DOSSIER) -> dict:
+    s = ec.assembler(ec.charger(dossier_carte, automatique=False))
+    noeuds = {n["id"]: n for n in s["noeuds"]}
+    noms = {nid: n.get("nom", nid) for nid, n in noeuds.items()}
+    S = Series(noeuds, reg)
+    lies = set()
+    H = []
+    for r in s["relations"]:
+        if r.get("module") or r["de"] == r["vers"]:
+            continue
+        lies |= {(r["de"], r["vers"]), (r["vers"], r["de"])}
+        if r["de"] in S.s and r["vers"] in S.s and S.s[r["de"]][0] != S.s[r["vers"]][0]:
+            H.append({"sorte": "relation", "de": r["de"], "vers": r["vers"], "effet_ecrit": r.get("effet"),
+                      "statut_avant": r.get("statut")})
+    for p in s["ponts"]:
+        if not p["resolu"] or p["de"] == p["vers"]:
+            continue
+        lies |= {(p["de"], p["vers"]), (p["vers"], p["de"])}
+        if p["de"] in S.s and p["vers"] in S.s and S.s[p["de"]][0] != S.s[p["vers"]][0]:
+            H.append({"sorte": "pont", "de": p["de"], "vers": p["vers"], "effet_ecrit": None})
+    ids = sorted(S.s)
+    for a in ids:
+        for b in ids:
+            if a != b and (a, b) not in lies and S.s[a][0] != S.s[b][0] and cb.compatibles(S.s[a][0], S.s[b][0]):
+                H.append({"sorte": "angle_mort", "de": a, "vers": b, "effet_ecrit": None})
+    for h in H:
+        h["serie_de"], h["serie_vers"] = S.s[h["de"]][0], S.s[h["vers"]][0]
+    tester(S, H)
+    confirmees = [h for h in H if h["tient"] and h["sorte"] in ("relation", "pont")]
+    par_de = {}
+    for h in confirmees:
+        par_de.setdefault(h["de"], []).append(h)
+    C = []
+    for ab in confirmees:
+        for bc in par_de.get(ab["vers"], []):
+            ac = (ab["de"], bc["vers"])
+            if ac[0] != ac[1] and ab["pas"] == bc["pas"] and ab["k"] + bc["k"] <= RETARD_CHAINE_MAX and ac not in lies \
+                    and S.s[ac[0]][0] != S.s[ac[1]][0]:
+                C.append({"sorte": "chaine", "de": ac[0], "vers": ac[1], "par": ab["vers"], "k_fixe": ab["k"] + bc["k"],
+                          "effet_ecrit": None, "serie_de": S.s[ac[0]][0], "serie_vers": S.s[ac[1]][0]})
+    tester(S, C)
+    # carte-auto
+    DOSSIER.mkdir(parents=True, exist_ok=True)
+    f_auto = DOSSIER / "carte-auto.json"
+    A = json.loads(f_auto.read_text(encoding="utf-8")) if f_auto.exists() else {"statuts": {}, "ombre": []}
+    jour = date.today().isoformat()
+    for h in H:
+        if not h["tient"] or h["sorte"] != "relation" or h.get("statut_avant") != "a_verifier":
+            continue
+        ecrit = h["effet_ecrit"]
+        statut = "conteste" if ecrit in ("+", "-") and ecrit != h["sens"] else "verifie"
+        theme, de = h["de"].split(":", 1)
+        vers = h["vers"].split(":", 1)[1]
+        A["statuts"][f"{theme}:{de}>{vers}"] = {
+            "statut": statut, "date": jour,
+            "note": (f"micro-hypothèses {jour} : {h['serie_de']} → {h['serie_vers']}, retard {h['k']} {h['pas']}(s), "
+                     f"r découverte {h['r_d']:+.2f} (n {h['n_d']}), r confirmation {h['r_c']:+.2f} (n {h['n_c']}), sens écrit {ecrit}")}
+    deja = {(o["de"], o["vers"]) for o in A["ombre"]}
+    nouveaux = [h for h in H + C if h["tient"] and h["sorte"] in ("angle_mort", "chaine") and (h["de"], h["vers"]) not in deja]
+    cpt = None
+    if agents:
+        import decouverte_ia as dia
+        cpt = dia.Compteur()
+    for i, h in enumerate(nouveaux):
+        rel = relecteur(h, noms, cpt) if agents and i < MAX_RELECTEUR else {"avis": "non_relu", "explication": ""}
+        o = {"de": h["de"], "vers": h["vers"], "sorte": h["sorte"], "effet": h["sens"], "delai": delai_texte(h["k"], h["pas"]),
+             "date": jour, "series": [h["serie_de"], h["serie_vers"]], "r_decouverte": round(h["r_d"], 3),
+             "r_confirmation": round(h["r_c"], 3), "n": [h["n_d"], h["n_c"]], "relecteur": rel,
+             "meme_fiche": h["de"].split(":")[0] == h["vers"].split(":")[0],
+             "source": f"micro-hypothèses {jour} (registre/micro-hypotheses)",
+             "texte": f"angle mort mesuré : {noms.get(h['de'])} → {noms.get(h['vers'])} ({'même sens' if h['sens'] == '+' else 'sens opposé'})"
+                      + (f", par {noms.get(h['par'])}" if h.get("par") else "")}
+        A["ombre"].append(o)
+    f_auto.write_text(json.dumps(A, ensure_ascii=False, indent=1), encoding="utf-8")
+    # mesures manquantes
+    f_mm = DOSSIER / "mesures-manquantes.jsonl"
+    faits = {json.loads(l)["compartiment"] for l in f_mm.read_text(encoding="utf-8").splitlines() if l.strip()} if f_mm.exists() else set()
+    sans = [nid for nid in sorted(noeuds) if nid not in S.s and nid not in faits][:MAX_CHERCHEUR] if agents else []
+    with open(f_mm, "a", encoding="utf-8") as f:
+        for nid in sans:
+            f.write(json.dumps({"compartiment": nid, "nom": noms[nid], "date": jour, **chercheur(nid, noeuds[nid], cpt)},
+                               ensure_ascii=False) + "\n")
+    def resume(L):
+        return {"testees": len(L), "decouverte": sum(h["decouverte_ok"] for h in L), "tiennent": sum(h["tient"] for h in L)}
+    R = {"preenregistrement": "preenregistrements/micro-hypotheses.md", "date": jour,
+         "calcule": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+         "compartiments_avec_serie": len(S.s), "compartiments": len(noeuds),
+         "lot1": {s_: resume([h for h in H if h["sorte"] == s_]) for s_ in ("relation", "pont", "angle_mort")},
+         "lot2_chaines": resume(C),
+         "verifiees": sum(v["statut"] == "verifie" and v["date"] == jour for v in A["statuts"].values()),
+         "contestees": sum(v["statut"] == "conteste" and v["date"] == jour for v in A["statuts"].values()),
+         "angles_morts_nouveaux": len(nouveaux), "mesures_manquantes_cherchees": len(sans),
+         "appels_agents": getattr(cpt, "appels", 0),
+         "tiennent": [{k: (round(v, 4) if isinstance(v, float) else v) for k, v in h.items()} for h in H + C if h["tient"]]}
+    (DOSSIER / f"lot-{jour}.json").write_text(json.dumps(R, ensure_ascii=False, indent=1), encoding="utf-8")
+    (DOSSIER / "dernier.json").write_text(json.dumps({k: v for k, v in R.items() if k != "tiennent"}, ensure_ascii=False, indent=1), encoding="utf-8")
+    return R
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--sans-agents", action="store_true")
+    a = ap.parse_args()
+    R = lot(agents=not a.sans_agents)
+    print(json.dumps({k: v for k, v in R.items() if k != "tiennent"}, ensure_ascii=False, indent=1))

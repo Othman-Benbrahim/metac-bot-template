@@ -141,7 +141,38 @@ def erreurs_transversaux(fiches: dict[str, dict], dossier: Path = DOSSIER) -> li
     return err
 
 
-def charger(dossier: Path = DOSSIER, transversaux: bool = True) -> dict[str, dict]:
+def appliquer_automatique(out: dict[str, dict], fichier: Path) -> None:
+    """2026-12-11 (préenregistrement micro-hypotheses.md, validé par l'auteur à 14 h 40) : résultats de l'automate des
+    micro-hypothèses. Seules les relations « à vérifier » changent de statut (vérifié / contesté, mesure en note) ;
+    les angles morts d'une même fiche entrent au statut « ombre » (hors propagation). Les statuts n'influencent aucun
+    calcul ; les relations « ombre » sont exclues de la propagation (carte.Carte)."""
+    if not fichier.exists():
+        return
+    try:
+        A = json.loads(fichier.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return
+    for cle, v in (A.get("statuts") or {}).items():
+        theme, _, arc = cle.partition(":")
+        de, _, vers = arc.partition(">")
+        for r in (out.get(theme) or {}).get("relations") or []:
+            if r.get("de") == de and r.get("vers") == vers and r.get("statut") == "a_verifier" and v.get("statut") in ("verifie", "conteste"):
+                r["statut"] = v["statut"]
+                r["verification"] = " | ".join(x for x in (r.get("verification"), v.get("note")) if x)
+    for o in A.get("ombre") or []:
+        (ta, _, a), (tb, _, b) = str(o.get("de", "")).partition(":"), str(o.get("vers", "")).partition(":")
+        f = out.get(ta)
+        if not f or ta != tb or not {a, b} <= {c.get("id") for c in f.get("compartiments") or []}:
+            continue
+        if any(r.get("de") == a and r.get("vers") == b for r in f.get("relations") or []):
+            continue
+        f.setdefault("relations", []).append({"de": a, "vers": b, "fondement": "comparaison", "effet": o.get("effet", "±"),
+                                              "delai": o.get("delai", "inconnu"), "force": "faible", "coupure": "inconnue",
+                                              "statut": "ombre", "source": o.get("source", "micro-hypothèses"),
+                                              "texte": o.get("texte", "angle mort mesuré par l'automate")})
+
+
+def charger(dossier: Path = DOSSIER, transversaux: bool = True, automatique: bool = True) -> dict[str, dict]:
     out = {}
     for f in sorted(dossier.glob("*.yaml")):
         if f.name == "niveaux.yaml" or f.name.startswith("branchements"):
@@ -150,6 +181,8 @@ def charger(dossier: Path = DOSSIER, transversaux: bool = True) -> dict[str, dic
         if not isinstance(d, dict) or "theme" not in d:        # un fichier qui n'est pas une fiche ne casse rien
             continue
         out[d["theme"]] = d
+    if automatique:
+        appliquer_automatique(out, dossier.parent / "registre" / "micro-hypotheses" / "carte-auto.json")
     if transversaux:
         # ajoutés aux ponts de la fiche de départ (sans doublon) ; les entrées fautives sont laissées de côté ici et
         # signalées par erreurs_transversaux (test du dépôt)
