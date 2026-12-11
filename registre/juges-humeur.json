@@ -1,0 +1,53 @@
+{
+ "preenregistrement": "preenregistrements/juges-humeur.md",
+ "decisions": 438258,
+ "juges": 815,
+ "part_accordee": 0.3454,
+ "au_critere": {
+  "J1_chaleur": {
+   "pente_points_par_degre": -0.1082,
+   "ic": [
+    -0.1855,
+    -0.0271
+   ],
+   "p": 0.005,
+   "decisions": 181772,
+   "villes": 36,
+   "p_holm": 0.015,
+   "tient": true
+  },
+  "J2_sommeil_heure_ete": {
+   "effet_points": -2.392,
+   "ic_points": [
+    -5.114,
+    0.382
+   ],
+   "p": 0.0405,
+   "decisions_groupe": 2255,
+   "decisions_temoin": 78989,
+   "lundis": [
+    "2020-03-09",
+    "2021-03-15",
+    "2022-03-14",
+    "2023-03-13",
+    "2024-03-11",
+    "2025-03-10"
+   ],
+   "p_holm": 0.081,
+   "tient": false
+  },
+  "J3_defaite_nfl": {
+   "effet_points": -0.053,
+   "ic_points": [
+    -1.757,
+    1.682
+   ],
+   "p": 0.4825,
+   "decisions_groupe": 12193,
+   "decisions_temoin": 10181,
+   "p_holm": 0.4825,
+   "tient": false
+  }
+ },
+ "calcule": "2026-12-11T08:05Z"
+}

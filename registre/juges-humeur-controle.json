@@ -1,0 +1,15 @@
+{
+ "nature": "contrôle exploratoire HORS CRITÈRE, fait après le résultat (2026-12-11)",
+ "question": "J1 tient-il quand on compare à l intérieur de chaque juge ET de chaque année ? (les écarts de température montent d année en année par rapport à 2010-2019, et la part d asiles accordés a beaucoup changé entre 2020 et 2025)",
+ "J1_juge_annee": {
+  "pente_points_par_degre": -0.0376,
+  "ic": [
+   -0.109,
+   0.0378
+  ],
+  "p": 0.168,
+  "decisions": 181772,
+  "villes": 36
+ },
+ "lecture": "l effet tombe des deux tiers et n est plus significatif : le résultat au critère est probablement porté par la tendance des années, pas par la chaleur du jour"
+}
