@@ -274,14 +274,14 @@ def estimer(titre: str, jour: str, fin: str, lecture: dict | None = None) -> dic
         sigma = vs
     # dérive (NASDAQ, essai marches-familles) : seuil déplacé de −m en log, comme dans l'essai ; si la dérive fait
     # franchir le seuil, on le place au prix (probabilité de toucher = 1, bornée à 0,99), comme dans l'essai
-    m = derive_ciblage(q["actif"], jour)
+    m = derive_ciblage(q["actif"], jour) if t * 365 <= 90 else 0.0     # relecture : horizons testés jusqu'à 90 jours
     k = q["k"] * math.exp(-m)
     if q["type"] == "touche" and (k - s0) * (q["k"] - s0) < 0:
         k = s0
     p = p_a_la_date(s0, k, sigma, t, q["au_dessus"], nu) if q["type"] == "date" else p_atteint_avant(s0, k, sigma, t, nu, ACTIFS[q["actif"]][1] if cloture else None)
     return {**q, "p": min(0.99, max(0.01, p)), "dernier_prix": s0, "date_prix": pts[-1], "sigma_annuel": round(sigma, 4), "source_prix": source,
             "echeance": fin, "duree_ans": round(t, 4), "loi": (f"Student {nu}" if nu else "normale") + (", continuité (clôtures)" if q["type"] == "touche" and CONTINUITE_DANS_LE_BOT and cloture else "")
-            + (", volatilité de séance (Parkinson, Coinbase)" if vs else "") + (f", dérive des fonds à volatilité cible ({m:+.2e})" if m else "")}
+            + (", volatilité de séance (Parkinson, Coinbase)" if vs else "") + (f", dérive des fonds à volatilité cible ({m:+.2e}, négligeable)" if m else "")}
 
 
 # 2026-12-11 (décision de l'auteur, 12 h 21) : essai préenregistré marches-familles, critère atteint pour UNE famille :
