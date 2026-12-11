@@ -1,0 +1,173 @@
+# Facteurs de l'économie réelle qui annoncent les mouvements boursiers, croisés avec la carte (2026-12-11).
+# Demande de l'auteur (10 décembre) : « quels sont les facteurs de l'économie réelle qui vont influencer les mouvements
+# boursiers ? avant-coureurs, signaux faibles, niches, mécanismes sous-évalués ; croiser l'ensemble des mécanismes
+# connus dans la totalité des écosystèmes de la carte ».
+# Pour chaque facteur : la publication, le compartiment de la carte qui le porte, s'il est déjà relié aux marchés
+# d'actions sur la carte (distance dans registre/amont-marches.json), et si nous collectons la donnée.
+# statut : documente | discute | hypothese. verifie : référence contrôlée en ligne le 2026-12-11.
+# Mise en garde générale, documentée : la plupart des prédicteurs classiques du rendement boursier échouent hors de
+# l'échantillon où ils ont été trouvés (Goyal et Welch 2008, Review of Financial Studies 21(4)). Rien ici n'est mesuré.
+
+facteurs:
+  - id: courbe_des_taux
+    facteur: pente de la courbe des taux (10 ans moins 3 mois)
+    annonce: récession à 12 mois quand elle s'inverse ; baisse des bénéfices puis des actions
+    source: "Estrella et Mishkin (1998), Predicting U.S. Recessions: Financial Variables as Leading Indicators, Review of Economics and Statistics"
+    statut: documente
+    verifie: false
+    carte: economie-entreprises:marches_actions (trace fred:T10Y3M)
+    relie_aux_marches: oui (trace du compartiment)
+    donnee: collectée (ajoutée à collecte_fred le 2026-12-11 ; pas encore dans registre/fred.csv au matin)
+  - id: prime_credit
+    facteur: écart de crédit des entreprises, et surtout la part qui n'est pas expliquée par le risque de défaut (« prime excédentaire »)
+    annonce: recul de l'activité et des actions quand elle monte
+    source: "Gilchrist et Zakrajšek (2012), Credit Spreads and Business Cycle Fluctuations, American Economic Review 102(4)"
+    statut: documente
+    verifie: true
+    carte: crises-bancaires:marches → economie-entreprises:marches_actions (pont)
+    relie_aux_marches: oui (pont)
+    donnee: écart Baa (fred:BAA10Y) collecté ; prime excédentaire publiée par la Fed (non collectée)
+  - id: nouvelles_commandes
+    facteur: nouvelles commandes de l'industrie
+    annonce: elles précèdent la production et l'investissement ; liées aux rendements futurs
+    source: "Jones et Tuzel (2013), New Orders and Asset Prices, Review of Financial Studies 26(1)"
+    statut: documente
+    verifie: true
+    carte: economie-entreprises:industrie_manufacturiere
+    relie_aux_marches: distance 3 (industrie → conjoncture → … → actions)
+    donnee: non collectée (FRED AMTMNO, mensuel)
+  - id: electricite_industrielle
+    facteur: consommation d'électricité de l'industrie
+    annonce: une consommation forte annonce des rendements plus faibles (lu comme un risque de production)
+    source: "Da, Huang et Yun (2017), Industrial Electricity Usage and Stock Returns, JFQA 52(1)"
+    statut: documente
+    verifie: true
+    carte: energie-mondiale:demande ; infrastructures-critiques:demande
+    relie_aux_marches: distance 1 (energie-mondiale:demande)
+    donnee: non collectée (EIA, mensuel, ventes d'électricité à l'industrie)
+  - id: ecart_production
+    facteur: écart entre la production et son potentiel
+    annonce: écart négatif (économie sous son potentiel) → rendements futurs plus élevés
+    source: "Cooper et Priestley (2009), Time-Varying Risk Premiums and the Output Gap, Review of Financial Studies 22(7)"
+    statut: documente
+    verifie: true
+    carte: economie-entreprises:conjoncture
+    relie_aux_marches: distance 2
+    donnee: non collectée (production industrielle FRED INDPRO, mensuel)
+  - id: consommation_richesse
+    facteur: rapport entre consommation, patrimoine et revenu des ménages (« cay »)
+    annonce: quand les ménages consomment beaucoup par rapport à leur patrimoine, les rendements futurs sont plus élevés
+    source: "Lettau et Ludvigson (2001), Consumption, Aggregate Wealth, and Expected Stock Returns, Journal of Finance"
+    statut: discute
+    verifie: false
+    carte: economie-entreprises:immobilier_consommation
+    relie_aux_marches: non relié (immobilier et consommation n'ont aucun chemin vers les actions)
+    donnee: non collectée (trimestrielle, publiée par les auteurs ; révisions des données discutées)
+  - id: investissement
+    facteur: investissement des entreprises
+    annonce: rendements et investissement liés (lecture par la production)
+    source: "Cochrane (1991), Production-Based Asset Pricing and the Link Between Stock Returns and Economic Fluctuations, Journal of Finance"
+    statut: documente
+    verifie: false
+    carte: economie-entreprises:finance_entreprise ; economie-entreprises:investissement_ia
+    relie_aux_marches: oui (finance_entreprise et investissement_ia → marches_actions)
+    donnee: non collectée
+  - id: fret_vrac
+    facteur: prix du fret maritime de vrac (Baltic Dry)
+    annonce: la croissance du fret annonce les rendements boursiers mondiaux et l'activité
+    source: "Bakshi, Panayotov et Skoulakis (2011), The Baltic Dry Index as a Predictor of Global Stock Returns, Commodity Returns, and Global Economic Activity (document de travail)"
+    statut: discute
+    verifie: true
+    carte: transport-maritime:fret
+    relie_aux_marches: non relié (fret absent des 97 compartiments en amont des actions)
+    donnee: indice payant ; nous avons à la place les passages de navires (PortWatch) dans les détroits
+  - id: petrole_nature_du_choc
+    facteur: choc pétrolier selon qu'il vient de l'offre ou de la demande
+    annonce: choc de demande → actions en hausse ; choc d'offre ou de précaution → actions en baisse
+    source: "Kilian et Park (2009), The Impact of Oil Price Shocks on the U.S. Stock Market, International Economic Review"
+    statut: documente
+    verifie: false
+    carte: energie-mondiale:prix → economie-entreprises:marches_actions (pont)
+    relie_aux_marches: oui (pont)
+    donnee: collectée (fred:DCOILBRENTEU, DCOILWTICO ; stocks EIA)
+  - id: liens_clients_fournisseurs
+    facteur: nouvelles d'un gros client
+    annonce: le cours du fournisseur réagit avec retard aux nouvelles de son client
+    source: "Cohen et Frazzini (2008), Economic Links and Predictable Returns, Journal of Finance 63(4)"
+    statut: documente
+    verifie: true
+    carte: economie-entreprises:entreprises
+    relie_aux_marches: non (la carte n'a pas de chaînes clients-fournisseurs)
+    donnee: non collectée (déclarations des grands clients dans les rapports annuels)
+  - id: demographie_secteurs
+    facteur: évolution prévisible de la pyramide des âges
+    annonce: la demande future par secteur (jouets, soins, maisons de retraite) se lit des années à l'avance ; les cours l'intègrent mal
+    source: "DellaVigna et Pollet (2007), Demographics and Industry Returns, American Economic Review"
+    statut: documente
+    verifie: false
+    carte: migrations-demographie:natalite_vieillissement → economie-entreprises:conjoncture (pont)
+    relie_aux_marches: distance 3
+    donnee: projections de population (ONU) non collectées
+  - id: depenses_publiques_armement
+    facteur: cycle des dépenses publiques (armement, travaux)
+    annonce: les entreprises qui vendent à l'État rapportent davantage selon le cycle politique
+    source: "Belo, Gala et Li (2013), Government Spending, Political Cycles, and the Cross Section of Stock Returns, Journal of Financial Economics"
+    statut: documente
+    verifie: false
+    carte: militaire:depenses ; militaire:industrie_armement ; politique-americaine:budget
+    relie_aux_marches: politique-americaine:budget à distance 2 ; militaire:depenses à distance 3 ; industrie d'armement non reliée
+    donnee: budgets (SIPRI annuel) ; non collectés en continu
+  - id: chomage_inscriptions
+    facteur: nouvelles inscriptions au chômage (hebdomadaires)
+    annonce: composante des indicateurs avancés de l'activité
+    source: "The Conference Board, Leading Economic Index (composantes)"
+    statut: documente
+    verifie: false
+    carte: plancher-social:travail
+    relie_aux_marches: non relié
+    donnee: taux de chômage mensuel collecté (fred:UNRATE) ; inscriptions hebdomadaires (FRED ICSA) non collectées
+  - id: permis_construire
+    facteur: permis de construire
+    annonce: composante des indicateurs avancés ; le logement mène le cycle
+    source: "The Conference Board, Leading Economic Index ; Leamer (2007), Housing IS the Business Cycle, Jackson Hole"
+    statut: documente
+    verifie: false
+    carte: economie-entreprises:immobilier_consommation ; plancher-social:logement
+    relie_aux_marches: non relié
+    donnee: taux hypothécaire collecté (fred:MORTGAGE30US) ; permis (FRED PERMIT) non collectés
+  - id: confiance_menages
+    facteur: confiance des consommateurs
+    annonce: dit les attentes, pas toujours les dépenses (contre-exemple partisan)
+    source: "Mian, Sufi et Khoshkhou (2023), Review of Economics and Statistics"
+    statut: discute
+    verifie: true
+    carte: economie-entreprises:immobilier_consommation
+    relie_aux_marches: non relié
+    donnee: collectée (fred:UMCSENT)
+  - id: metaux_industriels
+    facteur: prix du cuivre et des métaux industriels
+    annonce: lu par les praticiens comme une jauge de la croissance mondiale (« docteur cuivre »)
+    source: null
+    statut: hypothese
+    verifie: false
+    carte: minerais-critiques:cuivre
+    relie_aux_marches: non relié
+    donnee: collectée (fred:PCOPPUSDM, PALUMUSDM, PNICKUSDM, PZINCUSDM ; mensuel)
+
+carte_amont_sans_donnee:
+  # Compartiments en amont des marchés d'actions sur la carte (registre/amont-marches.json) que rien ne mesure chez
+  # nous : les « mécanismes sous-évalués » de notre propre carte. Distance 1 = un seul lien jusqu'aux actions.
+  distance_1: [energie-mondiale:raffinage, eau-moyen-orient:dessalement, union-europeenne:sanctions_ue,
+               economie-entreprises:finance_entreprise, economie-entreprises:defaillances, economie-entreprises:investissement_ia]
+  distance_2: [asie-du-nord-est:japon, calendriers-echeances:fetes, energie-mondiale:nucleaire_civil,
+               minerais-critiques:demande, nucleaire-radiologique:electricite, transports-villes:electrification,
+               transports-villes:route]
+
+trous_de_la_carte:
+  # Facteurs publiés qui n'ont AUCUN chemin vers les marchés d'actions sur la carte aujourd'hui.
+  - fret_vrac (transport-maritime:fret)
+  - liens_clients_fournisseurs (economie-entreprises:entreprises)
+  - chomage_inscriptions (plancher-social:travail)
+  - metaux_industriels (minerais-critiques:cuivre)
+  - depenses_publiques_armement : industrie d'armement (militaire:industrie_armement)
+  - consommation_richesse, permis_construire, confiance_menages (economie-entreprises:immobilier_consommation, plancher-social:logement)
