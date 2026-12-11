@@ -19,3 +19,10 @@ du laboratoire. Aucune cote de marché, aucune prévision de foule, aucune volat
 - Coût : environ 30 minutes d'étiquetage pour l'auteur.
 
 Note : l'étiquetage par l'auteur est reporté (2 h 46, « trente minutes, c'est trop » ce soir) ; le lecteur sera écrit, l'épreuve attendra les étiquettes.
+
+## Précisions (écrites avant toute étiquette)
+- Le registre des questions ne garde que les titres : l'échantillon est tiré parmi les questions de prix de ForecastBench,
+  qui gardent leurs critères de résolution (78 questions distinctes ; 60 tirées, graine 20261211 ; Kalshi 29,
+  Polymarket 20, FRED 7, Manifold 3, yfinance 1).
+- Le lecteur (regles_resolution.py) est commité AVANT les étiquettes ; ses sorties ne sont pas montrées à l'auteur.
+- Page d'étiquetage : https://othman-benbrahim.github.io/lecteur-local/etiquetage-regles.html

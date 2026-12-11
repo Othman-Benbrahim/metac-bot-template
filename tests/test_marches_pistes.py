@@ -33,3 +33,4 @@ def test_stable_sans_parametre_egale_la_reference():
 def test_naissance_w1_est_la_brique():
     q = {"s30": 0.8, "s1": 0.5, "h": 30, "forme": "date", "x": 0.1, "nu": None, "N": 252}
     assert mp.p_naissance(q, 1.0) > mp.p_naissance(q, 0.0)
+
