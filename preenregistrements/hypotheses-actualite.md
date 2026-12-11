@@ -74,3 +74,12 @@ Constat de l'essai (faux modèle, données locales, sans verdict) : beaucoup de 
    fiche, un nom de compartiment et une série publique possible. Rien n'entre dans la carte sans l'accord de l'auteur.
 4. Ajout de l'auteur : les fichiers téléchargeables donnent aussi les pistes de sources proposées, quand il y en a et
    qu'elles sont exploitables (publiques, gratuites, conformes aux règles de l'auteur sur les sources).
+
+## Ajout validé par l'auteur le 2026-12-11 à 19 h 59 (après le premier lot réel)
+Constat du premier lot (procédé, pas verdict) : une partie des gabarits du petit modèle est sans lien plausible.
+Chaque gabarit et chaque ligne de la table famille → compartiment est désormais RELU avant usage par le relais des
+modèles gratuits (decouverte_ia : Azure, puis OVH, puis Gemini, selon les clés), au plus 40 relectures par lot. Le
+relecteur garde ou retire chaque cible ; seules les cibles gardées servent. Un gabarit non relu (pas de réponse) n'est pas
+utilisé : ses lignes sont grises (« gabarit en attente de relecture ») et il est relu au lot suivant. La proposition
+d'origine du petit modèle reste notée à côté (champ « propose »). Les gabarits du premier lot sont relus au lot suivant ;
+les paires déjà testées gardent leur couleur (mémoire).
