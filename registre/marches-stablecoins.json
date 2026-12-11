@@ -1,0 +1,51 @@
+{
+ "preenregistrement": "preenregistrements/marches-stablecoins.md",
+ "calcule": "2026-12-11T04:01Z",
+ "offre": {
+  "premier": "2017-11-29",
+  "dernier": "2026-12-11",
+  "jours": 3300
+ },
+ "beta_regle": 0.0,
+ "delta_regle": -0.0,
+ "n_reglage": 18288,
+ "epreuve": {
+  "questions": 40800,
+  "mois": 71,
+  "pertes": {
+   "R": 0.53265,
+   "S1": 0.53265,
+   "S2": 0.53265
+  },
+  "part_oui": 0.4355,
+  "p_moyennes": {
+   "R": 0.4077,
+   "S1": 0.4077,
+   "S2": 0.4077
+  },
+  "bras": [
+   {
+    "id": "S1",
+    "delta": 0.0,
+    "ic": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "p_holm": 1.0,
+    "gagne": false
+   },
+   {
+    "id": "S2",
+    "delta": 0.0,
+    "ic": [
+     -0.0,
+     0.0
+    ],
+    "p": 0.079,
+    "p_holm": 0.158,
+    "gagne": false
+   }
+  ]
+ }
+}
