@@ -338,7 +338,28 @@ def proposer_sites(client, c, auj: date) -> list[str]:
                     lambda k: f"cité sur Bluesky par {k} comptes différents en {FENETRE_JOURS} jours", "bluesky")
 
 
-def proposer(client, auj: date, candidats, pourquoi, origine: str, prive: Path | None = None) -> list[str]:
+# 2026-12-11 (accord de l'auteur, 18 h 19 : les sites très partagés remontaient surtout du divertissement, mangas, romans
+# en ligne) : un site n'est proposé que si au moins MIN_TITRES_CARTE de ses titres récents portent un mot-clé de la carte
+# (sujets suivis par attention.py : moments du calendrier, entités et thèmes des Briques). Sans mots-clés lisibles ce
+# jour-là, rien n'est proposé.
+MIN_TITRES_CARTE = 2
+
+
+def mots_carte(auj: date) -> list[re.Pattern]:
+    try:
+        import attention
+        mots = {m.strip() for s in attention.sujets(auj) for m in attention.utiles(s.get("mots") or []) if m.strip()}
+    except Exception:
+        return []
+    return [re.compile(r"(?<![\w])" + re.escape(m) + r"(?![\w])", re.I) for m in sorted(mots)]
+
+
+def titres_carte(arts: list[dict], motifs: list[re.Pattern]) -> int:
+    return sum(1 for a in arts if any(m.search(a.get("titre") or "") for m in motifs))
+
+
+def proposer(client, auj: date, candidats, pourquoi, origine: str, prive: Path | None = None,
+             motifs: list[re.Pattern] | None = None) -> list[str]:
     """Commun à Bluesky et Mastodon : candidats(deja) → [(domaine, compte)] ; propose au plus MAX_PROPOSITIONS sites
     dont le flux est lisible (robots.txt vérifié par trouver_flux) et qui ont publié dans la semaine."""
     import decouverte_sources as ds
@@ -350,6 +371,10 @@ def proposer(client, auj: date, candidats, pourquoi, origine: str, prive: Path |
         proposees = []
     deja |= {x.get("domaine", "") for x in proposees}
     rejets = _lire_json(prive / "sites-sans-flux.json", {})
+    motifs = mots_carte(auj) if motifs is None else motifs
+    if not motifs:
+        print("propositions de sites : mots-clés de la carte illisibles, aucune proposition aujourd'hui")
+        return []
     nouvelles = []
     for d, k in candidats(deja):
         if len(nouvelles) >= MAX_PROPOSITIONS:
@@ -365,8 +390,12 @@ def proposer(client, auj: date, candidats, pourquoi, origine: str, prive: Path |
         if not recents:                           # flux sans article de la semaine : pas proposé, réessayé dans 30 jours
             rejets[d] = auj.isoformat()
             continue
+        sujet = titres_carte(recents, motifs)
+        if sujet < MIN_TITRES_CARTE:              # hors des sujets de la carte : pas proposé, réessayé dans 30 jours
+            rejets[d] = auj.isoformat()
+            continue
         nouvelles.append({"id": d, "domaine": d, "flux": url, "pourquoi": pourquoi(k), "origine": origine,
-                          "question": "", "recents": len(recents), "parlants": None, "questions_couvertes": 0,
+                          "question": "", "recents": len(recents), "parlants": sujet, "questions_couvertes": 0,
                           "exemples": [{"titre": a.get("titre", "")[:200], "lien": a.get("lien", ""), "jour": a.get("jour")}
                                        for a in recents[:5]], "date": auj.isoformat(),
                           "statut": "proposee"})

@@ -86,3 +86,13 @@ def test_releves_colonne_ajoutee(tmp_path, monkeypatch):
     cb.noter_releve({"releve": "b", "messages_lus": 2, "coupures": 3})
     L = list(csv.DictReader((tmp_path / "r.csv").open()))
     assert [(x["releve"], x["coupures"]) for x in L] == [("a", ""), ("b", "3")]
+
+
+def test_titres_carte_filtre_le_hors_sujet():
+    import re
+    import collecte_bluesky as cb
+    motifs = [re.compile(r"(?<![\w])" + re.escape(m) + r"(?![\w])", re.I) for m in ("Federal Reserve", "Sudan", "ECB")]
+    arts = [{"titre": "Federal Reserve holds rates"}, {"titre": "War in Sudan: talks stall"}, {"titre": "[第7話]うつろうカノジョたち"},
+            {"titre": "Sudanese pound falls"}, {"titre": "ECBX launch"}]
+    assert cb.titres_carte(arts, motifs) == 2
+    assert cb.titres_carte([{"titre": "[22話]インターネット巫女"}], motifs) == 0

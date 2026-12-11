@@ -311,8 +311,10 @@ compartiments:
     vitesse: semaines à mois
     taille: micro à macro
   traces:
-  - source: prix alimentaires locaux (FAO, publics)
-    statut: a_brancher
+  - source: prix alimentaires locaux de marché, médiane mondiale de l'inflation sur 12 mois (PAM, Humanitarian Data Exchange ; branché le 2026-12-11, décision de l'auteur)
+    statut: collecte
+    fichier: collecte_pam.py
+    adaptateur: pam:pression
   - source: incidents recensés au Soudan (ViolationsWatch)
     statut: collecte
     adaptateur: violations:Sudan

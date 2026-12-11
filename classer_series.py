@@ -96,6 +96,7 @@ PAR_TYPE = {
     "conflictforecast": ("potentiel", "niveau de risque publié par le modèle ConflictForecast (mesure d'un modèle)"),
     "nowcast": ("flux", "variation mensuelle des prix prévue (taux de variation)"),
     "prix_alimentaires": ("flux", "inflation alimentaire mensuelle (taux de variation d'un potentiel)"),
+    "pam": ("flux", "inflation alimentaire sur 12 mois, médiane des marchés du PAM (taux de variation d'un potentiel)"),
     # 2026-12-04 : adaptateurs du lot C (adaptateurs_sources_c.py)
     "cyber_kev": ("flux", "failles exploitées ajoutées au catalogue KEV par jour"),
     "cyber_nvd": ("flux", "failles publiées au NVD par mois"),
