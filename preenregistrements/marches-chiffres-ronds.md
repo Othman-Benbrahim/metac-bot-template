@@ -16,3 +16,10 @@ du laboratoire. Aucune cote de marché, aucune prévision de foule, aucune volat
   cash : 50 $), et seuils TÉMOINS à la même distance mais décalés d'un demi-pas (non ronds).
 - Bras O1 : R corrigé d'un facteur sur la cote pour les seuils ronds, exp(γ), γ réglé sur 2016-2020.
 - Épreuve 2023 à aujourd'hui sur les seuils ronds ; lecture descriptive de la différence ronds / témoins.
+
+## Précisions techniques (écrites après la validation, AVANT tout calcul ; elles ne changent ni les bras ni le critère)
+- R = la brique en service pour « atteint avant » en séance (volatilité de Parkinson, repli si plus de 3 fois celle des
+  clôtures ; Student du bitcoin et de l'éther jusqu'à 120 jours). Horizons 7, 30, 90 jours ; un départ tous les 5 jours.
+- Seuils ronds : tous les multiples du pas situés entre 2 et 20 % du cours ; témoin de chaque seuil rond : décalé de
+  0,37 pas vers l'extérieur (gardé s'il reste entre 2 et 20 %). γ cherché sur une grille de −1,5 à 1,5 par pas de 0,05,
+  sur les seuils ronds de 2016-2020 dont l'échéance tombe avant 2021. 2021-2022 ne servent pas.

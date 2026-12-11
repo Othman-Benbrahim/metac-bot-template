@@ -17,3 +17,12 @@ du laboratoire. Aucune cote de marché, aucune prévision de foule, aucune volat
 - Bras S1 (amplitude) : volatilité de R × (1 + β·|z|) ; bras S2 (direction) : dérive = δ·z. β ≥ 0 et δ réglés sur 2018-2020.
 - Questions fabriquées bitcoin et éther (en séance pour « atteint avant », clôtures pour « à la date »). Épreuve 2021 à
   aujourd'hui.
+
+## Précisions techniques (écrites après la validation, AVANT tout calcul ; elles ne changent ni les bras ni le critère)
+- z : variation du logarithme de l'offre sur 7 jours, centrée et réduite sur les 90 variations précédentes, lue la
+  veille du départ. R = la brique en service : « atteint avant » en séance (Parkinson, repli 3×) ; « à la date » sur les
+  clôtures ; Student du bitcoin et de l'éther jusqu'à 120 jours.
+- S1 : β cherché de 0 à 0,5 par pas de 0,02. S2 : le seuil est décalé de δ·z écarts-types de l'horizon (direction),
+  δ cherché de −0,5 à 0,5 par pas de 0,05 ; pour « atteint avant », ce décalage approche une dérive (déclaré).
+- Réglage : départs 2018-2020 dont l'échéance tombe avant 2021 (l'offre de DefiLlama commence en 2017 ou 2018 : les
+  départs sans 100 jours d'offre sont écartés).

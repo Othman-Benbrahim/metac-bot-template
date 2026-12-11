@@ -18,3 +18,12 @@ du laboratoire. Aucune cote de marché, aucune prévision de foule, aucune volat
 - Questions fabriquées (grille habituelle, sept actifs FRED + bougies Coinbase pour le bitcoin et l'éther en séance).
   Réglage : départs 2015-2020 ; épreuve : départs 2021 à aujourd'hui. Critère jugé sur les départs « après choc ».
 - Déclaré : 2021-2026 ont déjà servi à d'autres essais (sans cette variable).
+
+## Précisions techniques (écrites après la validation, AVANT tout calcul ; elles ne changent ni les bras ni le critère)
+- Partie A : vraies questions de seuil de prix du calibrage d'origine (seuils_prix_essai), une par actif et par jour
+  d'information ; témoins : un jour sur cinq de 2024 à aujourd'hui, mêmes actifs. Log du rapport σ30/σ365 (365 = une
+  année de cotation : 252 rendements pour les indices et le pétrole, 365 pour les cryptomonnaies).
+- Partie B : questions fabriquées sur les clôtures FRED des sept actifs (formes « à la date » et « atteint avant » ;
+  pour « atteint avant », la brique en service sur les clôtures, avec la correction de continuité). w cherché sur une
+  grille de 0 à 1 par pas de 0,05. Bras N1 seul (Holm sur un bras = valeur p brute).
+- Les vraies questions jugées en séance (bitcoin, éther) ne sont pas reprises dans la partie B.
