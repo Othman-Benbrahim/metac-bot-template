@@ -1,0 +1,330 @@
+{
+ "preenregistrement": "preenregistrements/marches-familles.md",
+ "tests": 15,
+ "categories": {
+  "NASDAQCOM": {
+   "tendance": {
+    "variante": {
+     "direction": [
+      "tendance_t252"
+     ],
+     "agitation": []
+    },
+    "delta_selection": 7.398324918143582e-06,
+    "epreuve": {
+     "questions": 26128,
+     "perte_reference": 0.3360656872114146,
+     "delta": 2.457958112345553e-05,
+     "ic": [
+      -8.794945976743266e-06,
+      6.295813821654742e-05
+     ],
+     "p": 0.914
+    },
+    "p_holm": 1.0,
+    "pertinente": false
+   },
+   "ciblage_flux": {
+    "variante": {
+     "direction": [
+      "cible_vol_60"
+     ],
+     "agitation": []
+    },
+    "delta_selection": 3.1665712181606943e-06,
+    "epreuve": {
+     "questions": 26128,
+     "perte_reference": 0.3360656872114146,
+     "delta": -6.012012349942598e-06,
+     "ic": [
+      -1.0798614122378477e-05,
+      -1.8050210431366782e-06
+     ],
+     "p": 0.002
+    },
+    "p_holm": 0.03,
+    "pertinente": true
+   },
+   "ventes_forcees": {
+    "variante": {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_20"
+     ]
+    },
+    "delta_selection": -9.820642268676161e-05,
+    "epreuve": {
+     "questions": 26128,
+     "perte_reference": 0.3360656872114146,
+     "delta": -0.00014091832821397636,
+     "ic": [
+      -0.0002974512597138215,
+      -2.27678720702775e-05
+     ],
+     "p": 0.008
+    },
+    "p_holm": 0.112,
+    "pertinente": false
+   },
+   "reequilibrage": {
+    "variante": {
+     "direction": [
+      "reequilibrage"
+     ],
+     "agitation": []
+    },
+    "delta_selection": 0.0007782322861392425,
+    "epreuve": {
+     "questions": 26128,
+     "perte_reference": 0.3360656872114146,
+     "delta": 0.000270402167419578,
+     "ic": [
+      -0.001013991201428649,
+      0.0016896427541164955
+     ],
+     "p": 0.6465
+    },
+    "p_holm": 1.0,
+    "pertinente": false
+   }
+  },
+  "NIKKEI225": {
+   "tendance": {
+    "variante": {
+     "direction": [
+      "tendance_tmix"
+     ],
+     "agitation": []
+    },
+    "delta_selection": -0.0006100992036865089,
+    "epreuve": {
+     "questions": 25392,
+     "perte_reference": 0.3407582453361504,
+     "delta": 0.00010490867728749221,
+     "ic": [
+      -0.00030094895598086987,
+      0.000518640916323587
+     ],
+     "p": 0.692
+    },
+    "p_holm": 1.0,
+    "pertinente": false
+   },
+   "ciblage_flux": {
+    "variante": {
+     "direction": [
+      "cible_vol_60"
+     ],
+     "agitation": []
+    },
+    "delta_selection": 0.00010946423903057628,
+    "epreuve": {
+     "questions": 25392,
+     "perte_reference": 0.3407582453361504,
+     "delta": 0.00033465790688347194,
+     "ic": [
+      -0.0004005272606788029,
+      0.0011170547644362189
+     ],
+     "p": 0.8225
+    },
+    "p_holm": 1.0,
+    "pertinente": false
+   },
+   "ventes_forcees": {
+    "variante": {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_20"
+     ]
+    },
+    "delta_selection": 0.000285537898162894,
+    "epreuve": {
+     "questions": 25392,
+     "perte_reference": 0.3407582453361504,
+     "delta": -0.00016414481401618266,
+     "ic": [
+      -0.00048584495090379763,
+      0.00012231845658609546
+     ],
+     "p": 0.14
+    },
+    "p_holm": 1.0,
+    "pertinente": false
+   }
+  },
+  "CBBTCUSD": {
+   "tendance": {
+    "variante": {
+     "direction": [
+      "tendance_t252"
+     ],
+     "agitation": []
+    },
+    "delta_selection": 0.001156847706011835,
+    "epreuve": {
+     "questions": 13424,
+     "perte_reference": 0.5271069053939115,
+     "delta": 0.0007342273917763002,
+     "ic": [
+      -0.0004622013713102979,
+      0.002576825820962899
+     ],
+     "p": 0.7965
+    },
+    "p_holm": 1.0,
+    "pertinente": false
+   },
+   "ciblage_flux": {
+    "variante": {
+     "direction": [
+      "cible_vol_60"
+     ],
+     "agitation": []
+    },
+    "delta_selection": 6.190728090733853e-05,
+    "epreuve": {
+     "questions": 13424,
+     "perte_reference": 0.5271069053939115,
+     "delta": 9.755576982318146e-05,
+     "ic": [
+      -0.0002871203922122718,
+      0.0004845765865060508
+     ],
+     "p": 0.676
+    },
+    "p_holm": 1.0,
+    "pertinente": false
+   },
+   "ventes_forcees": {
+    "variante": {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_60"
+     ]
+    },
+    "delta_selection": -1.0901872060252335e-06,
+    "epreuve": {
+     "questions": 13424,
+     "perte_reference": 0.5271069053939115,
+     "delta": -9.166422484120085e-06,
+     "ic": [
+      -6.891600728742884e-05,
+      3.5286028887249154e-05
+     ],
+     "p": 0.4035
+    },
+    "p_holm": 1.0,
+    "pertinente": false
+   },
+   "financement": {
+    "variante": {
+     "direction": [],
+     "agitation": [
+      "financement"
+     ]
+    },
+    "delta_selection": -0.0006463699052315074,
+    "epreuve": {
+     "questions": 13424,
+     "perte_reference": 0.5271069053939115,
+     "delta": 1.7389797916922248e-05,
+     "ic": [
+      -0.0004569209734030909,
+      0.0005125423773337843
+     ],
+     "p": 0.503
+    },
+    "p_holm": 1.0,
+    "pertinente": false
+   }
+  },
+  "CBETHUSD": {
+   "tendance": {
+    "variante": {
+     "direction": [
+      "tendance_t21"
+     ],
+     "agitation": []
+    },
+    "delta_selection": -9.770479811007254e-07,
+    "epreuve": {
+     "questions": 13376,
+     "perte_reference": 0.5682735174925226,
+     "delta": 0.0001709015262381998,
+     "ic": [
+      -0.00028223037283674386,
+      0.0005697671616006194
+     ],
+     "p": 0.7785
+    },
+    "p_holm": 1.0,
+    "pertinente": false
+   },
+   "ciblage_flux": {
+    "variante": {
+     "direction": [
+      "cible_vol_60"
+     ],
+     "agitation": []
+    },
+    "delta_selection": 0.0010958627464435619,
+    "epreuve": {
+     "questions": 13376,
+     "perte_reference": 0.5682735174925226,
+     "delta": 0.0010957999957749286,
+     "ic": [
+      -0.002328272372878863,
+      0.004588475016555068
+     ],
+     "p": 0.72
+    },
+    "p_holm": 1.0,
+    "pertinente": false
+   },
+   "ventes_forcees": {
+    "variante": {
+     "direction": [],
+     "agitation": [
+      "ventes_forcees_20"
+     ]
+    },
+    "delta_selection": 4.596749475213586e-05,
+    "epreuve": {
+     "questions": 13376,
+     "perte_reference": 0.5682735174925226,
+     "delta": -0.00020871021928869498,
+     "ic": [
+      -0.0004730291218433237,
+      4.0922114597424885e-05
+     ],
+     "p": 0.0485
+    },
+    "p_holm": 0.6305,
+    "pertinente": false
+   },
+   "financement": {
+    "variante": {
+     "direction": [],
+     "agitation": [
+      "financement"
+     ]
+    },
+    "delta_selection": -0.0006052283316801821,
+    "epreuve": {
+     "questions": 13376,
+     "perte_reference": 0.5682735174925226,
+     "delta": -0.00035830617071643884,
+     "ic": [
+      -0.000831709996836319,
+      0.0001720172324623888
+     ],
+     "p": 0.079
+    },
+    "p_holm": 0.948,
+    "pertinente": false
+   }
+  }
+ },
+ "calcule": "2026-12-11T11:18Z"
+}
