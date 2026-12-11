@@ -1,0 +1,618 @@
+# Mécanismes environnement-humain sur toute la carte (2026-12-11, demande de l'auteur à 7 h 02 : « le maximum de
+# mécanismes, avec ou sans indicateur, sans s'arrêter à ce qui se mesure »).
+# Chaque mécanisme : environnement → maillon humain (corps, perception, émotion, jugement, groupe) → comportement →
+# compartiments de la carte où il tombe (ecosysteme:compartiment, identifiants réels de ecosystemes/*.yaml).
+# statut : documente (étude publiée) | discute (publié mais contesté ou fragile) | hypothese (proposé par Claude, sans
+#          source). verifie : référence contrôlée en ligne le 2026-12-11 (true) ou citée de mémoire (false).
+# indicateur : ce qui permettrait de le suivre ; null si rien de direct (le mécanisme reste sur la carte quand même).
+# Hors du chargeur de la carte. Compléments : ecosystemes/chainons/economie-entreprises.yaml.
+
+mecanismes:
+
+  # ---------------------------------------------------------------- chaleur, froid, temps qu'il fait
+  - id: chaleur_violence
+    environnement: chaleur
+    humain: [humain:hormones, psyche:emotions, humain:passage_acte]
+    comportement: plus d'agressions et d'homicides les jours chauds
+    tombe_sur: [securite-publique:polices, famille-genre:violences_genre, crime-organise:cartels_mafias]
+    indicateur: températures maximales locales
+    statut: documente
+    source: "Ranson (2014), Crime, weather, and climate change, JEEM"
+    verifie: false
+  - id: chaleur_conflits
+    environnement: chaleur, anomalies de pluie
+    humain: [humain:stress_chronique, humain:nous_eux]
+    comportement: violences entre groupes et conflits armés plus fréquents
+    tombe_sur: [afrique-subsaharienne:groupes_armes, afrique:conflits_continent, inde:manipur, climat-extremes:exposes]
+    indicateur: anomalies de température et de pluie
+    statut: discute
+    source: "Hsiang, Burke et Miguel (2013), Quantifying the Influence of Climate on Human Conflict, Science (méta-analyse contestée, Buhaug et al. 2014)"
+    verifie: false
+  - id: el_nino_guerres_civiles
+    environnement: phase El Niño
+    humain: [humain:besoins_fondamentaux, humain:stress_chronique]
+    comportement: probabilité de nouveaux conflits civils doublée dans les pays tropicaux pendant El Niño
+    tombe_sur: [climat-extremes:oscillations, afrique-subsaharienne:groupes_armes, amerique-latine:violences_criminelles]
+    indicateur: indice ENSO (NOAA)
+    statut: documente
+    source: "Hsiang, Meng et Cane (2011), Civil conflicts are associated with the global climate, Nature"
+    verifie: false
+  - id: chaleur_juges
+    environnement: chaleur extérieure le jour de l'audience
+    humain: [psyche:cognition, psyche:emotions]
+    comportement: juges de l'immigration moins favorables aux demandeurs les jours chauds
+    tombe_sur: [securite-publique:justice, migrations-demographie:politiques_migratoires, politique-americaine:tribunaux]
+    indicateur: température du lieu du tribunal
+    statut: discute
+    source: "Heyes et Saberian (2019), Temperature and Decisions: Evidence from 207,000 Court Cases, AEJ: Applied 11(2) (commentaire critique publié ensuite)"
+    verifie: true
+  - id: chaleur_cognition
+    environnement: chaleur pendant l'effort intellectuel
+    humain: [psyche:cognition]
+    comportement: résultats d'examens plus faibles, apprentissage moindre les années chaudes
+    tombe_sur: [societe-droits:education, corps-humain:chaleur_froid]
+    indicateur: températures pendant les épreuves
+    statut: documente
+    source: "Park (2022), Hot Temperature and High-Stakes Performance, Journal of Human Resources"
+    verifie: false
+  - id: chaleur_haine_en_ligne
+    environnement: chaleur
+    humain: [psyche:emotions, humain:nous_eux]
+    comportement: plus de messages haineux en ligne au-delà de certaines températures
+    tombe_sur: [reseaux-sociaux:corrosion, information-cyber:foules, humain:polarisation]
+    indicateur: températures locales et volume de messages haineux
+    statut: documente
+    source: "Stechemesser, Levermann et Wenz (2022), Temperature impacts on hate speech online, Lancet Planetary Health"
+    verifie: false
+  - id: chaleur_productivite
+    environnement: chaleur dans les ateliers
+    humain: [corps-humain:chaleur_froid]
+    comportement: production horaire et présence au travail en baisse
+    tombe_sur: [economie-entreprises:industrie_manufacturiere, inde:chaleur, plancher-social:travail]
+    indicateur: températures, climatisation des usines
+    statut: documente
+    source: "Somanathan et al. (2021), JPE 129(6)"
+    verifie: true
+  - id: pluie_manifestations
+    environnement: pluie le jour prévu d'une manifestation
+    humain: [humain:controle_percu, humain:contagion_complexe]
+    comportement: moins de participants ; un mouvement plus petit au départ reste plus petit ensuite et pèse moins sur le vote
+    tombe_sur: [politique-interieure:contestation, reseaux-sociaux:soulevements, partis-politiques:adhesion_militantisme]
+    indicateur: pluie le jour J dans les villes concernées
+    statut: documente
+    source: "Madestam, Shoag, Veuger et Yanagizawa-Drott (2013), Do Political Protests Matter? Evidence from the Tea Party Movement, QJE"
+    verifie: false
+  - id: pluie_participation
+    environnement: pluie le jour du vote
+    humain: [humain:controle_percu]
+    comportement: participation plus faible, au détriment d'un camp selon les pays
+    tombe_sur: [politique-interieure:elections, calendriers-echeances:elections, politique-americaine:elections]
+    indicateur: pluie le jour du scrutin
+    statut: documente
+    source: "Gomez, Hansford et Krause (2007), The Republicans Should Pray for Rain, Journal of Politics"
+    verifie: false
+  - id: catastrophe_vote
+    environnement: catastrophe naturelle, sécheresse, inondation
+    humain: [humain:risque_percu, dirigeants-elus:popularite]
+    comportement: les électeurs punissent ou récompensent le sortant selon la gestion visible des secours
+    tombe_sur: [dirigeants-elus:popularite, dirigeants-elus:survie_politique, politique-interieure:elections]
+    indicateur: catastrophes déclarées, aides versées avant le scrutin
+    statut: documente
+    source: "Healy et Malhotra (2009), Myopic Voters and Natural Disaster Policy, APSR"
+    verifie: false
+  - id: hiver_combats
+    environnement: hiver, boue, gel
+    humain: [corps-humain:chaleur_froid, humain:attente]
+    comportement: rythme des offensives ralenti, frappes sur l'énergie pour user le moral civil
+    tombe_sur: [russie-ukraine:hiver_saisons, russie-ukraine:front, infrastructures-critiques:reseaux]
+    indicateur: températures, état des sols
+    statut: hypothese
+  - id: canicule_coupures_colere
+    environnement: canicule plus coupure d'électricité ou d'eau
+    humain: [humain:besoins_fondamentaux, psyche:emotions, humain:foules_identite]
+    comportement: colère qui sort dans la rue (cas libanais, irakien, iranien des étés récents)
+    tombe_sur: [liban-institutions:opinion_colere, eau-moyen-orient:chaleur, iran-nucleaire:societe_iranienne, infrastructures-critiques:chaleur_tempetes]
+    indicateur: températures, coupures signalées
+    statut: hypothese
+
+  # ---------------------------------------------------------------- lumière, saisons, heure, sommeil
+  - id: changement_heure_sommeil
+    environnement: passage à l'heure d'été
+    humain: [psyche:cognition, humain:instant]
+    comportement: nuit raccourcie → plus d'accidents de la route et de crises cardiaques la semaine suivante ; peines plus lourdes le lundi
+    tombe_sur: [transports-villes:securite_routiere, corps-humain:maladies_chroniques, securite-publique:justice]
+    indicateur: dates de changement d'heure
+    statut: documente
+    source: "Cho, Barnes et Guanara (2017), Sleepy Punishers Are Harsh Punishers, Psychological Science"
+    verifie: false
+  - id: jours_courts_humeur
+    environnement: raccourcissement des jours
+    humain: [psyche:sante_mentale, humain:risque_percu]
+    comportement: aversion au risque saisonnière (dépression saisonnière)
+    tombe_sur: [economie-entreprises:marches_actions, psyche:sante_mentale]
+    indicateur: durée du jour par latitude
+    statut: discute
+    source: "Kamstra, Kramer et Levi (2003), AER"
+    verifie: false
+  - id: faim_decisions
+    environnement: pause repas, heure de la journée
+    humain: [humain:besoins_fondamentaux, psyche:cognition]
+    comportement: décisions de libération conditionnelle moins favorables avant la pause
+    tombe_sur: [securite-publique:justice]
+    indicateur: horaire des décisions
+    statut: discute
+    source: "Danziger, Levav et Avnaim-Pesso (2011), PNAS ; ordre des dossiers mis en cause (Weinshall-Margel et Shapard 2011)"
+    verifie: false
+  - id: fatigue_decideurs
+    environnement: sommets et négociations nocturnes, décalage horaire
+    humain: [psyche:cognition, humain:instant]
+    comportement: concessions et erreurs en fin de nuit, accords bâclés
+    tombe_sur: [union-europeenne:institutions, organisations-internationales:conseil_securite, dirigeants-elus:diplomatie_personnelle]
+    indicateur: heure de conclusion des accords
+    statut: hypothese
+  - id: age_sante_dirigeants
+    environnement: vieillissement, maladie du dirigeant
+    humain: [psyche:cognition, humain:hierarchie]
+    comportement: décisions plus rigides, entourage qui filtre, succession non préparée
+    tombe_sur: [dirigeants-elus:age_sante, dirigeants-elus:entourage, dirigeants-elus:mandats_succession]
+    indicateur: âge, apparitions publiques
+    statut: hypothese
+
+  # ---------------------------------------------------------------- pollution, bruit, chimie
+  - id: pollution_criminalite
+    environnement: pollution de l'air
+    humain: [psyche:emotions, humain:passage_acte]
+    comportement: plus de délits les jours pollués, y compris dans les quartiers aisés
+    tombe_sur: [securite-publique:polices, environnement-dechets:qualite_air]
+    indicateur: particules fines, ozone
+    statut: documente
+    source: "Bondy, Roth et Sager (2020), Crime Is in the Air, JAERE"
+    verifie: false
+  - id: pollution_cognition
+    environnement: pollution de l'air sur la durée
+    humain: [psyche:cognition, humain:genes_milieu]
+    comportement: résultats aux tests verbaux et mathématiques plus faibles
+    tombe_sur: [corps-humain:pollution, societe-droits:education, economie-chinoise:emploi]
+    indicateur: particules fines
+    statut: documente
+    source: "Zhang, Chen et Zhang (2018), The impact of exposure to air pollution on cognitive performance, PNAS"
+    verifie: false
+  - id: plomb_violence
+    environnement: plomb (essence, peintures) dans l'enfance
+    humain: [humain:enfance, humain:genes_milieu, humain:passage_acte]
+    comportement: criminalité plus forte vingt ans après
+    tombe_sur: [securite-publique:polices, corps-humain:pollution, plancher-social:pauvrete]
+    indicateur: exposition historique au plomb
+    statut: discute
+    source: "Reyes (2007), Environmental Policy as Social Policy?, B.E. Journal ; ampleur discutée"
+    verifie: false
+  - id: pollution_marches
+    environnement: pollution de l'air dans la ville financière
+    humain: [psyche:emotions, humain:risque_percu]
+    comportement: rendements plus faibles les jours pollués
+    tombe_sur: [economie-entreprises:marches_actions]
+    indicateur: particules fines à Manhattan
+    statut: documente
+    source: "Heyes, Neidell et Saberian (2016), NBER w22753"
+    verifie: true
+
+  # ---------------------------------------------------------------- catastrophes, épidémies, peur
+  - id: attentat_risque_percu
+    environnement: attentat très médiatisé
+    humain: [humain:disponibilite, humain:risque_percu]
+    comportement: on surestime le risque, on évite l'avion, on réclame des mesures de sécurité
+    tombe_sur: [securite-publique:peur, reseaux-transport:aerien, securite-publique:politique]
+    indicateur: couverture médiatique de l'attentat
+    statut: documente
+    source: "Gigerenzer (2004), Dread risk, September 11, and fatal traffic accidents, Psychological Science"
+    verifie: false
+  - id: menace_vote_autoritaire
+    environnement: menace perçue (terrorisme, guerre, épidémie)
+    humain: [humain:nous_eux, humain:conformite_minorite]
+    comportement: ralliement au chef, demande d'ordre, rejet des étrangers
+    tombe_sur: [partis-politiques:droite_radicale_populiste, dirigeants-elus:popularite, migrations-demographie:politiques_migratoires]
+    indicateur: attentats, sondages de popularité
+    statut: documente
+    source: "Mueller (1970), Presidential Popularity from Truman to Johnson, APSR (effet de ralliement)"
+    verifie: false
+  - id: catastrophe_dirigeant_risque
+    environnement: catastrophe vécue dans l'enfance
+    humain: [humain:enfance, psyche:personnalite]
+    comportement: dirigeants d'entreprise plus ou moins risqueurs selon la gravité vécue
+    tombe_sur: [economie-entreprises:dirigeants_entreprise]
+    indicateur: biographie des dirigeants
+    statut: documente
+    source: "Bernile, Bhagwat et Rau (2017), Journal of Finance"
+    verifie: true
+  - id: epidemie_boucs_emissaires
+    environnement: épidémie
+    humain: [humain:nous_eux, humain:croyance_complot]
+    comportement: violences contre une minorité accusée, rumeurs d'origine
+    tombe_sur: [epidemies:recits, epidemies:comportements, croyances-religions:rapports_de_force]
+    indicateur: épidémies déclarées, rumeurs
+    statut: documente
+    source: "Jedwab, Johnson et Koyama (2019), Negative shocks and mass persecutions: evidence from the Black Death, Journal of Economic Growth"
+    verifie: false
+  - id: epidemie_confiance
+    environnement: épidémie vécue jeune
+    humain: [humain:jeunesse, humain:attitude]
+    comportement: confiance durablement plus faible envers les dirigeants et la science
+    tombe_sur: [epidemies:autorites, societe-droits:sante_publique, corruption:confiance]
+    indicateur: épidémies passées par cohorte
+    statut: documente
+    source: "Aksoy, Eichengreen et Saka (2020), The Political Scar of Epidemics, NBER"
+    verifie: false
+  - id: crise_vecue_jeune
+    environnement: grande crise économique vécue jeune
+    humain: [humain:jeunesse, humain:risque_percu]
+    comportement: moindre achat d'actions toute la vie ; croyance plus forte que la réussite dépend de la chance
+    tombe_sur: [classes-sociales:classes_moyennes, economie-entreprises:marches_actions]
+    indicateur: chômage et rendements vécus entre 18 et 25 ans
+    statut: documente
+    source: "Malmendier et Nagel (2011), Depression Babies, QJE ; Giuliano et Spilimbergo (2014), Growing up in a Recession, REStud"
+    verifie: false
+
+  # ---------------------------------------------------------------- calendrier, religion, rituels
+  - id: ramadan_humeur
+    environnement: mois de Ramadan
+    humain: [humain:reciprocite, croyances-religions:islam]
+    comportement: bien-être déclaré plus élevé, rendements boursiers plus élevés ; production plus faible quand les jours sont longs
+    tombe_sur: [croyances-religions:islam, economie-entreprises:marches_actions, turquie:economie_monnaie]
+    indicateur: dates du Ramadan, durée du jeûne
+    statut: documente
+    source: "Campante et Yanagizawa-Drott (2015), Does Religion Affect Economic Growth and Happiness? Evidence from Ramadan, QJE ; Bialkowski et al. (2012)"
+    verifie: false
+  - id: fetes_attention
+    environnement: grandes fêtes, vacances
+    humain: [humain:agenda, humain:attente]
+    comportement: attention publique ailleurs → annonces gênantes publiées pendant les fêtes ; moins de manifestations
+    tombe_sur: [calendriers-echeances:fetes, politique-interieure:gouvernement, information-cyber:attention]
+    indicateur: calendrier des fêtes
+    statut: hypothese
+  - id: anniversaires_mobilisation
+    environnement: date anniversaire d'un massacre, d'une révolution, d'une mort
+    humain: [humain:symboles, culture-memoire:usages_memoire]
+    comportement: manifestations et attaques plus probables aux dates symboliques
+    tombe_sur: [calendriers-echeances:memoire, politique-interieure:contestation, guerre-levant:recits]
+    indicateur: calendrier des dates symboliques
+    statut: hypothese
+  - id: pelerinage_contagion
+    environnement: grands rassemblements religieux
+    humain: [humain:foules_identite]
+    comportement: diffusion d'épidémies et d'idées, bousculades
+    tombe_sur: [epidemies:milieu, croyances-religions:aires_geographiques]
+    indicateur: calendrier des pèlerinages
+    statut: hypothese
+    note: le Hajj rend aussi les pèlerins plus tolérants (Clingingsmith, Khwaja et Kremer 2009, QJE)
+
+  # ---------------------------------------------------------------- sport, compétitions, spectacle
+  - id: defaite_violence_conjugale
+    environnement: défaite inattendue de l'équipe locale
+    humain: [psyche:emotions, humain:passage_acte]
+    comportement: hausse des violences conjugales après une défaite surprise
+    tombe_sur: [famille-genre:violences_genre, competitions-culture:public]
+    indicateur: résultats et cotes d'avant-match
+    statut: documente
+    source: "Card et Dahl (2011), Family Violence and Football, QJE 126(1)"
+    verifie: true
+  - id: defaite_juges
+    environnement: défaite inattendue de l'équipe universitaire locale
+    humain: [psyche:emotions]
+    comportement: juges pour mineurs plus sévères la semaine suivante
+    tombe_sur: [securite-publique:justice]
+    indicateur: résultats sportifs
+    statut: documente
+    source: "Eren et Mocan (2018), Emotional Judges and Unlucky Juveniles, AEJ: Applied 10(3)"
+    verifie: true
+  - id: victoire_vote_sortant
+    environnement: victoire de l'équipe locale juste avant l'élection
+    humain: [psyche:emotions, dirigeants-elus:popularite]
+    comportement: un peu plus de voix pour le sortant
+    tombe_sur: [politique-interieure:elections, dirigeants-elus:popularite]
+    indicateur: résultats sportifs avant le scrutin
+    statut: discute
+    source: "Healy, Malhotra et Mo (2010), PNAS ; réplication discutée (Fowler et Montagnes 2015)"
+    verifie: false
+  - id: defaite_bourse_nationale
+    environnement: défaite de l'équipe nationale en match à élimination
+    humain: [psyche:emotions, humain:nous_eux]
+    comportement: baisse de la bourse nationale le lendemain
+    tombe_sur: [economie-entreprises:marches_actions, competitions-culture:psychologie]
+    indicateur: résultats des grandes compétitions
+    statut: documente
+    source: "Edmans, García et Norli (2007), Journal of Finance"
+    verifie: false
+  - id: victoire_cohesion_nationale
+    environnement: qualification de l'équipe nationale
+    humain: [humain:nous_eux, cultures-emboitees:cultures_nationales]
+    comportement: identité nationale renforcée, moins de violences entre groupes juste après
+    tombe_sur: [afrique-subsaharienne:groupes_armes, cultures-emboitees:cultures_nationales]
+    indicateur: résultats des compétitions
+    statut: documente
+    source: "Depetris-Chauvin, Durante et Campante (2020), Building Nations Through Shared Experiences: Evidence from African Football, AER"
+    verifie: false
+
+  # ---------------------------------------------------------------- milieu médiatique et numérique
+  - id: chaine_partisane_vote
+    environnement: arrivée d'une chaîne de télévision partisane
+    humain: [humain:persuasion, humain:polarisation]
+    comportement: vote déplacé vers le camp de la chaîne
+    tombe_sur: [medias-diffusion:television, politique-interieure:elections, humain:polarisation]
+    indicateur: couverture des chaînes par zone
+    statut: documente
+    source: "DellaVigna et Kaplan (2007), The Fox News Effect, QJE"
+    verifie: false
+  - id: radio_violence
+    environnement: radio de propagande captée ou non selon le relief
+    humain: [humain:persuasion, humain:nous_eux, humain:conformite_minorite]
+    comportement: plus de participation aux massacres là où la radio était captée (Rwanda, 1994)
+    tombe_sur: [information-cyber:recits, medias-diffusion:diffuseurs_internationaux, relief-et-montagnes:obstacles]
+    indicateur: couverture radio, relief
+    statut: documente
+    source: "Yanagizawa-Drott (2014), Propaganda and Conflict: Evidence from the Rwandan Genocide, QJE"
+    verifie: false
+  - id: reseaux_crimes_haine
+    environnement: usage local de Facebook, pannes de réseau
+    humain: [humain:amplification_algorithmique, humain:nous_eux]
+    comportement: plus d'attaques contre les réfugiés là où Facebook est très utilisé ; l'effet tombe pendant les pannes
+    tombe_sur: [reseaux-sociaux:graphe_algorithme, migrations-demographie:politiques_migratoires, securite-publique:polices]
+    indicateur: usage des réseaux, pannes
+    statut: documente
+    source: "Müller et Schwarz (2021), Fanning the Flames of Hate: Social Media and Hate Crime, JEEA"
+    verifie: false
+  - id: presse_pessimiste
+    environnement: ton pessimiste de la presse économique
+    humain: [humain:disponibilite, humain:risque_percu]
+    comportement: baisse passagère des actions le lendemain
+    tombe_sur: [economie-entreprises:marches_actions, medias-diffusion:presse]
+    indicateur: ton des articles (comptage de mots)
+    statut: documente
+    source: "Tetlock (2007), Journal of Finance"
+    verifie: false
+  - id: attention_saturee
+    environnement: grand événement qui accapare l'actualité
+    humain: [humain:agenda, humain:disponibilite]
+    comportement: ce qui sort en même temps est moins vu (annonces, scandales, massacres)
+    tombe_sur: [information-cyber:attention, politique-interieure:gouvernement, organisations-internationales:humanitaire]
+    indicateur: volume d'actualité sur l'événement dominant
+    statut: documente
+    source: "Eisensee et Strömberg (2007), News Droughts, News Floods, and U.S. Disaster Relief, QJE"
+    verifie: false
+  - id: cascade_rumeur
+    environnement: rumeur partagée par des proches
+    humain: [humain:contagion_complexe, humain:conformite_minorite, humain:croyances]
+    comportement: une idée adoptée quand plusieurs proches l'ont adoptée (contagion complexe)
+    tombe_sur: [reseaux-humains:cascades, reseaux-sociaux:desinformation, humain:contagion_complexe]
+    indicateur: partages, structure du réseau
+    statut: documente
+    source: "Centola (2010), The Spread of Behavior in an Online Social Network Experiment, Science"
+    verifie: false
+  - id: fausses_nouvelles_vitesse
+    environnement: plateforme de partage
+    humain: [humain:marche_cognitif, psyche:emotions]
+    comportement: le faux et le surprenant se diffusent plus loin et plus vite que le vrai
+    tombe_sur: [reseaux-sociaux:desinformation, information-cyber:recits]
+    indicateur: diffusion des messages vérifiés faux
+    statut: documente
+    source: "Vosoughi, Roy et Aral (2018), The spread of true and false news online, Science"
+    verifie: false
+  - id: coupure_internet_mobilisation
+    environnement: coupure d'internet par le pouvoir
+    humain: [humain:reseaux_discrets, humain:controle_percu]
+    comportement: la coordination passe à la rue et au local ; la contestation peut s'étendre au lieu de s'éteindre
+    tombe_sur: [information-cyber:coupures, politique-interieure:contestation, iran-nucleaire:societe_iranienne]
+    indicateur: coupures signalées
+    statut: documente
+    source: "Hassanpour (2014), Media Disruption and Revolutionary Unrest: Evidence From Mubarak's Quasi-Experiment, Political Communication"
+    verifie: false
+
+  # ---------------------------------------------------------------- rareté, prix vus, corps
+  - id: prix_pain_emeutes
+    environnement: hausse du prix des aliments de base
+    humain: [humain:besoins_fondamentaux, humain:morale]
+    comportement: émeutes de la faim, surtout dans les villes des pays importateurs
+    tombe_sur: [alimentation-mondiale:importateurs, politique-interieure:contestation, inflation-mondiale:alimentation]
+    indicateur: indice FAO des prix alimentaires
+    statut: documente
+    source: "Bellemare (2015), Rising Food Prices, Food Price Volatility, and Social Unrest, AJAE"
+    verifie: false
+  - id: prix_vus_inflation_percue
+    environnement: prix vus souvent (essence, pain, loyer)
+    humain: [humain:disponibilite, inflation-mondiale:anticipations]
+    comportement: les ménages forment leur idée de l'inflation sur ces prix-là, pas sur l'indice
+    tombe_sur: [inflation-mondiale:anticipations, dirigeants-elus:popularite]
+    indicateur: prix de l'essence et des aliments
+    statut: documente
+    source: "D'Acunto, Malmendier, Ospina et Weber (2021), Exposure to Grocery Prices and Inflation Expectations, JPE"
+    verifie: false
+  - id: perte_economique_vote_extreme
+    environnement: fermeture d'usines liée aux importations
+    humain: [humain:nous_eux, humain:aspiration]
+    comportement: vote plus polarisé, vers les extrêmes
+    tombe_sur: [flux-mondiaux:vote_contestataire, partis-politiques:droite_radicale_populiste, economie-entreprises:echanges]
+    indicateur: emplois industriels perdus par zone
+    statut: documente
+    source: "Autor, Dorn, Hanson et Majlesi (2020), Importing Political Polarization?, AER"
+    verifie: false
+  - id: secheresse_migration
+    environnement: sécheresse prolongée
+    humain: [humain:besoins_fondamentaux, humain:aspiration]
+    comportement: départ des campagnes vers les villes, puis vers l'étranger pour certains
+    tombe_sur: [migrations-demographie:climat_milieu, migrations-demographie:urbanisation, afrique:climat_continent]
+    indicateur: anomalies de pluie, rendements agricoles
+    statut: documente
+    source: "Cattaneo et Peri (2016), The migration response to increasing temperatures, JDE"
+    verifie: false
+  - id: rarete_tunnel
+    environnement: manque d'argent ou de temps
+    humain: [psyche:cognition, humain:instant]
+    comportement: attention captée par l'urgence, décisions à courte vue (emprunts chers)
+    tombe_sur: [plancher-social:pauvrete, classes-sociales:classes_populaires]
+    indicateur: null
+    statut: discute
+    source: "Mani, Mullainathan, Shafir et Zhao (2013), Poverty Impedes Cognitive Function, Science (réplications partielles)"
+    verifie: false
+  - id: jeunes_hommes_violence
+    environnement: forte part de jeunes hommes sans emploi ni mariage possible
+    humain: [humain:jeunesse, humain:hierarchie, humain:aspiration]
+    comportement: recrutement plus facile par les groupes armés et criminels
+    tombe_sur: [afrique-subsaharienne:demographie_jeunesse, crime-organise:cartels_mafias, inde:population_jeunesse]
+    indicateur: pyramide des âges, chômage des jeunes
+    statut: discute
+    source: "Urdal (2006), A Clash of Generations? Youth Bulges and Political Violence, International Studies Quarterly"
+    verifie: false
+
+  # ---------------------------------------------------------------- milieu bâti, relief, densité
+  - id: relief_rebellion
+    environnement: montagnes, forêts
+    humain: [humain:reseaux_discrets]
+    comportement: les insurrections durent plus là où l'État atteint mal
+    tombe_sur: [relief-et-montagnes:guerres, afrique-subsaharienne:groupes_armes, asie-du-sud:afghanistan_pakistan]
+    indicateur: part de terrain montagneux
+    statut: documente
+    source: "Fearon et Laitin (2003), Ethnicity, Insurgency, and Civil War, APSR"
+    verifie: false
+  - id: densite_contagion_sociale
+    environnement: villes denses, places centrales
+    humain: [humain:foules_identite, humain:contagion_complexe]
+    comportement: rassemblements rapides, soulèvements urbains
+    tombe_sur: [transports-villes:forme_urbaine, reseaux-sociaux:soulevements, politique-interieure:contestation]
+    indicateur: densité, places de rassemblement
+    statut: hypothese
+  - id: ilots_chaleur_inegalites
+    environnement: quartiers pauvres plus chauds (moins d'arbres)
+    humain: [corps-humain:chaleur_froid, humain:stress_chronique]
+    comportement: mortalité et tensions plus fortes là où l'on a le moins de moyens de se protéger
+    tombe_sur: [plancher-social:logement, corps-humain:chaleur_froid, classes-sociales:classes_populaires]
+    indicateur: températures de surface par quartier
+    statut: hypothese
+
+  # ---------------------------------------------------------------- jugement des décideurs et des experts
+  - id: optimisme_planificateur
+    environnement: grands projets, guerres annoncées courtes
+    humain: [psyche:cognition, humain:hierarchie]
+    comportement: durées et coûts sous-estimés (guerre « courte », chantier « dans les délais »)
+    tombe_sur: [russie-ukraine:front, militaire:doctrines, sciences-techniques:attentes]
+    indicateur: écart entre prévisions officielles et réalisé
+    statut: documente
+    source: "Kahneman et Tversky (1979), Intuitive prediction: biases and corrective procedures ; Flyvbjerg (2003), Megaprojects and Risk"
+    verifie: false
+  - id: pensee_de_groupe
+    environnement: cercle fermé autour du chef
+    humain: [dirigeants-elus:entourage, humain:conformite_minorite]
+    comportement: désaccords tus, mauvaises décisions collectives (baie des Cochons)
+    tombe_sur: [dirigeants-elus:entourage, politique-americaine:entourage, militaire:doctrines]
+    indicateur: null
+    statut: discute
+    source: "Janis (1972), Victims of Groupthink"
+    verifie: false
+  - id: experts_herissons
+    environnement: experts médiatisés à une seule grande idée
+    humain: [psyche:cognition, humain:attitude]
+    comportement: prévisions moins bonnes que celles d'experts prudents et éclectiques
+    tombe_sur: [observateur-mesure:biais, medias-diffusion:television]
+    indicateur: scores des prévisions publiques
+    statut: documente
+    source: "Tetlock (2005), Expert Political Judgment"
+    verifie: false
+  - id: aversion_perte_dirigeants
+    environnement: dirigeant qui perd du terrain (guerre, sondages)
+    humain: [psyche:cognition, humain:risque_percu]
+    comportement: pari plus risqué pour se refaire plutôt que d'accepter la perte (« gambling for resurrection »)
+    tombe_sur: [dirigeants-elus:survie_politique, russie-ukraine:negociations, guerre-levant:israel]
+    indicateur: pertes militaires, sondages
+    statut: documente
+    source: "Downs et Rocke (1994), Conflict, Agency, and Gambling for Resurrection, AJPS ; Kahneman et Tversky (1979), Prospect Theory, Econometrica"
+    verifie: false
+  - id: ancrage_negociation
+    environnement: premier chiffre posé sur la table
+    humain: [psyche:cognition]
+    comportement: les accords finissent près du premier chiffre annoncé
+    tombe_sur: [iran-nucleaire:negociations, russie-ukraine:negociations, organisations-internationales:commerce_mondial]
+    indicateur: positions d'ouverture publiées
+    statut: documente
+    source: "Tversky et Kahneman (1974), Judgment under Uncertainty: Heuristics and Biases, Science"
+    verifie: false
+  - id: chef_humilie_escalade
+    environnement: humiliation publique d'un dirigeant
+    humain: [humain:symboles, humain:hierarchie, non-proliferation:peur_prestige]
+    comportement: réplique pour sauver la face, même coûteuse
+    tombe_sur: [non-proliferation:peur_prestige, dirigeants-elus:diplomatie_personnelle, militaire:doctrines]
+    indicateur: null
+    statut: hypothese
+
+  # ---------------------------------------------------------------- groupes, identité, imitation
+  - id: falsification_preferences
+    environnement: régime qui punit l'opinion
+    humain: [humain:opinion_privee, humain:falsification, humain:opinion_publique]
+    comportement: chacun cache son opinion ; un petit choc révèle d'un coup la masse cachée → effondrement soudain
+    tombe_sur: [politique-interieure:regime, politique-interieure:coups_transitions, iran-nucleaire:societe_iranienne]
+    indicateur: null
+    statut: documente
+    source: "Kuran (1991), Now Out of Never: The Element of Surprise in the East European Revolution of 1989, World Politics"
+    verifie: false
+  - id: seuils_participation
+    environnement: nombre de gens déjà dans la rue
+    humain: [humain:conformite_minorite, humain:contagion_complexe]
+    comportement: chacun rejoint au-delà de son propre seuil ; faible écart de départ, grosse différence d'arrivée
+    tombe_sur: [politique-interieure:contestation, reseaux-sociaux:soulevements, humain:foules_identite]
+    indicateur: participation observée
+    statut: documente
+    source: "Granovetter (1978), Threshold Models of Collective Behavior, AJS"
+    verifie: false
+  - id: course_guichets
+    environnement: rumeur sur une banque, files visibles
+    humain: [crises-bancaires:confiance, humain:contagion_complexe]
+    comportement: retirer avant les autres, ce qui fait tomber la banque
+    tombe_sur: [crises-bancaires:depots, crises-bancaires:confiance, crises-bancaires:faillites]
+    indicateur: retraits, recherches en ligne, messages
+    statut: documente
+    source: "Diamond et Dybvig (1983), Bank Runs, Deposit Insurance, and Liquidity, JPE"
+    verifie: false
+  - id: cascades_information
+    environnement: décisions des autres visibles
+    humain: [humain:conformite_minorite]
+    comportement: on suit les choix précédents en ignorant sa propre information ; modes fragiles
+    tombe_sur: [reseaux-humains:cascades, economie-entreprises:investissement_ia, crises-bancaires:marches]
+    indicateur: null
+    statut: documente
+    source: "Bikhchandani, Hirshleifer et Welch (1992), A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades, JPE"
+    verifie: false
+  - id: contact_prejuges
+    environnement: contact régulier avec l'autre groupe
+    humain: [humain:nous_eux, humain:empathie]
+    comportement: préjugés en baisse quand le contact est égal et coopératif
+    tombe_sur: [migrations-demographie:diasporas, cultures-emboitees:cultures_locales]
+    indicateur: mixité des quartiers, écoles, équipes
+    statut: documente
+    source: "Pettigrew et Tropp (2006), A meta-analytic test of intergroup contact theory, JPSP"
+    verifie: false
+  - id: confiance_heritee
+    environnement: histoire (traite, guerres, colonisation)
+    humain: [humain:culture_ecologie, humain:reciprocite]
+    comportement: méfiance transmise sur des générations, échanges plus faibles
+    tombe_sur: [afrique-subsaharienne:integration_commerciale, economie-entreprises:echanges, corruption:confiance]
+    indicateur: enquêtes de confiance
+    statut: documente
+    source: "Nunn et Wantchekon (2011), The Slave Trade and the Origins of Mistrust in Africa, AER"
+    verifie: false
+
+  # ---------------------------------------------------------------- espace, rayonnement, ciel
+  - id: eclipse_presages
+    environnement: éclipse, comète, phénomène céleste rare
+    humain: [humain:croyances, humain:symboles]
+    comportement: récits de présage, peur, opportunités pour les prophètes
+    tombe_sur: [soleil-espace:recits, croyances-religions:sectes]
+    indicateur: calendrier astronomique
+    statut: hypothese
+  - id: tempete_solaire_panique
+    environnement: tempête solaire qui coupe GPS ou réseaux
+    humain: [humain:risque_percu, humain:croyance_complot]
+    comportement: la panne est lue comme une attaque avant d'être expliquée
+    tombe_sur: [soleil-espace:gps, information-cyber:recits, infrastructures-critiques:cascades]
+    indicateur: indice Kp, pannes signalées
+    statut: hypothese
+
+recoupements_proposes:
+  # Calculés sur le tableau ci-dessus par mise_au_point/chainons_recoupements.py → registre/chainons-recoupements.json.
+  calcul: mise_au_point/chainons_recoupements.py

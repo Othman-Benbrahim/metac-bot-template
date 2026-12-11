@@ -1,0 +1,343 @@
+{
+ "mecanismes": 83,
+ "statuts": {
+  "documente": 56,
+  "discute": 9,
+  "hypothese": 16,
+  "contre": 2
+ },
+ "familles": {
+  "chaleur_meteo": 19,
+  "lumiere_rythme": 6,
+  "pollution": 5,
+  "catastrophe_menace": 10,
+  "calendrier_rituel": 4,
+  "sport_spectacle": 5,
+  "milieu_mediatique": 11,
+  "rarete_prix": 5,
+  "milieu_bati_relief": 3,
+  "pouvoir_groupe": 12,
+  "ciel_espace": 2,
+  "autre": 1
+ },
+ "compartiments_atteints": 128,
+ "ecosystemes_atteints": 54,
+ "ecosystemes_de_la_carte": 83,
+ "compartiments_inconnus": [],
+ "plus_atteints": [
+  {
+   "compartiment": "economie-entreprises:marches_actions",
+   "mecanismes": 9
+  },
+  {
+   "compartiment": "politique-interieure:contestation",
+   "mecanismes": 6
+  },
+  {
+   "compartiment": "securite-publique:polices",
+   "mecanismes": 4
+  },
+  {
+   "compartiment": "afrique-subsaharienne:groupes_armes",
+   "mecanismes": 4
+  },
+  {
+   "compartiment": "securite-publique:justice",
+   "mecanismes": 4
+  },
+  {
+   "compartiment": "politique-interieure:elections",
+   "mecanismes": 4
+  },
+  {
+   "compartiment": "dirigeants-elus:popularite",
+   "mecanismes": 4
+  },
+  {
+   "compartiment": "economie-entreprises:conjoncture",
+   "mecanismes": 4
+  },
+  {
+   "compartiment": "migrations-demographie:politiques_migratoires",
+   "mecanismes": 3
+  },
+  {
+   "compartiment": "economie-entreprises:industrie_manufacturiere",
+   "mecanismes": 3
+  },
+  {
+   "compartiment": "reseaux-sociaux:soulevements",
+   "mecanismes": 3
+  },
+  {
+   "compartiment": "iran-nucleaire:societe_iranienne",
+   "mecanismes": 3
+  },
+  {
+   "compartiment": "information-cyber:recits",
+   "mecanismes": 3
+  },
+  {
+   "compartiment": "militaire:doctrines",
+   "mecanismes": 3
+  },
+  {
+   "compartiment": "economie-entreprises:immobilier_consommation",
+   "mecanismes": 3
+  }
+ ],
+ "maillons_humains": [
+  {
+   "maillon": "psyche:cognition",
+   "mecanismes": 12
+  },
+  {
+   "maillon": "psyche:emotions",
+   "mecanismes": 11
+  },
+  {
+   "maillon": "humain:nous_eux",
+   "mecanismes": 10
+  },
+  {
+   "maillon": "humain:risque_percu",
+   "mecanismes": 8
+  },
+  {
+   "maillon": "humain:conformite_minorite",
+   "mecanismes": 6
+  },
+  {
+   "maillon": "humain:besoins_fondamentaux",
+   "mecanismes": 5
+  },
+  {
+   "maillon": "humain:contagion_complexe",
+   "mecanismes": 5
+  },
+  {
+   "maillon": "humain:passage_acte",
+   "mecanismes": 4
+  },
+  {
+   "maillon": "humain:hierarchie",
+   "mecanismes": 4
+  },
+  {
+   "maillon": "humain:disponibilite",
+   "mecanismes": 4
+  },
+  {
+   "maillon": "humain:stress_chronique",
+   "mecanismes": 3
+  },
+  {
+   "maillon": "corps-humain:chaleur_froid",
+   "mecanismes": 3
+  },
+  {
+   "maillon": "humain:controle_percu",
+   "mecanismes": 3
+  },
+  {
+   "maillon": "humain:foules_identite",
+   "mecanismes": 3
+  },
+  {
+   "maillon": "humain:instant",
+   "mecanismes": 3
+  }
+ ],
+ "convergences": [
+  {
+   "compartiment": "economie-entreprises:marches_actions",
+   "mecanismes": 9,
+   "familles": [
+    "calendrier_rituel",
+    "catastrophe_menace",
+    "lumiere_rythme",
+    "milieu_mediatique",
+    "pollution",
+    "sport_spectacle"
+   ],
+   "ids": [
+    "crise_vecue_jeune",
+    "defaite_bourse_nationale",
+    "eco_13_finance_entreprise_marches_actions",
+    "eco_14_defaillances_marches_actions",
+    "eco_15_investissement_ia_marches_actions",
+    "jours_courts_humeur",
+    "pollution_marches",
+    "presse_pessimiste",
+    "ramadan_humeur"
+   ]
+  },
+  {
+   "compartiment": "politique-interieure:contestation",
+   "mecanismes": 6,
+   "familles": [
+    "calendrier_rituel",
+    "chaleur_meteo",
+    "milieu_bati_relief",
+    "milieu_mediatique",
+    "pouvoir_groupe",
+    "rarete_prix"
+   ],
+   "ids": [
+    "anniversaires_mobilisation",
+    "coupure_internet_mobilisation",
+    "densite_contagion_sociale",
+    "pluie_manifestations",
+    "prix_pain_emeutes",
+    "seuils_participation"
+   ]
+  },
+  {
+   "compartiment": "dirigeants-elus:popularite",
+   "mecanismes": 4,
+   "familles": [
+    "catastrophe_menace",
+    "chaleur_meteo",
+    "rarete_prix",
+    "sport_spectacle"
+   ],
+   "ids": [
+    "catastrophe_vote",
+    "menace_vote_autoritaire",
+    "prix_vus_inflation_percue",
+    "victoire_vote_sortant"
+   ]
+  },
+  {
+   "compartiment": "securite-publique:polices",
+   "mecanismes": 4,
+   "familles": [
+    "chaleur_meteo",
+    "milieu_mediatique",
+    "pollution"
+   ],
+   "ids": [
+    "chaleur_violence",
+    "plomb_violence",
+    "pollution_criminalite",
+    "reseaux_crimes_haine"
+   ]
+  },
+  {
+   "compartiment": "afrique-subsaharienne:groupes_armes",
+   "mecanismes": 4,
+   "familles": [
+    "chaleur_meteo",
+    "milieu_bati_relief",
+    "sport_spectacle"
+   ],
+   "ids": [
+    "chaleur_conflits",
+    "el_nino_guerres_civiles",
+    "relief_rebellion",
+    "victoire_cohesion_nationale"
+   ]
+  },
+  {
+   "compartiment": "securite-publique:justice",
+   "mecanismes": 4,
+   "familles": [
+    "chaleur_meteo",
+    "lumiere_rythme",
+    "sport_spectacle"
+   ],
+   "ids": [
+    "chaleur_juges",
+    "changement_heure_sommeil",
+    "defaite_juges",
+    "faim_decisions"
+   ]
+  },
+  {
+   "compartiment": "politique-interieure:elections",
+   "mecanismes": 4,
+   "familles": [
+    "chaleur_meteo",
+    "milieu_mediatique",
+    "sport_spectacle"
+   ],
+   "ids": [
+    "catastrophe_vote",
+    "chaine_partisane_vote",
+    "pluie_participation",
+    "victoire_vote_sortant"
+   ]
+  },
+  {
+   "compartiment": "economie-entreprises:conjoncture",
+   "mecanismes": 4,
+   "familles": [
+    "chaleur_meteo",
+    "milieu_mediatique",
+    "pollution"
+   ],
+   "ids": [
+    "eco_11_investissement_ia_conjoncture",
+    "eco_6_industrie_manufacturiere_conjoncture",
+    "eco_7_industrie_manufacturiere_conjoncture",
+    "eco_8_services_conjoncture"
+   ]
+  },
+  {
+   "compartiment": "migrations-demographie:politiques_migratoires",
+   "mecanismes": 3,
+   "familles": [
+    "catastrophe_menace",
+    "chaleur_meteo",
+    "milieu_mediatique"
+   ],
+   "ids": [
+    "chaleur_juges",
+    "menace_vote_autoritaire",
+    "reseaux_crimes_haine"
+   ]
+  },
+  {
+   "compartiment": "reseaux-sociaux:soulevements",
+   "mecanismes": 3,
+   "familles": [
+    "chaleur_meteo",
+    "milieu_bati_relief",
+    "pouvoir_groupe"
+   ],
+   "ids": [
+    "densite_contagion_sociale",
+    "pluie_manifestations",
+    "seuils_participation"
+   ]
+  },
+  {
+   "compartiment": "iran-nucleaire:societe_iranienne",
+   "mecanismes": 3,
+   "familles": [
+    "chaleur_meteo",
+    "milieu_mediatique",
+    "pouvoir_groupe"
+   ],
+   "ids": [
+    "canicule_coupures_colere",
+    "coupure_internet_mobilisation",
+    "falsification_preferences"
+   ]
+  },
+  {
+   "compartiment": "economie-entreprises:immobilier_consommation",
+   "mecanismes": 3,
+   "familles": [
+    "chaleur_meteo",
+    "milieu_mediatique",
+    "rarete_prix"
+   ],
+   "ids": [
+    "eco_1_conjoncture_immobilier_consommation",
+    "eco_2_conjoncture_immobilier_consommation",
+    "eco_3_conjoncture_immobilier_consommation"
+   ]
+  }
+ ]
+}
