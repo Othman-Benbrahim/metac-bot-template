@@ -26,3 +26,8 @@
 - [putin-says-russia-spared-coca-colas-assets-from-state-takeov](putin-says-russia-spared-coca-colas-assets-from-state-takeov.md) (telephone/Qwen3-14B-Q4_0)
 - [putin-demands-macron-and-british-prime-minister-andy-burnham](putin-demands-macron-and-british-prime-minister-andy-burnham.md) (telephone/Qwen3-14B-Q4_0)
 - [moscow-protests-japans-plan-to-deploy-hypersonic-missiles-ne](moscow-protests-japans-plan-to-deploy-hypersonic-missiles-ne.md) (telephone/Qwen3-14B-Q4_0)
+- [eisenkot-wins-knesset-confidence-vote-sending-netanyahu-into](eisenkot-wins-knesset-confidence-vote-sending-netanyahu-into.md) (telephone/Qwen3-14B-Q4_0)
+- [nvidia-cuts-jensen-huang-s-salary-to-1-and-warns-of-possible](nvidia-cuts-jensen-huang-s-salary-to-1-and-warns-of-possible.md) (telephone/Qwen3-14B-Q4_0)
+- [widows-inheritance-is-a-right-not-a-favour-lhc-rules](widows-inheritance-is-a-right-not-a-favour-lhc-rules.md) (telephone/Qwen3-14B-Q4_0)
+- [na-calls-for-relief-to-sugarcane-growers](na-calls-for-relief-to-sugarcane-growers.md) (telephone/Qwen3-14B-Q4_0)
+- [australia-backs-pakistans-counterterror-efforts](australia-backs-pakistans-counterterror-efforts.md) (telephone/Qwen3-14B-Q4_0)
