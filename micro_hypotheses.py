@@ -104,9 +104,10 @@ def tester(S: Series, H: list[dict]) -> list[dict]:
             r, n = r_retard(an, x, y, h["k_fixe"], "d")
             h.update(k=h["k_fixe"], r_d=r, n_d=n, p_d=p_de(r, n, False))
         else:
-            best = max((r_retard(an, x, y, k, "d") + (k,) for k in range(RETARD_MAX + 1)), key=lambda t: abs(t[0]))
+            k0 = h.get("k_min", 0)
+            best = max((r_retard(an, x, y, k, "d") + (k,) for k in range(k0, RETARD_MAX + 1)), key=lambda t: abs(t[0]))
             r, n, k = best
-            h.update(k=k, r_d=r, n_d=n, p_d=min(1.0, p_de(r, n, False) * (RETARD_MAX + 1)))
+            h.update(k=k, r_d=r, n_d=n, p_d=min(1.0, p_de(r, n, False) * (RETARD_MAX + 1 - k0)))
         h["_al"] = al
     s1 = bh([h["p_d"] for h in H])
     surv = [h for h, ok in zip(H, s1) if ok]
@@ -126,6 +127,16 @@ def tester(S: Series, H: list[dict]) -> list[dict]:
         if h["tient"]:
             h["sens"] = "+" if h["r_d"] > 0 else "-"
     return H
+
+
+# Filtres des angles morts (proposés après le passage d'essai, validés par l'auteur le 2026-12-11 à 16 h 14) :
+# 1 au moins une période de décalage ; 2 pas deux séries de même source ou de même nature ; 3 une fois chaque paire.
+METEO = {"meteo", "climat", "era5", "pluie"}
+
+
+def meme_nature(sa: str, sb: str) -> bool:
+    fa, fb = sa.split(":")[0], sb.split(":")[0]
+    return fa == fb or (fa in METEO and fb in METEO)
 
 
 def delai_texte(k: int, pas: str) -> str:
@@ -188,10 +199,14 @@ def lot(reg: Path = ad.REG, agents: bool = True, dossier_carte: Path = ec.DOSSIE
         if p["de"] in S.s and p["vers"] in S.s and S.s[p["de"]][0] != S.s[p["vers"]][0]:
             H.append({"sorte": "pont", "de": p["de"], "vers": p["vers"], "effet_ecrit": None})
     ids = sorted(S.s)
+    paires_vues = set()
     for a in ids:
         for b in ids:
-            if a != b and (a, b) not in lies and S.s[a][0] != S.s[b][0] and cb.compatibles(S.s[a][0], S.s[b][0]):
-                H.append({"sorte": "angle_mort", "de": a, "vers": b, "effet_ecrit": None})
+            sa, sb = S.s[a][0], S.s[b][0]
+            if a == b or (a, b) in lies or sa == sb or not cb.compatibles(sa, sb) or meme_nature(sa, sb) or (sa, sb) in paires_vues:
+                continue
+            paires_vues.add((sa, sb))                       # filtre 3 : une seule fois chaque paire de séries
+            H.append({"sorte": "angle_mort", "de": a, "vers": b, "effet_ecrit": None, "k_min": 1})
     for h in H:
         h["serie_de"], h["serie_vers"] = S.s[h["de"]][0], S.s[h["vers"]][0]
     tester(S, H)

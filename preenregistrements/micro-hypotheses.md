@@ -62,3 +62,11 @@ les mesures manquantes.
 - Agents : decouverte_ia.demander (modèles gratuits, plafond d'appels) ; au plus 20 compartiments sans série par lot pour
   le chercheur de mesure ; relecteur pour chaque angle mort qui tient (plafond 40 par lot).
 - Code : micro_hypotheses.py ; résultats registre/micro-hypotheses/ (lot daté, fiches, mesures manquantes, carte-auto).
+
+## Filtres des angles morts (validés par l'auteur le 2026-12-11 à 16 h 14)
+Proposés APRÈS un passage d'essai sans agents (déclaré à l'auteur) : 266 des 338 angles morts trouvés étaient
+simultanés, 240 comparaient deux séries de la même source, et des paires revenaient plusieurs fois. Pour les seuls
+angles morts : (1) au moins une période de décalage (retards 1 à 12, p multiplié par 12) ; (2) pas deux séries de la
+même source (même préfixe d'adaptateur) ni deux séries météorologiques (meteo, climat, era5, pluie) ; (3) une seule
+fois chaque paire de séries (premier couple de compartiments rencontré, ordre alphabétique). Relations existantes et
+chaînes inchangées.

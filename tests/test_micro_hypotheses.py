@@ -50,3 +50,8 @@ def test_appliquer_automatique(tmp_path):
     assert R[1]["statut"] == "verifie"                        # statut posé par l'auteur : jamais touché
     assert R[2]["statut"] == "ombre" and R[2]["de"] == "c" and len(R) == 3   # entre fiches : non injecté
     assert ec.valider({"theme": "t", **out["t"]}) is not None
+
+
+def test_filtres_angles_morts():
+    assert mh.meme_nature("fred:DGS10", "fred:DFF") and mh.meme_nature("meteo:delhi", "era5:pendjab")
+    assert not mh.meme_nature("fred:DHHNGSP", "meteo:houston")
