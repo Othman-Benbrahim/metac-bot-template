@@ -1,0 +1,56 @@
+{
+ "preenregistrement": "preenregistrements/marches-chiffres-ronds.md",
+ "calcule": "2026-12-11T02:22Z",
+ "gamma_regle": -0.3,
+ "n_reglage_ronds": 4325,
+ "lecture_reglage": {
+  "ronds": {
+   "n": 4325,
+   "realise": 0.6173,
+   "annonce": 0.6672
+  },
+  "temoins": {
+   "n": 2805,
+   "realise": 0.5943,
+   "annonce": 0.6291
+  }
+ },
+ "epreuve_seuils_ronds": {
+  "questions": 10172,
+  "mois": 47,
+  "pertes": {
+   "R": 0.54695,
+   "O1": 0.55747
+  },
+  "part_oui": 0.473,
+  "p_moyennes": {
+   "R": 0.4632,
+   "O1": 0.4124
+  },
+  "bras": [
+   {
+    "id": "O1",
+    "delta": 0.01052,
+    "ic": [
+     0.00381,
+     0.0169
+    ],
+    "p": 0.001,
+    "p_holm": 0.001,
+    "gagne": false
+   }
+  ]
+ },
+ "lecture_epreuve": {
+  "ronds": {
+   "n": 10172,
+   "realise": 0.473,
+   "annonce": 0.4632
+  },
+  "temoins": {
+   "n": 7590,
+   "realise": 0.4065,
+   "annonce": 0.3878
+  }
+ }
+}

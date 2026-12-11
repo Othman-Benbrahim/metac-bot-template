@@ -1,0 +1,66 @@
+{
+ "preenregistrement": "preenregistrements/marches-naissance.md",
+ "calcule": "2026-12-11T02:22Z",
+ "partie_A": {
+  "naissances": 94,
+  "log_rapport_moyen_naissances": -0.1269,
+  "part_apres_choc_naissances": 0.1809,
+  "jours_temoins_2024_2026": 1167,
+  "log_rapport_moyen_temoins": -0.0478,
+  "part_apres_choc_temoins": 0.1799
+ },
+ "w_regle": 0.7,
+ "n_reglage_apres_choc": 15216,
+ "epreuve_apres_choc": {
+  "questions": 17152,
+  "mois": 43,
+  "pertes": {
+   "R": 0.44742,
+   "N1": 0.44493
+  },
+  "part_oui": 0.3165,
+  "p_moyennes": {
+   "R": 0.3309,
+   "N1": 0.311
+  },
+  "bras": [
+   {
+    "id": "N1",
+    "delta": -0.00248,
+    "ic": [
+     -0.00534,
+     -0.0003
+    ],
+    "p": 0.026,
+    "p_holm": 0.026,
+    "gagne": true
+   }
+  ]
+ },
+ "lecture_tous_departs": {
+  "questions": 111008,
+  "mois": 72,
+  "pertes": {
+   "R": 0.42823,
+   "N1": 0.4239
+  },
+  "part_oui": 0.2834,
+  "p_moyennes": {
+   "R": 0.258,
+   "N1": 0.2634
+  },
+  "bras": [
+   {
+    "id": "N1",
+    "delta": -0.00433,
+    "ic": [
+     -0.0057,
+     -0.00303
+    ],
+    "p": 0.0,
+    "p_holm": 0.0,
+    "gagne": true
+   }
+  ]
+ }
+}
