@@ -55,6 +55,7 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 5 23 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_tfr
 11 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_veille
 17 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_fred
+47 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh apprentissage_marches   # 2026-12-11 : champion et challengers, réglages réappris chaque mois
 23 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_meteo
 29 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_eia
 35 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_ouvertes
