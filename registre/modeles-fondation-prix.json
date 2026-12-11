@@ -1,0 +1,134 @@
+{
+ "preenregistrement": "preenregistrements/modeles-fondation-prix.md",
+ "questions": 19200,
+ "concurrents": {
+  "ts_icl": {
+   "complet": {
+    "questions": 19200,
+    "mois": 47,
+    "delta": -7.088922823416554e-05,
+    "ic": [
+     -0.014659709297146382,
+     0.014173670668817
+    ],
+    "p": 0.5125
+   },
+   "perte_brique": 0.4406468222302414,
+   "perte_concurrent": 0.4405759330020072,
+   "p_holm": 1.0,
+   "bat_la_brique": false
+  },
+  "chronos_bolt": {
+   "complet": {
+    "questions": 19200,
+    "mois": 47,
+    "delta": 0.014186753580305987,
+    "ic": [
+     -0.008757802563621669,
+     0.037875007544100656
+    ],
+    "p": 0.88
+   },
+   "perte_brique": 0.4406468222302414,
+   "perte_concurrent": 0.4548335758105473,
+   "p_holm": 1.0,
+   "bat_la_brique": false
+  },
+  "timesfm_2p5": {
+   "complet": {
+    "questions": 19200,
+    "mois": 47,
+    "delta": 0.07078876060054841,
+    "ic": [
+     0.042736342961925855,
+     0.10118774259212947
+    ],
+    "p": 1.0
+   },
+   "perte_brique": 0.4406468222302414,
+   "perte_concurrent": 0.5114355828307898,
+   "p_holm": 1.0,
+   "bat_la_brique": false
+  }
+ },
+ "verdict": {
+  "ts_icl": "ne bat pas la brique : dossier fermé",
+  "modeles_libres_confirmes": [],
+  "decision": "aucun concurrent ne bat la brique"
+ },
+ "par_actif_horizon": {
+  "NASDAQCOM|7": {
+   "n": 1640,
+   "ts_icl": -0.008804831187459523,
+   "chronos_bolt": 0.005183363205652898,
+   "timesfm_2p5": 0.017498405012288155
+  },
+  "NASDAQCOM|30": {
+   "n": 1616,
+   "ts_icl": -0.012341185880151406,
+   "chronos_bolt": 0.039361940813061776,
+   "timesfm_2p5": 0.0344878295801483
+  },
+  "NASDAQCOM|90": {
+   "n": 1544,
+   "ts_icl": -0.047965421828520455,
+   "chronos_bolt": 0.02114471703123608,
+   "timesfm_2p5": 0.05876109769908303
+  },
+  "NIKKEI225|7": {
+   "n": 1640,
+   "ts_icl": -0.0036569359354477965,
+   "chronos_bolt": 0.00854941041303162,
+   "timesfm_2p5": 0.016738846238471137
+  },
+  "NIKKEI225|30": {
+   "n": 1616,
+   "ts_icl": 0.014541132879659127,
+   "chronos_bolt": -0.014914457179294287,
+   "timesfm_2p5": 0.04205895727666734
+  },
+  "NIKKEI225|90": {
+   "n": 1544,
+   "ts_icl": 0.07913950256904707,
+   "chronos_bolt": -0.013449170362660743,
+   "timesfm_2p5": 0.1377454443659238
+  },
+  "CBBTCUSD|7": {
+   "n": 1640,
+   "ts_icl": -7.142316933216496e-05,
+   "chronos_bolt": 0.02763624904536626,
+   "timesfm_2p5": 0.04844074828530538
+  },
+  "CBBTCUSD|30": {
+   "n": 1616,
+   "ts_icl": -0.008507336746510597,
+   "chronos_bolt": -0.0023498971940163304,
+   "timesfm_2p5": 0.11226287836250459
+  },
+  "CBBTCUSD|90": {
+   "n": 1544,
+   "ts_icl": 0.022995876143784816,
+   "chronos_bolt": -0.004705011853961058,
+   "timesfm_2p5": 0.16990772709887192
+  },
+  "CBETHUSD|7": {
+   "n": 1640,
+   "ts_icl": -0.0028180376193205165,
+   "chronos_bolt": 0.007078267326277685,
+   "timesfm_2p5": 0.03213626791022332
+  },
+  "CBETHUSD|30": {
+   "n": 1616,
+   "ts_icl": -0.014700032275458057,
+   "chronos_bolt": 0.0206293057970942,
+   "timesfm_2p5": 0.05777853191908521
+  },
+  "CBETHUSD|90": {
+   "n": 1544,
+   "ts_icl": -0.016758729823975204,
+   "chronos_bolt": 0.07724615903447493,
+   "timesfm_2p5": 0.13382036706860406
+  }
+ },
+ "duree_s": 1396
+}
