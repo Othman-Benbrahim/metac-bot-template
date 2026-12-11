@@ -1,8 +1,8 @@
 {
   "a_lire_d_abord": "Orientation : voir README.md et README-alphabet.md (« Orientation actuelle »). Ce qui est POSTÉ : bras M ou A, remplacés par une brique mécanique quand une règle testée s'applique (journaux journal-*.jsonl : seuils, competitions, scrutin, banque-centrale, garde-fou, juge…). EN OMBRE, jamais posté : le bras C et ses variantes. Les diagnostics fidelite_plan, diversite_lectures, invariance_lecteur, preselection_ombre, C_*_sur_B et C_*_sur_C portent sur cette ombre, pas sur la prévision postée.",
-  "lignes": 77,
+  "lignes": 80,
   "lignes_essai_exclues": 9,
-  "questions": 60,
+  "questions": 63,
   "resolues": 9,
   "retouchees": [],
   "dossiers_non_conformes": [
@@ -67,12 +67,12 @@
     }
   },
   "invariance_lecteur": {
-    "questions": 1,
-    "jaccard_moyen": 1.0,
-    "accord_famille_moyen": 1.0,
-    "part_identiques": 1.0,
-    "kappa_candidates": 1.0,
-    "decisions": 3,
+    "questions": 2,
+    "jaccard_moyen": 0.75,
+    "accord_famille_moyen": 0.8333,
+    "part_identiques": 0.5,
+    "kappa_candidates": 0.6667,
+    "decisions": 6,
     "lecture": "κ faible : le lecteur suit le registre des sources plus que la situation (§39)"
   },
   "diversite_lectures": {
@@ -85,7 +85,7 @@
     "lecture": "entropie basse, états distincts rares ou états nuls quasi constants : le lecteur s'effondre"
   },
   "sorties_illisibles": {
-    "lignes": 68,
+    "lignes": 71,
     "illisibles": 0,
     "part": 0.0,
     "par_modele": {
@@ -96,7 +96,7 @@
         "part": 0.0
       },
       "azure_ai/gpt-5-mini": {
-        "lignes": 57,
+        "lignes": 60,
         "illisibles": 0,
         "etapes": {},
         "part": 0.0
@@ -105,24 +105,24 @@
     "lecture": "part élevée : le modèle échoue au format ; ces lignes n'ont pas de lecture, ce n'est pas un état nul"
   },
   "preselection_ombre": {
-    "questions": 56,
-    "calculees": 56,
+    "questions": 59,
+    "calculees": 59,
     "indisponibles": 0,
-    "recouvrement_moyen": 0.2262,
-    "jaccard_moyen": 0.1437,
-    "rang_moyen_evenement": 5.3929,
+    "recouvrement_moyen": 0.2316,
+    "jaccard_moyen": 0.1466,
+    "rang_moyen_evenement": 5.3559,
     "modeles": [
       "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
     ],
     "lecture": "recouvrement haut et stable : la présélection retrouve le choix du planificateur ; bas : le planificateur voit autre chose que le texte de la question"
   },
   "couts": {
-    "total_usd": 30.43,
+    "total_usd": 31.02,
     "par_modele": {
       "azure_ai/gpt-5-mini": {
-        "questions": 144,
-        "total_usd": 30.43,
-        "moyenne_usd": 0.211
+        "questions": 149,
+        "total_usd": 31.02,
+        "moyenne_usd": 0.208
       }
     },
     "par_jour": {
@@ -149,7 +149,7 @@
       "2026-12-07": 0.14,
       "2026-12-08": 0.24,
       "2026-12-09": 0.46,
-      "2026-12-10": 0.16
+      "2026-12-10": 0.75
     }
   },
   "negation_A": {
@@ -162,12 +162,12 @@
     "lecture": "incohérence élevée : la probabilité du modèle dépend de la formulation, pas seulement de la situation"
   },
   "fidelite_plan": {
-    "relus": 56,
+    "relus": 59,
     "verdicts": {
-      "non": 56
+      "non": 59
     },
     "types_ecart": {
-      "autre_evenement": 56,
+      "autre_evenement": 59,
       "mauvaise_semantique": 22,
       "evenement_plus_difficile": 1,
       "negation": 3,
@@ -190,12 +190,13 @@
     }
   },
   "discordances_B": {
-    "questions": 15,
-    "alarmes": 12,
-    "part": 0.8,
+    "questions": 16,
+    "alarmes": 13,
+    "part": 0.8125,
     "alarmes_par_methode": {
       "vue_modele": 7,
-      "vue_modele_compte_echoue": 5
+      "vue_modele_compte_echoue": 5,
+      "compte_taux_poisson": 1
     },
     "B_moins_A_avec_alarme": {
       "n": 2,
@@ -374,25 +375,25 @@
       "dispersion_B_moyenne": 0.0007423624757164913
     },
     "0.10.411": {
-      "lignes": 9,
+      "lignes": 12,
       "statuts": {
-        "sans_vue": 7,
-        "hors_strate": 2
+        "sans_vue": 9,
+        "hors_strate": 3
       },
       "classe": {
-        "figee": 9
+        "figee": 12
       },
-      "mots_ancres": 3,
+      "mots_ancres": 5,
       "mots_non_attribues": 1,
       "dispersion_B_moyenne": 0.13333333333333341
     }
   },
   "effectifs_diagnostics": {
-    "lignes_publiees": 68,
-    "questions_scorees": 60
+    "lignes_publiees": 71,
+    "questions_scorees": 63
   },
   "statuts_exploratoires": {
-    "estime": 7,
+    "estime": 8,
     "etat_nul": 4,
     "refuse": 2
   },
@@ -503,10 +504,10 @@
   },
   "exploratoire_non_binaire": {
     "note": "hors verdict ; questions non binaires ramenées à une question binaire dérivée (§29)",
-    "questions": 86,
+    "questions": 88,
     "statuts": {
-      "sans_vue": 68,
-      "estime": 7,
+      "sans_vue": 69,
+      "estime": 8,
       "etat_nul": 4,
       "refuse": 4,
       "hors_alphabet": 3
@@ -1128,8 +1129,8 @@
   "statuts_alphabet": {
     "refuse": 5,
     "etat_nul": 2,
-    "hors_strate": 17,
-    "sans_vue": 41,
+    "hors_strate": 18,
+    "sans_vue": 43,
     "estime": 2,
     "hors_alphabet": 1
   },
@@ -1167,7 +1168,7 @@
   "motifs_rejet": {
     "compte": {
       "marqueur_non_rempli": 16,
-      "contredit": 8,
+      "contredit": 9,
       "non_classe": 1
     },
     "lecture": "aucun_fait = recherche ; marqueur_non_rempli = marqueur ou vraie absence ; contredit = vraie absence de structure (seul motif qui renseigne sur l'alphabet)"
@@ -1177,7 +1178,7 @@
     "B": 1,
     "C": 0,
     "AB": 0,
-    "M": 40
+    "M": 43
   },
   "regle_arret_M": {
     "n": 1,
@@ -1191,7 +1192,7 @@
   },
   "par_modele": {
     "azure_ai/gpt-5-mini": {
-      "questions": 57,
+      "questions": 60,
       "resolues": 9,
       "C_sur_B_gain_log_moyen": null,
       "C_sur_B_verdict": null
@@ -1215,5 +1216,5 @@
       "C_sur_B_verdict": null
     }
   },
-  "calcule_le": "2026-12-10T03:33:12+00:00"
+  "calcule_le": "2026-12-11T03:36:39+00:00"
 }

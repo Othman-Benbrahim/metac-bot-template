@@ -1,7 +1,7 @@
 {
  "releve": "2026-11-20 →",
  "liens_suivis": 39,
- "liens_touches": 5,
+ "liens_touches": 6,
  "par_lien": {
   "il_formation_du_gouvernement": {
    "relation": "depend_de",
@@ -35,6 +35,17 @@
    "franchissent_echeance": 0,
    "exemples": [
     "Will the US and China extend their trade truce before 2027?"
+   ]
+  },
+  "ue_sanctions_renouvelees_tous_les_six_mois": {
+   "relation": "depend_de",
+   "questions": 1,
+   "resolues": 0,
+   "part_oui": null,
+   "perte_log_bot": null,
+   "franchissent_echeance": 0,
+   "exemples": [
+    "Will the EU formally adopt a 22nd package of sanctions against Russia before January 1, 2027?"
    ]
   },
   "us_cour_supreme_session_annuelle": {
