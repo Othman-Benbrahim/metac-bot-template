@@ -218,6 +218,21 @@ compartiments:
   traces:
   - source: OMC, statistiques du commerce (données publiques)
     statut: a_brancher
+- id: programmes_marche
+  nom: Programmes de marché (ciblage de volatilité, suivi de tendance, rééquilibrage)
+  organisation: economie
+  elements:
+  - fonds à volatilité cible, parité des risques, suiveurs de tendance, rééquilibrage des fonds de pension
+  - 'ajouté le 2026-12-11 (hypothèse de l''auteur, essai préenregistré marches-bots) : leurs règles publiées sont
+    reconstituées à partir des seuls cours'
+  niveau:
+    espace: monde
+    temps: jours
+    vitesse: minutes
+    taille: macro
+  traces:
+  - source: ventes forcées du ciblage de volatilité calculées sur les clôtures (mise_au_point/marches_bots.py)
+    statut: a_brancher
 - id: marches_actions
   nom: Marchés d'actions (indices et amplitude des mouvements)
   organisation: economie
@@ -418,6 +433,16 @@ relations:
   statut: a_verifier
   source: constat de structure, à sourcer
   texte: quelques très grandes entreprises liées à l'IA pèsent lourd dans les indices ; cette concentration amplifie les mouvements
+- de: programmes_marche
+  fondement: causalite_sociale
+  vers: marches_actions
+  effet: +
+  delai: jours
+  force: forte
+  coupure: inconnue
+  statut: verifie
+  source: essai préenregistré marches-bots (registre/marches-bots.json), tests A3 NASDAQ et Nikkei, critère atteint (Holm < 0,001), épreuve 2016-2026
+  texte: les ventes forcées des fonds à volatilité cible annoncent une agitation plus forte des indices sur les 5 jours suivants, à agitation présente égale ; aucune direction mesurée (suivi de tendance et ciblage → rendement non atteints)
 ponts:
 - depuis: agriculture
   vers: alimentation-mondiale:cultures
