@@ -52,6 +52,12 @@ Wikipédia (classements Elo de la FIDE, listes…), avec des seuils propres (« 
 d'historique public à récupérer comme pour FRED ou DBnomics. Elles sont donc hors de l'essai, sauf avis contraire de
 l'auteur. Restent FRED (1 400 questions résolues) et DBnomics (1 236). L'auteur (20 h 44) : « fais-le tout simplement ».
 
+## Constat avant tout calcul (2026-12-11, 22 h 30)
+DBnomics refuse les robots, sur son site comme sur son API (robots.txt), pour toutes les séries des questions. Règle de
+l'auteur : un refus d'accès ne se contourne que s'il n'y a pas d'autre moyen ; ces séries sont des copies de sources
+d'origine (BCE, Météo-France…) qu'on pourrait collecter à part plus tard. L'essai porte donc sur les questions FRED
+seulement (1 400 questions résolues, 162 séries) ; le critère et la décision ne changent pas.
+
 ## Précisions techniques (écrites avant tout calcul)
 - Questions : lots registre/forecastbench/questions-*.jsonl.gz du 2026-06-21 au 2026-11-22, source fred ou dbnomics ;
   issues dans resolutions-*.jsonl.gz (resolved vrai, resolved_to 0 ou 1), par (identifiant, date de résolution).
