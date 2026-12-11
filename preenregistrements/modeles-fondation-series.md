@@ -50,7 +50,7 @@ l'espace de travail. Jamais de données Metaculus, et rien n'entre dans le bot.
 Les questions « Wikipédia » de ForecastBench ne sont pas des séries téléchargeables : elles lisent des tableaux de pages
 Wikipédia (classements Elo de la FIDE, listes…), avec des seuils propres (« au moins 1 % plus haut »). Il n'existe pas
 d'historique public à récupérer comme pour FRED ou DBnomics. Elles sont donc hors de l'essai, sauf avis contraire de
-l'auteur. Restent FRED (1 400 questions résolues) et DBnomics (1 236).
+l'auteur. Restent FRED (1 400 questions résolues) et DBnomics (1 236). L'auteur (20 h 44) : « fais-le tout simplement ».
 
 ## Précisions techniques (écrites avant tout calcul)
 - Questions : lots registre/forecastbench/questions-*.jsonl.gz du 2026-06-21 au 2026-11-22, source fred ou dbnomics ;
