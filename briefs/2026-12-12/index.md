@@ -1,0 +1,18 @@
+# Briefs du 2026-12-12
+
+- [etat-d-urgence-au-maryland-apres-des-cyberattaques](etat-d-urgence-au-maryland-apres-des-cyberattaques.md) (gemini/gemini-flash-latest)
+- [elections-regionales-au-sarawak-en-malaisie](elections-regionales-au-sarawak-en-malaisie.md) (gemini/gemini-flash-latest)
+- [le-mandat-d-elvira-nabiullina-a-la-tete-de-la-banque-central](le-mandat-d-elvira-nabiullina-a-la-tete-de-la-banque-central.md) (mistral/mistral-small-latest)
+- [annonce-par-donald-trump-d-une-treve-temporaire-entre-moscou](annonce-par-donald-trump-d-une-treve-temporaire-entre-moscou.md) (gemini/gemini-flash-latest)
+- [incertitude-policiere-sur-la-localisation-du-ministre-en-che](incertitude-policiere-sur-la-localisation-du-ministre-en-che.md) (gemini/gemini-flash-latest)
+- [frappe-en-ukraine-et-annonce-d-un-echange-de-prisonniers](frappe-en-ukraine-et-annonce-d-un-echange-de-prisonniers.md) (gemini/gemini-flash-latest)
+- [investiture-du-gouvernement-d-eisenkot-en-israel](investiture-du-gouvernement-d-eisenkot-en-israel.md) (gemini/gemini-flash-latest)
+- [hypothese-d-une-intervention-militaire-americaine-a-cuba-rel](hypothese-d-une-intervention-militaire-americaine-a-cuba-rel.md) (gemini/gemini-flash-latest)
+- [les-priorites-du-senateur-coons-face-a-l-executif-americain](les-priorites-du-senateur-coons-face-a-l-executif-americain.md) (gemini/gemini-flash-latest)
+- [interdiction-acceleree-de-la-gestation-pour-autrui-en-georgi](interdiction-acceleree-de-la-gestation-pour-autrui-en-georgi.md) (gemini/gemini-flash-latest)
+- [lancement-de-certbot-5-11-0-pour-renforcer-le-chiffrement-we](lancement-de-certbot-5-11-0-pour-renforcer-le-chiffrement-we.md) (gemini/gemini-flash-latest)
+- [cyberattaque-visant-le-commandement-militaire-americain](cyberattaque-visant-le-commandement-militaire-americain.md) (mistral/mistral-small-latest)
+- [echange-de-souverainete-francaise-contre-investissements-all](echange-de-souverainete-francaise-contre-investissements-all.md) (mistral/mistral-small-latest)
+- [les-resultats-du-parti-democrate-progressiste-aux-elections](les-resultats-du-parti-democrate-progressiste-aux-elections.md) (gemini/gemini-flash-latest)
+- [tensions-a-toronto-lors-de-la-visite-du-premier-ministre-ind](tensions-a-toronto-lors-de-la-visite-du-premier-ministre-ind.md) (gemini/gemini-flash-latest)
+- [accord-de-principe-entre-moscou-et-kiev-pour-des-treves-dura](accord-de-principe-entre-moscou-et-kiev-pour-des-treves-dura.md) (gemini/gemini-flash-latest)
