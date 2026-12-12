@@ -63,3 +63,27 @@ def test_isole_une_alerte_par_article(monkeypatch):
     rows = [r("2026-12-01", "https://a/1", "Fed holds rates")]
     out = c.isole(rows, {"a:x", "b:y", "c:z"})
     assert len(out) == 1 and out[0]["compartiments"] == ["a:x", "b:y", "c:z"] and out[0]["terme"] == "a:x, b:y, c:z"
+
+
+def test_essai_briefs_classement_en_tete_de_file(tmp_path, monkeypatch):
+    import json as _json
+    import brief
+    import couches
+    import lecture_mecanique as lm
+    f = tmp_path / "file-telephone.json"
+    f.write_text(_json.dumps({"jour": "2026-12-14", "articles": [{"url": f"u{i}", "famille": "monde"} for i in range(30)]}),
+                 encoding="utf-8")
+    monkeypatch.setattr(lm, "routage", lambda: ([], []))
+    monkeypatch.setattr(brief, "noms_compartiments", lambda: {})
+    monkeypatch.setattr(brief, "entrees_telephone",
+                        lambda items, routage, noms: [dict(x, permis=[["c", ""]]) for x in items if x["url"] != "sans"])
+    monkeypatch.setattr(couches, "traites", lambda jour: {"deja"} if jour == "2026-12-13" else set())
+    ombre = [{"lien": "deja", "titre": "t"}, {"lien": "u3", "titre": "t"}, {"lien": "sans", "titre": "t"}] + \
+            [{"lien": f"c{i}", "titre": "t", "score": 9} for i in range(20)]
+    assert couches.prefixer_file_telephone(ombre, f) == 15          # 16 pris (déjà rédigé et déjà en file exclus), 1 sans compartiment
+    d = _json.loads(f.read_text(encoding="utf-8"))
+    assert len(d["articles"]) == 30 and [a["famille"] for a in d["articles"][:15]] == ["classement"] * 15
+    assert d["articles"][0]["url"] == "c0" and d["articles"][15]["url"] == "u0"
+    assert couches.prefixer_file_telephone(ombre, f) == 0           # une seule fois par file
+    f.write_text(_json.dumps({"jour": "2026-12-27", "articles": []}), encoding="utf-8")
+    assert couches.prefixer_file_telephone(ombre, f) == 0           # hors des nuits de l'essai

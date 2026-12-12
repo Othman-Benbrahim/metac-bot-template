@@ -423,8 +423,9 @@ def traiter(item: dict, routage, noms: dict, aujourdhui: str, appel=None, lecteu
             "pays": sorted(pays_b), "publie": date_iso(item.get("date", ""))}
 
 
-def ecrire_file_telephone(items: list[dict], routage, noms: dict, aujourdhui: str) -> int:
-    """File du téléphone : tout ce dont il a besoin pour faire le brief comme traiter() (sauf lire la page)."""
+def entrees_telephone(items: list[dict], routage, noms: dict) -> list[dict]:
+    """Ce dont le téléphone a besoin pour faire le brief comme traiter() (sauf lire la page) ; articles sans compartiment
+    permis ou de médias de manipulation écartés."""
     import sources_preuve as sp
     import villes_pays as vp
     iso2 = {v[1]: v[0] for v in vp.table().values()}
@@ -442,6 +443,12 @@ def ecrire_file_telephone(items: list[dict], routage, noms: dict, aujourdhui: st
                      "classe": sp.classe(it["url"], it["titre"]), "famille": it.get("famille", ""),
                      "score": it.get("score"), "publie": date_iso(it.get("date", "")),
                      "permis": [[c, noms.get(c, "")] for c in perm], "pays": sorted(pays)})
+    return file
+
+
+def ecrire_file_telephone(items: list[dict], routage, noms: dict, aujourdhui: str) -> int:
+    """File du téléphone : tout ce dont il a besoin pour faire le brief comme traiter() (sauf lire la page)."""
+    file = entrees_telephone(items, routage, noms)
     DOSSIER.mkdir(exist_ok=True)
     FILE_TELEPHONE.write_text(json.dumps({"jour": aujourdhui, "cree": dt.datetime.now(dt.timezone.utc).isoformat(
         timespec="seconds"), "articles": file}, ensure_ascii=False, indent=1), encoding="utf-8")

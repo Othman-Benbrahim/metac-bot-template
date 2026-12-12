@@ -55,6 +55,10 @@ PLACES_RESERVEES = 2      # places de brief réservées aux signaux faibles (val
 # ne compte donc que les jours à partir de PUITS_DEBUT, et seulement ceux dont le volume atteint au moins la moitié de
 # celui du jour J (protection contre une panne de collecte). Seuils inchangés.
 PUITS_DEBUT = "2026-11-27"
+# Essai « classement contre tour de rôle » (preenregistrements/briefs-classement.md, validé par l'auteur le 2026-12-12 à
+# 16 h 46) : files du téléphone du 13 au 26 décembre ; les 16 premiers du classement en tête, file plafonnée à 30.
+ESSAI_BRIEFS = ("2026-12-13", "2026-12-26")
+ESSAI_BRIEFS_N, PLAFOND_FILE = 16, 30
 VOLUME_MIN_RELATIF = 0.5
 
 POIDS_TYPE = {"primaire_officielle": 4, "agence": 3, "ong_analyse": 3, "centre_recherche": 3, "presse_specialisee": 2,
@@ -261,6 +265,32 @@ def _ajouter_journal(f: Path, lignes: list[dict], jour: str) -> None:
                 h.write(json.dumps({"jour": jour, "cle": cle, **l}, ensure_ascii=False) + "\n")
 
 
+def prefixer_file_telephone(ombre: list[dict], file_tel: Path | None = None) -> int:
+    """Pendant l'essai briefs-classement : met les premiers articles du classement en tête de la file du téléphone
+    (famille « classement »), sans ceux déjà rédigés ou déjà dans la file ; file plafonnée à PLAFOND_FILE."""
+    import brief
+    import lecture_mecanique as lm
+    f = file_tel or brief.FILE_TELEPHONE
+    try:
+        d = json.loads(f.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return 0
+    if not (ESSAI_BRIEFS[0] <= d.get("jour", "") <= ESSAI_BRIEFS[1]):
+        return 0
+    if any(a.get("famille") == "classement" for a in d.get("articles", [])):
+        return 0                                                  # déjà fait pour cette file
+    deja = {a["url"] for a in d.get("articles", [])} | {u for k in range(0, 8)
+                                                         for u in traites((date.fromisoformat(d["jour"]) - timedelta(days=k)).isoformat())}
+    pris = [{"url": x["lien"], "titre": x["titre"], "resume": "", "famille": "classement", "score": x.get("score")}
+            for x in ombre if x["lien"] not in deja][:ESSAI_BRIEFS_N]
+    routage, brief.P_PAYS = lm.routage()
+    tete = brief.entrees_telephone(pris, routage, brief.noms_compartiments())
+    d["articles"] = (tete + d.get("articles", []))[:PLAFOND_FILE]
+    f.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"essai briefs-classement : {len(tete)} articles du classement en tête de la file du téléphone")
+    return len(tete)
+
+
 def principal(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--jour", default=(date.today() - timedelta(days=1)).isoformat())
@@ -297,6 +327,10 @@ def principal(argv=None) -> int:
     SORTIE.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
     _ajouter_journal(JOURNAL_ALERTES, [{**x, "remonte": False} for x in alertes], a.jour)
     _ajouter_journal(JOURNAL_CLASSEMENT, [{**x, "dans_les_briefs": x["lien"] in visibles} for x in ombre], a.jour)
+    try:
+        prefixer_file_telephone(ombre)
+    except Exception as e:                                        # l'essai ne doit jamais casser la couche
+        print(f"essai briefs-classement : échec {type(e).__name__} {e}")
     print(f"{a.jour} : {len(rows_jour)} articles, {len(visibles)} traités, {len(alertes)} alertes "
           f"({collections.Counter(x['detecteur'] for x in alertes)}), classement en ombre : {len(ombre)} choisis, "
           f"{res['classement_ombre']['communs_avec_les_briefs']} en commun avec les briefs")
