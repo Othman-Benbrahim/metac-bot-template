@@ -1,0 +1,21 @@
+{
+ "preenregistrement": "preenregistrements/arbre-mouvements.md",
+ "series": 159,
+ "series_avec_voisin": 142,
+ "essai": {
+  "lignes": 5318,
+  "series": 78,
+  "mouvements_forts": 445,
+  "taux_mouvements_forts": 0.08367807446408425,
+  "auc_temoin": 0.6919282356114983,
+  "auc_temoin_plus_activation": 0.6470727258892729,
+  "auc_activation_seule": 0.535692661005264,
+  "delta": -0.044855509722225406,
+  "ic95": [
+   -0.06779935094004863,
+   -0.02039480148190117
+  ],
+  "gagne": false
+ },
+ "verdict": "ne gagne pas : observation"
+}
