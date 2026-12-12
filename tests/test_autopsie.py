@@ -45,3 +45,28 @@ def test_principal(tmp_path, monkeypatch):
     assert l["cause"] == "information_manquante" and l["pistes"][1]["type"] == "autre" and l["apres_coup"][0]["url"] == "https://n/1"
     assert json.loads((r / "autopsies-bilan.json").read_text())["causes"]["information_manquante"]["n"] == 1
     assert a.principal(10, r, appel, chercher)["nouvelles_autopsies"] == 0                   # pas deux fois
+
+
+def test_malchance_refusee_quand_un_mecanisme_a_lache():
+    import autopsie
+    x = {"date_information": "2026-11-26", "resolution_prevue": "2026-12-16", "p_poste": 0.08, "issue": 1}
+    a = autopsie.corriger_cause({"cause": "malchance", "date_fait_decisif": "2026-12-01"}, x, [])
+    assert a["cause"] == "pas_de_mise_a_jour" and a["cause_modele"] == "malchance"
+    a = autopsie.corriger_cause({"cause": "malchance", "date_fait_decisif": ""}, x, ["2026-12-09 FOMC"])
+    assert a["cause"] == "decision_programmee_negligee"
+    # bonne côté : la décision programmée n'accuse pas la prévision
+    a = autopsie.corriger_cause({"cause": "malchance"}, {**x, "issue": 0}, ["2026-12-09 FOMC"])
+    assert a["cause"] == "malchance"
+    # fait décisif antérieur à la prévision : pas un défaut de mise à jour
+    a = autopsie.corriger_cause({"cause": "malchance", "date_fait_decisif": "2026-11-20"}, x, [])
+    assert a["cause"] == "malchance"
+    # une autre cause du modèle n'est jamais touchée
+    assert autopsie.corriger_cause({"cause": "mauvaise_lecture"}, x, ["d"])["cause"] == "mauvaise_lecture"
+
+
+def test_bilan_garde_la_derniere_autopsie():
+    import autopsie
+    b = autopsie.bilan([
+        {"question_id": "1", "cause": "malchance", "gain_sur_reference": -10, "pistes": []},
+        {"question_id": "1", "cause": "pas_de_mise_a_jour", "gain_sur_reference": -10, "pistes": []}])
+    assert "malchance" not in str(b.get("causes", b)) or b["causes"].get("malchance", 0) == 0

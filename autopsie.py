@@ -31,7 +31,13 @@ from pathlib import Path
 REGISTRE = Path("registre")
 SORTIE = REGISTRE / "autopsies.jsonl"
 BILAN = REGISTRE / "autopsies-bilan.json"
-CAUSES = ("information_manquante", "mauvaise_lecture", "question_mal_comprise", "malchance", "bonne_prevision", "inconnu")
+# 2026-12-12 (demande de l'auteur, 17 h 25 : « malchance » ne doit pas cacher un mécanisme qui a lâché) : deux causes de
+# dysfonctionnement en plus ; « malchance » n'est admise que si aucune des deux ne s'applique, et le CODE la refuse
+# quand les faits datés la contredisent (voir corriger_cause).
+CAUSES = ("information_manquante", "mauvaise_lecture", "question_mal_comprise", "pas_de_mise_a_jour",
+          "decision_programmee_negligee", "malchance", "bonne_prevision", "inconnu")
+DYSFONCTIONNEMENTS = ("information_manquante", "mauvaise_lecture", "question_mal_comprise", "pas_de_mise_a_jour",
+                      "decision_programmee_negligee")
 TYPES_PISTE = ("recherche", "lecture", "calibration", "question", "autre")
 MAX_PAR_PASSAGE = 10
 
@@ -75,10 +81,10 @@ def scores(p: float, y: int, ref: float | None) -> dict:
             "gain_sur_reference": round(100 * (lp - lr), 1)}   # points de score de pair : > 0, mieux que la référence
 
 
-def a_autopsier(registre: Path = REGISTRE) -> list[dict]:
-    """Dernière prévision publiée de chaque question binaire résolue, sans autopsie."""
+def a_autopsier(registre: Path = REGISTRE, refaire: set[str] | None = None) -> list[dict]:
+    """Dernière prévision publiée de chaque question binaire résolue, sans autopsie (ou dont l'autopsie est à refaire)."""
     issues = {str(x["question_id"]): int(x["issue"]) for x in _jsonl(registre / "issues.jsonl") if "issue" in x}
-    faites = {str(x["question_id"]) for x in _jsonl(registre / "autopsies.jsonl")}
+    faites = {str(x["question_id"]) for x in _jsonl(registre / "autopsies.jsonl")} - (refaire or set())
     derniere: dict[str, dict] = {}
     for x in _jsonl(registre / "journal-bot.jsonl"):
         q = str(x.get("question_id"))
@@ -100,9 +106,41 @@ def apres_coup(titre: str, jour: str, chercher=None) -> list[dict]:
              "date": (x.get("date") or x.get("publie") or "")[:10]} for x in (r.get("resultats") or [])[:6]]
 
 
-def demander_autopsie(x: dict, sc: dict, faits: list[dict], compteur, appel=None) -> dict:
+def decisions_programmees(x: dict) -> list[str]:
+    """Décisions du calendrier (moments.py, règle préenregistrée au_registre) datées entre la prévision et l'échéance."""
+    try:
+        import moments
+        from datetime import date as _d
+        d0 = _d.fromisoformat(str(x.get("date_information"))[:10])
+        d1 = _d.fromisoformat(str(x.get("resolution_prevue"))[:10])
+        M = [m for m in moments.construire(d0 - timedelta(days=1), d1 + timedelta(days=1))]
+        q = {"jeu": d0.isoformat(), "resolue_le": d1.isoformat(), "titre": x.get("titre") or ""}
+        return sorted({f"{m['date']} {m.get('evenement', '')}" for m in moments.au_registre(q, moments._index(M))})[:5]
+    except Exception:
+        return []
+
+
+def corriger_cause(a: dict, x: dict, decisions: list[str]) -> dict:
+    """Le code refuse « malchance » quand les faits datés la contredisent :
+    - le fait décisif est daté après la prévision et avant l'échéance, et aucune prévision n'a suivi → pas_de_mise_a_jour ;
+    - une décision du calendrier tombait dans la période et la prévision était du mauvais côté → decision_programmee_negligee.
+    La cause donnée par le modèle est gardée (cause_modele)."""
+    if a.get("cause") != "malchance":
+        return a
+    d = str(a.get("date_fait_decisif") or "")[:10]
+    d0, d1 = str(x.get("date_information") or "")[:10], str(x.get("resolution_prevue") or "")[:10]
+    mauvais_cote = (float(x["p_poste"]) >= 0.5) != bool(x["issue"])
+    if re.match(r"\d{4}-\d{2}-\d{2}$", d) and d0 < d <= d1:
+        return {**a, "cause": "pas_de_mise_a_jour", "cause_modele": "malchance"}
+    if decisions and mauvais_cote:
+        return {**a, "cause": "decision_programmee_negligee", "cause_modele": "malchance"}
+    return a
+
+
+def demander_autopsie(x: dict, sc: dict, faits: list[dict], compteur, appel=None, decisions: list[str] | None = None) -> dict:
     import decouverte_ia as dia
     lignes_faits = "\n".join(f"- {f['date']} {f['domaine']} : {f['titre']}" for f in faits) or "- (aucun titre trouvé)"
+    decisions = decisions or []
     texte = (f"Question : {x.get('titre', '')}\n"
              f"Date de la prévision : {x.get('date_information')} ; échéance : {x.get('resolution_prevue')}\n"
              f"Probabilité postée : {float(x['p_poste']):.0%} ; issue : {'OUI' if x['issue'] else 'NON'}\n"
@@ -111,13 +149,21 @@ def demander_autopsie(x: dict, sc: dict, faits: list[dict], compteur, appel=None
              f"Justification postée par le bot à sa date (tronquée) :\n{str(x.get('commentaire') or '')[:4000]}\n\n"
              f"Titres publiés depuis (ce qui s'est passé, peut contenir des faits postérieurs à la prévision) :\n"
              f"{lignes_faits}\n\n"
+             f"Décisions programmées (calendrier) entre la prévision et l'échéance : "
+             f"{'; '.join(decisions) if decisions else 'aucune trouvée'}\n"
+             f"Nombre de prévisions publiées sur cette question : {x.get('previsions', 1)}\n\n"
              "Classe la cause principale du résultat : " + " | ".join(CAUSES) + ". "
              "information_manquante = le fait décisif était trouvable à la date de prévision mais absent de la "
              "justification ; mauvaise_lecture = il y était mais a été sous-pesé ; question_mal_comprise = critères ou "
-             "échéance mal lus ; malchance = prévision raisonnable, issue improbable ; bonne_prevision = le bot avait "
+             "échéance mal lus ; pas_de_mise_a_jour = le fait décisif est apparu après la prévision mais avant "
+             "l'échéance, et le bot n'a pas revu sa prévision ; decision_programmee_negligee = la question se jouait à "
+             "une décision datée d'avance (calendrier) et la prévision ne l'a pas prise en compte ; malchance = SEULEMENT "
+             "si aucun mécanisme du bot n'a lâché (prévision raisonnable, rien de trouvable ni de programmé, issue "
+             "improbable) ; bonne_prevision = le bot avait "
              "raison et pour de bonnes raisons. Puis au plus 3 pistes d'amélioration, chacune d'un type parmi "
              + " | ".join(TYPES_PISTE) + ". "
              'Format : {"cause": "…", "explication": "2 phrases au plus", "fait_decisif": "une phrase ou vide", '
+             '"date_fait_decisif": "AAAA-MM-JJ ou vide", '
              '"fait_dans_la_justification": "oui|non|inconnu", "qualite_raisonnement": "bonne|moyenne|faible", '
              '"pistes": [{"type": "recherche", "piste": "une phrase"}]}')
     d = dia.demander([{"role": "system", "content": REGLES}, {"role": "user", "content": texte}], compteur, appel) or {}
@@ -126,6 +172,7 @@ def demander_autopsie(x: dict, sc: dict, faits: list[dict], compteur, appel=None
               for p in (d.get("pistes") or []) if isinstance(p, dict) and p.get("piste")][:3]
     return {"cause": cause, "explication": str(d.get("explication") or "")[:500],
             "fait_decisif": str(d.get("fait_decisif") or "")[:300],
+            "date_fait_decisif": str(d.get("date_fait_decisif") or "")[:10],
             "fait_dans_la_justification": d.get("fait_dans_la_justification") if d.get("fait_dans_la_justification")
             in ("oui", "non", "inconnu") else "inconnu",
             "qualite_raisonnement": d.get("qualite_raisonnement") if d.get("qualite_raisonnement")
@@ -135,6 +182,7 @@ def demander_autopsie(x: dict, sc: dict, faits: list[dict], compteur, appel=None
 
 def bilan(lignes: list[dict]) -> dict:
     """Ce qui revient : causes, types de pistes, et le score selon la cause (descriptif, pas un test)."""
+    lignes = list({str(x.get("question_id")): x for x in lignes}.values())   # dernière autopsie de chaque question
     causes = Counter(x["cause"] for x in lignes)
     types = Counter(p["type"] for x in lignes for p in x.get("pistes") or [])
     par_cause = {c: {"n": n, "gain_moyen": round(sum(x["gain_sur_reference"] for x in lignes if x["cause"] == c) / n, 1)}
@@ -142,22 +190,27 @@ def bilan(lignes: list[dict]) -> dict:
     return {"calcule_le": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "autopsies": len(lignes),
             "causes": par_cause, "types_de_pistes": dict(types),
             "lecture": "Descriptif. Une piste n'est testée (préenregistrée) que si elle revient sur plusieurs questions ; "
-                       "« malchance » et « bonne_prevision » ne demandent aucun changement."}
+                       "« malchance » et « bonne_prevision » ne demandent aucun changement ; « malchance » n'est "
+                       "admise que si aucun mécanisme n'a lâché (contrôlé par le code depuis le 2026-12-12)."}
 
 
-def principal(maxi: int = MAX_PAR_PASSAGE, registre: Path = REGISTRE, appel=None, chercher=None) -> dict:
+def principal(maxi: int = MAX_PAR_PASSAGE, registre: Path = REGISTRE, appel=None, chercher=None,
+              refaire: set[str] | None = None) -> dict:
     import decouverte_ia as dia
     compteur = dia.Compteur()
     if not dia.ordre_modeles():
         return {"erreur": "aucun modèle disponible (clés)"}
     jour = (datetime.now(timezone.utc).date() + timedelta(days=1)).isoformat()
     faites = []
-    for x in a_autopsier(registre)[:maxi]:
+    for x in a_autopsier(registre, refaire)[:maxi]:
         sc = scores(float(x["p_poste"]), x["issue"], reference(x.get("commentaire") or ""))
         faits = apres_coup(x.get("titre") or "", jour, chercher)
-        a = demander_autopsie(x, sc, faits, compteur, appel)
+        decisions = decisions_programmees(x)
+        a = demander_autopsie(x, sc, faits, compteur, appel, decisions)
         if not a.pop("repondu"):
             continue                                  # aucune IA n'a répondu : on réessaiera au passage suivant
+        a = corriger_cause(a, x, decisions)
+        a["decisions_programmees"] = decisions
         ligne = {"question_id": str(x["question_id"]), "titre": (x.get("titre") or "")[:300], "url": x.get("url"),
                  "date_prevision": x.get("date_information"), "echeance": x.get("resolution_prevue"),
                  "p_poste": round(float(x["p_poste"]), 4), "bras_poste": x.get("bras_poste"), "issue": x["issue"],
@@ -176,4 +229,5 @@ def principal(maxi: int = MAX_PAR_PASSAGE, registre: Path = REGISTRE, appel=None
 
 if __name__ == "__main__":
     m = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else MAX_PAR_PASSAGE
-    print(json.dumps(principal(m), ensure_ascii=False))
+    r = set(sys.argv[sys.argv.index("--refaire") + 1].split(",")) if "--refaire" in sys.argv else None
+    print(json.dumps(principal(m, refaire=r), ensure_ascii=False))
