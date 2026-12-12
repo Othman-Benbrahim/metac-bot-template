@@ -1,0 +1,16 @@
+{
+ "preenregistrement": "preenregistrements/depart-moment.md",
+ "questions": 55,
+ "exclues": 5,
+ "perte_v1": 0.4829876884011977,
+ "perte_v2": 0.3552078382742977,
+ "perte_avis_seul": 0.37201789733868323,
+ "delta": -0.1277798501269002,
+ "ic95": [
+  -0.2628841934573351,
+  -0.004135988511487279
+ ],
+ "gagne": true,
+ "verdict": "la version 2 gagne : le bot partira de l'avis du modèle seul quand une décision du calendrier tombe dans la période (procédure habituelle)",
+ "cout_usd": 2.5894
+}
