@@ -88,7 +88,7 @@ def test_longueurs_non_multiples_remplies_a_gauche():
         assert p.session.longueurs[0] % 16 == 0
 
 
-def test_ordre_moyenne_puis_negation():
+def test_moyenne_par_quatre_et_miroir():
     p = port_exigeant()
     x = np.linspace(100.5, 120.5, 512)
     q = p.predict(x, 3)
@@ -103,6 +103,9 @@ def test_ordre_moyenne_puis_negation():
 
 def test_signe_mixte_sans_coupure():
     p = port_exigeant()
-    x = np.linspace(-5.5, 5.5, 512)
+    x = np.concatenate([np.linspace(5.5, -0.5, 511), [-20.5]])   # dernière valeur négative → sorties négatives
     q = p.predict(x, 2)
-    assert (q < 0).any() or np.allclose(q[1], 5.5)
+    assert (q < 0).all()                                          # pas de coupure à 0 : la série n'est pas positive
+    p2 = port_exigeant()
+    q2 = p2.predict(np.concatenate([np.linspace(5.5, 0.5, 511), [0.25]]), 2)
+    assert (q2 >= 0).all() and q2.min() == 0                      # série positive : coupure à 0

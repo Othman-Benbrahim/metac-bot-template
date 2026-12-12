@@ -79,8 +79,12 @@ if __name__ == "__main__":
     d = Path(sys.argv[1])
     prov = d.with_name(d.name + ".provisoire")
     shutil.rmtree(prov, ignore_errors=True)
-    pipe, niveaux = exporter(prov)
-    e = verifier(pipe, niveaux, prov)
+    try:
+        pipe, niveaux = exporter(prov)
+        e = verifier(pipe, niveaux, prov)
+    except BaseException:
+        shutil.rmtree(prov, ignore_errors=True)
+        raise
     print(f"export : {prov} ; écart relatif max sur σ (portage contre bibliothèque) = {e:.2e}")
     if e > 1e-3:
         shutil.rmtree(prov, ignore_errors=True)
