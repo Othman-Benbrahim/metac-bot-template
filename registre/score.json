@@ -1,9 +1,9 @@
 {
   "a_lire_d_abord": "Orientation : voir README.md et README-alphabet.md (« Orientation actuelle »). Ce qui est POSTÉ : bras M ou A, remplacés par une brique mécanique quand une règle testée s'applique (journaux journal-*.jsonl : seuils, competitions, scrutin, banque-centrale, garde-fou, juge…). EN OMBRE, jamais posté : le bras C et ses variantes. Les diagnostics fidelite_plan, diversite_lectures, invariance_lecteur, preselection_ombre, C_*_sur_B et C_*_sur_C portent sur cette ombre, pas sur la prévision postée.",
-  "lignes": 80,
+  "lignes": 82,
   "lignes_essai_exclues": 9,
-  "questions": 63,
-  "resolues": 9,
+  "questions": 65,
+  "resolues": 10,
   "retouchees": [],
   "dossiers_non_conformes": [
     {
@@ -19,10 +19,10 @@
   },
   "bras": {
     "A": {
-      "n": 9,
-      "log": 0.7689611741075411,
-      "score_reference_metaculus": -10.937647252110429,
-      "brier": 0.2813888888888889
+      "n": 10,
+      "log": 0.7970472691466547,
+      "score_reference_metaculus": -14.989614255196965,
+      "brier": 0.2955
     },
     "B": {
       "n": 2,
@@ -85,7 +85,7 @@
     "lecture": "entropie basse, états distincts rares ou états nuls quasi constants : le lecteur s'effondre"
   },
   "sorties_illisibles": {
-    "lignes": 71,
+    "lignes": 73,
     "illisibles": 0,
     "part": 0.0,
     "par_modele": {
@@ -96,7 +96,7 @@
         "part": 0.0
       },
       "azure_ai/gpt-5-mini": {
-        "lignes": 60,
+        "lignes": 62,
         "illisibles": 0,
         "etapes": {},
         "part": 0.0
@@ -105,24 +105,24 @@
     "lecture": "part élevée : le modèle échoue au format ; ces lignes n'ont pas de lecture, ce n'est pas un état nul"
   },
   "preselection_ombre": {
-    "questions": 59,
-    "calculees": 59,
+    "questions": 61,
+    "calculees": 61,
     "indisponibles": 0,
-    "recouvrement_moyen": 0.2316,
-    "jaccard_moyen": 0.1466,
-    "rang_moyen_evenement": 5.3559,
+    "recouvrement_moyen": 0.224,
+    "jaccard_moyen": 0.1418,
+    "rang_moyen_evenement": 5.5082,
     "modeles": [
       "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
     ],
     "lecture": "recouvrement haut et stable : la présélection retrouve le choix du planificateur ; bas : le planificateur voit autre chose que le texte de la question"
   },
   "couts": {
-    "total_usd": 31.02,
+    "total_usd": 31.48,
     "par_modele": {
       "azure_ai/gpt-5-mini": {
-        "questions": 149,
-        "total_usd": 31.02,
-        "moyenne_usd": 0.208
+        "questions": 154,
+        "total_usd": 31.48,
+        "moyenne_usd": 0.204
       }
     },
     "par_jour": {
@@ -149,29 +149,31 @@
       "2026-12-07": 0.14,
       "2026-12-08": 0.24,
       "2026-12-09": 0.46,
-      "2026-12-10": 0.75
+      "2026-12-10": 0.75,
+      "2026-12-11": 0.37,
+      "2026-12-12": 0.09
     }
   },
   "negation_A": {
-    "questions": 10,
-    "testees": 8,
+    "questions": 11,
+    "testees": 9,
     "erreurs": 2,
-    "incoherence_moyenne": 0.0587,
+    "incoherence_moyenne": 0.0578,
     "incoherence_mediane": 0.05,
-    "part_au_dela_de_0_1": 0.125,
+    "part_au_dela_de_0_1": 0.1111,
     "lecture": "incohérence élevée : la probabilité du modèle dépend de la formulation, pas seulement de la situation"
   },
   "fidelite_plan": {
-    "relus": 59,
+    "relus": 61,
     "verdicts": {
-      "non": 59
+      "non": 61
     },
     "types_ecart": {
-      "autre_evenement": 59,
-      "mauvaise_semantique": 22,
+      "autre_evenement": 61,
+      "mauvaise_semantique": 23,
       "evenement_plus_difficile": 1,
       "negation": 3,
-      "mauvaise_fenetre": 17,
+      "mauvaise_fenetre": 18,
       "evenement_plus_facile": 1,
       "autre": 1
     },
@@ -214,7 +216,7 @@
       0.02,
       0.98
     ],
-    "n": 9,
+    "n": 10,
     "questions_touchees": 0,
     "gain_moyen": 0.0,
     "grille": {
@@ -375,13 +377,13 @@
       "dispersion_B_moyenne": 0.0007423624757164913
     },
     "0.10.411": {
-      "lignes": 12,
+      "lignes": 14,
       "statuts": {
-        "sans_vue": 9,
+        "sans_vue": 11,
         "hors_strate": 3
       },
       "classe": {
-        "figee": 12
+        "figee": 14
       },
       "mots_ancres": 5,
       "mots_non_attribues": 1,
@@ -389,8 +391,8 @@
     }
   },
   "effectifs_diagnostics": {
-    "lignes_publiees": 71,
-    "questions_scorees": 63
+    "lignes_publiees": 73,
+    "questions_scorees": 65
   },
   "statuts_exploratoires": {
     "estime": 8,
@@ -504,10 +506,10 @@
   },
   "exploratoire_non_binaire": {
     "note": "hors verdict ; questions non binaires ramenées à une question binaire dérivée (§29)",
-    "questions": 88,
+    "questions": 91,
     "statuts": {
-      "sans_vue": 69,
-      "estime": 8,
+      "sans_vue": 71,
+      "estime": 9,
       "etat_nul": 4,
       "refuse": 4,
       "hors_alphabet": 3
@@ -1067,7 +1069,56 @@
       "C": null
     }
   },
-  "A_moyen_sur_A": null,
+  "A_moyen_sur_A": {
+    "note": "en ombre (§35) : moyenne de K essais du modèle seul contre le premier essai",
+    "gain_log_moyen": 25.131442828090623,
+    "questions_gagnees": 1,
+    "questions_perdues": 0,
+    "verdict": "A_moyen indéterminé par rapport à A",
+    "intervalle_sequentiel_95": [
+      -690.675477863599,
+      690.675477863599
+    ],
+    "test_sequentiel": {
+      "e_mieux": 1.005619732928221,
+      "e_moins_bien": 0.9943802670717792,
+      "seuil_mieux": 60.0,
+      "seuil_moins_bien": 60.0,
+      "hypothese_principale": false,
+      "borne": 690.6754778648553,
+      "borne_depassee": false,
+      "lecture": "e ≥ 20 : écart établi au niveau 0.05, valide à tout moment de consultation ; en dessous, rien n'est établi dans un sens ni dans l'autre"
+    },
+    "puissance": {
+      "ecart_type": 40.0,
+      "origine": "supposé (moins de 5 questions appariées)",
+      "borne": 690.6754778648553,
+      "test_classique": {
+        "5 points": 396,
+        "10 points": 99,
+        "20 points": 25
+      },
+      "test_sequentiel": {
+        "5 points": 920,
+        "10 points": 340,
+        "20 points": 170
+      },
+      "lecture": "le test séquentiel est celui que le score applique ; le test classique n'est valide que si l'on fixe le nombre de questions d'avance et qu'on ne regarde qu'une fois"
+    },
+    "fragilite": {
+      "pire_question": 25.131442828090623,
+      "gain_sans_pire_question": null,
+      "lecture": "diagnostic d'influence, pas un test"
+    },
+    "brier_critere_L7": {
+      "ecart_moyen": -0.12,
+      "accord_avec_log": true
+    },
+    "auc": {
+      "A_moyen": null,
+      "A": null
+    }
+  },
   "C_sur_A_moyen": null,
   "C_selon_arret_vdi": {
     "note": "en ombre (§34) : Brier de C selon que la borne de valeur de l'information était sous le seuil (arret) ou non ; descriptif, pas un test",
@@ -1130,7 +1181,7 @@
     "refuse": 5,
     "etat_nul": 2,
     "hors_strate": 18,
-    "sans_vue": 43,
+    "sans_vue": 45,
     "estime": 2,
     "hors_alphabet": 1
   },
@@ -1178,22 +1229,22 @@
     "B": 1,
     "C": 0,
     "AB": 0,
-    "M": 43
+    "M": 45
   },
   "regle_arret_M": {
-    "n": 1,
-    "M": 2.5257,
-    "A": 1.6094,
-    "ecart_M_moins_A": 0.9163,
-    "verdict": "en attente (1 sur 100)"
+    "n": 2,
+    "M": 1.8993,
+    "A": 1.3296,
+    "ecart_M_moins_A": 0.5697,
+    "verdict": "en attente (2 sur 100)"
   },
   "ombre_depart_C": {
     "n": 0
   },
   "par_modele": {
     "azure_ai/gpt-5-mini": {
-      "questions": 60,
-      "resolues": 9,
+      "questions": 62,
+      "resolues": 10,
       "C_sur_B_gain_log_moyen": null,
       "C_sur_B_verdict": null
     },
@@ -1216,5 +1267,5 @@
       "C_sur_B_verdict": null
     }
   },
-  "calcule_le": "2026-12-11T03:36:39+00:00"
+  "calcule_le": "2026-12-12T04:19:43+00:00"
 }

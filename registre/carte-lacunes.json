@@ -1,10 +1,10 @@
 {
- "genere_le": "2026-12-11",
+ "genere_le": "2026-12-12",
  "questions": 2291,
  "par_type": [
   [
    "amont sans série",
-   2379
+   2484
   ],
   [
    "aucune relation entrante",
@@ -12,11 +12,11 @@
   ],
   [
    "sens du oui illisible",
-   618
+   626
   ],
   [
    "série sans état récent",
-   433
+   403
   ],
   [
    "aucune relation retenue aux échelles de la question",
@@ -63,6 +63,10 @@
   [
    "competitions-culture:precurseurs_recompenses",
    118
+  ],
+  [
+   "crises-bancaires:levier_plateformes → crises-bancaires:cryptomonnaies",
+   105
   ],
   [
    "sciences-techniques:attentes → sciences-techniques:sorties_modeles",
@@ -201,12 +205,12 @@
    27
   ],
   [
-   "rivalite-sino-americaine:commerce → rivalite-sino-americaine:diplomatie",
-   26
-  ],
-  [
    "politique-americaine:executif → politique-americaine:sanctions",
    24
+  ],
+  [
+   "rivalite-sino-americaine:commerce → rivalite-sino-americaine:diplomatie",
+   23
   ],
   [
    "politique-americaine:climat_risques",
@@ -353,10 +357,6 @@
    11
   ],
   [
-   "russie-ukraine:front → russie-ukraine:mer_noire",
-   11
-  ],
-  [
    "russie-ukraine:opinions",
    11
   ],
@@ -417,10 +417,6 @@
    8
   ],
   [
-   "russie-ukraine:negociations → russie-ukraine:front",
-   8
-  ],
-  [
    "politique-interieure:elections → politique-interieure:gouvernement",
    8
   ],
@@ -442,10 +438,6 @@
   ],
   [
    "elections-amerique-latine:executif",
-   6
-  ],
-  [
-   "inflation-mondiale:approvisionnement → inflation-mondiale:prix_conso",
    6
   ],
   [
@@ -478,6 +470,10 @@
   ],
   [
    "iran-nucleaire:verification → iran-nucleaire:conseil_securite",
+   5
+  ],
+  [
+   "inflation-mondiale:approvisionnement → inflation-mondiale:prix_conso",
    5
   ],
   [
@@ -562,10 +558,6 @@
   ],
   [
    "monnaie-pouvoir:paiements → monnaie-pouvoir:sanctions_financieres",
-   3
-  ],
-  [
-   "iran-nucleaire:negociations → iran-nucleaire:sanctions",
    3
   ],
   [
@@ -669,6 +661,10 @@
    2
   ],
   [
+   "russie-ukraine:front → russie-ukraine:mer_noire",
+   2
+  ],
+  [
    "iran-nucleaire:europe → iran-nucleaire:negociations",
    2
   ],
@@ -685,24 +681,12 @@
    2
   ],
   [
-   "economie-chinoise:activite → economie-chinoise:emploi",
-   2
-  ],
-  [
-   "rivalite-sino-americaine:commerce → rivalite-sino-americaine:economie_chine",
-   2
-  ],
-  [
    "iran-nucleaire:etats_unis → iran-nucleaire:pouvoir_iranien",
    2
   ],
   [
    "iran-nucleaire:etats_unis → iran-nucleaire:sanctions",
    2
-  ],
-  [
-   "information-cyber:censure → information-cyber:recits",
-   1
   ],
   [
    "reseaux-sociaux:corrosion → reseaux-sociaux:desinformation",
@@ -809,14 +793,6 @@
    1
   ],
   [
-   "russie-ukraine:front → russie-ukraine:atomique",
-   1
-  ],
-  [
-   "russie-ukraine:front → russie-ukraine:economie_ukraine",
-   1
-  ],
-  [
    "russie-ukraine:mer_noire → russie-ukraine:economie_ukraine",
    1
   ],
@@ -825,7 +801,31 @@
    1
   ],
   [
-   "russie-ukraine:front → russie-ukraine:sols_agriculture",
+   "dirigeants-elus:departs → dirigeants-elus:mandats_succession",
+   1
+  ],
+  [
+   "soleil-espace:debris → soleil-espace:satellites",
+   1
+  ],
+  [
+   "organisations-internationales:conseil_securite",
+   1
+  ],
+  [
+   "union-europeenne:institutions",
+   1
+  ],
+  [
+   "culture-memoire:restitutions → culture-memoire:usages_memoire",
+   1
+  ],
+  [
+   "afrique-subsaharienne:demographie_jeunesse",
+   1
+  ],
+  [
+   "frontieres:frontieres_contestees",
    1
   ]
  ],

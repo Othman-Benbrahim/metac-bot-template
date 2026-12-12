@@ -1,9 +1,16 @@
 {
- "calcule_le": "2026-12-11",
+ "calcule_le": "2026-12-12",
  "procedure": "preenregistrements/alarme-nuisance.md",
  "seuil_e": 20.0,
- "traces": 42,
- "suivis": {},
+ "traces": 44,
+ "suivis": {
+  "pipeline": {
+   "questions": 1,
+   "perte_cumulee_points": 22.3,
+   "e": 1.005,
+   "alarme": false
+  }
+ },
  "signalees": [],
  "lecture": "perte > 0 : l'étape a fait perdre des points ; alarme = appel à regarder, l'auteur décide"
 }

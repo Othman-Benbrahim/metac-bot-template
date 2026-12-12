@@ -1,10 +1,10 @@
 {
  "w": 0.15,
- "questions_au_journal": 31,
- "resolues": 6,
- "ecart_moyen": -0.0238,
+ "questions_au_journal": 32,
+ "resolues": 9,
+ "ecart_moyen": -0.0281,
  "e_processus": {
-  "richesse": 1.0049,
+  "richesse": 1.0128,
   "seuil": 20.0,
   "atteint_a": null,
   "trajet": [
@@ -13,7 +13,10 @@
    1.0,
    1.0,
    1.0,
-   1.0049
+   1.0049,
+   0.9986,
+   1.0027,
+   1.0128
   ]
  },
  "verdict": "en cours",
@@ -71,6 +74,33 @@
    "p_bot_gagnante": 0.0713,
    "p_melange_gagnante": 0.082,
    "ecart": -0.1404
+  },
+  {
+   "question_id": "46886",
+   "titre": "How many votes of no confidence will Thai PM Anutin Charnvirakul receive?",
+   "n_options": 5,
+   "constatee_le": "2026-12-12T04:19:43+00:00",
+   "p_bot_gagnante": 0.45,
+   "p_melange_gagnante": 0.4125,
+   "ecart": 0.087
+  },
+  {
+   "question_id": "47065",
+   "titre": "How many awards will Grand Theft Auto VI win at The Game Awards 2026?",
+   "n_options": 6,
+   "constatee_le": "2026-12-12T04:19:43+00:00",
+   "p_bot_gagnante": 0.12,
+   "p_melange_gagnante": 0.127,
+   "ecart": -0.0567
+  },
+  {
+   "question_id": "47072",
+   "titre": "How many FOMC members will vote against the monetary policy action announced on December 9",
+   "n_options": 5,
+   "constatee_le": "2026-12-12T04:19:43+00:00",
+   "p_bot_gagnante": 0.1,
+   "p_melange_gagnante": 0.115,
+   "ecart": -0.1398
   }
  ],
  "note": "écart = perte(mélange) − perte(bot) sur l'option gagnante ; négatif : le mélange aide"
