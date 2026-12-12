@@ -1,0 +1,177 @@
+{
+ "preenregistrement": "preenregistrements/chronos2-reentraine-agitation.md",
+ "questions": 9984,
+ "departs": 228,
+ "reglages": {
+  "prediction_length": 64,
+  "context_length": 512,
+  "finetune_mode": "full",
+  "learning_rate": 1e-06,
+  "num_steps": 1000,
+  "batch_size": 16
+ },
+ "series_entrainement": [
+  "CBBTCUSD",
+  "CBETHUSD",
+  "DCOILBRENTEU",
+  "DCOILWTICO",
+  "DGS10",
+  "DJIA",
+  "NASDAQCOM",
+  "NIKKEI225",
+  "SP500"
+ ],
+ "perte_tenant": 0.4492773721937323,
+ "bras": {
+  "chronos2": {
+   "questions": 9984,
+   "mois": 13,
+   "delta": 0.005551015503586128,
+   "ic": [
+    -0.00022423682663998018,
+    0.011621931905102289
+   ],
+   "p": 0.9685,
+   "perte_bras": 0.45482838769731854,
+   "p_holm": 1.0,
+   "bat_le_tenant": false
+  },
+  "chronos2_reentraine": {
+   "questions": 9984,
+   "mois": 13,
+   "delta": 0.008027239443442547,
+   "ic": [
+    0.0015987748962060242,
+    0.015060560943258324
+   ],
+   "p": 0.9925,
+   "perte_bras": 0.4573046116371749,
+   "p_holm": 1.0,
+   "bat_le_tenant": false
+  }
+ },
+ "verdict": "aucun bras ne bat Chronos-3 : Chronos-3 reste en place, dossier du réentraînement fermé",
+ "detail": {
+  "NASDAQCOM|7|date": {
+   "n": 456,
+   "chronos2": -0.0003457331803616804,
+   "chronos2_reentraine": 0.0022622786560698004
+  },
+  "NASDAQCOM|7|touche": {
+   "n": 456,
+   "chronos2": 0.009182380567063534,
+   "chronos2_reentraine": 0.008641508253383836
+  },
+  "NASDAQCOM|30|date": {
+   "n": 432,
+   "chronos2": -0.005671254165519953,
+   "chronos2_reentraine": -0.005634729371372298
+  },
+  "NASDAQCOM|30|touche": {
+   "n": 432,
+   "chronos2": 0.009445607698268391,
+   "chronos2_reentraine": 0.011123719638765605
+  },
+  "NASDAQCOM|90|date": {
+   "n": 360,
+   "chronos2": -0.00812210451563714,
+   "chronos2_reentraine": -0.003683119435746143
+  },
+  "NASDAQCOM|90|touche": {
+   "n": 360,
+   "chronos2": -0.004940383085382626,
+   "chronos2_reentraine": 0.010990706818171849
+  },
+  "NIKKEI225|7|date": {
+   "n": 456,
+   "chronos2": 0.003559863216982369,
+   "chronos2_reentraine": 0.004380235794353436
+  },
+  "NIKKEI225|7|touche": {
+   "n": 456,
+   "chronos2": 0.007616963055802987,
+   "chronos2_reentraine": 0.009255756716981464
+  },
+  "NIKKEI225|30|date": {
+   "n": 432,
+   "chronos2": 0.00021242890156337446,
+   "chronos2_reentraine": 0.010577625233725995
+  },
+  "NIKKEI225|30|touche": {
+   "n": 432,
+   "chronos2": 0.009804310266959505,
+   "chronos2_reentraine": 0.015778603022381345
+  },
+  "NIKKEI225|90|date": {
+   "n": 360,
+   "chronos2": -0.0011526480529623542,
+   "chronos2_reentraine": 0.005963498764583806
+  },
+  "NIKKEI225|90|touche": {
+   "n": 360,
+   "chronos2": 0.0039131080123276235,
+   "chronos2_reentraine": 0.011739379866407083
+  },
+  "CBBTCUSD|7|date": {
+   "n": 456,
+   "chronos2": 0.00921567858587067,
+   "chronos2_reentraine": 0.006902027516954078
+  },
+  "CBBTCUSD|7|touche": {
+   "n": 456,
+   "chronos2": 0.009384638613952764,
+   "chronos2_reentraine": 0.007169396118639939
+  },
+  "CBBTCUSD|30|date": {
+   "n": 432,
+   "chronos2": 0.005646278326696948,
+   "chronos2_reentraine": 0.005604852194047711
+  },
+  "CBBTCUSD|30|touche": {
+   "n": 432,
+   "chronos2": 0.005737367299574818,
+   "chronos2_reentraine": 0.0073511032599486515
+  },
+  "CBBTCUSD|90|date": {
+   "n": 360,
+   "chronos2": -0.00723879253616778,
+   "chronos2_reentraine": 0.005899924782282014
+  },
+  "CBBTCUSD|90|touche": {
+   "n": 360,
+   "chronos2": -0.002947353882204861,
+   "chronos2_reentraine": 0.01975844340485104
+  },
+  "CBETHUSD|7|date": {
+   "n": 456,
+   "chronos2": 0.022904062120707818,
+   "chronos2_reentraine": 0.01379628004735316
+  },
+  "CBETHUSD|7|touche": {
+   "n": 456,
+   "chronos2": 0.027542587674948323,
+   "chronos2_reentraine": 0.018110660774049204
+  },
+  "CBETHUSD|30|date": {
+   "n": 432,
+   "chronos2": 0.009836378675296709,
+   "chronos2_reentraine": 0.009068774418336931
+  },
+  "CBETHUSD|30|touche": {
+   "n": 432,
+   "chronos2": 0.018894089188015113,
+   "chronos2_reentraine": 0.01431084479960332
+  },
+  "CBETHUSD|90|date": {
+   "n": 360,
+   "chronos2": -0.004075271424210703,
+   "chronos2_reentraine": -2.7147128790973e-05
+  },
+  "CBETHUSD|90|touche": {
+   "n": 360,
+   "chronos2": 0.0010154698583758873,
+   "chronos2_reentraine": 0.0008404860799957642
+  }
+ },
+ "duree_s": 4148
+}
