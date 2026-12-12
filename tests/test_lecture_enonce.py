@@ -89,6 +89,9 @@ def _prix(monkeypatch):
     pts = [p for p in pts if p[0] < "2026-12-11"]
     monkeypatch.setattr(spx, "points", lambda s: pts)
     monkeypatch.setattr(spx, "vol_seance", lambda s, j, n=30: None)
+    # 2026-12-12 : la vraie table Chronos-3 (clôture du 2026-12-10) tombe sur la dernière date de ces faux prix → le test
+    # ne doit pas en dépendre
+    monkeypatch.setattr(spx, "_table_chronos3", lambda: {})
 
 
 def test_estimer_suit_la_fiche_pas_les_mots_cles(monkeypatch):

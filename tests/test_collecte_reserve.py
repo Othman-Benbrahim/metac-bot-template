@@ -41,3 +41,50 @@ def test_jsonstat_irlande():
           "value": [9, 0.1, 9, 0.2, 9, 4.1, 9, 4.2]}
     assert cr.lignes_jsonstat(js, {"CPM01C07": "a12", "CPM01C06": "a1"}) == {
         ("a1", "2025-01"): 0.1, ("a1", "2025-02"): 0.2, ("a12", "2025-01"): 4.1, ("a12", "2025-02"): 4.2}
+
+
+def test_jsonstat_cso_mois_sans_m_et_toutes_statistiques():
+    # format réel de la CSO (sonde du 2026-12-12) : mois « 197511 », catégorie d'ensemble « - » en tête
+    js = {"id": ["STATISTIC", "TLIST(M1)", "C01779V03424"], "size": [2, 2, 2],
+          "dimension": {"STATISTIC": {"category": {"index": ["CPM01C08", "CPM01C01"]}},
+                        "TLIST(M1)": {"category": {"index": ["197511", "197512"]}},
+                        "C01779V03424": {"category": {"index": ["-", "01"], "label": {"-": "All items", "01": "Food"}}}},
+          "value": [1.0, 9, 2.0, 9, 3.0, 9, 4.0, 9]}
+    assert cr.lignes_jsonstat(js, prefixe="ie_") == {("ie_CPM01C08", "1975-11"): 1.0, ("ie_CPM01C08", "1975-12"): 2.0,
+                                                     ("ie_CPM01C01", "1975-11"): 3.0, ("ie_CPM01C01", "1975-12"): 4.0}
+
+
+def test_jsonstat_ssb_et_requete_pxweb():
+    js = {"id": ["Konsumgrp", "ContentsCode", "Tid"], "size": [1, 1, 2],
+          "dimension": {"Konsumgrp": {"category": {"index": {"TOTAL": 0}, "label": {"TOTAL": "CPI Total index"}}},
+                        "ContentsCode": {"category": {"index": {"KpiIndMnd": 0}}},
+                        "Tid": {"category": {"index": {"1920M03": 0, "1920M04": 1}}}},
+          "value": [100.0, 101.5]}
+    assert cr.lignes_jsonstat(js, prefixe="no_") == {("no_KpiIndMnd", "1920-03"): 100.0, ("no_KpiIndMnd", "1920-04"): 101.5}
+    meta = {"variables": [{"code": "Konsumgrp", "values": ["01", "TOTAL"], "valueTexts": ["Food", "CPI Total index"]},
+                          {"code": "ContentsCode", "values": ["KpiIndMnd"]},
+                          {"code": "Tid", "values": ["1920M03"], "time": True}]}
+    q = cr.requete_pxweb(meta)["query"]
+    assert q[0]["selection"] == {"filter": "item", "values": ["TOTAL"]}
+    assert q[1]["selection"]["filter"] == "all" and q[2]["selection"]["filter"] == "all"
+
+
+def test_snotel_mediane_par_etat(monkeypatch):
+    monkeypatch.setattr(cr, "SNOTEL_ETATS", ("CO",))
+    monkeypatch.setattr(cr.time, "sleep", lambda s: None)
+
+    class R:
+        def __init__(self, j):
+            self._j = j
+
+        def json(self):
+            return self._j
+
+    def faux(c, url, params=None):
+        if url.endswith("/stations"):
+            return R([{"stationTriplet": f"{i}:CO:SNTL"} for i in range(6)])
+        return R([{"stationTriplet": f"{i}:CO:SNTL", "data": [{"values": [{"date": "2025-01-01", "value": float(i)}]}]}
+                  for i in range(6)] + [{"stationTriplet": "x", "data": [{"values": [{"date": "2025-01-02", "value": 1.0}]}]}])
+    monkeypatch.setattr(cr, "obtenir", faux)
+    d = cr.snotel(None, {})
+    assert d == {("neige_co", "2025-01-01"): 2.5}      # 2025-01-02 : une seule station (< 5) → écarté

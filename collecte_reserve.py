@@ -18,6 +18,7 @@ from __future__ import annotations
 import csv
 import json
 import re
+import statistics
 import sys
 import time
 from datetime import date, datetime, timedelta, timezone
@@ -42,6 +43,9 @@ LICHESS = "https://database.lichess.org/standard/counts.txt"
 # lot 2 (accord de l'auteur, 2026-12-11, 23 h 17 ; sonde du 2026-12-11 : réponses JSON confirmées)
 ELEXON = "https://data.elexon.co.uk/bmrs/api/v1/demand/outturn/daily"
 BTS_TSI = "https://data.bts.gov/resource/bw6n-ddqk.json"
+SSB_IPC = "https://data.ssb.no/api/v0/en/table/14710"
+SNOTEL = "https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1"
+SNOTEL_ETATS = ("AK", "AZ", "CA", "CO", "ID", "MT", "NM", "NV", "OR", "UT", "WA", "WY")
 CSO_IPC = "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/CPM01/JSON-stat/2.0/en"
 
 
@@ -240,42 +244,103 @@ def bts(c: httpx.Client, d: dict) -> dict:
     return d
 
 
-def lignes_jsonstat(js: dict, gardes: dict[str, str]) -> dict[tuple[str, str], float]:
-    """JSON-stat 2.0 → {(statistique, mois)} ; ``gardes`` : code statistique → nom de série. Les autres dimensions
-    (hors statistique et temps) prennent la catégorie « All items » si elle existe, sinon la première."""
+def _choisir_total(codes: list[str], etiquettes: dict) -> int:
+    """Index de la catégorie d'ensemble : « All items », sinon « total », sinon la première."""
+    for mot in ("all items", "total"):
+        for i, code in enumerate(codes):
+            if mot in str(etiquettes.get(code, "")).lower():
+                return i
+    return 0
+
+
+def lignes_jsonstat(js: dict, gardes: dict[str, str] | None = None, prefixe: str = "") -> dict[tuple[str, str], float]:
+    """JSON-stat 2.0 (PxStat de la CSO, PxWeb de la SSB) → {(série, mois)}. Dimension statistique : STATISTIC ou
+    ContentsCode ; temps : TLIST(…) ou Tid, mois « 197511 », « 1975M11 ». ``gardes`` : code → nom de série ; sans
+    ``gardes``, toutes les statistiques, nommées ``prefixe`` + code. Les autres dimensions prennent la catégorie
+    d'ensemble (« All items », sinon « total », sinon la première).
+    2026-12-12 : la CSO écrit les mois « 197511 » (0 valeur au premier passage, qui attendait « 1975M11 »)."""
     ids, tailles, dims = js["id"], js["size"], js["dimension"]
     valeurs = js["value"]
     index = {k: (dims[k]["category"].get("index") or []) for k in ids}
-    index = {k: (sorted(v, key=v.get) if isinstance(v, dict) else v) for k, v in index.items()}
-    fixe = {}
-    for k in ids:
-        if k == "STATISTIC" or k.startswith("TLIST"):
-            continue
-        lab = dims[k]["category"].get("label") or {}
-        fixe[k] = next((i for i, code in enumerate(index[k]) if "all items" in str(lab.get(code, "")).lower()), 0)
-    temps = next(k for k in ids if k.startswith("TLIST"))
+    index = {k: (sorted(v, key=v.get) if isinstance(v, dict) else list(v)) for k, v in index.items()}
+    stat = next(k for k in ids if k in ("STATISTIC", "ContentsCode"))
+    temps = next(k for k in ids if k.startswith("TLIST") or k == "Tid")
+    fixe = {k: _choisir_total(index[k], dims[k]["category"].get("label") or {}) for k in ids if k not in (stat, temps)}
+    if gardes is None:
+        gardes = {code: prefixe + code for code in index[stat]}
     out = {}
     for code, nom in gardes.items():
-        if code not in index["STATISTIC"]:
+        if code not in index[stat]:
             continue
         for it, periode in enumerate(index[temps]):
-            pos = {**fixe, "STATISTIC": index["STATISTIC"].index(code), temps: it}
+            pos = {**fixe, stat: index[stat].index(code), temps: it}
             flat = 0
             for k, n in zip(ids, tailles):
                 flat = flat * n + pos[k]
             v = valeurs[flat] if isinstance(valeurs, list) else valeurs.get(str(flat))
-            m = re.match(r"(\d{4})M(\d{2})", str(periode))
+            m = re.match(r"^(\d{4})M?(\d{2})$", str(periode))
             if v is not None and m:
                 out[(nom, f"{m.group(1)}-{m.group(2)}")] = float(v)
     return out
 
 
 def cso(c: httpx.Client, d: dict) -> dict:
-    d.update(lignes_jsonstat(obtenir(c, CSO_IPC).json(), {"CPM01C07": "ipc_irlande_12mois", "CPM01C06": "ipc_irlande_1mois"}))
+    """Prix à la consommation en Irlande (CPM01, mensuel depuis 1975) : les 8 statistiques, ensemble des produits."""
+    d.update(lignes_jsonstat(obtenir(c, CSO_IPC).json(), prefixe="ipc_irlande_"))
     return d
 
 
-SOURCES = {"cftc": cftc, "energinet": energinet, "openalex": openalex, "ioda": ioda, "lichess": lichess, "elexon": elexon, "bts": bts, "cso": cso}
+def requete_pxweb(meta: dict) -> dict:
+    """Requête PxWeb (SSB) : toutes les statistiques et tous les mois, la catégorie d'ensemble pour le reste."""
+    q = []
+    for v in meta["variables"]:
+        code = v["code"]
+        if code in ("ContentsCode", "Tid") or v.get("time"):
+            q.append({"code": code, "selection": {"filter": "all", "values": ["*"]}})
+        else:
+            i = _choisir_total(v["values"], dict(zip(v["values"], v.get("valueTexts", []))))
+            q.append({"code": code, "selection": {"filter": "item", "values": [v["values"][i]]}})
+    return {"query": q, "response": {"format": "json-stat2"}}
+
+
+def ssb(c: httpx.Client, d: dict) -> dict:
+    """Prix à la consommation en Norvège (table 14710, mensuel depuis 1920)."""
+    meta = obtenir(c, SSB_IPC).json()
+    time.sleep(1)
+    r = c.post(SSB_IPC, json=requete_pxweb(meta))
+    r.raise_for_status()
+    d.update(lignes_jsonstat(r.json(), prefixe="ipc_norvege_"))
+    return d
+
+
+def snotel(c: httpx.Client, d: dict) -> dict:
+    """Équivalent en eau de la neige (WTEQ, pouces), médiane quotidienne des stations SNOTEL par État de l'Ouest
+    américain, depuis 2000 (les 2 dernières années relues à chaque passage)."""
+    deja = [j for (s, j) in d if s.startswith("neige_")]
+    debut = (date.fromisoformat(max(deja)) - timedelta(days=730)).isoformat() if deja else "2000-01-01"
+    for etat in SNOTEL_ETATS:
+        st = obtenir(c, SNOTEL + "/stations", {"stationTriplets": f"*:{etat}:SNTL",
+                                               "returnForecastPointMetadata": "false"}).json()
+        triplets = [s["stationTriplet"] for s in st]
+        par_jour: dict[str, list[float]] = {}
+        for k in range(0, len(triplets), 40):
+            time.sleep(1)
+            r = obtenir(c, SNOTEL + "/data", {"stationTriplets": ",".join(triplets[k:k + 40]), "elements": "WTEQ",
+                                              "duration": "DAILY", "beginDate": debut,
+                                              "endDate": date.today().isoformat()})
+            for s in r.json():
+                for el in s.get("data") or []:
+                    for x in el.get("values") or []:
+                        if x.get("value") is not None and x.get("date"):
+                            par_jour.setdefault(x["date"][:10], []).append(float(x["value"]))
+        for j, vs in par_jour.items():
+            if len(vs) >= 5:
+                d[(f"neige_{etat.lower()}", j)] = float(statistics.median(vs))
+    return d
+
+
+SOURCES = {"cftc": cftc, "energinet": energinet, "openalex": openalex, "ioda": ioda, "lichess": lichess, "elexon": elexon, "bts": bts, "cso": cso,
+           "ssb": ssb, "snotel": snotel}
 
 
 def principal(quoi: list[str]) -> int:
