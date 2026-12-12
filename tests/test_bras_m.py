@@ -126,3 +126,37 @@ class TBot(unittest.TestCase):
         self.assertTrue(ab.disjoncter(10, 4))
         self.assertTrue(ab.en_pause({"ALPHABET_PAUSE": "oui"}))
         self.assertFalse(ab.en_pause({}))
+
+
+class TDepartMoment(unittest.TestCase):
+    """Essai depart-moment gagné le 2026-12-12 : avec une décision du calendrier dans la période, le point de départ
+    est l'avis du modèle seul (3 appels, consignes de la version 2 du banc)."""
+
+    def test_fed_part_de_l_avis_seul(self):
+        appels = []
+
+        async def llm(consigne):
+            appels.append(consigne)
+            if len(appels) == 1:
+                return json.dumps({"p": 0.45, "raison": "seul"})
+            if len(appels) == 2:
+                return json.dumps({"notes": {k: {"note": 3, "pourquoi": "parce que"} for k in bm.bja.CLES}})
+            return json.dumps({"p": 0.5, "raison": "ok"})
+        import importlib
+        bm.semblables = lambda *a: 0.12
+        try:
+            m = asyncio.run(bm.prevoir_m(llm, "Will the Fed raise its median projection for the year-end 2027 federal "
+                                         "funds rate above 4.3% before December 10, 2026?", "", "", date(2026, 12, 10),
+                                         "rien", date(2026, 12, 2)))
+        finally:
+            importlib.reload(bm)
+        self.assertEqual((m["statut"], m["depart"], m["p_depart"], m["p_semblables"], m["p"]),
+                         ("estime", "modele_seul", 0.45, 0.12, 0.5))
+        self.assertTrue(any("FOMC" in d for d in m["decisions_programmees"]))
+        self.assertEqual(len(appels), 3)
+        self.assertNotIn("TAUX DE BASE", appels[0])
+        self.assertIn("POINT DE DÉPART", appels[1])
+        self.assertIn("model alone, because the question turns on a scheduled decision", bm.commentaire_m(0.4, m, "r"))
+
+    def test_sans_decision_depart_habituel(self):
+        self.assertEqual(bm.decisions_programmees("Will X happen?", date(2027, 1, 1), date(2026, 11, 18)), [])
