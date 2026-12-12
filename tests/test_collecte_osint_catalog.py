@@ -28,3 +28,12 @@ def test_sanctions_uk(tmp_path):
         h.write("mois,regime,designations\n" + "".join(f"{m},{r},{n}\n" for (m, r), n in sorted(D.items())))
     assert ad.ADAPTATEURS["sanctions_uk"](tmp_path, "Russia") == [("2025-01-15", 1.0), ("2025-02-15", 0.0),
                                                                   ("2025-03-15", 1.0), ("2025-04-15", 0.0)]
+
+
+def test_separateur_lu_sur_l_entete(tmp_path):
+    f = tmp_path / "ccc_compiled.tab"
+    f.write_text("date,size_mean\n2021-05-01,2000\n", encoding="utf-8")
+    assert list(co._ouvrir_tableau(f)) == [{"date": "2021-05-01", "size_mean": "2000"}]
+    g = tmp_path / "x.csv"
+    g.write_text("date\tsize_mean\n2021-05-01\t10\n", encoding="utf-8")
+    assert list(co._ouvrir_tableau(g)) == [{"date": "2021-05-01", "size_mean": "10"}]

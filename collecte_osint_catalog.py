@@ -73,17 +73,25 @@ def resumer_ccc(lignes, par_mois: dict[str, list[int]]) -> None:
 
 
 def _ouvrir_tableau(f: Path):
-    """CSV, TSV (.tab), .gz ou .zip (premier CSV) → itérateur de dictionnaires."""
+    """CSV ou TSV (même nommé .tab), .gz ou .zip (premier tableau) → itérateur de dictionnaires.
+    2026-12-12 : les fichiers « .tab » du Dataverse, demandés au format d'origine, n'étaient pas séparés par des
+    tabulations (0 événement au premier passage) → séparateur lu sur la ligne d'en-tête, pas sur le nom."""
     if f.suffix == ".zip":
         z = zipfile.ZipFile(f)
         nom = next(n for n in z.namelist() if n.lower().endswith((".csv", ".tab", ".tsv")))
         h = io.TextIOWrapper(z.open(nom), encoding="utf-8", errors="replace")
-        sep = "\t" if nom.lower().endswith((".tab", ".tsv")) else ","
+    elif f.suffix == ".gz":
+        h = gzip.open(f, "rt", encoding="utf-8", errors="replace")
     else:
-        h = gzip.open(f, "rt", encoding="utf-8", errors="replace") if f.suffix == ".gz" else \
-            open(f, encoding="utf-8", errors="replace")
-        sep = "\t" if f.suffix in (".tab", ".tsv") else ","
-    return csv.DictReader(h, delimiter=sep)
+        h = open(f, encoding="utf-8", errors="replace")
+    tete = h.readline()
+    sep = "\t" if tete.count("\t") > tete.count(",") else ","
+    return csv.DictReader(_avec_tete(tete, h), delimiter=sep)
+
+
+def _avec_tete(tete: str, h):
+    yield tete
+    yield from h
 
 
 def ccc(c: httpx.Client) -> int:
@@ -107,7 +115,10 @@ def ccc(c: httpx.Client) -> int:
                     for morceau in r.iter_bytes():
                         h.write(morceau)
             avant = sum(v[0] for v in par_mois.values())
-            resumer_ccc(_ouvrir_tableau(f), par_mois)
+            tab = _ouvrir_tableau(f)
+            resumer_ccc(tab, par_mois)
+            if sum(v[0] for v in par_mois.values()) == avant:
+                print(f"CCC {doi} : colonnes lues {list(tab.fieldnames or [])[:12]}")
             print(f"CCC {doi} : {nom}, {sum(v[0] for v in par_mois.values()) - avant} événements")
             f.unlink()
             time.sleep(2)
