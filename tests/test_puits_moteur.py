@@ -86,4 +86,6 @@ def test_satire_ecartee_du_puits_et_de_l_index(tmp_path, monkeypatch):
     except Exception:
         pass
     assert c.execute("SELECT COUNT(*) FROM docs WHERE source = 'der-postillon.com'").fetchone()[0] == 0
-    assert c.execute("SELECT COUNT(*) FROM docs_fts WHERE docs_fts MATCH 'Merkel'").fetchone()[0] == 0
+    # 2026-12-12 : l'index lit aussi les vraies données (veille-flux) ; un vrai titre peut contenir « Merkel » → on
+    # vérifie le seul document satirique (« Satire Merkel »)
+    assert c.execute("""SELECT COUNT(*) FROM docs_fts WHERE docs_fts MATCH '"Satire Merkel"'""").fetchone()[0] == 0
