@@ -156,9 +156,9 @@ def principal() -> dict:
             if al:
                 paires[(a, b)] = al
     R = {"preenregistrement": "preenregistrements/propagation-micro-hypotheses.md", "paires_candidates": len(paires)}
-    R["essai"] = mesure(S, par_serie, paires, ("0000", "2015-12-31￿"), ("2016-01-01", "2022-12-31￿"))
+    R["essai"] = mesure(S, par_serie, paires, ("0000", "2015"), ("2016", "2022"))
     if R["essai"].get("gagne"):
-        R["controle_final"] = mesure(S, par_serie, paires, ("0000", "2022-12-31￿"), ("2023-01-01", "9999"))
+        R["controle_final"] = mesure(S, par_serie, paires, ("0000", "2022"), ("2023", "9999"))
         ok = R["controle_final"].get("gagne")
     else:
         ok = False
