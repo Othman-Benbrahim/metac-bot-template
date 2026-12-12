@@ -1,5 +1,6 @@
-# 2026-12-11 : installation unique de l'environnement Chronos-3 (PyTorch pour processeur) et préchauffage du modèle.
+# 2026-12-11 : installation unique de Chronos-3 sans PyTorch (export ONNX dans un environnement temporaire, puis
+# environnement onnxruntime + numpy).
 COMMANDE="bash serveur/chronos3_installer.sh"
 FICHIERS=""
-MESSAGE="installation Chronos-3"
+MESSAGE="installation Chronos-3 (ONNX)"
 DUREE_MAX="60m"
