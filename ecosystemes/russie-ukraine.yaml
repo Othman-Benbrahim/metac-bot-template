@@ -70,6 +70,10 @@ compartiments:
   - source: messages quotidiens de la chaîne publique de l'armée de l'air ukrainienne
     statut: collecte
     adaptateur: telegram:kpszsu
+  - source: heures d'alerte aérienne par jour, moyenne des oblasts (Vadimkin, MIT, repéré dans osint-catalog, 2026-12-12)
+    statut: collecte
+    fichier: collecte_alertes_ukraine.py
+    adaptateur: alertes_ukraine
 - id: capacites
   geopolitique:
     pays: [RUS, UKR]

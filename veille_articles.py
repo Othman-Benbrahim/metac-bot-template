@@ -257,10 +257,23 @@ def dair() -> tuple[str, list[dict]]:
     return parser_dair(_get(DAIR.format(annee=date.today().year)).decode("utf-8", "replace"))
 
 
-def trier(articles: list[dict], mots: dict[str, list[str]], deja: set[str], n: int) -> list[dict]:
+def lire_exclus(f: Path | None = None) -> list[str]:
+    """Titres exclus (veille/exclus.txt, un motif par ligne, insensible à la casse, # = commentaire). 2026-12-12, demande
+    de l'auteur : « On vire voclab qui est du bruit » (chaque version Zenodo revenait sous un nouveau numéro)."""
+    f = f or ICI / "exclus.txt"
+    if not f.exists():
+        return []
+    return [x.strip().lower() for x in f.read_text(encoding="utf-8").splitlines() if x.strip() and not x.startswith("#")]
+
+
+def trier(articles: list[dict], mots: dict[str, list[str]], deja: set[str], n: int,
+          exclus: list[str] | None = None) -> list[dict]:
     garde = {}
+    exclus = lire_exclus() if exclus is None else exclus
     for a in articles:
         if a["id"] in deja:
+            continue
+        if any(x in a["titre"].lower() for x in exclus):
             continue
         if len(a["titre"]) > TITRE_MAX:                # 2026-11-25 : titre-fleuve = bourrage de mots-clés (Zenodo)
             continue

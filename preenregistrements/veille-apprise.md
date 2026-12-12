@@ -24,3 +24,13 @@ supprimé, le bas de liste passe juste en « probablement sans intérêt ». Sin
 
 **Limite** : les étiquettes sont surtout mes tris, éclairés par les décisions de l'auteur. Le tri appris imite donc ce tri,
 avec l'avantage d'arriver déjà fait dans le digest.
+
+## Ajout : second bras « propagation des choix » (validé par l'auteur le 2026-12-12 à 6 h 57, avant tout calcul)
+Idée de l'auteur (6 h 55) : apprendre à la propagation par les choix de tri concrets, pas par des listes de mots.
+- Pour chaque nouvel article, on cherche les 10 articles passés les plus proches. La proximité est mesurée par les mots
+  communs du titre et du résumé (TF-IDF, cosinus), uniquement entre articles.
+- Son score est la moyenne des choix faits sur ces 10 voisins (1 = retenu, 0 = non retenu), pondérée par leur proximité.
+- Comme le premier bras, il n'apprend que sur les jours précédents.
+- Critère : même témoin, même calcul que le premier bras. Chaque bras gagne si son intervalle à 95 % est au-dessus de 0
+  après correction de Holm sur les deux bras.
+- Décision : si les deux gagnent, la veille prend le meilleur.

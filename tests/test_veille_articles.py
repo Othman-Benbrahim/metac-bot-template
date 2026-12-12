@@ -30,3 +30,13 @@ def test_ticket(monkeypatch):
     c = va.corps_ticket(long, "2026-12-08")
     assert len(c) < 60000 and c.endswith("/veille/semaine-2026-12-08.md\n")
     assert va.corps_ticket("court", "2026-12-08") == "court"
+
+
+def test_titres_exclus(tmp_path):
+    f = tmp_path / "exclus.txt"
+    f.write_text("# commentaire\nvoclab\n", encoding="utf-8")
+    assert va.lire_exclus(f) == ["voclab"]
+    mots = {"fort": ["SKOS"], "faible": []}
+    arts = [{"id": "z:1", "titre": "VocLab: SKOS Controlled Vocabulary Management", "resume": "SKOS SKOS", "source": "Zenodo"},
+            {"id": "z:2", "titre": "Autre outil SKOS", "resume": "SKOS", "source": "Zenodo"}]
+    assert [a["id"] for a in va.trier(arts, mots, set(), 10, exclus=["voclab"])] == ["z:2"]
