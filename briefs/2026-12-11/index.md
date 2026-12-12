@@ -36,3 +36,4 @@
 - [nobel-peace-prize-laureate-pillay-urges-europe-to-give-pract](nobel-peace-prize-laureate-pillay-urges-europe-to-give-pract.md) (telephone/Qwen3-14B-Q4_0)
 - [iranian-province-closes-schools-universities-to-save-energy](iranian-province-closes-schools-universities-to-save-energy.md) (telephone/Qwen3-14B-Q4_0)
 - [india-trusted-partner-says-canadas-vision-document-carney-to](india-trusted-partner-says-canadas-vision-document-carney-to.md) (telephone/Qwen3-14B-Q4_0)
+- [von-der-leyen-rules-out-third-term-as-european-commission-ch](von-der-leyen-rules-out-third-term-as-european-commission-ch.md) (telephone/Qwen3-14B-Q4_0)
