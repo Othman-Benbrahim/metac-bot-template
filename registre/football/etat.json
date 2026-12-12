@@ -1,5 +1,5 @@
 {
- "calcule_le": "2026-12-11",
+ "calcule_le": "2026-12-12",
  "saison": 2026,
  "ligues": {
   "en.1": {
@@ -1122,7 +1122,7 @@
   },
   "es.1": {
    "titre": "2026–27 La Liga",
-   "mise_a_jour": "2026-12-09",
+   "mise_a_jour": "2026-12-11",
    "complete": false,
    "equipes": {
     "ALA": {
@@ -1169,9 +1169,9 @@
     },
     "ELC": {
      "nom": "Elche",
-     "joues": 15,
-     "points": 11,
-     "elo": 1477.9,
+     "joues": 16,
+     "points": 12,
+     "elo": 1478.2,
      "cle": "elche"
     },
     "ESP": {
@@ -1234,7 +1234,7 @@
      "nom": "Real Madrid",
      "joues": 16,
      "points": 37,
-     "elo": 1795.7,
+     "elo": 1795.6,
      "cle": "real madrid"
     },
     "RSO": {
@@ -1246,9 +1246,9 @@
     },
     "SEV": {
      "nom": "Sevilla",
-     "joues": 15,
-     "points": 25,
-     "elo": 1555.9,
+     "joues": 16,
+     "points": 26,
+     "elo": 1555.6,
      "cle": "sevilla"
     },
     "VAL": {
@@ -1574,10 +1574,6 @@
     [
      "ELC",
      "RAY"
-    ],
-    [
-     "ELC",
-     "SEV"
     ],
     [
      "ELC",
@@ -2183,16 +2179,16 @@
    "H": 70.0,
    "p_nul": 0.248,
    "controle": {
-    "matchs_classement": 152,
-    "resultats_lus": 152,
-    "restants": 228,
+    "matchs_classement": 153,
+    "resultats_lus": 153,
+    "restants": 227,
     "attendu_total": 380,
-    "resultats_ajoutes_elo": 94
+    "resultats_ajoutes_elo": 95
    }
   },
   "it.1": {
    "titre": "2026–27 Serie A",
-   "mise_a_jour": "2026-12-07",
+   "mise_a_jour": "2026-12-11",
    "complete": false,
    "equipes": {
     "ATA": {
@@ -2206,7 +2202,7 @@
      "nom": "Bologna",
      "joues": 14,
      "points": 22,
-     "elo": 1610.0,
+     "elo": 1609.6,
      "cle": "bologna"
     },
     "CAG": {
@@ -2232,9 +2228,9 @@
     },
     "FRO": {
      "nom": "Frosinone",
-     "joues": 14,
-     "points": 24,
-     "elo": 1501.0,
+     "joues": 15,
+     "points": 27,
+     "elo": 1512.9,
      "cle": "frosinone"
     },
     "GEN": {
@@ -2248,14 +2244,14 @@
      "nom": "Inter Milan",
      "joues": 14,
      "points": 33,
-     "elo": 1791.1,
+     "elo": 1790.9,
      "cle": "inter"
     },
     "JUV": {
      "nom": "Juventus",
      "joues": 14,
-     "points": 21,
-     "elo": 1638.3,
+     "points": 24,
+     "elo": 1657.8,
      "cle": "juventus"
     },
     "LAZ": {
@@ -2269,14 +2265,14 @@
      "nom": "Lecce",
      "joues": 14,
      "points": 13,
-     "elo": 1448.8,
+     "elo": 1449.0,
      "cle": "lecce"
     },
     "MIL": {
      "nom": "AC Milan",
      "joues": 14,
      "points": 33,
-     "elo": 1691.0,
+     "elo": 1690.7,
      "cle": "milan"
     },
     "MON": {
@@ -2290,7 +2286,7 @@
      "nom": "Napoli",
      "joues": 14,
      "points": 19,
-     "elo": 1650.3,
+     "elo": 1649.9,
      "cle": "napoli"
     },
     "PAR": {
@@ -2304,35 +2300,35 @@
      "nom": "Roma",
      "joues": 14,
      "points": 33,
-     "elo": 1715.2,
+     "elo": 1714.9,
      "cle": "roma"
     },
     "SAS": {
      "nom": "Sassuolo",
      "joues": 14,
      "points": 9,
-     "elo": 1466.7,
+     "elo": 1466.1,
      "cle": "sassuolo"
     },
     "TOR": {
      "nom": "Torino",
      "joues": 14,
      "points": 15,
-     "elo": 1505.3,
+     "elo": 1505.4,
      "cle": "torino"
     },
     "UDI": {
      "nom": "Udinese",
-     "joues": 14,
+     "joues": 15,
      "points": 9,
-     "elo": 1470.9,
+     "elo": 1459.7,
      "cle": "udinese"
     },
     "VEN": {
      "nom": "Venezia",
      "joues": 14,
-     "points": 13,
-     "elo": 1442.3,
+     "points": 10,
+     "elo": 1424.1,
      "cle": "venezia"
     }
    },
@@ -3215,10 +3211,6 @@
     ],
     [
      "UDI",
-     "FRO"
-    ],
-    [
-     "UDI",
      "GEN"
     ],
     [
@@ -3301,16 +3293,16 @@
    "H": 60.0,
    "p_nul": 0.2408,
    "controle": {
-    "matchs_classement": 140,
-    "resultats_lus": 140,
-    "restants": 240,
+    "matchs_classement": 141,
+    "resultats_lus": 141,
+    "restants": 239,
     "attendu_total": 380,
-    "resultats_ajoutes_elo": 90
+    "resultats_ajoutes_elo": 91
    }
   },
   "de.1": {
    "titre": "2026–27 Bundesliga",
-   "mise_a_jour": "2026-12-06",
+   "mise_a_jour": "2026-12-11",
    "complete": false,
    "equipes": {
     "AUG": {
@@ -3331,14 +3323,14 @@
      "nom": "Werder Bremen",
      "joues": 12,
      "points": 19,
-     "elo": 1519.1,
+     "elo": 1519.0,
      "cle": "werder"
     },
     "DOR": {
      "nom": "Borussia Dortmund",
      "joues": 12,
      "points": 27,
-     "elo": 1727.3,
+     "elo": 1727.6,
      "cle": "dortmund"
     },
     "ELV": {
@@ -3364,9 +3356,9 @@
     },
     "HAM": {
      "nom": "Hamburger SV",
-     "joues": 12,
+     "joues": 13,
      "points": 16,
-     "elo": 1500.7,
+     "elo": 1489.4,
      "cle": "hamburg"
     },
     "HOF": {
@@ -3380,14 +3372,14 @@
      "nom": "1. FC Köln",
      "joues": 12,
      "points": 13,
-     "elo": 1453.5,
+     "elo": 1453.8,
      "cle": "koeln"
     },
     "LEI": {
      "nom": "RB Leipzig",
      "joues": 12,
      "points": 22,
-     "elo": 1650.7,
+     "elo": 1651.0,
      "cle": "rb leipzig"
     },
     "LEV": {
@@ -3401,7 +3393,7 @@
      "nom": "Mainz 05",
      "joues": 12,
      "points": 16,
-     "elo": 1542.6,
+     "elo": 1542.9,
      "cle": "mainz"
     },
     "MÖN": {
@@ -3427,16 +3419,16 @@
     },
     "SCH": {
      "nom": "Schalke 04",
-     "joues": 12,
-     "points": 7,
-     "elo": 1437.6,
+     "joues": 13,
+     "points": 10,
+     "elo": 1447.7,
      "cle": "schalke"
     },
     "STU": {
      "nom": "VfB Stuttgart",
      "joues": 12,
      "points": 14,
-     "elo": 1603.3,
+     "elo": 1603.2,
      "cle": "stuttgart"
     }
    },
@@ -3780,10 +3772,6 @@
     [
      "HAM",
      "PAD"
-    ],
-    [
-     "HAM",
-     "SCH"
     ],
     [
      "HOF",
@@ -4237,16 +4225,16 @@
    "H": 60.0,
    "p_nul": 0.2459,
    "controle": {
-    "matchs_classement": 108,
-    "resultats_lus": 108,
-    "restants": 198,
+    "matchs_classement": 109,
+    "resultats_lus": 109,
+    "restants": 197,
     "attendu_total": 306,
-    "resultats_ajoutes_elo": 72
+    "resultats_ajoutes_elo": 73
    }
   },
   "fr.1": {
    "titre": "2026–27 Ligue 1",
-   "mise_a_jour": "2026-12-06",
+   "mise_a_jour": "2026-12-11",
    "complete": false,
    "equipes": {
     "ANG": {
@@ -4258,8 +4246,8 @@
     },
     "AUX": {
      "nom": "Auxerre",
-     "joues": 13,
-     "points": 12,
+     "joues": 14,
+     "points": 13,
      "elo": 1506.9,
      "cle": "auxerre"
     },
@@ -4363,8 +4351,8 @@
     },
     "TFC": {
      "nom": "Toulouse",
-     "joues": 13,
-     "points": 17,
+     "joues": 14,
+     "points": 18,
      "elo": 1576.4,
      "cle": "toulouse"
     },
@@ -4452,10 +4440,6 @@
     [
      "AUX",
      "STR"
-    ],
-    [
-     "AUX",
-     "TFC"
     ],
     [
      "AUX",
@@ -5137,11 +5121,11 @@
    "H": 65.0,
    "p_nul": 0.2691,
    "controle": {
-    "matchs_classement": 117,
-    "resultats_lus": 117,
-    "restants": 189,
+    "matchs_classement": 118,
+    "resultats_lus": 118,
+    "restants": 188,
     "attendu_total": 306,
-    "resultats_ajoutes_elo": 77
+    "resultats_ajoutes_elo": 78
    }
   }
  }
