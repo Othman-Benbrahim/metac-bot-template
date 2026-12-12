@@ -121,19 +121,23 @@ def decisions_programmees(x: dict) -> list[str]:
 
 
 def corriger_cause(a: dict, x: dict, decisions: list[str]) -> dict:
-    """Le code refuse « malchance » quand les faits datés la contredisent :
-    - le fait décisif est daté après la prévision et avant l'échéance, et aucune prévision n'a suivi → pas_de_mise_a_jour ;
-    - une décision du calendrier tombait dans la période et la prévision était du mauvais côté → decision_programmee_negligee.
+    """Le code refuse « malchance » et « bonne_prevision » quand la prévision était du mauvais côté et que les faits
+    datés montrent un mécanisme qui a lâché (2026-12-12 : la Fed était passée en « bonne_prevision » à 28 % sur un oui) :
+    - une décision du calendrier tombait dans la période → decision_programmee_negligee ;
+    - le fait décisif est daté après la prévision et avant l'échéance, et aucune prévision n'a suivi → pas_de_mise_a_jour.
+    « malchance » est aussi refusée du bon côté si le fait décisif tombe dans la période (rien n'a été revu).
     La cause donnée par le modèle est gardée (cause_modele)."""
-    if a.get("cause") != "malchance":
+    c = a.get("cause")
+    if c not in ("malchance", "bonne_prevision"):
         return a
     d = str(a.get("date_fait_decisif") or "")[:10]
     d0, d1 = str(x.get("date_information") or "")[:10], str(x.get("resolution_prevue") or "")[:10]
     mauvais_cote = (float(x["p_poste"]) >= 0.5) != bool(x["issue"])
-    if re.match(r"\d{4}-\d{2}-\d{2}$", d) and d0 < d <= d1:
-        return {**a, "cause": "pas_de_mise_a_jour", "cause_modele": "malchance"}
-    if decisions and mauvais_cote:
-        return {**a, "cause": "decision_programmee_negligee", "cause_modele": "malchance"}
+    fait_dans_periode = bool(re.match(r"\d{4}-\d{2}-\d{2}$", d)) and d0 < d <= d1
+    if mauvais_cote and decisions:
+        return {**a, "cause": "decision_programmee_negligee", "cause_modele": c}
+    if fait_dans_periode and (mauvais_cote or c == "malchance") and int(x.get("previsions") or 1) <= 1:
+        return {**a, "cause": "pas_de_mise_a_jour", "cause_modele": c}
     return a
 
 
@@ -160,7 +164,7 @@ def demander_autopsie(x: dict, sc: dict, faits: list[dict], compteur, appel=None
              "une décision datée d'avance (calendrier) et la prévision ne l'a pas prise en compte ; malchance = SEULEMENT "
              "si aucun mécanisme du bot n'a lâché (prévision raisonnable, rien de trouvable ni de programmé, issue "
              "improbable) ; bonne_prevision = le bot avait "
-             "raison et pour de bonnes raisons. Puis au plus 3 pistes d'amélioration, chacune d'un type parmi "
+             "raison (prévision du côté de l'issue) et pour de bonnes raisons ; jamais pour une prévision du mauvais côté. Puis au plus 3 pistes d'amélioration, chacune d'un type parmi "
              + " | ".join(TYPES_PISTE) + ". "
              'Format : {"cause": "…", "explication": "2 phrases au plus", "fait_decisif": "une phrase ou vide", '
              '"date_fait_decisif": "AAAA-MM-JJ ou vide", '

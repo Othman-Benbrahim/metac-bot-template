@@ -60,6 +60,13 @@ def test_malchance_refusee_quand_un_mecanisme_a_lache():
     # fait décisif antérieur à la prévision : pas un défaut de mise à jour
     a = autopsie.corriger_cause({"cause": "malchance", "date_fait_decisif": "2026-11-20"}, x, [])
     assert a["cause"] == "malchance"
+    # « bonne_prevision » du mauvais côté avec une décision programmée (cas de la Fed, 28 % sur un oui)
+    a = autopsie.corriger_cause({"cause": "bonne_prevision", "date_fait_decisif": "2026-12-09"},
+                                {**x, "p_poste": 0.28}, ["2026-12-09 FOMC"])
+    assert a["cause"] == "decision_programmee_negligee" and a["cause_modele"] == "bonne_prevision"
+    # « bonne_prevision » du bon côté : gardée
+    assert autopsie.corriger_cause({"cause": "bonne_prevision", "date_fait_decisif": "2026-12-01"},
+                                   {**x, "issue": 0}, ["d"])["cause"] == "bonne_prevision"
     # une autre cause du modèle n'est jamais touchée
     assert autopsie.corriger_cause({"cause": "mauvaise_lecture"}, x, ["d"])["cause"] == "mauvaise_lecture"
 
