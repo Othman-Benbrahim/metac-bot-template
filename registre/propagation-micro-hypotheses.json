@@ -1,0 +1,23 @@
+{
+ "preenregistrement": "preenregistrements/propagation-micro-hypotheses.md",
+ "paires_candidates": 9007,
+ "essai": {
+  "series": 64,
+  "paires_presentes_A": 1215,
+  "liens_A": 53,
+  "paires_jugees": 1056,
+  "liens_nouveaux_B": 40,
+  "paires_activees": 50,
+  "auc_temoin": 0.41724901574803147,
+  "auc_temoin_plus_activation": 0.4247293307086614,
+  "auc_activation_seule": 0.5017716535433071,
+  "delta": 0.007480314960629952,
+  "ic95": [
+   -0.024792752957191754,
+   0.07174864430915222
+  ],
+  "tirages_valides": 2000,
+  "gagne": false
+ },
+ "verdict": "la propagation ne gagne pas : observation, rien ne change"
+}
