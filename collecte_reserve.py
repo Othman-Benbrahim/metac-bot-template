@@ -39,6 +39,10 @@ IODA = "https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/country/{p}"
 PAYS_IODA = ["UA", "RU", "IR", "IQ", "SY", "LB", "SD", "ET", "MM", "VE", "CN", "IN", "PK", "AF", "YE", "LY", "CU",
              "BY", "KP", "TR", "EG", "IL", "PS", "SO", "ML", "BF", "NE", "HT", "NG", "KE"]
 LICHESS = "https://database.lichess.org/standard/counts.txt"
+# lot 2 (accord de l'auteur, 2026-12-11, 23 h 17 ; sonde du 2026-12-11 : réponses JSON confirmées)
+ELEXON = "https://data.elexon.co.uk/bmrs/api/v1/demand/outturn/daily"
+BTS_TSI = "https://data.bts.gov/resource/bw6n-ddqk.json"
+CSO_IPC = "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/CPM01/JSON-stat/2.0/en"
 
 
 # ------------------------------------------------------------------ fichiers
@@ -199,7 +203,79 @@ def lichess(c: httpx.Client, d: dict) -> dict:
     return d
 
 
-SOURCES = {"cftc": cftc, "energinet": energinet, "openalex": openalex, "ioda": ioda, "lichess": lichess}
+def elexon(c: httpx.Client, d: dict) -> dict:
+    """Demande électrique quotidienne de Grande-Bretagne (INDOD, MWh), par tranches de 90 jours depuis 2016."""
+    deja = [j for (s, j) in d if s == "demande_gb"]
+    a = date.fromisoformat(max(deja)) - timedelta(days=14) if deja else date(2016, 1, 1)
+    fin = date.today()
+    while a <= fin:
+        b = min(a + timedelta(days=89), fin)
+        r = obtenir(c, ELEXON, {"settlementDateFrom": a.isoformat(), "settlementDateTo": b.isoformat(), "format": "json"})
+        for x in r.json().get("data") or []:
+            if x.get("settlementDate") and x.get("demand") is not None:
+                d[("demande_gb", str(x["settlementDate"])[:10])] = float(x["demand"])
+        a = b + timedelta(days=1)
+        time.sleep(1)
+    return d
+
+
+def lignes_bts(rows: list[dict]) -> dict[tuple[str, str], float]:
+    """Indice des services de transport (mensuel) : toutes les colonnes numériques dont le nom commence par « tsi »."""
+    out = {}
+    for r in rows:
+        j = next((str(v)[:10] for k, v in r.items() if "date" in k.lower() and v), "")
+        if not j:
+            continue
+        for k, v in r.items():
+            if k.lower().startswith("tsi"):
+                try:
+                    out[(k.lower(), j[:7])] = float(v)
+                except (TypeError, ValueError):
+                    pass
+    return out
+
+
+def bts(c: httpx.Client, d: dict) -> dict:
+    d.update(lignes_bts(obtenir(c, BTS_TSI, {"$limit": 50000}).json()))
+    return d
+
+
+def lignes_jsonstat(js: dict, gardes: dict[str, str]) -> dict[tuple[str, str], float]:
+    """JSON-stat 2.0 → {(statistique, mois)} ; ``gardes`` : code statistique → nom de série. Les autres dimensions
+    (hors statistique et temps) prennent la catégorie « All items » si elle existe, sinon la première."""
+    ids, tailles, dims = js["id"], js["size"], js["dimension"]
+    valeurs = js["value"]
+    index = {k: (dims[k]["category"].get("index") or []) for k in ids}
+    index = {k: (sorted(v, key=v.get) if isinstance(v, dict) else v) for k, v in index.items()}
+    fixe = {}
+    for k in ids:
+        if k == "STATISTIC" or k.startswith("TLIST"):
+            continue
+        lab = dims[k]["category"].get("label") or {}
+        fixe[k] = next((i for i, code in enumerate(index[k]) if "all items" in str(lab.get(code, "")).lower()), 0)
+    temps = next(k for k in ids if k.startswith("TLIST"))
+    out = {}
+    for code, nom in gardes.items():
+        if code not in index["STATISTIC"]:
+            continue
+        for it, periode in enumerate(index[temps]):
+            pos = {**fixe, "STATISTIC": index["STATISTIC"].index(code), temps: it}
+            flat = 0
+            for k, n in zip(ids, tailles):
+                flat = flat * n + pos[k]
+            v = valeurs[flat] if isinstance(valeurs, list) else valeurs.get(str(flat))
+            m = re.match(r"(\d{4})M(\d{2})", str(periode))
+            if v is not None and m:
+                out[(nom, f"{m.group(1)}-{m.group(2)}")] = float(v)
+    return out
+
+
+def cso(c: httpx.Client, d: dict) -> dict:
+    d.update(lignes_jsonstat(obtenir(c, CSO_IPC).json(), {"CPM01C07": "ipc_irlande_12mois", "CPM01C06": "ipc_irlande_1mois"}))
+    return d
+
+
+SOURCES = {"cftc": cftc, "energinet": energinet, "openalex": openalex, "ioda": ioda, "lichess": lichess, "elexon": elexon, "bts": bts, "cso": cso}
 
 
 def principal(quoi: list[str]) -> int:

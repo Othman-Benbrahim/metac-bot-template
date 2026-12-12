@@ -24,3 +24,20 @@ def test_lichess_tableau():
             "lichess_db_standard_rated_2026-10.pgn.zst 97,000,001\n\nautre ligne 12\n")
     assert cr.parties_lichess(html) == {("parties_classees", "2026-11"): 98765432.0,
                                         ("parties_classees", "2026-10"): 97000001.0}
+
+
+def test_bts_colonnes_tsi():
+    rows = [{"obs_date": "2025-01-01T00:00:00.000", "tsi_total": "140.5", "tsi_freight": "135", "autre": "3"},
+            {"obs_date": "2025-02-01T00:00:00.000", "tsi_total": "", "tsi_freight": "136"}]
+    assert cr.lignes_bts(rows) == {("tsi_total", "2025-01"): 140.5, ("tsi_freight", "2025-01"): 135.0,
+                                   ("tsi_freight", "2025-02"): 136.0}
+
+
+def test_jsonstat_irlande():
+    js = {"id": ["STATISTIC", "TLIST(M1)", "C01779V03424"], "size": [2, 2, 2],
+          "dimension": {"STATISTIC": {"category": {"index": ["CPM01C06", "CPM01C07"]}},
+                        "TLIST(M1)": {"category": {"index": ["2025M01", "2025M02"]}},
+                        "C01779V03424": {"category": {"index": ["01", "-"], "label": {"01": "Food", "-": "All items"}}}},
+          "value": [9, 0.1, 9, 0.2, 9, 4.1, 9, 4.2]}
+    assert cr.lignes_jsonstat(js, {"CPM01C07": "a12", "CPM01C06": "a1"}) == {
+        ("a1", "2025-01"): 0.1, ("a1", "2025-02"): 0.2, ("a12", "2025-01"): 4.1, ("a12", "2025-02"): 4.2}
