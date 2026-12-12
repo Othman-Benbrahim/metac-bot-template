@@ -1431,7 +1431,7 @@ def scorer(registre: Path, issues: dict[str, int], inclure_essais: bool = False,
                                   and x["bras"]["A"].get("p") is not None])
     # 0.10.265 : ombre du point de départ C (preenregistrements/traduction-regles.md) : C contre S sur les questions
     # résolues où la carte robot a trouvé une règle traduite. Descriptif tant qu'il y a moins de quelques dizaines de cas.
-    oc = [((x["bras_M"]["ombre_C"]["p_C"]), x["bras_M"]["p_depart"], issues[x["question_id"]]) for x in resolues
+    oc = [((x["bras_M"]["ombre_C"]["p_C"]), x["bras_M"].get("p_semblables", x["bras_M"]["p_depart"]), issues[x["question_id"]]) for x in resolues
           if ((x.get("bras_M") or {}).get("ombre_C") or {}).get("p_C") is not None
           and x["bras_M"].get("p_depart") is not None]
     ombre_depart_c = ({"n": len(oc), "C": round(sum(log_score(c, y) for c, _, y in oc) / len(oc), 4),

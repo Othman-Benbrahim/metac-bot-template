@@ -33,6 +33,10 @@ SEUIL_ARRET, N_ARRET = 0.03, 100
 DEPART_MOMENT = True   # 2026-12-12 : essai préenregistré gagné (preenregistrements/depart-moment.md,
                        # registre/banc-depart-moment.json : δ −0,128, IC [−0,263 ; −0,004]) : quand une décision du
                        # calendrier tombe dans la période, le point de départ est l'avis du modèle seul, pas les semblables
+FENETRE_MAX_JOURS = 262   # plus longue période (jeu → résolution) des questions mesurées par l'essai : au-delà, la règle
+                          # sortirait de la population testée (relecture indépendante du 2026-12-12)
+FAMILLES_EN = {"Banque centrale": "central bank", "Élection": "election", "Statistique publiée": "official statistics",
+               "Sommet, rencontre": "summit or EU Council"}
 OMBRE_C = False   # 0.10.265 : ombre du point de départ C, ÉTEINTE tant que l'essai à blanc sur les questions ouvertes
                   # (mise_au_point/ombre_c_ouvertes.py) n'a pas été relu et validé par l'auteur
 
@@ -94,14 +98,22 @@ def ombre_c(titre: str, cloture: date, aujourdhui: date, p_depart: float) -> dic
     return out
 
 
-def decisions_programmees(titre: str, cloture: date, aujourdhui: date) -> list[str]:
+def decisions_programmees(titre: str, cloture: date, aujourdhui: date) -> list[dict]:
     """Décisions du calendrier datées entre aujourd'hui et la clôture, par la règle exacte de l'essai
-    (moments.au_registre ; types avec historique, origine calendrier, comme banc_depart_moment.candidates)."""
+    (moments.au_registre ; types avec historique, origine calendrier, comme banc_depart_moment.candidates).
+    Rien au-delà de FENETRE_MAX_JOURS (population de l'essai)."""
     import moments
+    if (cloture - aujourdhui).days > FENETRE_MAX_JOURS:
+        return []
     M = [m for m in moments.construire(aujourdhui - timedelta(days=1), cloture + timedelta(days=1))
          if m["_type"] in moments.AVEC_HISTORIQUE and m["origine"].startswith("calendrier (")]
     q = {"jeu": aujourdhui.isoformat(), "resolue_le": cloture.isoformat(), "titre": titre}
-    return sorted({f"{m['date']} {m.get('evenement', '')}" for m in moments.au_registre(q, moments._index(M))})[:5]
+    vus = {(m["date"], m.get("evenement", ""), m.get("famille", "")) for m in moments.au_registre(q, moments._index(M))}
+    return [{"date": d, "evenement": e, "famille": f} for d, e, f in sorted(vus)][:5]
+
+
+def familles_en(decisions: list[dict]) -> str:
+    return ", ".join(sorted({FAMILLES_EN.get(d.get("famille", ""), "scheduled event") for d in decisions}))
 
 
 async def prevoir_m(llm: ap.Llm, titre: str, criteres: str, contexte: str, cloture: date, recherche: str,
@@ -117,16 +129,18 @@ async def prevoir_m(llm: ap.Llm, titre: str, criteres: str, contexte: str, clotu
         oc = ombre_c(titre, cloture, aujourdhui, p_b) if OMBRE_C else None
     except Exception as e:                                     # l'ombre qui échoue ne bloque rien
         oc = {"erreur": f"{type(e).__name__}: {e}"[:300]}
-    decisions = []
+    decisions, erreur_cal = [], None
     if DEPART_MOMENT:
         try:
             decisions = decisions_programmees(titre, cloture, aujourdhui)
-        except Exception:                                      # le calendrier qui échoue : départ habituel
-            decisions = []
+        except Exception as e:                                 # le calendrier qui échoue : départ habituel
+            decisions, erreur_cal = [], f"{type(e).__name__}: {e}"[:200]
     if decisions:
         r_m = await _prevoir_m_moment(llm, titre, criteres, contexte, cloture, recherche, aujourdhui, p_b, decisions)
     else:
         r_m = await _prevoir_m(llm, titre, criteres, contexte, cloture, recherche, aujourdhui, p_b)
+    if erreur_cal:
+        r_m["depart_erreur"] = erreur_cal
     if oc is not None:
         r_m["ombre_C"] = oc
     return r_m
@@ -163,12 +177,13 @@ async def _prevoir_m_moment(llm: ap.Llm, titre: str, criteres: str, contexte: st
         return await _prevoir_m(llm, titre, criteres, contexte, cloture, recherche, aujourdhui, p_b)
     q = {"titre": titre, "criteres": criteres or "", "contexte": contexte or "", "cloture": cloture.isoformat()}
     jeu = aujourdhui.isoformat()
-    base = {"depart": "modele_seul", "decisions_programmees": decisions, "p_semblables": round(p_b, 4)}
+    base = {"depart": "modele_seul", "decisions_programmees": decisions, "p_semblables": round(p_b, 4),
+            "jours_fenetre": (cloture - aujourdhui).days}
     try:
         p0 = float(ap.extraire_json(await llm(bdm.consigne_seul(bja.consigne_a(q, p_b, recherche, jeu))))["p"])
-        if not 0 < p0 < 1:
-            raise ValueError(f"avis seul hors bornes : {p0}")
-        p0 = min(0.99, max(0.01, p0))
+        if p0 != p0:
+            raise ValueError("avis seul illisible")
+        p0 = min(0.99, max(0.01, p0))                          # comme le banc
         notes = bja.lire_notes(ap.extraire_json(await llm(bdm.vers_depart(bja.consigne_notes(q, p0, recherche, jeu)))))
         if len(notes) < 4:
             return {**base, "statut": "erreur", "p_depart": round(p0, 4), "motif": f"notes illisibles ({len(notes)} sur 7)"}
@@ -242,10 +257,11 @@ def commentaire_m(p_A: float, m: dict, a_raison: str) -> str:
             f"{m['p_depart']:.3f}.", f"Arm A, model alone, NOT posted: {p_A:.3f}."])
     return "\n".join([
         "Situational-alphabet bot. Posted arm: M, the alphabet as nested simple situations (\"matriochka\").",
-        (f"Starting point: model alone, because the question turns on a scheduled decision "
-         f"({'; '.join(m.get('decisions_programmees') or [])}): {m['p_depart']:.3f} "
-         f"(share of YES among similar resolved questions, not used: {m.get('p_semblables', 0):.3f}; pre-registered "
-         f"test of 2026-12-12)." if m.get("depart") == "modele_seul" else
+        (f"Starting point: model alone, because a scheduled calendar event "
+         f"({familles_en(m.get('decisions_programmees') or [])}) falls in the question's period: {m['p_depart']:.3f} "
+         f"(share of YES among similar resolved questions, not used: {m.get('p_semblables', 0):.3f}). This starting "
+         f"point won a pre-registered test on 55 resolved non-Metaculus questions (2026-12-12)."
+         if m.get("depart") == "modele_seul" else
          f"Starting point: share of YES among similar resolved questions: {m['p_depart']:.3f}."),
         texte_cartes(m),
         f"Final judgment from the starting point and the cards: {m['p']:.3f}. {m.get('raison', '')}",

@@ -152,11 +152,16 @@ class TDepartMoment(unittest.TestCase):
             importlib.reload(bm)
         self.assertEqual((m["statut"], m["depart"], m["p_depart"], m["p_semblables"], m["p"]),
                          ("estime", "modele_seul", 0.45, 0.12, 0.5))
-        self.assertTrue(any("FOMC" in d for d in m["decisions_programmees"]))
+        self.assertTrue(any("FOMC" in d["evenement"] for d in m["decisions_programmees"]))
         self.assertEqual(len(appels), 3)
         self.assertNotIn("TAUX DE BASE", appels[0])
         self.assertIn("POINT DE DÉPART", appels[1])
-        self.assertIn("model alone, because the question turns on a scheduled decision", bm.commentaire_m(0.4, m, "r"))
+        c = bm.commentaire_m(0.4, m, "r")
+        self.assertIn("model alone, because a scheduled calendar event (central bank)", c)
+        self.assertNotIn("réunion", c)
+
+    def test_fenetre_trop_longue(self):
+        self.assertEqual(bm.decisions_programmees("Will the Fed raise rates?", date(2028, 1, 1), date(2026, 12, 2)), [])
 
     def test_sans_decision_depart_habituel(self):
         self.assertEqual(bm.decisions_programmees("Will X happen?", date(2027, 1, 1), date(2026, 11, 18)), [])
