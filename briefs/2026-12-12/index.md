@@ -16,3 +16,8 @@
 - [les-resultats-du-parti-democrate-progressiste-aux-elections](les-resultats-du-parti-democrate-progressiste-aux-elections.md) (gemini/gemini-flash-latest)
 - [tensions-a-toronto-lors-de-la-visite-du-premier-ministre-ind](tensions-a-toronto-lors-de-la-visite-du-premier-ministre-ind.md) (gemini/gemini-flash-latest)
 - [accord-de-principe-entre-moscou-et-kiev-pour-des-treves-dura](accord-de-principe-entre-moscou-et-kiev-pour-des-treves-dura.md) (gemini/gemini-flash-latest)
+- [un-extends-darfur-arms-embargo-until-feb-2027-as-us-pushes-t](un-extends-darfur-arms-embargo-until-feb-2027-as-us-pushes-t.md) (telephone/Qwen3-14B-Q4_0)
+- [chinas-cinemas-turn-to-live-nba-and-esports-screenings-to-of](chinas-cinemas-turn-to-live-nba-and-esports-screenings-to-of.md) (telephone/Qwen3-14B-Q4_0)
+- [us-trade-chief-accuses-china-allies-of-distorting-trade-ahea](us-trade-chief-accuses-china-allies-of-distorting-trade-ahea.md) (telephone/Qwen3-14B-Q4_0)
+- [trump-says-putin-agrees-to-2-holiday-ceasefires-with-ukraine](trump-says-putin-agrees-to-2-holiday-ceasefires-with-ukraine.md) (telephone/Qwen3-14B-Q4_0)
+- [denmark-wanted-tougher-limits-on-visas-for-russian-tourists](denmark-wanted-tougher-limits-on-visas-for-russian-tourists.md) (telephone/Qwen3-14B-Q4_0)
