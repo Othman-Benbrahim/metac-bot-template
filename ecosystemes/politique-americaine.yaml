@@ -208,6 +208,10 @@ compartiments:
   - source: manifestations par jour aux États-Unis (GDELT)
     statut: collecte
     adaptateur: manifestations:US
+  - source: manifestations par mois aux États-Unis, relevé du Crowd Counting Consortium (CC0, repéré dans osint-catalog, 2026-12-12)
+    statut: collecte
+    fichier: collecte_osint_catalog.py
+    adaptateur: ccc
 - id: budget
   geopolitique:
     pays: [USA]

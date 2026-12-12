@@ -64,6 +64,7 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 47 4 3 * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_pam   # 2026-12-11 : prix alimentaires du PAM, une fois par mois (le 3)
 23 17 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_alertes_ukraine   # 2026-12-12 : alertes aériennes en Ukraine (osint-catalog), chaque jour
 13 6 2 * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_views   # 2026-12-12 : prévisions VIEWS (étalon seulement), le 2 de chaque mois
+43 7 * * 2   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_osint_catalog   # 2026-12-12 : CCC et sanctions britanniques, chaque mardi
 27 5 * * 1   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_reserve   # 2026-12-11 : réserve de sources, lot 1, chaque lundi
 23 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_meteo
 29 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_eia

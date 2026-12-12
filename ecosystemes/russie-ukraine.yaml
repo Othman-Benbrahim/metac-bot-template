@@ -170,6 +170,10 @@ compartiments:
     vitesse: semaines à mois
     taille: macro
   traces:
+  - source: désignations britanniques par mois, régime Russie (FCDO, OGL v3, repéré dans osint-catalog, 2026-12-12)
+    statut: collecte
+    fichier: collecte_osint_catalog.py
+    adaptateur: sanctions_uk:Russia
   - source: désignations de sanctions visant la Russie
     statut: collecte
     fichier: collecte_sanctions.py
