@@ -21,3 +21,8 @@
 - [us-trade-chief-accuses-china-allies-of-distorting-trade-ahea](us-trade-chief-accuses-china-allies-of-distorting-trade-ahea.md) (telephone/Qwen3-14B-Q4_0)
 - [trump-says-putin-agrees-to-2-holiday-ceasefires-with-ukraine](trump-says-putin-agrees-to-2-holiday-ceasefires-with-ukraine.md) (telephone/Qwen3-14B-Q4_0)
 - [denmark-wanted-tougher-limits-on-visas-for-russian-tourists](denmark-wanted-tougher-limits-on-visas-for-russian-tourists.md) (telephone/Qwen3-14B-Q4_0)
+- [trump-says-putin-has-agreed-to-a-holiday-ceasefire](trump-says-putin-has-agreed-to-a-holiday-ceasefire.md) (telephone/Qwen3-14B-Q4_0)
+- [russia-launches-military-satellites-from-northern-spaceport](russia-launches-military-satellites-from-northern-spaceport.md) (telephone/Qwen3-14B-Q4_0)
+- [us-offers-cuba-s-leaders-exile-in-turkey-or-risk-of-invasion](us-offers-cuba-s-leaders-exile-in-turkey-or-risk-of-invasion.md) (telephone/Qwen3-14B-Q4_0)
+- [father-cannot-bargain-over-childs-upkeep-sc](father-cannot-bargain-over-childs-upkeep-sc.md) (telephone/Qwen3-14B-Q4_0)
+- [low-attendance-stalls-national-assembly-business](low-attendance-stalls-national-assembly-business.md) (telephone/Qwen3-14B-Q4_0)
