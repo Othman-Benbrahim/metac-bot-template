@@ -1,18 +1,22 @@
 {
- "calcule_le": "2026-12-12T10:29Z",
+ "calcule_le": "2026-12-12T17:59Z",
  "autopsies": 10,
  "causes": {
   "malchance": {
-   "n": 5,
-   "gain_moyen": -11.5
+   "n": 3,
+   "gain_moyen": -26.6
   },
   "mauvaise_lecture": {
    "n": 2,
    "gain_moyen": -12.5
   },
   "bonne_prevision": {
-   "n": 3,
-   "gain_moyen": 42.7
+   "n": 4,
+   "gain_moyen": 52.8
+  },
+  "pas_de_mise_a_jour": {
+   "n": 1,
+   "gain_moyen": -60.8
   }
  },
  "types_de_pistes": {
@@ -21,5 +25,5 @@
   "lecture": 7,
   "autre": 3
  },
- "lecture": "Descriptif. Une piste n'est testée (préenregistrée) que si elle revient sur plusieurs questions ; « malchance » et « bonne_prevision » ne demandent aucun changement."
+ "lecture": "Descriptif. Une piste n'est testée (préenregistrée) que si elle revient sur plusieurs questions ; « malchance » et « bonne_prevision » ne demandent aucun changement ; « malchance » n'est admise que si aucun mécanisme n'a lâché (contrôlé par le code depuis le 2026-12-12)."
 }
