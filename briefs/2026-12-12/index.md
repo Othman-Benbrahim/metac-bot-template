@@ -26,3 +26,8 @@
 - [us-offers-cuba-s-leaders-exile-in-turkey-or-risk-of-invasion](us-offers-cuba-s-leaders-exile-in-turkey-or-risk-of-invasion.md) (telephone/Qwen3-14B-Q4_0)
 - [father-cannot-bargain-over-childs-upkeep-sc](father-cannot-bargain-over-childs-upkeep-sc.md) (telephone/Qwen3-14B-Q4_0)
 - [low-attendance-stalls-national-assembly-business](low-attendance-stalls-national-assembly-business.md) (telephone/Qwen3-14B-Q4_0)
+- [ready-to-quit-assemblies-to-protect-countrys-honour-warns-mq](ready-to-quit-assemblies-to-protect-countrys-honour-warns-mq.md) (telephone/Qwen3-14B-Q4_0)
+- [railways-plans-freight-train-to-russia-by-january](railways-plans-freight-train-to-russia-by-january.md) (telephone/Qwen3-14B-Q4_0)
+- [baby-monkey-punch-global-internet-sensation-dies-in-japan-zo](baby-monkey-punch-global-internet-sensation-dies-in-japan-zo.md) (telephone/Qwen3-14B-Q4_0)
+- [maldives-hit-by-cyclone-for-first-time-in-150-years](maldives-hit-by-cyclone-for-first-time-in-150-years.md) (telephone/Qwen3-14B-Q4_0)
+- [thai-pm-survives-no-confidence-vote](thai-pm-survives-no-confidence-vote.md) (telephone/Qwen3-14B-Q4_0)
