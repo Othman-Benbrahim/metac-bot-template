@@ -120,7 +120,8 @@ def test_mots_compartiments_lots_et_cache():
     assert qp.mots_compartiments(noeuds, cache, dem) is cache and len(appels) == 2
 
 
-def test_demander_gratuit_jamais_payant(monkeypatch):
+def test_demander_local_seulement(monkeypatch):
+    """2026-12-13, 20 h 51 : tout local — jamais Gemini, Azure, OVH ni Anthropic."""
     import decouverte_ia as dia
     vu = {}
 
@@ -130,9 +131,9 @@ def test_demander_gratuit_jamais_payant(monkeypatch):
     monkeypatch.setattr(dia, "demander", faux)
     for k in ("AZURE_AI_API_KEY", "ANTHROPIC_API_KEY", "OVH_AI_ENDPOINTS_ACCESS_TOKEN", "GEMINI_API_KEY"):
         monkeypatch.setenv(k, "x")
-    d, c = qp.demander_gratuit()
+    d, c = qp.demander_local()
     d([], c)
-    assert vu["ordre"] == ["gemini/gemini-2.5-flash"]
+    assert vu["ordre"] == ["local/ecrivain"]
 
 
 def _listes(n, par_jour=2):

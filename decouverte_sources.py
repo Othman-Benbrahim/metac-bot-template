@@ -255,7 +255,7 @@ def principal(client=None, aujourdhui: date | None = None) -> dict:
     vues = _lire(ROTATION, {})
     qs = sorted(qs, key=lambda q: (vues.get(ri.norme(q.get("titre", "")), ""), not sans_resultat(q),
                                    str(q.get("fin") or "")))[:MAX_QUESTIONS]
-    # 2026-12-13 (n°3) : angles morts des questions possibles, en plus des questions du bot, par le seul modèle gratuit
+    # 2026-12-13 (n°3) : angles morts des questions possibles, en plus des questions du bot, par le modèle local
     fp = sorted(Path("registre/questions-possibles").glob("20*.json"))
     am = angles_morts(_lire(fp[-1], {}) if fp else {}, vues)
     for q in qs + am:
@@ -269,10 +269,24 @@ def principal(client=None, aujourdhui: date | None = None) -> dict:
         for q in qs:
             for x in dia.candidats_question(client, q, deja | {y["domaine"] for y in candidates}, auj, compteur):
                 candidates.append(x)
-        gratuit = dict(os.environ, DECOUVERTE_MODELES="gemini/gemini-2.5-flash")
-        for q in am:
-            for x in dia.candidats_question(client, q, deja | {y["domaine"] for y in candidates}, auj, compteur, env=gratuit):
-                candidates.append(x)
+        if am:                                    # 2026-12-13, 20 h 51 : tout local (modèle du serveur, sans service extérieur)
+            import modeles_locaux as ml
+            cpt_local = dia.Compteur()            # compteur à part : les questions du bot n'épuisent pas son plafond
+            try:
+                serveur = ml.Serveur("ecrivain").__enter__()
+            except Exception as e:
+                serveur = None
+                print(f"angles morts : modèle local indisponible ({type(e).__name__})")
+            if serveur:
+                try:
+                    for q in am:
+                        try:
+                            candidates += dia.candidats_question(client, q, deja | {y["domaine"] for y in candidates},
+                                                                 auj, cpt_local, env=ml.env_local("ecrivain"))
+                        except Exception as e:
+                            print(f"angle mort « {q['titre'][:60]} » : {type(e).__name__}")
+                finally:
+                    serveur.__exit__(None, None, None)
         if compteur.modeles and not any(" : " not in m for m in compteur.modeles):
             candidates = None                     # aucune réponse d'IA : secours mécanique
     else:

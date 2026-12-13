@@ -63,6 +63,13 @@ def _appel_litellm(modele: str, messages: list[dict], env=os.environ) -> tuple[s
         import alphabet_modeles as am
         m, k = am.adapter(modele, {}, env)
         kw.update(k)
+    elif modele.startswith("local/"):              # 2026-12-13 : modèles locaux du serveur (modeles_locaux.py)
+        import modeles_locaux as ml
+        m = "openai/" + modele.split("/", 1)[1]
+        # relecture du 13/12 : une seule tentative (pas de relance pendant que le modèle travaille encore), réponse
+        # bornée et JSON imposé (grammaire de llama-server) : un petit modèle qui boucle ne tourne pas 8 minutes
+        kw.update(base_url=f"http://127.0.0.1:{ml.port(modele.split('/', 1)[1])}/v1", api_key="local", timeout=900,
+                  max_retries=0, max_tokens=800, response_format={"type": "json_object"})
     elif modele.startswith("ovh/"):
         m = "openai/" + modele.split("/", 1)[1]
         kw.update(base_url=OVH_BASE, api_key=env.get("OVH_AI_ENDPOINTS_ACCESS_TOKEN"))

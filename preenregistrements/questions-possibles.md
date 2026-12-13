@@ -79,3 +79,6 @@ Code : `questions_possibles.correspond`.
 Modifié le 2026-12-13 vers 16 h, avant toute liste, après la relecture indépendante : épisodes nouveaux seulement,
 témoins parmi les séries récentes au calme et du même pas, périodes closes seulement, au moins 30 épisodes,
 rééchantillonnage par semaine.
+
+Amendement du 2026-12-13, 20 h 51 (tout local, validé par l'auteur à 19 h 53) : les mots-clés anglais des compartiments
+sont écrits par le modèle local du serveur (Qwen3 4B, Q4_0) au lieu de Gemini ; les mots déjà écrits restent figés.

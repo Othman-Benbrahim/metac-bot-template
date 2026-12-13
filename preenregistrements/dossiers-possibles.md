@@ -35,3 +35,8 @@ Seulement l'issue OUI / NON relevée sur Manifold après l'échéance. Annulées
 
 ## Coût
 Gemini gratuit seulement, au plus 30 appels par jour. Rien ne touche Metaculus ni le bot pendant le banc.
+
+## Amendement du 2026-12-13, 20 h 51, avant toute prévision (décision de l'auteur : tout local, validée à 19 h 53)
+A et B ne sont plus faites par Gemini mais par le modèle local du serveur, Qwen3 4B Instruct 2507 en Q4_0
+(modeles_locaux.py, « ecrivain »), lancé le temps du passage puis arrêté. Aucune prévision n'avait été scellée (banc
+suspendu le soir même). Tout le reste est inchangé.

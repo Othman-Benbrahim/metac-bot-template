@@ -17,7 +17,7 @@ plus fréquente du mécanisme. Pistes de réponse, toutes mécaniques et sans mo
 valeur, saut, extrême), ses autres puits de données, les sources du catalogue du bot qui en parlent, les articles du
 moteur interne (nombre public ; titres privés, servis par /api/possibles).
 Le seul appel de modèle : les mots-clés anglais d'un compartiment, une fois pour toutes (gardés dans
-mots-compartiments.json), et seulement par un modèle gratuit (DECOUVERTE_MODELES forcé à Gemini).
+mots-compartiments.json), par le modèle LOCAL du serveur (modeles_locaux.py ; tout local depuis le 2026-12-13, 20 h 51).
 
 Témoins scellés : chaque liste tire au hasard (graine = jour) autant de compartiments non signalés que de compartiments
 signalés par seuil ou induction ; ils servent à la mesure préenregistrée (preenregistrements/questions-possibles.md).
@@ -46,7 +46,7 @@ Z_SAUT, ANS_EXTREME, N_DIFF_MIN = 2.0, 2, 24
 FRAICHEUR = {"semaine": 21, "mois": 75}           # dernier point au plus vieux de… (jours)
 HORIZON, SUIVI = 30, 14
 MAXI_SEUIL = MAXI_INDUCTION = 40
-LOT_MOTS, LOTS_PAR_NUIT, MODELE_GRATUIT = 25, 14, "gemini/gemini-2.5-flash"
+LOT_MOTS, LOTS_PAR_NUIT = 25, 5        # modèle local sur 2 cœurs : ~2 min par lot (relecture du 13/12)
 
 FORMES = [("election", r"\b(win|wins|won|elect\w*|election|primary|nominee|runoff|vote share|seats?)\b"),
           ("depart", r"\b(resign\w*|out as|step down|leave office|removed|fired|ousted|impeach\w*|successor|next)\b"),
@@ -146,10 +146,10 @@ def liens_verifies(relations: list[dict]) -> list[dict]:
     return out
 
 
-# ------------------------------------------------------------------ mots-clés anglais des compartiments (gratuit, une fois)
+# ------------------------------------------------------------------ mots-clés anglais des compartiments (modèle local, une fois)
 def mots_compartiments(noeuds: dict, cache: dict, demander=None, compteur=None, sauver=None,
                        lots_max: int = LOTS_PAR_NUIT) -> dict:
-    """Complète le cache des mots-clés anglais ; un appel par lot de 25 compartiments, modèle gratuit seulement ;
+    """Complète le cache des mots-clés anglais ; un appel par lot de 25 compartiments, modèle local seulement ;
     au plus `lots_max` lots par passage, cache enregistré après chaque lot (relecture du 13/12)."""
     manquants = [nid for nid in sorted(noeuds) if nid not in cache]
     if not manquants or demander is None:
@@ -172,12 +172,12 @@ def mots_compartiments(noeuds: dict, cache: dict, demander=None, compteur=None, 
     return cache
 
 
-def demander_gratuit():
-    """Relais de découverte restreint au modèle gratuit (jamais Azure, OVH ni Anthropic)."""
-    import os
-
+def demander_local(nom: str = "ecrivain"):
+    """Relais de découverte restreint au modèle LOCAL du serveur (2026-12-13, 20 h 51 : tout local, sans Gemini ni
+    aucun service extérieur). Le modèle doit tourner : `with modeles_locaux.Serveur(nom)`."""
     import decouverte_ia as dia
-    env = dict(os.environ, DECOUVERTE_MODELES=MODELE_GRATUIT)
+    import modeles_locaux as ml
+    env = ml.env_local(nom)
     return (lambda messages, compteur: dia.demander(messages, compteur, env=env)), dia.Compteur()
 
 
@@ -428,14 +428,22 @@ def principal(argv: list[str]) -> int:
         if a:
             series[nid] = (a, serie)
     cache = json.loads(MOTS.read_text(encoding="utf-8")) if MOTS.exists() else {}
-    dem, cpt = demander_gratuit()
+    dem, cpt = demander_local()
     DOSSIER.mkdir(parents=True, exist_ok=True)
 
     def sauver(x):
         MOTS.write_text(json.dumps(x, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
-    # mots-clés d'abord pour les compartiments à série et les cibles des liens vérifiés (les seuls signalés ou témoins)
+    # mots-clés d'abord pour les compartiments à série et les cibles des liens vérifiés (les seuls signalés ou témoins) ;
+    # le modèle local n'est lancé que s'il en manque
     utiles = set(series) | {L["vers"] for L in liens_verifies(s["relations"])}
-    cache = mots_compartiments({k: v for k, v in noeuds.items() if k in utiles}, cache, dem, cpt, sauver)
+    a_completer = {k: v for k, v in noeuds.items() if k in utiles}
+    if any(k not in cache for k in a_completer):
+        import modeles_locaux as ml
+        try:
+            with ml.Serveur("ecrivain"):
+                cache = mots_compartiments(a_completer, cache, dem, cpt, sauver)
+        except Exception as e:                       # sans modèle : la liste se fait avec les mots déjà connus
+            print(f"modèle local indisponible ({type(e).__name__}) : mots-clés complétés plus tard")
     f = PROBABLES / f"{auj.isoformat()}.json"
     probables = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
     catalogue = {**ap.CATALOGUE, **getattr(ap, "CATALOGUE_EXOTIQUES", {})}
@@ -468,7 +476,7 @@ def principal(argv: list[str]) -> int:
     B = bilan_comparaison(listes, externes, auj)
     (DOSSIER / "comparaison.json").write_text(json.dumps({"date": auj.isoformat(), **B}, ensure_ascii=False, indent=1),
                                                encoding="utf-8")
-    print(json.dumps({"fichier": str(out), **L["comptes"], "appels_modele_gratuit": cpt.appels,
+    print(json.dumps({"fichier": str(out), **L["comptes"], "appels_modele_local": cpt.appels,
                       "temoins": len(L["temoins"])}, ensure_ascii=False))
     return 0
 

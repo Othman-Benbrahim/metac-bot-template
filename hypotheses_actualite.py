@@ -32,7 +32,9 @@ ATTENTION = Path.home() / "alphabet/recherche/attention.json"
 PROBABLES = Path("registre/questions-probables")
 POSSIBLES = Path("registre/questions-possibles")
 MAX_SEUIL, MAX_CALENDRIER, JOURS_POSSIBLES = 20, 10, 7      # ajout validé par l'auteur le 2026-12-13 à 16 h 08
-MODELE_GRATUIT = "gemini/gemini-2.5-flash"                  # même ajout : tout le banc sans modèle payant
+# même ajout, puis 2026-12-13, 20 h 51 (tout local, validé à 19 h 53) : relectures et vérifications par le RELECTEUR local
+# (Gemma 3 4B, autre famille que l'écrivain Qwen), plus de Gemini ni de service extérieur
+MODELE_RELECTEUR = "local/relecteur"
 MAX_SUJETS, MAX_SOURCES, MAX_CIBLES, MAX_GABARITS = 40, 3, 6, 30
 MAX_FAMILLES, MAX_PROPOSITIONS, JOURS_RECURRENCE, RECURRENCE_MIN = 20, 15, 28, 2
 MAX_RELECTURES = 40     # relecture des gabarits par un modèle plus grand (ajout validé par l'auteur le 2026-12-11, 19 h 59)
@@ -41,9 +43,9 @@ GENERIQUES = {"avec", "dans", "pour", "sans", "sous", "leur", "leurs", "entre", 
               "politique", "economie", "systeme", "the", "and", "with", "from", "that", "this", "will", "world", "global",
               "international", "nouveau", "nouvelle", "grands", "grande", "local", "locale", "locales", "autres"}
 
-# Petit modèle (précisions techniques) : Qwen3 4B Instruct Q4_K_M par llama.cpp ; fichier dans /tmp, effacé en fin de lot.
+# Petit modèle (précisions techniques) : Qwen3 4B Instruct par llama.cpp (Q4_0 depuis le 2026-12-13) ; fichier dans /tmp, effacé en fin de lot.
 MODELE_DEPOT = "unsloth/Qwen3-4B-Instruct-2507-GGUF"
-MODELE_FICHIER = "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+MODELE_FICHIER = "Qwen3-4B-Instruct-2507-Q4_0.gguf"      # 2026-12-13 : Q4_0 (+46 % en lecture sur le serveur ARM)
 LLAMA = Path.home() / "llama.cpp/build/bin/llama-server"
 PORT = 8091
 
@@ -333,6 +335,20 @@ def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIE
         return m
 
     rattaches = tous_rattaches()
+    import contextlib
+    pile, essai = contextlib.ExitStack(), {"fait": False}
+
+    def assurer_relecteur():
+        """Lance le relecteur local une seule fois, s'il le faut (les relectures passent par local/relecteur) ; sans lui,
+        les gabarits restent en attente de relecture (lignes grises), rien de faux n'entre."""
+        if essai["fait"] or not os.environ.get("DECOUVERTE_MODELES", "").startswith("local/"):
+            return
+        essai["fait"] = True
+        try:
+            import modeles_locaux as ml
+            pile.enter_context(ml.Serveur("relecteur"))
+        except Exception:
+            pass
     fam_manquantes = {}
     for sj in SJ:
         f = sj.get("famille")
@@ -379,6 +395,7 @@ def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIE
         except Exception as e:                                 # pas de modèle : les clés restent en attente (gris)
             erreur = str(e)[:300]
         if propositions:                                       # pistes de source vérifiées (2026-12-13)
+            assurer_relecteur()
             try:
                 import decouverte_ia as _dia
                 _cpt = _dia.Compteur()
@@ -390,6 +407,8 @@ def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIE
     # relecture de chaque nouveau gabarit (et ligne de la table famille) avant usage, par le relais des modèles gratuits
     # (ajout validé par l'auteur le 2026-12-11 à 19 h 59) ; un gabarit non relu n'est pas utilisé (lignes grises).
     relus = 0
+    if relire and any(not g.get("relu") for t in (G, FAM) for g in t.values()):
+        assurer_relecteur()
     if relire:
         import micro_hypotheses as _mh
         cpt = None
@@ -410,6 +429,7 @@ def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIE
                 gab["cibles"], gab["relu"] = garde, jour
         f_gab.write_text(json.dumps(G, ensure_ascii=False, indent=1), encoding="utf-8")
         f_fam.write_text(json.dumps(FAM, ensure_ascii=False, indent=1), encoding="utf-8")
+    pile.close()                                               # le relecteur local s'arrête, son fichier est effacé
     rattaches = tous_rattaches()
     # hypothèses
     lignes, H, vus = [], [], set()
@@ -582,7 +602,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--sans-modele", action="store_true")
     a = ap.parse_args()
-    # ajout validé par l'auteur le 2026-12-13 à 16 h 08 : relectures et vérifications par le seul modèle gratuit
-    os.environ["DECOUVERTE_MODELES"] = MODELE_GRATUIT
+    # 2026-12-13 : relectures et vérifications par le relecteur local (tout local, validé à 19 h 53, lancé à 20 h 51)
+    os.environ["DECOUVERTE_MODELES"] = MODELE_RELECTEUR
     R = lot(modele=not a.sans_modele)
     print(json.dumps({k: v for k, v in R.items() if k != "lignes"}, ensure_ascii=False, indent=1))

@@ -98,3 +98,8 @@ les paires déjà testées gardent leur couleur (mémoire).
 5. Coût nul, pour TOUT le banc (extension validée au même moment) : relecture des gabarits et propositions par le seul
    modèle gratuit (Gemini) ; petit modèle local inchangé. Sans réponse gratuite, le gabarit reste en attente.
 6. Le test A des questions possibles ne lit pas ce banc ; rien n'entre dans le bot.
+
+## Amendement du 2026-12-13, 20 h 51 (décision de l'auteur : tout local, validée à 19 h 53)
+Le point 5 de l'ajout de 16 h 08 change de modèle : relectures des gabarits et vérification des sources proposées par le
+RELECTEUR local du serveur (Gemma 3 4B it, Q4_0, d'une autre famille que l'écrivain Qwen3 4B), plus par Gemini ; le petit
+modèle écrivain passe en Q4_0. Sans relecteur disponible, un gabarit reste en attente de relecture (lignes grises).

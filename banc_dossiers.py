@@ -3,7 +3,7 @@
 
 Chaque jour : les questions oui/non de Manifold créées depuis le 2026-12-14 (dans les 3 derniers jours) qui
 correspondent à un dossier écrit AVANT leur création ; au plus 15 par jour. Trois prévisions scellées :
-A = Gemini (gratuit) avec titre et échéance ; B = la même chose plus nos dossiers ; C = taux de base mécanique quand le
+A = le modèle local du serveur (Qwen3 4B, amendement du 2026-12-13, tout local) avec titre et échéance ; B = la même chose plus nos dossiers ; C = taux de base mécanique quand le
 titre porte un seuil chiffré dans l'échelle de la série. Puis relevé des issues (oui / non seulement ; jamais la cote).
 Écrit registre/banc-dossiers/previsions.jsonl et resolutions.jsonl (publics : titres de questions publiques, nos
 probabilités, l'issue ; aucun titre d'article, aucune cote).
@@ -29,7 +29,14 @@ N_B, N_C, ECART_B, ECART_C, TIRAGES, GRAINE = 100, 50, 0.01, 0.02, 2000, 2026121
 
 
 def _jsonl(f: Path) -> list[dict]:
-    return [json.loads(l) for l in f.read_text(encoding="utf-8").splitlines() if l.strip()] if f.exists() else []
+    """Lignes lisibles seulement (une ligne tronquée par un arrêt brutal ne bloque pas le banc)."""
+    out = []
+    for l in (f.read_text(encoding="utf-8").splitlines() if f.exists() else []):
+        try:
+            out.append(json.loads(l))
+        except ValueError:
+            pass
+    return out
 
 
 def candidates(externes: list[dict], deja: set[str], D: dict, auj: date) -> list[tuple[dict, list[dict]]]:
@@ -89,25 +96,33 @@ def bras_c(q: dict, dossiers: list[dict], auj: date, lire=None) -> dict | None:
 
 
 def prevoir(auj: date, demander=None, compteur=None, lire=None) -> dict:
+    import contextlib
+
     import questions_possibles as qp
-    if demander is None:
-        demander, compteur = qp.demander_gratuit()
     D = dp.lire()
     deja = {x["id"] for x in _jsonl(PREV)}
     C = candidates(qe.lire(), deja, D, auj)
     DOSSIER.mkdir(parents=True, exist_ok=True)
     n = 0
-    with PREV.open("a", encoding="utf-8") as f:
-        for q, T in C:
-            a = lire_probabilite(demander(consigne(q, auj), compteur))
-            b = lire_probabilite(demander(consigne(q, auj, T), compteur))
-            if a is None or b is None:
-                continue                            # pas scellée : réessayée tant que la question a moins de 3 jours
-            c = bras_c(q, T, auj, lire)
-            f.write(json.dumps({"id": q["id"], "titre": q["titre"], "cree": q["cree"], "cloture": q.get("cloture"),
-                                "scelle": auj.isoformat(), "A": a, "B": b, "C": c["probabilite"] if c else None,
-                                "C_detail": c, "dossiers": [d["id"] for d in T]}, ensure_ascii=False) + "\n")
-            n += 1
+    serveur = contextlib.nullcontext()
+    if demander is None:
+        import modeles_locaux as ml
+        demander, compteur = qp.demander_local("ecrivain")
+        serveur = ml.Serveur("ecrivain") if C else contextlib.nullcontext()
+    try:
+        with serveur, PREV.open("a", encoding="utf-8", buffering=1) as f:     # une ligne écrite = une ligne sur disque
+            for q, T in C:
+                a = lire_probabilite(demander(consigne(q, auj), compteur))
+                b = lire_probabilite(demander(consigne(q, auj, T), compteur))
+                if a is None or b is None:
+                    continue                            # pas scellée : réessayée tant que la question a moins de 3 jours
+                c = bras_c(q, T, auj, lire)
+                f.write(json.dumps({"id": q["id"], "titre": q["titre"], "cree": q["cree"], "cloture": q.get("cloture"),
+                                    "scelle": auj.isoformat(), "A": a, "B": b, "C": c["probabilite"] if c else None,
+                                    "C_detail": c, "dossiers": [d["id"] for d in T]}, ensure_ascii=False) + "\n")
+                n += 1
+    except Exception as e:                          # modèle local absent : le relevé des issues et la mesure tournent quand même
+        return {"candidates": len(C), "scellees": n, "erreur": f"{type(e).__name__} {e}"[:200]}
     return {"candidates": len(C), "scellees": n, "appels": getattr(compteur, "appels", None)}
 
 

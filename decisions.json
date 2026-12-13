@@ -14,9 +14,9 @@
    "date": "2026-12-13",
    "sujet": "Tout local : se passer de Gemini (écriture par Qwen3 4B Q4_0, relecture par un second modèle local d'une autre famille, banc des dossiers sur le modèle local, alerte ntfy)",
    "source": "conversation du 13/12, 19 h 52-19 h 53",
-   "etat": "attente",
-   "fait": "validé par l'auteur puis mis en attente (« il faut s'occuper de la mise en veille et MNN en attendant ») ; banc des dossiers suspendu dans la crontab pour ne rien sceller avec Gemini",
-   "reste": "passer le petit modèle en Q4_0 ; second modèle local de relecture ; banc des dossiers : amender le préenregistrement (A et B par le modèle local) avant toute prévision, puis réactiver ; mots-clés par le modèle local ; alerte ntfy si aucun modèle local ne démarre"
+   "etat": "en_cours",
+   "fait": "lancé le 13/12 à 20 h 51 : modeles_locaux.py (écrivain Qwen3 4B Q4_0, relecteur Gemma 3 4B Q4_0, alerte ntfy si échec) ; mots-clés des possibles, banc des dossiers (A et B), angles morts, relectures et vérifications du banc des hypothèses passent par eux ; préenregistrements amendés avant toute prévision ; banc des dossiers réactivé",
+   "reste": "essai des deux modèles sur le serveur ; vérifier le premier banc des dossiers (4 h 37 UTC) et le lot des hypothèses du dimanche 20/12"
   },
   {
    "date": "2026-12-13",
