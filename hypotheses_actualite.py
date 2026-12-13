@@ -198,6 +198,31 @@ def valider_proposition(rep: dict) -> dict | None:
     return d
 
 
+def verifier_source(pr: dict, sujet: dict, compteur=None, jour: str | None = None, **kw) -> dict:
+    """2026-12-13 (même vérification que le puits des grises, suggestion de l'auteur du 13/12 à 5 h 21) : la piste de
+    source n'est plus inventée par le petit modèle ; une recherche Keenable est faite, le relais des modèles gratuits
+    choisit au plus un résultat par son numéro, Python vérifie (foule, accès payant, historique, adresse, robots.txt).
+    Une série de volatilité implicite (VIX…) est écartée (règle : jamais en entrée)."""
+    import puits_grises as pg
+    from datetime import datetime as _dt, timedelta as _td, timezone as _tz
+    jour = jour or (_dt.now(_tz.utc).date() + _td(days=1)).isoformat()
+    noeud = {"nom": f"{pr.get('compartiment') or ''} ({sujet.get('nom') or ''})"}
+    fiche = (pr.get("fiche") or "proposition").split(":")[0] or "proposition"
+    try:
+        r = pg.chercher_puits(f"{fiche}:proposition", noeud, compteur, jour, **kw)
+    except Exception as e:
+        r = {"statut": "introuvable", "raison": f"recherche impossible ({type(e).__name__})"}
+    if r.get("statut") == "propose" and re.search(r"volatil|\bvix\b", f"{r.get('serie', '')} {r.get('url', '')}", re.I):
+        r = {**r, "statut": "ecarte", "raison": "volatilité implicite (jamais en entrée)"}
+    out = {**pr, "serie": "", "source": "", "identifiant": "", "url": "", "certitude": "", "piste_exploitable": False,
+           "verification": r.get("statut"), "raison_source": r.get("raison", "")}
+    if r.get("statut") == "propose":
+        out.update(serie=r.get("serie", ""), source=r.get("domaine", ""), identifiant=r.get("domaine", ""),
+                   url=r.get("url", ""), certitude=f"vérifiée ({r.get('acces')}, depuis {r.get('debut') or '?'})",
+                   piste_exploitable=True)
+    return out
+
+
 def relire_gabarit(cle: str, gab: dict, noms: dict, noms_fiches: dict, compteur, famille: bool, agent) -> list[dict] | None:
     """Relecture par un modèle plus grand : garde ou retire chaque cible. None si pas de réponse exploitable."""
     fiche, _, fam = cle.partition("|")
@@ -315,6 +340,13 @@ def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIE
                 appels = pm.appels
         except Exception as e:                                 # pas de modèle : les clés restent en attente (gris)
             erreur = str(e)[:300]
+        if propositions:                                       # pistes de source vérifiées (2026-12-13)
+            try:
+                import decouverte_ia as _dia
+                _cpt = _dia.Compteur()
+            except Exception:
+                _cpt = None
+            propositions = [verifier_source(p_, {"nom": p_.get("sujet")}, _cpt) for p_ in propositions]
         for fch, obj in ((f_gab, G), (f_fam, FAM), (f_prop, FAITES)):
             fch.write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
     # relecture de chaque nouveau gabarit (et ligne de la table famille) avant usage, par le relais des modèles gratuits
@@ -471,14 +503,16 @@ def texte_propositions(jour: str, P: list[dict]) -> str:
     """Fichier hebdomadaire des propositions de catégories (ajout validé à 16 h 43). Rien n'entre dans la carte sans l'auteur."""
     t = [f"Hypothèses d'actualité — propositions de catégories pour la carte — semaine du {jour}",
          f"Sujets en pic au moins {RECURRENCE_MIN} semaines sur {JOURS_RECURRENCE // 7}, qui ne touchent aucun compartiment mesuré.",
-         "Propositions du petit modèle ; rien n'entre dans la carte sans l'accord de l'auteur.", ""]
+         "Catégories proposées par le petit modèle ; sources trouvées par recherche (Keenable), choisies dans les résultats et "
+         "vérifiées (adresse, robots.txt, accès) ; rien n'entre dans la carte sans l'accord de l'auteur.", ""]
     for i, p in enumerate(P, 1):
         t += [f"{i}. {p['sujet']}",
               f"   où : {'nouvelle fiche ' if p['nouvelle_fiche'] else 'fiche '}{p['fiche'] or '?'} ; compartiment : {p['compartiment']}"]
         if p["piste_exploitable"]:
             t.append(f"   piste de source : {p['serie']} — {p['source']} ({p['identifiant']}) {p['url']} [{p['certitude']}]")
         else:
-            t.append("   piste de source : aucune sûre")
+            r = p.get("raison_source")
+            t.append("   piste de source : aucune sûre" + (f" ({r})" if r else ""))
         t.append("")
     return "\n".join(t) + "\n"
 

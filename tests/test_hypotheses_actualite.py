@@ -48,3 +48,24 @@ def test_relire_gabarit_garde_et_retire():
     agent = lambda m, c: {"cibles": [{"id": "a:x", "garde": True}, {"id": "b:y", "garde": False}]}   # noqa: E731
     assert ha.relire_gabarit("f", gab, {}, {}, None, False, agent) == [{"id": "a:x", "sens": "+"}]
     assert ha.relire_gabarit("f", gab, {}, {}, None, True, lambda m, c: {}) is None
+
+
+def test_verifier_source_choisit_dans_la_recherche():
+    import hypotheses_actualite as ha
+    pr = {"fiche": "energie-mondiale", "compartiment": "Pétrole russe", "serie": "inventée", "source": "x",
+          "identifiant": "y", "url": "https://www.reuters.com/data/indice-invente", "certitude": "haute",
+          "nouvelle_fiche": False, "piste_exploitable": True}
+    res = {"resultats": [{"titre": "Russia fossil tracker", "url": "https://energyandcleanair.org/russia-tracker",
+                          "domaine": "energyandcleanair.org", "publie": "2026-12-01"}]}
+    ok = ha.verifier_source(pr, {"nom": "pétrole russe"}, None, "2026-12-14", chercher=lambda q, j: res,
+                            demander=lambda m, c: {"choix": 1, "serie": "Revenus fossiles russes", "debut": "2022",
+                                                   "pas": "jour", "acces": "libre"}, verifier=lambda u: None)
+    assert ok["piste_exploitable"] and ok["url"] == "https://energyandcleanair.org/russia-tracker" and "reuters" not in ok["url"]
+    vix = ha.verifier_source(pr, {"nom": "x"}, None, "2026-12-14", chercher=lambda q, j: res,
+                             demander=lambda m, c: {"choix": 1, "serie": "Global volatility index", "debut": "2010",
+                                                    "acces": "libre"}, verifier=lambda u: None)
+    assert not vix["piste_exploitable"] and "volatilité" in vix["raison_source"]
+    rien = ha.verifier_source(pr, {"nom": "x"}, None, "2026-12-14", chercher=lambda q, j: {"resultats": []},
+                              demander=lambda m, c: None, verifier=lambda u: None)
+    assert not rien["piste_exploitable"] and rien["url"] == ""
+    assert "aucune sûre (aucun résultat de recherche)" in ha.texte_propositions("2026-12-13", [{**rien, "sujet": "x"}])
