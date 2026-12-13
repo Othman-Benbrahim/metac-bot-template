@@ -263,11 +263,22 @@ def lot(reg: Path = ad.REG, dossier_carte: Path = ec.DOSSIER, auj: date | None =
          "niveau2_pertinentes": sum(bool((h.get("niveau2") or {}).get("pertinente")) for h in verts),
          "fichier_verts": f"verts-{jour}.txt" if verts else None,
          "verts": [l for l in lignes if l["couleur"] == "vert"] + [d for d in deja if d["couleur"] == "vert"],
-         "gris": [l for l in lignes if l["couleur"] == "gris"][:300]}
+         "gris": [l for l in lignes if l["couleur"] == "gris"][:300],
+         # 2026-12-13 (procédure puits-grises) : toutes les sources grises, avec leur nombre de lignes
+         "gris_sources": gris_sources(lignes)}
     (DOSSIER / f"lot-{jour}.json").write_text(json.dumps(R, ensure_ascii=False, indent=1), encoding="utf-8")
-    (DOSSIER / "dernier.json").write_text(json.dumps({k: v for k, v in R.items() if k not in ("verts", "gris")},
+    (DOSSIER / "dernier.json").write_text(json.dumps({k: v for k, v in R.items() if k not in ("verts", "gris", "gris_sources")},
                                                      ensure_ascii=False, indent=1), encoding="utf-8")
     return R
+
+
+def gris_sources(lignes: list[dict]) -> dict:
+    out = {}
+    for l in lignes:
+        if l["couleur"] == "gris":
+            x = out.setdefault(l["source"], {"n": 0, "compartiment": l.get("compartiment"), "raison": l.get("raison")})
+            x["n"] += 1
+    return out
 
 
 def texte_verts(jour: str, verts: list[dict]) -> str:
@@ -289,4 +300,4 @@ def texte_verts(jour: str, verts: list[dict]) -> str:
 
 if __name__ == "__main__":
     R = lot()
-    print(json.dumps({k: v for k, v in R.items() if k not in ("verts", "gris")}, ensure_ascii=False, indent=1))
+    print(json.dumps({k: v for k, v in R.items() if k not in ("verts", "gris", "gris_sources")}, ensure_ascii=False, indent=1))
