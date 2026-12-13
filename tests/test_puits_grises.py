@@ -76,3 +76,11 @@ def test_principal_une_seule_fois(tmp_path, monkeypatch):
     n = len(appels)
     R2 = pg.principal(auj=date(2026, 12, 20), **kw)
     assert R2["cherchees"] == 0 and len(appels) == n          # pas de doublon
+
+
+def test_verifier_adresse_jamais_d_exception(monkeypatch):
+    import politesse
+    monkeypatch.setattr(politesse, "autorise", lambda c, u: (_ for _ in ()).throw(RuntimeError("x")))
+    assert pg.verifier_adresse("https://ex.org").startswith("injoignable")
+    import httpx
+    httpx.Client(headers={"User-Agent": "alphabet-situationnel-bot (public data series search)"}).close()  # ASCII

@@ -116,12 +116,14 @@ def consigne(nid: str, nom: str, theme: str, res: list[dict]) -> list[dict]:
 
 
 def verifier_adresse(url: str, client=None) -> str | None:
-    """None si l'adresse répond et que robots.txt l'autorise ; sinon la raison."""
-    import httpx
-    import politesse
-    c = client or httpx.Client(timeout=20, follow_redirects=True,
-                               headers={"User-Agent": "alphabet-situationnel-bot (recherche de séries publiques)"})
+    """None si l'adresse répond et que robots.txt l'autorise ; sinon la raison. Jamais d'exception."""
+    c = None
     try:
+        import httpx
+        import politesse
+        # en-têtes HTTP : ASCII seulement (2026-12-13 : un « é » faisait tomber toute la tâche)
+        c = client or httpx.Client(timeout=20, follow_redirects=True,
+                                   headers={"User-Agent": "alphabet-situationnel-bot (public data series search)"})
         if not politesse.autorise(c, url):
             return "refus robots.txt"
         r = c.get(url)
@@ -129,7 +131,7 @@ def verifier_adresse(url: str, client=None) -> str | None:
     except Exception as e:
         return f"injoignable ({type(e).__name__})"
     finally:
-        if client is None:
+        if client is None and c is not None:
             c.close()
 
 
