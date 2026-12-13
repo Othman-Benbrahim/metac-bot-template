@@ -34,10 +34,35 @@ N = NormalDist()
 
 
 # ------------------------------------------------------------------ séries alignées
+def plus_ancienne(noeud: dict, reg: Path, sauf: str | None = None) -> tuple[str, list] | None:
+    """Série du compartiment qui remonte dans la période de découverte (la plus ancienne), ou None."""
+    import carte
+    best = None
+    for tr in noeud.get("traces") or []:
+        b = tr.get("adaptateur")
+        if not b or b == sauf or carte.est_compte_a_rebours(b):
+            continue
+        try:
+            s = ad.lire(b, reg)
+        except Exception:
+            continue
+        if len(s) >= cb.N_MIN and s[0][0][:4] <= FIN_DECOUVERTE and (best is None or s[0][0] < best[1][0][0]):
+            best = (b, s)
+    return best
+
+
 class Series:
     def __init__(self, noeuds: dict, reg: Path):
         self.s = {nid: cb.premiere_serie(n, reg) for nid, n in noeuds.items()}
         self.s = {k: v for k, v in self.s.items() if v[0]}
+        # 2026-12-13 (préenregistrement hypotheses-actualite, ajout 1a, et demande de l'auteur « s'occuper des grises ») :
+        # un compartiment dont la première série n'a aucun point dans la période de découverte prend, s'il en a une,
+        # une autre de ses séries qui y remonte (la plus ancienne)
+        for nid, (a, serie) in list(self.s.items()):
+            if not any(j[:4] <= FIN_DECOUVERTE for j, _ in serie):
+                alt = plus_ancienne(noeuds[nid], reg, a)
+                if alt:
+                    self.s[nid] = alt
         self._g = {}
 
     def groupe(self, nid: str, pas: str) -> dict[str, float]:

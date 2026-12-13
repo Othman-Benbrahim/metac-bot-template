@@ -55,3 +55,15 @@ def test_appliquer_automatique(tmp_path):
 def test_filtres_angles_morts():
     assert mh.meme_nature("fred:DGS10", "fred:DFF") and mh.meme_nature("meteo:delhi", "era5:pendjab")
     assert not mh.meme_nature("fred:DHHNGSP", "meteo:houston")
+
+
+def test_serie_plus_ancienne_quand_la_premiere_est_trop_recente(monkeypatch):
+    import micro_hypotheses as mh
+    import calibrer as cb
+    rec = [(f"2026-{m:02d}-01", float(m)) for m in range(1, 13)] * 3
+    vieille = [(f"{2010 + i // 12}-{i % 12 + 1:02d}-01", float(i)) for i in range(120)]
+    series = {"recente": sorted(rec), "vieille": vieille}
+    monkeypatch.setattr(mh.ad, "lire", lambda a, reg: series[a])
+    monkeypatch.setattr(cb, "premiere_serie", lambda n, reg: ("recente", series["recente"]))
+    n = {"x": {"traces": [{"adaptateur": "recente"}, {"adaptateur": "vieille"}]}}
+    assert mh.Series(n, mh.Path("registre")).s["x"][0] == "vieille"
