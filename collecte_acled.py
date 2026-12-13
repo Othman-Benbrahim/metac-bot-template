@@ -60,11 +60,21 @@ def liens(html: str, base: str = BASE) -> list[tuple[str, str]]:
     out, vus = [], set()
     for m in re.finditer(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', html, re.S | re.I):
         h, t = m.group(1), re.sub(r"<[^>]+>|\s+", " ", m.group(2)).strip()
-        if re.search(r"\.(xlsx|csv)(\?|$)|/download/\d+", h, re.I):
+        if re.search(r"\.(xlsx|xls|csv|zip)(\?|$)|/download/\d+|/system/files/|/sites/default/files/", h, re.I):
             u = h if h.startswith("http") else base + h
             if u not in vus:
                 vus.add(u)
                 out.append((t[:120], u))
+    return out
+
+
+def sous_pages(html: str, base: str = BASE) -> list[str]:
+    """Pages des fichiers agrégés (« /aggregated/… »), dans l'ordre de la page."""
+    out = []
+    for h in re.findall(r'href="((?:https://acleddata\.com)?/aggregated/[^"#?]+)"', html):
+        u = h if h.startswith("http") else base + h
+        if u not in out:
+            out.append(u)
     return out
 
 
@@ -105,21 +115,37 @@ def principal() -> int:
                     continue
                 r = c.get(u)
                 print(f"page {u} : HTTP {r.status_code}")
-                if r.status_code == 200 and liens(r.text):
+                if r.status_code == 200 and (sous_pages(r.text) or liens(r.text)):
                     page = r.text
                     break
             if page is None:
                 resume["refus"] = "page des données agrégées introuvable ou sans lien"
             else:
-                for titre, u in liens(page):
+                a_prendre = list(liens(page))
+                for sp in sous_pages(page)[:20]:                     # une page par fichier, réservée aux comptes
+                    if not politesse.autorise(c, sp):
+                        resume["fichiers"].append({"titre": sp, "refus": "robots.txt"})
+                        continue
+                    r = c.get(sp)
+                    L = liens(r.text) if r.status_code == 200 else []
+                    print(f"sous-page {sp.rsplit('/', 1)[-1]} : HTTP {r.status_code}, {len(L)} lien(s)")
+                    if not L:
+                        resume["fichiers"].append({"titre": sp, "refus": f"aucun fichier (HTTP {r.status_code})"})
+                    a_prendre += [(sp.rsplit("/", 1)[-1] + " · " + t_, u_) for t_, u_ in L]
+                vus = set()
+                for titre, u in a_prendre:
+                    if u in vus:
+                        continue
+                    vus.add(u)
                     if not politesse.autorise(c, u):
                         resume["fichiers"].append({"titre": titre, "refus": "robots.txt"})
                         continue
                     r = c.get(u)
                     nom = re.sub(r"[^A-Za-z0-9._-]+", "_", (r.headers.get("content-disposition", "").split("filename=")[-1]
-                                                             .strip('"; ') or u.rsplit("/", 1)[-1]))[:120] or "fichier"
-                    if r.status_code != 200 or len(r.content) < 200:
-                        resume["fichiers"].append({"titre": titre, "nom": nom, "refus": f"HTTP {r.status_code}"})
+                                                             .strip('"; ') or u.split("?")[0].rsplit("/", 1)[-1]))[:120] or "fichier"
+                    if r.status_code != 200 or len(r.content) < 200 or "text/html" in r.headers.get("content-type", ""):
+                        resume["fichiers"].append({"titre": titre, "nom": nom, "refus": f"HTTP {r.status_code} "
+                                                   f"{r.headers.get('content-type', '')[:30]}"})
                         continue
                     (DOSSIER / nom).write_bytes(r.content)
                     x = {"titre": titre, "nom": nom, "octets": len(r.content)}
@@ -129,6 +155,8 @@ def principal() -> int:
                         except Exception as e:
                             x["entete"] = f"illisible ({type(e).__name__})"
                     resume["fichiers"].append(x)
+                if not any("octets" in x for x in resume["fichiers"]):
+                    resume["refus"] = "aucun fichier téléchargé"
     (DOSSIER / "resume.json").write_text(json.dumps(resume, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps(resume, ensure_ascii=False, indent=1))
     return 0 if not resume["refus"] else 1

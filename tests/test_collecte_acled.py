@@ -23,3 +23,9 @@ def test_colonnes_xlsx(tmp_path):
 def test_sans_secrets(monkeypatch):
     monkeypatch.delenv("ACLED_EMAIL", raising=False)
     assert ca.connecter(None) == "ACLED_EMAIL ou ACLED_PASSWORD absent"
+
+
+def test_sous_pages():
+    html = '<a href="https://acleddata.com/aggregated/aggregated-data-africa">A</a><a href="/aggregated/x-y">B</a><a href="/aggregated/x-y">B</a>'
+    assert ca.sous_pages(html) == ["https://acleddata.com/aggregated/aggregated-data-africa", "https://acleddata.com/aggregated/x-y"]
+    assert ca.liens('<a href="/system/files/2026-12/Africa_aggregated.xlsx">f</a>')[0][1].endswith(".xlsx")
