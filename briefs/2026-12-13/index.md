@@ -16,3 +16,8 @@
 - [cphia-2026-les-budgets-determinent-la-souverainete-sanitaire](cphia-2026-les-budgets-determinent-la-souverainete-sanitaire.md) (gemini/gemini-flash-latest)
 - [manifestations-opposees-autour-du-gouvernement-eisenkot-a-te](manifestations-opposees-autour-du-gouvernement-eisenkot-a-te.md) (gemini/gemini-flash-latest)
 - [rassemblement-de-tommy-robinson-a-londres-avant-sa-condamnat](rassemblement-de-tommy-robinson-a-londres-avant-sa-condamnat.md) (gemini/gemini-flash-latest)
+- [canada-seals-india-trade-deal-after-china-outreach-as-trump](canada-seals-india-trade-deal-after-china-outreach-as-trump.md) (telephone/Qwen3-14B-Q4_0)
+- [trump-tells-zelensky-to-go-to-russia-and-get-the-deal-done-w](trump-tells-zelensky-to-go-to-russia-and-get-the-deal-done-w.md) (telephone/Qwen3-14B-Q4_0)
+- [why-g20-meeting-with-xi-could-give-weakened-trump-a-chance-t](why-g20-meeting-with-xi-could-give-weakened-trump-a-chance-t.md) (telephone/Qwen3-14B-Q4_0)
+- [nicaragua-president-ortega-in-hospital-amid-reports-of-healt](nicaragua-president-ortega-in-hospital-amid-reports-of-healt.md) (telephone/Qwen3-14B-Q4_0)
+- [russians-face-residency-hurdles-in-armenia-after-launch-of-n](russians-face-residency-hurdles-in-armenia-after-launch-of-n.md) (telephone/Qwen3-14B-Q4_0)
