@@ -17,25 +17,26 @@ def _appel(reponses):
 
 
 def test_ordre_selon_cles():
-    env = {"AZURE_AI_API_KEY": "k", "GEMINI_API_KEY": "g"}
-    assert dia.ordre_modeles(env) == ["azure_ai/gpt-5-mini", "gemini/gemini-2.5-flash"]       # OVH sans clé : sauté
+    env = {"AZURE_AI_API_KEY": "k", "GEMINI_API_KEY": "g", "FANTASY_API_KEY": "f"}
+    assert dia.ordre_modeles(env) == ["azure_ai/gpt-5-mini", "passerelle/qwen3.8:27b"]       # OVH sans clé : sauté
     env["OVH_AI_ENDPOINTS_ACCESS_TOKEN"] = "o"
     assert dia.ordre_modeles(env)[1].startswith("ovh/")
     assert dia.ordre_modeles({}) == []
-    env["ANTHROPIC_API_KEY"] = "a"                                       # 2026-12-13 : Haiku après OVH, avant Gemini
+    env["ANTHROPIC_API_KEY"] = "a"                    # 2026-12-13 : Haiku après OVH ; Qwen gratuit en dernier, plus de Gemini
     assert dia.ordre_modeles(env) == ["azure_ai/gpt-5-mini", "ovh/gpt-oss-120b", "anthropic/claude-haiku-5-5",
-                                      "gemini/gemini-2.5-flash"]
+                                      "passerelle/qwen3.8:27b"]
 
 
 def test_bascule_sur_le_suivant(monkeypatch):
     monkeypatch.setenv("AZURE_AI_API_KEY", "k")
-    monkeypatch.setenv("GEMINI_API_KEY", "g")
+    monkeypatch.setenv("FANTASY_API_KEY", "f")
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
     monkeypatch.delenv("OVH_AI_ENDPOINTS_ACCESS_TOKEN", raising=False)
     monkeypatch.delenv("DECOUVERTE_MODELES", raising=False)
     appel, vus = _appel([RuntimeError("quota"), '{"ok": 1}'])
     c = dia.Compteur()
     assert dia.demander([], c, appel) == {"ok": 1}
-    assert vus == ["azure_ai/gpt-5-mini", "gemini/gemini-2.5-flash"] and c.appels == 2
+    assert vus == ["azure_ai/gpt-5-mini", "passerelle/qwen3.8:27b"] and c.appels == 2
 
 
 def test_candidats_question(monkeypatch):

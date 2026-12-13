@@ -88,3 +88,17 @@ def test_banc_dossiers_survit_sans_modele(tmp_path, monkeypatch):
     monkeypatch.setattr(modeles_locaux, "Serveur", Rate)
     r = bd.prevoir(__import__("datetime").date(2026, 12, 16))
     assert r["scellees"] == 0 and "pas de modèle" in r["erreur"]
+
+
+def test_appel_passerelle_qwen(monkeypatch):
+    import types
+
+    import litellm
+    vu = {}
+
+    def faux(model, messages, **kw):
+        vu.update(model=model, **kw)
+        return types.SimpleNamespace(choices=[types.SimpleNamespace(message=types.SimpleNamespace(content="{}"))], usage=None)
+    monkeypatch.setattr(litellm, "completion", faux)
+    dia._appel_litellm("passerelle/qwen3.8:27b", [], {"ALPHABET_API_BASE": "https://p.example/v1", "FANTASY_API_KEY": "k"})
+    assert vu["model"] == "openai/qwen3.8:27b" and vu["base_url"] == "https://p.example/v1" and vu["api_key"] == "k"

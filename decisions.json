@@ -15,8 +15,8 @@
    "sujet": "Tout local : se passer de Gemini (écriture par Qwen3 4B Q4_0, relecture par un second modèle local d'une autre famille, banc des dossiers sur le modèle local, alerte ntfy)",
    "source": "conversation du 13/12, 19 h 52-19 h 53",
    "etat": "en_cours",
-   "fait": "lancé le 13/12 à 20 h 51 : modeles_locaux.py (écrivain Qwen3 4B Q4_0, relecteur Gemma 3 4B Q4_0, alerte ntfy si échec) ; mots-clés des possibles, banc des dossiers (A et B), angles morts, relectures et vérifications du banc des hypothèses passent par eux ; préenregistrements amendés avant toute prévision ; banc des dossiers réactivé ; essai sur le serveur réussi (écrivain démarré en 20 s, réponse en 7 s ; relecteur 22 s et 4 s ; fichiers effacés)",
-   "reste": "vérifier le premier banc des dossiers (4 h 37 UTC) et le lot des hypothèses du dimanche 20/12 ; Gemini reste en dernier secours du relais par défaut (découverte de sources pour les questions du bot, agents des micro-hypothèses, puits des hypothèses grises) : à retirer si l'auteur le décide"
+   "fait": "lancé le 13/12 à 20 h 51 : modeles_locaux.py (écrivain Qwen3 4B Q4_0, relecteur Gemma 3 4B Q4_0, alerte ntfy si échec) ; mots-clés des possibles, banc des dossiers (A et B), angles morts, relectures et vérifications du banc des hypothèses passent par eux ; préenregistrements amendés avant toute prévision ; banc des dossiers réactivé ; essai sur le serveur réussi (écrivain démarré en 20 s, réponse en 7 s ; relecteur 22 s et 4 s ; fichiers effacés) ; 21 h 15 (auteur) : Gemini retiré du relais par défaut, remplacé en dernier secours par Qwen de la passerelle (crédits gratuits)",
+   "reste": "vérifier le premier banc des dossiers (4 h 37 UTC) et le lot des hypothèses du dimanche 20/12"
   },
   {
    "date": "2026-12-13",

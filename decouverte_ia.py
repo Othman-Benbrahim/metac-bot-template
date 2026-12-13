@@ -12,7 +12,7 @@ GDELT, associations de noms) en trouvait trop peu. Pour chaque question, un peti
    « aide à trancher cette question ? » et une phrase. Proposée à partir de NOTE_MIN.
 5. L'auteur décide sur sa page, comme avant.
 Modèles, dans l'ordre, selon les clés présentes (décision de l'auteur : Azure tant que ses crédits durent, puis OVH,
-puis Gemini) : DECOUVERTE_MODELES (liste séparée par des virgules) ou MODELES ci-dessous. Aucune clé dans le code.
+puis Qwen de la passerelle, crédits gratuits ; plus de Gemini depuis le 2026-12-13) : DECOUVERTE_MODELES (liste séparée par des virgules) ou MODELES ci-dessous. Aucune clé dans le code.
 Plafond : MAX_APPELS par passage.
 """
 from __future__ import annotations
@@ -32,9 +32,11 @@ MODELES = [("azure_ai/gpt-5-mini", "AZURE_AI_API_KEY"),
            # 2026-12-13 (demande de l'auteur, 5 h 46 : tout ce qui repose sur Azure doit basculer) : Haiku 5.5, crédits
            # Anthropic de l'auteur, en secours temporaire derrière Azure et OVH
            ("anthropic/claude-haiku-5-5", "ANTHROPIC_API_KEY"),
-           ("gemini/gemini-2.5-flash", "GEMINI_API_KEY")]
+           # 2026-12-13, 21 h 15 (auteur : « ce sont des modèles payants, met Qwen en dernier (la version gratuite) ») :
+           # plus de Gemini ; en dernier, Qwen de la passerelle de l'auteur (crédits gratuits Qwen)
+           ("passerelle/qwen3.8:27b", "FANTASY_API_KEY")]
 CLES = {"azure_ai/": "AZURE_AI_API_KEY", "ovh/": "OVH_AI_ENDPOINTS_ACCESS_TOKEN", "anthropic/": "ANTHROPIC_API_KEY",
-        "gemini/": "GEMINI_API_KEY"}
+        "gemini/": "GEMINI_API_KEY", "passerelle/": "FANTASY_API_KEY"}
 
 REGLES = ("Tu aides à trouver des sources d'information qui publient un flux RSS ou Atom, utiles pour suivre une "
           "question de prévision jusqu'à son échéance. Règles : jamais de marché de paris, de site de prédiction, "
@@ -70,6 +72,10 @@ def _appel_litellm(modele: str, messages: list[dict], env=os.environ) -> tuple[s
         # bornée et JSON imposé (grammaire de llama-server) : un petit modèle qui boucle ne tourne pas 8 minutes
         kw.update(base_url=f"http://127.0.0.1:{ml.port(modele.split('/', 1)[1])}/v1", api_key="local", timeout=900,
                   max_retries=0, max_tokens=800, response_format={"type": "json_object"})
+    elif modele.startswith("passerelle/"):        # passerelle compatible OpenAI de l'auteur (variable ALPHABET_API_BASE)
+        m = "openai/" + modele.split("/", 1)[1]
+        kw.update(base_url=env.get("ALPHABET_API_BASE") or env.get("OPENAI_API_BASE"),
+                  api_key=env.get("FANTASY_API_KEY") or env.get("OPENAI_API_KEY"))
     elif modele.startswith("ovh/"):
         m = "openai/" + modele.split("/", 1)[1]
         kw.update(base_url=OVH_BASE, api_key=env.get("OVH_AI_ENDPOINTS_ACCESS_TOKEN"))
