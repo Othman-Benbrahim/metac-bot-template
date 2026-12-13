@@ -161,13 +161,18 @@ def github_bot_actif(client=None, t: datetime | None = None) -> bool | None:
 
 # ---------- questions en attente ----------
 
-def en_attente(questions, t: datetime | None = None, delai: timedelta = DELAI, ecartee=lambda q: False) -> int:
+def en_attente(questions, t: datetime | None = None, delai: timedelta = DELAI, ecartee=lambda q: False,
+               a_reprevoir=lambda q: False) -> int:
     """Questions ouvertes, pas encore prévues, ouvertes depuis au moins `delai` (le temps laissé à GitHub), hors
-    questions mises à l'écart par le bot après des échecs répétés (il ne les traiterait pas)."""
+    questions mises à l'écart par le bot après des échecs répétés (il ne les traiterait pas). 2026-12-13 : plus les
+    questions déjà prévues qui sont dans la file de la reprévision sur annonce."""
     t = t or maintenant()
     n = 0
     for q in questions:
-        if getattr(q, "already_forecasted", False) or ecartee(q):
+        if ecartee(q):
+            continue
+        if getattr(q, "already_forecasted", False):
+            n += bool(a_reprevoir(q))
             continue
         ouv = getattr(q, "open_time", None)
         if ouv is None:
@@ -182,12 +187,13 @@ def en_attente(questions, t: datetime | None = None, delai: timedelta = DELAI, e
 def questions_en_attente() -> dict[str, int]:
     """{mode : questions en attente depuis DELAI}."""
     from forecasting_tools import MetaculusClient
-    from alphabet_bot import en_quarantaine
+    from alphabet_bot import _a_reprevoir, en_quarantaine
     c = MetaculusClient()
     out = {}
     for mode, cible in (("minibench", c.CURRENT_MINIBENCH_ID), ("tournament", c.CURRENT_AI_COMPETITION_ID)):
         try:
-            out[mode] = en_attente(c.get_all_open_questions_from_tournament(cible), ecartee=en_quarantaine)
+            out[mode] = en_attente(c.get_all_open_questions_from_tournament(cible), ecartee=en_quarantaine,
+                                   a_reprevoir=_a_reprevoir)
         except Exception as e:
             print(f"{mode} : liste indisponible ({type(e).__name__}: {str(e)[:120]})", file=sys.stderr)
             out[mode] = 0

@@ -160,6 +160,7 @@ class AlphabetBot(FallTemplateBot2026):
         import capture_recherche                 # 0.10.296 : capture en direct (ForecastGym) ; ne change rien au posté
         capture_recherche.capturer(question, texte)
         texte += await self._faits_demandes(question)
+        texte += _fait_nouveau(question)            # 2026-12-13 : reprévision sur annonce
         # 2026-12-04 : ancienneté de chaque fait daté (« [36 days before today] »), calcul mécanique (Palisades)
         return ar_.dater(texte, datetime.now(timezone.utc).date())
 
@@ -1426,19 +1427,60 @@ def lignes_autres() -> list[dict]:
 
 
 
-def _reprevoir() -> set[str]:
+def _reprevoir_manuel() -> set[str]:
     """Numéros donnés dans ALPHABET_REPREVOIR (question ou page Metaculus)."""
     return {x.strip() for x in (os.environ.get("ALPHABET_REPREVOIR") or "").split(",") if x.strip()}
 
 
-def _a_reprevoir(q) -> bool:
-    R = _reprevoir()
-    if not R:
+def _file_annonces() -> dict:
+    """File de la reprévision sur annonce (2026-12-13, décision de l'auteur : appliquée directement ;
+    reprevision.a_reprevoir, plafonds du plan), clés = numéro du journal (question, sinon page)."""
+    if os.environ.get("ALPHABET_REPREVISION_ANNONCE", "1") == "0":
+        return {}
+    try:
+        import reprevision
+        return reprevision.a_reprevoir()
+    except Exception as ex:                            # la file illisible ne bloque jamais le passage
+        logger.warning("file de reprévision illisible (%s)", type(ex).__name__)
+        return {}
+
+
+def _reprevoir() -> set[str]:
+    """Demande manuelle plus file de la reprévision sur annonce (non vide = il y a des questions à reprévoir)."""
+    return _reprevoir_manuel() | set(_file_annonces())
+
+
+def _cle_journal(q) -> str:
+    return str(getattr(q, "id_of_question", None) or getattr(q, "id_of_post", None) or "")
+
+
+def _a_reprevoir(q, manuel_seul: bool = False) -> bool:
+    R = _reprevoir_manuel()
+    if R:                                              # demande manuelle : question, page ou numéro dans l'adresse
+        ids = {str(getattr(q, "id_of_question", "") or ""), str(getattr(q, "id_of_post", "") or "")}
+        page = str(getattr(q, "page_url", "") or "").rstrip("/").split("/")
+        ids |= {x for x in page if x.isdigit()}
+        if ids & R:
+            return True
+    if manuel_seul:
         return False
-    ids = {str(getattr(q, "id_of_question", "") or ""), str(getattr(q, "id_of_post", "") or "")}
-    page = str(getattr(q, "page_url", "") or "").rstrip("/").split("/")
-    ids |= {x for x in page if x.isdigit()}
-    return bool(ids & R)
+    return _cle_journal(q) in _file_annonces()         # file : le seul numéro du journal, jamais la page
+
+
+def _fait_nouveau(question) -> str:
+    """Le fait qui a déclenché la reprévision (titre, date, source ; jamais le texte), en tête des faits ; passé par
+    les mêmes filtres que la recherche (aucune cote, aucun verdict)."""
+    L = _file_annonces().get(_cle_journal(question))
+    if not L:
+        return ""
+    t = (f"\n\n--- NEW FACT SINCE OUR LAST FORECAST ({L.get('derniere_prevision')}) ---\n"
+         f"[{L.get('publie')}] {L.get('fait')} ({L.get('domaine')}, {L.get('source')})")
+    try:
+        import alphabet_recherche as ar_
+        t = ar_.sans_verdict(ar_.sans_foule(t)[0])[0]
+    except Exception:
+        pass
+    return t
 
 
 QUARANTAINE = 3   # 2026-11-26 (décision de l'auteur, 15 h 28 : couverture) : échecs consécutifs avant mise à l'écart
@@ -1477,7 +1519,9 @@ def echecs_noter(lot: list, rapports: list) -> list[str]:
 
 def en_quarantaine(q) -> bool:
     k = str(getattr(q, "id_of_post", "") or getattr(q, "page_url", ""))
-    return echecs_lire().get(k, {}).get("n", 0) >= QUARANTAINE and not _a_reprevoir(q)
+    # 2026-12-13 : seule la demande manuelle (ALPHABET_REPREVOIR) lève la mise à l'écart ; la file de la reprévision
+    # sur annonce, non : une question qui échoue sans cesse ne relance pas le bot tous les quarts d'heure
+    return echecs_lire().get(k, {}).get("n", 0) >= QUARANTAINE and not _a_reprevoir(q, manuel_seul=True)
 
 
 def bilan(rapports: list, nouvelles: list[dict], publier: bool, autres: list[dict] | None = None) -> tuple[str, int]:
