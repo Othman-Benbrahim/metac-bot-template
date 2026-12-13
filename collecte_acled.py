@@ -101,6 +101,81 @@ def colonnes_xlsx(f: Path, n: int = 3) -> list[list[str]]:
         return lignes
 
 
+def lignes_xlsx(f: Path):
+    """Toutes les lignes de la première feuille d'un .xlsx, en flux (fichiers de plusieurs Mo, sans dépendance)."""
+    with zipfile.ZipFile(f) as z:
+        partages = []
+        if "xl/sharedStrings.xml" in z.namelist():
+            with z.open("xl/sharedStrings.xml") as h:
+                for _, el in ET.iterparse(h):
+                    if el.tag == f"{{{NS['m']}}}si":
+                        partages.append("".join(t.text or "" for t in el.iter(f"{{{NS['m']}}}t")))
+                        el.clear()
+        feuille = sorted(x for x in z.namelist() if x.startswith("xl/worksheets/sheet"))[0]
+        with z.open(feuille) as h:
+            for _, el in ET.iterparse(h):
+                if el.tag != f"{{{NS['m']}}}row":
+                    continue
+                vals = []
+                for cel in el.findall("m:c", NS):
+                    v = cel.find("m:v", NS)
+                    x = v.text if v is not None else ""
+                    if cel.get("t") == "s" and x:
+                        x = partages[int(x)]
+                    elif cel.get("t") == "inlineStr":
+                        x = "".join(t.text or "" for t in cel.iter(f"{{{NS['m']}}}t"))
+                    vals.append(x)
+                el.clear()
+                yield vals
+
+
+def jour_semaine(x: str) -> str | None:
+    """Date de la semaine : nombre de série Excel (42406) ou date ISO."""
+    from datetime import date, timedelta
+    x = (x or "").strip()
+    if re.match(r"^\d{4}-\d{2}-\d{2}", x):
+        return x[:10]
+    try:
+        return (date(1899, 12, 30) + timedelta(days=int(float(x)))).isoformat()
+    except ValueError:
+        return None
+
+
+def series(dossier: Path = DOSSIER) -> dict:
+    """Fichiers régionaux (semaine × province) → séries par pays et semaine : événements de violence politique,
+    manifestations, morts. Écrit dossier/series.csv (serveur seulement)."""
+    import csv
+    S: dict[tuple[str, str], list[float]] = {}
+    for f in sorted(dossier.glob("*aggregated_data*.xlsx")):
+        tete = None
+        for l in lignes_xlsx(f):
+            if tete is None:
+                tete = [x.strip().upper() for x in l]
+                continue
+            r = dict(zip(tete, l))
+            j, pays = jour_semaine(r.get("WEEK", "")), (r.get("COUNTRY") or "").strip()
+            if not j or not pays:
+                continue
+            try:
+                ev, mo = float(r.get("EVENTS") or 0), float(r.get("FATALITIES") or 0)
+            except ValueError:
+                continue
+            d = (r.get("DISORDER_TYPE") or "").lower()
+            x = S.setdefault((pays, j), [0.0, 0.0, 0.0])
+            if "political violence" in d:
+                x[0] += ev
+            if "demonstration" in d:
+                x[1] += ev
+            x[2] += mo
+    with (dossier / "series.csv").open("w", encoding="utf-8", newline="") as h:
+        w = csv.writer(h)
+        w.writerow(["pays", "semaine", "violence", "manifestations", "morts"])
+        for (p, j), v in sorted(S.items()):
+            w.writerow([p, j] + [round(a, 3) for a in v])
+    return {"pays": len({p for p, _ in S}), "lignes": len(S),
+            "debut": min((j for _, j in S), default=None), "fin": max((j for _, j in S), default=None)}
+
+
 def principal() -> int:
     DOSSIER.mkdir(parents=True, exist_ok=True)
     resume = {"date": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "fichiers": [], "refus": None}
@@ -157,6 +232,11 @@ def principal() -> int:
                     resume["fichiers"].append(x)
                 if not any("octets" in x for x in resume["fichiers"]):
                     resume["refus"] = "aucun fichier téléchargé"
+    if any("octets" in x for x in resume["fichiers"]) or list(DOSSIER.glob("*aggregated_data*.xlsx")):
+        try:
+            resume["series"] = series()
+        except Exception as e:
+            resume["series"] = f"échec {type(e).__name__}: {str(e)[:150]}"
     (DOSSIER / "resume.json").write_text(json.dumps(resume, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps(resume, ensure_ascii=False, indent=1))
     return 0 if not resume["refus"] else 1

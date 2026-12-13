@@ -143,8 +143,8 @@
    "sujet": "Brancher les ressources trouvées par le puits des grises (« branche tout ce que tu peux »), dont ACLED",
    "source": "registre/puits-grises/memoire.json",
    "etat": "en_cours",
-   "fait": "coupures d'internet (IODA, ioda_coupures) et conteneurs de Singapour (data.gov.sg) branchés ; collecte ACLED agrégée écrite (compte Open de l'auteur, serveur seulement)",
-   "reste": "premier passage ACLED : lire les fichiers et en tirer les séries par pays ; brancher sur tous les compartiments « ACLED, à brancher »"
+   "fait": "coupures d'internet (IODA) et conteneurs de Singapour (382 mois) branchés ; ACLED agrégé avec le compte de l'auteur (jeton OAuth, robots.txt respecté), serveur seulement, chaque mardi ; branché sur 7 compartiments (Sahel, Grands Lacs, Inde-Pakistan, Afghanistan-Pakistan, Ormuz force, Gaza, front ukrainien)",
+   "reste": "vérifier les séries ACLED sur le serveur et lire le lot d'hypothèses du dimanche 20/12"
   }
  ]
 }

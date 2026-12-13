@@ -97,6 +97,10 @@ compartiments:
     vitesse: heures à semaines
     taille: méso
   traces:
+  - source: ACLED, événements de violence politique par semaine (compte Open, données agrégées gardées sur le serveur ; 2026-12-13)
+    statut: collecte
+    fichier: collecte_acled.py
+    adaptateur: acled:Palestine:violence
   - source: chaînes Telegram publiques
     statut: collecte
     fichier: collecte_telegram.py

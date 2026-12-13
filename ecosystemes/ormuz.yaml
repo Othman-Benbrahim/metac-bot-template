@@ -228,6 +228,10 @@ compartiments:
     organisation: geopolitique
     facette: collectif
   traces:
+  - source: ACLED, événements de violence politique par semaine (compte Open, données agrégées gardées sur le serveur ; 2026-12-13)
+    statut: collecte
+    fichier: collecte_acled.py
+    adaptateur: acled:Iran+United_Arab_Emirates+Oman:violence
   - source: avions d'État (vols militaires visibles)
     statut: collecte
     fichier: collecte_avions_etat.py

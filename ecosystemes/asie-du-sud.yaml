@@ -50,7 +50,9 @@ compartiments:
   traces:
   - {source: "flux RSS Dawn et The Diplomat, famille « asie » (0.10.456, en ombre)", statut: collecte, fichier: collecte_rss.py}
   - source: ACLED (événements de violence politique ; usage selon conditions, clé personnelle)
-    statut: a_brancher
+    statut: collecte
+    fichier: collecte_acled.py
+    adaptateur: acled:India+Pakistan:violence
   - &id001
     source: situations observées (lecteur-local, comptes/situations.jsonl)
     statut: a_brancher
@@ -101,7 +103,9 @@ compartiments:
     taille: méso à macro
   traces:
   - source: ACLED (événements de violence politique)
-    statut: a_brancher
+    statut: collecte
+    fichier: collecte_acled.py
+    adaptateur: acled:Afghanistan+Pakistan:violence
   - *id001
 - id: inde_puissance
   geopolitique:

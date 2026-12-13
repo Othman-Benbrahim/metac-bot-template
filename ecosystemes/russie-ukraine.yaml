@@ -47,6 +47,10 @@ compartiments:
     vitesse: heures à semaines
     taille: micro à macro
   traces:
+  - source: ACLED, événements de violence politique par semaine (compte Open, données agrégées gardées sur le serveur ; 2026-12-13)
+    statut: collecte
+    fichier: collecte_acled.py
+    adaptateur: acled:Ukraine:violence
   - source: feux actifs en Ukraine (FIRMS, combats et frappes)
     statut: collecte
     fichier: collecte_feux.py

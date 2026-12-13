@@ -93,7 +93,9 @@ compartiments:
     taille: micro à macro
   traces:
   - source: ACLED (événements de violence politique ; usage selon conditions, clé personnelle)
-    statut: a_brancher
+    statut: collecte
+    fichier: collecte_acled.py
+    adaptateur: acled:Mali+Burkina_Faso+Niger+Nigeria:violence
   - source: Indice mondial du terrorisme (IEP, annuel)
     statut: a_brancher
   - *id001
@@ -127,7 +129,9 @@ compartiments:
     taille: méso à macro
   traces:
   - source: ACLED (événements de violence politique)
-    statut: a_brancher
+    statut: collecte
+    fichier: collecte_acled.py
+    adaptateur: acled:Democratic_Republic_of_Congo+Rwanda+Burundi+Uganda:violence
   - *id001
 - id: corne
   geopolitique:
