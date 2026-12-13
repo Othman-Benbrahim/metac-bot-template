@@ -145,6 +145,10 @@ compartiments:
   - source: coupures d'internet en cours par jour (Cloudflare Radar, tous pays)
     statut: collecte
     adaptateur: radar
+  - source: pays en coupure d'internet par jour depuis 2022 (IODA, Georgia Tech ; préfixes BGP visibles ; 2026-12-13)
+    statut: collecte
+    fichier: collecte_reserve.py
+    adaptateur: ioda_coupures
 - id: cyber
   nom: Cyberattaques (effets publics)
   organisation: technique

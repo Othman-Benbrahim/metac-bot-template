@@ -88,3 +88,12 @@ def test_snotel_mediane_par_etat(monkeypatch):
     monkeypatch.setattr(cr, "obtenir", faux)
     d = cr.snotel(None, {})
     assert d == {("neige_co", "2025-01-01"): 2.5}      # 2025-01-02 : une seule station (< 5) → écarté
+
+
+def test_conteneurs_sg_long_et_large():
+    import collecte_reserve as cr
+    long = [["month", "container_throughput"], ["2019-01", "3,100.5"], ["2019-02", "2900"], ["bad", "x"]]
+    assert cr.lignes_conteneurs_sg(long) == {("teu_SG", "2019-01-01"): 3100.5, ("teu_SG", "2019-02-01"): 2900.0}
+    large = [["DataSeries", "2025Dec", "2025Nov"], ["Total Container Throughput", "3500", "3400"], ["Other", "1", "2"]]
+    assert cr.lignes_conteneurs_sg(large) == {("teu_SG", "2025-12-01"): 3500.0, ("teu_SG", "2025-11-01"): 3400.0}
+    assert cr.lignes_conteneurs_sg([]) == {}

@@ -128,7 +128,7 @@
    "source": "preenregistrements/puits-grises.md",
    "etat": "attente",
    "fait": "procédure en service (dimanche 7 h 17 UTC), recherche Keenable, fichier ressources manquantes ; tableau en pages de 15",
-   "reste": "premier fichier produit le 13/12 (registre/micro-boursieres/ressources-2026-12-13.txt, sur la page des marchés) : 6 ressources proposées, en attente de l'accord de l'auteur pour être branchées"
+   "reste": "6 propositions du 13/12 traitées : 2 branchées, ACLED en cours, 3 refusées (raisons dans la mémoire du puits)"
   },
   {
    "date": "2026-12-13",
@@ -137,6 +137,14 @@
    "etat": "en_cours",
    "fait": "Haiku 5.5 en secours derrière Azure (bot, juge, relais des modèles gratuits), vérifié sur le serveur",
    "reste": "à la réception de la clé OVH : secret, copie sur le serveur, sonde ; apprendre au compteur le prix de Haiku 5.5"
+  },
+  {
+   "date": "2026-12-13",
+   "sujet": "Brancher les ressources trouvées par le puits des grises (« branche tout ce que tu peux »), dont ACLED",
+   "source": "registre/puits-grises/memoire.json",
+   "etat": "en_cours",
+   "fait": "coupures d'internet (IODA, ioda_coupures) et conteneurs de Singapour (data.gov.sg) branchés ; collecte ACLED agrégée écrite (compte Open de l'auteur, serveur seulement)",
+   "reste": "premier passage ACLED : lire les fichiers et en tirer les séries par pays ; brancher sur tous les compartiments « ACLED, à brancher »"
   }
  ]
 }

@@ -194,6 +194,10 @@ compartiments:
     statut: collecte
     fichier: collecte_portwatch.py
     adaptateur: port:singapour
+  - source: trafic mensuel de conteneurs du port de Singapour, milliers d'EVP (MPA, data.gov.sg ; 2026-12-13)
+    statut: collecte
+    fichier: collecte_reserve.py
+    adaptateur: reserve:conteneurs_sg:teu_SG
 - id: securite
   nom: Sécurité des routes
   organisation: geopolitique

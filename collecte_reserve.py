@@ -339,8 +339,85 @@ def snotel(c: httpx.Client, d: dict) -> dict:
     return d
 
 
+SG_API = "https://api-production.data.gov.sg/v2/public/api"
+SG_COLLECTIONS = (390, 382, 389, 392)          # statistiques maritimes de la MPA (Singapour)
+
+
+def conteneurs_sg(c: httpx.Client, d: dict) -> dict:
+    """2026-12-13 (puits des hypothèses grises, accord de l'auteur 9 h 36 « branche tout ce que tu peux ») : trafic de
+    conteneurs mensuel du port de Singapour (MPA, data.gov.sg, licence Singapore Open Data). Le jeu « Container
+    Throughput, Monthly » est retrouvé par son nom dans les collections maritimes, puis téléchargé (CSV officiel)."""
+    ident = None
+    for col in SG_COLLECTIONS:
+        try:
+            m = obtenir(c, f"{SG_API}/collections/{col}/metadata").json().get("data") or {}
+        except Exception:
+            continue
+        for ds in ((m.get("collectionMetadata") or {}).get("childDatasets") or []):
+            try:
+                n = (obtenir(c, f"{SG_API}/datasets/{ds}/metadata").json().get("data") or {}).get("name", "")
+            except Exception:
+                continue
+            if "container throughput" in n.lower() and "monthly" in n.lower():
+                ident = ds
+                break
+        if ident:
+            break
+    if not ident:
+        raise LookupError("jeu « Container Throughput, Monthly » introuvable sur data.gov.sg")
+    url = None
+    for _ in range(10):
+        r = obtenir(c, f"https://api-open.data.gov.sg/v1/public/api/datasets/{ident}/poll-download").json()
+        url = (r.get("data") or {}).get("url")
+        if url:
+            break
+        obtenir(c, f"https://api-open.data.gov.sg/v1/public/api/datasets/{ident}/initiate-download")
+        time.sleep(5)
+    if not url:
+        raise LookupError("téléchargement data.gov.sg indisponible")
+    texte = c.get(url).text
+    lignes = list(csv.reader(texte.splitlines()))
+    return {**d, **lignes_conteneurs_sg(lignes)}
+
+
+def lignes_conteneurs_sg(lignes: list[list[str]]) -> dict:
+    """CSV de data.gov.sg, en long (« month, container_throughput ») ou en large (« DataSeries, 2025Dec, … »).
+    Valeur : milliers d'EVP (TEU) du mois, série « teu_SG », datée au 1er du mois."""
+    out = {}
+    if not lignes:
+        return out
+    tete = [x.strip().lower() for x in lignes[0]]
+    if "month" in tete:
+        im = tete.index("month")
+        iv = next((i for i, x in enumerate(tete) if i != im and ("throughput" in x or "teu" in x or "value" in x)), None)
+        for l in lignes[1:]:
+            if iv is None or len(l) <= max(im, iv):
+                continue
+            m = re.match(r"^(\d{4})-(\d{2})", l[im].strip())
+            try:
+                v = float(l[iv].replace(",", ""))
+            except ValueError:
+                continue
+            if m:
+                out[("teu_SG", f"{m.group(1)}-{m.group(2)}-01")] = v
+        return out
+    mois = {"jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6, "jul": 7, "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12}
+    rangs = [l for l in lignes[1:] if l and "container" in l[0].lower()]
+    rang = next((l for l in rangs if "total" in l[0].lower()), rangs[0] if rangs else None)
+    if rang:
+        for col, val in zip(lignes[0][1:], rang[1:]):
+            m = re.match(r"^(\d{4})\s*([A-Za-z]{3})", col.strip())
+            try:
+                v = float(val.replace(",", ""))
+            except ValueError:
+                continue
+            if m and m.group(2).lower() in mois:
+                out[("teu_SG", f"{m.group(1)}-{mois[m.group(2).lower()]:02d}-01")] = v
+    return out
+
+
 SOURCES = {"cftc": cftc, "energinet": energinet, "openalex": openalex, "ioda": ioda, "lichess": lichess, "elexon": elexon, "bts": bts, "cso": cso,
-           "ssb": ssb, "snotel": snotel}
+           "ssb": ssb, "snotel": snotel, "conteneurs_sg": conteneurs_sg}
 
 
 def principal(quoi: list[str]) -> int:

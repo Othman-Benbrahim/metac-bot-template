@@ -80,6 +80,8 @@ PAR_TYPE = {
     "webamon": ("flux", "domaines ou analyses par jour"),
     "ooni": ("flux", "mesures de censure par jour"),
     "radar": ("stock", "coupures d'internet EN COURS à chaque date"),
+    "ioda_coupures": ("flux", "pays en coupure d'internet par jour (IODA, préfixes BGP sous 90 % de la médiane de 7 jours) (2026-12-13)"),
+    "reserve": ("flux", "série de la réserve de sources telle quelle (2026-12-13)"),
     "acaps": ("stock", "crises ouvertes à chaque date"),
     "acaps_risques": ("stock", "risques ouverts à chaque date (cumul)"),
     "meteo": ("gradient", "écart de température à la normale (gradient dans le temps)"),
