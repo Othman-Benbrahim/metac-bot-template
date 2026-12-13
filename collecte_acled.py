@@ -158,7 +158,10 @@ def series(dossier: Path = DOSSIER) -> dict:
     manifestations, morts. Écrit dossier/series.csv (serveur seulement)."""
     import csv
     S: dict[tuple[str, str], list[float]] = {}
+    region_de: dict[str, str] = {}   # 2026-12-13 : région (nom du fichier) de chaque pays, pour repérer un fichier en retard
     for f in derniers_fichiers(dossier):
+        m = re.search(r"^(.*?)_aggregated_data", f.name)
+        region = m.group(1) if m else f.stem
         tete = None
         for l in lignes_xlsx(f):
             if tete is None:
@@ -173,6 +176,7 @@ def series(dossier: Path = DOSSIER) -> dict:
             except ValueError:
                 continue
             d = (r.get("DISORDER_TYPE") or "").lower()
+            region_de[pays] = region
             x = S.setdefault((pays, j), [0.0, 0.0, 0.0])
             if "political violence" in d:
                 x[0] += ev
@@ -181,9 +185,9 @@ def series(dossier: Path = DOSSIER) -> dict:
             x[2] += mo
     with (dossier / "series.csv").open("w", encoding="utf-8", newline="") as h:
         w = csv.writer(h)
-        w.writerow(["pays", "semaine", "violence", "manifestations", "morts"])
+        w.writerow(["pays", "semaine", "violence", "manifestations", "morts", "region"])
         for (p, j), v in sorted(S.items()):
-            w.writerow([p, j] + [round(a, 3) for a in v])
+            w.writerow([p, j] + [round(a, 3) for a in v] + [region_de.get(p, "")])
     return {"pays": len({p for p, _ in S}), "lignes": len(S),
             "debut": min((j for _, j in S), default=None), "fin": max((j for _, j in S), default=None)}
 
@@ -238,7 +242,7 @@ def principal() -> int:
                     x = {"titre": titre, "nom": nom, "octets": len(r.content)}
                     if nom.lower().endswith(".xlsx"):
                         try:
-                            x["entete"] = colonnes_xlsx(DOSSIER / nom, 2)
+                            x["entete"] = colonnes_xlsx(DOSSIER / nom, 1)   # en-tête seul : aucune ligne de données dans le journal
                         except Exception as e:
                             x["entete"] = f"illisible ({type(e).__name__})"
                     resume["fichiers"].append(x)
