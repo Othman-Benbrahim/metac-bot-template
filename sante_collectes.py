@@ -52,12 +52,23 @@ ALIMENTE_LE_BOT = {
 # mensuelle ne fait de commit qu'une fois par mois) : rythme propre, en jours (premier bilan du serveur, 2026-12-04).
 RYTHME_FICHIER = {
     "registre/estat-tokyo-cpi.csv": 31, "registre/estat-meta-tokyo.json": 31, "registre/estat-tableaux-tokyo.json": 31,
-    "registre/rougeole-cdc.csv": 7, "registre/tennis-wiki": 7, "registre/acaps-risques.csv": 31,
+    "registre/rougeole-cdc.csv": 7, "registre/tennis-wiki": 14,  # 14 : trêve du tennis en fin d'année (13/12)
+    "registre/acaps-risques.csv": 31,
     "registre/portwatch-reference.csv": 365, "registre/sanctions-couverture.txt": 31,
     "registre/radar-couverture.txt": 31, "registre/mise-au-point/resultats-entreprises.json": 31,
     "registre/gdelt-manifestations-semaines.csv": 7,
-    "registre/radar-coupures.csv": 31,
-    "registre/calendrier-consilium.csv": 7,  # flux RSS des réunions : nouvelles réunions annoncées chaque semaine      # annotations de coupures : écrites seulement quand il y en a de nouvelles
+    "registre/radar-coupures.csv": 31,        # annotations de coupures : écrites seulement quand il y en a de nouvelles
+    "registre/calendrier-consilium.csv": 7,   # flux RSS des réunions : nouvelles réunions annoncées chaque semaine
+    # 2026-12-13 (liste de l'auteur, 22 h 05 : faux retards) : rythme réel des SOURCES, plus lent que celui des collectes
+    "registre/calendrier-eurostat.csv": 7,            # calendrier Eurostat : réécrit chaque soir, change peu
+    "registre/eia.csv": 7,                            # stocks EIA : publication hebdomadaire (mercredi)
+    "registre/matieres": 31,                          # prix mensuels des matières premières
+    "registre/prix-alimentaires.csv": 31,             # indices mensuels des prix alimentaires
+    "registre/portwatch-detroits.csv": 7, "registre/portwatch-ports.csv": 7,   # FMI : mise à jour hebdomadaire, avec retard
+    "registre/cartes": 31,                            # versions UCDP : mensuelles au mieux
+    "registre/gdelt-dyades-carte.json": 7,            # gestes de la carte recalculés chaque semaine
+    "registre/gdelt-chine-sanctions.csv": 7,          # jours avec sanctions chinoises seulement (tous les 1 à 3 jours)
+    "registre/treves-journal.jsonl": 31,              # écrit seulement quand une alerte de trêve sort
 }
 # Fichiers écrits seulement par un mode lancé à la main (bancs) ou abandonnés : pas suivis.
 NON_SUIVIS = {
@@ -66,6 +77,8 @@ NON_SUIVIS = {
     "registre/meteo-pluie.csv",          # remplacé par ERA5-Land (era5_pluie30) le 2026-12-04
     "registre/mecanique-issues.csv",     # vide tant qu'aucune question suivie n'est résolue
     "registre/meteo-points.csv",         # GHCN, simple repli : températures sur ERA5-Land depuis le 2026-12-04
+    "registre/gjp-schema.json", "donnees/gjp-revisions/README.md", "donnees/gjp-revisions/data_dictionary.csv",
+    "donnees/gjp-revisions/LICENSE.md", "donnees/gjp-revisions/CITATION.cff",   # 2026-12-13 : jeu GJP figé (publié une fois)
     "registre/webamon.csv",              # recherche par date refusée par l'index ; série = webamon-totaux.csv
 }
 
@@ -193,7 +206,8 @@ def evaluer(maintenant: datetime | None = None) -> dict:
             else:
                 d = dernier_commit(chemin)
                 age = round((maintenant - d).total_seconds() / 86400, 1) if d else None
-                marge_f = max(marge, 2.5 * RYTHME_FICHIER[chemin]) if chemin in RYTHME_FICHIER else marge
+                marge_f = (max(marge, RYTHME_FICHIER[chemin] + max(3, 0.5 * RYTHME_FICHIER[chemin]))   # 2026-12-13 : 2,5 rythmes
+                           if chemin in RYTHME_FICHIER else marge)                              # toléraient 77 j pour 31
                 etat = "ok" if age is not None and age <= marge_f else "retard"
             details.append({"fichier": chemin, "etat": etat, "age_jours": age})
             if rang[etat] > rang[pire]:

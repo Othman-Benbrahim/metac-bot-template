@@ -41,7 +41,9 @@ flock 9
     # 2026-12-13 : un fichier suivi modifié hors FICHIERS bloquait le « pull --rebase » (collecte_rss, 10-13/12) ; on le
     # signale et on le remet comme au dépôt (de toute façon, la tâche suivante repart de origin/main)
     RESTE=$(git diff --name-only)
-    [ -n "$RESTE" ] && { echo "modifiés hors FICHIERS, non enregistrés : $(echo $RESTE | tr '\n' ' ')"; git checkout -q -- .; }
+    # code 3 = envoyé, mais des fichiers ont été oubliés : la panne reste visible sans rebloquer l'envoi (relecture du 13/12)
+    HORS=0
+    [ -n "$RESTE" ] && { echo "HORS_FICHIERS (non enregistrés) : $(echo $RESTE | tr '\n' ' ')"; git checkout -q -- .; HORS=1; }
     ENVOYE=0
     for essai in 1 2 3; do
       # 2026-12-04 (briefs : conflit sur registre/bigquery-compteur.json, écrit aussi par le bot sur GitHub) : en cas de
@@ -52,6 +54,7 @@ flock 9
       sleep 20
     done
     [ $ENVOYE = 1 ] && echo "enregistré : $(git log --oneline -1)" || { echo "ÉCHEC de l'envoi au dépôt"; CODE=1; }
+    [ $HORS = 1 ] && [ $CODE = 0 ] && CODE=3
   fi
   echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) fin de $NOM (code $CODE)"
   exit $CODE
