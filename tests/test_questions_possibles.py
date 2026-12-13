@@ -184,6 +184,7 @@ def test_kalshi_premier_passage_puis_nouveaux():
 def test_ligne_sans_cote():
     x = qe.ligne("manifold", 1, "  Will   X happen? ", "2026-12-13T10:00:00", "BINARY")
     assert x == {"plateforme": "manifold", "id": "1", "titre": "Will X happen?", "cree": "2026-12-13", "categorie": "BINARY"}
+    assert qe.ligne("manifold", 1, "t", "2026-12-13", "BINARY", "2027-01-05T00:00:00")["cloture"] == "2027-01-05"
 
 
 class _Rep:

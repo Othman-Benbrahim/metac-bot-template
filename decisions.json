@@ -4,6 +4,14 @@
  "decisions": [
   {
    "date": "2026-12-13",
+   "sujet": "Rendre les questions possibles productives : n°1 dossiers prêts, n°2 taux de base notés hors Metaculus, n°3 angles morts vers la chasse aux sources",
+   "source": "preenregistrements/dossiers-possibles.md (validé à 16 h 43)",
+   "etat": "en_cours",
+   "fait": "n°1 dossiers mécaniques gardés 30 jours (privé) et recherche par mots-clés ; n°1+n°2 banc quotidien sur Manifold (A Gemini, B Gemini + dossiers, C taux de base), issues seules relevées ; n°3 trois angles morts par jour envoyés à la découverte de sources, modèle gratuit seul ; état du banc affiché sur la page des questions possibles",
+   "reste": "verdict n°1 à 100 questions résolues (dossier dans le bot si B gagne, avec relecture indépendante) ; verdict n°2 à 50 (taux de base dans le dossier si C gagne)"
+  },
+  {
+   "date": "2026-12-13",
    "sujet": "Banc des hypothèses d'actualité alimenté par les questions possibles (seuil, calendrier) ; tout le banc sans modèle payant",
    "source": "preenregistrements/hypotheses-actualite.md (ajout du 13/12, 16 h 08)",
    "etat": "en_cours",

@@ -63,9 +63,12 @@ def bruit(titre: str) -> bool:
     return bool(BRUIT.search(titre or ""))
 
 
-def ligne(plateforme: str, ident: str, titre: str, cree: str, categorie: str = "") -> dict:
-    return {"plateforme": plateforme, "id": str(ident), "titre": " ".join(str(titre).split())[:300], "cree": cree[:10],
-            "categorie": categorie}
+def ligne(plateforme: str, ident: str, titre: str, cree: str, categorie: str = "", cloture: str = "") -> dict:
+    x = {"plateforme": plateforme, "id": str(ident), "titre": " ".join(str(titre).split())[:300], "cree": cree[:10],
+         "categorie": categorie}
+    if cloture:                                     # 2026-12-13 : échéance (banc des dossiers prêts)
+        x["cloture"] = cloture[:10]
+    return x
 
 
 def manifold(c, depuis: str) -> list[dict]:
@@ -78,7 +81,9 @@ def manifold(c, depuis: str) -> list[dict]:
         for x in L:
             cree = datetime.fromtimestamp(x["createdTime"] / 1000, timezone.utc).date().isoformat()
             if cree >= depuis and not bruit(x.get("question", "")):
-                out.append(ligne("manifold", x["id"], x.get("question", ""), cree, x.get("outcomeType", "")))
+                fin = (datetime.fromtimestamp(x["closeTime"] / 1000, timezone.utc).date().isoformat()
+                       if isinstance(x.get("closeTime"), (int, float)) and x["closeTime"] < 4e12 else "")
+                out.append(ligne("manifold", x["id"], x.get("question", ""), cree, x.get("outcomeType", ""), fin))
         avant = L[-1]["id"]
         if datetime.fromtimestamp(L[-1]["createdTime"] / 1000, timezone.utc).date().isoformat() < depuis:
             break
@@ -104,7 +109,7 @@ def polymarket(c, depuis: str) -> list[dict]:
                 if cree >= depuis and x["id"] not in vus and not bruit(x.get("title", "")):
                     vus.add(x["id"])
                     tags = ",".join(t.get("label", "") for t in x.get("tags") or [] if isinstance(t, dict))[:120]
-                    out.append(ligne("polymarket", x["id"], x.get("title", ""), cree, tags or tag))
+                    out.append(ligne("polymarket", x["id"], x.get("title", ""), cree, tags or tag, str(x.get("endDate") or "")))
             if str(L[-1].get("createdAt") or "")[:10] < depuis or len(L) < 100:
                 break
     return out

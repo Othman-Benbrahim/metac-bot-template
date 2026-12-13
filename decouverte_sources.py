@@ -208,6 +208,26 @@ def evaluer(arts: list[dict], profils: list[tuple[str, dict]], aujourdhui: date)
                          for a in (couvrants or recents)[:5]]}
 
 
+MAX_POSSIBLES = 3        # 2026-12-13, 16 h 40 (n°3 de l'auteur) : angles morts des questions possibles, par jour
+PEU_ARTICLES = 3
+
+
+def angles_morts(liste: dict, vues: dict, maxi: int = MAX_POSSIBLES) -> list[dict]:
+    """Possibles de la liste du jour presque absents de nos sources (moins de 3 articles en 17 jours) : traités comme
+    des questions pour chercher des sources AVANT que la vraie question arrive ; jamais examinés d'abord."""
+    out = []
+    for p in liste.get("possibles") or []:
+        n = p.get("articles_17j")
+        if n is None or n >= PEU_ARTICLES:
+            continue
+        titre = f"{p['nom']} — {(p.get('tournures') or [''])[0]}".strip(" —")
+        out.append({"titre": titre[:300], "fin": p.get("jusquau"), "acteurs": [],
+                    "sources": [p["source_resolution"]] if p.get("source_resolution") else [],
+                    "mots": p.get("mots") or [], "origine": "question possible (angle mort)"})
+    out.sort(key=lambda q: vues.get(ri.norme(q["titre"]), ""))
+    return out[:maxi]
+
+
 def principal(client=None, aujourdhui: date | None = None) -> dict:
     import httpx
     import recherche_question as rq
@@ -235,14 +255,23 @@ def principal(client=None, aujourdhui: date | None = None) -> dict:
     vues = _lire(ROTATION, {})
     qs = sorted(qs, key=lambda q: (vues.get(ri.norme(q.get("titre", "")), ""), not sans_resultat(q),
                                    str(q.get("fin") or "")))[:MAX_QUESTIONS]
-    for q in qs:
+    # 2026-12-13 (n°3) : angles morts des questions possibles, en plus des questions du bot, par le seul modèle gratuit
+    fp = sorted(Path("registre/questions-possibles").glob("20*.json"))
+    am = angles_morts(_lire(fp[-1], {}) if fp else {}, vues)
+    for q in qs + am:
         vues[ri.norme(q.get("titre", ""))] = auj.isoformat()
+    import os
+
     import decouverte_ia as dia
     compteur = dia.Compteur()
     if dia.ordre_modeles():                       # 2026-12-06, 9 h 53 : l'IA cherche et juge ; la méthode mécanique
         candidates = []                           # ci-dessous ne sert plus qu'en secours (aucun modèle disponible)
         for q in qs:
             for x in dia.candidats_question(client, q, deja | {y["domaine"] for y in candidates}, auj, compteur):
+                candidates.append(x)
+        gratuit = dict(os.environ, DECOUVERTE_MODELES="gemini/gemini-2.5-flash")
+        for q in am:
+            for x in dia.candidats_question(client, q, deja | {y["domaine"] for y in candidates}, auj, compteur, env=gratuit):
                 candidates.append(x)
         if compteur.modeles and not any(" : " not in m for m in compteur.modeles):
             candidates = None                     # aucune réponse d'IA : secours mécanique

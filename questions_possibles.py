@@ -461,6 +461,9 @@ def principal(argv: list[str]) -> int:
         import recherche_index as ri
         prive = {"date": auj.isoformat(), "pistes": {p["id"]: pistes.get(" ".join(p["mots"]), []) for p in L["possibles"]}}
         (ri.INDEX.parent / "possibles-pistes.json").write_text(json.dumps(prive, ensure_ascii=False), encoding="utf-8")
+        # 2026-12-13, 16 h 40 (n°1 de l'auteur) : dossiers prêts, gardés 30 jours (fichier privé du serveur)
+        import dossiers_possibles as dp
+        dp.ecrire(dp.mettre_a_jour(dp.lire(), L, prive["pistes"], series, auj), auj)
     listes = _listes()
     B = bilan_comparaison(listes, externes, auj)
     (DOSSIER / "comparaison.json").write_text(json.dumps({"date": auj.isoformat(), **B}, ensure_ascii=False, indent=1),

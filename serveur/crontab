@@ -118,6 +118,8 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 51 3 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh briques_recherche
 # 2026-12-13 (proposition n°1 de l'auteur) : questions posées hors Metaculus, avant la liste des questions possibles.
 13 3 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh questions_externes
+# 2026-12-13 : banc des dossiers prêts (après la liste des questions possibles de la tâche briques_recherche).
+37 4 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh banc_dossiers
 # 2026-12-05 : boucle des notes de la page de recherche, chaque lundi (fichiers privés, sauvegardés sur Hugging Face).
 27 4 * * 1    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh recherche_hebdo
 # 2026-12-05 : titres traduits en français par MyMemory (gratuit, 45 000 caractères par jour au plus), dix minutes après l'index.

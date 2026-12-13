@@ -108,7 +108,7 @@ def demander(messages: list[dict], compteur: Compteur, appel=None, env=None) -> 
     return None
 
 
-def proposer(q: dict, compteur: Compteur, appel=None) -> dict:
+def proposer(q: dict, compteur: Compteur, appel=None, env=None) -> dict:
     """{"sources": [{site, type, pourquoi}], "recherches": [...]} (vide si aucune IA ne répond)."""
     texte = (f"Question : {q.get('titre', '')}\nÉchéance : {q.get('fin') or 'non précisée'}\n"
              f"Acteurs : {', '.join((q.get('acteurs') or [])[:6]) or 'non précisés'}\n"
@@ -116,13 +116,13 @@ def proposer(q: dict, compteur: Compteur, appel=None) -> dict:
              f"Donne jusqu'à {MAX_IA} sources (domaine du site) et 2 recherches web courtes pour en trouver d'autres. "
              'Format : {"sources": [{"site": "exemple.org", "type": "officiel|specialise|donnees", '
              '"pourquoi": "une phrase"}], "recherches": ["…", "…"]}')
-    d = demander([{"role": "system", "content": REGLES}, {"role": "user", "content": texte}], compteur, appel) or {}
+    d = demander([{"role": "system", "content": REGLES}, {"role": "user", "content": texte}], compteur, appel, env) or {}
     sources = [s for s in d.get("sources") or [] if isinstance(s, dict) and s.get("site")][:MAX_IA]
     recherches = [str(r)[:200] for r in d.get("recherches") or [] if str(r).strip()][:2]
     return {"sources": sources, "recherches": recherches}
 
 
-def juger(q: dict, candidats: list[dict], compteur: Compteur, appel=None) -> dict[str, dict]:
+def juger(q: dict, candidats: list[dict], compteur: Compteur, appel=None, env=None) -> dict[str, dict]:
     """domaine → {"note": 0-3, "pourquoi": …} ; les titres ne servent qu'à cet appel."""
     if not candidats:
         return {}
@@ -133,7 +133,7 @@ def juger(q: dict, candidats: list[dict], compteur: Compteur, appel=None) -> dic
              "Pour chaque site, note de 0 à 3 : ce flux aidera-t-il à trancher cette question d'ici son échéance ? "
              "(0 = sans rapport, 1 = rapport lointain, 2 = utile, 3 = très utile ou source qui tranchera). "
              'Format : {"notes": [{"site": "exemple.org", "note": 2, "pourquoi": "une phrase"}]}')
-    d = demander([{"role": "system", "content": REGLES}, {"role": "user", "content": texte}], compteur, appel) or {}
+    d = demander([{"role": "system", "content": REGLES}, {"role": "user", "content": texte}], compteur, appel, env) or {}
     out = {}
     for n in d.get("notes") or []:
         try:
@@ -156,11 +156,11 @@ def domaines_keenable(recherches: list[str], jour: str, chercher=None) -> list[s
 
 
 def candidats_question(client, q: dict, deja: set, auj: date, compteur: Compteur, appel=None, chercher=None,
-                       trouver_flux=None) -> list[dict]:
+                       trouver_flux=None, env=None) -> list[dict]:
     """Propositions (format de sources-proposees.json) pour une question."""
     import decouverte_sources as ds
     trouver_flux = trouver_flux or ds.trouver_flux
-    p = proposer(q, compteur, appel)
+    p = proposer(q, compteur, appel, env)
     e = compteur.etapes
     pistes = [(s["site"], "IA", str(s.get("type") or ""), str(s.get("pourquoi") or "")[:300]) for s in p["sources"]]
     e["proposes_ia"] += len(pistes)
@@ -198,7 +198,7 @@ def candidats_question(client, q: dict, deja: set, auj: date, compteur: Compteur
         candidats.append({"domaine": d, "flux": url, "arts": recents, "origine": origine, "genre": genre, "raison": raison})
         if len(candidats) >= MAX_CANDIDATS:
             break
-    notes = juger(q, candidats, compteur, appel)
+    notes = juger(q, candidats, compteur, appel, env)
     out = []
     for c in candidats:
         n = notes.get(c["domaine"])
