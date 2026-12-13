@@ -8,7 +8,7 @@
    "source": "claude/plan-brief-visible-invisible-2026-11-27.md",
    "etat": "en_cours",
    "fait": "couches.py en service (nuage, 3 détecteurs, classement en ombre) ; décisions du 12/12 : pas de places réservées, comparer avant de basculer",
-   "reste": "lire l'essai briefs-classement le 27/12 (rappel) ; corriger le décalage de jours de couches.traites (défaut noté le 12/12)"
+   "reste": "lire l'essai briefs-classement le 27/12 (rappel) ; décalage de jours de couches.traites corrigé le 13/12 (rapprochement sur les briefs de J à J+2) : le recouvrement reste faible (2 sur 304), ce n'était donc pas le décalage"
   },
   {
    "date": "2026-12-02",
@@ -56,7 +56,7 @@
    "source": "claude/plan-briques-manuelles-lettres-2026-12-06.md",
    "etat": "en_cours",
    "fait": "onglet Briques, catégories nocturnes, propositions vérifiées, lettres en service",
-   "reste": "archivage ForecastBench (piste 6) puis familles élargies ; mécanismes par induction (à valider par l'auteur)"
+   "reste": "archivage ForecastBench déjà en service depuis le 6/12 ; reste : mécanismes par induction, à proposer à l'auteur"
   },
   {
    "date": "2026-12-09",
@@ -136,7 +136,7 @@
    "source": "mémoire du projet",
    "etat": "en_cours",
    "fait": "Haiku 5.5 en secours derrière Azure (bot, juge, relais des modèles gratuits), vérifié sur le serveur",
-   "reste": "à la réception de la clé OVH : secret, copie sur le serveur, sonde ; apprendre au compteur le prix de Haiku 5.5"
+   "reste": "à la réception de la clé OVH : secret, copie sur le serveur, sonde ; prix de Haiku 5.5 inscrit dans le compteur le 13/12"
   },
   {
    "date": "2026-12-13",

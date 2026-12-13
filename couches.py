@@ -252,6 +252,36 @@ def classement(rows_jour: list[dict], ouverts: set, deja: set[str], et: dict, n:
 
 # ---------- principal ----------
 
+def rapprocher_briefs(jour: str, f: Path | None = None, recul: int = 3) -> int:
+    """2026-12-13 (défaut noté le 12/12) : les articles du jour J sont rédigés par le téléphone le matin de J+1, après le
+    passage de couches.py (nuit de J+1, 1 h 53 UTC). Comparés aux briefs du seul jour J, ils ne s'y trouvaient jamais.
+    Ici, pour les `recul` derniers jours d'articles, « dans_les_briefs » est recalculé sur les briefs de J, J+1 et J+2
+    (par lien). Rend le nombre de lignes changées."""
+    f = f or JOURNAL_CLASSEMENT
+    try:
+        lignes = [json.loads(l) for l in f.read_text(encoding="utf-8").splitlines() if l.strip()]
+    except (OSError, ValueError):
+        return 0
+    j = date.fromisoformat(jour)
+    jours = {(j - timedelta(days=k)).isoformat() for k in range(0, recul)}
+    vus: dict[str, set[str]] = {}
+    change = 0
+    for x in lignes:
+        d = x.get("jour")
+        if d not in jours or "lien" not in x:
+            continue
+        if d not in vus:
+            d0 = date.fromisoformat(d)
+            vus[d] = set().union(*(traites((d0 + timedelta(days=k)).isoformat()) for k in range(0, 3)))
+        v = x["lien"] in vus[d]
+        if x.get("dans_les_briefs") != v:
+            x["dans_les_briefs"] = v
+            change += 1
+    if change:
+        f.write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in lignes), encoding="utf-8")
+    return change
+
+
 def _ajouter_journal(f: Path, lignes: list[dict], jour: str) -> None:
     deja = set()
     try:
@@ -327,6 +357,10 @@ def principal(argv=None) -> int:
     SORTIE.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
     _ajouter_journal(JOURNAL_ALERTES, [{**x, "remonte": False} for x in alertes], a.jour)
     _ajouter_journal(JOURNAL_CLASSEMENT, [{**x, "dans_les_briefs": x["lien"] in visibles} for x in ombre], a.jour)
+    try:
+        rapprocher_briefs(a.jour)                       # 2026-12-13 : briefs rédigés après ce passage
+    except Exception as e:
+        print(f"rapprochement des briefs impossible : {type(e).__name__}")
     try:
         prefixer_file_telephone(ombre)
     except Exception as e:                                        # l'essai ne doit jamais casser la couche

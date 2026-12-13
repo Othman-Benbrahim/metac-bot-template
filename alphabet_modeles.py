@@ -358,6 +358,25 @@ SECOURS_OVH = {"principal": "ovh/gpt-oss-120b", "petit": "ovh/gpt-oss-120b",
 # OVH, devant OpenRouter ; principal et petit rôle seulement (le contradicteur reste d'une autre famille).
 # ALPHABET_SECOURS_ANTHROPIC change le modèle ; « 0 » l'éteint.
 SECOURS_ANTHROPIC = "anthropic/claude-haiku-5-5"
+# Prix officiel d'Anthropic (2026-12-13, docs : 0,10 $ et 0,50 $ par million de jetons d'entrée et de sortie, requêtes
+# de moins de 100 000 jetons). Le litellm du serveur ne connaissait pas ce modèle et ne comptait pas sa dépense.
+PRIX_HAIKU_5_5 = {"input_cost_per_token": 0.10e-6, "output_cost_per_token": 0.50e-6,
+                  "litellm_provider": "anthropic", "mode": "chat", "max_input_tokens": 200000, "max_output_tokens": 64000}
+
+
+def enregistrer_prix(litellm_mod=None) -> bool:
+    """Inscrit le prix de Haiku 5.5 dans litellm s'il ne le connaît pas. Rend True si l'inscription a été faite."""
+    try:
+        lm = litellm_mod or __import__("litellm")
+        if any(k in lm.model_cost for k in ("claude-haiku-5-5", "anthropic/claude-haiku-5-5")):
+            return False
+        lm.register_model({"claude-haiku-5-5": dict(PRIX_HAIKU_5_5), "anthropic/claude-haiku-5-5": dict(PRIX_HAIKU_5_5)})
+        return True
+    except Exception:
+        return False
+
+
+enregistrer_prix()
 
 
 def suite_role(role: str, env=os.environ) -> list[str]:

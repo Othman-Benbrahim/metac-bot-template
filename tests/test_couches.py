@@ -87,3 +87,18 @@ def test_essai_briefs_classement_en_tete_de_file(tmp_path, monkeypatch):
     assert couches.prefixer_file_telephone(ombre, f) == 0           # une seule fois par file
     f.write_text(_json.dumps({"jour": "2026-12-27", "articles": []}), encoding="utf-8")
     assert couches.prefixer_file_telephone(ombre, f) == 0           # hors des nuits de l'essai
+
+
+def test_rapprocher_briefs_jours_suivants(tmp_path, monkeypatch):
+    import json
+    import couches
+    j = tmp_path / "classement.jsonl"
+    j.write_text("".join(json.dumps(x) + "\n" for x in [
+        {"jour": "2026-12-11", "cle": "a", "lien": "u1", "dans_les_briefs": False},
+        {"jour": "2026-12-11", "cle": "b", "lien": "u2", "dans_les_briefs": False},
+        {"jour": "2026-12-01", "cle": "c", "lien": "u3", "dans_les_briefs": False}]))
+    briefs = {"2026-12-12": {"u1"}, "2026-12-01": {"u3"}}
+    monkeypatch.setattr(couches, "traites", lambda d: briefs.get(d, set()))
+    assert couches.rapprocher_briefs("2026-12-12", j) == 1
+    L = [json.loads(l) for l in j.read_text().splitlines()]
+    assert [x["dans_les_briefs"] for x in L] == [True, False, False]       # le vieux jour n'est pas touché

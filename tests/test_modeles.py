@@ -277,3 +277,11 @@ def test_secours_anthropic_temporaire():
     assert am.SECOURS_ANTHROPIC not in am.suite_role("principal", {**env, "ALPHABET_SECOURS_ANTHROPIC": "0"})
     m, kw = am.adapter(am.SECOURS_ANTHROPIC, {"temperature": 0.2, "top_p": 1}, env)
     assert m == "anthropic/claude-haiku-5-5" and "top_p" not in kw
+
+
+def test_prix_haiku_inscrit_si_absent():
+    from types import SimpleNamespace
+    inscrit = {}
+    faux = SimpleNamespace(model_cost={}, register_model=lambda d: inscrit.update(d))
+    assert am.enregistrer_prix(faux) is True and inscrit["claude-haiku-5-5"]["output_cost_per_token"] == 0.5e-6
+    assert am.enregistrer_prix(SimpleNamespace(model_cost={"claude-haiku-5-5": {}}, register_model=None)) is False
