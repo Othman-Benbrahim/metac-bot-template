@@ -1145,6 +1145,44 @@ async def front_ukraine(localite: str | None = None, latitude: float | None = No
                    biais="carte d'un projet ukrainien (DeepState) ; aucun autre producteur indépendant")
 
 
+# 2026-12-13 (demande de l'auteur : « à quoi va servir cette série ? Si elle n'a pas de rôle, il faut lui en trouver
+# un ») : les séries branchées sur la carte deviennent lisibles par le bot, bornées à la date d'information.
+async def fossiles_russes(groupe: str = "total", avant: date | None = None) -> dict:
+    """Paiements quotidiens pour les combustibles fossiles russes, en euros, depuis le 24/02/2022 (Russia Fossil Tracker,
+    CREA ; registre/reserve/crea.csv, collecté chaque semaine). Instantané du jour : estimations révisables après coup."""
+    import adaptateurs_sources_reserve as asr
+    g = str(groupe or "total").strip().lower()
+    pts = [{"date": j, "valeur": round(v / 1e6, 2)} for j, v in asr.reserve(Path("registre"), "crea", f"eur_{g}")]
+    return _releve("Russia Fossil Tracker (CREA)", f"paiements pour les fossiles russes, {g}, millions d'euros par jour",
+                   "https://russiafossiltracker.com/", pts, avant, retard=2,
+                   biais="estimations du CREA (flux de navires et prix) ; instantané du jour, sans millésime")
+
+
+async def acled_pays(pays: str, mesure: str = "violence", avant: date | None = None) -> dict:
+    """ACLED agrégé (compte de l'auteur, serveur seulement) : par semaine, événements de violence politique,
+    manifestations ou morts, pour un pays ou plusieurs (« A+B », noms anglais d'ACLED). Vide hors du serveur."""
+    import adaptateurs_sources_acled as aac
+    alias = {"violence": "violence", "events": "violence", "political violence": "violence", "manifestations": "manifestations",
+             "demonstrations": "manifestations", "protests": "manifestations", "morts": "morts", "fatalities": "morts",
+             "deaths": "morts"}
+    m = alias.get(str(mesure or "violence").strip().lower())
+    if m is None:
+        return _releve("ACLED", f"mesure inconnue : {mesure}", "https://acleddata.com/", [], avant)
+    p = ("+".join(pays) if isinstance(pays, (list, tuple)) else str(pays or "")).replace(" ", "_")
+    pts = [{"date": j, "valeur": v} for j, v in aac.acled(Path("registre"), p, m)]
+    return _releve("ACLED (données agrégées, compte de l'auteur)", f"{m} par semaine, {pays}",
+                   "https://acleddata.com/", pts, avant, retard=21,
+                   biais="instantané du jour : ACLED corrige ses données après coup ; semaine datée du samedi")
+
+
+async def conteneurs_singapour(avant: date | None = None) -> dict:
+    """Trafic mensuel de conteneurs du port de Singapour, milliers d'EVP, depuis 1995 (MPA, data.gov.sg)."""
+    import adaptateurs_sources_reserve as asr
+    pts = [{"date": j, "valeur": v} for j, v in asr.reserve(Path("registre"), "conteneurs_sg", "teu_SG")]
+    return _releve("MPA Singapour (data.gov.sg)", "trafic de conteneurs du port de Singapour, milliers d'EVP par mois",
+                   "https://data.gov.sg/", pts, avant, retard=60)          # mois daté du 1er, publié le mois suivant
+
+
 async def coupures_internet(pays: str, debut: str = "2022-01-01", avant: date | None = None) -> dict:
     """Alertes de coupure d'Internet par pays (IODA, Georgia Tech ; usage de recherche) : une alerte « critical » est
     un événement daté. Les jours de plusieurs alertes comptent une fois."""
@@ -1448,6 +1486,19 @@ CATALOGUE: dict[str, dict] = {
     "ecosystemes": {"fn": ecosystemes, "nature": "evenements", "comptable": True,
                     "params": '{"registre": "npmjs.org|pypi.org|crates.io|…", "paquet": "nom exact"}',
                     "pour": "versions publiées d'un logiciel open source (dates de sortie)"},
+    "fossiles_russes": {"fn": fossiles_russes, "nature": "flux", "comptable": True,
+                        "params": '{"groupe": "total | oil | gas | coal"}',
+                        "pour": "recettes de la Russie tirées des combustibles fossiles, euros par jour depuis février 2022 "
+                                "(CREA) : sanctions, plafond de prix, économie de guerre russe"},
+    "acled_pays": {"fn": acled_pays, "nature": "flux", "comptable": True,
+                   "fichier": str(Path.home() / "donnees" / "acled" / "series.csv"),
+                   "params": '{"pays": "nom anglais d\'ACLED, ex. Sudan, Democratic Republic of Congo ; plusieurs : A+B", '
+                             '"mesure": "violence | manifestations | morts"}',
+                   "pour": "conflits et manifestations par pays et par semaine depuis 1997 (ACLED) : questions sur un nombre "
+                           "d'événements ou de morts, une escalade, des protestations"},
+    "conteneurs_singapour": {"fn": conteneurs_singapour, "nature": "flux", "comptable": True, "params": "{}",
+                             "pour": "trafic mensuel de conteneurs du port de Singapour depuis 1995 (commerce mondial, "
+                                     "détroits, chaînes d'approvisionnement)"},
     "epoch_modeles": {"fn": epoch_modeles, "nature": "evenements", "comptable": True,
                       "params": '{"organisation": "facultatif, ex. OpenAI", "domaine": "facultatif, ex. Language", '
                                 '"pays": "facultatif", "frontiere": true, "calcul_min": 1e25, "mesure": "sorties|calcul"}',
@@ -1520,6 +1571,8 @@ def catalogue_texte(env=os.environ) -> str:
     for nom, c in CATALOGUE.items():
         if c.get("cle") and not env.get(c["cle"]):
             continue                                        # sans sa clé, la source n'est pas proposée
+        if c.get("fichier") and not Path(c["fichier"]).exists():
+            continue                                        # données gardées sur le serveur : absentes ailleurs
         lignes.append(f"- {nom}{' (comptable)' if c['comptable'] else ''} : {c['pour']}. Paramètres : {c['params']}")
     return "\n".join(lignes)
 

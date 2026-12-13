@@ -141,12 +141,24 @@ def jour_semaine(x: str) -> str | None:
         return None
 
 
+def derniers_fichiers(dossier: Path = DOSSIER) -> list[Path]:
+    """Le fichier le plus récent de chaque région (date « up_to_week_of-AAAA-MM-JJ » du nom) : sans cela, les semaines
+    communes à deux téléchargements successifs seraient comptées deux fois (relecture du 13/12)."""
+    par_region: dict[str, tuple[str, Path]] = {}
+    for f in dossier.glob("*aggregated_data*.xlsx"):
+        m = re.search(r"^(.*?)_aggregated_data.*?(\d{4}-\d{2}-\d{2})", f.name)
+        region, d = (m.group(1), m.group(2)) if m else (f.name, "")
+        if region not in par_region or d > par_region[region][0]:
+            par_region[region] = (d, f)
+    return sorted(f for _, f in par_region.values())
+
+
 def series(dossier: Path = DOSSIER) -> dict:
     """Fichiers régionaux (semaine × province) → séries par pays et semaine : événements de violence politique,
     manifestations, morts. Écrit dossier/series.csv (serveur seulement)."""
     import csv
     S: dict[tuple[str, str], list[float]] = {}
-    for f in sorted(dossier.glob("*aggregated_data*.xlsx")):
+    for f in derniers_fichiers(dossier):
         tete = None
         for l in lignes_xlsx(f):
             if tete is None:

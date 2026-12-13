@@ -145,6 +145,14 @@
    "etat": "en_cours",
    "fait": "coupures d'internet (IODA) et conteneurs de Singapour (382 mois) branchés ; ACLED agrégé avec le compte de l'auteur (jeton OAuth, robots.txt respecté), serveur seulement, chaque mardi ; branché sur 7 compartiments (Sahel, Grands Lacs, Inde-Pakistan, Afghanistan-Pakistan, Ormuz force, Gaza, front ukrainien) ; pétrole russe : paiements quotidiens du Russia Fossil Tracker (CREA, depuis 02/2022) sur Économie de guerre russe",
    "reste": "vérifier les séries ACLED sur le serveur et lire le lot d'hypothèses du dimanche 20/12"
+  },
+  {
+   "date": "2026-12-13",
+   "sujet": "Donner un rôle aux séries de la carte : le bot peut les lire",
+   "source": "alphabet_puits.py",
+   "etat": "fait",
+   "fait": "trois sources ajoutées au catalogue du bot (fossiles russes CREA, ACLED par pays, conteneurs de Singapour), bornées à la date d'information avec retard de publication ; relecture indépendante",
+   "reste": ""
   }
  ]
 }
