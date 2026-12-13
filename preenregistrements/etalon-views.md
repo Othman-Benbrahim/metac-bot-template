@@ -34,3 +34,12 @@ Règle de l'auteur : VIEWS sert d'étalon, jamais d'entrée (2026-12-12).
 ## Limites dites d'avance
 - Nos variables viennent de l'UCDP définitif, VIEWS travaillait sur des chiffres provisoires : léger avantage pour nous.
 - Les publications VIEWS changent de modèle (fatalities001, 002, 003) au fil du temps ; on prend ce qui était publié.
+
+## Amendement validé par l'auteur le 2026-12-13 à 18 h 43 (option a)
+Le premier passage (16 h 57 UTC) a pris pour vérité le total UCDP (violence d'État, entre groupes armés et contre les
+civils : colonne « somme »), alors que ce préenregistrement vise la violence d'État, cible de VIEWS. Ce passage n'est pas
+le calcul validé : il ne compte pas comme verdict (gardé, marqué invalide, dans registre/banc-views-invalide-total.json).
+Nouveau passage unique : vérité = violence d'État seule (UCDP catégorie 1, colonne « somme_categorie_1 ») ; la brique
+garde ses variables (calculées sur le total, comme la brique en ombre) mais est réapprise pour prévoir cette même cible ;
+la persistance et la matrice portent aussi sur cette cible. Tout le reste est inchangé (mois, pays, seuil de verdict,
+rééchantillonnage).

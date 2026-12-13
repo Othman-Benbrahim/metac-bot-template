@@ -27,3 +27,12 @@ def test_intervalle_et_verdict():
     assert m < 0 and lo <= m <= hi and hi < 0.001
     assert bv.verdict(-0.001) == "meilleure" and bv.verdict(0.001) == "tient la route" and bv.verdict(0.01) == "ne tient pas"
     assert bv.mois_str(2024 * 12 + 5) == "2024-06"
+
+
+def test_morts_etat_categorie_1(tmp_path, monkeypatch):
+    f = tmp_path / "u.csv"
+    f.write_text("iso3,mois,source,somme,somme_categorie_1\nSYR,2024-06,historique,100,30\nSYR,2024-06,mois,500,500\n"
+                 "MLI,2024-07,historique,40,0\n", encoding="utf-8")
+    monkeypatch.setattr(bv.bc, "UCDP", f)
+    E = bv.morts_etat()
+    assert E == {("SYR", 2024 * 12 + 5): 30.0, ("MLI", 2024 * 12 + 6): 0.0}

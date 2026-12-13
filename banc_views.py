@@ -34,6 +34,17 @@ def mois_str(i: int) -> str:
     return f"{i // 12}-{i % 12 + 1:02d}"
 
 
+def morts_etat() -> dict:
+    """Violence d'État seule (UCDP catégorie 1, « state-based ») par (pays ISO3, indice de mois) : la cible de VIEWS
+    (amendement du 2026-12-13, 18 h 43, option a)."""
+    out = {}
+    for r in csv.DictReader(bc.UCDP.open(encoding="utf-8")):
+        if r["source"] == "historique":
+            k = (r["iso3"], bc.mois_index(r["mois"]))
+            out[k] = out.get(k, 0.0) + float(r["somme_categorie_1"] or 0)
+    return out
+
+
 def choisir_publications(pubs: list[dict]) -> dict[str, dict]:
     """Mois des dernières données → publication ; à égalité, la plus récemment sortie."""
     out = {}
@@ -87,9 +98,13 @@ def main() -> int:
     pubs = choisir_publications(json.loads((VIEWS / "publications.json").read_text(encoding="utf-8")))
     pays, morts, voisins = bc.charger()
     lignes = bc.panneau(pays, morts, voisins)
-    X = np.array([l[2] for l in lignes]); y = np.array([l[3] for l in lignes])
+    X = np.array([l[2] for l in lignes])
     t = np.array([l[1] for l in lignes]); st = np.array([l[4] for l in lignes])
-    pers = np.array([float(l[5]) for l in lignes]); onset = np.array([l[6] for l in lignes])
+    onset = np.array([l[6] for l in lignes])
+    # amendement (option a) : cible et persistance sur la violence d'État seule ; variables inchangées (total)
+    E = morts_etat()
+    y = np.array([int(E.get((l[0], l[1] + 1), 0.0) >= bc.SEUIL) for l in lignes])
+    pers = np.array([float(E.get((l[0], l[1]), 0.0) >= bc.SEUIL) for l in lignes])
     pl = np.array([l[0] for l in lignes])
     R = []                                             # (pays, cible, y, brique, views, matrice, persistance, déclenchement)
     manquants = []
@@ -121,7 +136,8 @@ def main() -> int:
         par_pays.setdefault(r[0], []).append((r[3] - r[2]) ** 2 - (r[4] - r[2]) ** 2)
     m, bas, haut = intervalle(par_pays)
     D = [r for r in R if r[7]]
-    out = {"preenregistrement": "preenregistrements/etalon-views.md",
+    out = {"preenregistrement": "preenregistrements/etalon-views.md (amendement du 2026-12-13, 18 h 43, option a)",
+           "cible": "au moins 25 morts de violence d'État (UCDP catégorie 1) au mois T",
            "calcule": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
            "pays_mois": len(R), "pays": len(par_pays), "mois": len({r[1] for r in R}), "positifs": int(sum(yy)),
            "mois_sans_publication": sorted(set(manquants)),
