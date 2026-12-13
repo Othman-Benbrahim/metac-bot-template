@@ -26,3 +26,8 @@
 - [man-arrested-for-allegedly-hoisting-nationalist-party-flags](man-arrested-for-allegedly-hoisting-nationalist-party-flags.md) (telephone/Qwen3-14B-Q4_0)
 - [ctd-claims-3-ttp-terrorists-planning-to-target-sensitive-ins](ctd-claims-3-ttp-terrorists-planning-to-target-sensitive-ins.md) (telephone/Qwen3-14B-Q4_0)
 - [belgiums-prime-minister-resigns-after-failing-to-break-budge](belgiums-prime-minister-resigns-after-failing-to-break-budge.md) (telephone/Qwen3-14B-Q4_0)
+- [bangladesh-hopeful-of-hostage-release-as-talks-with-insurgen](bangladesh-hopeful-of-hostage-release-as-talks-with-insurgen.md) (telephone/Qwen3-14B-Q4_0)
+- [israel-la-poursuite-de-la-colonisation-pourrait-fragiliser-l](israel-la-poursuite-de-la-colonisation-pourrait-fragiliser-l.md) (telephone/Qwen3-14B-Q4_0)
+- [etats-unis-chine-un-diner-entre-trump-et-xi-jinping-pour-con](etats-unis-chine-un-diner-entre-trump-et-xi-jinping-pour-con.md) (telephone/Qwen3-14B-Q4_0)
+- [belgique-le-roi-philippe-accepte-la-demission-du-gouvernemen](belgique-le-roi-philippe-accepte-la-demission-du-gouvernemen.md) (telephone/Qwen3-14B-Q4_0)
+- [israel-eisenkot-veut-mettre-au-pas-les-colons-violents-netan](israel-eisenkot-veut-mettre-au-pas-les-colons-violents-netan.md) (telephone/Qwen3-14B-Q4_0)
