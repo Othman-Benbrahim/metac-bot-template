@@ -8,10 +8,11 @@ import tension_acled as t
 def test_cran_seuils():
     passe = [2.0] * 52                      # 8 par fenêtre de 4 semaines
     assert t.cran([2, 2, 2, 2], passe) == 0
-    assert t.cran([3, 3, 3, 3], passe) == 1   # (12+1)/9 = 1,44
-    assert t.cran([5, 4, 4, 4], passe) == 2   # 18/9 = 2
+    assert t.cran([4, 4, 3, 3], passe) == 1   # 14 : (14+1)/9 = 1,67, hausse de 6
+    assert t.cran([5, 5, 4, 4], passe) == 2   # 18 : 19/9 = 2,1
     assert t.cran([10, 10, 10, 10], passe) == 3
-    assert t.cran([1, 1, 1, 1], [0.0] * 52) == 0   # moins de 5 événements
+    assert t.cran([3, 3, 3, 3], passe) == 0   # hausse de 4 seulement
+    assert t.cran([2, 2, 2, 2], [0.0] * 52) == 0   # moins de 10 événements, même partant de zéro
     assert t.cran([5, 5, 5, 5], [2.0] * 10) is None
 
 

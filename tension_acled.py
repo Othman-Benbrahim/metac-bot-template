@@ -11,7 +11,8 @@ https://acleddata.com/attributionpolicy). D'où :
 
 Cran : r = (événements de violence politique des 4 semaines récentes + 1)
            / (moyenne des fenêtres de 4 semaines des 52 semaines d'avant + 1)
-  0 « stable ou en baisse » (r < 1,25, ou moins de 5 événements sur les 4 semaines)
+  0 « stable ou en baisse » (r < 1,25, ou moins de 10 événements sur les 4 semaines, ou moins de 5 de plus que la
+    moyenne : premier passage du 13/12, de petits nombres donnaient de fausses « fortes hausses »)
   1 « hausse légère » (1,25 ≤ r < 1,75)   2 « hausse marquée » (1,75 ≤ r < 2,5)   3 « forte hausse » (r ≥ 2,5)
 Relecture indépendante du 13/12, appliquée :
   - la semaine la plus récente est laissée de côté (ACLED complète ses dernières semaines après coup) ;
@@ -32,7 +33,9 @@ from pathlib import Path
 
 DOSSIER = Path.home() / "donnees" / "acled"
 SORTIE = Path("registre") / "acled-tension.json"
-SEMAINES_RECENTES, SEMAINES_PASSE, MIN_EVENEMENTS, SEMAINES_ECARTEES = 4, 52, 5, 1
+SEMAINES_RECENTES, SEMAINES_PASSE, MIN_EVENEMENTS, SEMAINES_ECARTEES = 4, 52, 10, 1
+HAUSSE_MIN = 5   # 2026-12-13, premier passage : sans hausse absolue, un pays presque calme passait en « forte hausse »
+                 # pour quelques événements (Oman, Moldavie…) ; il faut au moins 10 événements et 5 de plus qu'à l'habitude
 SEUILS = (1.25, 1.75, 2.5)
 CRANS = ("stable ou en baisse", "hausse légère", "hausse marquée", "forte hausse")
 MOIS_EN = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
@@ -47,7 +50,10 @@ def cran(recent: list[float], passe: list[float]) -> int | None:
     if n < MIN_EVENEMENTS:
         return 0
     fenetres = [sum(passe[i:i + SEMAINES_RECENTES]) for i in range(0, len(passe) - SEMAINES_RECENTES + 1)]
-    r = (n + 1) / (sum(fenetres) / len(fenetres) + 1)
+    m = sum(fenetres) / len(fenetres)
+    if n - m < HAUSSE_MIN:
+        return 0
+    r = (n + 1) / (m + 1)
     return sum(r >= s for s in SEUILS)
 
 
