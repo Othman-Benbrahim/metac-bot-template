@@ -69,3 +69,26 @@ def test_verifier_source_choisit_dans_la_recherche():
                               demander=lambda m, c: None, verifier=lambda u: None)
     assert not rien["piste_exploitable"] and rien["url"] == ""
     assert "aucune sûre (aucun résultat de recherche)" in ha.texte_propositions("2026-12-13", [{**rien, "sujet": "x"}])
+
+
+def test_sujets_venus_des_questions_possibles(tmp_path):
+    """Ajout validé par l'auteur le 2026-12-13 à 16 h 08 : seuil (nouveaux épisodes, 7 jours) et calendrier (dernière liste)."""
+    import json
+    from datetime import date
+
+    import hypotheses_actualite as ha
+
+    def liste(jour, possibles):
+        (tmp_path / f"{jour}.json").write_text(json.dumps({"date": jour, "possibles": possibles}), encoding="utf-8")
+    liste("2026-12-01", [{"mecanisme": "seuil", "nouveau": True, "compartiment": "f:vieux", "nom": "Vieux", "mots": []}])
+    liste("2026-12-10", [{"mecanisme": "seuil", "nouveau": True, "compartiment": "f:a", "nom": "A", "mots": ["x"]},
+                         {"mecanisme": "seuil", "nouveau": False, "compartiment": "f:b", "nom": "B", "mots": []},
+                         {"mecanisme": "calendrier", "id": "moment:old", "nom": "Ancien", "mots": []}])
+    liste("2026-12-12", [{"mecanisme": "seuil", "nouveau": True, "compartiment": "f:a", "nom": "A", "mots": ["x"]},
+                         {"mecanisme": "attention", "id": "e:1", "nom": "Pic", "mots": []},
+                         {"mecanisme": "calendrier", "id": "moment:fed", "nom": "FOMC", "mots": ["FOMC"],
+                          "famille": "Banque centrale", "jusquau": "2026-12-17"}])
+    S = ha.sujets_possibles(date(2026, 12, 13), tmp_path)
+    assert [(s["id"], s["origine"]) for s in S] == [("theme:f:a", "seuil"), ("moment:fed", "calendrier")]
+    assert S[0]["date"] == "2026-12-12" and S[1]["type"] == "moment" and S[1]["famille"] == "Banque centrale"
+    assert ha.rattacher(S[0], {"f:a": {"nom": "A"}}, {"f:a"}, {}) == ["f:a"]

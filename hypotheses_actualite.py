@@ -30,6 +30,9 @@ import micro_hypotheses as mh
 DOSSIER = Path("registre/hypotheses-actualite")
 ATTENTION = Path.home() / "alphabet/recherche/attention.json"
 PROBABLES = Path("registre/questions-probables")
+POSSIBLES = Path("registre/questions-possibles")
+MAX_SEUIL, MAX_CALENDRIER, JOURS_POSSIBLES = 20, 10, 7      # ajout validé par l'auteur le 2026-12-13 à 16 h 08
+MODELE_GRATUIT = "gemini/gemini-2.5-flash"                  # même ajout : tout le banc sans modèle payant
 MAX_SUJETS, MAX_SOURCES, MAX_CIBLES, MAX_GABARITS = 40, 3, 6, 30
 MAX_FAMILLES, MAX_PROPOSITIONS, JOURS_RECURRENCE, RECURRENCE_MIN = 20, 15, 28, 2
 MAX_RELECTURES = 40     # relecture des gabarits par un modèle plus grand (ajout validé par l'auteur le 2026-12-11, 19 h 59)
@@ -58,6 +61,29 @@ def sujets(auj: date) -> list[dict]:
             S = [s for s in d.get("sujets", []) if any(str(r).startswith("en hausse") for r in s.get("raisons", []))]
     S = sorted(S, key=lambda s: -(s.get("rapport") or 0))[:MAX_SUJETS]
     return [{k: s.get(k) for k in ("id", "type", "nom", "mots", "famille", "rapport", "date")} for s in S]
+
+
+def sujets_possibles(auj: date, dossier: Path = POSSIBLES) -> list[dict]:
+    """Ajout validé par l'auteur le 2026-12-13 à 16 h 08 : nouveaux épisodes « seuil » des listes de questions possibles
+    des 7 derniers jours (sujet rattaché directement à son compartiment) et moments « calendrier » de la dernière liste."""
+    debut = (auj - timedelta(days=JOURS_POSSIBLES)).isoformat()
+    fs = sorted(f for f in dossier.glob("20*.json") if debut <= f.stem <= auj.isoformat())
+    seuil, cal = {}, []
+    for f in reversed(fs):                                     # les plus récents d'abord
+        try:
+            L = json.loads(f.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        for p in L.get("possibles") or []:
+            if p.get("mecanisme") == "seuil" and p.get("nouveau") and p.get("compartiment"):
+                seuil.setdefault(p["compartiment"], {"id": f"theme:{p['compartiment']}", "type": "theme", "nom": p["nom"],
+                                                     "mots": p.get("mots") or [], "famille": None, "rapport": None,
+                                                     "date": f.stem, "origine": "seuil"})
+            elif p.get("mecanisme") == "calendrier" and f is fs[-1]:
+                cal.append({"id": p["id"], "type": "moment", "nom": p["nom"], "mots": p.get("mots") or [],
+                            "famille": p.get("famille") or None, "rapport": None, "date": p.get("jusquau"),
+                            "origine": "calendrier"})
+    return list(seuil.values())[:MAX_SEUIL] + cal[:MAX_CALENDRIER]
 
 
 def mots_de(texte: str) -> set[str]:
@@ -275,7 +301,7 @@ def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIE
                 theme, rel = k.split(":", 1)
                 de, vers = rel.split(">")
                 contestees.add((f"{theme}:{de}", f"{theme}:{vers}"))
-    SJ = sujets_lot if sujets_lot is not None else sujets(auj)
+    SJ = sujets_lot if sujets_lot is not None else sujets(auj) + sujets_possibles(auj)
     f_fam, f_nr, f_prop = DOSSIER / "familles.json", DOSSIER / "non-rattaches.jsonl", DOSSIER / "propositions-faites.json"
     FAM = json.loads(f_fam.read_text(encoding="utf-8")) if f_fam.exists() else {}
     FAITES = json.loads(f_prop.read_text(encoding="utf-8")) if f_prop.exists() else {}
@@ -286,6 +312,18 @@ def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIE
             return [c["id"] for c in FAM[f]["cibles"] if c["id"] in avec_serie][:MAX_SOURCES]
         return rattacher(sj, noeuds, avec_serie, noms_fiches)
 
+    def tous_rattaches():
+        """Un compartiment source déjà pris (par un pic ou un sujet précédent) n'est pas repris par un sujet venu des
+        questions possibles (ajout du 2026-12-13)."""
+        out, pris = [], set()
+        for sj in SJ:
+            for src in sources_de(sj):
+                if sj.get("origine") in ("seuil", "calendrier") and src in pris:
+                    continue
+                out.append((sj, src))
+                pris.add(src)
+        return out
+
     def manquants_gabarits(R_):
         m = {}
         for sj, src in R_:
@@ -294,7 +332,7 @@ def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIE
                 m[k] = (sj, src)
         return m
 
-    rattaches = [(sj, src) for sj in SJ for src in sources_de(sj)]
+    rattaches = tous_rattaches()
     fam_manquantes = {}
     for sj in SJ:
         f = sj.get("famille")
@@ -325,7 +363,7 @@ def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIE
                 for f, sj in list(fam_manquantes.items())[:MAX_FAMILLES]:
                     c = valider_gabarit(pm.demander(syst, question_famille(f, sj)), avec_serie)[:MAX_SOURCES]
                     FAM[f] = {"cibles": c, "date": jour, "exemple": sj.get("nom"), "modele": MODELE_FICHIER}
-                rattaches = [(sj, src) for sj in SJ for src in sources_de(sj)]
+                rattaches = tous_rattaches()
                 manquants = manquants_gabarits(rattaches)
                 for k, (sj, src) in list(manquants.items())[:MAX_GABARITS]:
                     cibles = valider_gabarit(pm.demander(syst, question_gabarit(k, sj, noms_fiches, noms[src])), avec_serie)
@@ -372,12 +410,13 @@ def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIE
                 gab["cibles"], gab["relu"] = garde, jour
         f_gab.write_text(json.dumps(G, ensure_ascii=False, indent=1), encoding="utf-8")
         f_fam.write_text(json.dumps(FAM, ensure_ascii=False, indent=1), encoding="utf-8")
-    rattaches = [(sj, src) for sj in SJ for src in sources_de(sj)]
+    rattaches = tous_rattaches()
     # hypothèses
     lignes, H, vus = [], [], set()
     for sj, src in rattaches:
         k = cle_gabarit(sj, src)
-        base = {"sujet": sj.get("nom"), "sujet_id": sj.get("id"), "rapport": sj.get("rapport"), "gabarit": k, "de": src}
+        base = {"sujet": sj.get("nom"), "sujet_id": sj.get("id"), "rapport": sj.get("rapport"), "gabarit": k, "de": src,
+                "origine": sj.get("origine") or "pic"}
         if k not in G:
             lignes.append({**base, "vers": None, "couleur": "gris", "raison": "pas encore de gabarit"})
             continue
@@ -459,11 +498,13 @@ def lot(reg: Path = ad.REG, modele: bool = True, dossier_carte: Path = ec.DOSSIE
     if propositions:
         (DOSSIER / f"propositions-{jour}.txt").write_text(texte_propositions(jour, propositions), encoding="utf-8")
     compte = {c: sum(L["couleur"] == c for L in lignes) for c in ("vert", "rouge", "gris")}
+    par_origine = {o: {c: sum(L["couleur"] == c and L.get("origine") == o for L in lignes) for c in ("vert", "rouge", "gris")}
+                   for o in ("pic", "seuil", "calendrier")}
     R = {"preenregistrement": "preenregistrements/hypotheses-actualite.md", "date": jour,
          "calcule": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "sujets": len(SJ),
          "sujets_rattaches": len({sj.get("id") for sj, _ in rattaches}), "gabarits": len(G),
          "gabarits_en_attente": len([k for k in manquants if k not in G]), "appels_modele": appels, "erreur_modele": erreur,
-         "testees_cette_semaine": len(H), "compte": compte, "nouveaux_verts": len(nouveaux_verts),
+         "testees_cette_semaine": len(H), "compte": compte, "compte_par_origine": par_origine, "nouveaux_verts": len(nouveaux_verts),
          "fichier_verts": f"verts-{jour}.txt" if nouveaux_verts else None,
          "familles": len(FAM), "gabarits_relus_ce_lot": relus, "sujets_hors_carte": len(hors), "sujets_recurrents": len(recurrents),
          "propositions": propositions, "fichier_propositions": f"propositions-{jour}.txt" if propositions else None,
@@ -541,5 +582,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--sans-modele", action="store_true")
     a = ap.parse_args()
+    # ajout validé par l'auteur le 2026-12-13 à 16 h 08 : relectures et vérifications par le seul modèle gratuit
+    os.environ["DECOUVERTE_MODELES"] = MODELE_GRATUIT
     R = lot(modele=not a.sans_modele)
     print(json.dumps({k: v for k, v in R.items() if k != "lignes"}, ensure_ascii=False, indent=1))

@@ -83,3 +83,18 @@ relecteur garde ou retire chaque cible ; seules les cibles gardées servent. Un 
 utilisé : ses lignes sont grises (« gabarit en attente de relecture ») et il est relu au lot suivant. La proposition
 d'origine du petit modèle reste notée à côté (champ « propose »). Les gabarits du premier lot sont relus au lot suivant ;
 les paires déjà testées gardent leur couleur (mémoire).
+
+## Ajout validé par l'auteur le 2026-12-13 à 16 h 08 : sujets venus des questions possibles
+(Proposition de l'auteur à 16 h 05 : « transformer ces propositions sous forme d'hypothèse et ainsi alimenter le banc ».)
+1. Deux sources de sujets en plus des pics : les possibles **seuil** (nouveaux épisodes des listes
+   registre/questions-possibles des 7 derniers jours) et **calendrier** (moments datés dans les 30 jours, dernière liste).
+   Attention (déjà l'entrée du banc) et induction (liens déjà vérifiés) ne sont pas repris.
+2. Rattachement : un sujet seuil va directement à son compartiment (comme un sujet de type thème) ; un sujet calendrier
+   suit la règle actuelle (table famille → compartiment, puis mots).
+3. Au plus 40 sujets venus des pics (inchangé), plus 20 seuil et 10 calendrier par lot ; un compartiment source déjà pris
+   ne l'est pas deux fois.
+4. Gabarits, mémoire, test et couleurs inchangés. Chaque ligne porte l'origine de son sujet (pic, seuil, calendrier) ;
+   comptes vert / rouge / gris aussi par origine.
+5. Coût nul, pour TOUT le banc (extension validée au même moment) : relecture des gabarits et propositions par le seul
+   modèle gratuit (Gemini) ; petit modèle local inchangé. Sans réponse gratuite, le gabarit reste en attente.
+6. Le test A des questions possibles ne lit pas ce banc ; rien n'entre dans le bot.
