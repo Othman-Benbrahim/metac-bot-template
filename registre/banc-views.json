@@ -1,0 +1,28 @@
+{
+ "preenregistrement": "preenregistrements/etalon-views.md (amendement du 2026-12-13, 18 h 43, option a)",
+ "cible": "au moins 25 morts de violence d'État (UCDP catégorie 1) au mois T",
+ "calcule": "2026-12-13T18:03Z",
+ "pays_mois": 6048,
+ "pays": 126,
+ "mois": 48,
+ "positifs": 836,
+ "mois_sans_publication": [],
+ "brier": {
+  "brique": 0.0469,
+  "views": 0.03031,
+  "matrice": 0.05556,
+  "persistance": 0.04349
+ },
+ "ecart_brique_moins_views": 0.01658,
+ "intervalle_95": [
+  0.00459,
+  0.03304
+ ],
+ "verdict": "ne tient pas",
+ "declenchements": {
+  "n": 2927,
+  "positifs": 2,
+  "brier_brique": 0.00068,
+  "brier_views": 0.00069
+ }
+}
