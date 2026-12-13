@@ -230,9 +230,9 @@
    "date": "2026-12-13",
    "sujet": "Atlas : couche « Tension qui monte (ACLED) », interprétation publiée sans les données",
    "source": "conversation du 13/12, 21 h 59 et 22 h 01 « oui, merci »",
-   "etat": "en_cours",
-   "fait": "tension_acled.py (serveur, mardi 10 h 47 après la collecte) : un cran 0-3 par pays, changement des 4 semaines récentes (la plus récente écartée) contre les 52 d'avant, aucun chiffre ; régions en retard ou mal datées sans cran ; citation ACLED (date d'accès, filtres, transformation) dans le fichier et sur la légende ; collecte_acled : colonne région, journal sans ligne de données ; deux relectures indépendantes appliquées ; couche de l'Atlas cachée tant que rien n'est publié",
-   "reste": "premier passage sur le serveur et vérification de la carte ; un pays entré tard dans une région ancienne peut montrer une fausse hausse (noté par la relecture, non traité)"
+   "etat": "fait",
+   "fait": "tension_acled.py (serveur, mardi 10 h 47 après la collecte) : un cran 0-3 par pays, changement des 4 semaines récentes (la plus récente écartée) contre les 52 d'avant, aucun chiffre ; régions en retard ou mal datées sans cran ; citation ACLED (date d'accès, filtres, transformation) dans le fichier et sur la légende ; collecte_acled : colonne région, journal sans ligne de données ; deux relectures indépendantes appliquées ; couche de l'Atlas cachée tant que rien n'est publié ; premier passage (13/12) : de petits nombres donnaient de fausses fortes hausses, seuils ajoutés (au moins 10 événements et 5 de plus qu'à l'habitude) ; couche en ligne, semaines jusqu'au 21/11 (retard des données agrégées ACLED)",
+   "reste": "un pays entré tard dans une région ancienne peut montrer une fausse hausse (noté par la relecture, non traité)"
   }
  ]
 }
