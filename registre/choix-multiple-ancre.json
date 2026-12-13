@@ -1,10 +1,10 @@
 {
  "w": 0.15,
  "questions_au_journal": 32,
- "resolues": 9,
- "ecart_moyen": -0.0281,
+ "resolues": 10,
+ "ecart_moyen": -0.0222,
  "e_processus": {
-  "richesse": 1.0128,
+  "richesse": 1.0106,
   "seuil": 20.0,
   "atteint_a": null,
   "trajet": [
@@ -16,7 +16,8 @@
    1.0049,
    0.9986,
    1.0027,
-   1.0128
+   1.0128,
+   1.0106
   ]
  },
  "verdict": "en cours",
@@ -101,6 +102,15 @@
    "p_bot_gagnante": 0.1,
    "p_melange_gagnante": 0.115,
    "ecart": -0.1398
+  },
+  {
+   "question_id": "47064",
+   "titre": "Who will win the 2026 NBA Cup?",
+   "n_options": 7,
+   "constatee_le": "2026-12-13T03:39:29+00:00",
+   "p_bot_gagnante": 0.1793,
+   "p_melange_gagnante": 0.1738,
+   "ecart": 0.0309
   }
  ],
  "note": "écart = perte(mélange) − perte(bot) sur l'option gagnante ; négatif : le mélange aide"
