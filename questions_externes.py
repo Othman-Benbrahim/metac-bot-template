@@ -28,6 +28,9 @@ VUS_KALSHI = DOSSIER / "kalshi-vus.txt"
 MANIFOLD = "https://api.manifold.markets/v0/markets"
 POLYMARKET = "https://gamma-api.polymarket.com/events"
 KALSHI = "https://api.elections.kalshi.com/trade-api/v2/events"
+TAGS_POLYMARKET = ("politics", "geopolitics", "world", "elections", "economy", "finance", "business", "tech",
+                   "science", "climate", "health")
+PAGES_PAR_TAG = 5
 RECUL_JOURS = 4                    # fenêtre relue à chaque passage (les doublons sont écartés par identifiant)
 MAX_PAGES = 40
 # Bruit écarté : paris courts sur les cryptomonnaies, sport, divertissement, questions personnelles ou de jeu.
@@ -83,21 +86,27 @@ def manifold(c, depuis: str) -> list[dict]:
 
 
 def polymarket(c, depuis: str) -> list[dict]:
-    out, decalage = [], 0
-    for page in range(MAX_PAGES):
-        L = obtenir(c, POLYMARKET, {"limit": 500, "offset": decalage, "order": "createdAt", "ascending": "false"})
-        if not L:
-            break
-        if page == 0 and str(L[0].get("createdAt") or "")[:10] < depuis:
-            raise ErreurHTTP("ordre par date de création ignoré par l'API")     # sinon 0 résultat compté comme succès
-        decalage += len(L)                          # si l'API plafonne la page, on ne saute rien
-        for x in L:
-            cree = str(x.get("createdAt") or "")[:10]
-            if cree >= depuis and not bruit(x.get("title", "")):
-                tags = ",".join(t.get("label", "") for t in x.get("tags") or [] if isinstance(t, dict))[:120]
-                out.append(ligne("polymarket", x["id"], x.get("title", ""), cree, tags))
-        if str(L[-1].get("createdAt") or "")[:10] < depuis:
-            break
+    """Par étiquette thématique (sondé le 13/12 : 100 événements au plus par page, dont environ 75 % de paris de cinq
+    minutes sur les cryptomonnaies sans étiquette ; un décalage trop grand rend 422). Doublons écartés par identifiant."""
+    out, vus = [], set()
+    for tag in TAGS_POLYMARKET:
+        decalage = 0
+        for _ in range(PAGES_PAR_TAG):
+            L = obtenir(c, POLYMARKET, {"limit": 100, "offset": decalage, "order": "createdAt", "ascending": "false",
+                                        "tag_slug": tag})
+            if not L:
+                break
+            if str(L[0].get("createdAt") or "") < str(L[-1].get("createdAt") or ""):
+                raise ErreurHTTP("ordre par date de création ignoré par l'API")     # sinon des pages perdues en silence
+            decalage += len(L)
+            for x in L:
+                cree = str(x.get("createdAt") or "")[:10]
+                if cree >= depuis and x["id"] not in vus and not bruit(x.get("title", "")):
+                    vus.add(x["id"])
+                    tags = ",".join(t.get("label", "") for t in x.get("tags") or [] if isinstance(t, dict))[:120]
+                    out.append(ligne("polymarket", x["id"], x.get("title", ""), cree, tags or tag))
+            if str(L[-1].get("createdAt") or "")[:10] < depuis or len(L) < 100:
+                break
     return out
 
 

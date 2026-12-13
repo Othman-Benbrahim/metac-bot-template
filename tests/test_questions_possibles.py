@@ -213,9 +213,17 @@ def test_manifold_et_polymarket_pagination(monkeypatch):
     assert [x["id"] for x in M] == ["a"] and "probability" not in M[0] and len(c.vus) == 1
     c = _Client([[{"id": 1, "title": "Will Japan's PM resign?", "createdAt": "2026-12-12T01:00:00Z",
                    "tags": [{"label": "Politics"}], "volume": 9}], []])
+    monkeypatch.setattr(qe, "TAGS_POLYMARKET", ("politics", "world"))
+    c = _Client([[{"id": 1, "title": "Will Japan's PM resign?", "createdAt": "2026-12-12T01:00:00Z",
+                   "tags": [{"label": "Politics"}], "volume": 9}],
+                 [{"id": 1, "title": "Will Japan's PM resign?", "createdAt": "2026-12-12T01:00:00Z"},
+                  {"id": 2, "title": "Will the UN vote?", "createdAt": "2026-12-11T01:00:00Z"}]])
     P = qe.polymarket(c, "2026-12-11")
     assert P == [{"plateforme": "polymarket", "id": "1", "titre": "Will Japan's PM resign?", "cree": "2026-12-12",
-                  "categorie": "Politics"}]
+                  "categorie": "Politics"},
+                 {"plateforme": "polymarket", "id": "2", "titre": "Will the UN vote?", "cree": "2026-12-11",
+                  "categorie": "world"}]
+    assert c.vus[0]["tag_slug"] == "politics" and c.vus[0]["limit"] == 100
 
 
 def test_erreur_http_et_429(monkeypatch):
@@ -237,7 +245,8 @@ def test_erreur_http_et_429(monkeypatch):
     with pytest.raises(qe.ErreurHTTP):
         qe.manifold(C([500]), "2026-12-11")
     with pytest.raises(qe.ErreurHTTP):
-        qe.polymarket(_Client([[{"id": 1, "title": "Old", "createdAt": "2026-01-01"}]]), "2026-12-11")
+        qe.polymarket(_Client([[{"id": 1, "title": "A", "createdAt": "2026-01-01"},
+                                 {"id": 2, "title": "B", "createdAt": "2026-12-01"}]]), "2026-12-11")
 
 
 def test_kalshi_plafond(monkeypatch):
