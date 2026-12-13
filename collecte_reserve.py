@@ -416,8 +416,36 @@ def lignes_conteneurs_sg(lignes: list[list[str]]) -> dict:
     return out
 
 
+CREA = "https://api.russiafossiltracker.com/v0/counter"
+
+
+def crea(c: httpx.Client, d: dict) -> dict:
+    """2026-12-13 (accord de l'auteur, 11 h 50) : paiements quotidiens pour les combustibles fossiles russes, en euros,
+    depuis le 24 février 2022 (Russia Fossil Tracker, CREA ; API publique, outils « libres d'usage et de partage »).
+    Séries « eur_<groupe> » (pétrole brut, produits, gaz par gazoduc, GNL, charbon…) et « eur_total »."""
+    r = obtenir(c, f"{CREA}?format=csv&aggregate_by=date,commodity_group&date_from=2022-02-24")
+    return {**d, **lignes_crea(list(csv.DictReader(r.text.splitlines())))}
+
+
+def lignes_crea(lignes: list[dict]) -> dict:
+    out: dict = {}
+    for l in lignes:
+        if (l.get("pricing_scenario") or "default") != "default":
+            continue
+        j, g = (l.get("date") or "")[:10], re.sub(r"[^a-z0-9]+", "_", (l.get("commodity_group") or "").lower()).strip("_")
+        try:
+            v = float(l.get("value_eur") or "")
+        except ValueError:
+            continue
+        if not re.match(r"^\d{4}-\d{2}-\d{2}$", j) or not g:
+            continue
+        out[(f"eur_{g}", j)] = out.get((f"eur_{g}", j), 0.0) + v
+        out[("eur_total", j)] = out.get(("eur_total", j), 0.0) + v
+    return out
+
+
 SOURCES = {"cftc": cftc, "energinet": energinet, "openalex": openalex, "ioda": ioda, "lichess": lichess, "elexon": elexon, "bts": bts, "cso": cso,
-           "ssb": ssb, "snotel": snotel, "conteneurs_sg": conteneurs_sg}
+           "ssb": ssb, "snotel": snotel, "conteneurs_sg": conteneurs_sg, "crea": crea}
 
 
 def principal(quoi: list[str]) -> int:

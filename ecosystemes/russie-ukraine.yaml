@@ -216,6 +216,10 @@ compartiments:
     vitesse: mois
     taille: macro
   traces:
+  - source: paiements quotidiens pour les combustibles fossiles russes, en euros, depuis février 2022 (Russia Fossil Tracker, CREA ; 2026-12-13)
+    statut: collecte
+    fichier: collecte_reserve.py
+    adaptateur: reserve:crea:eur_total
   - source: prix du Brent (FRED), base des recettes russes
     statut: collecte
     fichier: collecte_fred.py

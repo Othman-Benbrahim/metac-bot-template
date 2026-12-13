@@ -97,3 +97,13 @@ def test_conteneurs_sg_long_et_large():
     large = [["DataSeries", "2025Dec", "2025Nov"], ["Total Container Throughput", "3500", "3400"], ["Other", "1", "2"]]
     assert cr.lignes_conteneurs_sg(large) == {("teu_SG", "2025-12-01"): 3500.0, ("teu_SG", "2025-11-01"): 3400.0}
     assert cr.lignes_conteneurs_sg([]) == {}
+
+
+def test_crea():
+    import collecte_reserve as cr
+    L = [{"commodity_group": "coal", "pricing_scenario": "default", "date": "2022-02-24", "value_eur": "40.5"},
+         {"commodity_group": "crude_oil", "pricing_scenario": "default", "date": "2022-02-24", "value_eur": "100"},
+         {"commodity_group": "coal", "pricing_scenario": "pricecap", "date": "2022-02-24", "value_eur": "999"},
+         {"commodity_group": "coal", "pricing_scenario": "default", "date": "bad", "value_eur": "1"}]
+    assert cr.lignes_crea(L) == {("eur_coal", "2022-02-24"): 40.5, ("eur_crude_oil", "2022-02-24"): 100.0,
+                                 ("eur_total", "2022-02-24"): 140.5}
