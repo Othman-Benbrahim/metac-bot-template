@@ -130,5 +130,149 @@
    25,
    0
   ]
+ },
+ "liban-institutions:force_armee>liban-institutions:internet_information": {
+  "couleur": "rouge",
+  "date": "2026-12-13",
+  "sens": "+",
+  "delai": "56 jours",
+  "r_d": 0.111,
+  "r_c": null,
+  "n": [
+   270,
+   0
+  ]
+ },
+ "liban-institutions:force_armee>guerre-levant:liban": {
+  "couleur": "rouge",
+  "date": "2026-12-13",
+  "sens": "+",
+  "delai": "63 jours",
+  "r_d": 0.2,
+  "r_c": -0.022,
+  "n": [
+   400,
+   175
+  ]
+ },
+ "rivalite-sino-americaine:diplomatie>rivalite-sino-americaine:commerce": {
+  "couleur": "rouge",
+  "date": "2026-12-13",
+  "sens": "-",
+  "delai": "28 jours",
+  "r_d": -0.304,
+  "r_c": 0.0,
+  "n": [
+   152,
+   23
+  ]
+ },
+ "rivalite-sino-americaine:diplomatie>rivalite-sino-americaine:recits": {
+  "couleur": "rouge",
+  "date": "2026-12-13",
+  "sens": "+",
+  "delai": "35 jours",
+  "r_d": 0.099,
+  "r_c": null,
+  "n": [
+   309,
+   0
+  ]
+ },
+ "economie-chinoise:exterieur>economie-chinoise:activite": {
+  "couleur": "rouge",
+  "date": "2026-12-13",
+  "sens": "-",
+  "delai": "49 jours",
+  "r_d": -0.136,
+  "r_c": null,
+  "n": [
+   403,
+   0
+  ]
+ },
+ "economie-chinoise:exterieur>economie-chinoise:exportations": {
+  "couleur": "rouge",
+  "date": "2026-12-13",
+  "sens": "-",
+  "delai": "28 jours",
+  "r_d": -0.304,
+  "r_c": 0.0,
+  "n": [
+   152,
+   23
+  ]
+ },
+ "economie-chinoise:exterieur>economie-chinoise:pouvoir": {
+  "couleur": "rouge",
+  "date": "2026-12-13",
+  "sens": "+",
+  "delai": "35 jours",
+  "r_d": 0.099,
+  "r_c": null,
+  "n": [
+   309,
+   0
+  ]
+ },
+ "iran-nucleaire:russie_chine>iran-nucleaire:pouvoir_iranien": {
+  "couleur": "rouge",
+  "date": "2026-12-13",
+  "sens": "-",
+  "delai": "360 jours",
+  "r_d": -0.447,
+  "r_c": 0.0,
+  "n": [
+   24,
+   0
+  ]
+ },
+ "iran-nucleaire:negociations>iran-nucleaire:pouvoir_iranien": {
+  "couleur": "rouge",
+  "date": "2026-12-13",
+  "sens": "-",
+  "delai": "60 jours",
+  "r_d": -0.389,
+  "r_c": 0.0,
+  "n": [
+   28,
+   0
+  ]
+ },
+ "economie-chinoise:eau_fleuves>economie-chinoise:activite": {
+  "couleur": "rouge",
+  "date": "2026-12-13",
+  "sens": "+",
+  "delai": "immédiat",
+  "r_d": 0.212,
+  "r_c": 0.133,
+  "n": [
+   574,
+   184
+  ]
+ },
+ "economie-chinoise:eau_fleuves>economie-chinoise:exportations": {
+  "couleur": "rouge",
+  "date": "2026-12-13",
+  "sens": "+",
+  "delai": "77 jours",
+  "r_d": 0.25,
+  "r_c": null,
+  "n": [
+   145,
+   0
+  ]
+ },
+ "economie-chinoise:eau_fleuves>economie-chinoise:matieres_premieres": {
+  "couleur": "rouge",
+  "date": "2026-12-13",
+  "sens": "+",
+  "delai": "77 jours",
+  "r_d": 0.201,
+  "r_c": null,
+  "n": [
+   145,
+   0
+  ]
  }
 }

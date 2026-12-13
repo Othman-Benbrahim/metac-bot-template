@@ -1,6 +1,10 @@
 {
  "Élection": {
-  "cibles": [
+  "cibles": [],
+  "date": "2026-12-11",
+  "exemple": "2026 Indonesian vice-presidential election",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
    {
     "id": "elections-amerique-latine:economie",
     "sens": "?"
@@ -14,8 +18,27 @@
     "sens": "?"
    }
   ],
-  "date": "2026-12-11",
-  "exemple": "2026 Indonesian vice-presidential election",
-  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  "relu": "2026-12-13"
+ },
+ "Sommet, rencontre": {
+  "cibles": [],
+  "date": "2026-12-13",
+  "exemple": "Sommet du G20 (Doral (Miami), États-Unis)",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
+   {
+    "id": "calendriers-echeances:marches",
+    "sens": "?"
+   },
+   {
+    "id": "calendriers-echeances:banques_centrales",
+    "sens": "?"
+   },
+   {
+    "id": "politique-americaine:congres",
+    "sens": "?"
+   }
+  ],
+  "relu": "2026-12-13"
  }
 }

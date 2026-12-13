@@ -20,15 +20,38 @@
    {
     "id": "humain:passage_acte",
     "sens": "?"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Forces armées et groupe armé",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
+   {
+    "id": "liban-institutions:force_armee",
+    "sens": "+"
+   },
+   {
+    "id": "liban-institutions:exterieur",
+    "sens": "+"
+   },
+   {
+    "id": "liban-institutions:internet_information",
+    "sens": "+"
+   },
+   {
+    "id": "guerre-levant:liban",
+    "sens": "+"
+   },
+   {
+    "id": "humain:passage_acte",
+    "sens": "?"
    },
    {
     "id": "crises-bancaires:confiance",
     "sens": "?"
    }
   ],
-  "date": "2026-12-11",
-  "exemple": "Forces armées et groupe armé",
-  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  "relu": "2026-12-13"
  },
  "dette-emergents": {
   "cibles": [
@@ -59,10 +82,62 @@
   ],
   "date": "2026-12-11",
   "exemple": "Récoltes et catastrophes naturelles",
-  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
+   {
+    "id": "dette-emergents:dette_publique",
+    "sens": "+"
+   },
+   {
+    "id": "dette-emergents:inflation_locale",
+    "sens": "+"
+   },
+   {
+    "id": "dette-emergents:matieres_premieres",
+    "sens": "+"
+   },
+   {
+    "id": "dette-emergents:monnaies",
+    "sens": "+"
+   },
+   {
+    "id": "dette-emergents:politique_interieure",
+    "sens": "+"
+   },
+   {
+    "id": "dette-emergents:recoltes_catastrophes",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-13"
  },
  "iran-nucleaire": {
   "cibles": [
+   {
+    "id": "iran-nucleaire:etats_unis",
+    "sens": "+"
+   },
+   {
+    "id": "iran-nucleaire:negociations",
+    "sens": "+"
+   },
+   {
+    "id": "iran-nucleaire:pouvoir_iranien",
+    "sens": "+"
+   },
+   {
+    "id": "iran-nucleaire:russie_chine",
+    "sens": "+"
+   },
+   {
+    "id": "iran-nucleaire:sanctions",
+    "sens": "-"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Russie et Chine",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
    {
     "id": "iran-nucleaire:etats_unis",
     "sens": "+"
@@ -88,12 +163,35 @@
     "sens": "?"
    }
   ],
-  "date": "2026-12-11",
-  "exemple": "Russie et Chine",
-  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  "relu": "2026-12-13"
  },
  "energie-mondiale": {
   "cibles": [
+   {
+    "id": "energie-mondiale:production",
+    "sens": "+"
+   },
+   {
+    "id": "energie-mondiale:prix",
+    "sens": "+"
+   },
+   {
+    "id": "energie-mondiale:demande",
+    "sens": "+"
+   },
+   {
+    "id": "energie-mondiale:transport",
+    "sens": "+"
+   },
+   {
+    "id": "energie-mondiale:climat",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Transport",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
    {
     "id": "energie-mondiale:production",
     "sens": "+"
@@ -119,9 +217,7 @@
     "sens": "+"
    }
   ],
-  "date": "2026-12-11",
-  "exemple": "Transport",
-  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  "relu": "2026-12-13"
  },
  "politique-americaine": {
   "cibles": [
@@ -152,7 +248,34 @@
   ],
   "date": "2026-12-11",
   "exemple": "Réserve fédérale (institution)",
-  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
+   {
+    "id": "politique-americaine:executif",
+    "sens": "+"
+   },
+   {
+    "id": "politique-americaine:congres",
+    "sens": "+"
+   },
+   {
+    "id": "politique-americaine:elections",
+    "sens": "+"
+   },
+   {
+    "id": "politique-americaine:entourage",
+    "sens": "+"
+   },
+   {
+    "id": "politique-americaine:reserve_federale",
+    "sens": "+"
+   },
+   {
+    "id": "politique-americaine:sanctions",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-13"
  },
  "rivalite-sino-americaine": {
   "cibles": [
@@ -183,7 +306,34 @@
   ],
   "date": "2026-12-11",
   "exemple": "Énergie et sécurité des approvisionnements",
-  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
+   {
+    "id": "rivalite-sino-americaine:commerce",
+    "sens": "+"
+   },
+   {
+    "id": "rivalite-sino-americaine:energie",
+    "sens": "+"
+   },
+   {
+    "id": "rivalite-sino-americaine:finance",
+    "sens": "+"
+   },
+   {
+    "id": "rivalite-sino-americaine:technologie",
+    "sens": "+"
+   },
+   {
+    "id": "rivalite-sino-americaine:detroit_relief",
+    "sens": "+"
+   },
+   {
+    "id": "rivalite-sino-americaine:diplomatie",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-13"
  },
  "epidemies": {
   "cibles": [
@@ -214,10 +364,62 @@
   ],
   "date": "2026-12-11",
   "exemple": "Économie (fermetures, chaînes d'approvisionnement)",
-  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
+   {
+    "id": "epidemies:economie",
+    "sens": "-"
+   },
+   {
+    "id": "epidemies:milieu",
+    "sens": "+"
+   },
+   {
+    "id": "eau-moyen-orient:climat_regime",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:secheresses",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:feux",
+    "sens": "+"
+   },
+   {
+    "id": "migrations-demographie:climat_milieu",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-13"
  },
  "russie-ukraine": {
   "cibles": [
+   {
+    "id": "russie-ukraine:economie_russe",
+    "sens": "+"
+   },
+   {
+    "id": "russie-ukraine:economie_ukraine",
+    "sens": "+"
+   },
+   {
+    "id": "russie-ukraine:front",
+    "sens": "+"
+   },
+   {
+    "id": "russie-ukraine:mer_noire",
+    "sens": "+"
+   },
+   {
+    "id": "russie-ukraine:sanctions",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Économie et infrastructures ukrainiennes",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
    {
     "id": "russie-ukraine:economie_russe",
     "sens": "+"
@@ -243,9 +445,7 @@
     "sens": "+"
    }
   ],
-  "date": "2026-12-11",
-  "exemple": "Économie et infrastructures ukrainiennes",
-  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  "relu": "2026-12-13"
  },
  "surveillance-espionnage": {
   "cibles": [
@@ -276,10 +476,54 @@
   ],
   "date": "2026-12-11",
   "exemple": "Les surveillés (journalistes, élus, opposants, particuliers)",
-  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
+   {
+    "id": "surveillance-espionnage:cibles",
+    "sens": "+"
+   },
+   {
+    "id": "surveillance-espionnage:espionnage_etats",
+    "sens": "+"
+   },
+   {
+    "id": "surveillance-espionnage:industrie_intrusion",
+    "sens": "+"
+   },
+   {
+    "id": "surveillance-espionnage:biometrie",
+    "sens": "+"
+   },
+   {
+    "id": "surveillance-espionnage:contre_mesures",
+    "sens": "?"
+   },
+   {
+    "id": "surveillance-espionnage:courtiers_donnees",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-13"
  },
  "inflation-mondiale": {
   "cibles": [
+   {
+    "id": "inflation-mondiale:banques_centrales",
+    "sens": "+"
+   },
+   {
+    "id": "inflation-mondiale:prix_conso",
+    "sens": "+"
+   },
+   {
+    "id": "inflation-mondiale:monnaies",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Banques centrales",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
    {
     "id": "inflation-mondiale:banques_centrales",
     "sens": "+"
@@ -305,12 +549,31 @@
     "sens": "+"
    }
   ],
-  "date": "2026-12-11",
-  "exemple": "Banques centrales",
-  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  "relu": "2026-12-13"
  },
  "monnaie-pouvoir": {
   "cibles": [
+   {
+    "id": "monnaie-pouvoir:banques_centrales_puissance",
+    "sens": "+"
+   },
+   {
+    "id": "monnaie-pouvoir:dollar_reserve",
+    "sens": "+"
+   },
+   {
+    "id": "monnaie-pouvoir:monnaies_numeriques",
+    "sens": "?"
+   },
+   {
+    "id": "crises-bancaires:depots",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Banques centrales comme acteurs de puissance",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
    {
     "id": "monnaie-pouvoir:banques_centrales_puissance",
     "sens": "+"
@@ -332,9 +595,7 @@
     "sens": "+"
    }
   ],
-  "date": "2026-12-11",
-  "exemple": "Banques centrales comme acteurs de puissance",
-  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  "relu": "2026-12-13"
  },
  "infrastructures-critiques": {
   "cibles": [
@@ -365,10 +626,62 @@
   ],
   "date": "2026-12-11",
   "exemple": "Chaleur, tempêtes et extrêmes",
-  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
+   {
+    "id": "infrastructures-critiques:chaleur_tempetes",
+    "sens": "+"
+   },
+   {
+    "id": "infrastructures-critiques:demande",
+    "sens": "+"
+   },
+   {
+    "id": "infrastructures-critiques:physique_espace",
+    "sens": "+"
+   },
+   {
+    "id": "infrastructures-critiques:reseaux",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:secheresses",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:feux",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-13"
  },
  "elections-amerique-latine|Élection": {
   "cibles": [
+   {
+    "id": "elections-amerique-latine:economie",
+    "sens": "+"
+   },
+   {
+    "id": "elections-amerique-latine:recoltes_exports",
+    "sens": "+"
+   },
+   {
+    "id": "inflation-mondiale:monnaies",
+    "sens": "+"
+   },
+   {
+    "id": "migrations-demographie:economie",
+    "sens": "+"
+   },
+   {
+    "id": "humain:attente",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "2026 Indonesian vice-presidential election",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
    {
     "id": "elections-amerique-latine:economie",
     "sens": "+"
@@ -394,12 +707,14 @@
     "sens": "+"
    }
   ],
-  "date": "2026-12-11",
-  "exemple": "2026 Indonesian vice-presidential election",
-  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  "relu": "2026-12-13"
  },
  "politique-americaine|Élection": {
-  "cibles": [
+  "cibles": [],
+  "date": "2026-12-11",
+  "exemple": "2026 Indonesian vice-presidential election",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
    {
     "id": "politique-americaine:elections",
     "sens": "+"
@@ -425,12 +740,23 @@
     "sens": "?"
    }
   ],
-  "date": "2026-12-11",
-  "exemple": "2026 Indonesian vice-presidential election",
-  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  "relu": "2026-12-13"
  },
  "migrations-demographie": {
   "cibles": [
+   {
+    "id": "migrations-demographie:economie",
+    "sens": "+"
+   },
+   {
+    "id": "humain:attente",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-11",
+  "exemple": "Écarts de revenus et emploi",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
    {
     "id": "migrations-demographie:economie",
     "sens": "+"
@@ -456,9 +782,7 @@
     "sens": "+"
    }
   ],
-  "date": "2026-12-11",
-  "exemple": "Écarts de revenus et emploi",
-  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  "relu": "2026-12-13"
  },
  "ormuz": {
   "cibles": [
@@ -489,7 +813,34 @@
   ],
   "date": "2026-12-11",
   "exemple": "Droit et conventions",
-  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
+   {
+    "id": "ormuz:droit",
+    "sens": "+"
+   },
+   {
+    "id": "ormuz:flux_energie",
+    "sens": "+"
+   },
+   {
+    "id": "ormuz:prix",
+    "sens": "+"
+   },
+   {
+    "id": "ormuz:force",
+    "sens": "+"
+   },
+   {
+    "id": "ormuz:navigation",
+    "sens": "+"
+   },
+   {
+    "id": "ormuz:recits",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-13"
  },
  "humain": {
   "cibles": [
@@ -520,6 +871,337 @@
   ],
   "date": "2026-12-11",
   "exemple": "Indices du milieu des secondes aux minutes (chaleur, bruit, visages, symboles vus, amorçage)",
-  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
+   {
+    "id": "humain:indices",
+    "sens": "+"
+   },
+   {
+    "id": "humain:stress_chronique",
+    "sens": "+"
+   },
+   {
+    "id": "humain:risque_percu",
+    "sens": "+"
+   },
+   {
+    "id": "humain:polarisation",
+    "sens": "+"
+   },
+   {
+    "id": "humain:nous_eux",
+    "sens": "+"
+   },
+   {
+    "id": "humain:contagion_complexe",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-13"
+ },
+ "rivalite-sino-americaine|Sommet, rencontre": {
+  "cibles": [
+   {
+    "id": "rivalite-sino-americaine:diplomatie",
+    "sens": "+"
+   },
+   {
+    "id": "rivalite-sino-americaine:alliances",
+    "sens": "+"
+   },
+   {
+    "id": "rivalite-sino-americaine:commerce",
+    "sens": "+"
+   },
+   {
+    "id": "politique-americaine:executif",
+    "sens": "+"
+   },
+   {
+    "id": "rivalite-sino-americaine:recits",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-13",
+  "exemple": "Sommet du G20 (Doral (Miami), États-Unis)",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
+   {
+    "id": "rivalite-sino-americaine:diplomatie",
+    "sens": "+"
+   },
+   {
+    "id": "rivalite-sino-americaine:alliances",
+    "sens": "+"
+   },
+   {
+    "id": "rivalite-sino-americaine:commerce",
+    "sens": "+"
+   },
+   {
+    "id": "politique-americaine:congres",
+    "sens": "?"
+   },
+   {
+    "id": "politique-americaine:executif",
+    "sens": "+"
+   },
+   {
+    "id": "rivalite-sino-americaine:recits",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-13"
+ },
+ "economie-chinoise|Sommet, rencontre": {
+  "cibles": [
+   {
+    "id": "economie-chinoise:exterieur",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:activite",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:exportations",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:pouvoir",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-13",
+  "exemple": "Sommet du G20 (Doral (Miami), États-Unis)",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
+   {
+    "id": "economie-chinoise:exterieur",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:activite",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:exportations",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:matieres_premieres",
+    "sens": "?"
+   },
+   {
+    "id": "economie-chinoise:pouvoir",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-13"
+ },
+ "iran-nucleaire|Sommet, rencontre": {
+  "cibles": [
+   {
+    "id": "iran-nucleaire:negociations",
+    "sens": "+"
+   },
+   {
+    "id": "iran-nucleaire:voisins",
+    "sens": "+"
+   },
+   {
+    "id": "iran-nucleaire:russie_chine",
+    "sens": "+"
+   },
+   {
+    "id": "iran-nucleaire:etats_unis",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-13",
+  "exemple": "Sommet du G20 (Doral (Miami), États-Unis)",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
+   {
+    "id": "iran-nucleaire:negociations",
+    "sens": "+"
+   },
+   {
+    "id": "iran-nucleaire:pouvoir_iranien",
+    "sens": "?"
+   },
+   {
+    "id": "iran-nucleaire:sanctions",
+    "sens": "?"
+   },
+   {
+    "id": "iran-nucleaire:voisins",
+    "sens": "+"
+   },
+   {
+    "id": "iran-nucleaire:russie_chine",
+    "sens": "+"
+   },
+   {
+    "id": "iran-nucleaire:etats_unis",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-13"
+ },
+ "competitions-culture": {
+  "cibles": [
+   {
+    "id": "competitions-culture:classements_force",
+    "sens": "+"
+   },
+   {
+    "id": "competitions-culture:forme",
+    "sens": "+"
+   },
+   {
+    "id": "humain:nous_eux",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-13",
+  "exemple": "Forme et blessures",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
+   {
+    "id": "competitions-culture:classements_force",
+    "sens": "+"
+   },
+   {
+    "id": "competitions-culture:forme",
+    "sens": "+"
+   },
+   {
+    "id": "humain:passage_acte",
+    "sens": "+"
+   },
+   {
+    "id": "humain:polarisation",
+    "sens": "+"
+   },
+   {
+    "id": "humain:nous_eux",
+    "sens": "+"
+   },
+   {
+    "id": "humain:controle_percu",
+    "sens": "?"
+   }
+  ],
+  "relu": "2026-12-13"
+ },
+ "guerre-levant": {
+  "cibles": [
+   {
+    "id": "guerre-levant:gaza",
+    "sens": "+"
+   },
+   {
+    "id": "guerre-levant:humanitaire",
+    "sens": "+"
+   },
+   {
+    "id": "guerre-levant:iran",
+    "sens": "+"
+   },
+   {
+    "id": "guerre-levant:israel",
+    "sens": "+"
+   },
+   {
+    "id": "guerre-levant:liban",
+    "sens": "+"
+   },
+   {
+    "id": "guerre-levant:syrie_irak",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-13",
+  "exemple": "Récits et opinion",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
+   {
+    "id": "guerre-levant:gaza",
+    "sens": "+"
+   },
+   {
+    "id": "guerre-levant:humanitaire",
+    "sens": "+"
+   },
+   {
+    "id": "guerre-levant:iran",
+    "sens": "+"
+   },
+   {
+    "id": "guerre-levant:israel",
+    "sens": "+"
+   },
+   {
+    "id": "guerre-levant:liban",
+    "sens": "+"
+   },
+   {
+    "id": "guerre-levant:syrie_irak",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-13"
+ },
+ "economie-chinoise": {
+  "cibles": [
+   {
+    "id": "economie-chinoise:activite",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:eau_fleuves",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:exportations",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:matieres_premieres",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-13",
+  "exemple": "Eau et fleuves (nord sec, sud humide)",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "propose": [
+   {
+    "id": "economie-chinoise:activite",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:eau_fleuves",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:exportations",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:exterieur",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:matieres_premieres",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:pouvoir",
+    "sens": "?"
+   }
+  ],
+  "relu": "2026-12-13"
  }
 }
