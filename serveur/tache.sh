@@ -38,6 +38,10 @@ flock 9
     echo "rien de nouveau à enregistrer"
   else
     git commit -q -m "registre : $MESSAGE du $(date -u +%Y-%m-%dT%H:%MZ) (serveur)"
+    # 2026-12-13 : un fichier suivi modifié hors FICHIERS bloquait le « pull --rebase » (collecte_rss, 10-13/12) ; on le
+    # signale et on le remet comme au dépôt (de toute façon, la tâche suivante repart de origin/main)
+    RESTE=$(git diff --name-only)
+    [ -n "$RESTE" ] && { echo "modifiés hors FICHIERS, non enregistrés : $(echo $RESTE | tr '\n' ' ')"; git checkout -q -- .; }
     ENVOYE=0
     for essai in 1 2 3; do
       # 2026-12-04 (briefs : conflit sur registre/bigquery-compteur.json, écrit aussi par le bot sur GitHub) : en cas de
