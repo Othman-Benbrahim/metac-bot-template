@@ -1,0 +1,27 @@
+{
+ "preenregistrement": "preenregistrements/etalon-views.md",
+ "calcule": "2026-12-13T16:57Z",
+ "pays_mois": 6048,
+ "pays": 126,
+ "mois": 48,
+ "positifs": 1164,
+ "mois_sans_publication": [],
+ "brier": {
+  "brique": 0.0364,
+  "views": 0.06151,
+  "matrice": 0.04776,
+  "persistance": 0.05308
+ },
+ "ecart_brique_moins_views": -0.02511,
+ "intervalle_95": [
+  -0.04915,
+  -0.00692
+ ],
+ "verdict": "meilleure",
+ "declenchements": {
+  "n": 2927,
+  "positifs": 3,
+  "brier_brique": 0.00103,
+  "brier_views": 0.00103
+ }
+}
