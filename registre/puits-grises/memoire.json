@@ -1,0 +1,241 @@
+{
+ "guerre-levant:recits": {
+  "date": "2026-12-13",
+  "page": "actualite",
+  "debloque": 26,
+  "statut": "introuvable",
+  "raison": "aucun résultat retenu par le modèle"
+ },
+ "iran-nucleaire:etats_unis": {
+  "date": "2026-12-13",
+  "page": "actualite",
+  "debloque": 25,
+  "statut": "introuvable",
+  "raison": "aucun résultat retenu par le modèle"
+ },
+ "rivalite-sino-americaine:alliances": {
+  "date": "2026-12-13",
+  "page": "actualite",
+  "debloque": 21,
+  "statut": "introuvable",
+  "raison": "aucun résultat retenu par le modèle"
+ },
+ "politique-americaine:executif": {
+  "date": "2026-12-13",
+  "page": "actualite",
+  "debloque": 21,
+  "statut": "introuvable",
+  "raison": "aucun résultat retenu par le modèle"
+ },
+ "guerre-levant:gaza": {
+  "date": "2026-12-13",
+  "page": "actualite",
+  "debloque": 21,
+  "statut": "introuvable",
+  "raison": "aucun résultat retenu par le modèle"
+ },
+ "energie-mondiale:recits": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "serie": "Conjoncture mensuelle de l'énergie",
+  "url": "https://data.gouv.fr/datasets/689c42c3c3e194cb535c823a",
+  "domaine": "data.gouv.fr",
+  "debut": "2010",
+  "pas": "mois",
+  "acces": "libre",
+  "pourquoi": "Jeu de données public et gratuit sur data.gouv.fr fournissant des séries mensuelles de conjoncture énergétique avec un historique commençant avant 2023.",
+  "statut": "propose"
+ },
+ "information-cyber:coupures": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "serie": "Suivi des coupures d'Internet (Tracking Internet Shutdowns 2019–2025) — ISOC Pulse",
+  "url": "https://pulse.internetsociety.org/fr/blog/2026/08/tracking-internet-shutdown-20192025",
+  "domaine": "pulse.internetsociety.org",
+  "debut": "2019",
+  "pas": "jour",
+  "acces": "libre",
+  "pourquoi": "La ressource ISOC Pulse fournit un suivi public et gratuit des interruptions d'Internet couvrant 2019–2025 avec incidents datés (granularité journalière).",
+  "statut": "propose"
+ },
+ "information-cyber:recits": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "serie": "ESOC COVID-19 Misinformation Dataset",
+  "url": "https://unesco.org/en/world-media-trends/esoc-covid-19-misinformation-dataset",
+  "domaine": "unesco.org",
+  "debut": "2020",
+  "pas": "mois",
+  "acces": "libre",
+  "pourquoi": "jeu de données public de l'UNESCO/ESOC mesurant la désinformation liée au COVID-19 avec des séries temporelles couvrant la période antérieure à 2023.",
+  "statut": "propose"
+ },
+ "ormuz:force": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "serie": "ACLED — armed conflict event time series (events by date/actor)",
+  "url": "https://acleddata.com/conflict-data/download-data",
+  "domaine": "acleddata.com",
+  "debut": "1997",
+  "pas": "jour",
+  "acces": "inscription",
+  "pourquoi": "ACLED fournit des séries publiques téléchargeables d'événements de violence et de sécurité, horodatées au jour et couvrant des années avant 2023 — l'accès aux téléchargements exige une inscription gratuite.",
+  "statut": "propose"
+ },
+ "ormuz:recits": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "statut": "introuvable",
+  "raison": "aucun résultat retenu par le modèle"
+ },
+ "politique-americaine:entourage": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "statut": "introuvable",
+  "raison": "aucun résultat retenu par le modèle"
+ },
+ "relief-et-montagnes:cotes_detroits": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "serie": "Global Historical Climatology Network - Monthly (GHCN-M), Version 2",
+  "url": "https://ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00835",
+  "domaine": "ncei.noaa.gov",
+  "debut": "1900",
+  "pas": "mois",
+  "acces": "libre",
+  "pourquoi": "Série mensuelle publique et gratuite fournissant historiques climatiques (température/précipitation) incluant stations côtières, avec données antérieures à 2023.",
+  "statut": "ecarte",
+  "raison": "injoignable (ReadTimeout)"
+ },
+ "russie-ukraine:opinions": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "serie": "Relations with Russia: Monitoring of Public Opinion in Ukraine",
+  "url": "https://archivdv.soc.cas.cz/dataset.xhtml?persistentId=doi:10.14473/CSDA/ECECUH",
+  "domaine": "archivdv.soc.cas.cz",
+  "debut": "1993",
+  "pas": "mois",
+  "acces": "libre",
+  "pourquoi": "Je choisis cette série car elle couvre 1993-2023 et est une série publique d'enquêtes répétées mesurant les relations/opinions vis‑à‑vis de la Russie ; les enquêtes de monitoring sont publiées régulièrement (pas mensuel typique pour ce type de monitoring).",
+  "statut": "propose"
+ },
+ "sciences-techniques:calcul": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "statut": "introuvable",
+  "raison": "aucun résultat retenu par le modèle"
+ },
+ "securite-publique:frontieres": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "statut": "introuvable",
+  "raison": "aucun résultat retenu par le modèle"
+ },
+ "soleil-espace:gps": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "serie": "Daily 30-second Combined GPS Broadcast Ephemeris data",
+  "url": "https://earthdata.nasa.gov/data/catalog/cddis-gnss-dly-30sec-gps-bdcst-ephm-1",
+  "domaine": "earthdata.nasa.gov",
+  "debut": "1994",
+  "pas": "jour",
+  "acces": "libre",
+  "pourquoi": "Je choisis le produit quotidien 30-second combiné des éphémérides GPS (CDF/CCSDS) diffusé via le CDDIS — c'est une série publique et gratuite à pas journalier avec un historique antérieur à 2023.",
+  "statut": "ecarte",
+  "raison": "HTTP 403"
+ },
+ "soleil-espace:satellites": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "serie": "Ground-Based Satellite Laser Ranging (SLR) Observation Data (full-rate, monthly files) from NASA CDDIS",
+  "url": "https://earthdata.nasa.gov/data/catalog/cddis-slr-mnthly-frd-data-1",
+  "domaine": "earthdata.nasa.gov",
+  "debut": "1964",
+  "pas": "mois",
+  "acces": "libre",
+  "pourquoi": "Fichiers mensuels d'observations SLR, jeu de données public et historique couvrant bien des années avant 2023, mesurant les observations de satellites (positions) par stations laser.",
+  "statut": "ecarte",
+  "raison": "HTTP 403"
+ },
+ "surveillance-espionnage:biometrie": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "statut": "introuvable",
+  "raison": "aucun résultat retenu par le modèle"
+ },
+ "surveillance-espionnage:cibles": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "statut": "introuvable",
+  "raison": "aucun résultat retenu par le modèle"
+ },
+ "surveillance-espionnage:contre_mesures": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "serie": "Rapports annuels CNCTR (statistiques d'activités de contrôle des techniques de renseignement)",
+  "url": "https://cms.cnctr.fr/uploads/RAPPORT_10_ANS_CNCTR_VF_ccda21d3a2.pdf",
+  "domaine": "cms.cnctr.fr",
+  "debut": "2013",
+  "pas": "an",
+  "acces": "libre",
+  "pourquoi": "Le rapport « 10 ans CNCTR » compile les statistiques annuelles d'activité de la commission sur une période couvrant les années antérieures à 2023, fournissant une série temporelle publique et gratuite au pas annuel.",
+  "statut": "ecarte",
+  "raison": "série annuelle"
+ },
+ "surveillance-espionnage:courtiers_donnees": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "statut": "introuvable",
+  "raison": "aucun résultat retenu par le modèle"
+ },
+ "surveillance-espionnage:espionnage_etats": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "statut": "introuvable",
+  "raison": "aucun résultat retenu par le modèle"
+ },
+ "surveillance-espionnage:industrie_intrusion": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "statut": "introuvable",
+  "raison": "aucun résultat retenu par le modèle"
+ },
+ "surveillance-espionnage:renseignement_etats": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "statut": "introuvable",
+  "raison": "aucun résultat retenu par le modèle"
+ },
+ "transport-maritime:ports": {
+  "date": "2026-12-13",
+  "page": "bourse",
+  "debloque": 20,
+  "serie": "Container Throughput, Monthly",
+  "url": "https://data.ik.sg/datasets/container-throughput-monthly",
+  "domaine": "data.ik.sg",
+  "debut": "2000",
+  "pas": "mois",
+  "acces": "libre",
+  "pourquoi": "Jeu de données mensuel public et gratuit (container throughput) publié sur data.ik.sg correspondant au thème 'Ports et terminaux' et couvrant une période historique antérieure à 2023.",
+  "statut": "propose"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "preenregistrement": "preenregistrements/puits-grises.md",
+ "date": "2026-12-13",
+ "calcule": "2026-12-13T08:34Z",
+ "pages": {
+  "actualite": {
+   "lot": "2026-12-13",
+   "grises": 21,
+   "causes": {
+    "recente": 18,
+    "commune": 3
+   }
+  },
+  "bourse": {
+   "lot": "2026-12-13",
+   "grises": 820,
+   "causes": {
+    "annuelle": 260,
+    "recente": 540,
+    "a_retester": 20
+   }
+  }
+ },
+ "ressources_manquantes": 30,
+ "deja_traitees": 0,
+ "cherchees": 25,
+ "proposees": {
+  "bourse": 6
+ },
+ "statuts": {
+  "introuvable": 15,
+  "propose": 6,
+  "ecarte": 4
+ },
+ "fichiers": {
+  "bourse": "registre/micro-boursieres/ressources-2026-12-13.txt"
+ },
+ "appels_modele": 26
+}
