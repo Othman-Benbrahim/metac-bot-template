@@ -1,0 +1,18 @@
+# Briefs du 2026-12-13
+
+- [reaction-de-donald-trump-apres-une-fusillade-mortelle-devant](reaction-de-donald-trump-apres-une-fusillade-mortelle-devant.md) (gemini/gemini-flash-latest)
+- [mobilisation-de-partisans-de-la-princesse-aiko-pour-la-succe](mobilisation-de-partisans-de-la-princesse-aiko-pour-la-succe.md) (gemini/gemini-flash-latest)
+- [accord-pour-une-treve-des-fetes-et-un-echange-de-prisonniers](accord-pour-une-treve-des-fetes-et-un-echange-de-prisonniers.md) (gemini/gemini-flash-latest)
+- [londres-prepare-des-represailles-contre-l-argentine-sur-le-p](londres-prepare-des-represailles-contre-l-argentine-sur-le-p.md) (gemini/gemini-flash-latest)
+- [pakistan-flambee-des-prix-de-la-farine-malgre-les-assurances](pakistan-flambee-des-prix-de-la-farine-malgre-les-assurances.md) (gemini/gemini-flash-latest)
+- [conclusion-des-negociations-commerciales-entre-l-inde-et-le](conclusion-des-negociations-commerciales-entre-l-inde-et-le.md) (gemini/gemini-flash-latest)
+- [experimentation-de-drones-d-urgence-par-la-police-montrealai](experimentation-de-drones-d-urgence-par-la-police-montrealai.md) (gemini/gemini-flash-latest)
+- [netanyahu-annonce-une-lutte-pour-le-pouvoir-apres-des-emeute](netanyahu-annonce-une-lutte-pour-le-pouvoir-apres-des-emeute.md) (mistral/mistral-small-latest)
+- [demande-d-aide-d-un-historien-aupres-d-une-entite-russe-sanc](demande-d-aide-d-un-historien-aupres-d-une-entite-russe-sanc.md) (gemini/gemini-flash-latest)
+- [retablissement-de-la-campagne-caritative-federale-americaine](retablissement-de-la-campagne-caritative-federale-americaine.md) (gemini/gemini-flash-latest)
+- [risque-d-une-succession-imprevue-en-bielorussie](risque-d-une-succession-imprevue-en-bielorussie.md) (gemini/gemini-flash-latest)
+- [perception-d-une-fracture-generationnelle-chez-les-jeunes-eu](perception-d-une-fracture-generationnelle-chez-les-jeunes-eu.md) (gemini/gemini-flash-latest)
+- [referencement-d-un-article-d-ahmed-charai-sur-gadi-eisenkot](referencement-d-un-article-d-ahmed-charai-sur-gadi-eisenkot.md) (gemini/gemini-flash-latest)
+- [cphia-2026-les-budgets-determinent-la-souverainete-sanitaire](cphia-2026-les-budgets-determinent-la-souverainete-sanitaire.md) (gemini/gemini-flash-latest)
+- [manifestations-opposees-autour-du-gouvernement-eisenkot-a-te](manifestations-opposees-autour-du-gouvernement-eisenkot-a-te.md) (gemini/gemini-flash-latest)
+- [rassemblement-de-tommy-robinson-a-londres-avant-sa-condamnat](rassemblement-de-tommy-robinson-a-londres-avant-sa-condamnat.md) (gemini/gemini-flash-latest)

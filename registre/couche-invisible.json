@@ -1,7 +1,7 @@
 {
- "jour": "2026-12-11",
- "articles": 350,
- "traites": 37,
+ "jour": "2026-12-12",
+ "articles": 247,
+ "traites": 31,
  "historique_jours": 14,
  "en_ombre_jusqu_au": "2026-12-12",
  "seuils": {
@@ -12,175 +12,89 @@
  "alertes": [
   {
    "detecteur": "montee",
-   "terme": "Game Awards",
+   "terme": "Milwaukee",
    "type": "nom",
-   "n_jour": 4,
+   "n_jour": 5,
    "moyenne_ref": 0.25,
-   "titre": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-   "lien": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-   "source": "theverge.com"
-  },
-  {
-   "detecteur": "montee",
-   "terme": "Junta Electoral",
-   "type": "nom",
-   "n_jour": 3,
-   "moyenne_ref": 0.29,
-   "titre": "Última hora de la actualidad política, en directo | La Junta Electoral Central rechaza el recurso del PP y Vox sobre las elecciones en Melilla",
-   "lien": "https://elpais.com/espana/2026-12-11/ultima-hora-de-la-actualidad-politica-en-directo.html",
-   "source": "elpais.com"
-  },
-  {
-   "detecteur": "montee",
-   "terme": "Melilla",
-   "type": "nom",
-   "n_jour": 3,
-   "moyenne_ref": 0.43,
-   "titre": "Última hora de la actualidad política, en directo | La Junta Electoral Central rechaza el recurso del PP y Vox sobre las elecciones en Melilla",
-   "lien": "https://elpais.com/espana/2026-12-11/ultima-hora-de-la-actualidad-politica-en-directo.html",
-   "source": "elpais.com"
-  },
-  {
-   "detecteur": "montee",
-   "terme": "Central",
-   "type": "nom",
-   "n_jour": 3,
-   "moyenne_ref": 0.57,
-   "titre": "Última hora de la actualidad política, en directo | La Junta Electoral Central rechaza el recurso del PP y Vox sobre las elecciones en Melilla",
-   "lien": "https://elpais.com/espana/2026-12-11/ultima-hora-de-la-actualidad-politica-en-directo.html",
-   "source": "elpais.com"
-  },
-  {
-   "detecteur": "montee",
-   "terme": "Linux",
-   "type": "nom",
-   "n_jour": 4,
-   "moyenne_ref": 0.86,
-   "titre": "All the reveals from The Game Awards 2026 for PC / Linux gamers",
-   "lien": "https://www.gamingonlinux.com/2026/12/all-the-reveals-from-the-game-awards-2026-for-pc-linux-gamers/",
-   "source": "gamingonlinux.com"
-  },
-  {
-   "detecteur": "montee",
-   "terme": "Bundestag",
-   "type": "nom",
-   "n_jour": 3,
-   "moyenne_ref": 0.71,
-   "titre": "Deutscher Bundestag - Bundestag hebt Immunität von Steffen Janich auf",
-   "lien": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-immunitaet-1154868",
-   "source": "bundestag.de"
+   "titre": "400+ Mosque Attacks Preceding Today’s Attack on the Islamic Dawah Center in Milwaukee",
+   "lien": "https://www.qasimrashid.com/p/400-mosque-attacks-preceding-todays",
+   "source": "qasimrashid.com"
   },
   {
    "detecteur": "isole",
    "type": "compartiment",
-   "titre": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
-   "lien": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
-   "source": "aljazeera.com",
+   "titre": "Le bitcoin s’effondre à cause des défaillances de sécurité : peut-il tomber à zéro ?",
+   "lien": "https://theconversation.com/le-bitcoin-seffondre-a-cause-des-defaillances-de-securite-peut-il-tomber-a-zero-298531",
+   "source": "theconversation.com",
    "compartiments": [
-    "calendriers-echeances:banques_centrales",
-    "crises-bancaires:marches",
-    "politique-americaine:reserve_federale"
+    "crises-bancaires:cryptomonnaies",
+    "crises-bancaires:seuils_de_prix",
+    "monnaie-pouvoir:monnaies_numeriques"
    ],
-   "terme": "calendriers-echeances:banques_centrales, crises-bancaires:marches, politique-americaine:reserve_federale"
+   "terme": "crises-bancaires:cryptomonnaies, crises-bancaires:seuils_de_prix, monnaie-pouvoir:monnaies_numeriques"
   },
   {
    "detecteur": "isole",
    "type": "compartiment",
-   "titre": "Senate moves closer to averting US government shutdown",
-   "lien": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+   "titre": "Macron calls for Zelensky invite to G20 summit in Miami",
+   "lien": "https://kyivindependent.com/macron-calls-for-zelensky-to-be-invited-to-g20-summit-in-miami/",
+   "source": "kyivindependent.com",
+   "compartiments": [
+    "dirigeants-elus:diplomatie_personnelle",
+    "russie-ukraine:negociations"
+   ],
+   "terme": "dirigeants-elus:diplomatie_personnelle, russie-ukraine:negociations"
+  },
+  {
+   "detecteur": "isole",
+   "type": "compartiment",
+   "titre": "JD Vance warns against socialism, then demands companies share the wealth with workers and give them ownership stakes via stock",
+   "lien": "https://fortune.com/2026/12/12/jd-vance-socialism-wealth-wages-workers-ownership-stakes-stock-trump-accounts/",
+   "source": "fortune.com",
+   "compartiments": [
+    "economie-entreprises:finance_entreprise"
+   ],
+   "terme": "economie-entreprises:finance_entreprise"
+  },
+  {
+   "detecteur": "isole",
+   "type": "compartiment",
+   "titre": "Man jailed for petrol bombing Islington migrant hotel",
+   "lien": "https://www.bbc.co.uk/news/articles/cj4gnyg01e2ro",
    "source": "bbc.co.uk",
    "compartiments": [
-    "calendriers-echeances:dates_limites",
-    "politique-americaine:budget"
+    "energie-mondiale:prix"
    ],
-   "terme": "calendriers-echeances:dates_limites, politique-americaine:budget"
+   "terme": "energie-mondiale:prix"
   },
   {
    "detecteur": "isole",
    "type": "compartiment",
-   "titre": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
-   "lien": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21",
-   "source": "aljazeera.com",
+   "titre": "Killer H5N1 bird flu is here to stay, a situation scientists call 'unprecedented' | CBC News",
+   "lien": "https://www.cbc.ca/news/health/avian-flu-5-years-in-canada-9.7454897",
+   "source": "cbc.ca",
    "compartiments": [
-    "competitions-culture:classements_force",
-    "competitions-culture:forme"
+    "epidemies:agent"
    ],
-   "terme": "competitions-culture:classements_force, competitions-culture:forme"
+   "terme": "epidemies:agent"
   },
   {
    "detecteur": "isole",
    "type": "compartiment",
-   "titre": "Ousted and in opposition, Benjamin Netanyahu is already plotting his comeback",
-   "lien": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo",
+   "titre": "Move over, James Bond: Canada finally gets its own real-life spies",
+   "lien": "https://www.bbc.co.uk/news/articles/ckx28v2x3vzvo",
    "source": "bbc.co.uk",
    "compartiments": [
-    "dirigeants-elus:departs",
-    "guerre-levant:israel"
+    "inflation-mondiale:budget"
    ],
-   "terme": "dirigeants-elus:departs, guerre-levant:israel"
+   "terme": "inflation-mondiale:budget"
   },
   {
    "detecteur": "isole",
    "type": "compartiment",
-   "titre": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
-   "lien": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions",
-   "source": "aljazeera.com",
-   "compartiments": [
-    "dirigeants-elus:diplomatie_personnelle"
-   ],
-   "terme": "dirigeants-elus:diplomatie_personnelle"
-  },
-  {
-   "detecteur": "isole",
-   "type": "compartiment",
-   "titre": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
-   "lien": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
-   "source": "nytimes.com",
-   "compartiments": [
-    "economie-entreprises:conjoncture"
-   ],
-   "terme": "economie-entreprises:conjoncture"
-  },
-  {
-   "detecteur": "isole",
-   "type": "compartiment",
-   "titre": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
-   "lien": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-   "source": "theverge.com",
-   "compartiments": [
-    "economie-entreprises:defaillances"
-   ],
-   "terme": "economie-entreprises:defaillances"
-  },
-  {
-   "detecteur": "isole",
-   "type": "compartiment",
-   "titre": "Republican US senator facing criticism after displaying 500lb bomb as Christmas ‘tree’ in congressional office",
-   "lien": "https://www.theguardian.com/us-news/2026/dec/11/james-lankford-oklahoma-christmas-tree-bomb",
-   "source": "theguardian.com",
-   "compartiments": [
-    "elections-amerique-latine:partis_gouverneurs",
-    "elections-amerique-latine:scrutins"
-   ],
-   "terme": "elections-amerique-latine:partis_gouverneurs, elections-amerique-latine:scrutins"
-  },
-  {
-   "detecteur": "isole",
-   "type": "compartiment",
-   "titre": "Oil price falls to lowest since August on Iran war peace hopes",
-   "lien": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
-   "source": "bbc.co.uk",
-   "compartiments": [
-    "energie-mondiale:decisions"
-   ],
-   "terme": "energie-mondiale:decisions"
-  },
-  {
-   "detecteur": "isole",
-   "type": "compartiment",
-   "titre": "Federal Authorities Raid Headquarters of Shen Yen Dance Group",
-   "lien": "https://www.nytimes.com/2026/12/10/nyregion/shen-yun-investigation-federal-raid.html",
-   "source": "nytimes.com",
+   "titre": "Was der digitale Euro bringen soll",
+   "lien": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
+   "source": "tagesschau.de",
    "compartiments": [
     "inflation-mondiale:monnaies",
     "monnaie-pouvoir:dollar_reserve"
@@ -190,491 +104,430 @@
   {
    "detecteur": "isole",
    "type": "compartiment",
-   "titre": "Succession d’Antonio Guterres à la tête de l’ONU : Emmanuel Macron, en soutenant discrètement Lana Nusseibeh, la candidate émiratie, irrite le Quai d’Orsay",
-   "lien": "https://www.lemonde.fr/international/article/2026/12/11/succession-d-antonio-guterres-a-la-tete-de-l-onu-emmanuel-macron-en-soutenant-discretement-lana-nusseibeh-la-candidate-emiratie-irrite-le-quai-d-orsay_6820744_3210.html",
-   "source": "lemonde.fr",
+   "titre": "La Junta Electoral Central rechaza todos los recursos de Vox sobre el voto CERA",
+   "lien": "https://www.eldiario.es/politica/junta-electoral-central-rechaza-recursos-vox-voto-cera_1_13732187.html",
+   "source": "eldiario.es",
    "compartiments": [
-    "organisations-internationales:onu"
+    "politique-interieure:coups_transitions"
    ],
-   "terme": "organisations-internationales:onu"
+   "terme": "politique-interieure:coups_transitions"
   },
   {
    "detecteur": "isole",
    "type": "compartiment",
-   "titre": "CDU-Bundesvorstand spricht sich für Parteiausschluss Mohrings aus",
-   "lien": "https://www.tagesschau.de/inland/innenpolitik/mohring-cdu-parteiausschluss-100.html",
-   "source": "tagesschau.de",
+   "titre": "Coventry MP Zarah Sultana quits Your Party she founded with Jeremy Corbyn",
+   "lien": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo",
+   "source": "bbc.co.uk",
    "compartiments": [
-    "partis-politiques:adhesion_militantisme"
+    "politique-interieure:partis"
    ],
-   "terme": "partis-politiques:adhesion_militantisme"
+   "terme": "politique-interieure:partis"
   },
   {
    "detecteur": "isole",
    "type": "compartiment",
-   "titre": "Le calcul judiciaire de Marine Le Pen qui oblige le RN à sortir du déni",
-   "lien": "https://www.huffingtonpost.fr/politique/article/le-calcul-judiciaire-de-marine-le-pen-qui-oblige-le-rn-a-sortir-du-deni_372512.html",
-   "source": "huffingtonpost.fr",
-   "compartiments": [
-    "politique-interieure:dirigeants"
-   ],
-   "terme": "politique-interieure:dirigeants"
-  },
-  {
-   "detecteur": "isole",
-   "type": "compartiment",
-   "titre": "One killed in ‘targeted attack’ on Milwaukee Islamic center, police chief says",
-   "lien": "https://www.washingtonpost.com/nation/2026/12/11/milwaukee-police-respond-incident-near-islamic-center/",
+   "titre": "FDA found cyclospora at Taylor Farms Mexico site and where lettuce was grown",
+   "lien": "https://www.washingtonpost.com/health/2026/10/02/fda-found-cyclospora-taylor-farms-mexico-site-where-lettuce-was-grown/",
    "source": "washingtonpost.com",
    "compartiments": [
-    "securite-publique:alertes"
+    "sciences-techniques:developpement"
    ],
-   "terme": "securite-publique:alertes"
-  },
-  {
-   "detecteur": "isole",
-   "type": "compartiment",
-   "titre": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
-   "lien": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
-   "source": "theverge.com",
-   "compartiments": [
-    "surveillance-espionnage:renseignement_etats"
-   ],
-   "terme": "surveillance-espionnage:renseignement_etats"
-  },
-  {
-   "detecteur": "isole",
-   "type": "compartiment",
-   "titre": "Reform’s leader on Bolton council calls disabled resident a ‘scrounger’",
-   "lien": "https://www.theguardian.com/politics/2026/dec/11/reforms-leader-on-bolton-council-calls-disabled-resident-a-scrounger",
-   "source": "theguardian.com",
-   "compartiments": [
-    "union-europeenne:institutions"
-   ],
-   "terme": "union-europeenne:institutions"
+   "terme": "sciences-techniques:developpement"
   },
   {
    "detecteur": "inattendue",
-   "terme": "accord_general",
+   "terme": "procedure_legislative",
    "type": "famille",
-   "titre": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
-   "lien": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
-   "source": "theverge.com"
+   "titre": "US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab",
+   "lien": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html",
+   "source": "tagesschau.de"
   },
   {
    "detecteur": "inattendue",
-   "terme": "election",
+   "terme": "action_executive",
    "type": "famille",
-   "titre": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
-   "lien": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
-   "source": "theverge.com"
-  },
-  {
-   "detecteur": "inattendue",
-   "terme": "entreprise",
-   "type": "famille",
-   "titre": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
-   "lien": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-   "source": "theverge.com"
+   "titre": "Trump Expands Use of Political Appointees Across Federal Government",
+   "lien": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+   "source": "nytimes.com"
   }
  ],
  "nuage": [
   {
-   "terme": "Ukraine",
-   "type": "pays",
-   "n": 5,
+   "terme": "Trump",
+   "type": "nom",
+   "n": 9,
    "articles": [
     {
-     "titre": "Car bomb kills Ukrainian general in centre of Kyiv",
-     "lien": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
-     "source": "bbc.co.uk"
+     "titre": "Trump appointee at State Department charged with stealing government data",
+     "lien": "https://www.washingtonpost.com/national-security/2026/12/11/trump-appointee-state-department-charged-with-stealing-government-data/",
+     "source": "washingtonpost.com"
     },
     {
-     "titre": "Car explosion rocks central Kyiv, killing 4",
-     "lien": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/",
-     "source": "kyivindependent.com"
-    },
-    {
-     "titre": "Ukraine reports first successful use of drone swarm technology in combat",
-     "lien": "https://kyivindependent.com/ukraine-reports-first-successful-use-of-drone-swarm-technology-in-combat/",
-     "source": "kyivindependent.com"
-    },
-    {
-     "titre": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
-     "lien": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+     "titre": "US Senate passes bill to avert government shutdown, sending it to Trump",
+     "lien": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump",
      "source": "aljazeera.com"
     },
     {
-     "titre": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
-     "lien": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+     "titre": "When Trump cut funding for a major Arctic climate report, scientists went rogue and did it anyway | CBC Radio",
+     "lien": "https://www.cbc.ca/radio/asithappens/researchers-call-on-canadian-gov-t-to-step-up-as-sea-ice-melts-oceans-acidify-and-polar-bears-starve-9.7458378",
+     "source": "cbc.ca"
+    },
+    {
+     "titre": "\"Der Boss will dieses Geld\": Trump schickt die \"Prinzessin der Dunkelheit\" zum Kassieren",
+     "lien": "https://www.n-tv.de/wirtschaft/Trump-schickt-die-Prinzessin-der-Dunkelheit-zum-Kassieren-id31627346.html",
+     "source": "n-tv.de"
+    },
+    {
+     "titre": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+     "lien": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
      "source": "theguardian.com"
-    }
-   ]
-  },
-  {
-   "terme": "Eisenkot",
-   "type": "nom",
-   "n": 4,
-   "articles": [
+    },
     {
-     "titre": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
-     "lien": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel",
+     "titre": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+     "lien": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722",
+     "source": "ft.com"
+    },
+    {
+     "titre": "Trump signs spending bill, averting last-minute government shutdown",
+     "lien": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown",
      "source": "aljazeera.com"
     },
     {
-     "titre": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
-     "lien": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot",
+     "titre": "Pete Hegseth is just a small part of why Trump’s $1.5 trillion pentagon request is ridiculous",
+     "lien": "https://www.motherjones.com/politics/2026/12/pete-hegseth-donald-trump-1-5-trillion-pentagon-budget-request/",
+     "source": "motherjones.com"
+    },
+    {
+     "titre": "US lawmakers give Trump greater control over copyright office",
+     "lien": "https://www.aljazeera.com/news/2026/12/12/us-lawmakers-give-trump-greater-control-over-copyright-office",
      "source": "aljazeera.com"
-    },
-    {
-     "titre": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
-     "lien": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power",
-     "source": "aljazeera.com"
-    },
-    {
-     "titre": "Cosa cambierà in Medio Oriente con il governo Eisenkot",
-     "lien": "https://www.internazionale.it/notizie/salah-hijazi/2026/12/11/israele-governo-eisenkot-medio-oriente",
-     "source": "internazionale.it"
-    }
-   ]
-  },
-  {
-   "terme": "Game Awards",
-   "type": "nom",
-   "n": 4,
-   "articles": [
-    {
-     "titre": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-     "lien": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-     "source": "theverge.com"
-    },
-    {
-     "titre": "All the reveals from The Game Awards 2026 for PC / Linux gamers",
-     "lien": "https://www.gamingonlinux.com/2026/12/all-the-reveals-from-the-game-awards-2026-for-pc-linux-gamers/",
-     "source": "gamingonlinux.com"
-    },
-    {
-     "titre": "The Game Awards 2026: All the biggest news and trailers",
-     "lien": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
-     "source": "theverge.com"
-    },
-    {
-     "titre": "« Boycottez les jeux Xbox » : le studio de Big Walk profite des Game Awards pour dénoncer Microsoft — Frandroid",
-     "lien": "https://www.frandroid.com/marques/3361033_boycottez-les-jeux-xbox-le-studio-de-big-walk-profite-des-game-awards-pour-denoncer-microsoft",
-     "source": "frandroid.com"
     }
    ]
   },
   {
    "terme": "Israël",
    "type": "pays",
-   "n": 4,
+   "n": 7,
    "articles": [
     {
-     "titre": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington",
-     "lien": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html",
-     "source": "nytimes.com"
-    },
-    {
-     "titre": "Le pétrole perd plus de 5 %, plombé par l’IA et les changements politiques en Israël",
-     "lien": "https://www.mediapart.fr/journal/fil-dactualites/111226/le-petrole-perd-plus-de-5-plombe-par-l-ia-et-les-changements-politiques-en-israel",
-     "source": "mediapart.fr"
-    },
-    {
-     "titre": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
-     "lien": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power",
+     "titre": "Why Israel’s closure of UNRWA schools continues despite UN demands",
+     "lien": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands",
      "source": "aljazeera.com"
     },
     {
-     "titre": "Israel did not commit genocide alone: Complicity demands consequences",
-     "lien": "https://www.aljazeera.com/opinions/2026/12/11/israel-did-not-commit-genocide-alone-complicity-demands-consequences",
+     "titre": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
+     "lien": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza",
      "source": "aljazeera.com"
-    }
-   ]
-  },
-  {
-   "terme": "Linux",
-   "type": "nom",
-   "n": 4,
-   "articles": [
-    {
-     "titre": "All the reveals from The Game Awards 2026 for PC / Linux gamers",
-     "lien": "https://www.gamingonlinux.com/2026/12/all-the-reveals-from-the-game-awards-2026-for-pc-linux-gamers/",
-     "source": "gamingonlinux.com"
     },
     {
-     "titre": "Kinoteka il nuovo player video Qt con supporto HDR per Linux e Windows",
-     "lien": "https://www.linuxeasy.org/kinoteka-il-nuovo-player-video-qt-con-supporto-hdr-per-linux-e-windows/",
-     "source": "linuxeasy.org"
+     "titre": "UN finding of likely Israeli war crimes in Lebanon may be non-binding – but that doesn’t mean it isn’t important",
+     "lien": "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121",
+     "source": "theconversation.com"
     },
     {
-     "titre": "Maginat la distribuzione Linux indipendente costruita da zero con Xfce e SysVinit",
-     "lien": "https://www.linuxeasy.org/maginat-la-distribuzione-linux-indipendente-costruita-da-zero-con-xfce-e-sysvinit/",
-     "source": "linuxeasy.org"
+     "titre": "Pregnant woman and husband among five killed in Israeli attacks on Gaza",
+     "lien": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza",
+     "source": "aljazeera.com"
     },
     {
-     "titre": "Magnífico l'app open per liberare spazio su Linux",
-     "lien": "https://www.linuxeasy.org/magnifico-lapp-open-per-liberare-spazio-su-linux/",
-     "source": "linuxeasy.org"
+     "titre": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+     "lien": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
+     "source": "bbc.co.uk"
+    },
+    {
+     "titre": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+     "lien": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
+     "source": "theguardian.com"
+    },
+    {
+     "titre": "Eisenkot appoints Ron Prosor as Israel's new U.S. ambassador",
+     "lien": "https://www.axios.com/2026/12/12/eisenkot-ron-prosor-israel-ambassador-us",
+     "source": "axios.com"
     }
    ]
   },
   {
    "terme": "Russie",
    "type": "pays",
-   "n": 4,
+   "n": 6,
    "articles": [
     {
-     "titre": "Russian glide bomb strikes leave Kherson power plant out of service at least until end of winter",
-     "lien": "https://kyivindependent.com/russian-glide-bomb-strikes-leave-kherson-power-plant-out-of-service-at-least-until-end-of-winter/",
+     "titre": "Russian chemical, power plants under fire in mass Ukrainian drone attack across country, locals say",
+     "lien": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/",
      "source": "kyivindependent.com"
     },
     {
-     "titre": "Russian attack on public minibus in Zaporizhzhia kills 5, injures 7",
-     "lien": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
+     "titre": "General Staff: Russia has lost 1,682,559 troops in Ukraine since Feb. 24, 2022",
+     "lien": "https://kyivindependent.com/general-staff-russia-has-lost-1-682-559-troops-in-ukraine-since-feb-24-2022/",
      "source": "kyivindependent.com"
     },
     {
-     "titre": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
-     "lien": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+     "titre": "Owner of car in deadly Kyiv car bombing holds Russian citizenship, Slidstvo.Info reports",
+     "lien": "https://kyivindependent.com/owner-of-car-in-deadly-kyiv-car-bombing-holds-russian-citizenship-slidstvo-info-reports/",
+     "source": "kyivindependent.com"
+    },
+    {
+     "titre": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+     "lien": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+     "source": "theguardian.com"
+    },
+    {
+     "titre": "Ukraine destroyed, suppressed over 8,000 Russian drones in one week, General Staff says",
+     "lien": "https://kyivindependent.com/ukraine-destroyed-suppressed-over-8-000-russian-drones-in-one-week-general-staff-says/",
+     "source": "kyivindependent.com"
+    },
+    {
+     "titre": "Azovstal defenders' families suspend promoting rallies across Ukraine after Russian attack in Zaporizhzhia",
+     "lien": "https://kyivindependent.com/azovstal-defenders-families-suspend-promoting-rallies-across-ukraine-after-russian-attack-in-zaporizhzhia/",
+     "source": "kyivindependent.com"
+    }
+   ]
+  },
+  {
+   "terme": "Ukraine",
+   "type": "pays",
+   "n": 6,
+   "articles": [
+    {
+     "titre": "Russian chemical, power plants under fire in mass Ukrainian drone attack across country, locals say",
+     "lien": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/",
+     "source": "kyivindependent.com"
+    },
+    {
+     "titre": "General Staff: Russia has lost 1,682,559 troops in Ukraine since Feb. 24, 2022",
+     "lien": "https://kyivindependent.com/general-staff-russia-has-lost-1-682-559-troops-in-ukraine-since-feb-24-2022/",
+     "source": "kyivindependent.com"
+    },
+    {
+     "titre": "A low-profile Ukrainian company making missile drones in Germany",
+     "lien": "https://www.euronews.com/2026/12/12/exclusive-interview-low-profile-ukrainian-drone-company-produces-weapons-in-germany",
+     "source": "euronews.com"
+    },
+    {
+     "titre": "Owner of car in deadly Kyiv car bombing holds Russian citizenship, Slidstvo.Info reports",
+     "lien": "https://kyivindependent.com/owner-of-car-in-deadly-kyiv-car-bombing-holds-russian-citizenship-slidstvo-info-reports/",
+     "source": "kyivindependent.com"
+    },
+    {
+     "titre": "Ukraine destroyed, suppressed over 8,000 Russian drones in one week, General Staff says",
+     "lien": "https://kyivindependent.com/ukraine-destroyed-suppressed-over-8-000-russian-drones-in-one-week-general-staff-says/",
+     "source": "kyivindependent.com"
+    },
+    {
+     "titre": "Azovstal defenders' families suspend promoting rallies across Ukraine after Russian attack in Zaporizhzhia",
+     "lien": "https://kyivindependent.com/azovstal-defenders-families-suspend-promoting-rallies-across-ukraine-after-russian-attack-in-zaporizhzhia/",
+     "source": "kyivindependent.com"
+    }
+   ]
+  },
+  {
+   "terme": "Milwaukee",
+   "type": "nom",
+   "n": 5,
+   "articles": [
+    {
+     "titre": "400+ Mosque Attacks Preceding Today’s Attack on the Islamic Dawah Center in Milwaukee",
+     "lien": "https://www.qasimrashid.com/p/400-mosque-attacks-preceding-todays",
+     "source": "qasimrashid.com"
+    },
+    {
+     "titre": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+     "lien": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
+     "source": "bbc.co.uk"
+    },
+    {
+     "titre": "États-Unis : une “attaque ciblée” contre une mosquée fait un mort à Milwaukee",
+     "lien": "https://www.courrierinternational.com/article/islamophobie-etats-unis-une-attaque-ciblee-contre-une-mosquee-fait-un-mort-a-milwaukee_294957",
+     "source": "courrierinternational.com"
+    },
+    {
+     "titre": "Milwaukee mosque attack: What we know about the victims, suspect",
+     "lien": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman",
      "source": "aljazeera.com"
     },
     {
-     "titre": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
-     "lien": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+     "titre": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim",
+     "source": "aljazeera.com"
+    }
+   ]
+  },
+  {
+   "terme": "Serbie",
+   "type": "pays",
+   "n": 5,
+   "articles": [
+    {
+     "titre": "Serbia explosion: Deaths reported and hundreds injured in massive blast at explosives factory",
+     "lien": "https://www.bbc.com/news/live/cv5y1kekj08jt",
+     "source": "bbc.com"
+    },
+    {
+     "titre": "Serbia explosion: Deaths reported and hundreds injured in massive blast at explosives factory",
+     "lien": "https://www.bbc.co.uk/news/live/cv5y1kekj08jt",
+     "source": "bbc.co.uk"
+    },
+    {
+     "titre": "VIDÉOS. Violentes explosions dans une usine d’explosifs en Serbie : environ 300 blessés admis aux urgences, des évacuations ordonnées",
+     "lien": "https://www.sudouest.fr/sante/hopital/videos-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-environ-300-blesses-admis-aux-urgences-des-evacuations-ordonnees-31887931.php",
+     "source": "sudouest.fr"
+    },
+    {
+     "titre": "Más de 700 heridos por varias detonaciones en una fábrica de explosivos en Serbia",
+     "lien": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html",
+     "source": "elpais.com"
+    },
+    {
+     "titre": "En Serbie, des déflagrations dans une usine d’explosifs font plus de 700 blessés",
+     "lien": "https://www.courrierinternational.com/article/catastrophe-en-serbie-des-deflagrations-dans-une-usine-d-explosifs-font-plus-de-700-blesses_294990",
+     "source": "courrierinternational.com"
+    }
+   ]
+  },
+  {
+   "terme": "Allemagne",
+   "type": "pays",
+   "n": 4,
+   "articles": [
+    {
+     "titre": "A low-profile Ukrainian company making missile drones in Germany",
+     "lien": "https://www.euronews.com/2026/12/12/exclusive-interview-low-profile-ukrainian-drone-company-produces-weapons-in-germany",
+     "source": "euronews.com"
+    },
+    {
+     "titre": "The far right: older people in Spain and Germany find echoes of the past impossible to ignore",
+     "lien": "https://www.theguardian.com/world/2026/dec/12/far-right-older-people-spain-germany-afd-vox-echoes-of-the-past",
+     "source": "theguardian.com"
+    },
+    {
+     "titre": "Germany’s far-right says Tesla looking to invest in Saxony-Anhalt",
+     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/12/germanys-far-right-says-tesla-looking-to-invest-in-saxony-anhalt",
+     "source": "aljazeera.com"
+    },
+    {
+     "titre": "Tens of thousands rally against far-right AfD across Germany",
+     "lien": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany",
+     "source": "aljazeera.com"
+    }
+   ]
+  },
+  {
+   "terme": "OpenAI",
+   "type": "nom",
+   "n": 4,
+   "articles": [
+    {
+     "titre": "Exclusive: OpenAI will not reveal hardware device in 2026 as planned. CEO Sam Altman says leaks ‘could start to happen’",
+     "lien": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
+     "source": "fortune.com"
+    },
+    {
+     "titre": "OpenAI’s new water and power numbers are missing the big picture",
+     "lien": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+     "source": "theverge.com"
+    },
+    {
+     "titre": "Meet the hackers from Calif that OpenAI and Anthropic turn to first",
+     "lien": "https://www.businessinsider.com/calif-hackers-openai-anthropic-ai-cybersecurity-2026-12",
+     "source": "businessinsider.com"
+    },
+    {
+     "titre": "OpenAI、最上位モデル「GPT‑6.3 Astra」 1日以上の自律動作、動画・音声を直接理解",
+     "lien": "https://www.watch.impress.co.jp/docs/news/2164298.html",
+     "source": "watch.impress.co.jp"
+    }
+   ]
+  },
+  {
+   "terme": "Palestine",
+   "type": "pays",
+   "n": 4,
+   "articles": [
+    {
+     "titre": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
+     "lien": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza",
+     "source": "aljazeera.com"
+    },
+    {
+     "titre": "Pregnant woman and husband among five killed in Israeli attacks on Gaza",
+     "lien": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza",
+     "source": "aljazeera.com"
+    },
+    {
+     "titre": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+     "lien": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
+     "source": "bbc.co.uk"
+    },
+    {
+     "titre": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+     "lien": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
      "source": "theguardian.com"
     }
    ]
   },
   {
-   "terme": "Trump",
+   "terme": "Sachsen-Anhalt",
    "type": "nom",
    "n": 4,
    "articles": [
     {
-     "titre": "HIV deaths jump 26% in Zambia after Trump aid cuts – shredding Musk’s ‘zero dead’ claim",
-     "lien": "https://www.independent.co.uk/news/world/americas/us-politics/trump-musk-aid-cuts-hiv-aids-doge-b3101152.html",
-     "source": "independent.co.uk"
-    },
-    {
-     "titre": "Trump on Netanyahu's departure: \"It was time\"",
-     "lien": "https://www.axios.com/2026/12/11/trump-netanyahu-eisenkot-israel-international-standing",
-     "source": "axios.com"
-    },
-    {
-     "titre": "Trump asegura que Putin ha accedido a una tregua de Navidad en Ucrania",
-     "lien": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
-     "source": "elpais.com"
-    },
-    {
-     "titre": "Kash Patel Makes Trump 'Honorary Special Agent': VIDEO",
-     "lien": "https://www.comicsands.com/trump-patel-honorary-special-agent",
-     "source": "comicsands.com"
-    }
-   ]
-  },
-  {
-   "terme": "Bundestag",
-   "type": "nom",
-   "n": 3,
-   "articles": [
-    {
-     "titre": "Deutscher Bundestag - Bundestag hebt Immunität von Steffen Janich auf",
-     "lien": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-immunitaet-1154868",
-     "source": "bundestag.de"
-    },
-    {
-     "titre": "Pflegeneuordnungsgesetz: Bundestag beschließt schwarz-rote Pflegereform",
-     "lien": "https://www.zeit.de/politik/deutschland/2026-12/pflegereform-pflegeneuordnungsgesetz-bundestag-carsten-linnemann-pflegeversicherung-gxe",
+     "titre": "Staatskanzleichef in Sachsen-Anhalt: Regiert in der Staatskanzlei in Magdeburg ein langjähriger Neonazi?",
+     "lien": "https://www.zeit.de/politik/deutschland/2026-12/staatskanzlei-chef-sachsen-anhalt-lauren-nothdurft-neonazi-rassenlehre",
      "source": "zeit.de"
     },
     {
-     "titre": "Bundestag beschließt Reform des Wohngelds - keine Erhöhung 2027",
-     "lien": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html",
+     "titre": "Der Stuhl des Kanzlers wackelt nach der Abstimmung in Sachsen-Anhalt",
+     "lien": "https://www.tagesschau.de/inland/innenpolitik/kanzler-merz-rueckhalt-cdu-csu-spd-100.html",
+     "source": "tagesschau.de"
+    },
+    {
+     "titre": "Nach AfD-Sieg in Sachsen-Anhalt: Zehntausende demonstrieren gegen AfD-Regierung",
+     "lien": "https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung-a-e01410dd-844b-4347-beae-b7aa329122a1",
+     "source": "spiegel.de"
+    },
+    {
+     "titre": "Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?",
+     "lien": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html",
      "source": "tagesschau.de"
     }
    ]
   },
   {
-   "terme": "Congress",
+   "terme": "Christmas",
    "type": "nom",
    "n": 3,
    "articles": [
     {
-     "titre": "More bartenders in Congress, please | Amanda Marcotte",
-     "lien": "https://www.patreon.com/AmandaMarcotte/posts/more-bartenders-177856723",
-     "source": "patreon.com"
+     "titre": "How 2 medieval mothers-turned-mystics transformed Christmas with their visions of the Nativity",
+     "lien": "https://theconversation.com/how-2-medieval-mothers-turned-mystics-transformed-christmas-with-their-visions-of-the-nativity-297101",
+     "source": "theconversation.com"
     },
     {
-     "titre": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
-     "lien": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
-     "source": "theverge.com"
-    },
-    {
-     "titre": "Blocking ballroom a top priority for new Congress, key lawmaker says",
-     "lien": "https://www.washingtonpost.com/politics/2026/12/11/democrats-plan-early-move-block-trump-ballroom-key-lawmaker-says/",
-     "source": "washingtonpost.com"
-    }
-   ]
-  },
-  {
-   "terme": "Elon Musk",
-   "type": "nom",
-   "n": 3,
-   "articles": [
-    {
-     "titre": "Lewis Hamilton says he will keep speaking up after Elon Musk branded him a 'hypocrite'",
-     "lien": "https://www.bbc.com/sport/formula1/articles/cxyvd2n44mjzo",
-     "source": "bbc.com"
-    },
-    {
-     "titre": "Arizona County Approved Elon Musk’s $50 Billion Data Center After 9 Hour Meeting",
-     "lien": "https://www.404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting/",
-     "source": "404media.co"
-    },
-    {
-     "titre": "Power plants for Elon Musk’s giant datacenter in Tennessee produce plume of air pollution visible from space",
-     "lien": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
-     "source": "theguardian.com"
-    }
-   ]
-  },
-  {
-   "terme": "Melilla",
-   "type": "nom",
-   "n": 3,
-   "articles": [
-    {
-     "titre": "Última hora de la actualidad política, en directo | La Junta Electoral Central rechaza el recurso del PP y Vox sobre las elecciones en Melilla",
-     "lien": "https://elpais.com/espana/2026-12-11/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "source": "elpais.com"
-    },
-    {
-     "titre": "De la impunidad de la masacre de Melilla a la normalización de la crueldad en frontera: el caso Mahamat",
-     "lien": "https://www.elsaltodiario.com/melilla/impunidad-masacre-melilla-normalizacion-crueldad-frontera-caso-mahamat",
-     "source": "elsaltodiario.com"
-    },
-    {
-     "titre": "La Junta Electoral Central rechaza por unanimidad el recurso del PP y Vox sobre las elecciones en Melilla",
-     "lien": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-rechaza-el-recurso-del-pp-y-vox-sobre-las-elecciones-en-melilla.html",
-     "source": "elpais.com"
-    }
-   ]
-  },
-  {
-   "terme": "Microsoft",
-   "type": "nom",
-   "n": 3,
-   "articles": [
-    {
-     "titre": "Microsoft、Webサーバー「IIS」の緊急パッチを公開 ～すでに脆弱性を悪用した攻撃も",
-     "lien": "https://forest.watch.impress.co.jp/docs/news/2163868.html",
-     "source": "forest.watch.impress.co.jp"
-    },
-    {
-     "titre": "« Boycottez les jeux Xbox » : le studio de Big Walk profite des Game Awards pour dénoncer Microsoft — Frandroid",
-     "lien": "https://www.frandroid.com/marques/3361033_boycottez-les-jeux-xbox-le-studio-de-big-walk-profite-des-game-awards-pour-denoncer-microsoft",
-     "source": "frandroid.com"
-    },
-    {
-     "titre": "This is Microsoft’s new Windows 11 wallpaper",
-     "lien": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-     "source": "theverge.com"
-    }
-   ]
-  },
-  {
-   "terme": "Netanyahu",
-   "type": "nom",
-   "n": 3,
-   "articles": [
-    {
-     "titre": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
-     "lien": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel",
+     "titre": "Muslims are (allegedly) cancelling Christmas again",
+     "lien": "https://www.aljazeera.com/opinions/2026/12/12/muslims-are-allegedly-cancelling-christmas-again",
      "source": "aljazeera.com"
     },
     {
-     "titre": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
-     "lien": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot",
-     "source": "aljazeera.com"
-    },
-    {
-     "titre": "Trump on Netanyahu's departure: \"It was time\"",
-     "lien": "https://www.axios.com/2026/12/11/trump-netanyahu-eisenkot-israel-international-standing",
-     "source": "axios.com"
+     "titre": "Kroger eviscerated by senator for laying off 3,000 corporate workers before Christmas to move jobs overseas",
+     "lien": "https://www.independent.co.uk/news/world/americas/kroger-ohio-sentator-slams-layoffs-overseas-jobs-b3101630.html",
+     "source": "independent.co.uk"
     }
    ]
   },
   {
-   "terme": "Putin",
-   "type": "nom",
-   "n": 3,
-   "articles": [
-    {
-     "titre": "Conferenza stampa di Putin: niente tregua in Ucraina e minacce alla NATO",
-     "lien": "https://www.valigiablu.it/putin-conferenza-fine-anno-guerra-ucraina-nato/",
-     "source": "valigiablu.it"
-    },
-    {
-     "titre": "Trump asegura que Putin ha accedido a una tregua de Navidad en Ucrania",
-     "lien": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
-     "source": "elpais.com"
-    },
-    {
-     "titre": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
-     "lien": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
-     "source": "aljazeera.com"
-    }
-   ]
-  },
-  {
-   "terme": "ARMORED CORE PRISONER’S",
+   "terme": "Anthropic",
    "type": "nom",
    "n": 2,
    "articles": [
     {
-     "titre": "『アーマード・コア』新作『ARMORED CORE PRISONER’S VIGIL』発表。マルチプレイや協力プレイを含む新作 - AUTOMATON",
-     "lien": "https://automaton-media.com/articles/newsjp/ac6-20261211-484282/",
-     "source": "automaton-media.com"
+     "titre": "Meet the hackers from Calif that OpenAI and Anthropic turn to first",
+     "lien": "https://www.businessinsider.com/calif-hackers-openai-anthropic-ai-cybersecurity-2026-12",
+     "source": "businessinsider.com"
     },
     {
-     "titre": "『アーマードコア』の新作発表！！！2027年に登場。タイトルは『ARMORED CORE PRISONER’S VIGIL』、荒廃とした世界で、二脚型の機体が暴れ回る映像も公開",
-     "lien": "https://news.denfaminicogamer.jp/news/2612113g",
-     "source": "news.denfaminicogamer.jp"
-    }
-   ]
-  },
-  {
-   "terme": "About",
-   "type": "nom",
-   "n": 2,
-   "articles": [
-    {
-     "titre": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-     "lien": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-     "source": "thehackernews.com"
-    },
-    {
-     "titre": "What does Parks Canada save by cutting search and rescue dog program? About $19K a year | CBC News",
-     "lien": "https://www.cbc.ca/news/canada/calgary/parks-canada-search-and-rescue-dog-program-budget-cuts-9.7454861",
-     "source": "cbc.ca"
-    }
-   ]
-  },
-  {
-   "terme": "Amodei",
-   "type": "nom",
-   "n": 2,
-   "articles": [
-    {
-     "titre": "Who is Time Person of The Year Dario Amodei?",
-     "lien": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o",
-     "source": "bbc.co.uk"
-    },
-    {
-     "titre": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act.",
-     "lien": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-     "source": "impidev.substack.com"
+     "titre": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers | TechCrunch",
+     "lien": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+     "source": "techcrunch.com"
     }
    ]
   },
@@ -684,326 +537,241 @@
    "n": 2,
    "articles": [
     {
-     "titre": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-     "source": "theverge.com"
+     "titre": "OpenAI、最上位モデル「GPT‑6.3 Astra」 1日以上の自律動作、動画・音声を直接理解",
+     "lien": "https://www.watch.impress.co.jp/docs/news/2164298.html",
+     "source": "watch.impress.co.jp"
     },
     {
-     "titre": "Introducing GPT‑6.3 Astra",
-     "lien": "https://openai.com/index/introducing-gpt-6-3-astra/",
-     "source": "openai.com"
+     "titre": "Opus 5.5とGemini 4 Neon超え「GPT-6.3 Astra」登場",
+     "lien": "https://pc.watch.impress.co.jp/docs/news/2164296.html",
+     "source": "pc.watch.impress.co.jp"
     }
    ]
   },
   {
-   "terme": "BioShock",
+   "terme": "Bolloré",
    "type": "nom",
    "n": 2,
    "articles": [
     {
-     "titre": "The next BioShock is a new shooter called Memento Mori",
-     "lien": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
-     "source": "theverge.com"
-    },
-    {
-     "titre": "BioShock, BioShock 2 and BioShock Infinite get upgraded Legacy Editions and all Steam Deck Verified",
-     "lien": "https://www.gamingonlinux.com/2026/12/bioshock-bioshock-2-and-bioshock-infinite-get-upgraded-legacy-editions-and-all-steam-deck-verified/",
-     "source": "gamingonlinux.com"
-    }
-   ]
-  },
-  {
-   "terme": "Christmas",
-   "type": "nom",
-   "n": 2,
-   "articles": [
-    {
-     "titre": "Chris Mason: Five days and five big moments for PM before Christmas break",
-     "lien": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo",
-     "source": "bbc.co.uk"
-    },
-    {
-     "titre": "Republican US senator facing criticism after displaying 500lb bomb as Christmas ‘tree’ in congressional office",
-     "lien": "https://www.theguardian.com/us-news/2026/dec/11/james-lankford-oklahoma-christmas-tree-bomb",
-     "source": "theguardian.com"
-    }
-   ]
-  },
-  {
-   "terme": "Deutschland",
-   "type": "nom",
-   "n": 2,
-   "articles": [
-    {
-     "titre": "27.000 Menschen in Deutschland in Abschiebehaft",
-     "lien": "https://www.tagesschau.de/investigativ/rbb/abschiebehaft-deutschland-100.html",
-     "source": "tagesschau.de"
-    },
-    {
-     "titre": "Rechtsextreme Regierung in Sachsen-Anhalt: »Die AfD und der Faschismus in Deutschland sind gefährlicher als Donald Trump«",
-     "lien": "https://www.spiegel.de/ausland/demokratie-der-faschismus-in-deutschland-ist-gefaehrlicher-als-donald-trump-und-der-faschismus-in-den-usa-interview-mit-dem-experten-jason-stanley-a-27799508-38ba-49f0-ad48-d7e5d73cd228",
-     "source": "spiegel.de"
-    }
-   ]
-  },
-  {
-   "terme": "Five",
-   "type": "nom",
-   "n": 2,
-   "articles": [
-    {
-     "titre": "Chris Mason: Five days and five big moments for PM before Christmas break",
-     "lien": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo",
-     "source": "bbc.co.uk"
-    },
-    {
-     "titre": "Apple Wallet: Five of my favorite features for iPhone - 9to5Mac",
-     "lien": "https://9to5mac.com/2026/12/11/apple-wallet-five-features-ive-been-loving-lately/",
-     "source": "9to5mac.com"
-    }
-   ]
-  },
-  {
-   "terme": "Royaume-Uni",
-   "type": "pays",
-   "n": 2,
-   "articles": [
-    {
-     "titre": "Brexit is looking more like a mistake. Britain must now decide how it wants to return to Europe",
-     "lien": "https://www.thejournal.ie/readme/uk-ireland-relations-7252945-Dec2026/",
-     "source": "thejournal.ie"
-    },
-    {
-     "titre": "British woman who was world's oldest person dies aged 117",
-     "lien": "https://www.bbc.co.uk/news/articles/cj1dv1576x6qo",
-     "source": "bbc.co.uk"
-    }
-   ]
-  },
-  {
-   "terme": "Ginette Kolinka",
-   "type": "nom",
-   "n": 2,
-   "articles": [
-    {
-     "titre": "Un hommage national va être rendu à Ginette Kolinka, l’une des dernières survivantes françaises de la Shoah",
-     "lien": "https://www.huffingtonpost.fr/france/article/un-hommage-national-va-etre-rendu-a-ginette-kolinka-l-une-des-dernieres-survivantes-francaises-de-la-shoah_372477.html",
-     "source": "huffingtonpost.fr"
-    },
-    {
-     "titre": "Hommage national à Ginette Kolinka : après Trappes, le RN récidive aux Invalides",
-     "lien": "https://www.humanite.fr/societe/antisemitisme/hommage-national-a-ginette-kolinka-apres-trappes-le-rn-recidive-aux-invalides",
+     "titre": "Bolloré attaque Off Investigation : « Il veut étouffer la liberté d'informer » - L'Humanité",
+     "lien": "https://www.humanite.fr/medias/extreme-droite/bollore-attaque-off-investigation-il-veut-etouffer-la-liberte-dinformer",
      "source": "humanite.fr"
-    }
-   ]
-  },
-  {
-   "terme": "Iran",
-   "type": "pays",
-   "n": 2,
-   "articles": [
-    {
-     "titre": "Iran war live: IRGC says 2 ‘rogue’ tankers exploded in Strait of Hormuz",
-     "lien": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
-     "source": "aljazeera.com"
     },
     {
-     "titre": "Oil price falls to lowest since August on Iran war peace hopes",
-     "lien": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
-     "source": "bbc.co.uk"
-    }
-   ]
-  },
-  {
-   "terme": "Jetzt",
-   "type": "nom",
-   "n": 2,
-   "articles": [
-    {
-     "titre": "Jetzt anwenden: Weitere IIS-Lücke mit ungeplantem Windows-Update",
-     "lien": "https://www.heise.de/news/Admin-Sonderschichten-Weitere-IIS-Luecke-mit-ungeplantem-Windows-Update-11557012.html",
-     "source": "heise.de"
-    },
-    {
-     "titre": "Jetzt spenden!",
-     "lien": "https://fragdenstaat.de/spenden/socials/",
-     "source": "fragdenstaat.de"
-    }
-   ]
-  },
-  {
-   "terme": "Mark Kelly",
-   "type": "nom",
-   "n": 2,
-   "articles": [
-    {
-     "titre": "Pete Hegseth can’t punish Dem. Sen. Mark Kelly for urging US service members to refuse illegal orders, appeals court rules",
-     "lien": "https://www.cnn.com/2026/12/11/politics/mark-kelly-cant-be-punished-video-soldiers",
-     "source": "cnn.com"
-    },
-    {
-     "titre": "Appeals court rules Pentagon can’t punish Mark Kelly for urging troops to refuse illegal orders",
-     "lien": "https://www.pbs.org/newshour/politics/appeals-court-rules-pentagon-cant-punish-mark-kelly-for-urging-troops-to-refuse-illegal-orders",
-     "source": "pbs.org"
-    }
-   ]
-  },
-  {
-   "terme": "Paris",
-   "type": "nom",
-   "n": 2,
-   "articles": [
-    {
-     "titre": "Fin des panneaux directionnels à Paris : « Notre signalétique n’est pas un vestige du passé, elle est un outil robuste, universel et accessible à tous »",
-     "lien": "https://www.lemonde.fr/idees/article/2026/12/11/fin-des-panneaux-directionnels-a-paris-notre-signaletique-n-est-pas-un-vestige-du-passe-elle-est-un-outil-robuste-universel-et-accessible-a-tous_6820609_3232.html",
-     "source": "lemonde.fr"
-    },
-    {
-     "titre": "La Région Ile-de-France épinglée pour sa gestion de la billetterie des JO de Paris 2024",
-     "lien": "https://www.franceinfo.fr/les-jeux-olympiques/paris-2024/la-region-ile-de-france-epinglee-pour-sa-gestion-de-la-billetterie-des-jo-de-paris-2024_8324715.html",
+     "titre": "L'enseigne Relay affirme \"son attachement à la liberté d'expression\" et \"au pluralisme\" après des actions de militants anti-Bolloré",
+     "lien": "https://www.franceinfo.fr/culture/l-enseigne-relay-affirme-son-attachement-a-la-liberte-d-expression-et-au-pluralisme-apres-des-actions-de-militants-anti-bollore_8326503.html",
      "source": "franceinfo.fr"
     }
    ]
   },
   {
-   "terme": "Pentagon",
-   "type": "nom",
+   "terme": "Chine",
+   "type": "pays",
    "n": 2,
    "articles": [
     {
-     "titre": "Hackers reportedly breach US Cyber Command, target Pentagon",
-     "lien": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-     "source": "bleepingcomputer.com"
+     "titre": "Reprint of Carney's book Value(s) is weaker on climate, softer on China | CBC News",
+     "lien": "https://www.cbc.ca/news/politics/carney-values-changes-9.7458506",
+     "source": "cbc.ca"
     },
     {
-     "titre": "Appeals court rules Pentagon can’t punish Mark Kelly for urging troops to refuse illegal orders",
-     "lien": "https://www.pbs.org/newshour/politics/appeals-court-rules-pentagon-cant-punish-mark-kelly-for-urging-troops-to-refuse-illegal-orders",
-     "source": "pbs.org"
+     "titre": "UK downplays China’s suggestions of new military ties: What that means",
+     "lien": "https://www.aljazeera.com/news/2026/12/12/uk-downplays-chinas-claims-of-new-military-ties-what-that-means",
+     "source": "aljazeera.com"
     }
    ]
   },
   {
-   "terme": "Reform",
+   "terme": "Deaths",
    "type": "nom",
    "n": 2,
    "articles": [
     {
-     "titre": "Reform’s leader on Bolton council calls disabled resident a ‘scrounger’",
-     "lien": "https://www.theguardian.com/politics/2026/dec/11/reforms-leader-on-bolton-council-calls-disabled-resident-a-scrounger",
+     "titre": "Serbia explosion: Deaths reported and hundreds injured in massive blast at explosives factory",
+     "lien": "https://www.bbc.com/news/live/cv5y1kekj08jt",
+     "source": "bbc.com"
+    },
+    {
+     "titre": "Serbia explosion: Deaths reported and hundreds injured in massive blast at explosives factory",
+     "lien": "https://www.bbc.co.uk/news/live/cv5y1kekj08jt",
+     "source": "bbc.co.uk"
+    }
+   ]
+  },
+  {
+   "terme": "Espagne",
+   "type": "pays",
+   "n": 2,
+   "articles": [
+    {
+     "titre": "The far right: older people in Spain and Germany find echoes of the past impossible to ignore",
+     "lien": "https://www.theguardian.com/world/2026/dec/12/far-right-older-people-spain-germany-afd-vox-echoes-of-the-past",
      "source": "theguardian.com"
     },
     {
-     "titre": "Bundestag beschließt Reform des Wohngelds - keine Erhöhung 2027",
-     "lien": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html",
+     "titre": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+     "lien": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile",
+     "source": "aljazeera.com"
+    }
+   ]
+  },
+  {
+   "terme": "France",
+   "type": "pays",
+   "n": 2,
+   "articles": [
+    {
+     "titre": "Ma soirée au Canon français, ce banquet trempé de nostalgie qui ébranle la France",
+     "lien": "https://www.courrierinternational.com/article/vu-des-etats-unis-ma-soiree-au-canon-francais-ce-banquet-trempe-de-nostalgie-qui-ebranle-la-france_292110",
+     "source": "courrierinternational.com"
+    },
+    {
+     "titre": "Paris protesters demand French news channel CNews be taken off air",
+     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/12/paris-protesters-demand-french-news-channel-cnews-be-taken-off-air",
+     "source": "aljazeera.com"
+    }
+   ]
+  },
+  {
+   "terme": "Federal",
+   "type": "nom",
+   "n": 2,
+   "articles": [
+    {
+     "titre": "Federal agents search Shen Yun compound in Orange County",
+     "lien": "https://midhudsonnews.com/2026/12/12/federal-agents-search-shen-yun-compound-in-orange-county/",
+     "source": "midhudsonnews.com"
+    },
+    {
+     "titre": "Trump Expands Use of Political Appointees Across Federal Government",
+     "lien": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+     "source": "nytimes.com"
+    }
+   ]
+  },
+  {
+   "terme": "Muslim",
+   "type": "nom",
+   "n": 2,
+   "articles": [
+    {
+     "titre": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+     "lien": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
+     "source": "bbc.co.uk"
+    },
+    {
+     "titre": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim",
+     "source": "aljazeera.com"
+    }
+   ]
+  },
+  {
+   "terme": "Poised",
+   "type": "nom",
+   "n": 2,
+   "articles": [
+    {
+     "titre": "Poised in Winter’s Stillness",
+     "lien": "https://www.smartphonography.club/2026/12/poised-in-winters-stillness/?utm_source=mastodon&utm_medium=jetpack_social",
+     "source": "smartphonography.club"
+    },
+    {
+     "titre": "The Texas Democrat Poised to Unwind Ken Paxton’s Legacy",
+     "lien": "https://www.politico.com/news/magazine/2026/12/12/nathan-johnson-texas-ag-ken-paxton-legacy-01201461",
+     "source": "politico.com"
+    }
+   ]
+  },
+  {
+   "terme": "Puigdemont",
+   "type": "nom",
+   "n": 2,
+   "articles": [
+    {
+     "titre": "Puigdemont regresa a Catalunya nueve años después: \"El referéndum y la proclamación de independencia fueron actos legítimos\"",
+     "lien": "https://www.eldiario.es/catalunya/puigdemont-emprende-viaje-regreso-catalunya-nueve-anos-belgica_1_13690321.html",
+     "source": "eldiario.es"
+    },
+    {
+     "titre": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+     "lien": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile",
+     "source": "aljazeera.com"
+    }
+   ]
+  },
+  {
+   "terme": "US Senate",
+   "type": "nom",
+   "n": 2,
+   "articles": [
+    {
+     "titre": "US Senate passes short-term measure to avoid government shutdown",
+     "lien": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
+     "source": "theguardian.com"
+    },
+    {
+     "titre": "US Senate passes bill to avert government shutdown, sending it to Trump",
+     "lien": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump",
+     "source": "aljazeera.com"
+    }
+   ]
+  },
+  {
+   "terme": "Week",
+   "type": "nom",
+   "n": 2,
+   "articles": [
+    {
+     "titre": "He told his family he might die in jail. The next day, he did | This Week in India # 50",
+     "lien": "https://fascisminindia.substack.com/p/he-told-his-family-he-might-die-in",
+     "source": "fascisminindia.substack.com"
+    },
+    {
+     "titre": "Top Stories: iOS 27.3 Next Week, Apple's Early 2027 Release Plans, and More",
+     "lien": "https://www.macrumors.com/2026/12/12/top-stories-ios-27-3-next-week/",
+     "source": "macrumors.com"
+    }
+   ]
+  },
+  {
+   "terme": "Zehntausende",
+   "type": "nom",
+   "n": 2,
+   "articles": [
+    {
+     "titre": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
+     "lien": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
      "source": "tagesschau.de"
-    }
-   ]
-  },
-  {
-   "terme": "Rise",
-   "type": "nom",
-   "n": 2,
-   "articles": [
-    {
-     "titre": "Rise of US delivery drones spurs record noise complaints, DIY flight trackers",
-     "lien": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
-     "source": "arstechnica.com"
     },
     {
-     "titre": "COVID Continues to Rise to High Levels in US: Update for December 11, 2026",
-     "lien": "https://medium.com/@augieray_66704/covid-continues-to-rise-to-high-levels-in-us-update-for-december-11-2026-11407b4bd6ad",
-     "source": "medium.com"
-    }
-   ]
-  },
-  {
-   "terme": "Sachsen-Anhalt",
-   "type": "nom",
-   "n": 2,
-   "articles": [
-    {
-     "titre": "Rechtsextreme Regierung in Sachsen-Anhalt: »Die AfD und der Faschismus in Deutschland sind gefährlicher als Donald Trump«",
-     "lien": "https://www.spiegel.de/ausland/demokratie-der-faschismus-in-deutschland-ist-gefaehrlicher-als-donald-trump-und-der-faschismus-in-den-usa-interview-mit-dem-experten-jason-stanley-a-27799508-38ba-49f0-ad48-d7e5d73cd228",
+     "titre": "Nach AfD-Sieg in Sachsen-Anhalt: Zehntausende demonstrieren gegen AfD-Regierung",
+     "lien": "https://www.spiegel.de/politik/deutschland/rechtsextremismus-zehntausende-demonstrieren-gegen-afd-regierung-a-e01410dd-844b-4347-beae-b7aa329122a1",
      "source": "spiegel.de"
-    },
-    {
-     "titre": "logo! on Instagram: \"Wer lernt mit wem? Welche Themen stehen im Lehrplan? 🤔 Die neue Regierung in Sachsen-Anhalt plant Veränderungen an Schulen. Was sich dadurch für Kinder und Jugendliche in diesem Bundesland ändern könnte, erfahrt ihr im Post. #SachsenAnhalt #Schulpolitik #ZDFlogo\"",
-     "lien": "https://www.instagram.com/p/Dgz-i63m-Yr/",
-     "source": "instagram.com"
     }
    ]
   },
   {
-   "terme": "VIGIL",
+   "terme": "Zelenskyy",
    "type": "nom",
    "n": 2,
    "articles": [
     {
-     "titre": "『アーマード・コア』新作『ARMORED CORE PRISONER’S VIGIL』発表。マルチプレイや協力プレイを含む新作 - AUTOMATON",
-     "lien": "https://automaton-media.com/articles/newsjp/ac6-20261211-484282/",
-     "source": "automaton-media.com"
+     "titre": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+     "lien": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+     "source": "theguardian.com"
     },
     {
-     "titre": "『アーマードコア』の新作発表！！！2027年に登場。タイトルは『ARMORED CORE PRISONER’S VIGIL』、荒廃とした世界で、二脚型の機体が暴れ回る映像も公開",
-     "lien": "https://news.denfaminicogamer.jp/news/2612113g",
-     "source": "news.denfaminicogamer.jp"
-    }
-   ]
-  },
-  {
-   "terme": "Walk",
-   "type": "nom",
-   "n": 2,
-   "articles": [
-    {
-     "titre": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-     "lien": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-     "source": "theverge.com"
-    },
-    {
-     "titre": "« Boycottez les jeux Xbox » : le studio de Big Walk profite des Game Awards pour dénoncer Microsoft — Frandroid",
-     "lien": "https://www.frandroid.com/marques/3361033_boycottez-les-jeux-xbox-le-studio-de-big-walk-profite-des-game-awards-pour-denoncer-microsoft",
-     "source": "frandroid.com"
-    }
-   ]
-  },
-  {
-   "terme": "Windows",
-   "type": "nom",
-   "n": 2,
-   "articles": [
-    {
-     "titre": "Kinoteka il nuovo player video Qt con supporto HDR per Linux e Windows",
-     "lien": "https://www.linuxeasy.org/kinoteka-il-nuovo-player-video-qt-con-supporto-hdr-per-linux-e-windows/",
-     "source": "linuxeasy.org"
-    },
-    {
-     "titre": "This is Microsoft’s new Windows 11 wallpaper",
-     "lien": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-     "source": "theverge.com"
-    }
-   ]
-  },
-  {
-   "terme": "Xbox",
-   "type": "nom",
-   "n": 2,
-   "articles": [
-    {
-     "titre": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-     "lien": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-     "source": "theverge.com"
-    },
-    {
-     "titre": "« Boycottez les jeux Xbox » : le studio de Big Walk profite des Game Awards pour dénoncer Microsoft — Frandroid",
-     "lien": "https://www.frandroid.com/marques/3361033_boycottez-les-jeux-xbox-le-studio-de-big-walk-profite-des-game-awards-pour-denoncer-microsoft",
-     "source": "frandroid.com"
+     "titre": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+     "lien": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722",
+     "source": "ft.com"
     }
    ]
   }
  ],
  "classement_ombre": {
-  "choisis": 37,
+  "choisis": 31,
   "communs_avec_les_briefs": 0
  }
 }
