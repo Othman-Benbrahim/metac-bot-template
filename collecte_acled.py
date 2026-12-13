@@ -32,14 +32,27 @@ PAGES = (f"{BASE}/conflict-data/download-data-files/aggregated-data",
 NS = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
 
 
-def connecter(c: httpx.Client) -> bool:
+def connecter(c: httpx.Client) -> str | None:
+    """Connexion par jeton OAuth (voie documentée par ACLED pour les scripts : POST /oauth/token) ; la connexion du
+    site (/user/login) est interdite aux robots par robots.txt (2026-12-13), on ne la tente jamais. Rend la raison
+    d'un échec, ou None si le jeton est posé sur le client."""
     e, p = os.environ.get("ACLED_EMAIL", "").strip(), os.environ.get("ACLED_PASSWORD", "")
     if not e or not p:
-        print("ACLED_EMAIL ou ACLED_PASSWORD absent : rien n'est lancé.")
-        return False
-    r = c.post(f"{BASE}/user/login?_format=json", json={"name": e, "pass": p})
-    print(f"connexion : HTTP {r.status_code}")                   # jamais le corps (il contient le compte)
-    return r.status_code == 200
+        return "ACLED_EMAIL ou ACLED_PASSWORD absent"
+    u = f"{BASE}/oauth/token"
+    if not politesse.autorise(c, u):
+        return "robots.txt interdit aussi /oauth/token"
+    r = c.post(u, data={"username": e, "password": p, "grant_type": "password", "client_id": "acled",
+                        "scope": "authenticated"})
+    print(f"jeton : HTTP {r.status_code}")                     # jamais le corps (il contient le jeton)
+    if r.status_code != 200:
+        return f"jeton refusé (HTTP {r.status_code})"
+    try:
+        jeton = r.json()["access_token"]
+    except Exception:
+        return "réponse sans jeton"
+    c.headers["Authorization"] = f"Bearer {jeton}"
+    return None
 
 
 def liens(html: str, base: str = BASE) -> list[tuple[str, str]]:
@@ -82,10 +95,9 @@ def principal() -> int:
     DOSSIER.mkdir(parents=True, exist_ok=True)
     resume = {"date": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "fichiers": [], "refus": None}
     with httpx.Client(headers={"User-Agent": politesse.UA}, follow_redirects=True, timeout=180) as c:
-        if not politesse.autorise(c, f"{BASE}/user/login"):
-            resume["refus"] = "robots.txt interdit la connexion"
-        elif not connecter(c):
-            resume["refus"] = "connexion refusée"
+        raison = connecter(c)
+        if raison:
+            resume["refus"] = raison
         else:
             page = None
             for u in PAGES:

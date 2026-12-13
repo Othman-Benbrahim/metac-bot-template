@@ -22,4 +22,4 @@ def test_colonnes_xlsx(tmp_path):
 
 def test_sans_secrets(monkeypatch):
     monkeypatch.delenv("ACLED_EMAIL", raising=False)
-    assert ca.connecter(None) is False
+    assert ca.connecter(None) == "ACLED_EMAIL ou ACLED_PASSWORD absent"
