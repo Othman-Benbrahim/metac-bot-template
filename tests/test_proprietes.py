@@ -184,7 +184,8 @@ class Rejeu(unittest.TestCase):
         L = lignes_rejouables()
         if not L:
             self.skipTest("registre absent")
-        for x in L:
+        # 2026-12-13 (profilage) : 8 lignes réparties sur les 25 dernières (chaque rejeu, fait deux fois, prend ~1 s)
+        for x in L[::max(1, len(L) // 8)][:8]:
             r = x["rejeu"]
             a = rb.rejouer_lecture(r["lectures"][-1], r)
             b = rb.rejouer_lecture(r["lectures"][-1], r)

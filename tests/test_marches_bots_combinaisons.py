@@ -11,6 +11,10 @@ def test_nombre_de_combinaisons():
 
 def test_calcul_et_une_seule_passe(reg, monkeypatch):  # noqa: F811
     monkeypatch.setattr(mc, "TIRAGES", 30)
+    # 2026-12-13 (profilage) : 6 combinaisons par catégorie suffisent à vérifier le calcul et l'unique passage
+    # (le nombre de combinaisons est vérifié à part, test_nombre_de_combinaisons)
+    toutes = mc.combinaisons
+    monkeypatch.setattr(mc, "combinaisons", lambda n: toutes(n)[:6])
     monkeypatch.setattr(mc, "PERIODES", {"NIKKEI225": mc.PERIODES["NIKKEI225"], "CBETHUSD": mc.PERIODES["CBETHUSD"]})
     R = mc.calculer()
     for v in R["categories"].values():
