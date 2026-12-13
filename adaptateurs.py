@@ -9,18 +9,41 @@ Pour en ajouter un : une fonction (registre, *paramètres) → liste, inscrite d
 from __future__ import annotations
 
 import csv
+import os
+from types import MappingProxyType
 import json
 from pathlib import Path
 
 REG = Path("registre")
 
 
+_CACHE_CSV: dict[str, tuple[tuple, list[dict]]] = {}
+# limite en octets de fichiers gardés (relecture du 13/12 : ~40 Mo de fichiers ≈ 500 Mo en mémoire) ; 0 coupe le cache
+MAX_OCTETS_CSV = int(os.environ.get("ADAPTATEURS_CACHE_OCTETS", 40_000_000))
+
+
 def _csv(reg: Path, nom: str) -> list[dict]:
+    """Lignes d'un CSV du registre. 2026-12-13 (profilage demandé par l'auteur) : gardées en mémoire tant que le fichier
+    ne change pas (même inode, même date de modification, même taille) — la carte relisait les mêmes gros fichiers des
+    centaines de fois. Les lignes sont partagées : les adaptateurs les lisent sans jamais les modifier
+    (lignes en lecture seule : une modification lève une erreur au lieu de corrompre le cache)."""
     f = reg / nom
-    if not f.exists():
+    try:
+        st = f.stat()
+    except OSError:
         return []
+    cle, sig = str(f.resolve()), (st.st_ino, st.st_mtime_ns, st.st_ctime_ns, st.st_size)
+    x = _CACHE_CSV.get(cle)
+    if x and x[0] == sig:
+        return list(x[1])
     with f.open(encoding="utf-8") as h:
-        return list(csv.DictReader(h))
+        lignes = [MappingProxyType(r) for r in csv.DictReader(h)]     # lecture seule : une modification lève une erreur
+    if MAX_OCTETS_CSV > 0 and st.st_size <= MAX_OCTETS_CSV:
+        _CACHE_CSV.pop(cle, None)
+        while _CACHE_CSV and sum(v[0][3] for v in _CACHE_CSV.values()) + st.st_size > MAX_OCTETS_CSV:
+            _CACHE_CSV.pop(next(iter(_CACHE_CSV)), None)
+        _CACHE_CSV[cle] = (sig, lignes)
+    return list(lignes)
 
 
 def portwatch(reg: Path, detroit: str, colonne: str = "navires") -> list[tuple[str, float]]:

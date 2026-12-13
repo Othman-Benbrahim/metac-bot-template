@@ -4,6 +4,14 @@
  "decisions": [
   {
    "date": "2026-12-13",
+   "sujet": "Les trois chantiers dans l'ordre : MNN sur le Honor, llama.cpp sur Ampere, profilage de la suite",
+   "source": "conversation du 13/12, 19 h 34",
+   "etat": "en_cours",
+   "fait": "MNN : mesuré sur le Honor (même texte, 4 cœurs) — 1,7 B égal à llama.cpp (lecture 109 contre 100, écriture 13,8 des deux côtés) ; 4 B lecture 64 contre 40 (8/12), écriture égale ; arrêté par l'auteur (« gain quasi nul ») ; Ampere : Q4_0 +46 % en lecture, +19 % en écriture sur 2 cœurs, Docker absent ; profilage : cache des CSV du registre (lignes en lecture seule, 40 Mo au plus) et YAML en C, suite 18,5 → 10,9 min",
+   "reste": "Q4_0 du serveur : avec le passage au tout local (en attente) ; profilage : tests restants les plus lents (marchés bots combinaisons 108 s, propriétés 45 s)"
+  },
+  {
+   "date": "2026-12-13",
    "sujet": "Tout local : se passer de Gemini (écriture par Qwen3 4B Q4_0, relecture par un second modèle local d'une autre famille, banc des dossiers sur le modèle local, alerte ntfy)",
    "source": "conversation du 13/12, 19 h 52-19 h 53",
    "etat": "attente",

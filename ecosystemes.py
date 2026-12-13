@@ -69,6 +69,12 @@ VITESSES = (("seconde", 0.0), ("minute", 0.001), ("heure", 0.05), ("jour", 1), (
             ("trimestre", 90), ("saison", 90), ("année", 365), ("an ", 365), ("décennie", 3650), ("siècle", 36500))
 
 
+def _charger_yaml(texte: str):
+    """2026-12-13 (profilage demandé par l'auteur) : lecteur YAML en C (libyaml) quand il est là, même résultat que
+    yaml.safe_load, cinq à dix fois plus rapide ; sinon le lecteur Python."""
+    return yaml.load(texte, Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
+
+
 def _plage(valeurs: list[float]) -> list[float] | None:
     return [min(valeurs), max(valeurs)] if valeurs else None
 
@@ -98,14 +104,14 @@ def forme_deduite(effet: str, retour: str | None) -> str:
 
 def niveaux(fichier: Path = NIVEAUX) -> dict:
     """Catalogue des niveaux d'organisation et des facettes d'acteurs (ecosystemes/niveaux.yaml)."""
-    d = yaml.safe_load(fichier.read_text(encoding="utf-8")) if fichier.exists() else {}
+    d = _charger_yaml(fichier.read_text(encoding="utf-8")) if fichier.exists() else {}
     return {"niveaux": {n["id"]: n for n in d.get("niveaux") or []}, "facettes": d.get("facettes") or {}}
 
 
 def odd(fichier: Path | None = None) -> dict[str, str]:
     """Codes officiels des indicateurs ODD vérifiés (ecosystemes/odd.yaml) : code -> libellé."""
     f = fichier or NIVEAUX.parent / "odd.yaml"
-    d = yaml.safe_load(f.read_text(encoding="utf-8")) if f.exists() else {}
+    d = _charger_yaml(f.read_text(encoding="utf-8")) if f.exists() else {}
     return {str(k): v for k, v in (d.get("indicateurs") or {}).items()}
 
 
@@ -118,7 +124,7 @@ def ponts_transversaux(dossier: Path = DOSSIER) -> tuple[list[dict], dict[str, s
     f = dossier / TRANSVERSAUX
     if not f.exists():
         return [], {}
-    d = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
+    d = _charger_yaml(f.read_text(encoding="utf-8")) or {}
     return list(d.get("ponts") or []), dict(d.get("canaux") or {})
 
 
@@ -177,7 +183,7 @@ def charger(dossier: Path = DOSSIER, transversaux: bool = True, automatique: boo
     for f in sorted(dossier.glob("*.yaml")):
         if f.name == "niveaux.yaml" or f.name.startswith("branchements"):
             continue
-        d = yaml.safe_load(f.read_text(encoding="utf-8"))
+        d = _charger_yaml(f.read_text(encoding="utf-8"))
         if not isinstance(d, dict) or "theme" not in d:        # un fichier qui n'est pas une fiche ne casse rien
             continue
         out[d["theme"]] = d
