@@ -22,6 +22,9 @@ def test_ordre_selon_cles():
     env["OVH_AI_ENDPOINTS_ACCESS_TOKEN"] = "o"
     assert dia.ordre_modeles(env)[1].startswith("ovh/")
     assert dia.ordre_modeles({}) == []
+    env["ANTHROPIC_API_KEY"] = "a"                                       # 2026-12-13 : Haiku après OVH, avant Gemini
+    assert dia.ordre_modeles(env) == ["azure_ai/gpt-5-mini", "ovh/gpt-oss-120b", "anthropic/claude-haiku-5-5",
+                                      "gemini/gemini-2.5-flash"]
 
 
 def test_bascule_sur_le_suivant(monkeypatch):

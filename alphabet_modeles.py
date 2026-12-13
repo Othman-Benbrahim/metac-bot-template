@@ -266,6 +266,11 @@ def adapter(modele: str, kw: dict | None = None, env=os.environ, garde: bool = T
                   api_key=env.get("OVH_AI_ENDPOINTS_ACCESS_TOKEN"))
         if m.rsplit("/", 1)[-1].lower().startswith("gpt-oss"):
             kw.setdefault("reasoning_effort", "low")     # comme pour OpenRouter : sinon le raisonnement mange la réponse
+    if m.startswith("anthropic/"):
+        # 2026-12-13 : Haiku 5.5 refuse température ≠ 1 et top_p (drop_params les retire) ; raisonnement à effort bas
+        kw.pop("top_p", None)
+        kw["drop_params"] = True
+        kw.setdefault("reasoning_effort", "low")
     nom = m.rsplit("/", 1)[-1].lower()
     if m.startswith("openrouter/") and nom.startswith("gpt-oss"):
         kw.setdefault("reasoning_effort", "low")   # 2026-11-25 : sinon le raisonnement mange la réponse (relais des briefs)
@@ -348,6 +353,13 @@ SECOURS_OVH = {"principal": "ovh/gpt-oss-120b", "petit": "ovh/gpt-oss-120b",
                "contradicteur": "ovh/Mistral-Small-3.2-24B-Instruct-2506"}
 
 
+# 2026-12-13 (demande de l'auteur, 5 h 41, urgent : la validation du compte OVH peut attendre lundi) : Claude Haiku 5.5
+# par l'API Anthropic (crédits payés par l'auteur, secret ANTHROPIC_API_KEY) EN SECOURS TEMPORAIRE, derrière Azure et
+# OVH, devant OpenRouter ; principal et petit rôle seulement (le contradicteur reste d'une autre famille).
+# ALPHABET_SECOURS_ANTHROPIC change le modèle ; « 0 » l'éteint.
+SECOURS_ANTHROPIC = "anthropic/claude-haiku-5-5"
+
+
 def suite_role(role: str, env=os.environ) -> list[str]:
     # 2026-12-04 : les modèles d'un fournisseur coupé (garde_fournisseurs) sont retirés de la suite, sans être sondés.
     s = [m for m in suite(env.get(ROLES[role])) if garde_fournisseurs.autorise(m, env)[0]]
@@ -356,6 +368,10 @@ def suite_role(role: str, env=os.environ) -> list[str]:
     if (suite(env.get(ROLES[role])) and (env.get("OVH_AI_ENDPOINTS_ACCESS_TOKEN") or "").strip() and ovh != "0"
             and ovh not in s and garde_fournisseurs.autorise(ovh, env)[0]):
         s.append(ovh)
+    anth = (env.get("ALPHABET_SECOURS_ANTHROPIC") or SECOURS_ANTHROPIC).strip()
+    if (role in ("principal", "petit") and suite(env.get(ROLES[role])) and (env.get("ANTHROPIC_API_KEY") or "").strip()
+            and anth != "0" and anth not in s and garde_fournisseurs.autorise(anth, env)[0]):
+        s.append(anth)
     sec = (env.get("ALPHABET_SECOURS_OPENROUTER") or SECOURS_OPENROUTER).strip()
     if (s and env.get("OPENROUTER_API_KEY") and sec != "0" and sec not in s
             and garde_fournisseurs.autorise(sec, env)[0]):

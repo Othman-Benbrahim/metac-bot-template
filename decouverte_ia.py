@@ -29,8 +29,12 @@ MAX_APPELS = 40
 OVH_BASE = "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1"
 MODELES = [("azure_ai/gpt-5-mini", "AZURE_AI_API_KEY"),
            ("ovh/gpt-oss-120b", "OVH_AI_ENDPOINTS_ACCESS_TOKEN"),
+           # 2026-12-13 (demande de l'auteur, 5 h 46 : tout ce qui repose sur Azure doit basculer) : Haiku 5.5, crédits
+           # Anthropic de l'auteur, en secours temporaire derrière Azure et OVH
+           ("anthropic/claude-haiku-5-5", "ANTHROPIC_API_KEY"),
            ("gemini/gemini-2.5-flash", "GEMINI_API_KEY")]
-CLES = {"azure_ai/": "AZURE_AI_API_KEY", "ovh/": "OVH_AI_ENDPOINTS_ACCESS_TOKEN", "gemini/": "GEMINI_API_KEY"}
+CLES = {"azure_ai/": "AZURE_AI_API_KEY", "ovh/": "OVH_AI_ENDPOINTS_ACCESS_TOKEN", "anthropic/": "ANTHROPIC_API_KEY",
+        "gemini/": "GEMINI_API_KEY"}
 
 REGLES = ("Tu aides à trouver des sources d'information qui publient un flux RSS ou Atom, utiles pour suivre une "
           "question de prévision jusqu'à son échéance. Règles : jamais de marché de paris, de site de prédiction, "
@@ -64,7 +68,7 @@ def _appel_litellm(modele: str, messages: list[dict], env=os.environ) -> tuple[s
         kw.update(base_url=OVH_BASE, api_key=env.get("OVH_AI_ENDPOINTS_ACCESS_TOKEN"))
     else:
         m = modele
-    if "gpt-5" in m or "gpt-oss" in m:                 # modèles à raisonnement : effort bas, sinon la réponse sort vide
+    if "gpt-5" in m or "gpt-oss" in m or m.startswith("anthropic/"):   # raisonnement : effort bas, sinon réponse vide
         kw.update(drop_params=True, reasoning_effort="low")
     r = litellm.completion(model=m, messages=messages, **kw)
     u = getattr(r, "usage", None)

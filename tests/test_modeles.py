@@ -264,3 +264,16 @@ def test_relais_transmet_la_cle_ovh(monkeypatch):
     import relais_bot as rb
     out = rb.environnement_du_bot({"OVH_AI_ENDPOINTS_ACCESS_TOKEN": "o", "ALPHABET_LLM": "azure_ai/gpt-5-mini"})
     assert out["OVH_AI_ENDPOINTS_ACCESS_TOKEN"] == "o"
+
+
+def test_secours_anthropic_temporaire():
+    env = {"ALPHABET_LLM": "azure_ai/gpt-5-mini", "ALPHABET_CONTRADICTEUR": "azure_ai/grok"}
+    assert am.suite_role("principal", env) == ["azure_ai/gpt-5-mini"]                  # sans clé : rien ne change
+    env["ANTHROPIC_API_KEY"] = "a"
+    assert am.suite_role("principal", env) == ["azure_ai/gpt-5-mini", am.SECOURS_ANTHROPIC]
+    assert am.SECOURS_ANTHROPIC not in am.suite_role("contradicteur", env)
+    env["OVH_AI_ENDPOINTS_ACCESS_TOKEN"] = "o"                                           # OVH passe devant
+    assert am.suite_role("principal", env) == ["azure_ai/gpt-5-mini", "ovh/gpt-oss-120b", am.SECOURS_ANTHROPIC]
+    assert am.SECOURS_ANTHROPIC not in am.suite_role("principal", {**env, "ALPHABET_SECOURS_ANTHROPIC": "0"})
+    m, kw = am.adapter(am.SECOURS_ANTHROPIC, {"temperature": 0.2, "top_p": 1}, env)
+    assert m == "anthropic/claude-haiku-5-5" and "top_p" not in kw
