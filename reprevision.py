@@ -168,7 +168,7 @@ def principal(jour: str | None = None, chercher=None, demander=None, ouverts=...
     for q in _jsonl(ACTEURS):                                   # la dernière ligne par question l'emporte
         questions[str(q.get("question_id"))] = q
     bilan = {"date": jour, "questions": 0, "candidats": 0, "juges": 0, "oui": 0, "en_file": 0, "refus": {},
-             "liste_ouverte": ouverts is not None}
+             "liste_ouverte": ouverts is not None, "ouvertes_metaculus": len(ouverts) if ouverts is not None else None}
     juges = 0
 
     def refus(r):
@@ -181,7 +181,14 @@ def principal(jour: str | None = None, chercher=None, demander=None, ouverts=...
             refus("plafond de 5 par jour")
             break
         x = der.get(qid)
-        if not x or str(q.get("fin") or "9999")[:10] < jour or (ouverts is not None and qid not in ouverts):
+        if not x:
+            refus("aucune prévision publiée")
+            continue
+        if str(q.get("fin") or "9999")[:10] < jour:
+            refus("échéance passée")
+            continue
+        if ouverts is not None and qid not in ouverts:
+            refus("fermée aux prévisions")
             continue
         depuis = str(x.get("date_information") or "")[:10]
         try:
