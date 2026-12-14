@@ -1,0 +1,281 @@
+{
+ "candidats": [
+  "CTR@1",
+  "TRC@1",
+  "RES@1"
+ ],
+ "contre_candidate": [
+  "TRC@1"
+ ],
+ "mots": [
+  {
+   "carte": "TRC",
+   "strate": 1,
+   "intensite": "f",
+   "fait": "Une séquence d'essaims commencée le 1er mars 2026 près de Buldir (plus de 600 événements jusqu'en novembre, plus un M6.4 le 4 mars 2026) a précédé le M7.4 du 30 nov. 2026, et l'Alaska Earthquake Center note que cette histoire récente d'activité a caractérisé la zone.",
+   "objet": "antécédents sismiques (essaim Buldir, mars–nov 2026)",
+   "source": "Alaska Earthquake Center ; USGS event page (us6000uee5)",
+   "source_url": "https://earthquake.alaska.edu/magnitude-74-aleutian-earthquake-tsunami-warning-tectonics-and-what-comes-next",
+   "date_consultation": "2026-12-14",
+   "classe_source": "contemporain",
+   "contre_observation": "Des études et exemples montrent que des essaims précurseurs ou des séquences riches en événements n'entraînent pas systématiquement de fortes séries post‑mainshock (ex. cas où un grand séisme produit peu de répliques M≥4), suggérant que la mémoire du système ne garantit pas une forte productivité après chaque grand choc.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Alaska Earthquake Center (centre régional) et USGS (producteur national/catalogue) sont deux producteurs indépendants rapportant l'histoire locale et le séisme principal."
+   },
+   "passage": [
+    {
+     "localisation": "Alaska Earthquake Center, paragraphe décrivant l'essaim",
+     "relation": "soutient",
+     "extrait": "Increased activity in the area began on March 1, 2026, with a swarm ... There have been more than 600 earthquakes in the swarm so far, ... the largest was a M6.4 on March 4."
+    },
+    {
+     "localisation": "USGS event page (executive summary)",
+     "relation": "soutient",
+     "extrait": "The November 30, 2026, M 7.4 earthquake ... occurred as the result of strike-slip faulting at shallow depth within the Alaska-Aleutian subduction zone."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "la 'trace' : l'histoire sismique récente (essaims, grands événements antérieurs) laisse une configuration de fractures, zones affaiblies ou distributions de contrainte préexistantes qui influencent où et quand se produiront des répliques après un choc majeur.",
+    "support": {
+     "type": "texte",
+     "reference": "Alaska Earthquake Center — 'The Magnitude 7.4 Aleutian Earthquake: Tsunami Warning, Tectonics, and What Comes Next' ; USGS eventpage executive",
+     "disponible_le": "2026-12-14"
+    },
+    "attendu": "les zones affectées par l'essaim présentent une probabilité accrue (relative au fond) de produire des répliques M≥4 dans les jours suivant le mainshock.",
+    "contredirait": "un schéma où l'essaim antérieur n'affecte pas la distribution ni le nombre des M≥4 post‑mainshock (par ex. cas d'effondrement de productivité après grand choc)."
+   },
+   "option": {
+    "acteur": "modélisateurs/prévisionnistes",
+    "avant": "prédire la répartition des répliques principalement à partir du seul changement de contrainte statique induit par le mainshock",
+    "apres": "tenir compte de l'histoire locale d'essaims comme facteur de probabilité (mémoire)"
+   }
+  },
+  {
+   "carte": "RES",
+   "strate": 1,
+   "intensite": "f",
+   "fait": "Des descriptions et cartes locales identifient des failles en jeu dans la zone ouest des Aleoutiennes (rupture de type coulissage, foisonnement d'événements près de Buldir et sur des failles perpendiculaires au bord de plaque) ; les catalogues USGS listent de nombreux M≥4 dans la région en décembre 2026.",
+   "objet": "géométrie et branchement des failles autour de Buldir / Rat Islands",
+   "source": "Alaska Earthquake Center ; USGS event pages et études sur l'alignement des répliques (Little Sitkin et analyses régionales)",
+   "source_url": "http://earthquake.alaska.edu/mysterious-earthquake-sequence-near-buldir-island",
+   "date_consultation": "2026-12-14",
+   "classe_source": "contemporain",
+   "contre_observation": "Certains grands séismes (notamment des événements en profondeur ou sur certains réseaux complexes) ont produit étonnamment peu de répliques M≥4, montrant que la seule complexité du réseau ne garantit pas une forte productivité après un grand choc.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Alaska Earthquake Center (description régionale) et étude scientifique AGU (analyse des aftershock patterns) sont des producteurs distincts."
+   },
+   "passage": [
+    {
+     "localisation": "Alaska Earthquake Center — page sur la séquence près de Buldir",
+     "relation": "soutient",
+     "extrait": "Since March 1, this remote stretch of the Aleutians has produced a total of 48 earthquakes ... with five magnitude 5 earthquakes and 28 magnitude 4 earthquakes."
+    },
+    {
+     "localisation": "USGS executive summary",
+     "relation": "soutient",
+     "extrait": "Focal mechanism solutions ... indicate the event occurred as the result of faulting within the overriding North America plate ... Strike-slip faulting in the overriding plate ... is one way that deformation is accommodated."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "la topologie du réseau de failles (orientation et connexions des brins actifs) canalise où les répliques se produisent : des segments connectés ou des 'ponts' facilitent la propagation et la localisation des M≥4.",
+    "support": {
+     "type": "texte",
+     "reference": "Études régionales et analyses d'aftershocks (ex. Little Sitkin aftershock relocations, AGU 2015) ; descriptions du réseau local (Alaska Earthquake Center)",
+     "disponible_le": "2026-12-14"
+    },
+    "attendu": "les M≥4 post‑mainshock se concentreront le long de segments/fils de failles identifiables (nœuds et chemins de transmission).",
+    "contredirait": "une distribution des répliques non corrélée avec les structures de failles cartographiées."
+   },
+   "option": {
+    "acteur": "sismologues/cartographes",
+    "avant": "utiliser une distribution spatiale homogène ou uniquement des modèles de contrainte statique pour prévoir les répliques",
+    "apres": "prendre en compte la géométrie des failles et les connexions locales pour localiser les zones à risque de M≥4"
+   }
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Les répliques M≥4 postérieures au M7.4 du 30 nov. 2026 se recaleront-elles sur les segments/fils de failles mis en évidence par la séquence d'essaims de mars–nov 2026 (cartographie recalée par relocations) ?",
+   "si_oui": "RES@1",
+   "si_non": "TRC@1",
+   "resolution": "une carte de répliques relocées (hypocentres) et une analyse spatiale publiée par l'Alaska Earthquake Center ou le USGS montrant le recoupement (ou l'absence de recoupement) entre les M≥4 post‑mainshock et les segments identifiés durant l'essaim de mars–nov 2026 (publication ou produit cartographique daté, disponible après 2026-12-25).",
+   "justification": {
+    "oui": "Si les M≥4 s'alignent sur les segments cartographiés, cela confirme que la géométrie du réseau (RES) contrôle la localisation des répliques.",
+    "non": "Si les M≥4 se situent hors des segments identifiés malgré l'essaim préalable, cela renforce l'interprétation selon laquelle la 'mémoire' de l'essaim n'est pas le facteur principal et que d'autres mécanismes (par ex. redistribution statique des contraintes ou déclenchement dynamique) dominent—donnant appui à TRC comme contre-candidate."
+   },
+   "statut": "ouverte",
+   "date": "2026-12-14"
+  }
+ ],
+ "rejets": {
+  "CTR@1": "[non_cherchee] [non_cherchee] [non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "CTR@1": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-14 | 11 jours] TRACE·MÉMOIRE@1[f] + RÉSEAU@1[f]",
+ "disponible_le": "2026-12-14",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@1"
+   ],
+   "requete": "Coulomb stress change after a large shallow strike-slip mainshock Aleutians 2026 and observed locations of M>=4 aftershocks within 175 km",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@1"
+   ],
+   "requete": "Do static stress-change models or network/segmentation of faults better predict where M>=4 aftershocks occur following Aleutian M7-class events?",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@1"
+   ],
+   "requete": "Cases where a large nearby mainshock reduced subsequent M>=4 aftershock occurrence in its immediate rupture zone (examples, studies)",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@1"
+   ],
+   "requete": "Effect of prior Buldir swarm (March–Nov 2026) on subsequent aftershock rates after the 30 Nov 2026 M7.4 mainshock: counts of M>=4 by day",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@1"
+   ],
+   "requete": "Does prior swarm 'fault memory' or current static stress-change better explain short-term M>=4 aftershock rates following a nearby M7 mainshock?",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@1"
+   ],
+   "requete": "Instances where an extensive pre-mainshock swarm was followed by a rapid decay and few M>=4 aftershocks after a larger event",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@1"
+   ],
+   "requete": "Mapping of active fault strands and spatial clustering of M>=4 events around Buldir Island and western Aleutians (2020–2026)",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RES@1"
+   ],
+   "requete": "Does fault network geometry or stress redistribution more strongly control where M>=4 aftershocks locate after large Aleutian earthquakes?",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "RES@1"
+   ],
+   "requete": "Examples where a complex fault network did not produce significant M>=4 aftershock activity after a nearby M7 event",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@1",
+    "TRC@1"
+   ],
+   "requete": "Compare predictive power of Coulomb stress-change models versus seismic 'memory' (preceding swarm activity) for short-term M>=4 aftershock occurrence",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@1",
+    "RES@1"
+   ],
+   "requete": "Which explains M>=4 clustering better after large Aleutian events: static stress-change calculations or mapped fault connectivity/segmentation?",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@1",
+    "RES@1"
+   ],
+   "requete": "Does prior swarm activity (fault memory) or local fault-network geometry better predict where M>=4 events will reoccur near Buldir?",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@1 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "Si la réponse ComCat (FDSN query) retourne metadata.count >= 1 pour la requête ci-dessus, la réponse est OUI ; si metadata.count = 0, la réponse est NO.",
+   "source_resolution": {
+    "emetteur": "USGS (ComCat via FDSN event web service)",
+    "document": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-24T00:00:00&endtime=2026-12-25T11:59:59.999&minmagnitude=4.0&latitude=51.769&longitude=177.149&maxradiuskm=175",
+    "regle_ambiguite": "Seul l'origin time de l'événement détermine l'appartenance à la fenêtre ; la distance est celle du filtre circulaire FDSN (maxradiuskm) ; la magnitude utilisée est la magnitude cataloguée dans ComCat au moment de la résolution."
+   },
+   "vue_exterieure": {
+    "frequence": 0.8938390449093812,
+    "classe_de_reference": "fenêtre unique demandée : 2026-12-24T00:00:00 UTC – 2026-12-25T12:00:00 UTC",
+    "source": "USGS — séismes de magnitude ≥ 4.0 (https://earthquake.usgs.gov/)",
+    "periode": "1990-2026",
+    "disponible_le": "2026-12-13",
+    "classe_alternative": null,
+    "motif_sans_alternative": "compte calculé sur une seule série du catalogue ; pas de seconde classe",
+    "ecart_critere": "identique : la requête correspond aux mêmes filtres que le critère de résolution (minmagnitude=4.0, start/end time, latitude/longitude, maxradiuskm=175)."
+   }
+  }
+ ],
+ "_reparations": [],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "TRC@1",
+   "vers": "RES@1",
+   "extrait": "Large earthquakes modify the stress field in surrounding rocks, affecting where aftershocks occur and their sizes.",
+   "source": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122144?af=R"
+  },
+  {
+   "instruction": "lien",
+   "de": "RES@1",
+   "vers": "cible",
+   "extrait": "- There is a 4% chance of magnitude 4 and above aftershocks within the next month, and it is most likely that 0 to 1 of these will occur.",
+   "source": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026jcufoy/oaf/commentary"
+  }
+ ]
+}
