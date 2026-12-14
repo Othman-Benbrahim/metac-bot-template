@@ -52,6 +52,27 @@ def lire_xlsx(octets: bytes) -> list[tuple[str, float]]:
     return sorted(dict(meilleur).items())
 
 
+def lire_xls(octets: bytes) -> list[tuple[str, float]]:
+    """Ancien format Excel (.xls), que la Fed sert sous le nom gscpi_data.xlsx : même règle que lire_xlsx."""
+    import xlrd
+    wb = xlrd.open_workbook(file_contents=octets)
+    meilleur: list[tuple[str, float]] = []
+    for ws in wb.sheets():
+        vus = []
+        for i in range(ws.nrows):
+            types, ligne = ws.row_types(i), ws.row_values(i)
+            j = next((k for k, t in enumerate(types) if t == xlrd.XL_CELL_DATE), None)
+            if j is None:
+                continue
+            d = xlrd.xldate_as_datetime(ligne[j], wb.datemode)
+            v = next((ligne[k] for k in range(j + 1, len(ligne)) if types[k] == xlrd.XL_CELL_NUMBER), None)
+            if v is not None:
+                vus.append((f"{d.year:04d}-{d.month:02d}", float(v)))
+        if len(vus) > len(meilleur):
+            meilleur = vus
+    return sorted(dict(meilleur).items())
+
+
 def principal() -> int:
     with httpx.Client(headers={"User-Agent": politesse.UA}, timeout=60, follow_redirects=True) as c:
         if not politesse.autorise(c, URL):
@@ -65,11 +86,14 @@ def principal() -> int:
                 print(f"page GSCPI : code {p.status_code} ; fichier : {url}")
             r = c.get(url)
             r.raise_for_status()
-            if not r.content.startswith(b"PK"):          # pas un classeur xlsx : on dit ce qu'on a reçu
+            if r.content.startswith(b"PK"):
+                vals = lire_xlsx(r.content)
+            elif r.content.startswith(b"\xd0\xcf\x11\xe0"):   # ancien format .xls (servi sous le nom .xlsx)
+                vals = lire_xls(r.content)
+            else:                                         # ni l'un ni l'autre : on dit ce qu'on a reçu
                 print(f"::warning::GSCPI : reçu {r.headers.get('content-type')} ({len(r.content)} octets), "
                       f"début : {r.content[:120]!r}")
                 return 1
-            vals = lire_xlsx(r.content)
         except Exception as e:
             print(f"::warning::GSCPI : {type(e).__name__}: {str(e)[:200]}")
             return 1
