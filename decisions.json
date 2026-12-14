@@ -241,6 +241,14 @@
    "etat": "fait",
    "fait": "nuit.sh : sans Internet après les essais de reconnexion du Wi-Fi, aucune tâche n'est tentée (pas de faux échec ni de notification) ; si la sauvegarde de la nuit était due, elle est notée (~/.rattrapage) et lancée au premier réveil où le réseau revient, à toute heure ; brief_relais.py : réseau coupé en cours de relais → arrêt sans marquer le jour comme fait, articles restants repris au réveil suivant (fenêtre 5 h-10 h)",
    "reste": "flux relus par le téléphone (20 h-22 h) : pas de rattrapage si la coupure couvre toute la fenêtre (le serveur collecte quand même à 22 h 05)"
+  },
+  {
+   "date": "2026-12-14",
+   "sujet": "Atlas plus riche (au-delà de la violence et des catastrophes)",
+   "source": "conversation du 13/12, 22 h 11 « on peut faire mieux » ; 14/12, 6 h 29 « tu peux faire ça ? »",
+   "etat": "en_cours",
+   "fait": "thèmes dans l'interface (calendrier, conflits, liens entre pays, société, économie, Internet et environnement, couverture) ; liens entre pays (GDELT, paires mensuelles : volume et part de conflit, 2 derniers mois contre les 6 d'avant, traits sur la carte) ; usage de la force et coopération militaire sur 30 jours (GDELT) ; manifestations en hausse (GDELT, 4 crans) ; inflation alimentaire (Banque mondiale RTFP) ; statistiques à paraître ; sujets des briefs par écosystème ; ports et détroits (FMI PortWatch, trafic de la semaine contre les 8 d'avant) ; noms de pays courts en français",
+   "reste": "cartes de l'alphabet par pays : aucune carte par pays n'existe encore, règle à proposer et à faire valider avant tout affichage ; « accords » : rss-accord.csv mesure l'accord entre codeurs, pas des traités — la coopération passe par GDELT ; manifestations : table FIPS de secours (environ 150 pays)"
   }
  ]
 }
