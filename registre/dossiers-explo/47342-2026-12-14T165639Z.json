@@ -1,0 +1,246 @@
+{
+ "candidats": [
+  "PER@11",
+  "TRA@11",
+  "CTR@11",
+  "RES@10",
+  "CTR@10"
+ ],
+ "contre_candidate": [
+  "CTR@11",
+  "CTR@10"
+ ],
+ "mots": [
+  {
+   "carte": "PER",
+   "strate": 11,
+   "intensite": "f",
+   "fait": "Les normales 1991–2020 pour Brest‑Guipavas indiquent en décembre en moyenne 5,2 jours ≥10 mm, et des épisodes datés de fortes pluies en décembre figurent dans les archives (ex. tempête du 20/12/1998 ; épisodes déc. 2013 mentionnés dans les bulletins).",
+   "objet": "fréquence des jours ≥10 mm à Brest‑Guipavas en décembre",
+   "source": "Météo‑France · FICHECLIM_29075001.pdf (fiche climat Brest‑Guipavas)",
+   "source_url": "https://donneespubliques.meteofrance.fr/FichesClim/FICHECLIM_29075001.pdf",
+   "date_consultation": "2026-12-14",
+   "classe_source": "contemporain",
+   "contre_observation": "Aucune occurrence unique récente invalide la périodicité climatique : des blocages anticycloniques peuvent interrompre temporairement la fréquence habituelle.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "unique",
+   "passage": [
+    {
+     "localisation": "FICHECLIM_29075001.pdf (Météo‑France), sections normales et records",
+     "relation": "soutient",
+     "extrait": "Statistiques 1991−2020 … (normales mensuelles et nombre de jours de pluie montrés pour Brest‑Guipavas)"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "la saisonnalité océanique de la Bretagne produit récurrentement des passages perturbés en hiver, générant plusieurs jours/mois avec ≥10 mm en décembre sur la période 1991–2020.",
+    "support": {
+     "type": "donnee",
+     "reference": "Météo‑France FICHECLIM_29075001.pdf",
+     "disponible_le": "2025-01-11"
+    },
+    "attendu": "au moins trois occurrences datées d'événements de précipitations journalières élevées en décembre sur la période de référence",
+    "contredirait": "une seule occurrence historique isolée en décembre sans répétition sur la période 1991–2020"
+   }
+  },
+  {
+   "carte": "TRA",
+   "strate": 11,
+   "intensite": "f",
+   "fait": "Analyses et bulletins contemporains (déc. 2026) indiquent une transformation synoptique : domination anticyclonique en début du mois suivie d'une évolution vers un régime dépressionnaire et des perturbations atlantiques attendues en fin de semaine (cumuls estimés 20–30 mm localement).",
+   "objet": "basculement synoptique anticyclone → dépression sur proche Atlantique (mi‑déc. 2026)",
+   "source": "Meteo.bzh (article 2026-12-14) ; actu.fr (article 2026-12-09)",
+   "source_url": "https://meteo.bzh/actualite/retour-de-conditions-depressionnaires-2026-12-14 ; https://l.actu.fr/dkcF",
+   "date_consultation": "2026-12-14",
+   "classe_source": "contemporain",
+   "contre_observation": "La persistance anticyclonique constatée en début de mois réduit la fenêtre temporelle pour la réalisation de la transformation, mais les bulletins signale(nt) le changement imminent.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "média régional météorologique (meteo.bzh) et média national compilant ensembles de prévision (actu.fr) : sources distinctes"
+   },
+   "passage": [
+    {
+     "localisation": "meteo.bzh, 2026-12-14",
+     "relation": "soutient",
+     "extrait": "Après une nouvelle journée anticyclonique attendue mardi, une configuration plus dépressionnaire devrait progressivement s'installer ... cumuls d'au moins 20 à 30 mm envisagés ... d'ici la fin de semaine."
+    },
+    {
+     "localisation": "l.actu.fr, 2026-12-09",
+     "relation": "soutient",
+     "extrait": "Le blocage anticyclonique va prendre fin et on va passer à un régime d'ouest doux ... fin décembre plus douce et un peu plus arrosée ..."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une évolution synoptique (arrivée de talwegs/dépressions atlantiques) modifie le régime local, faisant passer une zone d'écrêtement des précipitations vers la pointe bretonne.",
+    "support": {
+     "type": "texte",
+     "reference": "bulletins et analyses météorologiques (meteo.bzh ; actu.fr)",
+     "disponible_le": "2026-12-09"
+    },
+    "attendu": "changement observable des champs de pression et des sorties modèles menant à précipitations accrues sur la région",
+    "contredirait": "une persistance durable et exclusive de l'anticyclone sans passage perturbé"
+   }
+  },
+  {
+   "carte": "RES",
+   "strate": 10,
+   "intensite": "f",
+   "fait": "Normes et études méthodologiques montrent que la définition de la fenêtre d'observation (ex. 06:00 UTC–06:00 UTC) et la règle d'agrégation affectent directement les totaux journaliers publiés : MANOBS définit l'heure standard d'observation et une étude (PMC) montre empiriquement que la définition de la période observable modifie l'incidence des événements mesurés.",
+   "objet": "impact des conventions d'observation (fenêtre 06UTC–06UTC, procédures de publication) sur la valeur publiée d'une précipitation 24h",
+   "source": "MANOBS (Manual of Observations, Gouvernement du Canada) ; étude PMC (évaluation de l'impact de la définition du temps observable) ; lettre/texte ICAO sur observations",
+   "source_url": "https://www.canada.ca/fr/environnement-changement-climatique/services/manuels-documents-conditions-meteorologiques/manobs-observations-surface.html ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12361855/ ; https://icao.int/sites/default/files/WACAF/MeetingDocs/2026/Met/024f-Adoption-of-Amendment-82-to-Annex-3.pdf",
+   "date_consultation": "2026-12-14",
+   "classe_source": "contemporain",
+   "contre_observation": "Aucune source trouvée indiquant que la convention choisie (06UTC–06UTC) serait inapplicable pour la station considérée ; la question est l'effet sur la valeur publiée, pas l'existence de la convention.",
+   "portee": "aucune",
+   "test": "double",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "document technique gouvernemental (MANOBS) et article scientifique évaluant empiriquement l'effet des fenêtres d'observation (PMC) : producteurs différents et indépendants"
+   },
+   "passage": [
+    {
+     "localisation": "MANOBS (page descriptive), consulté dans les résultats",
+     "relation": "soutient",
+     "extrait": "L'heure standard d'observation est déterminée par un accord international; ... les observations horaires doivent être précises et respecter les échéances."
+    },
+    {
+     "localisation": "PMC article (2025-07-22) résumé",
+     "relation": "soutient",
+     "extrait": "When using RWD ... the definition of observable time is critical and can lead to biased estimates ... increasing the observation window length changes incidence."
+    }
+   ],
+   "a6": "RES@10 : COM → (aucune preuve qu'une gouvernance communautaire ou un groupe d'utilisateurs a imposé la convention d'agrégation) ; HIE → (aucune preuve d'une hiérarchie administrative qui aurait modifié la convention d'observation pour cette station) ; REC → (aucun enregistrement trouvé d'une recommandation appliquée localement qui aurait changé le total publié pour la date cherchée)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "La table climatologique mensuelle de Meteociel pour Brest (code 7110) affiche‑t‑elle une valeur dans la colonne « Précipitations 24h » pour la ligne 25/12/2026 avant le 2027-01-02 ?",
+   "si_oui": "RES@10",
+   "si_non": "CTR@10",
+   "resolution": "vérifier la page https://www.meteociel.fr/climatologie/obs_villes.php?code=7110&mois=12&annee=2026 (capture ou archive datée) au 2027-01-02 ; si absent, vérifier la fiche Météo‑France station Brest‑Guipavas pour la valeur publiée pour 25/12/2026.",
+   "justification": {
+    "oui": "si Meteociel a publié la valeur, l'effet des conventions d'observation (RES@10) s'applique directement au nombre affiché et il n'y a pas de contrainte procédurale empêchant la publication sur cette plateforme;",
+    "non": "si Meteociel n'affiche pas la valeur à cette date, cela indiquerait une contrainte procédurale ou de disponibilité (CTR@10) affectant l'accès/publication sur la plateforme de recueil secondaire."
+   },
+   "statut": "ouverte",
+   "date": "2026-12-14"
+  }
+ ],
+ "rejets": {
+  "CTR@10": "[marqueur_non_rempli] [marqueur_non_rempli] [marqueur_non_rempli] Les résultats trouvés décrivent les conventions d'observation et leurs impacts théoriques, mais aucun fait ne montre qu'une contrainte procédurale a effectivement retiré l'option de publication d'une valeur pour la date 25/12/2026 (ex. absence de mise en ligne ou refus explicite).",
+  "CTR@11": "[contredit] [contredit] [contredit] A7 : contre-observation substantielle sur une lecture f"
+ },
+ "etat": "[2026-12-14 | 12 jours] PÉRIODICITÉ@11[f] + TRANSFORMATION@11[f] + RÉSEAU@10[f]",
+ "disponible_le": "2026-12-14",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@11",
+    "TRA@11"
+   ],
+   "requete": "Distribution des précipitations journalières à Brest-Guipavas (station 07110) 1991-2020 ; nombres de jours en décembre avec précipitations 24h ≥ 10.6 mm ; normales et percentiles 24h (sources Météo‑France / fiches climat / bases SYNOP).",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@11",
+    "TRA@11"
+   ],
+   "requete": "Comparer l'influence de la périodicité saisonnière (normales de décembre) versus un basculement de régime synoptique (arrivée d'une perturbation océanique) sur la probabilité d'un jour à Brest-Guipavas avec >10 mm en 24h : études de cas et diagnostics synoptiques.",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@11",
+    "CTR@11"
+   ],
+   "requete": "Comparer l'effet des normales saisonnières de décembre et de la persistance d'un anticyclone (blocage) sur la fréquence de jours ≥10 mm à Brest-Guipavas ; cas historiques où un blocage a réduit fortement les précipitations malgré climat humide.",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRA@11",
+    "CTR@11"
+   ],
+   "requete": "Comparer la probabilité d'épisodes >10 mm liés au passage d'une zone dépressionnaire (changement de régime) versus la suppression d'épisodes par une contrainte anticyclonique : analyses synoptiques pour Bretagne décembre.",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RES@10",
+    "CTR@10"
+   ],
+   "requete": "Discrimination technique : impact des conventions d'observation (fenêtre 06UTC–06UTC), de la disponibilité des observations sur site et des procédures de publication sur la valeur publiée d'une 24h >10 mm ; cas où choix de la fenêtre ou retard de publication change la valeur affichée.",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PER@11",
+    "TRA@11"
+   ],
+   "requete": "Éléments contradictoires à l'attente d'un dépassement de 10.5 mm le 25/12/2026 : bulletin ou analyse récente (mi‑décembre 2026) montrant persistance d'anticyclone/local dry spell ou modèles indiquant absence de fronts/risque de précipitations importantes sur Brest au créneau 24h concerné.",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@11 apparait",
+   "semantique": "presence",
+   "temporalite": "generique",
+   "resolution": "La résolution dira OUI si la valeur publiée dans la colonne 'Précipitations 24h' pour le 25 décembre 2026 à la station Brest‑Guipavas est strictement supérieure à 10.5 mm; elle dira NO sinon.",
+   "source_resolution": {
+    "emetteur": "Meteociel (page d'observations mensuelles) et, en recours, Météo‑France (observations quotidiennes pour Brest‑Guipavas)",
+    "document": "Meteociel: https://www.meteociel.fr/climatologie/obs_villes.php?code=7110&mois=12&annee=2026 ; recours: Météo‑France station Brest‑Guipavas observations quotidiennes",
+    "regle_ambiguite": "Lire la valeur telle qu'affichée au moment de résolution dans la colonne 'Précipitations 24h' pour la ligne du 25 décembre 2026; interpréter 'trace' ou '0' comme 0. Si Meteociel n'affiche pas la valeur à la date limite, utiliser la valeur publiée par Météo‑France selon sa propre fenêtre d'observation."
+   },
+   "vue_exterieure": {
+    "frequence": 0.16774193548387098,
+    "classe_de_reference": "Jours (fenêtres de 24 h) d'observation à la station Brest‑Guipavas pour lesquels la hauteur de précipitation 24h publiée est strictement supérieure à 10.5 mm (valeur lue dans la colonne « Précipitations 24h » des relevés / fiches climat de la source).",
+    "source": "Météo‑France — Fiche climat 1991–2020 pour la station 29075001 (Brest‑Guipavas), table 'Nombre moyen de jours ... Rr >= 10 mm' (données publiques)",
+    "periode": "1991-2020",
+    "disponible_le": "2026-12-14",
+    "classe_alternative": {
+     "frequence": 0.1677419355,
+     "classe_de_reference": "Jours de décembre 1991–2020 à Brest‑Guipavas avec Précipitations 24h >= 10 mm (statistique 'Nombre moyen de jours en décembre' extraite de la fiche climat Météo‑France)",
+     "source": "Météo‑France — FICHECLIM_29075001 (donneespubliques.meteofrance.fr)",
+     "pourquoi_ecartee": "Cette classe compte jours avec Rr >= 10.0 mm (seuil arrondi), pas strictement >10.5 mm, et utilise la moyenne annuelle (5.2) plutôt qu'un comptage exact des 30 Décembers observés; elle suppose aussi que toutes les journées de décembre ont des observations."
+    },
+    "ecart_critere": "La statistique utilisée porte sur Rr >= 10 mm (seuil 10.0) et sur la 'moyenne de jours en décembre' (5.2) ; elle n'est donc pas strictement identique au critère exigé (>10.5 mm par jour) et suppose couverture complète des jours de décembre (31 jours par année)."
+   }
+  }
+ ],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "PER@11",
+   "vers": "TRA@11",
+   "extrait": "Celles-ci génèrent des pluies régulières aux passages des fronts, de faibles bruines et crachins dans les zones de secteurs chauds et des précipitations plus irrégulières sous forme d’averses, parfois orageuses, dans les zones de traîne.",
+   "source": "https://creseb.fr/voy_content/uploads/2012/03/changement_climatique_en_bretagne_meteo_france-2012.pdf"
+  },
+  {
+   "instruction": "lien",
+   "de": "PER@11",
+   "vers": "RES@10",
+   "extrait": "La prévision d’ensemble est initialisée avec : (a) des perturbations venues de la prévision d’ensemble ARPEGE (PEARP) interpolées sur la grille AROME, (b) une assimilation d’ensemble AROME, et (c) des perturbations aléatoires de la matrice de covariance d’erreur de prévision d’AROME.",
+   "source": "https://hal.science/hal-04659414v1/file/RapportRechercheMF2014.pdf"
+  }
+ ]
+}
