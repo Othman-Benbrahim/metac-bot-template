@@ -1,0 +1,215 @@
+{
+ "candidats": [
+  "CTR@7",
+  "INC@7",
+  "SEU@7"
+ ],
+ "contre_candidate": [
+  "INC@7"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 7,
+   "intensite": "f",
+   "fait": "Ukrenergo a annoncé sur son canal Telegram (post du 2026-12-11) que pour certaines régions s'appliqueraient des графіки погодинних відключень «від 0.5 до 3.5 черг» ; cette information est reprise par la presse (p.ex. RBC 2026-12-10) indiquant un plafond de 3,5 черг pour les ГПВ lors de la période déc. 2026.",
+   "objet": "régime d'alimentation électrique / plafond des ГПВ",
+   "source": "Укренерго — https://t.me/s/Ukrenergo/5732 (2026-12-11) ; RBC — https://rbc.ua/rus/news/ukrenergo-poperedilo-grafiki-3-5-cherg-koyu-1796926503.html (2026-12-10)",
+   "date_consultation": "2026-12-14",
+   "classe_source": "contemporain",
+   "contre_observation": "Aucune annonce trouvée dans les extraits indiquant que les ГПВ ne pourront plus jamais redescendre ou que la situation est devenue irréversiblement inchangée.",
+   "portee": "substantielle",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un message officiel du producteur (Ukrenergo) ; un article d'information indépendant (RBC) rapportant et commentant l'annonce"
+   },
+   "passage": [
+    {
+     "localisation": "Укренерго — post 2026-12-11, §texte",
+     "relation": "soutient",
+     "extrait": "для всіх категорій споживачів — графіки погодинних відключень (від 0.5 до 3.5 черг)."
+    },
+    {
+     "localisation": "RBC, 10.12.2026, article",
+     "relation": "soutient",
+     "extrait": "графіки погодинних відключень обсягом від 0,5 до 3,5 черг."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "l'opérateur de réseau (Ukrenergo) impose un plafond opérationnel (nombre maximal de черг) applicable aux horaires ; l'annonce officielle configure l'espace des mesures appliquées aux distributeurs et aux consommateurs.",
+    "support": {
+     "type": "texte",
+     "reference": "Ukrenergo Telegram post (2026-12-11) et article RBC (2026-12-10) référençant l'annonce",
+     "disponible_le": "2026-12-11"
+    },
+    "attendu": "la règle/opération retirant l'option d'une application au-dessus de 3.5 черг (i.e. un plafond effectif) : les opérateurs appliquent des ГПВ dont le maximum annoncé est 3.5 черг",
+    "contredirait": "une annonce officielle de Ukrenergo indiquant l'absence de ГПВ pour la date concernée, ou un plafond ≤ 3.0 черг"
+   },
+   "option": {
+    "acteur": "Ukrenergo",
+    "avant": "pouvait annoncer un plafond inférieur ou variable sans contrainte déclarée",
+    "apres": "annonce et directive imposant l'application possible jusqu'à 3.5 черг pour les ГПВ"
+   },
+   "a6": "HIE@7 → (non étudiée dans les faits trouvés : pas d'information sur une hiérarchie nouvelle) ; INC@7 → (les annonces chiffrées montrent une contrainte active, pas une indétermination organisatrice) ; SEU@7 → (aucune preuve d'irréversibilité/franchissement définitif trouvée) ; TRC@7 → (pas d'élément montrant transformation institutionnelle irréversible)",
+   "force_initiale": "F"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "D'ici les 23–25 décembre 2026, Ukrenergo publiera-t-il sur son canal Telegram (t.me/Ukrenergo) un post daté 23, 24 ou 25.12.2026 qui annonce explicitement pour le 25 décembre 2026 un plafond numérique des графіки погодинних відключень dont l'extrémité supérieure est > 3.25 (c.-à-d. 3.5 черг) ?",
+   "si_oui": "CTR@7",
+   "si_non": "indetermine",
+   "resolution": "Un post officiel sur https://t.me/Ukrenergo daté 23, 24 ou 25.12.2026 indiquant un chiffre (par ex. 'від 0,5 до 3,5 черг' ou '3,5 черг') pour les ГПВ applicables le 25.12.2026 résoudrait la question ; l'absence d'un tel post ou l'existence d'un post donnant un maximum ≤ 3.0 résoudrait en non.",
+   "justification": {
+    "oui": "Une annonce officielle et chiffrée d'Ukrenergo pour la date ciblée établit directement le plafond opérationnel (actif) et confirme la contrainte persistante (CTR).",
+    "non": "Si Ukrenergo ne publie pas d'annonce chiffrée pour les 25.12.2026 (ou publie une valeur ≤ 3.0), il n'y a pas d'élément direct confirmant un plafond >3.25 pour cette date ; la lecture resterait indéterminée pour la résolution finale jusqu'à preuve contraire."
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "INC@7": "[marqueur_non_rempli] [marqueur_non_rempli] Les faits montrent des annonces chiffrées et des décisions opérationnelles (plafond exprimé en черг) plutôt qu'une conduite organisée par l'attente d'information ; les marqueurs observables d'INCERTITUDE (report de décision en attente d'info, scénarios concurrents tenus, dispositifs provisoires explicites) ne sont pas fournis par les extraits trouvés.",
+  "SEU@7": "[marqueur_non_rempli] [marqueur_non_rempli] Les occurrences montrent des plafonds annoncés (p.ex. до 3.5 черг) mais pas d'élément attestant l'irréversibilité ou l'impossibilité de retour par le même chemin : absence d'acte supprimant définitivement l'option de revenir, ou d'une tentative de retour échouée."
+ },
+ "etat": "[2026-12-14 | 11 jours] CONTRAINTE@7[f]",
+ "disponible_le": "2026-12-14",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@7"
+   ],
+   "requete": "reports Russian attacks on Ukrainian energy infrastructure December 2026 Energy Ministry nearly 150 attacks week",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@7"
+   ],
+   "requete": "site:t.me/ukrenergo \"від 0,5 до 3,5\" OR \"3,5 черг\" 2022 OR 2023 OR 2024 OR 2025 OR 2026",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@7"
+   ],
+   "requete": "cases where Russian strikes on energy did not lead Ukrenergo to announce upper bound 3.5 queues site:t.me/ukrenergo",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@7"
+   ],
+   "requete": "Ukrenergo day-to-day changes in announced queue ranges December 2026 site:t.me/ukrenergo \"черг\"",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@7"
+   ],
+   "requete": "compare variability of Ukrenergo queue announcements during escalation (Dec 2026) vs earlier periods November 2026 site:t.me/ukrenergo",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@7"
+   ],
+   "requete": "instances where Ukrenergo announcements remained low despite high uncertainty or strikes site:t.me/ukrenergo December",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "SEU@7"
+   ],
+   "requete": "site:t.me/ukrenergo \"3,5 черг\" OR \"3,5 черги\" historical occurrences 2022..2026",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "SEU@7"
+   ],
+   "requete": "do weeks with large numbers of attacks correspond to announcements with upper bound 3.5? \"черг\" announcements after heavy attack weeks site:t.me/ukrenergo",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "SEU@7"
+   ],
+   "requete": "instances where Ukrenergo capped announced upper bound at 3.0 or less despite heavy infrastructure damage site:t.me/ukrenergo",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@7",
+    "INC@7"
+   ],
+   "requete": "compare impact of attack intensity (reported strikes) versus announcement volatility on Ukrenergo upper queue bounds December 2026",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@7",
+    "SEU@7"
+   ],
+   "requete": "do escalations of strikes reliably push Ukrenergo announcements above the 3.25 threshold? \"3,5 черг\" occurrences after attack surges",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@7",
+    "SEU@7"
+   ],
+   "requete": "is announcement volatility (day-to-day uncertainty) or crossing a system stress threshold more predictive of Ukrenergo setting upper bound =3.5? December 2026 announcements analysis",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@7 persiste",
+   "semantique": "continue",
+   "temporalite": "duree_de_vie",
+   "resolution": "La résolution sera OUI si Ukrenergo publie pour le 25 décembre 2026 (ou si la valeur la plus récente de décembre est utilisée) une annonce numérique dont la borne supérieure > 3.25 (par ex. 3.5).",
+   "source_resolution": {
+    "emetteur": "Ukrenergo (canal Telegram officiel @Ukrenergo)",
+    "document": "post(s) publiés le 23, 24 ou 25 décembre 2026 sur le canal Telegram d'Ukrenergo concernant la date du 25 décembre 2026",
+    "regle_ambiguite": "Si plusieurs posts qualifiés se contredisent, prendre la valeur numérique la plus élevée ; si aucun post des 23–25 déc. ne donne de nombre, utiliser la dernière valeur numérique publiée par Ukrenergo en décembre 2026."
+   },
+   "vue_exterieure": {
+    "frequence": 0.8,
+    "classe_de_reference": "Annonces d'Ukrenergo sur son canal Telegram indiquant un nombre numérique maximal de « черги » dans les « графіки погодинних відключень » pour une date donnée (par ex. « від 0,5 до 3,5 черг » → prendre la borne supérieure ; « 3 черги » → 3). L'énoncé explicite « pas de графіки погодинних відключень » résout à 0. Les posts qui confirment l'existence de ГПВ sans valeur numérique ne constituent pas un cas.",
+    "source": "Ukrenergo Telegram posts (échantillon identifié dans [R1] et [R2])",
+    "periode": "2026-2026",
+    "disponible_le": "2026-12-14",
+    "classe_alternative": null,
+    "motif_sans_alternative": "La classe alternative n'a pas été fournie ; l'estimation repose directement sur les occurrences observées dans [R1] et [R2].",
+    "ecart_critere": "identique : la classe compte exactement les annonces numériques d'Ukrenergo sur Telegram indiquant la borne supérieure des ГПВ, comme requis."
+   }
+  }
+ ]
+}
