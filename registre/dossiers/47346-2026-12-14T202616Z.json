@@ -1,0 +1,270 @@
+{
+ "candidats": [
+  "CTR@2",
+  "TRC@2",
+  "TRA@5",
+  "RES@5"
+ ],
+ "contre_candidate": [
+  "CTR@2",
+  "RES@5"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 2,
+   "intensite": "f",
+   "fait": "2026-12-07 : The Miami Heat ruled Giannis Antetokounmpo out of the Dec. 7 game vs. Indiana with left toe soreness (team ruled him out), removing his option to play that night; he subsequently missed one game and was listed as questionable before returning.",
+   "objet": "Giannis Antetokounmpo — disponibilité pour le match du 7 décembre 2026 (et implication sur disponibilité ultérieure)",
+   "source": "ESPN (Heat rule Antetokounmpo out vs. Pacers with toe soreness, 2026-12-07) ; ClutchPoints (Giannis jokes about selling his toenail after Heat beat Cavs…, 2026-12-12)",
+   "source_url": "https://espn.com/nba/story/_/id/50717428/heat-rule-antetokounmpo-vs-pacers-toe-soreness",
+   "date_consultation": "2026-12-14",
+   "classe_source": "contemporain",
+   "contre_observation": "Il est revenu deux jours après la mise au repos et a joué 27 minutes le 2026-12-11 en marquant 21 points, indiquant que l'absence était limitée dans le temps.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "ESPN (reportage d'actualité sportif) et ClutchPoints (compte-rendu sportif distinct) sont deux producteurs indépendants rapportant l'absence et le retour."
+   },
+   "passage": [
+    {
+     "localisation": "ESPN, titre et paragraphe d'ouverture",
+     "relation": "soutient",
+     "extrait": "Heat rule Giannis Antetokounmpo out vs. Pacers with toe soreness — Giannis ... has been ruled out of Monday night's game ... with left toe soreness."
+    },
+    {
+     "localisation": "ClutchPoints, paragraphe sur le retour",
+     "relation": "soutient",
+     "extrait": "Antetokounmpo returned after a one-game absence with left toe soreness. Playing 27 minutes, Antetokounmpo recorded 21 points ..."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une douleur localisée (left toe soreness) a conduit l'équipe à déclarer le joueur 'out' pour un match précis, ce qui retire l'option de participer à ce match et peut imposer restrictions de minutes dans les matchs suivants.",
+    "support": {
+     "type": "texte",
+     "reference": "ESPN match report (2026-12-07) ; ClutchPoints game report (2026-12-12)",
+     "disponible_le": "2026-12-07"
+    },
+    "attendu": "la décision d'équipe (ruling out) empêche le joueur de jouer le match concerné ; des minutes réduites peuvent suivre au retour.",
+    "contredirait": "si les rapports montraient que le joueur a été listé 'out' mais a quand même joué sans restriction, ou qu'aucune mesure d'absence n'a été prise."
+   },
+   "option": {
+    "acteur": "Miami Heat coaching staff",
+    "avant": "jouer le joueur selon la rotation normale (participation possible)",
+    "apres": "retirer la participation pour le match concerné et limiter potentiellement les minutes dans les matchs suivants"
+   }
+  },
+  {
+   "carte": "TRC",
+   "strate": 2,
+   "intensite": "f",
+   "fait": "Historique : des retours d'absences d'un match par Giannis ont précédemment été associés à performances élevées (ex. 2024-11-30 return -> 40-pt triple-double ; 2019-12-13 return -> 37 pts). En 2026 il est aussi documenté qu'après une une-absence il est revenu pour 21 pts (2026-12-11), et les gamelogs montrent une fréquence notable de matchs à 30+ points sur saisons récentes.",
+   "objet": "Palmarès et pattern de performance de Giannis après courtes absences (retours d'1 match)",
+   "source": "ESPN (Giannis returns, drops 40-pt triple-double, 2024-11-30) ; Basketball-Reference gamelog/statistiques 2025-26 ; CBSSports / ClutchPoints reports on 2026-12-11 return",
+   "source_url": "https://basketball-reference.com/players/a/antetgi01/gamelog/2026",
+   "date_consultation": "2026-12-14",
+   "classe_source": "contemporain",
+   "contre_observation": "Sur le retour du 2026-12-11, il n'a pas franchi 30 points (21 pts en 27 minutes), montrant que le pattern historique n'assure pas systématiquement un très haut score au retour.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "ESPN (récit d'un match historique) et Basketball-Reference (base de données statistique) sont deux producteurs distincts et indépendants."
+   },
+   "passage": [
+    {
+     "localisation": "ESPN (2024-11-30), paragraphe d'ouverture",
+     "relation": "soutient",
+     "extrait": "Giannis returned following a one-game absence due to swelling in his left knee and dropped a 40-point triple-double ..."
+    },
+    {
+     "localisation": "CBSSports (2026-12-11) / game recap",
+     "relation": "soutient",
+     "extrait": "Antetokounmpo posted 21 points (8-13 FG) in 27 minutes during Thursday's 139-89 win over the Cavaliers. He returned from a one-game absence due to left toe soreness."
+    }
+   ]
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Entre le 2026-12-07 et le 2026-12-25, les rapports d'injury report officiels, les transactions d'équipe ou les box-scores officiels indiquent-ils Giannis Antetokounmpo comme 'out' ou 'inactive' pour d'autres matchs du Heat (au-delà de l'absence du 7 déc.) ?",
+   "si_oui": "CTR@2",
+   "si_non": "TRC@2",
+   "resolution": "Vérifier les injury reports officiels NBA, les transactions d'équipe et les box-scores officiels datés du 2026-12-08 au 2026-12-25 ; une mention 'OUT' ou 'INACTIVE' pour Giannis sur un ou plusieurs matchs confirmerait si la contrainte reste active.",
+   "justification": {
+    "oui": "Une ou plusieurs mentions 'out' indiqueraient que la contrainte (CTR@2) persiste et limite les options de jeu du joueur, ce qui affecterait directement les probabilités de scorer ≥30.",
+    "non": "L'absence limitée à un match devient alors un fait historique informatif (TRC@2) plutôt qu'une contrainte active, et l'analyse doit s'appuyer sur les traces/mémoires historiques pour estimer la probabilité de gros score."
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "TRA@5": "[marqueur_non_rempli] [marqueur_non_rempli] Les résultats fournis n'établissent pas les deux états datés (avant/après) d'une même entité ni une description documentée et datée d'une transformation (ex. transaction / échange daté + évolution d'usage chiffrée). On trouve des études générales sur effets de transferts et des statistiques d'usage à Miami, mais pas un avant/après daté et corrélé pour Giannis.",
+  "RES@5": "[marqueur_non_rempli] [marqueur_non_rempli] La carte RÉSEAU exige au moins trois nœuds nommables et leurs liens (ex. joueurs/positions/flux de passes) ; les résultats donnent usage/minutes/USG pour Giannis mais pas une topologie des liens (nœuds et chemins de transmission) entre joueurs du Heat."
+ },
+ "_categories_rejet": {
+  "TRA@5": "marqueur_non_rempli",
+  "RES@5": "marqueur_non_rempli"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-14 | 12 jours] CONTRAINTE@2[f] + TRACE·MÉMOIRE@2[f]",
+ "disponible_le": "2026-12-14",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@2"
+   ],
+   "requete": "Giannis toe soreness Dec 2026 missed game timeline and reported recovery (news, injury reports Dec 2026)",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@2"
+   ],
+   "requete": "Examples of NBA players who missed a game for toe/foot soreness and scored 30+ in their next game within 1–3 days 2010-2026",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@2"
+   ],
+   "requete": "Giannis game-by-game points last 30 games 2025-2026 season log distribution (to compute mean and SD)",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@2"
+   ],
+   "requete": "Instances where Giannis returned from a one-game absence in the same season and scored significantly above his season average 2016-2026",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRA@5"
+   ],
+   "requete": "Impact on usage and scoring in first 25 games after a star-level player is traded to a new team (examples 2000-2026)",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRA@5"
+   ],
+   "requete": "Cases where a high-usage star's scoring decreased in the first 25 games after an offseason trade 2000-2026",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@5"
+   ],
+   "requete": "Miami Heat usage rate and minutes for Giannis through first 22 games 2026-27 (box scores, advanced stats)",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "RES@5"
+   ],
+   "requete": "Examples where new-team roster/context reduced an acquired star's single-game scoring opportunities vs top defenses within first month 2000-2026",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@2",
+    "TRC@2"
+   ],
+   "requete": "Which correlates more with scoring <30 the next game: a one-game absence/injury (toe soreness) or a player's recent scoring variance? (historical player-game dataset 2010-2026)",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRA@5",
+    "RES@5"
+   ],
+   "requete": "For traded star players, is immediate increase in usage after trade or team roster/sharing pattern more predictive of 30+ point games in the first month? (samples 2000-2026)",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@2",
+    "RES@5"
+   ],
+   "requete": "Giannis scoring vs Boston Celtics regular-season games 2015-2026 (per-game points, minutes, opponent defensive rating)",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRA@5",
+    "CTR@2"
+   ],
+   "requete": "Giannis minutes and usage on games after 1 day rest vs after 2+ days rest, 2018-2026 (to assess rest effect on scoring)",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@2 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "La question sera résolue OUI si la valeur 'PTS' du box‑score officiel (NBA.com) pour Giannis Antetokounmpo dans le match Miami Heat @ Boston Celtics (game ID 0022600011, 2026-12-25) est ≥ 30 ; sinon NO.",
+   "source_resolution": {
+    "emetteur": "NBA.com",
+    "document": "https://www.nba.com/game/mia-vs-bos-0022600011/box-score (box‑score officiel du match MIA @ BOS, 2026-12-25, game ID 0022600011)",
+    "regle_ambiguite": "Si la page NBA.com est indisponible, utiliser une source crédible reportant le box‑score officiel (par ex. ESPN, Basketball‑Reference) ; la règle est la valeur finale 'PTS' attribuée à Giannis dans le box‑score."
+   },
+   "vue_exterieure": {
+    "frequence": 0.5906437474753691,
+    "classe_de_reference": "Matchs de saison régulière où Giannis Antetokounmpo a inscrit 30 points ou plus, tels que relevés dans la colonne 'PTS' du box‑score officiel",
+    "source": "Land of Basketball — « Giannis Antetokounmpo: 30+ Point Games in the Regular Season » (landofbasketball.com, agrégation des box‑scores RS)",
+    "periode": "2013-2026",
+    "disponible_le": "2026-12-14",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Land of Basketball est une base nommée listant les matchs à 30+ pts en saison régulière pour Giannis 2013–2026; aucune autre base publique complète et datée trouvée lors de la recherche qui fournisse un comptage global comparable pour la même période.",
+    "ecart_critere": "La classe agrège la fréquence historique de matchs RS ≥30 sur 2013–2026; le critère de résolution porte sur le 'PTS' d'un match précis (MIA@BOS 2026-12-25). De plus, la compilation R1 couvre majoritairement les années où Giannis jouait pour Milwaukee; son transfert au Heat en 2026 peut changer la pertinence historique."
+   }
+  }
+ ],
+ "_reparations": [],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "CTR@2",
+   "vers": "TRC@2",
+   "extrait": "The absence gives Antetokounmpo a one-week breather, as the Heat don't play again until Thursday against the Cleveland Cavaliers.",
+   "source": "https://espn.com/nba/story/_/id/50717428/heat-rule-antetokounmpo-vs-pacers-toe-soreness"
+  },
+  {
+   "instruction": "lien",
+   "de": "CTR@2",
+   "vers": "TRC@2",
+   "extrait": "Antetokounmpo returned from a one-game absence due to left toe soreness, extending his streak of 20-point performances to 18 games.",
+   "source": "https://rotowire.com/basketball/headlines/giannis-antetokounmpo-news-leads-miami-in-scoring-in-return-543089"
+  }
+ ]
+}
