@@ -27,7 +27,7 @@ Q131704068,SI,2024-06-09,referendum,Q131704068
 Q84081335,BE,2024-06-09,election,2024 Belgian federal election
 Q84081988,SM,2024-06-09,election,2024 San Marino general election
 Q126430659,ZA,2024-06-14,election,2024 South African presidential election
-Q124671608,SE,2024-06-16,referendum,Q124671608
+Q124671608,SE,2024-06-16,election,Q124671608
 Q129162559,LI,2024-06-16,referendum,Building of a new state hospital
 Q125510567,AU,2024-06-22,election,2024 Northern Tablelands state by-election
 Q124568852,IT,2024-06-24,election,2024 Italian local elections
@@ -69,7 +69,7 @@ Q100718589,ME,2024-08-31,election,2024 Montenegrin parliamentary election
 Q124417096,KI,2024-08-31,election,2024 Kiribati parliamentary election
 Q129608847,NU,2024-08-31,referendum,2024 Niuean constitutional referendum
 Q121597076,CZ,2024-09-01,election,2024 Czech regional elections
-Q130295456,RW,2024-09-01,election,Q130295456
+Q130295456,RW,2024-09-01,election,2024 Rwandan Senate election
 Q131503017,AZ,2024-09-01,election,2024 Nakhchivan Supreme Assembly election
 Q86344763,AZ,2024-09-01,election,2024 Azerbaijani parliamentary election
 Q130237224,GB,2024-09-04,election,first round of the 2024 Conservative Party leadership election
@@ -108,7 +108,7 @@ Q106751204,MZ,2024-10-09,election,2024 Mozambican presidential election
 Q116686989,MZ,2024-10-09,election,2024 Mozambican general election
 Q124767556,MZ,2024-10-09,election,2024 Mozambican legislative election
 Q130468209,GB,2024-10-09,election,fourth round of the 2024 Conservative Party leadership election
-Q104902465,LT,2024-10-13,election,2024 Lithuanian parliamentary election
+Q102350381,LT,2024-10-13,election,2024 Lithuanian parliamentary election
 Q105024666,BE,2024-10-13,election,2024 Belgian provincial and local elections
 Q110930240,BE,2024-10-13,election,2024 elections in Belgium
 Q129384871,MO,2024-10-13,election,2024 Macanese Chief Executive election
@@ -141,7 +141,6 @@ Q83980675,UY,2024-10-27,election,2024 Uruguayan presidential election
 Q84079827,UY,2024-10-27,election,2024 Uruguayan parliamentary election
 Q135932071,CA,2024-10-28,election,2024 Saskatchewan general election in Lumsden-Morse
 Q116449433,BW,2024-10-30,election,2024 Botswana general election
-Q102350381,LT,2024-10-31,election,2024 Lithuanian parliamentary election
 Q130382945,GB,2024-10-31,election,2024 Stockport Metropolitan Borough Council by-election in Bramhall South and Woodford
 Q130383074,GB,2024-10-31,election,2024 Salford City Council by-election in Eccles
 Q130746722,GB,2024-10-31,election,2024 Rochdale Metropolitan Borough Council by-election in North Middleton
@@ -246,19 +245,85 @@ Q110160824,QA,2025-01-01,election,2025 Qatari legislative election
 Q113574091,XK,2025-01-01,election,February 2025 Kosovan parliamentary election
 Q124705661,EC,2025-01-01,election,2025 Ecuadorian general election
 Q130966144,CZ,2025-01-01,election,2025 Brno-City by-election
+Q131007945,AR,2025-01-01,election,2025 Argentine legislative election
 Q131374880,US,2025-01-01,election,2025 United States House of Representatives elections
+Q131478764,JP,2025-01-01,election,2025 Japanese gubernatorial elections
+Q131549585,CW,2025-01-01,election,2025 Curaçao general election
 Q131680755,FR,2025-01-01,election,Q131680755
 Q132744608,SE,2025-01-01,election,2025 Centre Party (Sweden) leadership election
 Q132745025,NA,2025-01-01,election,Q132745025
 Q132745070,NA,2025-01-01,election,Q132745070
+Q133237564,KR,2025-01-01,election,2025 South Korean by-elections
+Q133289549,ID,2025-01-01,election,2025 Indonesian local elections
 Q134234296,SE,2025-01-01,election,Q134234296
 Q134693455,PT,2025-01-01,election,2025 Portuguese Socialist Party leadership election
+Q135213552,BR,2025-01-01,election,Q135213552
 Q135228387,CA,2025-01-01,election,2025 Saguenay municipal election
 Q135581038,DE,2025-01-01,election,Q135581038
 Q136165139,GB,2025-01-01,election,2025 Labour Party deputy leadership election
 Q136479231,MX,2025-01-01,election,Q136479231
 Q136504922,SE,2025-01-01,election,Q136504922
 Q136808015,FR,2025-01-01,election,Q136808015
+Q137374806,CA,2025-01-01,election,Q137374806
+Q137376127,CA,2025-01-01,election,Q137376127
+Q137723561,CA,2025-01-01,election,Q137723561
+Q137723562,CA,2025-01-01,election,Q137723562
+Q137723565,CA,2025-01-01,election,Q137723565
+Q137723566,CA,2025-01-01,election,Q137723566
+Q137723568,CA,2025-01-01,election,Q137723568
+Q137723569,CA,2025-01-01,election,Q137723569
+Q137723571,CA,2025-01-01,election,Q137723571
+Q137723572,CA,2025-01-01,election,Q137723572
+Q137723573,CA,2025-01-01,election,Q137723573
+Q137723574,CA,2025-01-01,election,Q137723574
+Q137723575,CA,2025-01-01,election,Q137723575
+Q137723576,CA,2025-01-01,election,Q137723576
+Q137723577,CA,2025-01-01,election,Q137723577
+Q137723578,CA,2025-01-01,election,Q137723578
+Q137723579,CA,2025-01-01,election,Q137723579
+Q137723580,CA,2025-01-01,election,Q137723580
+Q137723581,CA,2025-01-01,election,Q137723581
+Q137723582,CA,2025-01-01,election,Q137723582
+Q137723583,CA,2025-01-01,election,Q137723583
+Q137723584,CA,2025-01-01,election,Q137723584
+Q137723585,CA,2025-01-01,election,Q137723585
+Q137723586,CA,2025-01-01,election,Q137723586
+Q137723588,CA,2025-01-01,election,Q137723588
+Q137723589,CA,2025-01-01,election,Q137723589
+Q137723591,CA,2025-01-01,election,Q137723591
+Q137723592,CA,2025-01-01,election,Q137723592
+Q137723593,CA,2025-01-01,election,Q137723593
+Q137723594,CA,2025-01-01,election,Q137723594
+Q137723595,CA,2025-01-01,election,Q137723595
+Q137723596,CA,2025-01-01,election,Q137723596
+Q137723643,CA,2025-01-01,election,Q137723643
+Q137723644,CA,2025-01-01,election,Q137723644
+Q137723645,CA,2025-01-01,election,Q137723645
+Q137723646,CA,2025-01-01,election,Q137723646
+Q137723649,CA,2025-01-01,election,Q137723649
+Q137723651,CA,2025-01-01,election,Q137723651
+Q137723653,CA,2025-01-01,election,Q137723653
+Q137723654,CA,2025-01-01,election,Q137723654
+Q137723655,CA,2025-01-01,election,Q137723655
+Q137723656,CA,2025-01-01,election,Q137723656
+Q137723657,CA,2025-01-01,election,Q137723657
+Q137723658,CA,2025-01-01,election,Q137723658
+Q137723659,CA,2025-01-01,election,Q137723659
+Q137723661,CA,2025-01-01,election,Q137723661
+Q137723662,CA,2025-01-01,election,Q137723662
+Q137723663,CA,2025-01-01,election,Q137723663
+Q137723664,CA,2025-01-01,election,Q137723664
+Q137723665,CA,2025-01-01,election,Q137723665
+Q137723666,CA,2025-01-01,election,Q137723666
+Q137723667,CA,2025-01-01,election,Q137723667
+Q137723668,CA,2025-01-01,election,Q137723668
+Q137723669,CA,2025-01-01,election,Q137723669
+Q137723670,CA,2025-01-01,election,Q137723670
+Q137723671,CA,2025-01-01,election,Q137723671
+Q137723672,CA,2025-01-01,election,Q137723672
+Q137723673,CA,2025-01-01,election,Q137723673
+Q141872354,ID,2025-01-01,election,Q141872354
+Q141872621,ID,2025-01-01,election,Q141872621
 Q142393765,IT,2025-01-01,election,Q142393765
 Q142393992,FR,2025-01-01,election,Q142393992
 Q84027154,AM,2025-01-01,election,next Armenian presidential election
@@ -637,6 +702,7 @@ Q135990437,GB,2025-10-23,election,2025 Caerphilly by-election
 Q84027875,IE,2025-10-24,election,2025 Irish presidential election
 Q106747494,CI,2025-10-25,election,2025 Ivorian presidential election
 Q136718162,MV,2025-10-25,referendum,2025 Addu referendum
+Q123684991,NL,2025-10-29,election,2025 Dutch general election
 Q125635411,TZ,2025-10-29,election,2025 Tanzanian general election
 Q102351371,TZ,2025-10-31,election,2025 Tanzanian parliamentary election
 Q133212410,CA,2025-11-02,election,2025 Quebec municipal elections
@@ -738,6 +804,8 @@ Q131680402,FR,2026-01-01,election,2026 Marseille municipal election
 Q131680412,FR,2026-01-01,election,Q131680412
 Q131923574,FR,2026-01-01,election,Q131923574
 Q132436445,FR,2026-01-01,election,2026 Lyon municipal election
+Q132778273,FR,2026-01-01,election,Q132778273
+Q132798560,FR,2026-01-01,election,Q132798560
 Q132982182,FR,2026-01-01,election,Q132982182
 Q133247239,FR,2026-01-01,election,Q133247239
 Q133247241,FR,2026-01-01,election,Q133247241
@@ -745,25 +813,31 @@ Q133280585,FR,2026-01-01,election,Q133280585
 Q133280898,FR,2026-01-01,election,Q133280898
 Q133295442,FR,2026-01-01,election,Q133295442
 Q133332770,FR,2026-01-01,election,Q133332770
+Q133457718,FR,2026-01-01,election,Q133457718
 Q133500438,FR,2026-01-01,election,Q133500438
 Q133500455,FR,2026-01-01,election,Q133500455
 Q133545267,FR,2026-01-01,election,Q133545267
 Q133690662,FR,2026-01-01,election,Q133690662
+Q133831858,FR,2026-01-01,election,Q133831858
 Q133831876,FR,2026-01-01,election,Q133831876
+Q133843559,KR,2026-01-01,election,2026 South Korean by-elections
 Q133858065,FR,2026-01-01,election,Q133858065
 Q133858086,FR,2026-01-01,election,Q133858086
 Q133879659,FR,2026-01-01,election,Q133879659
 Q133879686,FR,2026-01-01,election,Q133879686
 Q133892162,FR,2026-01-01,election,Q133892162
+Q133895350,IR,2026-01-01,election,2026 Iranian local elections
 Q134007431,FR,2026-01-01,election,Q134007431
 Q134007446,FR,2026-01-01,election,Q134007446
 Q134007467,FR,2026-01-01,election,Q134007467
 Q134052122,FR,2026-01-01,election,Q134052122
+Q134249168,FR,2026-01-01,election,Q134249168
 Q134249458,FR,2026-01-01,election,Q134249458
 Q134294542,FR,2026-01-01,election,Q134294542
 Q134325439,FR,2026-01-01,election,Q134325439
 Q134437384,FR,2026-01-01,election,Q134437384
 Q134460029,FR,2026-01-01,election,Q134460029
+Q134465816,FR,2026-01-01,election,2026 Nancy municipal election
 Q134465825,FR,2026-01-01,election,Q134465825
 Q134465842,FR,2026-01-01,election,Q134465842
 Q134483372,FR,2026-01-01,election,2026 Amiens municipal election
@@ -772,10 +846,12 @@ Q134483386,FR,2026-01-01,election,Q134483386
 Q134483394,FR,2026-01-01,election,Q134483394
 Q134483403,FR,2026-01-01,election,Q134483403
 Q134488648,FR,2026-01-01,election,Q134488648
+Q134488655,FR,2026-01-01,election,2026 Toulouse municipal election
 Q134488658,FR,2026-01-01,election,Q134488658
 Q134532042,FR,2026-01-01,election,Q134532042
 Q134539109,FR,2026-01-01,election,Q134539109
 Q134581514,FR,2026-01-01,election,Q134581514
+Q134581566,FR,2026-01-01,election,Q134581566
 Q134581597,FR,2026-01-01,election,Q134581597
 Q134590688,FR,2026-01-01,election,Q134590688
 Q134590710,FR,2026-01-01,election,Q134590710
@@ -789,7 +865,11 @@ Q134622489,FR,2026-01-01,election,Q134622489
 Q134622498,FR,2026-01-01,election,Q134622498
 Q134622502,FR,2026-01-01,election,Q134622502
 Q134622506,FR,2026-01-01,election,Q134622506
+Q134622512,FR,2026-01-01,election,Q134622512
+Q134622516,FR,2026-01-01,election,Q134622516
+Q134697571,FR,2026-01-01,election,2026 Metropolitan Council of Lyon election
 Q134701044,FR,2026-01-01,election,Q134701044
+Q134734509,US,2026-01-01,election,2026 Alabama local elections
 Q134734592,FR,2026-01-01,election,2026 Mulhouse municipal election
 Q134776991,FR,2026-01-01,election,Q134776991
 Q134777011,FR,2026-01-01,election,Q134777011
@@ -824,6 +904,7 @@ Q135083948,FR,2026-01-01,election,Q135083948
 Q135109236,FR,2026-01-01,election,Q135109236
 Q135109303,FR,2026-01-01,election,Q135109303
 Q135109450,FR,2026-01-01,election,Q135109450
+Q135109494,FR,2026-01-01,election,Q135109494
 Q135221613,FR,2026-01-01,election,Q135221613
 Q135221626,FR,2026-01-01,election,Q135221626
 Q135221646,FR,2026-01-01,election,Q135221646
@@ -831,6 +912,7 @@ Q135228391,FR,2026-01-01,election,Q135228391
 Q135228400,FR,2026-01-01,election,Q135228400
 Q135228403,FR,2026-01-01,election,Q135228403
 Q135228406,FR,2026-01-01,election,Q135228406
+Q135246218,US,2026-01-01,election,2026 Flint mayoral election
 Q135263068,FR,2026-01-01,election,Q135263068
 Q135263273,FR,2026-01-01,election,Q135263273
 Q135295544,FR,2026-01-01,election,Q135295544
@@ -860,7 +942,7 @@ Q135735631,FR,2026-01-01,election,Q135735631
 Q135762098,FR,2026-01-01,election,Q135762098
 Q135985653,FR,2026-01-01,election,Q135985653
 Q136547712,CA,2026-01-01,election,2026 Progressive Conservative Party of New Brunswick leadership election
-Q137464442,FR,2026-01-01,election,2026 United Left Primary (France)
+Q137464442,FR,2026-01-01,referendum,2026 United Left Primary (France)
 Q137673196,CA,2026-01-01,election,2026 Quebec Liberal Party leadership election
 Q137723676,FR,2026-01-01,election,Q137723676
 Q137730577,PE,2026-01-01,election,Q137730577
@@ -869,12 +951,17 @@ Q137919773,JP,2026-01-01,election,2026 Japanese local elections
 Q138023794,PE,2026-01-01,election,Q138023794
 Q138023801,PE,2026-01-01,election,Q138023801
 Q138023806,PE,2026-01-01,election,Q138023806
+Q138545784,FO,2026-01-01,election,2026 Faroese general election
 Q138660101,PE,2026-01-01,election,2026 Andean parliament elections (Peru)
 Q138660102,PE,2026-01-01,election,Q138660102
+Q139844468,ES,2026-01-01,election,Q139844468
+Q140168005,IE,2026-01-01,election,2026 Seanad by-election
 Q140288760,CA,2026-01-01,election,2026 Green Party of New Brunswick leadership election
+Q140321408,PY,2026-01-01,election,2026 Paraguayan municipal elections
 Q140586743,FR,2026-01-01,election,Q140586743
 Q141241205,SE,2026-01-01,election,Q141241205
 Q141601538,PE,2026-01-01,election,Q141601538
+Q141628935,CH,2026-01-01,election,2026 Swiss Federal Council election
 Q142392813,CQ,2026-01-01,election,2026 Sark general election
 Q142393766,IT,2026-01-01,election,Q142393766
 Q142393993,FR,2026-01-01,election,Q142393993
@@ -914,7 +1001,7 @@ Q135674794,FR,2026-03-01,election,Q135674794
 Q135674825,FR,2026-03-01,election,Q135674825
 Q135674839,FR,2026-03-01,election,Q135674839
 Q135674939,FR,2026-03-01,election,Q135674939
-Q138028609,US,2026-03-03,election,2026 Texas Democratic gubernatorial primary
+Q138028609,US,2026-03-03,referendum,2026 Texas Democratic gubernatorial primary
 Q129176218,NP,2026-03-05,election,2026 Nepalese general election
 Q138565253,AU,2026-03-07,election,2026 Nightcliff by-election
 Q111395544,CO,2026-03-08,election,2026 Colombian parliamentary election
@@ -927,6 +1014,7 @@ Q106959840,VN,2026-03-15,election,2026 Vietnamese legislative election
 Q127588360,FR,2026-03-15,election,2026 French municipal elections
 Q138259613,KZ,2026-03-15,referendum,2026 Kazakh constitutional referendum
 Q84080828,KP,2026-03-15,election,2026 North Korean parliamentary election
+Q130718846,NL,2026-03-18,election,2026 Dutch municipal elections
 Q112339523,SI,2026-03-22,election,2026 Slovenian parliamentary election
 Q133189552,FR,2026-03-22,election,Q133189552
 Q135207015,BO,2026-03-22,election,2026 Bolivian regional elections
@@ -1314,7 +1402,7 @@ Q111588709,ZM,2026-08-13,election,2026 Zambian presidential election
 Q131703623,ZM,2026-08-13,election,2026 Zambian general election
 Q140456301,GB,2026-08-13,election,2026 Clacton by-election
 Q141135189,ZM,2026-08-13,election,2026 Zambian presidential election
-Q141068128,IL,2026-08-17,election,2026 Likud primary
+Q141068128,IL,2026-08-17,referendum,2026 Likud primary
 Q140685300,BD,2026-08-20,election,2026 Bangladeshi presidential election
 Q105198826,KZ,2026-08-23,election,2026 Kazakh legislative election
 Q16985507,IS,2026-08-29,referendum,2026 Icelandic European Union membership negotiations referendum
@@ -1411,6 +1499,7 @@ Q136171366,TW,2026-11-28,election,2026 Taiwanese local elections
 Q136450556,TW,2026-11-28,election,2026 Taiwan mayor and magistrate election
 Q136664049,TW,2026-11-28,election,2026 Taiwanese city and county council elections
 Q141826615,DZ,2026-11-28,election,2026 Algerian local elections
+Q142537095,PS,2026-11-28,election,Q142537095
 Q120973028,ES,2026-11-29,election,2026 Spanish general election
 Q141419576,CH,2026-11-29,referendum,swiss initiative « For Restrictions on Fireworks »
 Q141803291,CH,2026-11-29,referendum,Q141803291
@@ -1425,7 +1514,7 @@ Q142365550,CH,2026-12-09,election,Q142365550
 Q142294580,ID,2026-12-11,election,2026 Indonesian vice-presidential election
 Q136350549,DM,2026-12-16,election,2026 Dominican general election
 Q141795924,GN,2026-12-20,election,Q141795924
-Q140133770,RS,2026-12-27,election,Next Serbian presidential election
+Q140133770,RS,2026-12-27,election,2026 Serbian presidential election
 Q115706232,FJ,2026-12-31,election,Next Fijian general election
 Q106749725,KG,2027-01-01,election,2027 Kyrgyz presidential election
 Q106753331,TJ,2027-01-01,election,2027 Tajik presidential election
@@ -1434,7 +1523,6 @@ Q111395538,MT,2027-01-01,election,2027 Maltese general election
 Q111411423,BB,2027-01-01,election,2027 Barbadian parliamentary election
 Q111588750,TL,2027-01-01,election,2027 East Timorese presidential election
 Q111588945,RS,2027-01-01,election,2027 Serbian presidential election
-Q111592827,MN,2027-01-01,election,2027 Mongolian presidential election
 Q111594746,GM,2027-01-01,election,2027 Gambian parliamentary election
 Q112183375,AL,2027-01-01,election,2027 Albanian presidential election
 Q113147916,PG,2027-01-01,election,2027 Papua New Guinean general election
@@ -1446,21 +1534,27 @@ Q115783680,SI,2027-01-01,election,2027 Slovenian presidential election
 Q116371549,PG,2027-01-01,election,next Papua New Guinean general election
 Q123232116,SK,2027-01-01,election,next Slovak parliamentary election
 Q123509223,US,2027-01-01,election,2027 United States elections
+Q125105221,KR,2027-01-01,election,2027 South Korean by-elections
 Q134996457,CO,2027-01-01,election,2027 Colombian regional and municipal elections
 Q135551595,SV,2027-01-01,election,2027 Salvadoran presidential election
+Q136510906,ES,2027-01-01,election,Q136510906
+Q141485893,GB,2027-01-01,election,2027 Manchester City Council election
 Q141648615,AT,2027-01-01,election,Q141648615
 Q142338199,TW,2027-01-01,election,2027 Taiwanese legislative by-elections
+Q142344172,GT,2027-01-01,election,2027 Guatemalan legislative election
 Q84030006,AO,2027-01-01,election,2027 Angolan parliamentary election
 Q84081265,AD,2027-01-01,election,next Andorran parliamentary election
 Q135012921,NG,2027-01-16,election,2027 Nigerian general election
 Q142393155,NG,2027-01-16,election,2027 Nigerian presidential election
 Q111586941,DE,2027-01-30,election,2027 German presidential election
-Q117355082,CM,2027-02-07,election,2026 Cameroonian parliamentary election
+Q117355082,CM,2027-02-07,election,2027 Cameroonian parliamentary election
+Q142441614,CM,2027-02-07,election,2027 Cameroonian municipal elections
 Q17020570,SS,2027-02-11,election,2026 South Sudanese general election
 Q30748068,SS,2027-02-11,election,South Sudan presidential election
+Q111592827,MN,2027-02-25,election,2027 Mongolian presidential election
 Q134540736,SV,2027-02-28,election,2027 Salvadoran legislative election
 Q138711043,FM,2027-03-02,election,2027 Micronesian general election
-Q117061907,EE,2027-03-07,election,next Estonian parliamentary election
+Q117061907,EE,2027-03-07,election,2027 Estonian parliamentary election
 Q117442866,FI,2027-04-18,election,2027 Finnish parliamentary election
 Q111594692,FR,2027-05-02,election,2027 French presidential election
 Q138495656,BI,2027-05-03,election,2027 Burundian presidential election
@@ -1479,6 +1573,7 @@ Q3513191,PS,2027-09-11,election,next Palestinian legislative election
 Q115536537,IT,2027-09-30,election,2027 Italian Senate election
 Q115536573,IT,2027-09-30,election,2027 Italian parliamentary election
 Q115536586,IT,2027-09-30,election,2027 Italian Chamber of Deputies election
+Q136275782,LS,2027-10-01,election,Next Lesotho general election
 Q84080856,OM,2027-10-01,election,2027 Omani general election
 Q131677459,CH,2027-10-24,election,2027 Swiss federal election
 Q135654575,AR,2027-10-24,election,2027 Argentine general election
@@ -1487,6 +1582,7 @@ Q110453621,NI,2027-11-01,election,2027 Nicaraguan general election
 Q110453624,NI,2027-11-01,election,2027 Nicaraguan parliamentary election
 Q138605703,MG,2027-11-01,election,2027 Malagasy presidential election
 Q142392763,US,2027-11-02,election,2027 United States state legislative elections
+Q142407403,US,2027-11-02,election,"2027 Bridgeport, Connecticut mayoral election"
 Q115632380,NP,2027-11-30,election,2027 Nepalese legislative election
 Q115632393,MY,2027-11-30,election,2027 Malaysian general election
 Q115632408,GQ,2027-11-30,election,2027 Equatorial Guinean legislative election
@@ -1496,9 +1592,13 @@ Q111587094,IL,2028-01-01,election,2028 Israeli presidential election
 Q111589144,HU,2028-01-01,election,2028 Hungarian presidential election
 Q116814596,CZ,2028-01-01,election,2028 Czech presidential election
 Q119788506,TR,2028-01-01,election,Next Turkish presidential election
-Q135963502,US,2028-01-01,referendum,2028 Democratic Party presidential primaries
+Q130390871,CZ,2028-01-01,election,2028 Czech regional elections
+Q135963502,US,2028-01-01,referendum,Q135963502
+Q136419145,TW,2028-01-01,election,2028 Taiwanese presidential election
 Q140306675,TW,2028-01-01,election,Next Taiwanese legislative election
+Q140723959,US,2028-01-01,referendum,2028 Democratic Party presidential primaries
 Q141242600,AT,2028-01-01,election,2028 Austrian presidential election
+Q142393260,PH,2028-01-01,election,2028 Philippine House of Representatives elections
 Q84035170,MR,2028-01-01,election,next Mauritanian parliamentary election
 Q84079469,PY,2028-01-01,election,next Paraguayan general election
 Q84080324,KH,2028-01-01,election,next Cambodian parliamentary election
