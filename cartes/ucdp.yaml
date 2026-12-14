@@ -38,4 +38,8 @@ lecture:
   # écrits à part dans registre/cartes/ucdp-dyades-mois.csv ; sert aux questions « A frappera-t-il B avant telle date ? »
   dyades:
     colonnes: [side_a, side_b]
-priorite: [mois, cumul_annee, historique]   # pour un même mois, la source la plus récente l'emporte
+# 2026-12-14 (vu en préparant la confirmation de C2, avant tout calcul) : le fichier du mois (octobre) contient aussi
+# quelques événements de septembre codés en retard ; avec « mois » en premier, ils remplaçaient le mois complet du
+# cumul (Ukraine, septembre 2026 : 1 mort au lieu de plusieurs milliers ; 10 pays touchés). Le cumul de l'année couvre
+# ses mois en entier : il passe devant, et le fichier du mois ne sert qu'aux mois que le cumul ne couvre pas encore.
+priorite: [cumul_annee, mois, historique]

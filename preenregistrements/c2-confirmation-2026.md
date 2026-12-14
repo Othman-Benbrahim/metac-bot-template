@@ -1,6 +1,6 @@
 # Confirmer C2 sur 2026, puis l'afficher sur l'Atlas (préenregistrement)
 
-Écrit le 2026-12-14 vers 6 h 45, avant tout calcul de C2 sur 2026. **En attente de validation par l'auteur.**
+Écrit le 2026-12-14 vers 6 h 42, avant tout calcul de C2 sur 2026. **Validé par l'auteur le 2026-12-14 à 6 h 43** (« Oui, ensuite ? »).
 Suite prévue par preenregistrements/views-candidats.md (« confirmation prospective sur 2026, nouveau
 préenregistrement ») : C2 a « tenu la route » face à VIEWS sur 2022-2025 (Brier 0,0290 contre 0,0303, borne haute
 +0,0011). Personne n'a encore calculé C2 sur un mois de 2026.
