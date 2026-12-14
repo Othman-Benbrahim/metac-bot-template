@@ -19,3 +19,8 @@ def test_lire_xlsx_garde_la_feuille_de_donnees():
     wb.save(f)
     v = g.lire_xlsx(f.getvalue())
     assert len(v) == 12 and v[0] == ("2020-01", 0.1) and v[-1] == ("2020-12", 1.2)
+
+
+def test_trouver_lien():
+    assert g.trouver_lien('<a href="/medialibrary/x/gscpi_data.xlsx">') == "https://www.newyorkfed.org/medialibrary/x/gscpi_data.xlsx"
+    assert g.trouver_lien("<p>rien</p>") is None

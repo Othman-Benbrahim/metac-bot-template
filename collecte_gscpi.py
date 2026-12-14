@@ -18,6 +18,17 @@ import httpx
 import politesse
 
 URL = "https://www.newyorkfed.org/medialibrary/research/interactives/gscpi/downloads/gscpi_data.xlsx"
+PAGE = "https://www.newyorkfed.org/research/policy/gscpi"
+
+
+def trouver_lien(html: str) -> str | None:
+    """Lien de téléchargement des données sur la page du GSCPI (le chemin du fichier peut changer)."""
+    import re
+    m = re.search(r'["\'(]([^"\'()]*gscpi[^"\'()]*\.(?:xlsx|csv))', html, re.I)
+    if not m:
+        return None
+    u = m.group(1)
+    return u if u.startswith("http") else "https://www.newyorkfed.org" + ("" if u.startswith("/") else "/") + u
 SORTIE = Path("registre/gscpi.csv")
 
 
@@ -46,9 +57,18 @@ def principal() -> int:
         if not politesse.autorise(c, URL):
             print("::warning::GSCPI : refusé par robots.txt ; rien collecté.")
             return 0
+        url = URL
         try:
-            r = c.get(URL)
+            if politesse.autorise(c, PAGE):
+                p = c.get(PAGE)
+                url = (trouver_lien(p.text) if p.status_code < 400 else None) or URL
+                print(f"page GSCPI : code {p.status_code} ; fichier : {url}")
+            r = c.get(url)
             r.raise_for_status()
+            if not r.content.startswith(b"PK"):          # pas un classeur xlsx : on dit ce qu'on a reçu
+                print(f"::warning::GSCPI : reçu {r.headers.get('content-type')} ({len(r.content)} octets), "
+                      f"début : {r.content[:120]!r}")
+                return 1
             vals = lire_xlsx(r.content)
         except Exception as e:
             print(f"::warning::GSCPI : {type(e).__name__}: {str(e)[:200]}")
