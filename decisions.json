@@ -233,6 +233,14 @@
    "etat": "fait",
    "fait": "tension_acled.py (serveur, mardi 10 h 47 après la collecte) : un cran 0-3 par pays, changement des 4 semaines récentes (la plus récente écartée) contre les 52 d'avant, aucun chiffre ; régions en retard ou mal datées sans cran ; citation ACLED (date d'accès, filtres, transformation) dans le fichier et sur la légende ; collecte_acled : colonne région, journal sans ligne de données ; deux relectures indépendantes appliquées ; couche de l'Atlas cachée tant que rien n'est publié ; premier passage (13/12) : de petits nombres donnaient de fausses fortes hausses, seuils ajoutés (au moins 10 événements et 5 de plus qu'à l'habitude) ; couche en ligne, semaines jusqu'au 21/11 (retard des données agrégées ACLED)",
    "reste": "un pays entré tard dans une région ancienne peut montrer une fausse hausse (noté par la relecture, non traité)"
+  },
+  {
+   "date": "2026-12-14",
+   "sujet": "Téléphone : reprise après les coupures de nuit de l'opérateur",
+   "source": "conversation du 14/12, 2 h 49-2 h 53 (« la deuxième solution me semble correcte »)",
+   "etat": "fait",
+   "fait": "nuit.sh : sans Internet après les essais de reconnexion du Wi-Fi, aucune tâche n'est tentée (pas de faux échec ni de notification) ; si la sauvegarde de la nuit était due, elle est notée (~/.rattrapage) et lancée au premier réveil où le réseau revient, à toute heure ; brief_relais.py : réseau coupé en cours de relais → arrêt sans marquer le jour comme fait, articles restants repris au réveil suivant (fenêtre 5 h-10 h)",
+   "reste": "flux relus par le téléphone (20 h-22 h) : pas de rattrapage si la coupure couvre toute la fenêtre (le serveur collecte quand même à 22 h 05)"
   }
  ]
 }
