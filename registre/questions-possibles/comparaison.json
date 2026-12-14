@@ -1,10 +1,51 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "listes_completes": 0,
  "par_mecanisme": {},
  "temoins": {
   "possibles": 0,
   "suivis": 0
  },
- "deja_vus": []
+ "deja_vus": [
+  {
+   "jour": "2026-12-13",
+   "id": "theme:politique-americaine:eau_fleuves",
+   "mecanisme": "attention",
+   "nom": "Fleuves et eau (Mississippi, Colorado)",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Carolina Hurricanes at Colorado Avalanche, Dec 18",
+     "cree": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
+   "id": "seuil:eau-moyen-orient:chaleur",
+   "mecanisme": "seuil",
+   "nom": "Chaleur et évaporation",
+   "compartiment": "eau-moyen-orient:chaleur",
+   "questions": 4,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Temperature in New York City on Dec 14, 2026 at 12am EST?",
+     "cree": "2026-12-14"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Temperature in Miami on Dec 14, 2026 at 12am EST?",
+     "cree": "2026-12-14"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Temperature in Coastal Los Angeles on Dec 14, 2026 at 12am EST?",
+     "cree": "2026-12-14"
+    }
+   ]
+  }
+ ]
 }
