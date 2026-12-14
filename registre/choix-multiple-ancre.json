@@ -1,10 +1,10 @@
 {
  "w": 0.15,
  "questions_au_journal": 32,
- "resolues": 10,
- "ecart_moyen": -0.0222,
+ "resolues": 13,
+ "ecart_moyen": -0.0173,
  "e_processus": {
-  "richesse": 1.0106,
+  "richesse": 1.0108,
   "seuil": 20.0,
   "atteint_a": null,
   "trajet": [
@@ -17,7 +17,10 @@
    0.9986,
    1.0027,
    1.0128,
-   1.0106
+   1.0106,
+   1.0106,
+   1.0175,
+   1.0108
   ]
  },
  "verdict": "en cours",
@@ -111,6 +114,33 @@
    "p_bot_gagnante": 0.1793,
    "p_melange_gagnante": 0.1738,
    "ecart": 0.0309
+  },
+  {
+   "question_id": "47121",
+   "titre": "What will be the highest planetary K index (Kp) recorded on 10 December 2026 (UTC)?",
+   "n_options": 4,
+   "constatee_le": "2026-12-14T03:42:46+00:00",
+   "p_bot_gagnante": 0.25,
+   "p_melange_gagnante": 0.25,
+   "ecart": 0.0
+  },
+  {
+   "question_id": "47156",
+   "titre": "Which chambers will have passed the FY2027 NDAA compromise by December 11, 2026?",
+   "n_options": 4,
+   "constatee_le": "2026-12-14T03:42:46+00:00",
+   "p_bot_gagnante": 0.15,
+   "p_melange_gagnante": 0.165,
+   "ecart": -0.0953
+  },
+  {
+   "question_id": "47158",
+   "titre": "What will be the next U.S. federal funding deadline set by appropriations legislation enac",
+   "n_options": 6,
+   "constatee_le": "2026-12-14T03:42:46+00:00",
+   "p_bot_gagnante": 0.4,
+   "p_melange_gagnante": 0.365,
+   "ecart": 0.0916
   }
  ],
  "note": "écart = perte(mélange) − perte(bot) sur l'option gagnante ; négatif : le mélange aide"

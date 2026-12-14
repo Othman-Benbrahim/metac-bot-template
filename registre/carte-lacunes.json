@@ -1,10 +1,10 @@
 {
- "genere_le": "2026-12-13",
+ "genere_le": "2026-12-14",
  "questions": 2291,
  "par_type": [
   [
    "amont sans série",
-   2484
+   2482
   ],
   [
    "aucune relation entrante",
@@ -12,11 +12,11 @@
   ],
   [
    "sens du oui illisible",
-   626
+   634
   ],
   [
    "série sans état récent",
-   403
+   376
   ],
   [
    "aucune relation retenue aux échelles de la question",
@@ -293,10 +293,6 @@
    16
   ],
   [
-   "ormuz:force → ormuz:navigation",
-   16
-  ],
-  [
    "eau-moyen-orient:maladies_hydriques → eau-moyen-orient:villes",
    15
   ],
@@ -386,10 +382,6 @@
   ],
   [
    "culture-memoire:patrimoine_en_guerre",
-   9
-  ],
-  [
-   "guerre-levant:gaza → guerre-levant:humanitaire",
    9
   ],
   [
@@ -641,10 +633,6 @@
    2
   ],
   [
-   "asie-du-sud:inde_pakistan → asie-du-sud:indus",
-   2
-  ],
-  [
    "partis-politiques:partis_dominants → partis-politiques:systemes_partisans",
    2
   ],
@@ -658,10 +646,6 @@
   ],
   [
    "afrique-subsaharienne:groupes_armes",
-   2
-  ],
-  [
-   "russie-ukraine:front → russie-ukraine:mer_noire",
    2
   ],
   [
@@ -826,6 +810,22 @@
   ],
   [
    "frontieres:frontieres_contestees",
+   1
+  ],
+  [
+   "frontieres:frontieres_contestees → frontieres:etats",
+   1
+  ],
+  [
+   "economie-chinoise:activite → economie-chinoise:emploi",
+   1
+  ],
+  [
+   "rivalite-sino-americaine:commerce → rivalite-sino-americaine:economie_chine",
+   1
+  ],
+  [
+   "amerique-latine:ressources_latam",
    1
   ]
  ],

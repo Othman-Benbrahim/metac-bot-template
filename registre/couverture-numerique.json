@@ -1,37 +1,37 @@
 {
-  "questions_resolues": 11,
+  "questions_resolues": 31,
   "note": "première distribution postée ; attendu : 10 % sous p10, 80 % entre p10 et p90, 10 % au-dessus de p90",
-  "sous_p10": 0,
+  "sous_p10": 2,
   "au_dessus_p90": 1,
-  "dans_p10_p90": 10,
+  "dans_p10_p90": 28,
   "cases": {
     "0.0-0.1": {
-      "n": 0,
-      "attendu": 1.1
+      "n": 2,
+      "attendu": 3.1
     },
     "0.1-0.2": {
-      "n": 0,
-      "attendu": 1.1
+      "n": 3,
+      "attendu": 3.1
     },
     "0.2-0.4": {
-      "n": 1,
-      "attendu": 2.2
+      "n": 7,
+      "attendu": 6.2
     },
     "0.4-0.6": {
-      "n": 4,
-      "attendu": 2.2
+      "n": 11,
+      "attendu": 6.2
     },
     "0.6-0.8": {
-      "n": 5,
-      "attendu": 2.2
+      "n": 7,
+      "attendu": 6.2
     },
     "0.8-0.9": {
       "n": 0,
-      "attendu": 1.1
+      "attendu": 3.1
     },
     "0.9-1.0": {
       "n": 1,
-      "attendu": 1.1
+      "attendu": 3.1
     }
   },
   "detail": [
@@ -89,10 +89,110 @@
       "question_id": "47009",
       "type": "numerique",
       "rang": 0.408
+    },
+    {
+      "question_id": "47091",
+      "type": "numerique",
+      "rang": 0.3937
+    },
+    {
+      "question_id": "47090",
+      "type": "numerique",
+      "rang": 0.36
+    },
+    {
+      "question_id": "47092",
+      "type": "numerique",
+      "rang": 0.3
+    },
+    {
+      "question_id": "47093",
+      "type": "numerique",
+      "rang": 0.05
+    },
+    {
+      "question_id": "47109",
+      "type": "numerique",
+      "rang": 0.175
+    },
+    {
+      "question_id": "47111",
+      "type": "numerique",
+      "rang": 0.672
+    },
+    {
+      "question_id": "47113",
+      "type": "numerique",
+      "rang": 0.45
+    },
+    {
+      "question_id": "47114",
+      "type": "numerique",
+      "rang": 0.1
+    },
+    {
+      "question_id": "47115",
+      "type": "numerique",
+      "rang": 0.52
+    },
+    {
+      "question_id": "47117",
+      "type": "numerique",
+      "rang": 0.592
+    },
+    {
+      "question_id": "47123",
+      "type": "numerique",
+      "rang": 0.2
+    },
+    {
+      "question_id": "47125",
+      "type": "numerique",
+      "rang": 0.3
+    },
+    {
+      "question_id": "47129",
+      "type": "numerique",
+      "rang": 0.115
+    },
+    {
+      "question_id": "47131",
+      "type": "numerique",
+      "rang": 0.499
+    },
+    {
+      "question_id": "47135",
+      "type": "numerique",
+      "rang": 0.4
+    },
+    {
+      "question_id": "47140",
+      "type": "numerique",
+      "rang": 0.2375
+    },
+    {
+      "question_id": "47144",
+      "type": "numerique",
+      "rang": 0.4
+    },
+    {
+      "question_id": "47145",
+      "type": "numerique",
+      "rang": 0.6167
+    },
+    {
+      "question_id": "47150",
+      "type": "numerique",
+      "rang": 0.492
+    },
+    {
+      "question_id": "47154",
+      "type": "numerique",
+      "rang": 0.05
     }
   ],
-  "part_hors_fourchette": 0.091,
-  "p_valeur_trop_etroit": 0.9141,
-  "verdict": "en attente (moins de 30 questions résolues)",
-  "calcule_le": "2026-12-13T03:45:17+00:00"
+  "part_hors_fourchette": 0.097,
+  "p_valeur_trop_etroit": 0.9626,
+  "verdict": "pas de signal de fourchettes trop étroites",
+  "calcule_le": "2026-12-14T03:48:48+00:00"
 }
