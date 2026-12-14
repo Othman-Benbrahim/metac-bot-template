@@ -1,0 +1,249 @@
+{
+ "candidats": [
+  "RES@11",
+  "CRO@11",
+  "INC@11"
+ ],
+ "contre_candidate": [
+  "INC@11"
+ ],
+ "mots": [
+  {
+   "carte": "RES",
+   "strate": 11,
+   "intensite": "f",
+   "fait": "Analyses comparatives des séries SNOTEL/snow‑course dans le Colorado River basin montrent corrélations élevées inter‑sites (Pearson r de 0.79 en 1993 à 0.96 en 1996) et un grand nombre de sites (240 SNOTEL, 500 snow course, 93 colloc.), indiquant une cohérence spatiale marquée des variations de SWE à l'échelle du bassin.",
+   "objet": "corrélation spatiale des variations de SWE entre sites SNOTEL/snow course dans le Colorado River basin",
+   "source": "A Comparison of Snow Telemetry and Snow Course Measurements in the Colorado River Basin (2006-08-01) ; Variabilité spatiale et extension des épisodes pluvieux (2009-12-17)",
+   "source_url": "https://journals.ametsoc.org/doi/10.1175/JHM506.1",
+   "date_consultation": "2026-12-14",
+   "classe_source": "contemporain",
+   "contre_observation": "Les mêmes études notent aussi une variabilité spatiale importante et des erreurs d'interpolation accrues en années humides (ex. grandes différences d'intervalle interpolé, rmse plus élevé), ce qui limite la parfaite représentativité ponctuelle des réseaux.",
+   "portee": "substantielle",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un article de revue scientifique (Journal of Hydrometeorology, 2006) et une étude sur la dynamique des épisodes pluvieux (revue climatologie, 2009) : deux producteurs distincts évaluant la cohérence spatiale et l'extension des épisodes."
+   },
+   "passage": [
+    {
+     "localisation": "A Comparison of Snow Telemetry and Snow Course Measurements, §Abstract/Results",
+     "relation": "soutient",
+     "extrait": "The average Pearson’s correlation coefficient for SWE at collocated sites ranged from 0.79 in 1993 to 0.96 in 1996."
+    },
+    {
+     "localisation": "Variabilité spatio-temporelle et dynamique des pluies de forte intensité, §résumé",
+     "relation": "soutient",
+     "extrait": "On remarque surtout une 'surreprésentation' des épisodes à forte extension spatiale. Lorsque deux stations suffisamment éloignées enregistrent leur maxima à la même date, on peut considérer que cet épisode correspond à un Evénement Précipitant Significatif (EPS)."
+    }
+   ],
+   "a6": "COM → (non retenu : aucune preuve de structure communautaire/contrat liant les stations) ; HIE → (non retenu : pas d'éléments montrant une hiérarchie de nœuds pilotant le réseau) ; REC → (non retenu : la lecture porte sur corrélations et topologie, pas sur récursivité temporelle)",
+   "force_initiale": "F"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Les séries stationnelles SNOTEL/snow‑course pour l'Upper Colorado 1991–2025 identifient‑elles au moins trois stations nommables dont les variations de SWE sur 18–25 décembre présentent des corrélations pair‑à‑pair > 0.8 (preuve explicite de nœuds et liens) ?",
+   "si_oui": "RES@11",
+   "si_non": "indetermine",
+   "resolution": "données SNOTEL/snow course 1991–2025 (tables stationnelles, corrélations 18–25 décembre) publiées ou annexes d'un article évalué par les pairs spécifiant les stations concernées (p.ex. liste de stations et matrice de corrélation).",
+   "justification": {
+    "oui": "un jeu de séries stationnelles montrant ≥3 stations nommables avec corrélations pair‑à‑pair >0.8 remplirait explicitement le marqueur observable exigé pour RÉSEAU (nœuds nommables et liens).",
+    "non": "l'absence de telles corrélations explicites laisserait la preuve de topologie incomplète (RES resterait supportée de façon plus générale mais sans le marqueur précis)."
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "CRO@11": "[marqueur_non_rempli] [marqueur_non_rempli] Aucun fait trouvé dans les résultats fournis ne documente explicitement, pour l'Upper Colorado 18–25 décembre 1991–2025, une 'hausse mesurée qui s'accélère' (marqueur observable requis pour CROISSANCE).",
+  "INC@11": "[marqueur_non_rempli] [marqueur_non_rempli] Les documents trouvés décrivent incertitudes de prévision (dispersion d'ensembles, limites des QPF) mais ne fournissent pas d'évidence que des 'acteurs de la situation' (p.ex. gestionnaires locaux ou NRCS) organisent leurs conduites explicitement en reportant des décisions ou en mettant en place dispositifs provisoires en réponse à cette indétermination — marqueur observable requis pour INCERTITUDE."
+ },
+ "etat": "[2026-12-14 | 12 jours] RÉSEAU@11[f]",
+ "disponible_le": "2026-12-14",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@11"
+   ],
+   "requete": "corrélation spatiale des variations de SWE entre stations SNOTEL 18–25 décembre Upper Colorado 1991–2025",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RES@11"
+   ],
+   "requete": "dans les séries 1991–2025, les hausses de l'indice basin-wide en 7 jours sont-elles généralement dues à des précipitations étendues (effet réseau) plutôt qu'à des accumulations locales intensives?",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "RES@11"
+   ],
+   "requete": "exemples 1991–2025 où une seule tempête localisée a fait monter l'indice basin-wide de >5 points sans signal régional cohérent",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@11"
+   ],
+   "requete": "événements historiques de croissance rapide du SWE 18–25 décembre Upper Colorado fréquence et amplitude 1991–2025",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@11"
+   ],
+   "requete": "parmi les hausses rapides observées 1991–2025, quelle part sont des augmentations soutenues (croissance persistante) vs augmentations transitoires liées à une tempête unique?",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@11"
+   ],
+   "requete": "cas 1991–2025 où une hausse rapide du SWE a été suivie d'une décrue rapide (annulant l'effet de croissance) pendant la même période hivernale",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@11"
+   ],
+   "requete": "historique d'écart entre runs/ensembles de modèles pour précipitation 10–25 décembre Upper Colorado 1991–2025 (mesure de l'incertitude prédictive)",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@11"
+   ],
+   "requete": "corrélation 1991–2025 entre forte incertitude de prévision (dispersion d'ensemble) et amplitude d'erreur entre prévisions et observations pour les accumulations 18–25 décembre",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@11"
+   ],
+   "requete": "exemples 1991–2025 où forecasts très incertains ont tout de même abouti à observations nettement supérieures aux médianes (prévision sous-estimée)",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RES@11",
+    "CRO@11"
+   ],
+   "requete": "comparaison 1991–2025 : épisodes où l'augmentation du pourcentage basin-wide sur 7 jours est principalement expliquée par cohérence spatiale des précipitations (réseau) vs par mécanismes locaux de renforcement (croissance)",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RES@11",
+    "INC@11"
+   ],
+   "requete": "1991–2025 analyse : les périodes de forte variabilité spatiale (faible réseau) coïncident-elles avec des niveaux d'incertitude de prévision plus élevés pour les accumulations 18–25 décembre?",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@11",
+    "INC@11"
+   ],
+   "requete": "1991–2025 : les hausses rapides et soutenues du SWE observées en décembre surviennent-elles malgré faible signal de prévision (forte incertitude) ou seulement lorsque les prévisions sont convergentes?",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "PROPORTION@11 apparait",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "La résolution dira OUI si le rapport publié 'SWE Basin Index (%)' pour la ligne agrégée 'Colorado River Basin Above Lake Powell (total of all SNOTEL sites)' dans le rapport NRCS du 25 décembre 2026 est strictement supérieur à 95% du médian 1991–2020.",
+   "source_resolution": {
+    "emetteur": "USDA NRCS — National Water and Climate Center (NWCC)",
+    "document": "UpdateReport — 'Upper Colorado River Basin' pour la date 2026-12-25 (valeur à lire sur la ligne agrégée 'Colorado River Basin Above Lake Powell (total of all SNOTEL sites)')",
+    "regle_ambiguite": "Utiliser le pourcentage imprimé dans ce rapport pour la date 2026-12-25 (rapport récupéré via le sélecteur ou par URL avec year=2026&month=12&day=25). Si le rapport n'est jamais publié pour cette date, la question est annulée. La valeur considérée est celle imprimée la première fois qu'on récupère le rapport le 26 déc 2026 ou après; prendre l'entier affiché dans le tableau agrégé."
+   },
+   "vue_exterieure": {
+    "frequence": 0.6,
+    "classe_de_reference": "Fenêtres annuelles de 12 jours (14–25 décembre) mesurées par l'indicateur 'SWE Basin Index (%)' pour la ligne agrégée 'Colorado River Basin Above Lake Powell (total of all SNOTEL sites)' — cas = une fenêtre où, sur ces 12 jours, la dynamique observée conduit la valeur publiée au 25 décembre à dépasser 95% du médian 1991–2020 (évaluée comme ci‑dessous).",
+    "source": "NWCC AWDB — fichier JSON '14_Upper_Colorado_Region.json' (nwcc-apps.sc.egov.usda.gov/awdb/basin-plots/POR/WTEQ/assocHUC2/14_Upper_Colorado_Region.json)",
+    "periode": "1991-2025",
+    "disponible_le": "2026-12-14",
+    "classe_alternative": null,
+    "motif_sans_alternative": "La définition alternative 'série en croissance' (comparer ratios de progression sur la fenêtre en utilisant SWE(14dec,2026) au dénominateur) n'est pas requise ici ; la règle principale (SWE au 25 déc ≥95% du médian 1991–2020) est directement applicable et identique au critère de résolution.",
+    "ecart_critere": "identique : la classe compte précisément les années où la valeur du 25 décembre dépasse 95% du médian 1991–2020 (la classe mentionne aussi une variante par ratio pour une série en croissance, non utilisée ici)."
+   },
+   "programmation": {
+    "qui": "USDA Natural Resources Conservation Service (NRCS) / National Water and Climate Center",
+    "engagement": "NRCS publie quotidiennement les 'Update Report' SNOTEL ; la lecture datée du 25 décembre est produite selon ce calendrier et accessible via le sélecteur de rapports."
+   }
+  }
+ ],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "COMMUNAUTÉ@11",
+   "vers": "RES@11",
+   "extrait": "Using both datasets in hydrologic models will provide a range of predicted streamflow, which is potentially useful for water resources management.",
+   "source": "https://journals.ametsoc.org/doi/10.1175/JHM506.1"
+  },
+  {
+   "instruction": "lien",
+   "de": "TRACE·MÉMOIRE@11",
+   "vers": "RES@11",
+   "extrait": "Historical reconstructed SWE explains between 0.02 and 0.62 of the variance of real-time SNOTEL SWE with a median of 0.36; this is more than twice the explained variance of any one of the physiographic variables and therefore we expect reconstructed SWE to provide significant information for the regression (Figure 2).",
+   "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2016WR019067"
+  },
+  {
+   "instruction": "lien",
+   "de": "RÉSEAU@11",
+   "vers": "RES@11",
+   "extrait": "Regression forecasts based on fully distributed spatial estimates of SWE have more skill than those from point locations [Rosenberg et al., 2011].",
+   "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2016WR019067"
+  },
+  {
+   "instruction": "lien",
+   "de": "CONTRAINTE@11",
+   "vers": "RES@11",
+   "extrait": "Snow course data were correlated over a larger spatial scale than those of SNOTEL. This implies that an interpolation model using SNOTEL data should employ a smaller search radius, up to 300 km, while a model using snow course data should use a search radius of up to 500 km (Table 2).",
+   "source": "https://journals.ametsoc.org/doi/10.1175/JHM506.1"
+  },
+  {
+   "instruction": "lien",
+   "de": "INCERTITUDE@11",
+   "vers": "RES@11",
+   "extrait": "Nugget values were larger overall during wet (1993) versus dry (1999) years and were greater for SNOTEL than snow courses for all study years, indicating larger short-scale variability or measurement error within both the SNOTEL dataset and during periods of above- and below-average snow.",
+   "source": "https://journals.ametsoc.org/doi/10.1175/JHM506.1"
+  },
+  {
+   "instruction": "lien",
+   "de": "RÉSEAU@11",
+   "vers": "RES@11",
+   "extrait": "Operational SWE measurements from the U.S. Natural Resource Conservation Service's (NRCS) SNOw TELemetry (SNOTEL) network are available in real time and are considered to be accurate at the point scale, with measurement errors of < 1 mm [Beaumont, 1965].",
+   "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2016WR019067"
+  }
+ ]
+}
