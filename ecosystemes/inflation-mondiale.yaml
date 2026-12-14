@@ -221,6 +221,11 @@ compartiments:
     vitesse: semaines
     taille: méso à macro
   traces:
+  - source: Fed de New York, indice de pression des chaînes d'approvisionnement (GSCPI, mensuel depuis 1998)
+    statut: collecte
+    fichier: collecte_gscpi.py
+    adaptateur: gscpi
+    # 2026-12-14 : en premier, mesure la plus directe du compartiment (la série de Suez ne remonte qu'à 2019)
   - source: IMF PortWatch (porte-conteneurs à Suez)
     statut: collecte
     fichier: collecte_portwatch.py

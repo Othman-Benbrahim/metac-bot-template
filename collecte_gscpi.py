@@ -1,0 +1,69 @@
+"""Indice de pression des chaînes d'approvisionnement (GSCPI, Réserve fédérale de New York), mensuel depuis 1998.
+
+2026-12-14 : proposé par le chercheur de mesures des micro-hypothèses pour « Chaînes d'approvisionnement »
+(inflation-mondiale:approvisionnement), retenu par Claude avec l'accord de l'auteur (15 h 20 : « si tu retiens quelque
+chose parmi toutes ces propositions, je te laisse le rajouter »). Source publique, robots.txt respecté.
+Sortie : registre/gscpi.csv (mois, valeur).
+"""
+from __future__ import annotations
+
+import csv
+import io
+import sys
+from datetime import date, datetime
+from pathlib import Path
+
+import httpx
+
+import politesse
+
+URL = "https://www.newyorkfed.org/medialibrary/research/interactives/gscpi/downloads/gscpi_data.xlsx"
+SORTIE = Path("registre/gscpi.csv")
+
+
+def lire_xlsx(octets: bytes) -> list[tuple[str, float]]:
+    """Toutes les feuilles : lignes (date, nombre) ; garde la feuille qui en a le plus (les autres sont des notes)."""
+    import openpyxl
+    wb = openpyxl.load_workbook(io.BytesIO(octets), read_only=True, data_only=True)
+    meilleur: list[tuple[str, float]] = []
+    for ws in wb.worksheets:
+        vus = []
+        for ligne in ws.iter_rows(values_only=True):
+            i = next((j for j, c in enumerate(ligne) if isinstance(c, (datetime, date))), None)
+            if i is None:
+                continue
+            d = ligne[i]                                # premier nombre APRÈS la date (une colonne d'index peut la précéder)
+            v = next((c for c in ligne[i + 1:] if isinstance(c, (int, float)) and not isinstance(c, bool)), None)
+            if v is not None:
+                vus.append((f"{d.year:04d}-{d.month:02d}", float(v)))
+        if len(vus) > len(meilleur):
+            meilleur = vus
+    return sorted(dict(meilleur).items())
+
+
+def principal() -> int:
+    with httpx.Client(headers={"User-Agent": politesse.UA}, timeout=60, follow_redirects=True) as c:
+        if not politesse.autorise(c, URL):
+            print("::warning::GSCPI : refusé par robots.txt ; rien collecté.")
+            return 0
+        try:
+            r = c.get(URL)
+            r.raise_for_status()
+            vals = lire_xlsx(r.content)
+        except Exception as e:
+            print(f"::warning::GSCPI : {type(e).__name__}: {str(e)[:200]}")
+            return 1
+    if len(vals) < 24:
+        print(f"::warning::GSCPI : {len(vals)} valeurs seulement (format changé ?) ; rien écrit.")
+        return 1
+    SORTIE.parent.mkdir(parents=True, exist_ok=True)
+    with SORTIE.open("w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["mois", "valeur"])
+        w.writerows(vals)
+    print(f"GSCPI : {len(vals)} mois, de {vals[0][0]} à {vals[-1][0]} (dernier {vals[-1][1]:+.2f}).")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(principal())

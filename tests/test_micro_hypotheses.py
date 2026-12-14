@@ -67,3 +67,20 @@ def test_serie_plus_ancienne_quand_la_premiere_est_trop_recente(monkeypatch):
     monkeypatch.setattr(cb, "premiere_serie", lambda n, reg: ("recente", series["recente"]))
     n = {"x": {"traces": [{"adaptateur": "recente"}, {"adaptateur": "vieille"}]}}
     assert mh.Series(n, mh.Path("registre")).s["x"][0] == "vieille"
+
+
+def test_filtres_du_14_decembre():
+    import micro_hypotheses as m
+    assert m.meme_quantite("portwatch_long:ormuz:navires", "portwatch_long:ormuz:petroliers")
+    assert m.meme_quantite("gestes:UKR:RUS", "gestes:RUS:UKR")
+    assert m.meme_quantite("bis_taux:XM", "fred:ECBDFR")
+    assert m.meme_quantite("fred:CPIAUCSL:var12", "fred:CPIAUCSL")
+    assert m.meme_quantite("climat:berlin", "meteo:berlin")
+    assert not m.meme_quantite("bis_taux:XM", "fred:DFF")
+    assert not m.meme_quantite("fred:DCOILBRENTEU", "fred:T10YIE")
+    assert not m.meme_quantite("gestes:ISR:IRN", "gestes:IRN:LBN")
+    assert not m.meme_quantite("gestes:ISR:IRN", "gestes:ISR:LBN")
+    assert not m.meme_quantite("wdi:FRA:CC", "wdi:FRA:VA")
+    assert m.meme_quantite("portwatch:taiwan:navires", "portwatch_long:taiwan:navires")
+    assert m.meme_quantite("portwatch:panama:porte_conteneurs", "portwatch_long:panama:navires")
+    assert m.verifier({"url": "pas une adresse"})["rejetee"] == "pas d'adresse"

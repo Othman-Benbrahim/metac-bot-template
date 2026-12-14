@@ -546,7 +546,7 @@ def pistes_mesures(compartiments: set[str], noms: dict) -> list[dict]:
             continue
         m = json.loads(l)
         if m.get("compartiment") in compartiments and m.get("identifiant") and m.get("certitude") in ("haute", "moyenne") \
-                and str(m.get("url", "")).startswith("https://"):
+                and str(m.get("url", "")).startswith("https://") and not m.get("rejetee"):   # F3, 2026-12-14
             out.append({**m, "nom": noms.get(m["compartiment"], m["compartiment"])})
     return out
 

@@ -157,6 +157,11 @@ def fred(reg: Path, serie: str) -> list[tuple[str, float]]:
     return sorted((r["jour"], float(r["valeur"])) for r in _csv(reg, "fred.csv") if r["serie"] == serie)
 
 
+def gscpi(reg: Path) -> list[tuple[str, float]]:
+    """Pression des chaînes d'approvisionnement (Fed de New York, collecte_gscpi.py), mensuelle, au 1er du mois."""
+    return sorted((r["mois"] + "-01", float(r["valeur"])) for r in _csv(reg, "gscpi.csv"))
+
+
 def eia(reg: Path, serie: str) -> list[tuple[str, float]]:
     """Une série hebdomadaire de l'EIA (collecte_eia.py) : stocks de brut, réserve stratégique, production, demande."""
     return sorted((r["jour"], float(r["valeur"])) for r in _csv(reg, "eia.csv") if r["serie"] == serie)
@@ -661,7 +666,7 @@ def owid(reg: Path, slug: str, entite: str = "World", col: str = "0") -> list[tu
 
 
 ADAPTATEURS = {"successions": successions, "bis_taux": bis_taux, "lobbying": lobbying, "ucdb": ucdb, "owid": owid, "confiance_actualite": confiance_actualite, "ages_dirigeants": ages_dirigeants, "elo": elo, "wdi": wdi, "fts": fts, "epoch": epoch, "nowcast": nowcast, "portwatch": portwatch, "ooni": ooni, "feux": feux, "sanctions": sanctions, "dyade": dyade,
-               "fred": fred, "meteo": meteo, "pluie": pluie, "ucdp_mois": ucdp_mois, "ucdp_dyade": ucdp_dyade, "climat": climat, "eia": eia, "ouvert": ouvert, "webamon": webamon, "openmeasures": openmeasures,
+               "fred": fred, "meteo": meteo, "pluie": pluie, "ucdp_mois": ucdp_mois, "ucdp_dyade": ucdp_dyade, "climat": climat, "eia": eia, "gscpi": gscpi, "ouvert": ouvert, "webamon": webamon, "openmeasures": openmeasures,
                "portwatch_ref": portwatch_ref, "portwatch_long": portwatch_long, "seismes": seismes, "meteo_prevue": meteo_prevue,
                "pub": pub, "port": port, "gestes": gestes}
 

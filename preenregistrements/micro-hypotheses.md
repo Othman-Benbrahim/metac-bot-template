@@ -70,3 +70,22 @@ angles morts : (1) au moins une période de décalage (retards 1 à 12, p multip
 même source (même préfixe d'adaptateur) ni deux séries météorologiques (meteo, climat, era5, pluie) ; (3) une seule
 fois chaque paire de séries (premier couple de compartiments rencontré, ordre alphabétique). Relations existantes et
 chaînes inchangées.
+
+## Filtres contre les faux positifs (ajout du 2026-12-14, accord de l'auteur à 15 h 20 : « ça évitera les faux positifs »)
+Proposés après lecture du lot du 13/12 (paires qui mesurent la même chose, sens tirés d'un retard 0, mesures proposées
+introuvables). Appliqués à partir du lot suivant, à tous les lots et quel que soit le résultat ; jamais à rebours (les
+statuts et ombres déjà écrits restent tels quels).
+- F1, même quantité : une paire n'est pas testée (relations, ponts, angles morts, chaînes) si les deux séries sont la
+  même série transformée (« :var12 »), la même paire de pays dans les deux sens (gestes A→B et B→A), deux mesures de trafic
+  d'un même port ou détroit (FMI PortWatch, sous ses différents préfixes ; ex. navires et pétroliers à Ormuz), un même
+  lieu par deux sources météorologiques, ou un même taux par deux sources (table EQUIVALENTS de micro_hypotheses.py :
+  BRI zone euro = BCE ; BRI États-Unis = Fed). Précisé avant le premier lot après relecture indépendante : la règle
+  « même lieu, même source » est limitée au trafic PortWatch (ailleurs, deux mesures d'un même lieu peuvent mesurer des
+  choses différentes : PIB et consommation d'un pays, pollution et décès).
+- F2 ne réécrit jamais un statut déjà présent dans carte-auto.json (« co-mouvement » ne remplace pas un « vérifié »
+  ou un « contesté » posé par un lot précédent).
+- F2, retard 0 : une relation qui tient à retard 0 reçoit le statut « co-mouvement » (ni vérifiée ni contestée, la
+  carte la laisse « à vérifier ») ; une chaîne à retard 0 n'entre pas en ombre.
+- F3, mesures proposées : gardées sur la page seulement si leur adresse répond (code < 400, robots.txt respecté) ;
+  sinon écrites avec « rejetee » et son motif (pas d'adresse, robots.txt, code d'erreur) pour ne pas redemander,
+  comptées à part dans le lot, et retirées des pistes de mesures (page et hypotheses_actualite).

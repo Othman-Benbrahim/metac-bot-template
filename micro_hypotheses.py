@@ -164,6 +164,52 @@ def meme_nature(sa: str, sb: str) -> bool:
     return fa == fb or (fa in METEO and fb in METEO)
 
 
+# Filtres ajoutés le 2026-12-14 (preenregistrements/micro-hypotheses.md, ajout du 14/12, accord de l'auteur à 15 h 20 :
+# « ça évitera les faux positifs ») ; appliqués à partir du lot suivant, quel que soit le résultat, jamais à rebours.
+# F1 : deux séries qui mesurent la même quantité ne sont pas testées (même série transformée, même paire de pays dans les
+#      deux sens, deux mesures d'un même lieu d'une même source, même taux venant de deux sources).
+EQUIVALENTS = [{"bis_taux:XM", "fred:ECBDFR"}, {"bis_taux:US", "fred:DFF", "fred:FEDFUNDS"}]
+# trafic d'un port ou d'un détroit : une seule source (FMI PortWatch) sous plusieurs préfixes ; premier paramètre = lieu
+PORTWATCH = {"portwatch", "portwatch_long", "portwatch_ref", "port"}
+
+
+def meme_quantite(sa: str, sb: str) -> bool:
+    def base(x):
+        p = x.split(":")
+        while len(p) > 1 and (p[-1][:3] == "var" and p[-1][3:].isdigit()):
+            p = p[:-1]
+        return ["portwatch"] + p[1:] if p[0] in PORTWATCH else p
+    a, b = base(sa), base(sb)
+    if a == b:
+        return True
+    if a[0] in METEO and b[0] in METEO and a[1:] == b[1:]:
+        return True                                     # même lieu, deux sources météo
+    if a[0] == b[0] == "gestes" and len(a) == len(b) == 3 and a[1:] == b[1:][::-1]:
+        return True
+    if a[0] == b[0] == "portwatch" and len(a) >= 2 and len(b) >= 2 and a[1] == b[1]:
+        return True                                     # deux mesures de trafic d'un même port ou détroit
+    return any({":".join(a), ":".join(b)} <= e for e in EQUIVALENTS)
+
+
+# F2 : à retard 0, une relation qui tient est un « co-mouvement » (ni vérifiée ni contestée dans un sens) ; une chaîne
+#      à retard 0 n'entre pas en ombre.
+# F3 : une mesure proposée par le chercheur n'est gardée que si son adresse répond (code < 400).
+def adresse_repond(url: str) -> str | None:
+    """None si l'adresse répond ; sinon le motif du rejet."""
+    if not url.startswith(("http://", "https://")):
+        return "pas d'adresse"
+    try:
+        import httpx
+        import politesse
+        with httpx.Client(headers={"User-Agent": politesse.UA}, timeout=20, follow_redirects=True) as c:
+            if not politesse.autorise(c, url):
+                return "refusée par robots.txt"
+            with c.stream("GET", url) as r:
+                return None if r.status_code < 400 else f"adresse qui ne répond pas (code {r.status_code})"
+    except Exception as e:
+        return f"adresse qui ne répond pas ({type(e).__name__})"
+
+
 def delai_texte(k: int, pas: str) -> str:
     j = k * (7 if pas == "semaine" else 30)
     return "immédiat" if j == 0 else f"{j} jours"
@@ -203,6 +249,12 @@ def chercheur(nid: str, noeud: dict, compteur, ancienne: bool = False) -> dict:
     return {k: str(d.get(k) or "")[:300] for k in ("serie", "source", "identifiant", "url", "certitude")}
 
 
+def verifier(m: dict) -> dict:
+    """F3 : la proposition reste écrite (pour ne pas redemander), marquée rejetée si son adresse ne répond pas."""
+    motif = adresse_repond(m.get("url", ""))
+    return m if motif is None else {**m, "rejetee": motif}
+
+
 # ------------------------------------------------------------------ lot
 def lot(reg: Path = ad.REG, agents: bool = True, dossier_carte: Path = ec.DOSSIER) -> dict:
     s = ec.assembler(ec.charger(dossier_carte, automatique=False))
@@ -215,21 +267,22 @@ def lot(reg: Path = ad.REG, agents: bool = True, dossier_carte: Path = ec.DOSSIE
         if r.get("module") or r["de"] == r["vers"]:
             continue
         lies |= {(r["de"], r["vers"]), (r["vers"], r["de"])}
-        if r["de"] in S.s and r["vers"] in S.s and S.s[r["de"]][0] != S.s[r["vers"]][0]:
+        if r["de"] in S.s and r["vers"] in S.s and not meme_quantite(S.s[r["de"]][0], S.s[r["vers"]][0]):
             H.append({"sorte": "relation", "de": r["de"], "vers": r["vers"], "effet_ecrit": r.get("effet"),
                       "statut_avant": r.get("statut")})
     for p in s["ponts"]:
         if not p["resolu"] or p["de"] == p["vers"]:
             continue
         lies |= {(p["de"], p["vers"]), (p["vers"], p["de"])}
-        if p["de"] in S.s and p["vers"] in S.s and S.s[p["de"]][0] != S.s[p["vers"]][0]:
+        if p["de"] in S.s and p["vers"] in S.s and not meme_quantite(S.s[p["de"]][0], S.s[p["vers"]][0]):
             H.append({"sorte": "pont", "de": p["de"], "vers": p["vers"], "effet_ecrit": None})
     ids = sorted(S.s)
     paires_vues = set()
     for a in ids:
         for b in ids:
             sa, sb = S.s[a][0], S.s[b][0]
-            if a == b or (a, b) in lies or sa == sb or not cb.compatibles(sa, sb) or meme_nature(sa, sb) or (sa, sb) in paires_vues:
+            if (a == b or (a, b) in lies or sa == sb or not cb.compatibles(sa, sb) or meme_nature(sa, sb)
+                    or meme_quantite(sa, sb) or (sa, sb) in paires_vues):
                 continue
             paires_vues.add((sa, sb))                       # filtre 3 : une seule fois chaque paire de séries
             H.append({"sorte": "angle_mort", "de": a, "vers": b, "effet_ecrit": None, "k_min": 1})
@@ -245,7 +298,7 @@ def lot(reg: Path = ad.REG, agents: bool = True, dossier_carte: Path = ec.DOSSIE
         for bc in par_de.get(ab["vers"], []):
             ac = (ab["de"], bc["vers"])
             if ac[0] != ac[1] and ab["pas"] == bc["pas"] and ab["k"] + bc["k"] <= RETARD_CHAINE_MAX and ac not in lies \
-                    and S.s[ac[0]][0] != S.s[ac[1]][0]:
+                    and not meme_quantite(S.s[ac[0]][0], S.s[ac[1]][0]):
                 C.append({"sorte": "chaine", "de": ac[0], "vers": ac[1], "par": ab["vers"], "k_fixe": ab["k"] + bc["k"],
                           "effet_ecrit": None, "serie_de": S.s[ac[0]][0], "serie_vers": S.s[ac[1]][0]})
     tester(S, C)
@@ -258,15 +311,21 @@ def lot(reg: Path = ad.REG, agents: bool = True, dossier_carte: Path = ec.DOSSIE
         if not h["tient"] or h["sorte"] != "relation" or h.get("statut_avant") != "a_verifier":
             continue
         ecrit = h["effet_ecrit"]
-        statut = "conteste" if ecrit in ("+", "-") and ecrit != h["sens"] else "verifie"
+        if h["k"] == 0:
+            statut = "co_mouvement"                     # F2 : à retard 0, pas de sens
+        else:
+            statut = "conteste" if ecrit in ("+", "-") and ecrit != h["sens"] else "verifie"
         theme, de = h["de"].split(":", 1)
         vers = h["vers"].split(":", 1)[1]
+        if statut == "co_mouvement" and f"{theme}:{de}>{vers}" in A["statuts"]:
+            continue                                    # jamais à rebours : un statut déjà écrit reste tel quel
         A["statuts"][f"{theme}:{de}>{vers}"] = {
             "statut": statut, "date": jour,
             "note": (f"micro-hypothèses {jour} : {h['serie_de']} → {h['serie_vers']}, retard {h['k']} {h['pas']}(s), "
                      f"r découverte {h['r_d']:+.2f} (n {h['n_d']}), r confirmation {h['r_c']:+.2f} (n {h['n_c']}), sens écrit {ecrit}")}
     deja = {(o["de"], o["vers"]) for o in A["ombre"]}
-    nouveaux = [h for h in H + C if h["tient"] and h["sorte"] in ("angle_mort", "chaine") and (h["de"], h["vers"]) not in deja]
+    nouveaux = [h for h in H + C if h["tient"] and h["sorte"] in ("angle_mort", "chaine") and (h["de"], h["vers"]) not in deja
+                and h.get("k", 0) > 0]                  # F2 : une chaîne à retard 0 n'entre pas en ombre
     cpt = None
     if agents:
         import decouverte_ia as dia
@@ -297,7 +356,7 @@ def lot(reg: Path = ad.REG, agents: bool = True, dossier_carte: Path = ec.DOSSIE
     with open(f_mm, "a", encoding="utf-8") as f:
         for nid, anc in travail:
             f.write(json.dumps({"compartiment": nid, "nom": noms[nid], "date": jour,
-                                **({"but": "serie_ancienne"} if anc else {}), **chercheur(nid, noeuds[nid], cpt, anc)},
+                                **({"but": "serie_ancienne"} if anc else {}), **verifier(chercheur(nid, noeuds[nid], cpt, anc))},
                                ensure_ascii=False) + "\n")
     sans = [nid for nid, _ in travail]
     def resume(L):
@@ -309,7 +368,10 @@ def lot(reg: Path = ad.REG, agents: bool = True, dossier_carte: Path = ec.DOSSIE
          "lot2_chaines": resume(C),
          "verifiees": sum(v["statut"] == "verifie" and v["date"] == jour for v in A["statuts"].values()),
          "contestees": sum(v["statut"] == "conteste" and v["date"] == jour for v in A["statuts"].values()),
+         "co_mouvements": sum(v["statut"] == "co_mouvement" and v["date"] == jour for v in A["statuts"].values()),
          "angles_morts_nouveaux": len(nouveaux), "mesures_manquantes_cherchees": len(sans),
+         "mesures_rejetees": sum(1 for l in f_mm.read_text(encoding="utf-8").splitlines()[-len(sans):]
+                                 if sans and l.strip() and json.loads(l).get("rejetee")) if f_mm.exists() else 0,
          "appels_agents": getattr(cpt, "appels", 0),
          "tiennent": [{k: (round(v, 4) if isinstance(v, float) else v) for k, v in h.items()} for h in H + C if h["tient"]]}
     (DOSSIER / f"lot-{jour}.json").write_text(json.dumps(R, ensure_ascii=False, indent=1), encoding="utf-8")

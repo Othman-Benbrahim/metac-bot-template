@@ -71,6 +71,7 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 47 10 * * 2   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh tension_acled   # 2026-12-13 : crans de tension ACLED par pays (seule sortie publique), après la collecte
 23 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_meteo
 29 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_eia
+41 23 * * 3   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_gscpi   # 2026-12-14 : GSCPI (Fed de New York), mensuel
 35 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_ouvertes
 41 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_webamon
 47 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_seismes

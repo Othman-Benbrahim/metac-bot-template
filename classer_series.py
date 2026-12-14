@@ -135,6 +135,7 @@ PAR_SERIE = {
     "eia:WCESTUS1:var52": ("flux", "variation sur un an des stocks de brut"),
     "eia:WCSSTUS1": ("stock", "réserve stratégique de brut"), "eia:WCRFPUS2": ("flux", "production de brut par jour"),
     "eia:WRPUPUS2": ("flux", "produits livrés par jour (demande)"),
+    "gscpi": ("indice", "pression des chaînes d'approvisionnement (Fed de New York, écarts-types)"),
     "ouvert:attention_complot": ("flux", "pages vues par jour (information reçue)"),
     "ouvert:attention_crise": ("flux", "pages vues par jour (information reçue)"),
     "ouvert:co2_mauna_loa:var12": ("flux", "variation sur un an de la concentration (entrées nettes dans l'atmosphère)"),
