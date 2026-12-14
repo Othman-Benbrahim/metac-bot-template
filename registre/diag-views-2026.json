@@ -1,0 +1,987 @@
+{
+ "objet": "diagnostic VIEWS 2026, sans verdict (demande de l'auteur, 14/12, 8 h 32)",
+ "par_an": {
+  "2022": {
+   "part_positifs": 0.1296,
+   "proba_moyenne_views": 0.129,
+   "brier_views": 0.0245,
+   "brier_persistance": 0.0384,
+   "colonnes": {
+    "sc_cm_sb_dich_main": 12
+   },
+   "rates_sous_1pct": 3
+  },
+  "2023": {
+   "part_positifs": 0.1224,
+   "proba_moyenne_views": 0.1252,
+   "brier_views": 0.031,
+   "brier_persistance": 0.041,
+   "colonnes": {
+    "sc_cm_sb_dich_main": 4,
+    "main_dich": 8
+   },
+   "rates_sous_1pct": 1
+  },
+  "2024": {
+   "part_positifs": 0.1508,
+   "proba_moyenne_views": 0.1446,
+   "brier_views": 0.028,
+   "brier_persistance": 0.039,
+   "colonnes": {
+    "main_dich": 12
+   },
+   "rates_sous_1pct": 0
+  },
+  "2025": {
+   "part_positifs": 0.1501,
+   "proba_moyenne_views": 0.1568,
+   "brier_views": 0.0377,
+   "brier_persistance": 0.0556,
+   "colonnes": {
+    "main_dich": 12
+   },
+   "rates_sous_1pct": 4
+  },
+  "2026": {
+   "part_positifs": 0.15,
+   "proba_moyenne_views": 0.1834,
+   "brier_views": 0.0561,
+   "brier_persistance": 0.0579,
+   "colonnes": {
+    "main_dich": 10
+   },
+   "rates_sous_1pct": 12
+  }
+ },
+ "par_mois": [
+  {
+   "cible": "2022-01",
+   "publication": "fatalities001_2021_12_t01",
+   "sortie": "2023-04-27",
+   "colonnes_dich": [
+    "sc_cm_sb_dich_main"
+   ],
+   "colonne_utilisee": "sc_cm_sb_dich_main",
+   "pays": 126,
+   "part_positifs": 0.1349,
+   "proba_moyenne_views": 0.1281,
+   "brier_views": 0.02751,
+   "brier_persistance": 0.05556,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2022-02",
+   "publication": "fatalities001_2022_01_t01",
+   "sortie": "2022-07-18",
+   "colonnes_dich": [
+    "sc_cm_sb_dich_main"
+   ],
+   "colonne_utilisee": "sc_cm_sb_dich_main",
+   "pays": 126,
+   "part_positifs": 0.127,
+   "proba_moyenne_views": 0.1267,
+   "brier_views": 0.03189,
+   "brier_persistance": 0.03968,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2022-03",
+   "publication": "fatalities001_2022_02_t01",
+   "sortie": "2022-07-18",
+   "colonnes_dich": [
+    "sc_cm_sb_dich_main"
+   ],
+   "colonne_utilisee": "sc_cm_sb_dich_main",
+   "pays": 126,
+   "part_positifs": 0.127,
+   "proba_moyenne_views": 0.123,
+   "brier_views": 0.02056,
+   "brier_persistance": 0.04762,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2022-04",
+   "publication": "fatalities001_2022_03_t01",
+   "sortie": "2022-07-18",
+   "colonnes_dich": [
+    "sc_cm_sb_dich_main"
+   ],
+   "colonne_utilisee": "sc_cm_sb_dich_main",
+   "pays": 126,
+   "part_positifs": 0.1508,
+   "proba_moyenne_views": 0.1294,
+   "brier_views": 0.02221,
+   "brier_persistance": 0.03968,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2022-05",
+   "publication": "fatalities001_2022_04_t01",
+   "sortie": "2022-07-18",
+   "colonnes_dich": [
+    "sc_cm_sb_dich_main"
+   ],
+   "colonne_utilisee": "sc_cm_sb_dich_main",
+   "pays": 126,
+   "part_positifs": 0.1349,
+   "proba_moyenne_views": 0.137,
+   "brier_views": 0.01952,
+   "brier_persistance": 0.01587,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2022-06",
+   "publication": "fatalities001_2022_05_t01",
+   "sortie": "2022-07-18",
+   "colonnes_dich": [
+    "sc_cm_sb_dich_main"
+   ],
+   "colonne_utilisee": "sc_cm_sb_dich_main",
+   "pays": 126,
+   "part_positifs": 0.1508,
+   "proba_moyenne_views": 0.1365,
+   "brier_views": 0.0084,
+   "brier_persistance": 0.01587,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2022-07",
+   "publication": "fatalities001_2022_06_t01",
+   "sortie": "2022-07-20",
+   "colonnes_dich": [
+    "sc_cm_sb_dich_main"
+   ],
+   "colonne_utilisee": "sc_cm_sb_dich_main",
+   "pays": 126,
+   "part_positifs": 0.119,
+   "proba_moyenne_views": 0.1379,
+   "brier_views": 0.01473,
+   "brier_persistance": 0.03175,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2022-08",
+   "publication": "fatalities001_2022_07_t01",
+   "sortie": "2022-08-29",
+   "colonnes_dich": [
+    "sc_cm_sb_dich_main"
+   ],
+   "colonne_utilisee": "sc_cm_sb_dich_main",
+   "pays": 126,
+   "part_positifs": 0.127,
+   "proba_moyenne_views": 0.1268,
+   "brier_views": 0.02543,
+   "brier_persistance": 0.02381,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2022-09",
+   "publication": "fatalities001_2022_08_t01",
+   "sortie": "2022-10-10",
+   "colonnes_dich": [
+    "sc_cm_sb_dich_main"
+   ],
+   "colonne_utilisee": "sc_cm_sb_dich_main",
+   "pays": 126,
+   "part_positifs": 0.1429,
+   "proba_moyenne_views": 0.1229,
+   "brier_views": 0.05252,
+   "brier_persistance": 0.06349,
+   "views_sous_1pct_mais_positif": 3,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2022-10",
+   "publication": "fatalities001_2022_09_t01",
+   "sortie": "2022-10-31",
+   "colonnes_dich": [
+    "sc_cm_sb_dich_main"
+   ],
+   "colonne_utilisee": "sc_cm_sb_dich_main",
+   "pays": 126,
+   "part_positifs": 0.119,
+   "proba_moyenne_views": 0.128,
+   "brier_views": 0.01894,
+   "brier_persistance": 0.05556,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2022-11",
+   "publication": "fatalities001_2022_10_t01",
+   "sortie": "2022-11-24",
+   "colonnes_dich": [
+    "sc_cm_sb_dich_main"
+   ],
+   "colonne_utilisee": "sc_cm_sb_dich_main",
+   "pays": 126,
+   "part_positifs": 0.1111,
+   "proba_moyenne_views": 0.1276,
+   "brier_views": 0.02563,
+   "brier_persistance": 0.03968,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2022-12",
+   "publication": "fatalities001_2022_11_t01",
+   "sortie": "2022-12-22",
+   "colonnes_dich": [
+    "sc_cm_sb_dich_main"
+   ],
+   "colonne_utilisee": "sc_cm_sb_dich_main",
+   "pays": 126,
+   "part_positifs": 0.1111,
+   "proba_moyenne_views": 0.1244,
+   "brier_views": 0.02687,
+   "brier_persistance": 0.03175,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 1
+  },
+  {
+   "cible": "2023-01",
+   "publication": "fatalities001_2022_12_t01",
+   "sortie": "2023-01-27",
+   "colonnes_dich": [
+    "sc_cm_sb_dich_main"
+   ],
+   "colonne_utilisee": "sc_cm_sb_dich_main",
+   "pays": 126,
+   "part_positifs": 0.1111,
+   "proba_moyenne_views": 0.12,
+   "brier_views": 0.02322,
+   "brier_persistance": 0.03175,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2023-02",
+   "publication": "fatalities001_2023_01_t01",
+   "sortie": "2023-04-06",
+   "colonnes_dich": [
+    "sc_cm_sb_dich_main"
+   ],
+   "colonne_utilisee": "sc_cm_sb_dich_main",
+   "pays": 126,
+   "part_positifs": 0.1032,
+   "proba_moyenne_views": 0.1155,
+   "brier_views": 0.03308,
+   "brier_persistance": 0.03968,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2023-03",
+   "publication": "fatalities001_2023_02_t01",
+   "sortie": "2023-04-06",
+   "colonnes_dich": [
+    "sc_cm_sb_dich_main"
+   ],
+   "colonne_utilisee": "sc_cm_sb_dich_main",
+   "pays": 126,
+   "part_positifs": 0.1111,
+   "proba_moyenne_views": 0.1091,
+   "brier_views": 0.01797,
+   "brier_persistance": 0.02381,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2023-04",
+   "publication": "fatalities001_2023_03_t01",
+   "sortie": "2023-04-27",
+   "colonnes_dich": [
+    "sc_cm_sb_dich_main"
+   ],
+   "colonne_utilisee": "sc_cm_sb_dich_main",
+   "pays": 126,
+   "part_positifs": 0.119,
+   "proba_moyenne_views": 0.1143,
+   "brier_views": 0.03926,
+   "brier_persistance": 0.05556,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2023-05",
+   "publication": "fatalities002_2023_04_t01",
+   "sortie": "2023-06-09",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1111,
+   "proba_moyenne_views": 0.125,
+   "brier_views": 0.04942,
+   "brier_persistance": 0.07143,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2023-06",
+   "publication": "fatalities002_2023_05_t01",
+   "sortie": "2023-07-09",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1111,
+   "proba_moyenne_views": 0.1236,
+   "brier_views": 0.03713,
+   "brier_persistance": 0.03175,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2023-07",
+   "publication": "fatalities002_2023_06_t01",
+   "sortie": "2023-07-30",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1111,
+   "proba_moyenne_views": 0.122,
+   "brier_views": 0.02665,
+   "brier_persistance": 0.04762,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2023-08",
+   "publication": "fatalities002_2023_07_t01",
+   "sortie": "2023-08-30",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1349,
+   "proba_moyenne_views": 0.1256,
+   "brier_views": 0.03278,
+   "brier_persistance": 0.02381,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2023-09",
+   "publication": "fatalities002_2023_08_t01",
+   "sortie": "2023-10-03",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1508,
+   "proba_moyenne_views": 0.1348,
+   "brier_views": 0.0343,
+   "brier_persistance": 0.06349,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2023-10",
+   "publication": "fatalities002_2023_09_t02",
+   "sortie": "2023-12-23",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1349,
+   "proba_moyenne_views": 0.138,
+   "brier_views": 0.02644,
+   "brier_persistance": 0.04762,
+   "views_sous_1pct_mais_positif": 1,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2023-11",
+   "publication": "fatalities002_2023_10_t02",
+   "sortie": "2023-12-23",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.127,
+   "proba_moyenne_views": 0.1372,
+   "brier_views": 0.02334,
+   "brier_persistance": 0.00794,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2023-12",
+   "publication": "fatalities002_2023_11_t01",
+   "sortie": "2023-12-23",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1429,
+   "proba_moyenne_views": 0.1368,
+   "brier_views": 0.02831,
+   "brier_persistance": 0.04762,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2024-01",
+   "publication": "fatalities002_2023_12_t01",
+   "sortie": "2024-01-31",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1349,
+   "proba_moyenne_views": 0.1351,
+   "brier_views": 0.02837,
+   "brier_persistance": 0.03968,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2024-02",
+   "publication": "fatalities002_2024_01_t01",
+   "sortie": "2024-03-01",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1429,
+   "proba_moyenne_views": 0.1395,
+   "brier_views": 0.03397,
+   "brier_persistance": 0.02381,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2024-03",
+   "publication": "fatalities002_2024_02_t01",
+   "sortie": "2024-04-01",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1667,
+   "proba_moyenne_views": 0.1363,
+   "brier_views": 0.03739,
+   "brier_persistance": 0.05556,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2024-04",
+   "publication": "fatalities002_2024_03_t01",
+   "sortie": "2024-05-03",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1667,
+   "proba_moyenne_views": 0.144,
+   "brier_views": 0.03289,
+   "brier_persistance": 0.06349,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2024-05",
+   "publication": "fatalities002_2024_04_t01",
+   "sortie": "2024-05-27",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1587,
+   "proba_moyenne_views": 0.1432,
+   "brier_views": 0.02293,
+   "brier_persistance": 0.05556,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2024-06",
+   "publication": "fatalities002_2024_05_t01",
+   "sortie": "2024-06-26",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1508,
+   "proba_moyenne_views": 0.1487,
+   "brier_views": 0.02102,
+   "brier_persistance": 0.03968,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2024-07",
+   "publication": "fatalities002_2024_06_t01",
+   "sortie": "2024-07-30",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1429,
+   "proba_moyenne_views": 0.1453,
+   "brier_views": 0.02485,
+   "brier_persistance": 0.00794,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2024-08",
+   "publication": "fatalities002_2024_07_t01",
+   "sortie": "2024-08-30",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1349,
+   "proba_moyenne_views": 0.1481,
+   "brier_views": 0.01828,
+   "brier_persistance": 0.03968,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2024-09",
+   "publication": "fatalities002_2024_08_t01",
+   "sortie": "2024-09-30",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1508,
+   "proba_moyenne_views": 0.1431,
+   "brier_views": 0.02264,
+   "brier_persistance": 0.03175,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2024-10",
+   "publication": "fatalities002_2024_09_t01",
+   "sortie": "2024-10-31",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1667,
+   "proba_moyenne_views": 0.1506,
+   "brier_views": 0.04204,
+   "brier_persistance": 0.03175,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2024-11",
+   "publication": "fatalities002_2024_10_t01",
+   "sortie": "2024-11-27",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1429,
+   "proba_moyenne_views": 0.1513,
+   "brier_views": 0.02937,
+   "brier_persistance": 0.02381,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2024-12",
+   "publication": "fatalities002_2024_11_t01",
+   "sortie": "2025-01-11",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1508,
+   "proba_moyenne_views": 0.1498,
+   "brier_views": 0.02254,
+   "brier_persistance": 0.05556,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2025-01",
+   "publication": "fatalities002_2024_12_t01",
+   "sortie": "2025-01-27",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1746,
+   "proba_moyenne_views": 0.1551,
+   "brier_views": 0.04505,
+   "brier_persistance": 0.07143,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 1
+  },
+  {
+   "cible": "2025-02",
+   "publication": "fatalities002_2025_01_t01",
+   "sortie": "2025-02-24",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1587,
+   "proba_moyenne_views": 0.1538,
+   "brier_views": 0.03063,
+   "brier_persistance": 0.07937,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2025-03",
+   "publication": "fatalities002_2025_02_t01",
+   "sortie": "2025-03-28",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1587,
+   "proba_moyenne_views": 0.154,
+   "brier_views": 0.02135,
+   "brier_persistance": 0.04762,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2025-04",
+   "publication": "fatalities002_2025_03_t01",
+   "sortie": "2025-07-23",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1667,
+   "proba_moyenne_views": 0.1534,
+   "brier_views": 0.0469,
+   "brier_persistance": 0.05556,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2025-05",
+   "publication": "fatalities002_2025_04_t01",
+   "sortie": "2025-07-23",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1429,
+   "proba_moyenne_views": 0.1573,
+   "brier_views": 0.0208,
+   "brier_persistance": 0.03968,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2025-06",
+   "publication": "fatalities002_2025_05_t01",
+   "sortie": "2025-07-23",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1429,
+   "proba_moyenne_views": 0.1588,
+   "brier_views": 0.04519,
+   "brier_persistance": 0.04762,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2025-07",
+   "publication": "fatalities002_2025_06_t01",
+   "sortie": "2025-07-23",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1349,
+   "proba_moyenne_views": 0.16,
+   "brier_views": 0.05387,
+   "brier_persistance": 0.05556,
+   "views_sous_1pct_mais_positif": 1,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2025-08",
+   "publication": "fatalities002_2025_07_t01",
+   "sortie": "2025-08-29",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.127,
+   "proba_moyenne_views": 0.1512,
+   "brier_views": 0.02979,
+   "brier_persistance": 0.05556,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 1
+  },
+  {
+   "cible": "2025-09",
+   "publication": "fatalities002_2025_08_t01",
+   "sortie": "2025-09-26",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1429,
+   "proba_moyenne_views": 0.1558,
+   "brier_views": 0.03318,
+   "brier_persistance": 0.04762,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2025-10",
+   "publication": "fatalities002_2025_09_t01",
+   "sortie": "2025-10-27",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1349,
+   "proba_moyenne_views": 0.1559,
+   "brier_views": 0.03636,
+   "brier_persistance": 0.05556,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2025-11",
+   "publication": "fatalities002_2025_10_t01",
+   "sortie": "2025-11-27",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1508,
+   "proba_moyenne_views": 0.153,
+   "brier_views": 0.02638,
+   "brier_persistance": 0.04762,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 0
+  },
+  {
+   "cible": "2025-12",
+   "publication": "fatalities003_2025_11_t01",
+   "sortie": "2025-12-28",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1667,
+   "proba_moyenne_views": 0.1737,
+   "brier_views": 0.06312,
+   "brier_persistance": 0.06349,
+   "views_sous_1pct_mais_positif": 3,
+   "views_sur_99pct_mais_negatif": 1
+  },
+  {
+   "cible": "2026-01",
+   "publication": "fatalities003_2025_12_t01",
+   "sortie": "2026-01-30",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1508,
+   "proba_moyenne_views": 0.1677,
+   "brier_views": 0.07284,
+   "brier_persistance": 0.07937,
+   "views_sous_1pct_mais_positif": 3,
+   "views_sur_99pct_mais_negatif": 2
+  },
+  {
+   "cible": "2026-02",
+   "publication": "fatalities003_2026_01_t01",
+   "sortie": "2026-02-25",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1667,
+   "proba_moyenne_views": 0.1676,
+   "brier_views": 0.02164,
+   "brier_persistance": 0.07937,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 1
+  },
+  {
+   "cible": "2026-03",
+   "publication": "fatalities003_2026_02_t01",
+   "sortie": "2026-03-31",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1746,
+   "proba_moyenne_views": 0.1717,
+   "brier_views": 0.05885,
+   "brier_persistance": 0.07143,
+   "views_sous_1pct_mais_positif": 2,
+   "views_sur_99pct_mais_negatif": 2
+  },
+  {
+   "cible": "2026-04",
+   "publication": "fatalities003_2026_03_t01",
+   "sortie": "2026-04-28",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1429,
+   "proba_moyenne_views": 0.175,
+   "brier_views": 0.06079,
+   "brier_persistance": 0.04762,
+   "views_sous_1pct_mais_positif": 2,
+   "views_sur_99pct_mais_negatif": 2
+  },
+  {
+   "cible": "2026-05",
+   "publication": "fatalities003_2026_04_t01",
+   "sortie": "2026-05-28",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1349,
+   "proba_moyenne_views": 0.1778,
+   "brier_views": 0.05675,
+   "brier_persistance": 0.05556,
+   "views_sous_1pct_mais_positif": 1,
+   "views_sur_99pct_mais_negatif": 3
+  },
+  {
+   "cible": "2026-06",
+   "publication": "fatalities003_2026_05_t01",
+   "sortie": "2026-06-29",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1667,
+   "proba_moyenne_views": 0.2114,
+   "brier_views": 0.04052,
+   "brier_persistance": 0.06349,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 2
+  },
+  {
+   "cible": "2026-07",
+   "publication": "fatalities003_2026_06_t01",
+   "sortie": "2026-07-27",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1429,
+   "proba_moyenne_views": 0.1695,
+   "brier_views": 0.04888,
+   "brier_persistance": 0.03968,
+   "views_sous_1pct_mais_positif": 1,
+   "views_sur_99pct_mais_negatif": 3
+  },
+  {
+   "cible": "2026-08",
+   "publication": "fatalities003_2026_07_t01",
+   "sortie": "2026-08-26",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1349,
+   "proba_moyenne_views": 0.2087,
+   "brier_views": 0.07082,
+   "brier_persistance": 0.05556,
+   "views_sous_1pct_mais_positif": 0,
+   "views_sur_99pct_mais_negatif": 4
+  },
+  {
+   "cible": "2026-09",
+   "publication": "fatalities003_2026_08_t01",
+   "sortie": "2026-09-25",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1429,
+   "proba_moyenne_views": 0.2035,
+   "brier_views": 0.0672,
+   "brier_persistance": 0.03968,
+   "views_sous_1pct_mais_positif": 1,
+   "views_sur_99pct_mais_negatif": 5
+  },
+  {
+   "cible": "2026-10",
+   "publication": "fatalities003_2026_09_t01",
+   "sortie": "2026-10-28",
+   "colonnes_dich": [
+    "main_dich"
+   ],
+   "colonne_utilisee": "main_dich",
+   "pays": 126,
+   "part_positifs": 0.1429,
+   "proba_moyenne_views": 0.181,
+   "brier_views": 0.06275,
+   "brier_persistance": 0.04762,
+   "views_sous_1pct_mais_positif": 2,
+   "views_sur_99pct_mais_negatif": 4
+  }
+ ],
+ "publications_connues": 62
+}
