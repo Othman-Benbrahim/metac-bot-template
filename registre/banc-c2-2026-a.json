@@ -1,0 +1,222 @@
+{
+ "preenregistrement": "preenregistrements/c2-confirmation-2026.md (partie A)",
+ "calcule": "2026-12-14T06:38Z",
+ "verite": "UCDP Candidate (chiffres provisoires), violence d'État ≥ 25 morts",
+ "dernier_mois_ucdp": "2026-10",
+ "alpha": 0.05,
+ "graine": 20261214,
+ "tirages": 2000,
+ "lecture_ucdp": "9d24d7654370518d",
+ "fichiers_ucdp": [
+  {
+   "role": "historique",
+   "url": "https://ucdp.uu.se/downloads/ged/ged261-csv.zip",
+   "lu_le": "2026-11-23T06:58Z",
+   "sha256": "8c941d84954e555ee2e54f40fa04d9203bf1e2f962203d0a9930966c4947c667"
+  },
+  {
+   "role": "cumul_annee",
+   "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+   "lu_le": "2026-11-23T06:58Z",
+   "sha256": "134da9b3df08b65266802c4b662e572f396c70c92ab62297319be657540bcede"
+  },
+  {
+   "role": "mois",
+   "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+   "lu_le": "2026-11-23T06:58Z",
+   "sha256": "4f985429c1c16cc06e9246f61a3c3e2950b6a5549c59d93813cd6b8723fbc7e0"
+  },
+  {
+   "role": "historique",
+   "url": "https://ucdp.uu.se/downloads/ged/ged261-csv.zip",
+   "lu_le": "2026-11-23T07:29Z",
+   "sha256": "8c941d84954e555ee2e54f40fa04d9203bf1e2f962203d0a9930966c4947c667"
+  },
+  {
+   "role": "cumul_annee",
+   "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+   "lu_le": "2026-11-23T07:29Z",
+   "sha256": "134da9b3df08b65266802c4b662e572f396c70c92ab62297319be657540bcede"
+  },
+  {
+   "role": "mois",
+   "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+   "lu_le": "2026-11-23T07:29Z",
+   "sha256": "4f985429c1c16cc06e9246f61a3c3e2950b6a5549c59d93813cd6b8723fbc7e0"
+  },
+  {
+   "role": "historique",
+   "url": "https://ucdp.uu.se/downloads/ged/ged261-csv.zip",
+   "lu_le": "2026-11-24T14:05Z",
+   "sha256": "8c941d84954e555ee2e54f40fa04d9203bf1e2f962203d0a9930966c4947c667"
+  },
+  {
+   "role": "cumul_annee",
+   "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+   "lu_le": "2026-11-24T14:05Z",
+   "sha256": "134da9b3df08b65266802c4b662e572f396c70c92ab62297319be657540bcede"
+  },
+  {
+   "role": "mois",
+   "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+   "lu_le": "2026-11-24T14:05Z",
+   "sha256": "4f985429c1c16cc06e9246f61a3c3e2950b6a5549c59d93813cd6b8723fbc7e0"
+  },
+  {
+   "role": "historique",
+   "url": "https://ucdp.uu.se/downloads/ged/ged261-csv.zip",
+   "lu_le": "2026-12-14T06:38Z",
+   "sha256": "8c941d84954e555ee2e54f40fa04d9203bf1e2f962203d0a9930966c4947c667"
+  },
+  {
+   "role": "cumul_annee",
+   "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_01_26_09.csv",
+   "lu_le": "2026-12-14T06:38Z",
+   "sha256": "134da9b3df08b65266802c4b662e572f396c70c92ab62297319be657540bcede"
+  },
+  {
+   "role": "mois",
+   "url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+   "lu_le": "2026-12-14T06:38Z",
+   "sha256": "4f985429c1c16cc06e9246f61a3c3e2950b6a5549c59d93813cd6b8723fbc7e0"
+  }
+ ],
+ "mois_gardes": [
+  "2026-01",
+  "2026-02",
+  "2026-03",
+  "2026-04",
+  "2026-05",
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10"
+ ],
+ "mois_retires": [],
+ "pays_mois": 1260,
+ "pays": 126,
+ "positifs": 189,
+ "brier": {
+  "C2": 0.03387,
+  "views": 0.0561,
+  "persistance": 0.05794
+ },
+ "ecart_moins_views": -0.02223,
+ "intervalle_95": [
+  -0.03595,
+  -0.01105
+ ],
+ "verdict": "meilleure",
+ "ecart_moins_persistance": -0.02407,
+ "intervalle_persistance": [
+  -0.03782,
+  -0.01212
+ ],
+ "calibration": {
+  "C2": [
+   {
+    "prevu": 0.0009,
+    "observe": 0.0033,
+    "n": 300
+   },
+   {
+    "prevu": 0.0009,
+    "observe": 0.0037,
+    "n": 273
+   },
+   {
+    "prevu": 0.001,
+    "observe": 0.0027,
+    "n": 365
+   },
+   {
+    "prevu": 0.0023,
+    "observe": 0.0051,
+    "n": 198
+   },
+   {
+    "prevu": 0.0029,
+    "observe": 0.0,
+    "n": 143
+   },
+   {
+    "prevu": 0.0043,
+    "observe": 0.0,
+    "n": 172
+   },
+   {
+    "prevu": 0.0168,
+    "observe": 0.0078,
+    "n": 128
+   },
+   {
+    "prevu": 0.1021,
+    "observe": 0.0709,
+    "n": 127
+   },
+   {
+    "prevu": 0.4636,
+    "observe": 0.4375,
+    "n": 128
+   },
+   {
+    "prevu": 0.9207,
+    "observe": 0.9603,
+    "n": 126
+   }
+  ],
+  "views": [
+   {
+    "prevu": 0.0,
+    "observe": 0.0052,
+    "n": 958
+   },
+   {
+    "prevu": 0.0,
+    "observe": 0.0052,
+    "n": 958
+   },
+   {
+    "prevu": 0.0,
+    "observe": 0.0052,
+    "n": 958
+   },
+   {
+    "prevu": 0.0,
+    "observe": 0.0052,
+    "n": 958
+   },
+   {
+    "prevu": 0.0,
+    "observe": 0.0052,
+    "n": 958
+   },
+   {
+    "prevu": 0.0,
+    "observe": 0.0052,
+    "n": 958
+   },
+   {
+    "prevu": 0.0,
+    "observe": 0.0052,
+    "n": 958
+   },
+   {
+    "prevu": 0.0009,
+    "observe": 0.0139,
+    "n": 1008
+   },
+   {
+    "prevu": 0.8395,
+    "observe": 0.5,
+    "n": 136
+   },
+   {
+    "prevu": 1.0,
+    "observe": 0.9051,
+    "n": 137
+   }
+  ]
+ }
+}

@@ -1,0 +1,767 @@
+{
+ "titre": "Risque d'au moins 25 morts de violence d'État (UCDP) en 2026-11",
+ "mois_info": "2026-10",
+ "mois_cible": "2026-11",
+ "modele": "C2 : gradient boosting calibré (views-candidats.md), en confirmation (c2-confirmation-2026.md)",
+ "appris_jusqua": "cibles de décembre 2024",
+ "verdict_partie_a": "meilleure",
+ "genere": "2026-12-14T06:38Z",
+ "pays": [
+  {
+   "iso3": "UKR",
+   "nom": "Ukraine",
+   "p": 1.0,
+   "morts_etat_mois_info": 6194.0
+  },
+  {
+   "iso3": "PAK",
+   "nom": "Pakistan",
+   "p": 0.9766,
+   "morts_etat_mois_info": 517.0
+  },
+  {
+   "iso3": "NGA",
+   "nom": "Nigeria",
+   "p": 0.9707,
+   "morts_etat_mois_info": 659.0
+  },
+  {
+   "iso3": "ETH",
+   "nom": "Ethiopia",
+   "p": 0.962,
+   "morts_etat_mois_info": 503.0
+  },
+  {
+   "iso3": "SDN",
+   "nom": "Sudan",
+   "p": 0.962,
+   "morts_etat_mois_info": 692.0
+  },
+  {
+   "iso3": "YEM",
+   "nom": "Yemen (North Yemen)",
+   "p": 0.9441,
+   "morts_etat_mois_info": 1563.0
+  },
+  {
+   "iso3": "MMR",
+   "nom": "Myanmar (Burma)",
+   "p": 0.9433,
+   "morts_etat_mois_info": 129.0
+  },
+  {
+   "iso3": "COD",
+   "nom": "DR Congo (Zaire)",
+   "p": 0.9382,
+   "morts_etat_mois_info": 167.0
+  },
+  {
+   "iso3": "MLI",
+   "nom": "Mali",
+   "p": 0.894,
+   "morts_etat_mois_info": 62.0
+  },
+  {
+   "iso3": "ISR",
+   "nom": "Israel",
+   "p": 0.8872,
+   "morts_etat_mois_info": 147.0
+  },
+  {
+   "iso3": "SOM",
+   "nom": "Somalia",
+   "p": 0.8771,
+   "morts_etat_mois_info": 154.0
+  },
+  {
+   "iso3": "RUS",
+   "nom": "Russia (Soviet Union)",
+   "p": 0.8242,
+   "morts_etat_mois_info": 42.0
+  },
+  {
+   "iso3": "BFA",
+   "nom": "Burkina Faso",
+   "p": 0.7756,
+   "morts_etat_mois_info": 29.0
+  },
+  {
+   "iso3": "NER",
+   "nom": "Niger",
+   "p": 0.6422,
+   "morts_etat_mois_info": 21.0
+  },
+  {
+   "iso3": "AFG",
+   "nom": "Afghanistan",
+   "p": 0.5368,
+   "morts_etat_mois_info": 12.0
+  },
+  {
+   "iso3": "HTI",
+   "nom": "Haiti",
+   "p": 0.4972,
+   "morts_etat_mois_info": 50.0
+  },
+  {
+   "iso3": "SYR",
+   "nom": "Syria",
+   "p": 0.4926,
+   "morts_etat_mois_info": 38.0
+  },
+  {
+   "iso3": "IRN",
+   "nom": "Iran",
+   "p": 0.4563,
+   "morts_etat_mois_info": 28.0
+  },
+  {
+   "iso3": "LBN",
+   "nom": "Lebanon",
+   "p": 0.3511,
+   "morts_etat_mois_info": 4.0
+  },
+  {
+   "iso3": "CMR",
+   "nom": "Cameroon",
+   "p": 0.3346,
+   "morts_etat_mois_info": 26.0
+  },
+  {
+   "iso3": "SAU",
+   "nom": "Saudi Arabia",
+   "p": 0.3105,
+   "morts_etat_mois_info": 32.0
+  },
+  {
+   "iso3": "COL",
+   "nom": "Colombia",
+   "p": 0.2899,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "IND",
+   "nom": "India",
+   "p": 0.2749,
+   "morts_etat_mois_info": 10.0
+  },
+  {
+   "iso3": "SSD",
+   "nom": "South Sudan",
+   "p": 0.2678,
+   "morts_etat_mois_info": 13.0
+  },
+  {
+   "iso3": "CAF",
+   "nom": "Central African Republic",
+   "p": 0.2512,
+   "morts_etat_mois_info": 10.0
+  },
+  {
+   "iso3": "TCD",
+   "nom": "Chad",
+   "p": 0.2146,
+   "morts_etat_mois_info": 7.0
+  },
+  {
+   "iso3": "MEX",
+   "nom": "Mexico",
+   "p": 0.2087,
+   "morts_etat_mois_info": 12.0
+  },
+  {
+   "iso3": "PHL",
+   "nom": "Philippines",
+   "p": 0.1931,
+   "morts_etat_mois_info": 8.0
+  },
+  {
+   "iso3": "IRQ",
+   "nom": "Iraq",
+   "p": 0.1826,
+   "morts_etat_mois_info": 7.0
+  },
+  {
+   "iso3": "MOZ",
+   "nom": "Mozambique",
+   "p": 0.1766,
+   "morts_etat_mois_info": 10.0
+  },
+  {
+   "iso3": "IDN",
+   "nom": "Indonesia",
+   "p": 0.1437,
+   "morts_etat_mois_info": 8.0
+  },
+  {
+   "iso3": "ZAF",
+   "nom": "South Africa",
+   "p": 0.1114,
+   "morts_etat_mois_info": 2.0
+  },
+  {
+   "iso3": "KEN",
+   "nom": "Kenya",
+   "p": 0.092,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "VEN",
+   "nom": "Venezuela",
+   "p": 0.063,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "THA",
+   "nom": "Thailand",
+   "p": 0.0587,
+   "morts_etat_mois_info": 6.0
+  },
+  {
+   "iso3": "BRA",
+   "nom": "Brazil",
+   "p": 0.0479,
+   "morts_etat_mois_info": 1.0
+  },
+  {
+   "iso3": "LKA",
+   "nom": "Sri Lanka",
+   "p": 0.0471,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "GHA",
+   "nom": "Ghana",
+   "p": 0.0374,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "KHM",
+   "nom": "Cambodia (Kampuchea)",
+   "p": 0.0374,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "BGD",
+   "nom": "Bangladesh",
+   "p": 0.035,
+   "morts_etat_mois_info": 4.0
+  },
+  {
+   "iso3": "BEN",
+   "nom": "Benin",
+   "p": 0.0277,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "DJI",
+   "nom": "Djibouti",
+   "p": 0.0253,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "JOR",
+   "nom": "Jordan",
+   "p": 0.018,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "LBY",
+   "nom": "Libya",
+   "p": 0.0164,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "TUR",
+   "nom": "Turkey",
+   "p": 0.014,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "DZA",
+   "nom": "Algeria",
+   "p": 0.0138,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "KWT",
+   "nom": "Kuwait",
+   "p": 0.013,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "PNG",
+   "nom": "Papua New Guinea",
+   "p": 0.0127,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "SRB",
+   "nom": "Serbia (Yugoslavia)",
+   "p": 0.0112,
+   "morts_etat_mois_info": 1.0
+  },
+  {
+   "iso3": "CIV",
+   "nom": "Ivory Coast",
+   "p": 0.0103,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "TJK",
+   "nom": "Tajikistan",
+   "p": 0.0096,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "ARE",
+   "nom": "United Arab Emirates",
+   "p": 0.0076,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "UGA",
+   "nom": "Uganda",
+   "p": 0.0073,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "USA",
+   "nom": "United States of America",
+   "p": 0.0073,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "EGY",
+   "nom": "Egypt",
+   "p": 0.0046,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "TUN",
+   "nom": "Tunisia",
+   "p": 0.0046,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "BHR",
+   "nom": "Bahrain",
+   "p": 0.004,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "ECU",
+   "nom": "Ecuador",
+   "p": 0.004,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "GTM",
+   "nom": "Guatemala",
+   "p": 0.004,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "MAR",
+   "nom": "Morocco",
+   "p": 0.004,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "TGO",
+   "nom": "Togo",
+   "p": 0.004,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "AGO",
+   "nom": "Angola",
+   "p": 0.0036,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "BDI",
+   "nom": "Burundi",
+   "p": 0.0036,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "PER",
+   "nom": "Peru",
+   "p": 0.0036,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "CHN",
+   "nom": "China",
+   "p": 0.003,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "ERI",
+   "nom": "Eritrea",
+   "p": 0.003,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "MDA",
+   "nom": "Moldova",
+   "p": 0.003,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "POL",
+   "nom": "Poland",
+   "p": 0.003,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "QAT",
+   "nom": "Qatar",
+   "p": 0.003,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "ROU",
+   "nom": "Romania",
+   "p": 0.003,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "TZA",
+   "nom": "Tanzania",
+   "p": 0.003,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "AZE",
+   "nom": "Azerbaijan",
+   "p": 0.0028,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "GIN",
+   "nom": "Guinea",
+   "p": 0.0028,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "LAO",
+   "nom": "Laos",
+   "p": 0.0028,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "MRT",
+   "nom": "Mauritania",
+   "p": 0.0028,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "PAN",
+   "nom": "Panama",
+   "p": 0.0028,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "RWA",
+   "nom": "Rwanda",
+   "p": 0.0028,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "SEN",
+   "nom": "Senegal",
+   "p": 0.0028,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "ARM",
+   "nom": "Armenia",
+   "p": 0.0026,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "COG",
+   "nom": "Congo",
+   "p": 0.0026,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "GEO",
+   "nom": "Georgia",
+   "p": 0.0026,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "ZMB",
+   "nom": "Zambia",
+   "p": 0.0026,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "UZB",
+   "nom": "Uzbekistan",
+   "p": 0.0025,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "HND",
+   "nom": "Honduras",
+   "p": 0.0018,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "ARG",
+   "nom": "Argentina",
+   "p": 0.0016,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "BTN",
+   "nom": "Bhutan",
+   "p": 0.0016,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "CAN",
+   "nom": "Canada",
+   "p": 0.0016,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "CRI",
+   "nom": "Costa Rica",
+   "p": 0.0016,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "JAM",
+   "nom": "Jamaica",
+   "p": 0.0016,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "SWE",
+   "nom": "Sweden",
+   "p": 0.0016,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "SWZ",
+   "nom": "Kingdom of eSwatini (Swaziland)",
+   "p": 0.0016,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "ZWE",
+   "nom": "Zimbabwe (Rhodesia)",
+   "p": 0.0016,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "KGZ",
+   "nom": "Kyrgyzstan",
+   "p": 0.0015,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "MYS",
+   "nom": "Malaysia",
+   "p": 0.0014,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "NPL",
+   "nom": "Nepal",
+   "p": 0.0014,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "ESP",
+   "nom": "Spain",
+   "p": 0.001,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "ITA",
+   "nom": "Italy",
+   "p": 0.001,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "SLV",
+   "nom": "El Salvador",
+   "p": 0.001,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "TTO",
+   "nom": "Trinidad and Tobago",
+   "p": 0.001,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "ALB",
+   "nom": "Albania",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "AUS",
+   "nom": "Australia",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "AUT",
+   "nom": "Austria",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "BEL",
+   "nom": "Belgium",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "BIH",
+   "nom": "Bosnia-Herzegovina",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "BOL",
+   "nom": "Bolivia",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "BWA",
+   "nom": "Botswana",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "COM",
+   "nom": "Comoros",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "CYP",
+   "nom": "Cyprus",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "DEU",
+   "nom": "Germany",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "FRA",
+   "nom": "France",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "GBR",
+   "nom": "United Kingdom",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "GMB",
+   "nom": "Gambia",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "GNB",
+   "nom": "Guinea-Bissau",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "GUY",
+   "nom": "Guyana",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "HRV",
+   "nom": "Croatia",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "LBR",
+   "nom": "Liberia",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "LSO",
+   "nom": "Lesotho",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "MDG",
+   "nom": "Madagascar (Malagasy)",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "MKD",
+   "nom": "North Macedonia",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "MLT",
+   "nom": "Malta",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "NAM",
+   "nom": "Namibia",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "NIC",
+   "nom": "Nicaragua",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "NLD",
+   "nom": "Netherlands",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "PRY",
+   "nom": "Paraguay",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "SLB",
+   "nom": "Solomon Islands",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  },
+  {
+   "iso3": "SLE",
+   "nom": "Sierra Leone",
+   "p": 0.0009,
+   "morts_etat_mois_info": 0.0
+  }
+ ]
+}
