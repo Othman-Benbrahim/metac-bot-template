@@ -246,9 +246,9 @@
    "date": "2026-12-14",
    "sujet": "Atlas plus riche (au-delà de la violence et des catastrophes)",
    "source": "conversation du 13/12, 22 h 11 « on peut faire mieux » ; 14/12, 6 h 29 « tu peux faire ça ? »",
-   "etat": "en_cours",
-   "fait": "thèmes dans l'interface (calendrier, conflits, liens entre pays, société, économie, Internet et environnement, couverture) ; liens entre pays (GDELT, paires mensuelles : volume et part de conflit, 2 derniers mois contre les 6 d'avant, traits sur la carte) ; usage de la force et coopération militaire sur 30 jours (GDELT) ; manifestations en hausse (GDELT, 4 crans) ; inflation alimentaire (Banque mondiale RTFP) ; statistiques à paraître ; sujets des briefs par écosystème ; ports et détroits (FMI PortWatch, trafic de la semaine contre les 8 d'avant) ; noms de pays courts en français",
-   "reste": "cartes de l'alphabet par pays : aucune carte par pays n'existe encore, règle à proposer et à faire valider avant tout affichage ; « accords » : rss-accord.csv mesure l'accord entre codeurs, pas des traités — la coopération passe par GDELT ; manifestations : table FIPS de secours (environ 150 pays)"
+   "etat": "fait",
+   "fait": "thèmes dans l'interface (calendrier, conflits, liens entre pays, société, économie, Internet et environnement, couverture) ; liens entre pays (GDELT, paires mensuelles : volume et part de conflit, 2 derniers mois contre les 6 d'avant, traits sur la carte) ; usage de la force et coopération militaire sur 30 jours (GDELT) ; manifestations en hausse (GDELT, 4 crans) ; inflation alimentaire (Banque mondiale RTFP) ; statistiques à paraître ; sujets des briefs par écosystème ; ports et détroits (FMI PortWatch, trafic de la semaine contre les 8 d'avant) ; noms de pays courts en français ; cartes de l'alphabet par pays (14/12, 6 h 37 « je valide ») : règle mécanique sur les signaux déjà calculés — PÉRIODICITÉ = rendez-vous récurrent dans les 30 jours, SEUIL = série qui saute ou tension ACLED ≥ hausse marquée, CONTRAINTE = censure ≥ 5 % ou ≥ 5 jours de coupure, RÉSEAU = lien en hausse d'au moins 50 %, ÉMERGENCE = question nouvelle ; aucune lecture par un modèle ; thème « Cartes de l'alphabet » et pourquoi dans la fiche",
+   "reste": "« accords » : rss-accord.csv mesure l'accord entre codeurs, pas des traités — la coopération passe par GDELT ; manifestations : table FIPS de secours (environ 150 pays)"
   }
  ]
 }
