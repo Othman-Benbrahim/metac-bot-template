@@ -1,5 +1,5 @@
 {
- "calcule_le": "2026-12-13",
+ "calcule_le": "2026-12-14",
  "fenetre_jours": 7,
  "questions": [
   {
@@ -54,12 +54,6 @@
    ],
    "briefs": [
     {
-     "jour": "2026-12-06",
-     "titre": "Le Mercosur s'inquiète des mesures commerciales restrictives de l'UE",
-     "url": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-12-06/le-mercosur-s-inquiete-des-mesures-commerciales-restrictives.md"
-    },
-    {
      "jour": "2026-12-07",
      "titre": "Rétablissement de l'électricité dans une centrale nucléaire ukrainienne",
      "url": "https://www.thehindu.com/news/international/power-to-ukraine-nuclear-plant-restored-after-truce-russia/article71784687.ece",
@@ -82,6 +76,12 @@
      "titre": "Moscou critique l'attitude européenne vis-à-vis des négociations sur l'Ukraine",
      "url": "https://tass.com/politics/2232173",
      "fichier": "2026-12-10/moscou-critique-l-attitude-europeenne-vis-a-vis-des-negociat.md"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost",
+     "url": "https://meduza.io/en/feature/2026/12/09/zelensky-says-trump-administration-doesn-t-want-ukraine-to-win-the-war-because-it-fears-what-would-happen-if-russia-lost",
+     "fichier": "2026-12-10/zelensky-says-trump-administration-doesnt-want-ukraine-to-wi.md"
     }
    ]
   },
@@ -91,15 +91,10 @@
    "url": "https://www.metaculus.com/questions/46942",
    "echeance": "2026-12-26",
    "compartiments": [
+    "militaire:doctrines",
     "militaire:forces"
    ],
    "briefs": [
-    {
-     "jour": "2026-12-06",
-     "titre": "Renouveau des combats dans l'est de la RDC près d'Uvira et craintes d'une reprise par les rebelles",
-     "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
-     "fichier": "2026-12-06/renouveau-des-combats-dans-l-est-de-la-rdc-pres-d-uvira-et-c.md"
-    },
     {
      "jour": "2026-12-07",
      "titre": "Les États-Unis mènent une nouvelle frappe meurtrière contre un bateau suspect dans la mer des Caraïbes",
@@ -123,6 +118,12 @@
      "titre": "Les revendications de victoires militaires russes contestées et raillées",
      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-opening-mocking-putin-as-russia-boasts-of-imaginary-victories/",
      "fichier": "2026-12-11/les-revendications-de-victoires-militaires-russes-contestees.md"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "Cyberattaque visant le commandement militaire américain",
+     "url": "https://defence24.com/defence-policy/us-military-command-targeted-in-a-cyberattack-by-hackers",
+     "fichier": "2026-12-12/cyberattaque-visant-le-commandement-militaire-americain.md"
     }
    ]
   },
@@ -335,47 +336,6 @@
    ]
   },
   {
-   "question_id": "46891",
-   "titre": "Will Russian Foreign Minister Sergey Lavrov visit Florida in December 2026?",
-   "url": "https://www.metaculus.com/questions/46631",
-   "echeance": "2027-01-01",
-   "compartiments": [
-    "dirigeants-elus:diplomatie_personnelle"
-   ],
-   "briefs": [
-    {
-     "jour": "2026-12-06",
-     "titre": "Le Mercosur s'inquiète des mesures commerciales restrictives de l'UE",
-     "url": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-12-06/le-mercosur-s-inquiete-des-mesures-commerciales-restrictives.md"
-    },
-    {
-     "jour": "2026-12-08",
-     "titre": "La Russie accuse l'Ukraine d'attaques terroristes pour perturber les négociations de paix de novembre",
-     "url": "https://tass.com/politics/2230855",
-     "fichier": "2026-12-08/la-russie-accuse-l-ukraine-d-attaques-terroristes-pour-pertu.md"
-    },
-    {
-     "jour": "2026-12-11",
-     "titre": "Australia backs Pakistan’s counterterror efforts",
-     "url": "https://www.dawn.com/news/2050485/australia-backs-pakistans-counterterror-efforts",
-     "fichier": "2026-12-11/australia-backs-pakistans-counterterror-efforts.md"
-    },
-    {
-     "jour": "2026-12-12",
-     "titre": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
-     "fichier": "2026-12-12/us-trade-chief-accuses-china-allies-of-distorting-trade-ahea.md"
-    },
-    {
-     "jour": "2026-12-13",
-     "titre": "Conclusion des négociations commerciales entre l'Inde et le Canada",
-     "url": "https://www.thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece",
-     "fichier": "2026-12-13/conclusion-des-negociations-commerciales-entre-l-inde-et-le.md"
-    }
-   ]
-  },
-  {
    "question_id": "46892",
    "titre": "Will a US governor, congressperson or cabinet member formally declare a 2028 presidential run before 2027?",
    "url": "https://www.metaculus.com/questions/46632",
@@ -388,12 +348,6 @@
     "politique-interieure:elections"
    ],
    "briefs": [
-    {
-     "jour": "2026-12-06",
-     "titre": "Le Congrès américain menace les messageries chiffrées via un projet de loi intégré au budget de défense",
-     "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-     "fichier": "2026-12-06/le-congres-americain-menace-les-messageries-chiffrees-via-un.md"
-    },
     {
      "jour": "2026-12-08",
      "titre": "Israël : Gadi Eisenkot affirme pouvoir former le prochain gouvernement",
@@ -417,6 +371,12 @@
      "titre": "Adoption d'une loi américaine protégeant les entreprises contre les jugements russes liés aux sanctions",
      "url": "https://tass.com/world/2231571",
      "fichier": "2026-12-09/adoption-d-une-loi-americaine-protegeant-les-entreprises-con.md"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "Congress drops plan to merge US and Israeli military elements, with caveats",
+     "url": "https://www.middleeasteye.net/news/congress-drops-plan-to-merge-us-and-israeli-military-elements-caveats",
+     "fichier": "2026-12-10/congress-drops-plan-to-merge-us-and-israeli-military-element.md"
     }
    ]
   },
@@ -467,22 +427,11 @@
    "url": "https://www.metaculus.com/questions/46765",
    "echeance": "2027-01-01",
    "compartiments": [
+    "militaire:doctrines",
     "militaire:forces",
     "militaire:technologies"
    ],
    "briefs": [
-    {
-     "jour": "2026-12-06",
-     "titre": "Débat sur le développement d'un missile balistique sol-sol de 2 500 km en Europe",
-     "url": "https://www.opex360.com/2026/12/04/le-projet-de-developper-un-missile-balistique-sol-sol-de-2-500-km-de-portee-pour-larmee-de-terre-ne-fait-pas-lunanimite/",
-     "fichier": "2026-12-06/debat-sur-le-developpement-d-un-missile-balistique-sol-sol-d.md"
-    },
-    {
-     "jour": "2026-12-06",
-     "titre": "Renouveau des combats dans l'est de la RDC près d'Uvira et craintes d'une reprise par les rebelles",
-     "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
-     "fichier": "2026-12-06/renouveau-des-combats-dans-l-est-de-la-rdc-pres-d-uvira-et-c.md"
-    },
     {
      "jour": "2026-12-07",
      "titre": "Les États-Unis mènent une nouvelle frappe meurtrière contre un bateau suspect dans la mer des Caraïbes",
@@ -500,6 +449,18 @@
      "titre": "Drones Geran-5 russes : composants américains et production massive malgré les sanctions",
      "url": "https://defence24.com/industry/russian-geran-5-packed-with-american-electronics-drone-production-reaches-thousands",
      "fichier": "2026-12-08/drones-geran-5-russes-composants-americains-et-production-ma.md"
+    },
+    {
+     "jour": "2026-12-09",
+     "titre": "L'Ukraine prépare un durcissement des exemptions de mobilisation militaire",
+     "url": "https://defence24.com/armed-forces/volunteers-arent-enough-ukraine-is-seeking-mobilisation-reserves",
+     "fichier": "2026-12-09/l-ukraine-prepare-un-durcissement-des-exemptions-de-mobilisa.md"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "Les revendications de victoires militaires russes contestées et raillées",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-opening-mocking-putin-as-russia-boasts-of-imaginary-victories/",
+     "fichier": "2026-12-11/les-revendications-de-victoires-militaires-russes-contestees.md"
     }
    ]
   },
@@ -714,47 +675,6 @@
    ]
   },
   {
-   "question_id": "47018",
-   "titre": "What will be the lowest temperature at Summit, Greenland during December 2026?",
-   "url": "https://www.metaculus.com/questions/46761",
-   "echeance": "2027-01-01",
-   "compartiments": [
-    "dirigeants-elus:diplomatie_personnelle"
-   ],
-   "briefs": [
-    {
-     "jour": "2026-12-06",
-     "titre": "Le Mercosur s'inquiète des mesures commerciales restrictives de l'UE",
-     "url": "https://en.mercopress.com/2026/12/05/mercosur-voices-concern-over-eu-restrictive-trade-measures?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-12-06/le-mercosur-s-inquiete-des-mesures-commerciales-restrictives.md"
-    },
-    {
-     "jour": "2026-12-08",
-     "titre": "La Russie accuse l'Ukraine d'attaques terroristes pour perturber les négociations de paix de novembre",
-     "url": "https://tass.com/politics/2230855",
-     "fichier": "2026-12-08/la-russie-accuse-l-ukraine-d-attaques-terroristes-pour-pertu.md"
-    },
-    {
-     "jour": "2026-12-11",
-     "titre": "Australia backs Pakistan’s counterterror efforts",
-     "url": "https://www.dawn.com/news/2050485/australia-backs-pakistans-counterterror-efforts",
-     "fichier": "2026-12-11/australia-backs-pakistans-counterterror-efforts.md"
-    },
-    {
-     "jour": "2026-12-12",
-     "titre": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
-     "fichier": "2026-12-12/us-trade-chief-accuses-china-allies-of-distorting-trade-ahea.md"
-    },
-    {
-     "jour": "2026-12-13",
-     "titre": "Conclusion des négociations commerciales entre l'Inde et le Canada",
-     "url": "https://www.thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece",
-     "fichier": "2026-12-13/conclusion-des-negociations-commerciales-entre-l-inde-et-le.md"
-    }
-   ]
-  },
-  {
    "question_id": "47023",
    "titre": "What will Donald Trump's net approval be on December 31, 2026?",
    "url": "https://www.metaculus.com/questions/46766",
@@ -807,12 +727,6 @@
    ],
    "briefs": [
     {
-     "jour": "2026-12-06",
-     "titre": "SpaceX lance une fusée transportant des satellites pour une reconnaissance spatiale militaire américaine",
-     "url": "https://tass.com/science/2230231",
-     "fichier": "2026-12-06/spacex-lance-une-fusee-transportant-des-satellites-pour-une.md"
-    },
-    {
      "jour": "2026-12-07",
      "titre": "La Chine envoie des souris en orbite pour une expérience inédite de mesure sans fil de l'activité cérébrale",
      "url": "https://www.scmp.com/news/china/science/article/3377020/china-sends-mice-orbit-world-first-wireless-brain-experiment",
@@ -835,6 +749,12 @@
      "titre": "L'Allemagne prépare le lancement de satellites de surveillance et de brouillage d'ici 2028",
      "url": "https://tass.com/science/2233347",
      "fichier": "2026-12-11/l-allemagne-prepare-le-lancement-de-satellites-de-surveillan.md"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "Russia Launches Military Satellites From Northern Spaceport",
+     "url": "https://www.themoscowtimes.com/2026/12/11/russia-launches-military-satellites-from-northern-spaceport-a812508",
+     "fichier": "2026-12-12/russia-launches-military-satellites-from-northern-spaceport.md"
     }
    ]
   },
@@ -931,15 +851,10 @@
    "echeance": "2027-05-28",
    "compartiments": [
     "politique-interieure:contestation",
-    "politique-interieure:procedures"
+    "politique-interieure:procedures",
+    "politique-interieure:regime"
    ],
    "briefs": [
-    {
-     "jour": "2026-12-06",
-     "titre": "Blessures parmi les forces de l'ordre libanaises lors de manifestations du Hezbollah",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
-     "fichier": "2026-12-06/blessures-parmi-les-forces-de-l-ordre-libanaises-lors-de-man.md"
-    },
     {
      "jour": "2026-12-10",
      "titre": "Estonie : interdiction d'achat immobilier pour les Russes sans titre de séjour",
@@ -963,6 +878,12 @@
      "titre": "Disciplinary proceedings cannot be initiated one year after retirement: LHC",
      "url": "https://www.dawn.com/news/2050192/disciplinary-proceedings-cannot-be-initiated-one-year-after-retirement-lhc",
      "fichier": "2026-12-10/disciplinary-proceedings-cannot-be-initiated-one-year-after.md"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "Rétrospective sur les manifestations de la place Bolotnaïa en 2011",
+     "url": "https://meduza.io/en/feature/2026/12/10/fifteen-years-ago-russia-witnessed-the-most-remarkable-wave-of-civic-protest-in-its-recent-history-this-was-the-bolotnaya-square-movement",
+     "fichier": "2026-12-11/retrospective-sur-les-manifestations-de-la-place-bolotnaia-e.md"
     }
    ]
   },
@@ -1067,18 +988,6 @@
    ],
    "briefs": [
     {
-     "jour": "2026-12-06",
-     "titre": "Dislocation de la coalition politique centristes autour de Macron",
-     "url": "https://legrandcontinent.eu/fr/2026/12/05/lexplosion-de-la-coalition-macron-est-en-cours/",
-     "fichier": "2026-12-06/dislocation-de-la-coalition-politique-centristes-autour-de-m.md"
-    },
-    {
-     "jour": "2026-12-06",
-     "titre": "Le Congrès américain menace les messageries chiffrées via un projet de loi intégré au budget de défense",
-     "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-     "fichier": "2026-12-06/le-congres-americain-menace-les-messageries-chiffrees-via-un.md"
-    },
-    {
      "jour": "2026-12-07",
      "titre": "Trump demande une baisse massive des taux avant la réunion de la Fed",
      "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
@@ -1095,6 +1004,18 @@
      "titre": "Israël : Gadi Eisenkot affirme pouvoir former le prochain gouvernement",
      "url": "https://fr.hespress.com/499351-israel-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement.html",
      "fichier": "2026-12-08/israel-gadi-eisenkot-affirme-pouvoir-former-le-prochain-gouv.md"
+    },
+    {
+     "jour": "2026-12-08",
+     "titre": "Des milliers de manifestants dénoncent les règles électorales au Mexique en 2026",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
+     "fichier": "2026-12-08/des-milliers-de-manifestants-denoncent-les-regles-electorale.md"
+    },
+    {
+     "jour": "2026-12-09",
+     "titre": "Adoption d'une loi américaine protégeant les entreprises contre les jugements russes liés aux sanctions",
+     "url": "https://tass.com/world/2231571",
+     "fichier": "2026-12-09/adoption-d-une-loi-americaine-protegeant-les-entreprises-con.md"
     }
    ]
   },
@@ -1140,12 +1061,84 @@
    ]
   },
   {
+   "question_id": "46891",
+   "titre": "Will Russian Foreign Minister Sergey Lavrov visit Florida in December 2026?",
+   "url": "https://www.metaculus.com/questions/46631",
+   "echeance": "2027-01-01",
+   "compartiments": [
+    "dirigeants-elus:diplomatie_personnelle"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-08",
+     "titre": "La Russie accuse l'Ukraine d'attaques terroristes pour perturber les négociations de paix de novembre",
+     "url": "https://tass.com/politics/2230855",
+     "fichier": "2026-12-08/la-russie-accuse-l-ukraine-d-attaques-terroristes-pour-pertu.md"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "Australia backs Pakistan’s counterterror efforts",
+     "url": "https://www.dawn.com/news/2050485/australia-backs-pakistans-counterterror-efforts",
+     "fichier": "2026-12-11/australia-backs-pakistans-counterterror-efforts.md"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
+     "fichier": "2026-12-12/us-trade-chief-accuses-china-allies-of-distorting-trade-ahea.md"
+    },
+    {
+     "jour": "2026-12-13",
+     "titre": "Conclusion des négociations commerciales entre l'Inde et le Canada",
+     "url": "https://www.thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece",
+     "fichier": "2026-12-13/conclusion-des-negociations-commerciales-entre-l-inde-et-le.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47018",
+   "titre": "What will be the lowest temperature at Summit, Greenland during December 2026?",
+   "url": "https://www.metaculus.com/questions/46761",
+   "echeance": "2027-01-01",
+   "compartiments": [
+    "dirigeants-elus:diplomatie_personnelle"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-08",
+     "titre": "La Russie accuse l'Ukraine d'attaques terroristes pour perturber les négociations de paix de novembre",
+     "url": "https://tass.com/politics/2230855",
+     "fichier": "2026-12-08/la-russie-accuse-l-ukraine-d-attaques-terroristes-pour-pertu.md"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "Australia backs Pakistan’s counterterror efforts",
+     "url": "https://www.dawn.com/news/2050485/australia-backs-pakistans-counterterror-efforts",
+     "fichier": "2026-12-11/australia-backs-pakistans-counterterror-efforts.md"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
+     "fichier": "2026-12-12/us-trade-chief-accuses-china-allies-of-distorting-trade-ahea.md"
+    },
+    {
+     "jour": "2026-12-13",
+     "titre": "Conclusion des négociations commerciales entre l'Inde et le Canada",
+     "url": "https://www.thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece",
+     "fichier": "2026-12-13/conclusion-des-negociations-commerciales-entre-l-inde-et-le.md"
+    }
+   ]
+  },
+  {
    "question_id": "47169",
    "titre": "How much will Nvidia's stock price returns exceed Apple's in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
    "url": "https://www.metaculus.com/questions/46915",
    "echeance": "2026-12-18",
    "compartiments": [
-    "economie-entreprises:entreprises"
+    "crises-bancaires:marches",
+    "economie-entreprises:entreprises",
+    "economie-entreprises:finance_entreprise"
    ],
    "briefs": [
     {
@@ -1159,6 +1152,12 @@
      "titre": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
      "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
      "fichier": "2026-12-12/baby-monkey-punch-global-internet-sensation-dies-in-japan-zo.md"
+    },
+    {
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/",
+     "fichier": "2026-12-14/le-nasdaq-etend-ses-horaires-de-cotation-et-plaide-pour-rela.md"
     }
    ]
   },
@@ -1168,6 +1167,62 @@
    "url": "https://www.metaculus.com/questions/46919",
    "echeance": "2026-12-18",
    "compartiments": [
+    "crises-bancaires:marches",
+    "economie-entreprises:entreprises",
+    "economie-entreprises:finance_entreprise"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-08",
+     "titre": "Annulation du projet de fusion Tesla-SpaceX en raison d'un désaccord sur les valorisations",
+     "url": "https://en.mercopress.com/2026/12/07/tesla-and-spacex-call-off-merger-over-valuation-dispute-sending-tesla-shares-tumbling?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-08/annulation-du-projet-de-fusion-tesla-spacex-en-raison-d-un-d.md"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
+     "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
+     "fichier": "2026-12-12/baby-monkey-punch-global-internet-sensation-dies-in-japan-zo.md"
+    },
+    {
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/",
+     "fichier": "2026-12-14/le-nasdaq-etend-ses-horaires-de-cotation-et-plaide-pour-rela.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47172",
+   "titre": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+   "url": "https://www.metaculus.com/questions/46918",
+   "echeance": "2026-12-18",
+   "compartiments": [
+    "crises-bancaires:marches",
+    "economie-entreprises:finance_entreprise",
+    "energie-mondiale:decisions"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-13",
+     "titre": "Londres prépare des représailles contre l'Argentine sur le pétrole des Malouines",
+     "url": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-13/londres-prepare-des-represailles-contre-l-argentine-sur-le-p.md"
+    },
+    {
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/",
+     "fichier": "2026-12-14/le-nasdaq-etend-ses-horaires-de-cotation-et-plaide-pour-rela.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47220",
+   "titre": "Will Tesla deliver a production Cybercab to an external retail customer before January 1, 2027?",
+   "url": "https://www.metaculus.com/questions/46966",
+   "echeance": "2027-01-01",
+   "compartiments": [
     "economie-entreprises:entreprises"
    ],
    "briefs": [
@@ -1186,19 +1241,90 @@
    ]
   },
   {
-   "question_id": "47172",
-   "titre": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
-   "url": "https://www.metaculus.com/questions/46918",
+   "question_id": "47167",
+   "titre": "How much will Gold Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+   "url": "https://www.metaculus.com/questions/46913",
    "echeance": "2026-12-18",
    "compartiments": [
-    "energie-mondiale:decisions"
+    "crises-bancaires:marches",
+    "economie-entreprises:finance_entreprise"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/",
+     "fichier": "2026-12-14/le-nasdaq-etend-ses-horaires-de-cotation-et-plaide-pour-rela.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47168",
+   "titre": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026? (Dec 7 - Dec 18 (wider range))",
+   "url": "https://www.metaculus.com/questions/46914",
+   "echeance": "2026-12-18",
+   "compartiments": [
+    "inflation-mondiale:budget"
    ],
    "briefs": [
     {
      "jour": "2026-12-13",
-     "titre": "Londres prépare des représailles contre l'Argentine sur le pétrole des Malouines",
-     "url": "https://en.mercopress.com/2026/12/13/uk-draws-up-retaliation-plans-against-argentina-over-falklands-oil-sanctions?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-12-13/londres-prepare-des-represailles-contre-l-argentine-sur-le-p.md"
+     "titre": "CDWP clears Rs268.1bn worth of development schemes",
+     "url": "https://www.dawn.com/news/2050784/cdwp-clears-rs2681bn-worth-of-development-schemes",
+     "fichier": "2026-12-13/cdwp-clears-rs268-1bn-worth-of-development-schemes.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47170",
+   "titre": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+   "url": "https://www.metaculus.com/questions/46916",
+   "echeance": "2026-12-18",
+   "compartiments": [
+    "crises-bancaires:marches",
+    "economie-entreprises:finance_entreprise"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/",
+     "fichier": "2026-12-14/le-nasdaq-etend-ses-horaires-de-cotation-et-plaide-pour-rela.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47171",
+   "titre": "What will be the ending value of the UST 10Y Yield for these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+   "url": "https://www.metaculus.com/questions/46917",
+   "echeance": "2026-12-18",
+   "compartiments": [
+    "inflation-mondiale:budget"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-13",
+     "titre": "CDWP clears Rs268.1bn worth of development schemes",
+     "url": "https://www.dawn.com/news/2050784/cdwp-clears-rs2681bn-worth-of-development-schemes",
+     "fichier": "2026-12-13/cdwp-clears-rs268-1bn-worth-of-development-schemes.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47174",
+   "titre": "What will be the maximum intraday value of the VIX over these biweekly periods in Q4 2026? (Dec 7 - Dec 18)",
+   "url": "https://www.metaculus.com/questions/46920",
+   "echeance": "2026-12-18",
+   "compartiments": [
+    "crises-bancaires:marches",
+    "economie-entreprises:finance_entreprise"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/",
+     "fichier": "2026-12-14/le-nasdaq-etend-ses-horaires-de-cotation-et-plaide-pour-rela.md"
     }
    ]
   },
@@ -1237,19 +1363,107 @@
    ]
   },
   {
-   "question_id": "47019",
-   "titre": "Who will be ranked first in the Men's FIS Alpine Ski World Cup standings at the end of 2026?",
-   "url": "https://www.metaculus.com/questions/46762",
-   "echeance": "2027-01-01",
+   "question_id": "47015",
+   "titre": "Which company will be the world's 2nd most valuable by market cap on December 29, 2026?",
+   "url": "https://www.metaculus.com/questions/46758",
+   "echeance": "2026-12-29",
    "compartiments": [
-    "competitions-culture:forme"
+    "crises-bancaires:marches",
+    "economie-entreprises:finance_entreprise"
    ],
    "briefs": [
     {
-     "jour": "2026-12-06",
-     "titre": "Le tournoi de football de l'Atush Cup 2026 instrumentalisé par les médias d'État chinois",
-     "url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove/",
-     "fichier": "2026-12-06/le-tournoi-de-football-de-l-atush-cup-2026-instrumentalise-p.md"
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/",
+     "fichier": "2026-12-14/le-nasdaq-etend-ses-horaires-de-cotation-et-plaide-pour-rela.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47081",
+   "titre": "What will be the Italian 10Y Bond Yield on December 30, 2026?",
+   "url": "https://www.metaculus.com/questions/46823",
+   "echeance": "2026-12-31",
+   "compartiments": [
+    "inflation-mondiale:budget"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-13",
+     "titre": "CDWP clears Rs268.1bn worth of development schemes",
+     "url": "https://www.dawn.com/news/2050784/cdwp-clears-rs2681bn-worth-of-development-schemes",
+     "fichier": "2026-12-13/cdwp-clears-rs268-1bn-worth-of-development-schemes.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47201",
+   "titre": "What will be the Japanese 10Y Bond Yield on December 30, 2026?",
+   "url": "https://www.metaculus.com/questions/46947",
+   "echeance": "2026-12-31",
+   "compartiments": [
+    "inflation-mondiale:budget"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-13",
+     "titre": "CDWP clears Rs268.1bn worth of development schemes",
+     "url": "https://www.dawn.com/news/2050784/cdwp-clears-rs2681bn-worth-of-development-schemes",
+     "fichier": "2026-12-13/cdwp-clears-rs268-1bn-worth-of-development-schemes.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47086",
+   "titre": "Will the NASDAQ close below 22,000 during December 2026?",
+   "url": "https://www.metaculus.com/questions/46828",
+   "echeance": "2027-01-01",
+   "compartiments": [
+    "crises-bancaires:marches",
+    "economie-entreprises:finance_entreprise"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/",
+     "fichier": "2026-12-14/le-nasdaq-etend-ses-horaires-de-cotation-et-plaide-pour-rela.md"
+    }
+   ]
+  },
+  {
+   "question_id": "46895",
+   "titre": "What will be the average US 30-year Fixed-Rate Mortgage on December 31, 2026?",
+   "url": "https://www.metaculus.com/questions/46635",
+   "echeance": "2027-01-01",
+   "compartiments": [
+    "inflation-mondiale:budget"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-13",
+     "titre": "CDWP clears Rs268.1bn worth of development schemes",
+     "url": "https://www.dawn.com/news/2050784/cdwp-clears-rs2681bn-worth-of-development-schemes",
+     "fichier": "2026-12-13/cdwp-clears-rs268-1bn-worth-of-development-schemes.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47029",
+   "titre": "What will Moderna's closing stock price be on December 31, 2026?",
+   "url": "https://www.metaculus.com/questions/46772",
+   "echeance": "2027-01-02",
+   "compartiments": [
+    "crises-bancaires:marches",
+    "economie-entreprises:finance_entreprise"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/",
+     "fichier": "2026-12-14/le-nasdaq-etend-ses-horaires-de-cotation-et-plaide-pour-rela.md"
     }
    ]
   }

@@ -1,0 +1,18 @@
+# Briefs du 2026-12-14
+
+- [deces-de-l-ancien-premier-ministre-canadien-paul-martin-a-88](deces-de-l-ancien-premier-ministre-canadien-paul-martin-a-88.md) (gemini/gemini-flash-latest)
+- [mobilisation-ordonnee-par-xi-jinping-apres-un-seisme-meurtri](mobilisation-ordonnee-par-xi-jinping-apres-un-seisme-meurtri.md) (gemini/gemini-flash-latest)
+- [blocage-britannique-sur-la-candidature-emiratie-soutenue-par](blocage-britannique-sur-la-candidature-emiratie-soutenue-par.md) (gemini/gemini-flash-latest)
+- [le-ppp-preconise-une-commission-verite-et-reconciliation-pou](le-ppp-preconise-une-commission-verite-et-reconciliation-pou.md) (gemini/gemini-flash-latest)
+- [deces-de-l-ancien-premier-ministre-canadien-paul-martin](deces-de-l-ancien-premier-ministre-canadien-paul-martin.md) (gemini/gemini-flash-latest)
+- [trump-evoque-un-possible-durcissement-des-operations-militai](trump-evoque-un-possible-durcissement-des-operations-militai.md) (mistral/mistral-small-latest)
+- [exercice-conjoint-de-frappes-aeriennes-reelles-en-ecosse](exercice-conjoint-de-frappes-aeriennes-reelles-en-ecosse.md) (gemini/gemini-flash-latest)
+- [demission-du-president-du-theatre-lenkom-vise-par-une-enquet](demission-du-president-du-theatre-lenkom-vise-par-une-enquet.md) (gemini/gemini-flash-latest)
+- [presentation-du-film-le-testament-une-comedie-sur-les-querel](presentation-du-film-le-testament-une-comedie-sur-les-querel.md) (mistral/mistral-small-latest)
+- [achat-du-logiciel-espion-predator-par-le-renseignement-grec](achat-du-logiciel-espion-predator-par-le-renseignement-grec.md) (gemini/gemini-flash-latest)
+- [le-nasdaq-etend-ses-horaires-de-cotation-et-plaide-pour-rela](le-nasdaq-etend-ses-horaires-de-cotation-et-plaide-pour-rela.md) (gemini/gemini-flash-latest)
+- [la-cisa-integre-une-nouvelle-faille-exploitee-activement-a-s](la-cisa-integre-une-nouvelle-faille-exploitee-activement-a-s.md) (gemini/gemini-flash-latest)
+- [la-commemoration-de-l-incendie-meurtrier-de-tai-po-a-hong-ko](la-commemoration-de-l-incendie-meurtrier-de-tai-po-a-hong-ko.md) (mistral/mistral-small-latest)
+- [tensions-entre-l-iran-et-les-etats-unis](tensions-entre-l-iran-et-les-etats-unis.md) (gemini/gemini-flash-latest)
+- [l-association-de-la-presse-etrangere-reclame-l-acces-des-med](l-association-de-la-presse-etrangere-reclame-l-acces-des-med.md) (gemini/gemini-flash-latest)
+- [frappe-aerienne-israelienne-meurtriere-sur-le-camp-de-jabali](frappe-aerienne-israelienne-meurtriere-sur-le-camp-de-jabali.md) (gemini/gemini-flash-latest)

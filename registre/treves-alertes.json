@@ -1,7 +1,91 @@
 {
- "jour": "2026-12-12",
+ "jour": "2026-12-13",
  "gdelt_lu": true,
- "alertes": [],
+ "alertes": [
+  {
+   "guerre": "russie_ukraine",
+   "jour": "2026-12-13",
+   "sources": {
+    "puits": {
+     "n": 11
+    }
+   },
+   "statut": "a_verifier",
+   "modele": "mistral/mistral-small-latest",
+   "titres": [
+    {
+     "titre": "Trump says Putin agrees to Ukraine ceasefire during holidays",
+     "lien": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays",
+     "source": "axios.com",
+     "jour": "2026-12-11",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "Russian forces increased Kherson attacks by up to 30% after Oleshky humanitarian ceasefire, Zelensky says",
+     "lien": "https://kyivindependent.com/russian-forces-increased-kherson-attacks-by-up-to-30-after-oleshky-humanitarian-ceasefire-zelensky-says/",
+     "source": "kyivindependent.com",
+     "jour": "2026-12-12",
+     "classe": "treve_refusee_ou_rompue"
+    },
+    {
+     "titre": "Trump claims Putin wants peace deal more than Zelensky despite Moscow rejecting ceasefire",
+     "lien": "https://kyivindependent.com/trump-claims-putin-wants-peace-deal-more-than-zelensky-despite-moscow-rejecting-ceasefire/",
+     "source": "kyivindependent.com",
+     "jour": "2026-12-13",
+     "classe": "treve_proposee_ou_negociee"
+    },
+    {
+     "titre": "Putin Agrees to Holiday Ceasefire in Ukraine",
+     "lien": "https://www.themoscowtimes.com/2026/12/11/putin-agrees-to-holiday-ceasefire-in-ukraine-a812512",
+     "source": "themoscowtimes.com",
+     "jour": "2026-12-11",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "Russia and Ukraine agree New Year and Orthodox Christmas truce, Trump says",
+     "lien": "https://en.mercopress.com/2026/12/12/russia-and-ukraine-agree-new-year-and-orthodox-christmas-truce-trump-says?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "source": "en.mercopress.com",
+     "jour": "2026-12-12",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "Russia hits Ukraine buses, killing 25, as Putin agrees to holiday truce",
+     "lien": "https://www.thehindu.com/news/international/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20/article71805394.ece",
+     "source": "thehindu.com",
+     "jour": "2026-12-12",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+     "lien": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+     "source": "cnbc.com",
+     "jour": "2026-12-11",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+     "lien": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+     "source": "nytimes.com",
+     "jour": "2026-12-11",
+     "classe": "treve_proposee_ou_negociee"
+    },
+    {
+     "titre": "À la Une: des frappes russes meurtrières en Ukraine avant une possible trêve",
+     "lien": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261212-%C3%A0-la-une-des-frappes-russes-meurtri%C3%A8res-en-ukraine-avant-une-possible-tr%C3%AAve",
+     "source": "rfi.fr",
+     "jour": "2026-12-12",
+     "classe": "treve_proposee_ou_negociee"
+    },
+    {
+     "titre": "\"Une chance pour arrêter la guerre\" : Zelensky soutient le projet de cessez-le-feu pour les fêtes",
+     "lien": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie",
+     "source": "france24.com",
+     "jour": "2026-12-11",
+     "classe": "treve_proposee_ou_negociee"
+    }
+   ]
+  }
+ ],
  "seuils": {
   "gdelt": ">= 5 événements 0871 et >= 4.0 x la moyenne des 28 jours",
   "puits": ">= 3 titres distincts sur 3 jours"
