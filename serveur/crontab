@@ -90,6 +90,7 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 29 3 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_cadrage
 47 3 * * 1    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh mecanique
 5 4 * * 1     bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh lecture_cartes
+35 6 * * 1     bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh brique_c2   # 2026-12-14 : prévision C2 (en confirmation) après la lecture UCDP
 50 */3 * * *  bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh sante_modeles
 17 2 1 * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh publier_hugging_face
 
