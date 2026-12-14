@@ -1,0 +1,302 @@
+{
+ "candidats": [
+  "CTR@5",
+  "TRC@5",
+  "SEU@10",
+  "PER@5"
+ ],
+ "contre_candidate": [
+  "CTR@5",
+  "SEU@10"
+ ],
+ "mots": [
+  {
+   "carte": "PER",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Monthly News – March 2026 (Linux Mint blog) states 'The next release is planned for Christmas 2026' and subsequent monthly communications (ex. Monthly News – November 2026, published 2026-12-11) continue to refer to a Christmas target, montrant un engagement public réitéré à viser la période de Noël 2026.",
+   "objet": "calendrier de publication des versions de Linux Mint (engagement à une cible de Noël 2026)",
+   "source": "Monthly News – March 2026, Linux Mint blog ; Monthly News – November 2026, Linux Mint blog",
+   "source_url": "https://blog.linuxmint.com/?p=5019;https://blog.linuxmint.com/?p=5126",
+   "date_consultation": "2026-12-14",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "Monthly News – March 2026 (blog.linuxmint.com/?p=5019), paragraphe indiquant la planification",
+     "relation": "soutient",
+     "extrait": "The next release is planned for Christmas 2026"
+    },
+    {
+     "localisation": "Monthly News – November 2026 (blog.linuxmint.com/?p=5126), paragraphe",
+     "relation": "soutient",
+     "extrait": "Just a short update this month as we’re in the middle of the BETA phase for Linux Mint 27 ..."
+    }
+   ],
+   "test": "pistolet",
+   "contre_observation": "La phase BETA (test ISOs publiés 27 novembre 2026) a généré presque 250 rapports de bogues, dont quelques-uns critiques, ce qui crée un risque tangible de glissement de la date cible (sources : computingforgeeks 2026-11-12 ; Monthly News – November 2026, 2026-12-11).",
+   "portee": "marginale",
+   "corroboration": "unique",
+   "garantie": {
+    "mecanisme": "déclarations répétées du chef de projet et des bulletins mensuels formalise un calendrier organisationnel (PÉRIODICITÉ) : l'annonce publique d'une cible saisonnière (Noël) représente un calendrier planifié qui oriente l'activité de préparation de la sortie.",
+    "support": {
+     "type": "texte",
+     "reference": "Monthly News – March 2026 (blog.linuxmint.com/?p=5019) ; Monthly News – November 2026 (blog.linuxmint.com/?p=5126)",
+     "disponible_le": "2026-12-14"
+    },
+    "attendu": "la répétition publique de la cible (plusieurs bulletins) indique une périodicité planifiée persistante ; les activités (beta, gel de projets, tagging) suivent cette échéance.",
+    "contredirait": "une rétractation officielle du planning par Linux Mint ou un billet annonçant un report explicite au-delà de Noël 2026."
+   },
+   "option": {
+    "acteur": "Équipe du projet Linux Mint / Clement Lefebvre",
+    "avant": "aucun calendrier annuel fixe formellement annoncé",
+    "apres": "engagement public à viser une sortie à Noël 2026"
+   },
+   "a6": "TRC@5 : + (les antécédents historiques de glissements montrent la persistance d'un calendrier et orientent l'attente, renforcement) ; CTR@5 : + (la contrainte de capacité/fermeture pendant Noël crée une tension avec l'objectif, mais n'annule pas l'engagement)"
+  },
+  {
+   "carte": "TRC",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Données historiques synthétisées (ComputingForGeeks, 2026-11-12) montrent plusieurs cycles récents où des versions ciblant la période de fin d'année ont finalement publié en janvier (ex. 22.3 'Zena' : test ISOs 2025-12-20, stable 2026-01-13 ; 22.1 : test 2024-12-12, stable 2025-01-16), indiquant une mémoire organisationnelle de glissements autour de la période de Noël.",
+   "objet": "antécédents de calendrier et leur influence sur les attentes et décisions de sortie",
+   "source": "ComputingForGeeks (Linux Mint 27 Features, Release Date and ISO Download, 2026-11-12) ; rottenwifi (analyse historique, 2026-09-19)",
+   "source_url": "https://computingforgeeks.com/linux-mint-27-features;https://rottenwifi.com/linux-mint-22s-troubled-beta-ended-with-a-july-25-release-what-the-bug-scare-really-meant",
+   "date_consultation": "2026-12-14",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "ComputingForGeeks (2026-11-12), tableau des dates beta→stable pour versions récentes",
+     "relation": "soutient",
+     "extrait": "Mint 22.3 'Zena' test ISOs Dec 20, 2025 → stable Jan 13, 2026 ; Mint 22.1 test Dec 12, 2024 → stable Jan 16, 2025"
+    }
+   ],
+   "test": "pistolet",
+   "contre_observation": "Linux Mint a publié des bulletins indiquant explicitement une cible pour Noël 2026 et a lancé une BETA le 27 novembre 2026 ; ces actions montrent une volonté active de respecter la périodicité annoncée.",
+   "portee": "marginale",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "ComputingForGeeks (synthèse chiffrée des gaps) ; RottenWifi (analyse de cas) : deux producteurs distincts rapportant la même observation historique."
+   },
+   "garantie": {
+    "mecanisme": "les événements passés forment une mémoire organisationnelle qui oriente attentes et stratégies (TRACE) ; les glissements passés sont des marqueurs qu'un objectif calendared peut être fragilisé par facteurs répétitifs (vacances, petites équipes, bogues de dernière minute).",
+    "support": {
+     "type": "texte",
+     "reference": "ComputingForGeeks (2026-11-12) ; RottenWifi (2026-09-19)",
+     "disponible_le": "2026-12-14"
+    },
+    "attendu": "les antécédents influencent la probabilité d'un report ; l'existence répétée de glissements en fin d'année est un marqueur observable de TRACE",
+    "contredirait": "une série de sorties de fin d'année sans glissement documenté (patron strictement respecté)."
+   },
+   "option": {
+    "acteur": "Équipe du projet Linux Mint",
+    "avant": "pratiques de sortie semi-flexibles, glissements occasionnels",
+    "apres": "anticipation accrue des risques de glissement et éventuellement mobilisation hors des congés pour respecter la date"
+   }
+  },
+  {
+   "carte": "CTR",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Discussions publiques et comptes-rendus (forum linuxmint, 2026-04-16 ; analyses et commentaires publiés sur Phoronix/Reddit, 2026-04..2026-05) indiquent que l'équipe de Mint est relativement petite et que cibler Noël crée une contrainte opérationnelle (choix entre bâcler le travail en supprimant la coupure de Noël ou repousser la sortie d'un mois).",
+   "objet": "capacité organisationnelle (effectifs, calendrier de congés) et impact sur la possibilité de livrer avant Noël",
+   "source": "Forums Linux Mint (discussion 2026-04-16) ; Phoronix/Reddit threads (avril–mai 2026)",
+   "source_url": "https://forums.linuxmint.com/viewtopic.php?t=467436;https://phoronix.com/forums/forum/software/distributions/1627405-linux-mint-23-making-progress-on-ubuntu-26-04-base-linux-7-0-kernel-wayland",
+   "date_consultation": "2026-12-14",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "Forums Linux Mint (2026-04-16), message d'opinion sur petites équipes et calendrier",
+     "relation": "soutient",
+     "extrait": "if there are a lot of bugs and the Beta takes longer than expected, either the developers have to forego their Christmas break to fix those bugs quickly, or the release has to be delayed another entire month"
+    }
+   ],
+   "test": "cerceau",
+   "contre_observation": "Des exemples existent où le projet a tenu une cible malgré une beta chargée (ex. Mint 22 'Wilma' a tenu juillet 2024 malgré de nombreux rapports de bogues ; source RottenWifi/ItsFoss).",
+   "portee": "marginale",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "forum officiel (témoignages de la communauté) ; articles techniques/analyses (Phoronix/Reddit) : producteurs distincts convergeant vers la même observation."
+   },
+   "garantie": {
+    "mecanisme": "limitation de capacité (petite équipe + période de congés) active une contrainte qui réduit les options (soit travail pendant les congés, soit report), donc la contrainte est effective sur la décision de date.",
+    "support": {
+     "type": "texte",
+     "reference": "Forums Linux Mint (2026-04-16) ; Phoronix/Reddit (avril–mai 2026)",
+     "disponible_le": "2026-12-14"
+    },
+    "attendu": "une contrainte active se traduit par des discussions publiques sur le choix entre forcer la sortie pendant Noël ou reporter ; si la contrainte tombe (p.ex. mobilisation exceptionnelle), l'effet disparaît.",
+    "contredirait": "preuves que l'équipe dispose d'une capacité suffisante pour fixer et respecter la date sans mobiliser de travail durant les congés (ex. effectifs nettement augmentés, calendrier modifié)."
+   }
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Le blog officiel de Linux Mint publiera-t-il un billet annonçant la sortie stable de Linux Mint 27 'Adrien' (édition Cinnamon, Xfce ou MATE) avec une date de publication le 2026-12-25 ou avant ?",
+   "si_oui": "SEU@10",
+   "si_non": "CTR@5",
+   "resolution": "Vérifier le contenu et la date de publication des billets sur https://blog.linuxmint.com/ ; la présence d'un billet de type « Linux Mint 27 'Adrien' released! » (ou annonce stable équivalente) daté ≤ 2026-12-25 établira 'oui'.",
+   "justification": {
+    "oui": "une annonce de sortie stable sur le blog dans la fenêtre fixée est précisément le marqueur observable attendu pour ancrer SEUIL technique (publication indexée, irrétractable) et régler la question POSITIVE.",
+    "non": "l'absence d'une telle annonce avant ou le 2026-12-25 indique que la contrainte opérationnelle (petite équipe / calendrier) a pesé et que la périodicité visée n'aura pas abouti d'ici ce terme — cela appuie CTR@5 comme lecture pertinente."
+   },
+   "statut": "ouverte",
+   "date_question": "2026-12-14"
+  }
+ ],
+ "rejets": {
+  "SEU@10": "[marqueur_non_rempli] [marqueur_non_rempli] Aucune annonce de sortie stable pour Linux Mint 27 « Adrien » publiée sur le blog officiel (avec date ≤ 2026-12-25) n'apparaît dans les résultats fournis ; il existe des annonces de BETA et des bulletins mensuels indiquant que le projet est encore en test."
+ },
+ "_categories_rejet": {
+  "SEU@10": "marqueur_non_rempli"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-14 | 12 jours] PÉRIODICITÉ@5[f] + TRACE·MÉMOIRE@5[f] + CONTRAINTE@5[f]",
+ "disponible_le": "2026-12-14",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "Linux Mint stable releases delayed due to last-minute critical bugs or release-blocking issues 2018..2026",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "Causes of Linux Mint release slips: 'critical bugs' versus 'organizational scheduling or staffing' 2018..2026",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "Linux Mint releases meeting Christmas target despite critical issues in beta phase 2018..2026",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@5"
+   ],
+   "requete": "Historical Linux Mint beta release dates and corresponding stable release dates 2019..2026 (beta-to-stable gaps)",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@5"
+   ],
+   "requete": "How often has Linux Mint historically released before Dec 25 when the project targeted Christmas vs slipping to January 2018..2026",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@5"
+   ],
+   "requete": "Instances where Linux Mint announced a Christmas target but published stable release earlier or much later 2018..2026",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "SEU@10"
+   ],
+   "requete": "Linux Mint releases delayed by technical regressions (kernel, Wayland, Mesa) reported during beta 2018..2026",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "SEU@10"
+   ],
+   "requete": "Are technical regressions (kernel/Wayland/Mesa) a primary driver of Linux Mint release delays compared to organizational choices 2018..2026",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "SEU@10"
+   ],
+   "requete": "Cases where Linux Mint beta reported technical issues but stable release still arrived within weeks (not slipped) 2018..2026",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@5",
+    "TRC@5"
+   ],
+   "requete": "When Linux Mint faced both organizational pressure to hit Christmas and last-minute critical issues, which factor determined release timing more often 2018..2026",
+   "executee": true,
+   "date_execution": "2026-12-14"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "PÉRIODICITÉ@5 persiste",
+   "semantique": "presence",
+   "temporalite": "generique",
+   "resolution": "OUI si le blog officiel (blog.linuxmint.com) contient, daté ≤ 2026-12-25, au moins un billet annonçant la sortie stable de Linux Mint 27 (Cinnamon, Xfce ou MATE); sinon NON.",
+   "source_resolution": {
+    "emetteur": "blog.linuxmint.com",
+    "document": "le billet d'annonce stable pour Linux Mint 27 (ex. «Linux Mint 27 'Adrien' released!»)",
+    "regle_ambiguite": "prendre la date de publication affichée sur le billet (heure locale du blog). Le premier billet stable pour n'importe quelle édition (Cinnamon, Xfce ou MATE) fixe la date; les billets de test/bêta ou posts tiers ne comptent pas."
+   },
+   "vue_exterieure": {
+    "frequence": 0.047619047619047616,
+    "classe_de_reference": "billets du blog officiel de Linux Mint annonçant la publication stable d'une version majeure (par ex. un billet intitulé «Linux Mint 27 'Adrien' released!»)",
+    "source": "compilations historiques de dates de publication — principalmente ComputingForGeeks (article 2026-11-12) et synthèses (latestat / distro.watch) citées en [R1],[R3]",
+    "periode": "2018-2026",
+    "disponible_le": "2026-12-14",
+    "classe_alternative": {
+     "frequence": 0.04747629561311166,
+     "classe_de_reference": "même que ci‑dessus (billets d'annonce stables sur blog.linuxmint.com)",
+     "source": "même compilations [R1],[R2],[R3]",
+     "pourquoi_ecartee": "méthode (b) (taux moyen par jour multiplié par 12) donne  (13/3287)*12 = 156/3287 ≈ 0.04748; la méthode (a) par fenêtres disjointes est explicitement préférée pour événements binaires."
+    },
+    "ecart_critere": "voisine : la classe compte les annonces stables de TOUTES les versions majeures publiées sur le blog (pas seulement Linux Mint 27), mais c'est la même catégorie d'événement pertinente pour estimer la probabilité d'une annonce stable dans une fenêtre de 12 jours."
+   }
+  }
+ ],
+ "_reparations": [],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "TRC@5",
+   "vers": "PER@5",
+   "extrait": "Mint has never given a day, only “Christmas”. The [September 2026 news] says “Our next release is scheduled for Christmas”, and the test ISOs followed on November 27.",
+   "source": "https://computingforgeeks.com/linux-mint-27-features"
+  },
+  {
+   "instruction": "lien",
+   "de": "CTR@5",
+   "vers": "PER@5",
+   "extrait": "Earlier this month we announced a longer development cycle and the decision not to release until Christmas 2026.",
+   "source": "https://blog.linuxmint.com/?p=5022"
+  },
+  {
+   "instruction": "lien",
+   "de": "PER@5",
+   "vers": "CTR@5",
+   "extrait": "The *other* issue with planning a major release around Christmas is that if there are a lot of bugs and the Beta takes longer than expected, either the developers have to forego their Christmas break to fix those bugs quickly, or the release has to be delayed another entire month because everyone's on break.",
+   "source": "https://forums.linuxmint.com/viewtopic.php?t=467436"
+  }
+ ]
+}
