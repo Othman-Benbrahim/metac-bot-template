@@ -198,9 +198,9 @@
    "date": "2026-12-13",
    "sujet": "Tout ce qui repose sur Azure bascule temporairement sur Haiku, puis sur OVH",
    "source": "mémoire du projet",
-   "etat": "en_cours",
-   "fait": "Haiku 5.5 en secours derrière Azure (bot, juge, relais des modèles gratuits), vérifié sur le serveur",
-   "reste": "à la réception de la clé OVH : secret, copie sur le serveur, sonde ; prix de Haiku 5.5 inscrit dans le compteur le 13/12"
+   "etat": "fait",
+   "fait": "Haiku 5.5 en secours derrière Azure (bot, juge, relais des modèles gratuits), vérifié sur le serveur ; 14/12, 15 h 06 : abonnement OVH activé par l'auteur, nouvelle clé dans le secret OVH_AI_ENDPOINTS_ACCESS_TOKEN, copiée sur le serveur ; sonde : gpt-oss-120b et Mistral-Small-3.2 répondent (33 modèles proposés, dont DeepSeek-V4.1-Flash, Qwen3.5-397B, Qwen3.8-27B) ; ordre en place : Azure → OVH → Haiku → OpenRouter",
+   "reste": "prix de Haiku 5.5 inscrit dans le compteur le 13/12"
   },
   {
    "date": "2026-12-13",
