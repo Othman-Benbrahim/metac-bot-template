@@ -52,6 +52,31 @@ def lire_xlsx(octets: bytes) -> list[tuple[str, float]]:
     return sorted(dict(meilleur).items())
 
 
+FORMATS = ("%d-%b-%Y", "%d-%b-%y", "%Y-%m-%d", "%m/%d/%Y", "%d/%m/%Y", "%b-%y", "%b-%Y", "%b %Y", "%Y-%m")
+
+
+def date_texte(x) -> datetime | None:
+    if not isinstance(x, str):
+        return None
+    for f in FORMATS:
+        try:
+            return datetime.strptime(x.strip(), f)
+        except ValueError:
+            continue
+    return None
+
+
+def nombre(x) -> float | None:
+    if isinstance(x, bool):
+        return None
+    if isinstance(x, (int, float)):
+        return float(x)
+    try:
+        return float(str(x).strip())
+    except ValueError:
+        return None
+
+
 def lire_xls(octets: bytes) -> list[tuple[str, float]]:
     """Ancien format Excel (.xls), que la Fed sert sous le nom gscpi_data.xlsx : même règle que lire_xlsx."""
     import xlrd
@@ -61,15 +86,22 @@ def lire_xls(octets: bytes) -> list[tuple[str, float]]:
         vus = []
         for i in range(ws.nrows):
             types, ligne = ws.row_types(i), ws.row_values(i)
-            j = next((k for k, t in enumerate(types) if t == xlrd.XL_CELL_DATE), None)
+            j, d = None, None
+            for k, (t, c) in enumerate(zip(types, ligne)):
+                d = xlrd.xldate_as_datetime(c, wb.datemode) if t == xlrd.XL_CELL_DATE else date_texte(c)
+                if d is not None:
+                    j = k
+                    break
             if j is None:
                 continue
-            d = xlrd.xldate_as_datetime(ligne[j], wb.datemode)
-            v = next((ligne[k] for k in range(j + 1, len(ligne)) if types[k] == xlrd.XL_CELL_NUMBER), None)
+            v = next((nombre(ligne[k]) for k in range(j + 1, len(ligne)) if nombre(ligne[k]) is not None), None)
             if v is not None:
-                vus.append((f"{d.year:04d}-{d.month:02d}", float(v)))
+                vus.append((f"{d.year:04d}-{d.month:02d}", v))
         if len(vus) > len(meilleur):
             meilleur = vus
+    if not meilleur:                                   # rien reconnu : montrer le début des feuilles (données publiques)
+        for ws in wb.sheets():
+            print(f"feuille {ws.name!r} : " + " | ".join(repr(ws.row_values(i)[:4]) for i in range(min(6, ws.nrows))))
     return sorted(dict(meilleur).items())
 
 

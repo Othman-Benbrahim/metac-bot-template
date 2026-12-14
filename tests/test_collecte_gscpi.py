@@ -24,3 +24,8 @@ def test_lire_xlsx_garde_la_feuille_de_donnees():
 def test_trouver_lien():
     assert g.trouver_lien('<a href="/medialibrary/x/gscpi_data.xlsx">') == "https://www.newyorkfed.org/medialibrary/x/gscpi_data.xlsx"
     assert g.trouver_lien("<p>rien</p>") is None
+
+
+def test_dates_en_texte():
+    assert g.date_texte("31-Jan-1998").month == 1 and g.date_texte("1998-01-31").year == 1998
+    assert g.date_texte("GSCPI") is None and g.nombre("0.53") == 0.53 and g.nombre("n/a") is None
