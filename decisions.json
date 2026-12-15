@@ -281,6 +281,14 @@
    "etat": "fait",
    "fait": "amendement de dossiers-possibles.md avant toute prévision : verdict 1 dès 250 questions résolues, B gagne si la borne haute de l'intervalle à 95 % de (Brier B − Brier A) est sous 0 (≈ 84 % de chances de voir un vrai gain de 0,03) ; un « non » se lit « gain probablement inférieur à 0,03, pas assez utile » ; verdict 2 inchangé ; coût nul (modèle local)",
    "reste": "verdict 1 dans plusieurs mois (rythme : quelques questions Manifold par jour avec dossier, résolutions lointaines)"
+  },
+  {
+   "date": "2026-12-15",
+   "sujet": "Chercheur de mesures des micro-hypothèses branché sur Keenable",
+   "source": "conversation du 15/12, 11 h 23 (« branche la recherche du modèle à Keenable si ce n'est déjà fait »)",
+   "etat": "fait",
+   "fait": "les puits des hypothèses grises utilisaient déjà Keenable ; le chercheur de mesures manquantes des micro-hypothèses répondait de mémoire (adresses inventées) : il cherche désormais par Keenable et choisit dans les résultats (procédure de puits_grises.chercher_puits), et ne retombe sur la mémoire du modèle que si la recherche ne donne rien, en le disant (« par ») ; le trafic de conteneurs de Singapour (data.gov.sg) était déjà branché depuis le 13/12 sur « Ports et terminaux »",
+   "reste": ""
   }
  ]
 }

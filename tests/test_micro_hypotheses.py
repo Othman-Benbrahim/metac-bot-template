@@ -84,3 +84,17 @@ def test_filtres_du_14_decembre():
     assert m.meme_quantite("portwatch:taiwan:navires", "portwatch_long:taiwan:navires")
     assert m.meme_quantite("portwatch:panama:porte_conteneurs", "portwatch_long:panama:navires")
     assert m.verifier({"url": "pas une adresse"})["rejetee"] == "pas d'adresse"
+
+
+def test_chercheur_passe_par_keenable(monkeypatch):
+    import micro_hypotheses as m
+    import puits_grises as pg
+    monkeypatch.setattr(pg, "chercher_puits", lambda *a, **k: {"statut": "propose", "serie": "S", "url": "https://x.org/s",
+                                                                "domaine": "x.org", "debut": "2001", "pas": "mois",
+                                                                "acces": "libre"})
+    r = m.chercheur("a:b", {"nom": "B"}, None)
+    assert r["par"] == "keenable" and r["url"] == "https://x.org/s" and r["certitude"] == "moyenne"
+    monkeypatch.setattr(pg, "chercher_puits", lambda *a, **k: {"statut": "introuvable", "raison": "aucun résultat"})
+    monkeypatch.setattr(m, "memoire", lambda *a, **k: {"serie": "M", "url": "", "certitude": "faible"})
+    r = m.chercheur("a:b", {"nom": "B"}, None)
+    assert r["par"] == "memoire" and r["recherche"] == "aucun résultat"

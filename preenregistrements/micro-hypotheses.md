@@ -89,3 +89,9 @@ statuts et ombres déjà écrits restent tels quels).
 - F3, mesures proposées : gardées sur la page seulement si leur adresse répond (code < 400, robots.txt respecté) ;
   sinon écrites avec « rejetee » et son motif (pas d'adresse, robots.txt, code d'erreur) pour ne pas redemander,
   comptées à part dans le lot, et retirées des pistes de mesures (page et hypotheses_actualite).
+
+## Chercheur de mesures par Keenable (2026-12-15, demande de l'auteur à 11 h 23)
+Le chercheur de mesures manquantes cherche d'abord par Keenable et choisit dans la liste des résultats (procédure de
+puits_grises.chercher_puits : adresse vérifiée, accès payant, série annuelle et historique trop récent écartés). Il ne
+pose la question « de mémoire » au modèle que si la recherche ne donne rien ; chaque proposition dit d'où elle vient
+(« par » : keenable ou memoire). Le filtre F3 s'applique toujours.

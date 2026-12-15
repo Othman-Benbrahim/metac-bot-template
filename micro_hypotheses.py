@@ -238,6 +238,27 @@ def relecteur(h: dict, noms: dict, compteur) -> dict:
 
 
 def chercheur(nid: str, noeud: dict, compteur, ancienne: bool = False) -> dict:
+    """2026-12-15 (demande de l'auteur, 11 h 23 : « branche la recherche du modèle à Keenable ») : la mesure est cherchée
+    par Keenable et choisie DANS la liste des résultats (même procédure que puits_grises.chercher_puits : adresse
+    vérifiée, accès payant, série annuelle et historique trop récent écartés) ; le modèle n'invente plus d'adresse. Si la
+    recherche ne donne rien, on retombe sur l'ancienne question au modèle, marquée « de mémoire »."""
+    from datetime import datetime, timezone
+    try:
+        import puits_grises as pg
+        r = pg.chercher_puits(nid, noeud, compteur, datetime.now(timezone.utc).date().isoformat())
+    except Exception as e:
+        r = {"statut": "introuvable", "raison": f"recherche en panne ({type(e).__name__})"}
+    if r.get("statut") == "propose":
+        return {"serie": r["serie"], "source": r.get("domaine", ""), "identifiant": r["url"], "url": r["url"],
+                "certitude": "moyenne", "par": "keenable", "debut": r.get("debut", ""), "pas": r.get("pas", ""),
+                "acces": r.get("acces", "")}
+    if r.get("statut") == "ecarte":
+        return {"serie": r.get("serie", ""), "source": r.get("domaine", ""), "identifiant": "", "url": r.get("url", ""),
+                "certitude": "faible", "par": "keenable", "rejetee": r.get("raison", "écartée")}
+    return {**memoire(nid, noeud, compteur, ancienne), "par": "memoire", "recherche": r.get("raison", "")}
+
+
+def memoire(nid: str, noeud: dict, compteur, ancienne: bool = False) -> dict:
     texte = (f"Compartiment d'une carte des écosystèmes : « {noeud.get('nom', nid)} » ({nid}).\n"
              "Propose UNE série chronologique publique, gratuite et sans inscription payante, mise à jour au moins "
              "chaque mois, qui mesurerait ce compartiment"
