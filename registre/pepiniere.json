@@ -1,14 +1,35 @@
 {
-  "calcule_le": "2026-12-14T03:49:34+00:00",
+  "calcule_le": "2026-12-15T03:44:12+00:00",
   "version_bot": "0.10.411",
   "version_skill": "0.7.77",
-  "lignes_lues": 228,
-  "empreinte_registre": "c56b97d01a993523cbac7d84e9b8175c129185c07aee141b0f96d057c176d92f",
+  "lignes_lues": 263,
+  "empreinte_registre": "435b31b7422bb59e37ff110310f7184bd83cb4a3bb387da258e1458b980a8e2e",
   "seuils": {
     "questions": 3,
     "sources_distinctes": 2
   },
   "candidates": [
+    {
+      "instruction": "lien",
+      "de": "CTR",
+      "vers": "TRC",
+      "questions": 1,
+      "sources_distinctes": 2,
+      "exemples": [
+        {
+          "question_id": "47346",
+          "extrait": "The absence gives Antetokounmpo a one-week breather, as the Heat don't play again until Thursday against the Cleveland Cavaliers.",
+          "source": "https://espn.com/nba/story/_/id/50717428/heat-rule-antetokounmpo-vs-pacers-toe-soreness"
+        },
+        {
+          "question_id": "47346",
+          "extrait": "Antetokounmpo returned from a one-game absence due to left toe soreness, extending his streak of 20-point performances to 18 games.",
+          "source": "https://rotowire.com/basketball/headlines/giannis-antetokounmpo-news-leads-miami-in-scoring-in-return-543089"
+        }
+      ],
+      "dans_la_matrice": null,
+      "seuil_atteint": false
+    },
     {
       "instruction": "lien",
       "de": "COM",
@@ -52,6 +73,38 @@
           "question_id": "47153",
           "extrait": "Voyager 1 has three onboard computers. The FDS is responsible for aggregating data from the science instruments, as well as data about the probe’s health. It then sends that data on to the telemetry modulation unit (TMU), which beams it back to Earth.",
           "source": "https://payloadspace.com/voyager-1-flight-data-system-glitches"
+        }
+      ],
+      "dans_la_matrice": null,
+      "seuil_atteint": false
+    },
+    {
+      "instruction": "lien",
+      "de": "PER",
+      "vers": "CTR",
+      "questions": 1,
+      "sources_distinctes": 1,
+      "exemples": [
+        {
+          "question_id": "47343",
+          "extrait": "The *other* issue with planning a major release around Christmas is that if there are a lot of bugs and the Beta takes longer than expected, either the developers have to forego their Christmas break to fix those bugs quickly, or the release has to be delayed another entire month because everyone's ",
+          "source": "https://forums.linuxmint.com/viewtopic.php?t=467436"
+        }
+      ],
+      "dans_la_matrice": null,
+      "seuil_atteint": false
+    },
+    {
+      "instruction": "lien",
+      "de": "TRC",
+      "vers": "RES",
+      "questions": 1,
+      "sources_distinctes": 1,
+      "exemples": [
+        {
+          "question_id": "47335",
+          "extrait": "Large earthquakes modify the stress field in surrounding rocks, affecting where aftershocks occur and their sizes.",
+          "source": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122144?af=R"
         }
       ],
       "dans_la_matrice": null,
@@ -108,13 +161,18 @@
       "instruction": "lien",
       "de": "CTR",
       "vers": "PER",
-      "questions": 1,
-      "sources_distinctes": 0,
+      "questions": 2,
+      "sources_distinctes": 1,
       "exemples": [
         {
           "question_id": "46880",
           "extrait": "Based on the available search results, legal/regulatory deadlines and requirements appear to be the more dominant driver of public announcements regarding precise payment start dates in Latin American bank resolutions, though the evidence is somewhat limited.",
           "source": ""
+        },
+        {
+          "question_id": "47343",
+          "extrait": "Earlier this month we announced a longer development cycle and the decision not to release until Christmas 2026.",
+          "source": "https://blog.linuxmint.com/?p=5022"
         }
       ],
       "dans_la_matrice": "f"
@@ -123,13 +181,18 @@
       "instruction": "lien",
       "de": "CTR",
       "vers": "SEU",
-      "questions": 1,
-      "sources_distinctes": 0,
+      "questions": 2,
+      "sources_distinctes": 1,
       "exemples": [
         {
           "question_id": "47028",
           "extrait": "Between 1970 and 2025 the Netherlands has experienced **only two occasions in which a formal change to a coalition agreement – or a new policy concession such as a tax‑deal or budget amendment – directly triggered a coalition partner to announce that it was leaving the government**.",
           "source": ""
+        },
+        {
+          "question_id": "47203",
+          "extrait": "On 2 December, the Coordination Headquarters for the Treatment of Prisoners of War reported that Ukraine had submitted prisoner exchange lists to Russia in advance and was ready to proceed with the exchange.",
+          "source": "https://pravda.com.ua/eng/news/2026/12/11/8067373"
         }
       ],
       "dans_la_matrice": "M"
@@ -153,13 +216,18 @@
       "instruction": "lien",
       "de": "HIE",
       "vers": "SEU",
-      "questions": 1,
-      "sources_distinctes": 1,
+      "questions": 2,
+      "sources_distinctes": 2,
       "exemples": [
         {
           "question_id": "47028",
           "extrait": "D66 announced it would withdraw from the cabinet, causing the government to collapse on 19 May 1999.",
           "source": "https://www.eurofound.europa.eu/en/publications/all/social-partners-respond-collapse-government#:~:text=%23%20Social%20partners%20respond%20to,will%20be%20a%20temporary%20law."
+        },
+        {
+          "question_id": "47203",
+          "extrait": "On 7 December, Budanov said he hopes that Ukraine and Russia will begin a prisoner exchange involving over a thousand people by the end of this week.",
+          "source": "https://pravda.com.ua/eng/news/2026/12/11/8067373"
         }
       ],
       "dans_la_matrice": "f"
@@ -180,6 +248,36 @@
           "question_id": "47148",
           "extrait": "meeting the constitutional simple majority requirement of 151 votes for impeaching the Prime Minister and triggering immediate suspension.",
           "source": "https://grokipedia.com/page/impeachment_of_han_duck_soo"
+        }
+      ],
+      "dans_la_matrice": "M"
+    },
+    {
+      "instruction": "lien",
+      "de": "INC",
+      "vers": "SEU",
+      "questions": 1,
+      "sources_distinctes": 1,
+      "exemples": [
+        {
+          "question_id": "47203",
+          "extrait": "Trump said his call with Putin finalized arrangements for a prisoner exchange that was agreed upon during negotiations in Abu Dhabi. The agreement will allow 3,404 prisoners, half from Russia and half from Ukraine",
+          "source": "https://usnews.com/news/politics/articles/2026-12-11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange"
+        }
+      ],
+      "dans_la_matrice": "f"
+    },
+    {
+      "instruction": "lien",
+      "de": "POL",
+      "vers": "SEU",
+      "questions": 1,
+      "sources_distinctes": 1,
+      "exemples": [
+        {
+          "question_id": "47203",
+          "extrait": "In a post on Telegram later Friday (December 11), Mr. Zelenskyy said he had also spoken with Mr. Trump by phone for more than 50 minutes and confirmed the details of the prisoner exchange, calling it the biggest of the war",
+          "source": "https://thehindu.com/news/international/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/article71810009.ece/amp"
         }
       ],
       "dans_la_matrice": "M"
@@ -216,10 +314,25 @@
     },
     {
       "instruction": "lien",
+      "de": "RES",
+      "vers": "SEU",
+      "questions": 1,
+      "sources_distinctes": 1,
+      "exemples": [
+        {
+          "question_id": "47335",
+          "extrait": "- There is a 4% chance of magnitude 4 and above aftershocks within the next month, and it is most likely that 0 to 1 of these will occur.",
+          "source": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026jcufoy/oaf/commentary"
+        }
+      ],
+      "dans_la_matrice": "M"
+    },
+    {
+      "instruction": "lien",
       "de": "TRC",
       "vers": "PER",
-      "questions": 2,
-      "sources_distinctes": 0,
+      "questions": 4,
+      "sources_distinctes": 4,
       "exemples": [
         {
           "question_id": "46821",
@@ -230,6 +343,11 @@
           "question_id": "46880",
           "extrait": "The available evidence suggests that legal/regulatory deadlines are the primary driver of payment start date announcements in Latin American bank resolutions during this period.",
           "source": ""
+        },
+        {
+          "question_id": "47343",
+          "extrait": "Mint has never given a day, only “Christmas”. The [September 2026 news] says “Our next release is scheduled for Christmas”, and the test ISOs followed on November 27.",
+          "source": "https://computingforgeeks.com/linux-mint-27-features"
         }
       ],
       "dans_la_matrice": "f"
