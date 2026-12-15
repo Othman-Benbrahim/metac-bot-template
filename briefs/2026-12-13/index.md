@@ -31,3 +31,7 @@
 - [etats-unis-chine-un-diner-entre-trump-et-xi-jinping-pour-con](etats-unis-chine-un-diner-entre-trump-et-xi-jinping-pour-con.md) (telephone/Qwen3-14B-Q4_0)
 - [belgique-le-roi-philippe-accepte-la-demission-du-gouvernemen](belgique-le-roi-philippe-accepte-la-demission-du-gouvernemen.md) (telephone/Qwen3-14B-Q4_0)
 - [israel-eisenkot-veut-mettre-au-pas-les-colons-violents-netan](israel-eisenkot-veut-mettre-au-pas-les-colons-violents-netan.md) (telephone/Qwen3-14B-Q4_0)
+- [initiative-for-new-year-truce-confirms-russias-readiness-to](initiative-for-new-year-truce-confirms-russias-readiness-to.md) (telephone/Qwen3-14B-Q4_0)
+- [government-resignation-will-not-change-belgiums-stance-on-ru](government-resignation-will-not-change-belgiums-stance-on-ru.md) (telephone/Qwen3-14B-Q4_0)
+- [systerel-s2opc](systerel-s2opc.md) (telephone/Qwen3-14B-Q4_0)
+- [sunhillo-sureline](sunhillo-sureline.md) (telephone/Qwen3-14B-Q4_0)
