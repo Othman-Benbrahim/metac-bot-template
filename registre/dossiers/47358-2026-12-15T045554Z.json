@@ -1,0 +1,182 @@
+{
+ "candidats": [
+  "TRC@11",
+  "CTR@11",
+  "PER@11",
+  "INC@11"
+ ],
+ "contre_candidate": [
+  "PER@11"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "TRC@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "PER@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "TRC@11": "non_cherchee",
+  "CTR@11": "non_cherchee",
+  "PER@11": "non_cherchee",
+  "INC@11": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@11"
+   ],
+   "requete": "Binghamton BGM season-to-date snowfall and snow depth December 2026 CLI reports",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@11",
+    "CTR@11"
+   ],
+   "requete": "Binghamton late December snow accumulation after warm snowless December historical cases",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@11"
+   ],
+   "requete": "Binghamton December 2026 warm snowless pattern persistence forecast late December",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "Binghamton BGM December 2026 temperature precipitation departures snow depth",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@11",
+    "PER@11"
+   ],
+   "requete": "Binghamton Christmas snow depth climatological base rate vs warm December years",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "Binghamton December 2026 warm pattern breaking late December snowstorm",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@11"
+   ],
+   "requete": "Binghamton BGM Christmas snow depth historical frequency 1951-2023",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@11",
+    "INC@11"
+   ],
+   "requete": "Binghamton white Christmas probability conditional on December snowpack and forecast uncertainty",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PER@11"
+   ],
+   "requete": "Binghamton Christmas snow depth below 1 inch historical warm years",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@11"
+   ],
+   "requete": "Binghamton December 2026 short-range forecast snow depth Christmas morning",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@11",
+    "TRC@11"
+   ],
+   "requete": "Binghamton late December snowstorm forecast lead time accuracy snow depth",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@11"
+   ],
+   "requete": "Binghamton December 2026 forecast bust warm pattern snow depth Christmas",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@11 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si la profondeur de neige au sol (SNOW DEPTH, en pouces) rapportée pour le 25 décembre 2026 dans le Daily Climate Report (CLI) de NWS Binghamton (BGM) est ≥ 1 pouce ; NON si elle est < 1 pouce ou en trace.",
+   "source_resolution": {
+    "emetteur": "National Weather Service (NWS) Binghamton, station BGM (Greater Binghamton Airport)",
+    "document": "Daily Climate Report (CLI) CLIBGM du 25 décembre 2026, archivé sous product CLIBGM (https://mesonet.agron.iastate.edu/wx/afos/list.phtml?source=BGM&pil=CLI) et tableau climatique mensuel NWS BGM de décembre 2026 ; en cas de désaccord, le CLI fait foi ; à défaut, sources crédibles.",
+    "regle_ambiguite": "La valeur opérante est la profondeur de neige au sol (SNOW DEPTH) du jour climatique du 25 décembre 2026, mesurée vers 7 h EST ; une chute de neige le 25 décembre ne compte pas en soi ; une valeur T (trace) résout NON ; le CLI prime sur le tableau mensuel."
+   },
+   "vue_exterieure": {
+    "frequence": 0.64,
+    "classe_de_reference": "jours de Noël (25 décembre) pour lesquels la profondeur de neige au sol rapportée à Binghamton, NY (station NWS BGM) est d'au moins 1 pouce",
+    "source": "Northeast Regional Climate Center (Cornell University), tableau des probabilités de Noël blanc dans le Nord-Est, compilation de Keith Eggleston (2004), Binghamton NY : 64 % de probabilité de ≥1 pouce de neige au sol le 25 décembre",
+    "periode": "1951-2003",
+    "disponible_le": "2004-12-01",
+    "classe_alternative": {
+     "frequence": 0.67,
+     "classe_de_reference": "jours de Noël (25 décembre) pour lesquels la profondeur de neige au sol rapportée à Binghamton, NY (station NWS BGM) est d'au moins 1 pouce",
+     "source": "NWS Binghamton, « Christmas Weather in Binghamton, NY », climatologie 1951-2023 [R1]",
+     "pourquoi_ecartee": "Source déjà utilisée par une autre estimation (NWS BGM 1951-2023) ; la consigne demande une source indépendante, et le NRCC fournit une compilation distincte (64 %)."
+    },
+    "ecart_critere": "identique : la classe compte exactement les 25 décembre avec profondeur de neige au sol ≥ 1 pouce à la station BGM, ce qui correspond au critère de résolution (valeur SNOW DEPTH du CLI du 25 décembre 2026 ≥ 1 pouce ; trace = NON)."
+   },
+   "programmation": {
+    "qui": "Le calendrier fixe la date du 25 décembre ; aucun acteur ne programme l'événement météorologique, mais l'échéance de résolution est imposée par la date.",
+    "engagement": "Date de résolution prévue : 2026-12-25, valeur CLI du NWS Binghamton (BGM)."
+   }
+  }
+ ],
+ "_reparations": [
+  "question « Le rapport CLI du NWS Binghamton (BGM) p » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Le rapport CLI du NWS Binghamton (BGM) pour le 25 décembre 2",
+  "rejet ajouté pour TRC@11 (candidate sans motif)",
+  "rejet ajouté pour CTR@11 (candidate sans motif)",
+  "rejet ajouté pour PER@11 (candidate sans motif)",
+  "rejet ajouté pour INC@11 (candidate sans motif)"
+ ]
+}

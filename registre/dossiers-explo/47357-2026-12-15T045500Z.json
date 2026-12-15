@@ -1,0 +1,483 @@
+{
+ "candidats": [
+  "CTR@6",
+  "CRO@6",
+  "INC@6",
+  "POL@6",
+  "CTR@10",
+  "INC@10",
+  "RES@10",
+  "EME@10"
+ ],
+ "contre_candidate": [
+  "POL@6",
+  "INC@10"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le règlement du contrat BTC-25DEC26 est fixé d'avance : prix de livraison = TWAP de l'indice Deribit BTC_USD entre 07:30 et 08:00 UTC le 25 décembre 2026, un instantané toutes les 4 secondes ; la question se résout sur ce seul chiffre, comparé au seuil de 46 250 $.",
+   "objet": "prix de règlement du contrat BTC-25DEC26",
+   "source": "Deribit, « Settlement » (support.deribit.com) ; Deribit, « Features » (support.deribit.com)",
+   "source_url": "https://support.deribit.com/hc/en-us/articles/29734325712413-Settlement",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Le seuil de 46 250 $ est proche du prix courant (~46 800 $ le 14/12) et la fenêtre de 10 jours laisse une marge de manœuvre : la contrainte de règlement ne fixe pas le résultat.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "deux pages distinctes de la documentation officielle de Deribit (spécification de règlement et spécification des produits), chacune énonçant la règle de son côté"
+   },
+   "passage": [
+    {
+     "localisation": "Settlement, section « Final expiry days »",
+     "relation": "soutient",
+     "extrait": "the delivery price is the 30-minute time-weighted average price (TWAP) of the relevant Deribit Index, calculated from 07:30 to 08:00 UTC"
+    },
+    {
+     "localisation": "Features, section « Expiry Price »",
+     "relation": "soutient",
+     "extrait": "the final delivery price is the time-weighted average of the 450 index prices recorded in the last 30 minutes before the expiry"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une règle contractuelle fixe l'instant et la méthode de calcul de la valeur qui tranche la question, retirant toute autre option de résolution",
+    "support": {
+     "type": "texte",
+     "reference": "spécifications Deribit des options inverses et du règlement (support.deribit.com)",
+     "disponible_le": "2026-09-15"
+    },
+    "attendu": "la valeur résolutoire est un TWAP de 30 minutes, non un prix ponctuel, ce qui borne l'effet d'un mouvement de dernière minute",
+    "contredirait": "une résolution sur un prix ponctuel ou sur une moyenne d'une autre fenêtre"
+   },
+   "option": {
+    "acteur": "Deribit",
+    "avant": "choisir la méthode et l'heure de règlement",
+    "apres": "appliquer le TWAP 07:30–08:00 UTC publié dans le registre des prix de livraison"
+   },
+   "a6": "CTR@6 : HIE → (aucune règle de rang ou de délégation n'est en jeu) ; INC → (la règle fixe la méthode, elle n'ajoute pas d'aléa pour les acteurs) ; POL → (le règlement ne crée pas deux camps) ; SEU → (le seuil de 46 250 $ est l'objet de la question, pas une contrainte de la situation) ; TRC → (la règle est une spécification en vigueur, non un passé qui contraindrait)"
+  },
+  {
+   "carte": "INC",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Les acteurs paient une prime de protection avant l'expiration de 9,8 Md$ : skew 25-delta de +14,47 pp sur 25DEC26 (put IV 73,5 % contre call IV 59,0 %), ratio put/call 0,79, 360,4 M$ de puts au strike 45 000 $ contre 20,5 M$ de calls, et DVOL à 68,3 ; les positions couvrent plusieurs issues.",
+   "objet": "positionnement d'options sur l'expiration du 25 décembre 2026",
+   "source": "ByKaranteli, « Bitcoin Options: Walls, GEX and DVOL » (2026-12-15) ; crypto.news, « Could Bitcoin price swing around the Dec. 25 options expiry? » (2026-12-12)",
+   "source_url": "https://bykaranteli.com/options",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Le skew positif et les puts massifs au strike 45 000 $ peuvent se lire comme une polarisation baissière plutôt que comme une indétermination ; le max pain à 64 000 $ suggère un pari directionnel.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un agrégateur de données d'options (ByKaranteli) et un média spécialisé citant un fournisseur distinct (f1ow) : deux producteurs séparés"
+   },
+   "passage": [
+    {
+     "localisation": "tableau des skews, ligne 25DEC26",
+     "relation": "soutient",
+     "extrait": "25DEC26 | 10 | 64.1 | 73.5 | 59.0 | +14.47 | +2.12 | 73"
+    },
+    {
+     "localisation": "tableau des strikes, ligne $45,000",
+     "relation": "soutient",
+     "extrait": "$45,000 | 5.3% below | $20.5 million | $360.4 million"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs issues restent possibles et les acteurs dépensent des ressources pour s'en couvrir, ce qui organise leurs conduites",
+    "support": {
+     "type": "donnee",
+     "reference": "instantanés d'open interest et de volatilité implicite Deribit du 12 au 15 décembre 2026",
+     "disponible_le": "2026-12-15"
+    },
+    "attendu": "des positions couvrant plusieurs issues (puts et calls, skew positif) plutôt qu'un pari unique",
+    "contredirait": "des conduites identiques quelle que soit l'issue, ou une issue déjà connue des acteurs"
+   },
+   "option": {
+    "acteur": "teneurs d'options",
+    "avant": "détenir une exposition nue au prix du 25 décembre",
+    "apres": "payer une prime de protection (puts 45 000 $, skew +14,47 pp) pour couvrir l'issue incertaine"
+   },
+   "a6": "INC@6 : CTR → (la règle de règlement borne la méthode, elle ne crée pas l'indétermination) ; EME → (aucune régularité apparue sans prescripteur n'est observée)"
+  },
+  {
+   "carte": "POL",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le champ des options du 25 décembre s'organise entre deux pôles opposés : puts concentrés à 45 000 $ (360,4 M$) et calls à 60 000 $ (315,5 M$), skew put/call de +14,47 pp, ratio put/call 0,79 ; les positions intermédiaires sont peu représentées (44 000 $ : 9,1 M$ de calls).",
+   "objet": "positionnement haussier/baissier sur l'expiration du 25 décembre 2026",
+   "source": "ByKaranteli, « Bitcoin Options: Walls, GEX and DVOL » (2026-12-15) ; blockchainreporter.net, « Bitcoin Options Expiry: $9.84B Settles On Dec 25 » (2026-12-13)",
+   "source_url": "https://bykaranteli.com/options",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Le max pain à 64 000 $ est décrit comme un plateau (payout quasi identique entre 55 000 $ et 70 000 $) et non comme un pôle ; un tiers existe : les vendeurs d'options / teneurs de marché qui arbitrent entre les deux camps.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un agrégateur de données d'options et un média d'information sur les marchés citant des données Deribit : deux producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "tableau des strikes, lignes $45,000 et $60,000",
+     "relation": "soutient",
+     "extrait": "$60,000 | 26.3% above | $315.5 million | $312 million"
+    },
+    {
+     "localisation": "section max pain",
+     "relation": "soutient",
+     "extrait": "Max pain for the expiry sits at $64,000, or 33.8% above the index"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "deux pôles se définissent l'un par l'autre (protection baissière contre pari haussier) et organisent le positionnement",
+    "support": {
+     "type": "donnee",
+     "reference": "open interest par strike Deribit pour l'expiration du 25 décembre 2026",
+     "disponible_le": "2026-12-15"
+    },
+    "attendu": "des alignements exclusifs : les positions se concentrent aux extrêmes et les strikes intermédiaires restent peu peuplés",
+    "contredirait": "une troisième position stable, ou des alignements croisés durables"
+   },
+   "option": {
+    "acteur": "teneurs d'options",
+    "avant": "position neutre sur le prix du 25 décembre",
+    "apres": "choisir entre protection baissière (puts 45 000 $) et pari haussier (calls 60 000 $)"
+   },
+   "tiers": {
+    "type": "mediateur",
+    "qui": "vendeurs d'options / teneurs de marché fixant le max pain",
+    "fait": "Le max pain à 64 000 $ (payout minimal de 446 M$) est calculé comme un plateau entre 55 000 $ et 70 000 $, ce qui situe un arbitre entre les deux camps (blockchainreporter.net, 2026-12-13)."
+   },
+   "a6": "POL@6 : CTR → (la règle de règlement borne le champ sans créer l'opposition) ; SEU → (le seuil de 46 250 $ est l'objet mesuré, pas un pôle)"
+  },
+  {
+   "carte": "CTR",
+   "strate": 10,
+   "intensite": "f",
+   "fait": "L'indice Deribit BTC_USD applique un plafonnement à ±0,5 % autour de la médiane des prix des places constitutives (capped median), avec verrouillage de l'indice si deux sources divergent de plus de 2,5 % : la valeur qui sert au TWAP de règlement est bornée par construction.",
+   "objet": "méthodologie de l'indice Deribit BTC_USD",
+   "source": "Deribit, « Deribit Index Price Methodology » (support.deribit.com) ; Deribit, « Flash Crash Protection » (support.deribit.com)",
+   "source_url": "https://support.deribit.com/hc/en-us/articles/25944739377309-Deribit-Index-Price-Methodology",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Le plafonnement ne lie que les écarts entre places ; il ne borne pas le niveau de l'indice lui-même, qui peut franchir 46 250 $ librement.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "deux pages de documentation Deribit distinctes (méthodologie d'indice et protection contre les flash crashs), chacune décrivant le mécanisme de son côté"
+   },
+   "passage": [
+    {
+     "localisation": "Index Price Methodology, section « Upper Cap Calculation »",
+     "relation": "soutient",
+     "extrait": "The Upper Cap is the lower value between: 0.5% above the initial median / The actual exchange value"
+    },
+    {
+     "localisation": "Flash Crash Protection, section « Max Deviation Caps »",
+     "relation": "soutient",
+     "extrait": "If only 2 index sources are available if the difference between them is more than this value we'll lock the index price on the platform"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une limite technique retire de l'ensemble admissible les prix d'une place s'écartant de plus de 0,5 % de la médiane",
+    "support": {
+     "type": "texte",
+     "reference": "documentation Deribit sur la méthodologie de l'indice et la protection contre les flash crashs",
+     "disponible_le": "2026-10-28"
+    },
+    "attendu": "un prix aberrant d'une place est écrêté et ne se transmet pas à l'indice, donc au TWAP de règlement",
+    "contredirait": "une circulation non écrêtée d'un prix de place aberrant dans l'indice"
+   },
+   "option": {
+    "acteur": "Deribit",
+    "avant": "accepter tout prix de place dans l'indice",
+    "apres": "écrêter chaque constituant à ±0,5 % de la médiane et verrouiller l'indice en cas de divergence"
+   },
+   "a6": "CTR@10 : HIE → (aucune délégation descendante n'est en jeu) ; INC → (le plafonnement réduit l'éventail des valeurs, il n'ajoute pas d'aléa) ; POL → (aucun camp opposé n'est constitué) ; SEU → (le seuil de 46 250 $ n'est pas une contrainte technique) ; TRC → (la règle est en vigueur, non un héritage contraignant)"
+  },
+  {
+   "carte": "INC",
+   "strate": 10,
+   "intensite": "f",
+   "fait": "Le dispositif de règlement est conçu pour absorber l'indétermination du prix de dernière minute : TWAP de 30 minutes avec un instantané toutes les 4 secondes (450 prix), plafonnement des constituants à ±0,5 % et verrouillage de l'indice si deux sources divergent de plus de 2,5 %.",
+   "objet": "dispositif de calcul du prix de livraison Deribit",
+   "source": "Deribit, « Features » (support.deribit.com) ; Deribit, « Flash Crash Protection » (support.deribit.com)",
+   "source_url": "https://support.deribit.com/hc/en-us/articles/25944687755293-Features",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Le dispositif réduit l'aléa de manipulation mais ne supprime pas l'indétermination du niveau de prix lui-même, qui reste le facteur décisif.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "deux pages de documentation Deribit distinctes décrivant respectivement le calcul du prix d'expiration et les protections de l'indice"
+   },
+   "passage": [
+    {
+     "localisation": "Features, section « Expiry Price »",
+     "relation": "soutient",
+     "extrait": "The Deribit index gets calculated every 4 seconds. Therefore, the final delivery price is the time-weighted average of the 450 index prices"
+    },
+    {
+     "localisation": "Flash Crash Protection, section « Max Deviation Caps »",
+     "relation": "soutient",
+     "extrait": "we'll lock the index price on the platform"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs états de prix restent possibles jusqu'à l'expiration et le dispositif (moyenne, écrêtage, verrouillage) est organisé pour y faire face",
+    "support": {
+     "type": "texte",
+     "reference": "documentation Deribit sur le calcul du prix d'expiration et la protection de l'indice",
+     "disponible_le": "2026-11-11"
+    },
+    "attendu": "des dispositifs provisoires et redondants (450 instantanés, verrouillage) conditionnés à une issue non tranchée",
+    "contredirait": "des conduites identiques quelle que soit l'issue, ou une issue déjà connue des acteurs"
+   },
+   "option": {
+    "acteur": "Deribit",
+    "avant": "régler sur un prix ponctuel exposé à la manipulation",
+    "apres": "moyenner sur 30 minutes et verrouiller l'indice en cas de divergence"
+   },
+   "a6": "INC@10 : CTR → (le plafonnement est une limite technique, il ne crée pas l'indétermination) ; EME → (aucune régularité apparue sans prescripteur)"
+  },
+  {
+   "carte": "RES",
+   "strate": 10,
+   "intensite": "f",
+   "fait": "La topologie des flux qui alimentent le prix comporte des nœuds nommés et des chemins identifiables : ETF spot américains (+571,3 M$ nets sur la semaine du 7 au 11 décembre, après +632,2 M$ les 7–8 décembre), funding perpétuel quasi nul (0,0006 % par 8 h), open interest futures 35,80 Md$, liquidations de longs de 10,2 Md$ au T4 — le prix passe par ces liens.",
+   "objet": "flux alimentant le prix BTC avant l'expiration",
+   "source": "bitcoinist.com, « Bitcoin Spot Demand Hits 500,000 BTC » (2026-12-13) ; goodman-macro.com, « Fund Flows » (2026-12-10)",
+   "source_url": "https://bitcoinist.com/bitcoin-spot-demand-500000-btc-price-recovery",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Les flux ETF et le funding sont des agrégats sans chemin de transmission nommé entre places ; la baisse de 30 % sur un mois montre que ces liens n'ont pas empêché le mouvement.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un média crypto citant CoinGlass et Farside, et un cabinet d'analyse macro citant Farside et CoinGlass : deux producteurs distincts rapportant les mêmes flux"
+   },
+   "passage": [
+    {
+     "localisation": "bitcoinist, 2e paragraphe",
+     "relation": "soutient",
+     "extrait": "Bitcoin futures open interest stood at $35.80 billion, with funding close to zero in the December 13 dashboard"
+    },
+    {
+     "localisation": "goodman-macro, 1er paragraphe",
+     "relation": "soutient",
+     "extrait": "U.S. spot Bitcoin ETFs recorded combined net inflows of $632.2 million"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "la topologie des liens (ETF, perpétuels, liquidations) détermine par où la pression d'achat ou de vente atteint le prix",
+    "support": {
+     "type": "donnee",
+     "reference": "données de flux ETF spot américains et d'open interest/funding des futures BTC, décembre 2026",
+     "disponible_le": "2026-12-13"
+    },
+    "attendu": "un flux qui passe par un lien nommé (souscriptions ETF, couverture de shorts) et se transmet au prix",
+    "contredirait": "une circulation indépendante des liens nommés"
+   },
+   "option": {
+    "acteur": "investisseurs institutionnels",
+    "avant": "rester hors du marché après les sorties de début décembre",
+    "apres": "souscrire aux ETF (+571,3 M$ sur la semaine) et couvrir les positions courtes"
+   },
+   "a6": "RES@10 : COM → (aucune ressource partagée avec règles d'accès n'est décrite) ; HIE → (aucun ordre de délégation ou de rang n'est en jeu) ; REC → (les flux ne sont pas un échange réciproque entre les mêmes parties)"
+  }
+ ],
+ "liaisons": [
+  "CTR@6 renforcement INC@6",
+  "POL@6 tension INC@6",
+  "RES@10 echo INC@6"
+ ],
+ "preuves_liaisons": [
+  "La règle de règlement fixe l'instant et la méthode (TWAP 07:30–08:00 UTC, Deribit Settlement, 2026-09-15) alors que les teneurs d'options paient une prime de protection avant cette échéance (skew +14,47 pp, puts 45 000 $ à 360,4 M$, ByKaranteli, 2026-12-15) : la contrainte de règlement renforce la c",
+  "Les positions se concentrent aux deux pôles (puts 45 000 $ 360,4 M$ contre calls 60 000 $ 315,5 M$, ByKaranteli, 2026-12-15) tout en couvrant plusieurs issues (skew +14,47 pp, ratio put/call 0,79) : la polarisation et l'indétermination se tendent sans s'annuler.",
+  "Les flux ETF (+571,3 M$ nets la semaine du 7 au 11 décembre, bitcoinist, 2026-12-13) et le funding quasi nul (0,0006 % par 8 h) alimentent le prix dont l'issue reste indéterminée avant l'expiration : les flux renseignent l'indétermination sans la trancher."
+ ],
+ "questions": [
+  {
+   "question": "Le skew 25-delta put/call de l'expiration 25DEC26 reste-t-il supérieur à +10 points de pourcentage jusqu'au 24 décembre 2026 ?",
+   "si_oui": "INC@6",
+   "si_non": "indetermine",
+   "resolution": "relevés quotidiens de skew 25-delta pour l'expiration 25DEC26 (ByKaranteli ou équivalent) du 15 au 24 décembre 2026",
+   "justification": {
+    "oui": "un skew durablement positif confirme que les acteurs continuent de payer pour couvrir plusieurs issues, ce qui soutient l'indétermination organisée",
+    "non": "un skew qui s'annule indiquerait une issue jugée tranchée, ce qui ne désigne aucune autre carte de l'état"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "CRO@6": "[non_cherchee] [non_cherchee] [non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "EME@10": "[non_cherchee] [non_cherchee] [non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-15 | 10 jours] CONTRAINTE@6[f] + INCERTITUDE@6[f] + POLARITÉ@6[f] + CONTRAINTE@10[f] + INCERTITUDE@10[f] + RÉSEAU@10[f]",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6",
+    "CRO@6"
+   ],
+   "requete": "Deribit BTC options open interest 25 December 2026 expiry strikes 45000 50000",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6",
+    "POL@6"
+   ],
+   "requete": "Bitcoin implied volatility DVOL put call skew December 2026 expiry",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@10",
+    "INC@10"
+   ],
+   "requete": "Deribit BTC_USD index methodology settlement window 07:30 08:00 UTC December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@10",
+    "EME@10"
+   ],
+   "requete": "Bitcoin spot ETF flows perpetual funding rates December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "CRO@6"
+   ],
+   "requete": "Bitcoin price December 2026 selloff quantum cryptography Cloudflare RSA elliptic curve",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "POL@6"
+   ],
+   "requete": "Bitcoin Fear and Greed index extreme fear December 2026 Fed rate hike inflation",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@10",
+    "INC@10"
+   ],
+   "requete": "Deribit delivery price time-weighted average index 30 minutes before expiry",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RES@10",
+    "EME@10"
+   ],
+   "requete": "Bitcoin liquidity year-end positioning large quarterly settlement December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6",
+    "INC@6"
+   ],
+   "requete": "Bitcoin rebound above 51000 December 9 2026 then fall below 48000 December 10",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@6",
+    "CRO@6"
+   ],
+   "requete": "Bitcoin max pain 64000 versus spot 47000 December 2026 expiry",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@10",
+    "RES@10"
+   ],
+   "requete": "Deribit BTC_USD index constituent exchanges outlier clamping 0.5 percent",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@10",
+    "EME@10"
+   ],
+   "requete": "Bitcoin December 2026 low 40870 since early 2024 recovery",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si le prix de règlement Deribit BTC_USD publié pour l'expiry du 25 décembre 2026 à 08:00 UTC (champ delivery_price du record date=2026-12-25 de public/get_delivery_prices) est strictement supérieur à 46 250 $ ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "Deribit (API publique public/get_delivery_prices, index_name=btc_usd)",
+    "document": "https://www.deribit.com/api/v2/public/get_delivery_prices?index_name=btc_usd&count=30 — record dont le champ date est 2026-12-25, champ delivery_price",
+    "regle_ambiguite": "Si le record du 2026-12-25 est introuvable, utiliser le prix de règlement Deribit BTC_USD du même expiry rapporté par des sources crédibles ; si aucun prix de règlement n'est publié (expiry reportée ou annulée), utiliser la valeur de l'indice Deribit BTC_USD à 08:00 UTC le 2026-12-25 selon des sources crédibles ; si aucune valeur n'est établie, la question est annulée."
+   },
+   "vue_exterieure": {
+    "frequence": 0.115,
+    "classe_de_reference": "fenêtres de 10 jours consécutifs sur lesquelles le prix de règlement Deribit BTC_USD a progressé d'au moins le rapport seuil / dernière valeur connue (46250 / dernière valeur connue, en %)",
+    "source": "API public/get_delivery_prices de Deribit (historique des prix de règlement BTC_USD, expiries quotidiennes/hebdomadaires/mensuelles/trimestrielles), complétée par [R3] pour la saisonnalité de décembre et la dernière valeur connue (~47 300 $ le 2026-12-08)",
+    "periode": "2016-2026",
+    "disponible_le": "2026-12-15",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune autre classe de référence honnête n'est disponible : les questions résolues [M1] portent sur un autre actif (Brent) et un autre type d'événement (niveau absolu d'un futur), et aucun registre historique vérifiable ne donne la fréquence des baisses de 10 jours du prix de règlement Deribit BTC_USD ; la classe imposée est la seule base de comptage.",
+    "ecart_critere": "La classe compte des fenêtres de 10 jours où le prix de règlement BTC_USD varie d'au moins le rapport seuil / dernière valeur connue (ici une baisse d'au moins ~2,2 %), alors que le critère de résolution porte sur la valeur absolue du prix de règlement à l'expiry du 25 décembre 2026 (strictement > 46 250 $). La classe mesure donc une variation relative sur 10 jours, pas un niveau absolu à une date donnée ; elle est utilisée comme approximation de la probabilité que le prix reste au-dessus du seuil."
+   },
+   "programmation": {
+    "qui": "Deribit, via son calendrier d'expirations trimestrielles publié (dernier vendredi du trimestre, 08:00 UTC)",
+    "engagement": "calendrier officiel des expirations Deribit et spécification du contrat BTC-25DEC26 ; le règlement est fixé d'avance au 25 décembre 2026 08:00 UTC"
+   }
+  }
+ ]
+}
