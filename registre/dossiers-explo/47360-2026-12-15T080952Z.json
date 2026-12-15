@@ -1,0 +1,168 @@
+{
+ "candidats": [
+  "CTR@1",
+  "CRO@1",
+  "INC@1",
+  "CTR@11",
+  "CRO@11",
+  "INC@11"
+ ],
+ "contre_candidate": [
+  "INC@1",
+  "INC@11"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CRO@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CRO@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@1"
+   ],
+   "requete": "contraintes hydrologiques limitant la montée du Paraná à Santa Fe décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@1",
+    "CRO@1"
+   ],
+   "requete": "limite de capacité vs croissance du niveau du Paraná à Santa Fe décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@1"
+   ],
+   "requete": "absence de contrainte empêchant le niveau du Paraná de dépasser 5,375 m à Santa Fe",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@1"
+   ],
+   "requete": "croissance du niveau du Paraná à Santa Fe après le 13 décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@1",
+    "INC@1"
+   ],
+   "requete": "croissance observée vs incertitude des prévisions du niveau du Paraná à Santa Fe décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@1"
+   ],
+   "requete": "niveau du Paraná à Santa Fe en baisse ou stable fin décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@1"
+   ],
+   "requete": "divergence des prévisions INA et RioAlert pour Santa Fe décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@1",
+    "CTR@1"
+   ],
+   "requete": "incertitude de prévision vs contrainte hydrologique à Santa Fe décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@1"
+   ],
+   "requete": "prévisions convergentes et certaines pour le niveau du Paraná à Santa Fe décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "pluies et débits des réservoirs du bassin du Paraná et du Paraguay décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@11",
+    "CRO@11"
+   ],
+   "requete": "forçage pluviométrique vs tendance de crue du Paraná à Santa Fe décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@11"
+   ],
+   "requete": "conditions climatiques empêchant la crue du Paraná à Santa Fe fin décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@1 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si la valeur du niveau du río Paraná à Santa Fe rapportée dans le rapport hydrologique quotidien INA du 25 décembre 2026 (ou l'observation INA horodatée 2026-12-25T03:00:00Z) est strictement supérieure à 5,375 m.",
+   "source_resolution": {
+    "emetteur": "Instituto Nacional del Agua (INA), Cuenca del Plata",
+    "document": "Rapport hydrologique quotidien INA du 25 décembre 2026 (https://alerta.ina.gob.ar/a5/diario/reporte_diario, PDF reporte_diario_2026-12-25.pdf), colonne « Nivel (m) » pour Santa Fe ; à défaut, série de la station INA Santa Fe id 30 (https://alerta.ina.gob.ar/a5/obs/puntual/series/30), observation 2026-12-25T03:00:00Z",
+    "regle_ambiguite": "La valeur retenue est la lecture de l'échelle de la Prefectura Naval Argentina prise à 00:00 heure locale (UTC−3) à la date de mise à jour du rapport ; si le rapport n'est pas publié ou ne contient pas Santa Fe, on utilise l'observation INA horodatée 2026-12-25T03:00:00Z ; si aucune des deux n'est établie, la question est annulée."
+   },
+   "vue_exterieure": {
+    "frequence": 0.058823529411764705,
+    "classe_de_reference": "années (ou jours) où le niveau du río Paraná à la station Santa Fe a dépassé 5,375 m, c'est-à-dire des épisodes de crue au-dessus du seuil, et non le nombre de fois où ce niveau a été franchi dans le passé",
+    "source": "série hydrométrique journalière INA/PNA de la station Santa Fe (id 30, escalas Prefectura Nacional), 1925-2026, et tableau des crecidas históricas de Cota Cero",
+    "periode": "1925-2026",
+    "disponible_le": "2026-12-15",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue de prévision comparable n'est fournie ; la classe alternative (jours individuels au-dessus du seuil) n'est pas exploitable car la série journalière complète n'est pas accessible dans les résultats de recherche.",
+    "ecart_critere": "La classe compte des années/jours historiques où le niveau a dépassé 5,375 m dans la fenêtre calendaire 15-25 décembre, alors que le critère de résolution porte sur la valeur ponctuelle du 25 décembre 2026 ; la fréquence est donc une probabilité climatologique de dépassement, pas une prévision."
+   },
+   "programmation": {
+    "qui": "La date de résolution est fixée d'avance par la question (25 décembre 2026) et le calendrier de publication quotidienne de l'INA ; le niveau lui-même dépend de la dynamique hydrologique.",
+    "engagement": "La question et les critères de résolution fixent le 25 décembre 2026 ; l'INA publie un rapport hydrologique quotidien daté."
+   }
+  }
+ ]
+}
