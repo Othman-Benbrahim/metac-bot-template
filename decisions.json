@@ -273,6 +273,14 @@
    "etat": "fait",
    "fait": "suivi_continu.py : pari contre « l'écart moyen vaut au moins m » (Waudby-Smith et Ramdas), rejet et borne haute valables même en regardant après chaque donnée, pour les PROCHAINS préenregistrements ; puissance_bancs.py (simulation, registre/puissance-bancs.json) : avec un écart-type réaliste de 0,15 à 0,19 par question, 100 questions ne montrent un écart de Brier de 0,01 que dans 7 % des cas (0,02 : 27 %) ; il faudrait environ 3 000 questions pour 0,01 et 470 à 1 000 pour 0,02 ; le suivi continu coûte de la puissance sur de petits échantillons ; le verdict 2 du banc des dossiers (taux de base contre 0,25 à 50 questions) est atteint dans 94 à 98 % des cas, donc peu exigeant ; aucun banc lancé n'est modifié. Trouvé en préparant : le banc des dossiers n'avait aucune candidate depuis le 13/12 (chaque dossier réécrit prenait la date du jour, donc jamais « antérieur » à une question) ; corrigé : copie datée de l'état des dossiers chaque jour (privée, 30 jours), le banc lit l'état du dernier jour avant la création de la question",
    "reste": "premiers candidats du banc des dossiers attendus pour les questions créées à partir du 16/12 ; utiliser ces chiffres pour dimensionner les prochains préenregistrements"
+  },
+  {
+   "date": "2026-12-15",
+   "sujet": "Banc des dossiers : verdict 1 à 250 questions (barre 0,03)",
+   "source": "conversation du 15/12, 11 h 08 (« Oui, bon on fait ça pour tester »)",
+   "etat": "fait",
+   "fait": "amendement de dossiers-possibles.md avant toute prévision : verdict 1 dès 250 questions résolues, B gagne si la borne haute de l'intervalle à 95 % de (Brier B − Brier A) est sous 0 (≈ 84 % de chances de voir un vrai gain de 0,03) ; un « non » se lit « gain probablement inférieur à 0,03, pas assez utile » ; verdict 2 inchangé ; coût nul (modèle local)",
+   "reste": "verdict 1 dans plusieurs mois (rythme : quelques questions Manifold par jour avec dossier, résolutions lointaines)"
   }
  ]
 }

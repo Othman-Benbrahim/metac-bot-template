@@ -118,11 +118,11 @@ def test_prevoir_scelle(tmp_path, monkeypatch):
 def test_issue_et_mesure():
     assert bd.issue({"isResolved": True, "resolution": "YES", "probability": 0.9}) == 1
     assert bd.issue({"isResolved": True, "resolution": "CANCEL"}) is None and bd.issue({"isResolved": False}) is None
-    prev = [{"id": str(i), "A": 0.5, "B": 0.9, "C": 0.8 if i < 60 else None} for i in range(120)]
-    res = [{"id": str(i), "issue": 1} for i in range(120)]
+    prev = [{"id": str(i), "A": 0.5, "B": 0.9, "C": 0.8 if i < 60 else None} for i in range(260)]
+    res = [{"id": str(i), "issue": 1} for i in range(260)]
     m = bd.mesurer(prev, res)
     assert m["verdict_1"]["B_gagne"] and m["verdict_2"]["C_gagne"] and m["verdict_2"]["n"] == 60
-    assert bd.mesurer(prev[:50], res)["verdict_1"]["pret"] is False
+    assert bd.mesurer(prev[:120], res)["verdict_1"]["pret"] is False      # 250 questions depuis le 15/12
 
 
 def test_angles_morts_decouverte():

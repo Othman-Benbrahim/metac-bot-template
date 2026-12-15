@@ -25,7 +25,9 @@ DOSSIER = Path("registre") / "banc-dossiers"
 PREV, RES = DOSSIER / "previsions.jsonl", DOSSIER / "resolutions.jsonl"
 DEBUT, MAX_PAR_JOUR, FRAICHEUR, MAX_ISSUES = "2026-12-14", 15, 3, 60
 MARCHE = "https://api.manifold.markets/v0/market/"
-N_B, N_C, ECART_B, ECART_C, TIRAGES, GRAINE = 100, 50, 0.01, 0.02, 2000, 20261213
+# 2026-12-15 (amendement validé par l'auteur, 11 h 08, avant toute prévision) : verdict 1 à 250 questions, B gagne si la
+# borne haute est sous 0 (environ 84 % de chances de voir un vrai gain de 0,03 ; 100 questions n'en voyaient que 7 à 27 %)
+N_B, N_C, ECART_C, TIRAGES, GRAINE = 250, 50, 0.02, 2000, 20261213
 
 
 def _jsonl(f: Path) -> list[dict]:
@@ -182,7 +184,7 @@ def mesurer(prev: list[dict], res: list[dict]) -> dict:
         e = [(x["B"] - issues[x["id"]]) ** 2 - (x["A"] - issues[x["id"]]) ** 2 for x in P]
         m, lo, hi = _intervalle(e)
         out["verdict_1"] = {"n": len(P), "ecart_brier_B_moins_A": round(m, 4), "intervalle_95": [round(lo, 4), round(hi, 4)],
-                            "B_gagne": m <= -ECART_B and hi < 0}
+                            "B_gagne": hi < 0}
     else:
         out["verdict_1"] = {"pret": False, "n": len(P), "il_faut": N_B}
     PC = [x for x in P if x.get("C") is not None]

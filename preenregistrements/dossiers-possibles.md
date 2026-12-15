@@ -40,3 +40,14 @@ Gemini gratuit seulement, au plus 30 appels par jour. Rien ne touche Metaculus n
 A et B ne sont plus faites par Gemini mais par le modèle local du serveur, Qwen3 4B Instruct 2507 en Q4_0
 (modeles_locaux.py, « ecrivain »), lancé le temps du passage puis arrêté. Aucune prévision n'avait été scellée (banc
 suspendu le soir même). Tout le reste est inchangé.
+
+## Amendement du 2026-12-15, 11 h 08, avant toute prévision (validé par l'auteur : « Oui, bon on fait ça pour tester »)
+Le banc n'a encore fait aucune prévision (panne de date des dossiers, corrigée le 15/12) : rien n'a été vu.
+Une simulation (puissance_bancs.py, registre/puissance-bancs.json) montre qu'avec 100 questions le verdict n°1 ne voit un
+vrai gain de 0,01 que dans 7 % des cas, et de 0,02 que dans 27 % : un « non » n'aurait presque rien appris.
+- **Verdict n°1 (remplace l'ancien)** : dès **250** questions résolues. B gagne si la borne haute de l'intervalle à 95 %
+  de (Brier B − Brier A) est sous 0 (même rééchantillonnage, 2 000 tirages, graine 20261213). Avec un écart-type de 0,16
+  à 0,19 par question, ce test a environ 84 % de chances de voir un vrai gain de 0,03, la barre retenue par l'auteur
+  (gain franc, environ 15 % d'erreur en moins). Lecture d'un « non » : le gain des dossiers est probablement inférieur
+  à 0,03, donc pas assez utile pour entrer dans le bot.
+- Verdict n°2 inchangé (50 questions ; jugé peu exigeant par la même simulation : atteint dans 94 à 98 % des cas).
