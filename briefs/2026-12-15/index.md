@@ -21,3 +21,8 @@
 - [north-korea-blames-us-south-korea-japan-for-nuclear-posture](north-korea-blames-us-south-korea-japan-for-nuclear-posture.md) (telephone/Qwen3-14B-Q4_0)
 - [us-congress-passes-bill-to-lift-ban-on-supersonic-air-travel](us-congress-passes-bill-to-lift-ban-on-supersonic-air-travel.md) (telephone/Qwen3-14B-Q4_0)
 - [tariffs-vs-open-trade-trump-xi-set-out-competing-visions-bef](tariffs-vs-open-trade-trump-xi-set-out-competing-visions-bef.md) (telephone/Qwen3-14B-Q4_0)
+- [not-all-russian-tourists-are-spies-italian-foreign-minister](not-all-russian-tourists-are-spies-italian-foreign-minister.md) (telephone/Qwen3-14B-Q4_0)
+- [russia-to-ban-ads-on-telegram-and-youtube-starting-in-2027-b](russia-to-ban-ads-on-telegram-and-youtube-starting-in-2027-b.md) (telephone/Qwen3-14B-Q4_0)
+- [moscow-man-fined-for-discrediting-the-army-with-a-poop-emoji](moscow-man-fined-for-discrediting-the-army-with-a-poop-emoji.md) (telephone/Qwen3-14B-Q4_0)
+- [putin-tells-g20-the-war-in-ukraine-is-not-an-illegal-invasio](putin-tells-g20-the-war-in-ukraine-is-not-an-illegal-invasio.md) (telephone/Qwen3-14B-Q4_0)
+- [ppp-meets-opposition-leaders-extends-invitation-to-join-elec](ppp-meets-opposition-leaders-extends-invitation-to-join-elec.md) (telephone/Qwen3-14B-Q4_0)
