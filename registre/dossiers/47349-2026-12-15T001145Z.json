@@ -1,0 +1,254 @@
+{
+ "candidats": [
+  "CTR@11",
+  "SEU@11",
+  "TRC@11"
+ ],
+ "contre_candidate": [
+  "TRC@11"
+ ],
+ "mots": [
+  {
+   "carte": "TRC",
+   "strate": 11,
+   "intensite": "f",
+   "fait": "Des exemples historiques montrent que des stations (Twin Cities / MSP) avec 0 ou trace début décembre ont néanmoins mesuré >=1\" au sol le 25 décembre dans plusieurs années ; un article listant Déc 1 et Déc 25 pour des années (ex. 2016: 0 → 4\" ; 2013: 0 → 9\" ; 2012: 0 → 1\" etc.) illustre cette dépendance au chemin.",
+   "objet": "historique de la profondeur de neige au sol (MSP) reliant l'état début décembre au 25 décembre",
+   "source": "MPR News — 'Mild temps through Sunday; sharply colder next week' (2017-11-30) ; Minnesota DNR — 'Historical Chances of a \"White Christmas\"' (site) ;",
+   "source_url": "https://mprnews.org/story/2017/11/30/mild-temps-through-sunday-sharply-colder-next-week",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Rapports récents (déc. 2026) indiquent un automne exceptionnellement chaud et l'absence de neige mesurable au sol jusqu'à début décembre, avec des bulletins (CBS/CNN/WCCO) notant une probabilité très réduite de voir un manteau d'1\" au 25 déc cette année-là.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "MPR News (analyse/compilation historique) ; Minnesota DNR (synthèse climatologique officielle) : deux producteurs distincts et indépendants"
+   },
+   "passage": [
+    {
+     "localisation": "MPR News, tableau comparatif Dec 1 vs Dec 25 (article 2017-11-30)",
+     "relation": "soutient",
+     "extrait": "I looked at the past 12 years of December 1 and December 25 snow depths ... 2016 0 → 4 inches ; 2013 0 → 9 ; 2012 0 → 1 ..."
+    },
+    {
+     "localisation": "Minnesota DNR, 'Historical Chances of a \"White Christmas\"' (page historique)",
+     "relation": "soutient",
+     "extrait": "In 124 years of snow depth measurements in Twin Cities, a white Christmas happens about 71% of the time."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "la profondeur de neige au sol le 25 déc dépend à la fois du passif saisonnier (quantité précédemment accumulée) et d'événements synoptiques tardifs ; des chutes significatives tardives peuvent créer >=1\" malgré un début de saison sans neige.",
+    "support": {
+     "type": "texte",
+     "reference": "MPR News (2017-11-30) ; Minnesota DNR (historical white Christmas summary)",
+     "disponible_le": "2026-12-15"
+    },
+    "attendu": "la présence d'exemples datés montrant des années avec faible accumulation initiale mais >=1\" au 25 déc ; ces cas suffisent à montrer dépendance au chemin (TRACE).",
+    "contredirait": "une série complète montrant qu'aucune année avec zéro début décembre n'a jamais abouti à >=1\" au 25 déc (ce qui n'est pas le cas)."
+   },
+   "option": {
+    "acteur": "observateurs/climatologues",
+    "avant": "interpréter le 25 déc principalement à partir de l'accumulation précoce",
+    "apres": "prendre en compte les possibles gros événements synoptiques tardifs qui peuvent modifier l'état au sol"
+   },
+   "contre_observation_reference": "CBS News Minnesota — 'Minnesota's white Christmas hopes hang on the \"slimmest of opportunities\"' (2026-12-07) ; WCCO/Audacy reports (Dec 2026) sur l'absence de neige mesurable et le faible signe d'un basculement de régime.",
+   "portee_contre_observation": "marginale"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Le produit CLI final du NWS Twin Cities pour la date 25 décembre 2026 indiquera-t-il une valeur 'SNOW DEPTH' >= 1 inch pour Minneapolis–St. Paul International Airport (MSP) ?",
+   "si_oui": "TRC@11",
+   "si_non": "CTR@11",
+   "resolution": "La lecture du produit CLI (publication finale/CLI ou CLIMSP archivé) pour la date 2026-12-25 : la ligne 'SNOW DEPTH' telle que publiée par NWS Twin Cities (site product.php?site=NWS&issuedby=MSP&product=CLI) ou, si indisponible, la copie archivée CLIMSP sur l'Iowa Environmental Mesonet (mesonet.agron.iastate.edu/wx/afos/list.phtml?pil=CLIMSP) résoudra la question.",
+   "justification": {
+    "oui": "Un 'SNOW DEPTH' >=1\" montre qu'un événement synoptique tardif ou une accumulation suffisante a produit l'épaisseur au moment de mesure — cela corrobore l'idée de dépendance au chemin (TRC) où un manque précoce peut être compensé par une chute tardive.",
+    "non": "L'absence d'au moins 1\" (valeur 0 ou T/trace) indiquerait que le régime chaud/absence de neige a effectivement empêché l'installation d'un manteau d'1\", ce qui fonctionnerait comme une contrainte opérationnelle de fait (CTR) pour cette date."
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "CTR@11": "[non_cherchee] [non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "SEU@11": "[non_cherchee] [non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "CTR@11": "non_cherchee",
+  "SEU@11": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-15 | 11 jours] TRACE·MÉMOIRE@11[f]",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "bilan cumulatif des chutes de neige à Minneapolis–St. Paul International Airport (MSP) jusqu'au 11 décembre 2026 vs normale climatologique (inches)",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "historical influence of late-season warm temperature anomalies versus synoptic snowfall events on Dec 25 snow depth at MSP (cases and outcomes)",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "années où MSP avait presque zéro neige début décembre mais a quand même enregistré >=1 inch snow depth on Dec 25 (examples)",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "SEU@11"
+   ],
+   "requete": "latest dates for first measurable snowfall and first 1-inch snow depth at Minneapolis–St. Paul (historical series, e.g. latest first measurable/first-1-inch dates)",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "SEU@11"
+   ],
+   "requete": "compare years with first 1-inch on or after Dec 24 versus earlier first 1-inch: outcomes for Dec 25 snow depth at MSP",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "SEU@11"
+   ],
+   "requete": "existence d'années où la première accumulation d'1 pouce s'est produite après le 25 décembre mais où le 25 décembre avait >=1 inch (MSP) — chercher contradictions dans les séries",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@11"
+   ],
+   "requete": "relation historique entre nombre de jours sans neige mesurable avant une date de décembre (p. ex. depuis la dernière neige mesurable au 11 déc) et la profondeur de neige le 25 décembre à MSP",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@11"
+   ],
+   "requete": "quelle influence a davantage sur Dec 25 snow depth at MSP: prior-season snowpack/path dependence (long snow-free spell) versus immediate synoptic snowfall in the week before Dec 25?",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@11"
+   ],
+   "requete": "cas historiques où une longue période sans neige en novembre/décembre a été suivie d'une forte chute de neige produisant >=1 inch le 25 décembre (fréquence et exemples)",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@11",
+    "SEU@11"
+   ],
+   "requete": "which predicts Dec 25 snow at MSP better historically: cumulative season-to-date snowfall deficit by early December, or timing of first 1-inch snow in the season?",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@11",
+    "TRC@11"
+   ],
+   "requete": "which is the stronger predictor of a white Christmas at MSP: season-to-date snowfall shortfall through early December, or days-since-last-measurable-snow (path dependence)?",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "SEU@11",
+    "TRC@11"
+   ],
+   "requete": "compare predictive power for Dec 25 snow at MSP: lateness of first measurable/first-1-inch snowfall versus existence of a prolonged snow-free spell into December",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "PÉRIODICITÉ@11 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "Le résultat officiel sera OUI si le rapport CLI du NWS Twin Cities pour la date 25 décembre 2026 indique SNOW DEPTH ≥ 1 inch, sinon NO.",
+   "source_resolution": {
+    "emetteur": "National Weather Service (NWS) Twin Cities (MSP)",
+    "document": "Twin Cities MN Daily Climate Report (CLI) pour la date du 25 décembre 2026 (dernière émission disponible, y compris toute correction)",
+    "regle_ambiguite": "SNOW DEPTH est reporté en pouces entiers dans le CLI; une valeur ≥ 1 => OUI; 0 ou 'T' (trace) ou absence de donnée => NO. Utiliser l'émission CLI finale (publiée tôt le 26 déc. 2026, heure locale) ou, si indisponible, l'archive CLIMSP (Iowa Environmental Mesonet)."
+   },
+   "vue_exterieure": {
+    "frequence": 0.7441860465116279,
+    "classe_de_reference": "{\n \"classe_de_reference\": \"Observations quotidiennes de 'SNOW DEPTH' pour la date du 25 décembre au site Minneapolis–St. Paul International Airport (MSP) — chaque observation annuelle du rapport climatique quotidien (CLI) pour le 25 décembre constitue un cas potentiel.\",\n \"unite\": \"Un cas = un rapport CLI du 25 décembre d'une année où la valeur SNOW DEPTH est ≥ 1.0 inch. Ne sont pas des cas : SNOW DEPTH = 0, 'trace' ou absence de donnée pour ce jour.\",\n \"population\": \"L'ensemble des années de la série historique disponible pour la station MSP pour lesquelles le SNOW DEPTH du 25 décembre a été reporté (chaque 25 décembre avec un rapport CLI disponible forme le dénominateur).\",\n \"periode\": \"1938-2025\",\n \"mise_a_l_echelle\": \"Pas de mise à l'échelle temporelle requise : chaque année fournit une seule observation indépendante pour le 25 décembre. Pour estimer la probabilité pour la fenêtre cible on calcule simplement (nombre d'années avec SNOW DEPTH ≥ 1.0 in) / (nombre d'années avec SNOW DEPTH reporté) sur la période choisie; la fenêtre de prévision de 11 jours n'affecte pas ce comptage historique du 25 décembre.\",\n \"sources_visees\": \"[R1], [R2], [R3], registre : NWS Twin Cities Daily Climate Report (CLI) archive et produit CLIMSP (Iowa Environmental Mesonet)\"\n}",
+    "source": "White Christmas in Minneapolis, MN: Chance and Past Years — weatheroddsbycity.com (compilation/summary of MSP CLI/CLIMSP historical reports)",
+    "periode": "1938-2025",
+    "disponible_le": "2026-12-15",
+    "classe_alternative": {
+     "frequence": 0.736,
+     "classe_de_reference": "Probabilité climatologique (normales 1991–2020) que le 25 décembre ait ≥1 in de couverture neigeuse au site Minneapolis/St Paul Intl (station MSP), exprimée comme la part de jours 25 déc. avec ≥1 in sur 1991–2020.",
+     "source": "NOAA NCEI U.S. Climate Normals 1991–2020 (rapport résumé via Earthmapped / NOAA products)",
+     "pourquoi_ecartee": "Période différente (1991–2020 vs exigé 1938–2025) et méthode fondée sur normales climatiques plutôt que sur le comptage annuel direct spécifié dans la classe de référence imposée; pour respecter la classe_de_reference imposée on préfère le comptage 1938–2025."
+    },
+    "motif_sans_alternative": "",
+    "ecart_critere": "identique : R1 compte pour la station MSP le nombre d'années où SNOW DEPTH ≥ 1.0 in le 25 décembre sur la période 1938–2025, ce qui correspond exactement à la classe de référence imposée."
+   },
+   "programmation": {
+    "qui": "processus atmosphériques (météo) ; enregistrement et validation par le National Weather Service (bureau Twin Cities) via le produit CLI (CLIMSP)",
+    "engagement": "le NWS publie et finalise quotidiennement le rapport climatique CLI pour la date du 25 décembre; la valeur 'SNOW DEPTH' y est consignée peu après la fin de la date civile (produit CLIMSP / CLI)"
+   }
+  }
+ ],
+ "_reparations": [],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "TRC@11",
+   "vers": "cible",
+   "extrait": "In 124 years of snow depth measurements in Twin Cities, a white Christmas happens about 71% of the time.",
+   "source": "https://dnr.state.mn.us/climate/summaries_and_publications/white_christmas.html"
+  },
+  {
+   "instruction": "lien",
+   "de": "TRC@11",
+   "vers": "cible",
+   "extrait": "Note that December is typically our snowiest month of the year at the MSP Airport, averaging 11.4 inches of snow according to the 30-year climate normal from 1991-2020.",
+   "source": "https://weatherloon.com/blog/minnesota-weather/2026/11/30/snowless-november-twin-cities-winter-outlook-2026"
+  },
+  {
+   "instruction": "lien",
+   "de": "TRC@11",
+   "vers": "cible",
+   "extrait": "Minneapolis-St. Paul International Airport recorded 1.2 inches of snow that day, also breaking the previous record for the latest observation of any snow, set on November 21, 1953.",
+   "source": "https://newsweek.com/el-nino-map-us-cities-snowfall-records-winter-12824821"
+  }
+ ]
+}
