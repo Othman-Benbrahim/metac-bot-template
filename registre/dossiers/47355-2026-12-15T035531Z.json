@@ -1,0 +1,349 @@
+{
+ "candidats": [
+  "PER@11",
+  "CTR@11",
+  "INC@11",
+  "TRC@11",
+  "POL@1"
+ ],
+ "contre_candidate": [
+  "INC@11",
+  "POL@1"
+ ],
+ "mots": [
+  {
+   "carte": "PER",
+   "strate": 11,
+   "intensite": "f",
+   "fait": "À Tocumen, décembre est un mois de transition récurrent entre saison des pluies et saison sèche : la climatologie 1977-2010 donne 99,2 mm en 9 jours de pluie, et IMHPA rappelle que décembre marque chaque année le passage de la temporada lluviosa à la temporada seca.",
+   "objet": "cycle saisonnier des précipitations à Tocumen (décembre)",
+   "source": "radarpanama.com, « Panama dry season: when it starts and the weather month by month » (2026-11-04) ; IMHPA, « Pronóstico Climático - Diciembre 2026 » (2026-11-25)",
+   "source_url": "https://radarpanama.com/en/panama-dry-season-when-it-starts-weather-month-by-month",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "El Niño très fort 2026-2027 peut avancer la saison sèche d'une semaine dans le Pacifique Central et Oriental, ce qui décale la phase sans supprimer le cycle.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un site d'information climatique reprenant l'étude IMHPA et la chaîne officielle IMHPA : deux producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "tableau mensuel, ligne December",
+     "relation": "soutient",
+     "extrait": "December | 99.2 | 9 | 33.2 | 20.1 | Transition to dry"
+    },
+    {
+     "localisation": "transcription vidéo, 0:09",
+     "relation": "soutient",
+     "extrait": "In December, the Pacific slope begins its transition from the rainy season to the dry season"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "le cycle annuel des saisons ramène chaque décembre la transition pluies/sécheresse, entretenu par la dynamique atmosphère-océan",
+    "support": {
+     "type": "donnee",
+     "reference": "normales 1977-2010 de la station Tocumen (étude IMHPA sur les districts de Panamá et San Miguelito)",
+     "disponible_le": "2026-11-04"
+    },
+    "attendu": "au moins trois décembre datés montrant le même passage pluies→sécheresse à intervalle annuel",
+    "contredirait": "un décembre sans transition ou des retours sans régularité"
+   },
+   "option": {
+    "acteur": "IMHPA",
+    "avant": "prévoir décembre comme mois de transition",
+    "apres": "caler la perspective climatique décembre-mars sur ce cycle"
+   },
+   "a6": "PÉRIODICITÉ@11 : RCS → (aucun retour récursif du système sur lui-même n'est montré) ; RSN → (aucun couplage de rythmes distincts n'est établi) ; TRC → (le cycle saisonnier n'est pas un résidu du passé mais un retour régulier)"
+  },
+  {
+   "carte": "INC",
+   "strate": 11,
+   "intensite": "f",
+   "fait": "IMHPA tient explicitement des scénarios concurrents pour décembre 2026 : prévision de pluies proches de la normale sur le Pacifique avec déficits localisés, scénario secondaire plus sec (−10 % Pacifique), et ne exclut pas des épisodes isolés de pluie ; il recommande de maintenir le suivi des indicateurs atmosphère-océan et des modèles.",
+   "objet": "prévision de précipitations décembre 2026, Pacifique panaméen",
+   "source": "IMHPA, « Pronóstico Climático - Diciembre 2026 » (2026-11-25) ; infobae, « Persistencia de El Niño en Panamá » (2026-12-11)",
+   "source_url": "https://youtu.be/kmFZZeso97w",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "La probabilité d'un El Niño très fort jusqu'au premier trimestre 2027 est donnée proche de 100 %, ce qui réduit l'éventail sans l'éliminer.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "bulletin officiel IMHPA et dépêche d'agence reprenant la perspective climatique : deux producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "transcription, 1:00",
+     "relation": "soutient",
+     "extrait": "on the Pacific slope, precipitation is expected to be close to normal levels, although localized deficits may occur"
+    },
+    {
+     "localisation": "article, § scénario secondaire",
+     "relation": "soutient",
+     "extrait": "Existe, sin embargo, un escenario secundario de menor probabilidad con precipitaciones ligeramente más secas de lo normal"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs états futurs restent possibles et l'indétermination organise les conduites (surveillance, recommandations)",
+    "support": {
+     "type": "texte",
+     "reference": "Perspectiva del Clima IMHPA décembre 2026 - mars 2027",
+     "disponible_le": "2026-12-11"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée : suivi, recommandations, scénarios tenus en parallèle",
+    "contredirait": "une issue déjà connue des acteurs ou des conduites identiques quelle que soit l'issue"
+   },
+   "option": {
+    "acteur": "IMHPA",
+    "avant": "publier une prévision unique",
+    "apres": "publier des scénarios et recommander le suivi continu"
+   },
+   "a6": "INCERTITUDE@11 : CTR → (aucune option n'est retirée par une règle ; l'incertitude ouvre l'éventail) ; EME → (aucune structure organisée apparue des interactions locales n'est montrée)"
+  },
+  {
+   "carte": "TRC",
+   "strate": 11,
+   "intensite": "f",
+   "fait": "L'état présent dépend d'un forçage passé : El Niño actif depuis cinq mois consécutifs, classé très fort, avec 23 bassins versants en conditions sèches et un SPI mai-octobre 2026 identifiant 12 bassins extrêmement secs ; IMHPA attribue le réchauffement projeté à la persistance de cet événement.",
+   "objet": "effet persistant d'El Niño 2026 sur les précipitations panaméennes",
+   "source": "infobae, « Panamá afrontará un fenómeno de El Niño muy fuerte hasta marzo de 2027 » (2026-12-02) ; infobae, « Persistencia de El Niño en Panamá » (2026-12-11)",
+   "source_url": "https://infobae.com/panama/2026/12/02/panama-afrontara-un-fenomeno-de-el-nino-muy-fuerte-hasta-marzo-de-2027",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "La sécheresse de décembre est aussi explicable par la saisonnalité normale (transition vers la saison sèche), ce qui affaiblit l'attribution au seul passé.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "deux dépêches distinctes rapportant des déclarations IMHPA de dates différentes (2 et 11 décembre 2026)"
+   },
+   "passage": [
+    {
+     "localisation": "article du 2026-12-02, §2",
+     "relation": "soutient",
+     "extrait": "El Niño alcanzará una intensidad “muy fuerte” entre noviembre de 2026 y enero de 2027"
+    },
+    {
+     "localisation": "article du 2026-12-11, §2",
+     "relation": "soutient",
+     "extrait": "El organismo atribuye ese calentamiento a la persistencia de un evento El Niño clasificado como muy fuerte"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un forçage passé (El Niño persistant, déficit accumulé) continue d'agir sur l'état présent des précipitations",
+    "support": {
+     "type": "donnee",
+     "reference": "SPI mai-octobre 2026 IMHPA, 12 bassins extrêmement secs ; 23 bassins en conditions sèches",
+     "disponible_le": "2026-12-02"
+    },
+    "attendu": "un trait présent (déficit, sécheresse) expliqué par un événement passé daté plutôt que par les seules forces du jour",
+    "contredirait": "un état entièrement expliqué par les forces présentes"
+   },
+   "option": {
+    "acteur": "IMHPA",
+    "avant": "traiter décembre comme un mois pluvieux normal",
+    "apres": "anticiper un déficit et une saison sèche avancée"
+   },
+   "a6": "TRACE·MÉMOIRE@11 : CTR → (aucune règle ne retire d'option) ; PER → (le retour saisonnier est distinct de l'inertie d'un forçage passé) ; SEU → (aucun basculement persistant après retour du forçage n'est observé) ; TRA → (aucune déformation continue avec quantité conservée n'est montrée)"
+  }
+ ],
+ "liaisons": [
+  "INC@11 appui TRC@11",
+  "PER@11 tension INC@11"
+ ],
+ "preuves_liaisons": [
+  "Le 2026-12-11, IMHPA attribue le réchauffement projeté à la persistance d'un El Niño très fort tout en tenant un scénario secondaire plus sec et en recommandant le suivi des modèles : l'indétermination s'appuie sur l'inertie du forçage passé.",
+  "Le 2026-11-25, IMHPA prévoit pour décembre la transition saisonnière habituelle (pluies proches de la normale sur le Pacifique) tout en tenant des scénarios concurrents et des épisodes isolés possibles : la phase cyclique attendue est en tension avec l'éventail de scénarios."
+ ],
+ "questions": [
+  {
+   "question": "Le bulletin IMHPA de décembre 2026 (ou la perspective du Forum climatique) fixe-t-il explicitement une date de fin de la saison des pluies pour Panamá Metro, et cette date tombe-t-elle avant le 24 décembre 2026 ?",
+   "si_oui": "PER@11",
+   "si_non": "indetermine",
+   "resolution": "bulletin climatique IMHPA de décembre 2026 et perspective du Forum climatique d'Amérique centrale, publiés avant le 2026-12-25",
+   "justification": {
+    "oui": "une date de fin de saison des pluies antérieure au 24 décembre confirme la phase du cycle saisonnier et son calendrier",
+    "non": "l'absence de date explicite ne permet pas de trancher la phase du cycle"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "IMHPA publie-t-il, avant le 2026-12-25, un avis ou un bulletin signalant un épisode pluvieux significatif attendu sur la région métropolitaine du Pacifique autour du 24 décembre 2026 ?",
+   "si_oui": "INC@11",
+   "si_non": "indetermine",
+   "resolution": "avis IMHPA/SINAPROC et bulletin quotidien IMHPA du 20 au 25 décembre 2026",
+   "justification": {
+    "oui": "un épisode pluvieux annoncé maintient des scénarios concurrents et une conduite de surveillance",
+    "non": "l'absence d'avis ne dit pas si l'incertitude est levée"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "CTR@11": "[marqueur_non_rempli] Aucune règle ou limite ne retire une option nommée à un acteur : les faits décrivent une prévision climatique (El Niño très fort, saison sèche établie en décembre) et des recommandations de suivi, pas une contrainte active qui bloque une action.",
+  "POL@1": "[aucun_fait] Les résultats ne montrent aucun champ organisé autour de deux pôles se définissant l'un par l'autre ; les seules oppositions sont des scénarios climatiques (normal vs déficitaire) sans acteurs alignés en deux camps."
+ },
+ "_categories_rejet": {
+  "CTR@11": "marqueur_non_rempli",
+  "POL@1": "aucun_fait"
+ },
+ "_details_rejet": {
+  "CTR@11": {
+   "fait_attendu": "Une règle ou limite datée qui exclut une option nommée (par exemple une interdiction ou un plafond effectivement appliqué à un acteur).",
+   "extrait_proche": "[3] « el organismo prevé que la temporada seca quede establecida durante diciembre en la mayor parte del territorio nacional »"
+  },
+  "POL@1": {
+   "fait_attendu": "Deux camps ou deux termes opposés structurant le champ, avec des alignements exclusifs.",
+   "extrait_proche": null
+  }
+ },
+ "etat": "[2026-12-15 | 10 jours] PÉRIODICITÉ@11[f] + INCERTITUDE@11[f] + TRACE·MÉMOIRE@11[f]",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@11"
+   ],
+   "requete": "Tocumen MPTO décembre jours de pluie ≥1 mm par décade 2015-2025",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@11",
+    "CTR@11"
+   ],
+   "requete": "Tocumen décembre fréquence pluie journalière ≥1 mm vs fin de saison des pluies IMHPA",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PER@11"
+   ],
+   "requete": "Tocumen décembre jours secs consécutifs fin décembre El Niño",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "IMHPA bulletin décembre 2026 fin saison des pluies Panamá Metro 15-25 décembre",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@11",
+    "INC@11"
+   ],
+   "requete": "IMHPA prévision fin saison des pluies vs incertitude épisodes pluvieux isolés décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "IMHPA épisodes pluvieux significatifs décembre 2026 Panama Pacific slope",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@11"
+   ],
+   "requete": "El Niño très fort 2026 Panama décembre précipitations prévues IMHPA",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@11",
+    "TRC@11"
+   ],
+   "requete": "Tocumen décembre 2026 cumul pluie 1-13 décembre vs prévision El Niño",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@11"
+   ],
+   "requete": "El Niño Panama décembre 2026 saison sèche précoce Pacific Central",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@11"
+   ],
+   "requete": "Tocumen décembre 2026 cumul pluie 1-13 décembre 65.1 mm IMHPA",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@1"
+   ],
+   "requete": "Tocumen 24 décembre 2026 pluie mesurable vs journée sèche prévision",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@1"
+   ],
+   "requete": "Tocumen 24 décembre 2026 journée sans pluie saison sèche Panama",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@11 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si la valeur « lluvia diaria » de la ligne jour 24 de décembre 2026 de la table IMHPA « Datos Diarios » pour Tocumen MPTO (AAC) est ≥ 1,0 mm ; NON si elle est < 1,0 mm (0,0 mm ou trace), avec repli sur l'entrée PCPN « CLIMÁTICA MPTO » de l'AAC pour le 24/12/2026 puis sur des sources crédibles.",
+   "source_resolution": {
+    "emetteur": "IMHPA (Instituto de Meteorología e Hidrología de Panamá), repli Autoridad de Aeronáutica Civil (AAC)",
+    "document": "table « Datos Diarios » station Tocumen MPTO (AAC), décembre 2026, ligne jour 24 ; repli « CLIMÁTICA MPTO » PCPN 24/12/2026",
+    "regle_ambiguite": "la première valeur publiée pour le jour 24 est définitive ; toute révision ultérieure ne change pas l'issue ; la ligne étiquetée jour 24 est utilisée quelle que soit la fenêtre d'observation de 24 h ; « Tr » ou 0,0 mm = NON."
+   },
+   "vue_exterieure": {
+    "frequence": 0.2903225806451613,
+    "classe_de_reference": "jours calendaires de décembre à Tocumen (MPTO/AAC) avec une valeur « lluvia diaria » IMHPA ≥ 1,0 mm",
+    "source": "IMHPA « Datos Diarios » station Tocumen MPTO (AAC), via [R1] (table mensuelle Tocumen : décembre 99,2 mm / 9 jours) et [R2] (Tocumen 15 jours de pluie en décembre ; Panama City 16 jours > 1 mm sur 31 = 53 %)",
+    "periode": "1991-2020",
+    "disponible_le": "2026-12-15",
+    "classe_alternative": {
+     "frequence": 0.53,
+     "classe_de_reference": "jours calendaires de décembre à Panama City avec plus de 1 mm de pluie (normales 1991-2020)",
+     "source": "[R2] monthlyclimate.com, Panama City décembre : 16 jours > 1 mm sur 31",
+     "pourquoi_ecartee": "station Panama City et non Tocumen MPTO ; la classe imposée exige la station Tocumen (AAC), et la valeur Tocumen de [R2] (15 jours de pluie) est moins précisément définie que le seuil ≥ 1,0 mm."
+    },
+    "ecart_critere": "identique : jour calendaire de décembre à Tocumen avec total quotidien ≥ 1,0 mm, lu sur la ligne « jour » de la table IMHPA « Datos Diarios » ; seule la fenêtre diffère (un jour, le 24, et non les 10 jours 15–25)."
+   }
+  }
+ ],
+ "_reparations": []
+}
