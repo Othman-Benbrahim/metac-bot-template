@@ -1,0 +1,187 @@
+{
+ "candidats": [
+  "TRC@11",
+  "CTR@11",
+  "INC@11",
+  "TRC@1",
+  "CTR@1",
+  "INC@1"
+ ],
+ "contre_candidate": [
+  "INC@11",
+  "INC@1"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "TRC@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "TRC@11": "non_cherchee",
+  "CTR@11": "non_cherchee",
+  "INC@11": "non_cherchee",
+  "TRC@1": "non_cherchee",
+  "CTR@1": "non_cherchee",
+  "INC@1": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@11"
+   ],
+   "requete": "accumulation de neige à Missoula décembre 2026 et fonte avant le 25 décembre",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@11",
+    "CTR@11"
+   ],
+   "requete": "effet des redoux et de la pluie sur la persistance du manteau neigeux à Missoula en décembre",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@11",
+    "INC@11"
+   ],
+   "requete": "Noëls sans neige au sol à Missoula malgré décembre enneigé, cas 2023-2025",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "contraintes de température et de précipitations limitant la neige au sol à Missoula fin décembre",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@11",
+    "INC@11"
+   ],
+   "requete": "prévisions à 10 jours de neige au sol à Missoula erreur d'un pouce ou plus",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@11",
+    "TRC@11"
+   ],
+   "requete": "décembre doux et sec à Missoula suivi ou non de neige au sol à Noël",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@11"
+   ],
+   "requete": "incertitude des prévisions de neige au sol à Missoula à 10 jours",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@11",
+    "TRC@11"
+   ],
+   "requete": "fiabilité des prévisions de profondeur de neige à KMSO selon l'échéance",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@11",
+    "CTR@11"
+   ],
+   "requete": "cas où la prévision de neige au sol à Missoula a échoué malgré des conditions favorables",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@1"
+   ],
+   "requete": "profondeur de neige mesurée au sol à l'aéroport de Missoula le matin de Noël",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@1",
+    "CTR@1"
+   ],
+   "requete": "neige fraîche vs neige ancienne au sol à Missoula le 25 décembre",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@11 apparait",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "OUI si la valeur « Snow Depth 12z » du 25 décembre 2026 pour KMSO (CF6, ou CLI en repli) est ≥ 1 in ; NON si 0 ou T ; annulée si M/absent dans les deux sources.",
+   "source_resolution": {
+    "emetteur": "National Weather Service (NWS) — station KMSO, via Iowa Environmental Mesonet (IEM)",
+    "document": "NWS WS Form F-6 (CF6) table KMSO 2026, ligne du 25 décembre 2026, colonne Snow Depth 12z ; repli : NWS Missoula Daily Climate Report (CLI) du 25 décembre 2026",
+    "regle_ambiguite": "valeur affichée sur la table IEM CF6 au moment de la résolution, dernière émission NWS faisant foi même si révisée ; si M/absent, utiliser le CLI ; si ni l'un ni l'autre, annulation"
+   },
+   "vue_exterieure": {
+    "frequence": 0.6538461538461539,
+    "classe_de_reference": "Noëls (25 décembre) où la profondeur de neige au sol à 12Z à KMSO est ≥ 1 pouce (white Christmas), c.-à-d. les années où le rapport CF6/CLI du 25 décembre indique une valeur ≥ 1 in",
+    "source": "IEM/NOAA CF6 KMSO 1948-2025 (via weatheroddsbycity.com) ; NOAA U.S. Climate Normals 1991-2020",
+    "periode": "1948-2025",
+    "disponible_le": "2026-11-14",
+    "classe_alternative": {
+     "frequence": 0.56,
+     "classe_de_reference": "Noëls (25 décembre) avec ≥ 1 pouce de neige au sol à la station USW00024153 (Missoula), normales 1991-2020",
+     "source": "NOAA U.S. Climate Normals 1991-2020 (via weatherwithattitude.com)",
+     "pourquoi_ecartee": "période plus courte (1991-2020) et valeur de normale plutôt que comptage brut ; cohérente mais moins directe que le comptage 1948-2025"
+    },
+    "ecart_critere": "identique : même station KMSO, même jour (25 décembre), même seuil (≥ 1 in de profondeur au sol à 12Z), même définition white Christmas"
+   },
+   "programmation": {
+    "qui": "NWS Missoula / calendrier climatologique (date fixe du 25 décembre 2026, observation 12Z)",
+    "engagement": "date de résolution fixée d'avance au 25 décembre 2026 dans les critères de résolution (CF6/CLI KMSO)"
+   }
+  }
+ ],
+ "_reparations": [
+  "question « Le CF6 KMSO pour le 25 décembre 2026 (ou » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Le CF6 KMSO pour le 25 décembre 2026 (ou, à défaut, le CLI d",
+  "question « Les prévisions NWS/NBM publiées entre le » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Les prévisions NWS/NBM publiées entre le 15 et le 24 décembr",
+  "rejet ajouté pour TRC@11 (candidate sans motif)",
+  "rejet ajouté pour CTR@11 (candidate sans motif)",
+  "rejet ajouté pour INC@11 (candidate sans motif)",
+  "rejet ajouté pour TRC@1 (candidate sans motif)",
+  "rejet ajouté pour CTR@1 (candidate sans motif)",
+  "rejet ajouté pour INC@1 (candidate sans motif)"
+ ]
+}
