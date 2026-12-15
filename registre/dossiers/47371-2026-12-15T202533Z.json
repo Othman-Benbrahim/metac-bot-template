@@ -1,0 +1,187 @@
+{
+ "candidats": [
+  "PER@11",
+  "TRC@11",
+  "CTR@11",
+  "INC@11",
+  "PER@12",
+  "TRC@12",
+  "CTR@12"
+ ],
+ "contre_candidate": [
+  "INC@11"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "PER@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "PER@12": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@12": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@12": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "PER@11": "non_cherchee",
+  "TRC@11": "non_cherchee",
+  "CTR@11": "non_cherchee",
+  "INC@11": "non_cherchee",
+  "PER@12": "non_cherchee",
+  "TRC@12": "non_cherchee",
+  "CTR@12": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@11"
+   ],
+   "requete": "ECCC normales 1991-2020 décembre jours de neige ≥2 cm Calgary Edmonton Saskatoon Regina Winnipeg",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@11",
+    "TRC@11"
+   ],
+   "requete": "25 décembre neige Calgary Edmonton Saskatoon Regina Winnipeg 2010-2025 Total Snow vs profondeur au sol",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@11"
+   ],
+   "requete": "prévisions météo Prairies 20-25 décembre 2026 températures douces sec",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@11"
+   ],
+   "requete": "ECCC enneigement au sol 1-15 décembre 2026 Calgary Edmonton Saskatoon Regina Winnipeg",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@11",
+    "INC@11"
+   ],
+   "requete": "ECCC stations automatiques Total Snow manquant Total Precip substitution aéroports Prairies",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "ECCC rapport quotidien 25 décembre 2026 Total Snow cm stations 3031092 3012216 4057152 4016566 5023227",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PER@11"
+   ],
+   "requete": "Noël 2025 neige Prairies Calgary Edmonton Saskatoon Regina Winnipeg 25 décembre",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@12"
+   ],
+   "requete": "fréquence historique chute de neige ≥2 cm le 25 décembre aéroports Prairies 1950-2025",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@12",
+    "TRC@12"
+   ],
+   "requete": "Noël blanc Prairies profondeur neige vs chute neige jour de Noël historique",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@12"
+   ],
+   "requete": "séries historiques ECCC Noël 25 décembre neige Calgary Edmonton Saskatoon Regina Winnipeg",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@12"
+   ],
+   "requete": "changements stations météo aéroports Prairies automatisation 2011-2012 données neige",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@11 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si le rapport quotidien ECCC de décembre 2026 affiche une valeur ≥ 2,0 cm dans « Total Snow (cm) » le 25 décembre 2026 à au moins une des cinq stations (ou, si vide/M, une « Total Precip (mm) » ≥ 2,0 lue comme cm) ; sinon NON.",
+   "source_resolution": {
+    "emetteur": "Environnement et Changement climatique Canada (ECCC)",
+    "document": "Historical Climate Data — daily data report, décembre 2026, pour les Climate ID 3031092, 3012216, 4057152, 4016566, 5023227",
+    "regle_ambiguite": "Valeurs telles qu'affichées à 23:59 UTC le 26 décembre 2026 ou lors de la première publication ; « T » = 0,0 cm ; si « Total Snow » est vide ou « M », utiliser « Total Precip (mm) » comme cm ; si aucune des deux n'est disponible aux cinq stations, question annulée."
+   },
+   "vue_exterieure": {
+    "frequence": 0.9999936118,
+    "classe_de_reference": "journées de Noël (25 décembre) où la « Total Snow (cm) » quotidienne publiée par ECCC atteint au moins 2,0 cm à au moins une des cinq stations aéroportuaires des Prairies (Calgary, Edmonton, Saskatoon, Regina, Winnipeg) ; les journées sans neige mesurable, les traces, les valeurs < 2,0 cm et les jours manquants ne comptent pas comme cas",
+    "source": "ECCC, Historical Christmas snowfall data (1955-2024), agrégé aux cinq stations aéroportuaires des Prairies",
+    "periode": "1955-2024",
+    "disponible_le": "2025-12-08",
+    "classe_alternative": {
+     "frequence": 0.99,
+     "classe_de_reference": "journées de Noël où au moins 2 cm de neige sont au sol le matin à Winnipeg (station la plus neigeuse des cinq)",
+     "source": "ECCC, Historical Christmas snowfall data (1955-2024)",
+     "pourquoi_ecartee": "Ne compte qu'une seule station au lieu de l'union des cinq ; sous-estime la probabilité que l'une des cinq stations dépasse le seuil."
+    },
+    "ecart_critere": "La classe de référence mesure la neige au sol le matin de Noël (profondeur ≥ 2 cm), tandis que le critère de résolution porte sur la « Total Snow (cm) » quotidienne tombée le 25 décembre (≥ 2,0 cm). Une journée peut avoir ≥ 2 cm au sol sans nouvelle chute ≥ 2 cm ce jour-là, et inversement ; la classe est donc une approximation par le haut de la fréquence recherchée."
+   },
+   "programmation": {
+    "qui": "Le calendrier grégorien fixe la date du 25 décembre ; ECCC fixe la journée climatologique et la publication du rapport quotidien.",
+    "engagement": "Critères de résolution publiés : rapport quotidien ECCC du 25 décembre 2026, lu au 26 décembre 2026 à 23:59 UTC ; seuil de 2,0 cm dans la colonne « Total Snow (cm) »."
+   }
+  }
+ ],
+ "_reparations": [
+  "question « Le rapport quotidien ECCC du 25 décembre » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Le rapport quotidien ECCC du 25 décembre 2026 montre-t-il, p",
+  "question irréparable retirée : Les prévisions saisonnières ECCC de décembre 2026-janvier-fé",
+  "recherche retirée (cartes hors des candidates) : « Noël sans neige Prairies années El Niño  »",
+  "recherche « changements stations météo aéroports Pra » : cartes ramenées à CTR@12",
+  "rejet ajouté pour PER@11 (candidate sans motif)",
+  "rejet ajouté pour TRC@11 (candidate sans motif)",
+  "rejet ajouté pour CTR@11 (candidate sans motif)",
+  "rejet ajouté pour INC@11 (candidate sans motif)",
+  "rejet ajouté pour PER@12 (candidate sans motif)",
+  "rejet ajouté pour TRC@12 (candidate sans motif)",
+  "rejet ajouté pour CTR@12 (candidate sans motif)"
+ ]
+}
