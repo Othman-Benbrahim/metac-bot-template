@@ -1,0 +1,234 @@
+{
+ "candidats": [
+  "CRO@2",
+  "CTR@2",
+  "PRO@1",
+  "PER@2"
+ ],
+ "contre_candidate": [
+  "CTR@2",
+  "PRO@1"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 2,
+   "intensite": "F",
+   "fait": "Le taux hebdomadaire d'admissions hospitalières pour grippe en Angleterre est passé de 3,80 (2 nov.) à 5,02 (9 nov.), 9,00 (16 nov.), 12,72 (23 nov.) et 14,93 (30 nov. 2026), soit une hausse qui s'accélère puis ralentit, avec un taux de croissance hebdomadaire estimable d'environ 17 %.",
+   "objet": "taux hebdomadaire d'admissions hospitalières pour grippe, Angleterre",
+   "source": "UKHSA data dashboard, Influenza (capture du 2026-12-14) ; National flu and COVID-19 surveillance report: 10 December 2026 (week 50)",
+   "source_url": "https://web.archive.org/web/20261214143557/https://ukhsa-dashboard.data.gov.uk/respiratory-viruses/influenza",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Le rapport du 10 décembre 2026 note que certains indicateurs montrent des signes de plafonnement ces derniers jours, ce qui suggère une inflexion proche.",
+   "portee": "marginale",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "le tableau de bord UKHSA et le rapport de surveillance national sont deux publications distinctes du même producteur mais de supports séparés ; la série du tableau de bord et le rapport hebdomadaire donnent la même valeur 14,93 par deux canaux distincts"
+   },
+   "passage": [
+    {
+     "localisation": "tableau de bord, onglet Hospital admission rates per 100,000 population",
+     "relation": "soutient",
+     "extrait": "30 Nov 2026 | 14.93 ; 23 Nov 2026 | 12.72 ; 16 Nov 2026 | 9.00 ; 9 Nov 2026 | 5.02 ; 2 Nov 2026 | 3.80"
+    },
+    {
+     "localisation": "rapport week 50, section Hospital admissions",
+     "relation": "soutient",
+     "extrait": "The overall weekly hospital admission rate for influenza hospitalisations increased to 14.93 per 100,000 compared with 12.72 per 100,000 in the previous week"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une grandeur augmente à un taux qui dépend de son propre niveau, jusqu'à une limite de capacité",
+    "support": {
+     "type": "donnee",
+     "reference": "série hebdomadaire UKHSA des taux d'admissions hospitalières pour grippe, semaines 36 à 49 de 2026",
+     "disponible_le": "2026-12-10"
+    },
+    "attendu": "une série datée dont l'accroissement suit le niveau atteint, avec une limite ou une saturation visible",
+    "contredirait": "une hausse ponctuelle, ou à taux indépendant du niveau"
+   },
+   "option": {
+    "acteur": "UKHSA / NHS",
+    "avant": "surveiller une activité grippale modérée",
+    "apres": "anticiper un pic hospitalier proche du seuil de forte intensité"
+   },
+   "a6": "CROISSANCE@2 : ÉMERGENCE → (aucun motif collectif apparu sans gabarit externe n'est observé) ; PROPORTION → (le rapport admissions/population est mesuré mais aucune conservation ou rupture d'échelle n'est établie) ; TRANSFORMATION → (la série montre une hausse, pas un changement de forme avec quantité conservée)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Le taux hebdomadaire d'admissions hospitalières pour grippe publié le 31 décembre 2026 pour la semaine commençant le 21 décembre 2026 dépasse-t-il 15,25 pour 100 000 ?",
+   "si_oui": "CRO@2",
+   "si_non": "indetermine",
+   "resolution": "UKHSA data dashboard, onglet Hospital admission rates per 100,000 population, valeur de la semaine du 21 décembre 2026 publiée le 31 décembre 2026 à 16:00 (heure UK)",
+   "justification": {
+    "oui": "une valeur supérieure à 15,25 confirme la poursuite de la croissance au-delà du niveau observé le 30 novembre (14,93)",
+    "non": "une valeur inférieure ou égale à 15,25 indiquerait un plafonnement ou un recul, sans désigner une autre carte"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Le rapport UKHSA du 17 décembre 2026 (semaine 51) indique-t-il que les admissions hospitalières pour grippe ont cessé d'augmenter ou diminué par rapport à la semaine précédente ?",
+   "si_oui": "indetermine",
+   "si_non": "CRO@2",
+   "resolution": "National flu and COVID-19 surveillance report publié le 17 décembre 2026, section Hospital admissions",
+   "justification": {
+    "oui": "un arrêt ou recul de la hausse contredirait la poursuite de la croissance",
+    "non": "une hausse persistante confirme la dynamique de croissance en cours"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "PER@2": "[non_classe] [non_classe] La définition de PER@2 cite la PÉRIODICITÉ elle-même : le fait décrit un « cycle saisonnier annuel avec phase identifiable » et la garantie un « état qui revient à intervalles réguliers », sans définir la classe dans le vocabulaire de la source (saisonnalité du virus, calendrier hivernal, semaines 52-02). Le mot est retiré ; la liaison CRO@2 appui PER@2 et la preuve associée sont supprimées en conséquence.",
+  "CTR@2": "[marqueur_non_rempli] [marqueur_non_rempli] Aucune règle ou limite active ne retire une option nommée : l'expansion de la surveillance à tous les trusts est une extension de collecte, pas une contrainte bloquante ; les délais de publication hebdomadaire sont un calendrier, pas une option exclue.",
+  "PRO@1": "[marqueur_non_rempli] [marqueur_non_rempli] Le rapport admissions/population est bien défini et mesuré à plusieurs dates, mais aucun fait ne montre sa conservation ou sa rupture sous changement d'échelle ; la définition du dénominateur (population de bassin de soins) est méthodologique, pas une rupture de proportion observée."
+ },
+ "etat": "[2026-12-15 | 16 jours] CROISSANCE@2[F]",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@2"
+   ],
+   "requete": "UKHSA weekly influenza hospital admission rate England growth rate November December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@2",
+    "PER@2"
+   ],
+   "requete": "England flu admission rate week 50 51 52 2026 trajectory versus historical seasonal peak timing",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@2"
+   ],
+   "requete": "England influenza admissions plateau or decline December 2026 holiday effect reporting",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@2"
+   ],
+   "requete": "England influenza seasonality peak week Christmas New Year hospital admissions historical",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@2",
+    "CTR@2"
+   ],
+   "requete": "Christmas holiday NHS reporting delay effect on flu admission counts week 52",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PER@2"
+   ],
+   "requete": "early influenza peak 2026-27 season England before Christmas atypical timing",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@2"
+   ],
+   "requete": "NHS trust reporting coverage 64 trusts influenza dashboard week 49 2026 completeness",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@2",
+    "CRO@2"
+   ],
+   "requete": "UKHSA dashboard trust catchment population denominator change effect on admission rate 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@2"
+   ],
+   "requete": "UKHSA influenza dashboard reporting lag incomplete week 52 2026 hospital admissions",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PRO@1"
+   ],
+   "requete": "England influenza hospital admissions per 100,000 population denominator catchment 2026 UKHSA",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PRO@1",
+    "CRO@2"
+   ],
+   "requete": "England flu admission rate numerator admissions versus denominator population change 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PRO@1"
+   ],
+   "requete": "UKHSA influenza admission rate per 100,000 trust catchment population comparability 2026 season",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@2 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si le taux hebdomadaire global d'admissions hospitalières pour grippe en Angleterre publié dans l'onglet « Hospital admission rates per 100,000 population » du UKHSA data dashboard pour la semaine commençant le 21 décembre 2026 est strictement supérieur à 15,25 pour 100 000 ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "UK Health Security Agency (UKHSA)",
+    "document": "UKHSA data dashboard, page Influenza, onglet « Hospital admission rates per 100,000 population », champ tabulaire pour la semaine commençant le 21 décembre 2026",
+    "regle_ambiguite": "La valeur retenue est celle publiée pour la date d'admission de la semaine commençant le 21 décembre 2026 ; en cas de révision, la valeur publiée au moment de la résolution (mise à jour du jeudi 31 décembre 2026 à 16h00, heure du Royaume-Uni) fait foi."
+   },
+   "vue_exterieure": {
+    "frequence": 0.3333333333333333,
+    "classe_de_reference": "semaines de surveillance grippale (semaines ISO) pour lesquelles le taux hebdomadaire global d'admissions hospitalières pour grippe en Angleterre, publié dans l'onglet « Hospital admission rates per 100,000 population » du UKHSA data dashboard, est strictement supérieur à 15,25 pour 100 000",
+    "source": "UKHSA data dashboard, onglet « Hospital admission rates per 100,000 population » (Influenza, England, nation) ; valeurs historiques citées par [R1], [R2], [R3] et capture [R4] du 2026-12-14",
+    "periode": "2019-2026",
+    "disponible_le": "2026-12-14",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune autre classe de référence n'est fournie ni ne peut être construite sans élargir la classe imposée ; les questions résolues voisines sont absentes et le registre historique ne permet pas un comptage honnête sur une fenêtre de 16 jours.",
+    "ecart_critere": "Identique : la classe compte exactement les semaines ISO dont le taux global d'admissions hospitalières pour grippe en Angleterre dépasse strictement 15,25 pour 100 000, ce qui correspond au critère de résolution de la question."
+   },
+   "programmation": {
+    "qui": "UKHSA (mise à jour hebdomadaire du dashboard, jeudi 16:00 heure UK)",
+    "engagement": "calendrier de publication hebdomadaire annoncé ; la valeur de la semaine du 21 décembre 2026 sera publiée le 31 décembre 2026 à 16:00"
+   }
+  }
+ ]
+}

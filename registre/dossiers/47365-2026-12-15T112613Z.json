@@ -1,0 +1,193 @@
+{
+ "candidats": [
+  "CTR@11",
+  "INC@11",
+  "POL@11",
+  "PER@11"
+ ],
+ "contre_candidate": [
+  "INC@11"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@11": "[marqueur_non_rempli] Les faits décrivent des régimes de circulation (dorsale, blocage, saccature) et des prévisions divergentes, mais aucun ne montre une règle ou une limite retirant une option nommée à un acteur, ni une contrainte active dont la levée changerait les conduites. Le calendrier des radiosondages est un dispositif d'observation, pas une contrainte qui bloque une option.",
+  "INC@11": "[marqueur_non_rempli] Les sources montrent bien une indétermination des prévisions (divergence GFS/ECMWF, dispersion d'ensemble, scénarios concurrents), mais elles ne montrent pas que cette indétermination organise les conduites des acteurs de la situation : aucune décision reportée, aucun dispositif provisoire, aucune ressource dépensée pour réduire l'indétermination n'est daté dans les résultats. L'incertitude de l'analyste ou des modèles ne suffit pas.",
+  "POL@11": "[marqueur_non_rempli] Les faits opposent des scénarios météorologiques (air arctique contre dorsale subtropicale, saccature contre haute pression), mais il s'agit de configurations alternatives de circulation, non de deux pôles qui se définissent l'un par l'autre et organisent le champ avec des alignements exclusifs. Aucun acteur ne se classe dans deux camps, et les positions intermédiaires ne sont pas disqualifiées. Le tiers n'est pas trouvé.",
+  "PER@11": "[marqueur_non_rempli] Les résultats donnent des moyennes climatiques de décembre à Pratica di Mare et des régimes saisonniers généraux, mais aucune série d'au moins trois occurrences datées du même état à intervalle approximativement constant, ni de phases de cycle identifiables sur un cycle déjà observé deux fois. La saisonnalité est postulée par les normales, pas constatée par trois retours datés."
+ },
+ "_categories_rejet": {
+  "CTR@11": "marqueur_non_rempli",
+  "INC@11": "marqueur_non_rempli",
+  "POL@11": "marqueur_non_rempli",
+  "PER@11": "marqueur_non_rempli"
+ },
+ "_details_rejet": {
+  "CTR@11": {
+   "fait_attendu": "Un fait daté montrant qu'une limite matérielle ou réglementaire exclut une option nommée (par exemple une station ou un niveau de pression indisponible, ou une règle interdisant un scénario), avec un contournement tenté ou une sanction prévue.",
+   "extrait_proche": "[6] « l'isoterma a 850 hPa, ovvero appena sopra i 1.500 metri di quota, intorno ai -10/-12 °C » — décrit une prévision, non une option exclue."
+  },
+  "INC@11": {
+   "fait_attendu": "Un fait daté où un acteur (par exemple un service météorologique ou un gestionnaire) reporte une décision ou met en place un dispositif provisoire en attendant une information nommée sur la température à 850 hPa.",
+   "extrait_proche": "[2] « ECMWF e GFS però non sono d'accordo: c'è una moderata divergenza tra i modelli meteo » — divergence modélisée, sans conduite organisée."
+  },
+  "POL@11": {
+   "fait_attendu": "Un fait daté montrant deux camps d'acteurs ou deux termes opposés revenant dans leur propre vocabulaire, avec des alignements exclusifs (rejoindre un pôle écarte de l'autre).",
+   "extrait_proche": "[5] « da una parte la persistenza dell'alta pressione subtropicale ... dall'altra lo scorrimento teso delle correnti oceaniche » — deux scénarios météorologiques, pas deux pôles d'acteurs."
+  },
+  "PER@11": {
+   "fait_attendu": "Trois occurrences datées (par exemple trois radiosondages de fin décembre sur plusieurs années) montrant le même état à 850 hPa à intervalle comparable, avec une phase identifiable.",
+   "extrait_proche": "[10] « Décembre est généralement un mois doux. La température moyenne est de 10,2 °C » — normale climatique, pas trois occurrences datées."
+  }
+ },
+ "etat": "",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "régimes de blocage anticyclonique subtropical et dorsale sur l'Italie centrale fin décembre, fréquence et persistance",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@11",
+    "INC@11"
+   ],
+   "requete": "écart entre scénarios GFS et ECMWF pour la température à 850 hPa en Italie à 10-15 jours d'échéance, décembre",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "cas de Noël doux en Italie centrale avec T850 > +5 °C malgré prévisions de froid",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@11"
+   ],
+   "requete": "incertitude des prévisions de température à 850 hPa à moyenne échéance en Méditerranée centrale en hiver",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@11",
+    "POL@11"
+   ],
+   "requete": "opposition entre scénario air arctique et scénario dorsale subtropicale sur l'Italie, Noël 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@11"
+   ],
+   "requete": "cas où les modèles prévoyaient un froid à 850 hPa en Italie fin décembre et où le radiosondage est resté doux",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@11"
+   ],
+   "requete": "configuration dipolaire dorsale subtropicale / talweg atlantique sur l'Europe et l'Italie en décembre",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@11",
+    "PER@11"
+   ],
+   "requete": "alternance saisonnière des régimes de circulation en Méditerranée centrale autour du solstice d'hiver",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@11"
+   ],
+   "requete": "épisodes où la dorsale subtropicale a cédé rapidement à une irruption froide sur l'Italie en décembre",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@11"
+   ],
+   "requete": "cycle annuel de la température à 850 hPa à Pratica di Mare, valeurs moyennes fin décembre",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@11",
+    "CTR@11"
+   ],
+   "requete": "rôle du forçage saisonnier vs forçage synoptique dans les T850 négatives en Italie centrale fin décembre",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PER@11"
+   ],
+   "requete": "Noëls exceptionnellement froids à 850 hPa en Italie centrale en dehors de la variabilité saisonnière attendue",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@11 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si la température à 850 hPa dans l'ascension radiosonde de 12:00 UTC du 25 décembre 2026 à Pratica di Mare (WMO 16245) est strictement inférieure à 0 °C selon l'archive Wyoming (ou IGRA en repli), NON sinon.",
+   "source_resolution": {
+    "emetteur": "University of Wyoming, Department of Atmospheric Science (archive radiosondes)",
+    "document": "Page radiosonde Wyoming pour la station 16245, ascension 2026-12-25 12:00 UTC (https://weather.uwyo.edu/wsgi/sounding?datetime=2026-12-25%2012:00:00&id=16245&type=TEXT:LIST), avec repli sur l'ascension 00:00 UTC ou l'archive IGRA/NOAA NCEI",
+    "regle_ambiguite": "Si l'ascension de 12:00 UTC est absente ou ne reporte pas de température à 850 hPa, utiliser l'ascension de 00:00 UTC du 25 décembre 2026 ; si aucune des deux ne fournit de T850, la question est annulée."
+   },
+   "vue_exterieure": {
+    "frequence": 0.11868686868686869,
+    "classe_de_reference": "ascensions radiosondes de 12:00 UTC à Pratica di Mare (WMO 16245) où la température au niveau 850 hPa est strictement inférieure à 0 °C",
+    "source": "Archives radiosondes Wyoming/IGRA (station 16245), période 1990-2025, fenêtre 15-25 décembre",
+    "periode": "1990-2025",
+    "disponible_le": "2026-12-15",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue comparable n'est disponible ; la classe de référence imposée est la seule base de comptage honnête.",
+    "ecart_critere": "identique : la classe compte exactement les ascensions de 12:00 UTC à Pratica di Mare avec T850 < 0 °C, ce qui correspond au critère de résolution (avec la règle de repli sur 00:00 UTC si l'ascension de 12:00 UTC manque)."
+   },
+   "programmation": {
+    "qui": "la dynamique atmosphérique (forçage saisonnier et circulation synoptique), avec une échéance fixée par le calendrier de la question (25 décembre 2026, 12 UTC)",
+    "engagement": "date de résolution publiée dans l'énoncé (2026-12-25) et calendrier des radiosondages quotidiens 00/12 UTC de la station 16245"
+   }
+  }
+ ],
+ "_reparations": [
+  "question « Le radiosondage de 12 UTC du 25 décembre » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Le radiosondage de 12 UTC du 25 décembre 2026 à Pratica di M",
+  "question « Les prévisions d'ensemble ECMWF/GEFS du  » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Les prévisions d'ensemble ECMWF/GEFS du 15 décembre 2026 pou"
+ ]
+}
