@@ -1,0 +1,444 @@
+{
+ "candidats": [
+  "INC@7",
+  "CTR@7",
+  "POL@7",
+  "HIE@5",
+  "TRC@7",
+  "CTR@5"
+ ],
+ "contre_candidate": [
+  "TRC@7",
+  "CTR@5"
+ ],
+ "mots": [
+  {
+   "carte": "INC",
+   "strate": 7,
+   "intensite": "F",
+   "fait": "Au 15 décembre 2026, l'échange de 1 702 contre 1 702 annoncé le 11 décembre par Trump après un appel avec Poutine reste non confirmé par Kyiv : les dates du 15-16 décembre sont « provisoires » selon l'aide de Poutine Ushakov, le Kremlin dit le 9 décembre que les contacts se poursuivent au niveau des services de renseignement pour « finaliser les listes », et l'Ukraine n'a pas commenté officiellement les dates proposées.",
+   "objet": "tenue effective de l'échange de prisonniers de décembre 2026",
+   "source": "Ukrainska Pravda (2026-12-11) ; Anadolu Agency (2026-12-09)",
+   "source_url": "https://pravda.com.ua/eng/news/2026/12/11/8067373",
+   "source_urls": [
+    "https://pravda.com.ua/eng/news/2026/12/11/8067373",
+    "https://aa.com.tr/en/eurasia/kremlin-says-russia-hopes-trilateral-ukraine-talks-will-resume-by-early-2027/4152896"
+   ],
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Trump affirme le 11 décembre que l'échange est « finalisé » et le Kremlin nomme une date (15-16 décembre), ce qui réduit l'indétermination ; mais la confirmation ukrainienne manque et les listes ne sont pas closes.",
+   "portee": "marginale",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un média ukrainien rapportant les propos de Trump et d'Ushakov, et une agence turque rapportant Peskov : deux producteurs distincts, aucun ne reprenant l'autre"
+   },
+   "passage": [
+    {
+     "localisation": "[1] Ukrainska Pravda, 11 décembre, paragraphe « Details »",
+     "relation": "soutient",
+     "extrait": "Ushakov said Putin has proposed that the prisoner exchange be held on 15-16 December. The Ukrainian authorities have yet to comment officially or confirm the proposed dates."
+    },
+    {
+     "localisation": "[5] Anadolu, 9 décembre, citation de Peskov",
+     "relation": "soutient",
+     "extrait": "Contacts regarding prisoner exchanges continue at the working level through the intelligence services. We hope to be able to finalize the final lists and move forward with the agreed-upon exchange"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs issues restent possibles (échange le 15-16 décembre, report, échange partiel) et cette indétermination organise les conduites : contacts techniques des renseignements pour finaliser les listes, déclarations prudentes, absence de confirmation officielle ukrainienne",
+    "support": {
+     "type": "texte",
+     "reference": "dépêches de presse datées des 9 et 11 décembre 2026 rapportant les propos de Peskov, Ushakov et Trump",
+     "disponible_le": "2026-12-11"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée : travail sur les listes, dates provisoires, déclarations conditionnelles",
+    "contredirait": "une issue déjà connue des acteurs, par exemple des listes closes et une date confirmée par les deux parties"
+   },
+   "option": {
+    "acteur": "Bureau présidentiel ukrainien et services de renseignement",
+    "avant": "attendre la confirmation des listes et des dates",
+    "apres": "poursuivre les contacts techniques sans annonce publique tant que les listes ne sont pas finalisées"
+   },
+   "a6": "INCERTITUDE@7 : CONTRAINTE → (les listes et la capacité ne bloquent pas l'option, elles sont en cours de finalisation) ; ÉMERGENCE → (aucune règle commune sans gouvernement n'est en jeu ici)"
+  },
+  {
+   "carte": "CTR",
+   "strate": 7,
+   "intensite": "f",
+   "fait": "Le 2 décembre 2026, l'aide du Kremlin Medinsky affirme que la Russie a transmis une liste de 1 175 prisonniers ukrainiens et que Kyiv n'en a retenu que 117 et n'a pas fourni sa propre liste ; le 9 décembre, Peskov indique que les listes ne sont pas finalisées et que les contacts passent par les services de renseignement, ce qui borne l'échange à un nombre et à un calendrier non encore fixés.",
+   "objet": "taille et calendrier de l'échange de prisonniers",
+   "source": "TASS (2026-12-02) ; Anadolu Agency (2026-12-09)",
+   "source_url": "https://tass.com/politics/2228307",
+   "source_urls": [
+    "https://tass.com/politics/2228307",
+    "https://aa.com.tr/en/eurasia/kremlin-says-russia-hopes-trilateral-ukraine-talks-will-resume-by-early-2027/4152896"
+   ],
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Le 11 décembre, Trump annonce un accord finalisé de 1 702 contre 1 702 avec une date proposée au 15-16 décembre, ce qui lève une partie de la borne ; mais la confirmation ukrainienne manque et les listes restent à finaliser.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "une agence d'État russe rapportant Medinsky et une agence turque rapportant Peskov : deux producteurs distincts, aucun ne reprenant l'autre"
+   },
+   "passage": [
+    {
+     "localisation": "[8] TASS, 2 décembre, citation de Medinsky",
+     "relation": "soutient",
+     "extrait": "A week ago, we sent Ukraine a list of 1,175 Ukrainian troops we are ready to release through a one-for-one prisoner swap. Kiev has now picked 117 of them"
+    },
+    {
+     "localisation": "[5] Anadolu, 9 décembre, citation de Peskov",
+     "relation": "soutient",
+     "extrait": "We hope to be able to finalize the final lists and move forward with the agreed-upon exchange"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "l'échange est borné par des listes nominatives non closes et un calendrier non fixé, ce qui retire l'option d'un échange immédiat de grande ampleur",
+    "support": {
+     "type": "texte",
+     "reference": "déclarations datées de Medinsky (TASS, 2 décembre 2026) et de Peskov (Anadolu, 9 décembre 2026)",
+     "disponible_le": "2026-12-09"
+    },
+    "attendu": "l'échange ne peut se tenir qu'une fois les listes finalisées ; les acteurs travaillent à lever cette borne",
+    "contredirait": "des listes closes et une date confirmée par les deux parties, rendant l'échange immédiatement possible"
+   },
+   "option": {
+    "acteur": "services de renseignement russe et ukrainien",
+    "avant": "échanger sur la base des listes transmises",
+    "apres": "finaliser les listes avant tout mouvement de prisonniers"
+   },
+   "a6": "CONTRAINTE@7 : HIÉRARCHIE → (aucun ordre de préséance entre États n'est en jeu) ; INCERTITUDE → (la borne est matérielle, les listes, pas une indétermination sur l'issue) ; POLARITÉ → (l'opposition des camps est portée par POL@7, pas par les listes) ; SEUIL → (aucun franchissement irréversible observé) ; TRACE·MÉMOIRE → (les listes sont un acte présent, pas un héritage)"
+  },
+  {
+   "carte": "POL",
+   "strate": 7,
+   "intensite": "f",
+   "fait": "Le 2 décembre 2026, l'aide du Kremlin Medinsky accuse Kyiv de ne vouloir reprendre que 117 des 1 175 prisonniers proposés et de privilégier les combattants d'Azov ; le même jour, le Coordination Headquarters ukrainien rejette ces accusations comme une « provocation informationnelle » et affirme avoir transmis ses listes à l'avance, chaque camp se définissant contre l'autre.",
+   "objet": "relation Russie-Ukraine sur l'échange de prisonniers",
+   "source": "TASS (2026-12-02) ; Ukrainska Pravda (2026-12-02)",
+   "source_url": "https://tass.com/politics/2228307",
+   "source_urls": [
+    "https://tass.com/politics/2228307",
+    "https://pravda.com.ua/eng/news/2026/12/02/8065702"
+   ],
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Les États-Unis, tiers médiateur, ont obtenu un accord en principe à Abu Dhabi les 10-11 novembre et Trump annonce le 11 décembre un échange finalisé ; ce tiers ne forme pas un troisième pôle stable mais atténue la lecture bipolaire.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "une agence d'État russe et un média ukrainien : deux producteurs adverses, chacun rendant compte de sa propre position"
+   },
+   "passage": [
+    {
+     "localisation": "[8] TASS, 2 décembre, citation de Medinsky",
+     "relation": "soutient",
+     "extrait": "The incredible humanism Russia is demonstrating and our willingness to send these poor drafted Ukrainian service members home in exchange for our troops is being obstructed by the somewhat selective approach adopted by the Kiev regime"
+    },
+    {
+     "localisation": "[9] Ukrainska Pravda, 2 décembre",
+     "relation": "soutient",
+     "extrait": "Russia continues to use prisoner exchanges for information provocations and manipulation."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "chaque camp construit sa position contre l'autre (humanisme russe contre provocation russe), ce qui rend toute concession coûteuse",
+    "support": {
+     "type": "texte",
+     "reference": "déclarations datées de Medinsky (TASS, 2 décembre 2026) et du Coordination Headquarters ukrainien (Ukrainska Pravda, 2 décembre 2026)",
+     "disponible_le": "2026-12-02"
+    },
+    "attendu": "les accusations réciproques durcissent les positions et rendent la coopération dépendante d'un tiers",
+    "contredirait": "une troisième position stable, ou des alignements croisés durables"
+   },
+   "option": {
+    "acteur": "Kyiv",
+    "avant": "répondre aux accusations russes sur le fond",
+    "apres": "rejeter publiquement les accusations comme provocation et maintenir la position par les canaux internationaux"
+   },
+   "tiers": {
+    "type": "mediateur",
+    "qui": "États-Unis (Trump, Witkoff, Kushner)",
+    "fait": "Accord en principe obtenu à Abu Dhabi les 10-11 novembre 2026 et échange annoncé comme finalisé par Trump le 11 décembre 2026 après un appel avec Poutine"
+   },
+   "a6": "POLARITÉ@7 : CONTRAINTE → (les listes bornent l'échange, elles ne créent pas l'opposition) ; SEUIL → (aucun franchissement irréversible observé à ce stade)"
+  },
+  {
+   "carte": "HIE",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Le 7 décembre 2026, Kyrylo Budanov, chef du Bureau présidentiel ukrainien, déclare espérer un échange de plus de mille personnes « d'ici la fin de la semaine », alors que le 2 décembre le Coordination Headquarters pour le traitement des prisonniers de guerre affirmait avoir soumis les listes et être prêt ; le Bureau présidentiel fixe le calendrier et l'annonce, le Coordination Headquarters exécute les listes.",
+   "objet": "chaîne d'annonce et d'exécution de l'échange côté ukrainien",
+   "source": "Ukrainska Pravda (2026-12-11, reprenant Ukrinform du 2026-12-07) ; Hromadske (2026-12-03)",
+   "source_url": "https://pravda.com.ua/eng/news/2026/12/11/8067373",
+   "source_urls": [
+    "https://pravda.com.ua/eng/news/2026/12/11/8067373",
+    "https://hromadske.ua/en/war/275405-ukraine-confirms-readiness-for-major-prisoner-exchange-rejects-russian-claims-of-delays"
+   ],
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Le 11 décembre, Trump annonce l'échange finalisé sans mentionner Zelensky, et le Kremlin nomme la date ; l'annonce vient donc aussi de l'extérieur de la chaîne ukrainienne, ce qui affaiblit la lecture d'un ordre interne strictement hiérarchique.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un média ukrainien rapportant Budanov et un autre média ukrainien rapportant le Coordination Headquarters : deux producteurs distincts, aucun ne reprenant l'autre"
+   },
+   "passage": [
+    {
+     "localisation": "[10] Kyiv Post, 11 décembre, reprenant Ukrinform du 7 décembre",
+     "relation": "soutient",
+     "extrait": "According to Ukrinform on Dec. 7, Budanov said more than 1,000 people could be exchanged, possibly by the end of that week."
+    },
+    {
+     "localisation": "[9] Hromadske, 3 décembre, citation du Coordination Headquarters",
+     "relation": "soutient",
+     "extrait": "Ukraine has already submitted lists of captives it seeks to bring home in the next prisoner exchange and remains ready to proceed"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "le chef du Bureau présidentiel fixe le calendrier et porte l'annonce, le Coordination Headquarters exécute les listes : une position prime sur l'autre dans la chaîne de décision",
+    "support": {
+     "type": "texte",
+     "reference": "déclarations datées de Budanov (Ukrinform, 7 décembre 2026) et du Coordination Headquarters (Hromadske, 3 décembre 2026)",
+     "disponible_le": "2026-12-07"
+    },
+    "attendu": "les ordres et annonces descendent du Bureau présidentiel vers le Coordination Headquarters, qui rend compte de l'exécution",
+    "contredirait": "un arbitrage du Bureau présidentiel ignoré sans conséquence, ou un ordre circulaire"
+   },
+   "option": {
+    "acteur": "Coordination Headquarters",
+    "avant": "traiter les listes selon ses propres critères",
+    "apres": "aligner le calendrier et l'annonce sur la position du chef du Bureau présidentiel"
+   },
+   "a6": "HIÉRARCHIE@5 : CONTRAINTE → (les listes bornent l'action, elles ne créent pas l'ordre de préséance) ; PROPORTION → (aucun rapport de grandeurs entre unités n'est en jeu) ; REC → (aucune réciprocité entre services n'est établie) ; RES → (aucune synchronisation de rythmes n'est observée)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Le site officiel de la présidence ukrainienne (president.gov.ua/en/news/all) publie-t-il, entre le 15 et le 31 décembre 2026, un rapport établissant le retour effectif de 1 000 prisonniers ou détenus civils ukrainiens vivants de la captivité russe ?",
+   "si_oui": "indetermine",
+   "si_non": "INC@7",
+   "resolution": "page d'actualités du site présidentiel ukrainien, https://www.president.gov.ua/en/news/all, du 15 au 31 décembre 2026",
+   "justification": {
+    "oui": "un rapport officiel établissant le retour de 1 000 personnes tranche l'indétermination sur la tenue de l'échange et réalise l'événement SEU@7",
+    "non": "l'absence de rapport officiel à la fin de la fenêtre laisse l'échange non établi, ce qui maintient l'indétermination sur l'issue"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Les services de renseignement russe et ukrainien annoncent-ils, avant le 31 décembre 2026, la finalisation des listes et une date confirmée par les deux parties ?",
+   "si_oui": "CTR@7",
+   "si_non": "INC@7",
+   "resolution": "déclarations datées du Kremlin (Peskov, Ushakov) et du Bureau présidentiel ukrainien ou du Coordination Headquarters entre le 15 et le 31 décembre 2026",
+   "justification": {
+    "oui": "la finalisation des listes et une date confirmée lèvent la borne matérielle qui empêche l'échange immédiat",
+    "non": "sans listes finalisées ni date confirmée, l'issue de l'échange reste indéterminée"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "TRC@7": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "TRC@7": "non_cherchee",
+  "CTR@5": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-15 | 17 jours] INCERTITUDE@7[F] + CONTRAINTE@7[f] + POLARITÉ@7[f] + HIÉRARCHIE@5[f]",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@7"
+   ],
+   "requete": "Ukraine Russia prisoner exchange uncertainty statements December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@7",
+    "CTR@7"
+   ],
+   "requete": "Ukraine Russia POW swap stalled vs scheduled December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@7"
+   ],
+   "requete": "Russia denies Ukraine prisoner exchange claims December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@7"
+   ],
+   "requete": "constraints on Ukraine Russia prisoner exchange capacity logistics December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@7"
+   ],
+   "requete": "Ukraine Russia exchange delayed beyond December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@7"
+   ],
+   "requete": "Ukraine Russia geopolitical polarization prisoner swap December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@7",
+    "INC@7"
+   ],
+   "requete": "political will vs uncertainty in Ukraine Russia prisoner exchange December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@7"
+   ],
+   "requete": "Russia refuses large prisoner exchange December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "Ukrainian Coordination Headquarters prisoner exchange announcements December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@5",
+    "CTR@5"
+   ],
+   "requete": "presidential office vs coordination headquarters reporting prisoner returns December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "Ukraine presidential website no report prisoner exchange December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@7"
+   ],
+   "requete": "history of Ukraine Russia prisoner exchange scale 2022-2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@7 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si, entre le 30 novembre 2026 et le 1er janvier 2027 (UTC), la page news du site president.gov.ua publie un ou plusieurs rapports établissant le retour de 1 000 prisonniers de guerre et/ou détenus civils ukrainiens vivants depuis la captivité russe au cours de décembre 2026.",
+   "source_resolution": {
+    "emetteur": "Présidence de l'Ukraine (president.gov.ua, page news)",
+    "document": "Page « All news » du site officiel de la présidence ukrainienne (https://www.president.gov.ua/en/news/all)",
+    "regle_ambiguite": "Seuls les rapports publiés sur la page news présidentielle comptent ; les annonces d'autres acteurs (Coordination HQ, médias) ne suffisent pas ; le cumul de plusieurs rapports partiels dans le mois peut atteindre le seuil ; les retours doivent être de personnes vivantes et effectivement transférées sous juridiction ukrainienne."
+   },
+   "vue_exterieure": {
+    "frequence": 0.01890989988876529,
+    "classe_de_reference": "mois calendaires (fenêtres de même durée) au cours desquels le site officiel de la présidence ukrainienne rapporte le retour de 1 000 prisonniers ou détenus civils ukrainiens vivants depuis la captivité russe",
+    "source": "Kyiv Independent / KI Insights (données sur les échanges de prisonniers 2022-2026) ; Coordination Headquarters for the Treatment of PoWs ; Reuters",
+    "periode": "2022-2026",
+    "disponible_le": "2026-12-15",
+    "classe_alternative": {
+     "frequence": 0.017,
+     "classe_de_reference": "mois calendaires au cours desquels un échange unique de 1 000 prisonniers ou plus est rapporté (échanges « 1 000 pour 1 000 »)",
+     "source": "Kyiv Independent / KI Insights ; The Guardian ; Meduza",
+     "pourquoi_ecartee": "Elle ne compte que les échanges massifs uniques et ignore les cumuls mensuels de plusieurs échanges partiels ; elle sous-estime donc la classe imposée (cumul ≥ 1 000 dans le mois)."
+    },
+    "ecart_critere": "Identique : la classe compte les mois calendaires où le cumul des retours rapportés atteint 1 000, ce qui correspond exactement au critère de résolution (publication sur la page news présidentielle de rapports établissant ≥ 1 000 retours en décembre 2026). Seule différence : la classe de référence agrège sur un mois complet, tandis que la fenêtre de résolution est de 17 jours (15 déc. – 1er janv.), d'où la mise à l'échelle."
+   },
+   "programmation": {
+    "qui": "Les délégations américaine, ukrainienne et russe réunies à Abu Dhabi (accord de principe du 10–11 novembre 2026), avec le chef du Bureau présidentiel ukrainien Kyrylo Budanov comme point d'annonce côté Ukraine.",
+    "engagement": "Accord en principe annoncé publiquement (1 000 à 1 500 par camp, puis 1 200–1 300), déclarations de Budanov des 25 novembre et 7 décembre 2026 fixant un échange « dans les jours » avant le 14 décembre, et affirmation russe du 2 décembre d'une disponibilité pour 1 175 contre 1 175."
+   }
+  }
+ ],
+ "_reparations": [
+  "liaison illisible retirée : INC@7 CTR@7",
+  "liaison illisible retirée : INC@7 POL@7",
+  "liaison illisible retirée : CTR@7 POL@7",
+  "liaison illisible retirée : HIE@5 CTR@7",
+  "liaison illisible retirée : HIE@5 INC@7",
+  "rejet ajouté pour TRC@7 (candidate sans motif)",
+  "rejet ajouté pour CTR@5 (candidate sans motif)"
+ ],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "INC@7",
+   "vers": "cible",
+   "extrait": "Trump said his call with Putin finalized arrangements for a prisoner exchange that was agreed upon during negotiations in Abu Dhabi. The agreement will allow 3,404 prisoners, half from Russia and half from Ukraine",
+   "source": "https://usnews.com/news/politics/articles/2026-12-11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange"
+  },
+  {
+   "instruction": "lien",
+   "de": "CTR@7",
+   "vers": "cible",
+   "extrait": "On 2 December, the Coordination Headquarters for the Treatment of Prisoners of War reported that Ukraine had submitted prisoner exchange lists to Russia in advance and was ready to proceed with the exchange.",
+   "source": "https://pravda.com.ua/eng/news/2026/12/11/8067373"
+  },
+  {
+   "instruction": "lien",
+   "de": "POL@7",
+   "vers": "cible",
+   "extrait": "In a post on Telegram later Friday (December 11), Mr. Zelenskyy said he had also spoken with Mr. Trump by phone for more than 50 minutes and confirmed the details of the prisoner exchange, calling it the biggest of the war",
+   "source": "https://thehindu.com/news/international/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/article71810009.ece/amp"
+  },
+  {
+   "instruction": "lien",
+   "de": "HIE@5",
+   "vers": "cible",
+   "extrait": "On 7 December, Budanov said he hopes that Ukraine and Russia will begin a prisoner exchange involving over a thousand people by the end of this week.",
+   "source": "https://pravda.com.ua/eng/news/2026/12/11/8067373"
+  }
+ ]
+}
