@@ -1,0 +1,213 @@
+{
+ "candidats": [
+  "HIE@5",
+  "EME@5",
+  "CTR@6",
+  "CRO@6",
+  "INC@5",
+  "PRO@6"
+ ],
+ "contre_candidate": [
+  "INC@5",
+  "PRO@6"
+ ],
+ "mots": [
+  {
+   "carte": "HIE",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Au 15 décembre 2026, après 15 journées, le classement de Premier League ordonne Arsenal (34 pts), Manchester City (28), Brighton (27), Liverpool (26), Brentford (25), Hull et Leeds (24) : Liverpool est 4e, à un point du 3e et un point devant le 5e, l'ordre étant établi par les points puis la différence de buts.",
+   "objet": "classement de Premier League 2026-27, positions 1 à 6",
+   "source": "Sports.fr, classement Premier League ; Keenable cards, English Premier League standings 26/27 (Sportradar) ; Sky Sports, Premier League Table",
+   "source_url": "https://sports.fr/football/angleterre/classement.html",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Liverpool était 3e avant les matchs du 12-13 décembre et n'est plus 4e qu'à un point de Brighton ; l'ordre du top 3 n'est pas stable d'une journée à l'autre.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Sports.fr et Keenable cards (données Sportradar) publient chacun le tableau complet ; Sky Sports en donne les lignes 3 à 5 : trois producteurs distincts, aucun ne reprenant l'autre."
+   },
+   "passage": [
+    {
+     "localisation": "[1] tableau Sports.fr, lignes 3-5",
+     "relation": "soutient",
+     "extrait": "3 Brighton 27 | 4 Liverpool 26 | 5 Brentford 25"
+    },
+    {
+     "localisation": "[1] Keenable cards, tableau Sportradar",
+     "relation": "soutient",
+     "extrait": "3 Brighton & Hove Albion 15 8 3 4 28 11 +17 27 | 4 Liverpool FC 15 7 5 3 21 15 +6 26"
+    },
+    {
+     "localisation": "[8] Sky Sports, tableau",
+     "relation": "soutient",
+     "extrait": "4 Liverpool 15 7 5 3 21 15 +6 26"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un ordre de positions (points, puis différence de buts, puis buts marqués) classe les clubs et détermine qui prime sur qui au classement",
+    "support": {
+     "type": "donnee",
+     "reference": "classement officiel Premier League 2026-27 après la matchweek 15 (Sportradar via Keenable cards)",
+     "disponible_le": "2026-12-15"
+    },
+    "attendu": "les positions se départagent par points puis différence de buts, et un écart d'un point suffit à faire changer de rang",
+    "contredirait": "un classement où l'ordre ne suit pas les points, ou un écart tel qu'aucun match ne peut modifier le rang"
+   },
+   "option": {
+    "acteur": "Liverpool",
+    "avant": "4e à 26 points, un point derrière Brighton et un devant Brentford",
+    "apres": "une victoire à Tottenham le 19 décembre et à Hull le 26 décembre peut le placer dans les trois premiers"
+   },
+   "a6": "HIE@5 : CTR → (le calendrier et la date de clôture bornent les matchs comptés, ils ne créent pas l'ordre de préséance) ; PRO → (la différence de buts +6 contre +17 est un critère de départage, pas un rapport de grandeurs structurant) ; REC → (aucun échange réciproque entre clubs n'est montré) ; RES → (aucune résonance de rythmes entre équipes n'est observée)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Liverpool bat-il Tottenham à Anfield le 19 décembre 2026 et Hull City à l'extérieur le 26 décembre 2026, tout en conservant au moins autant de points que Brighton et Brentford sur la matchweek 16 ?",
+   "si_oui": "HIE@5",
+   "si_non": "indetermine",
+   "resolution": "résultats officiels de Liverpool-Tottenham (19 décembre) et Hull-Liverpool (26 décembre) et classement Premier League au 26 décembre 2026 à 23:59 GMT (premierleague.com, snapshot archivé avant le coup d'envoi du 27 décembre)",
+   "justification": {
+    "oui": "deux victoires porteraient Liverpool à 32 points et, avec les résultats des concurrents, le placeraient dans les trois premiers au 26 décembre, réalisant la persistance de HIE@5",
+    "non": "un ou deux résultats non victorieux, ou des victoires de Brighton et Brentford, laisseraient Liverpool 4e ou plus bas, ce qui ne désigne aucune autre carte de l'état"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "EME@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CRO@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "PRO@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "EME@5": "non_cherchee",
+  "CTR@6": "non_cherchee",
+  "CRO@6": "non_cherchee",
+  "INC@5": "non_cherchee",
+  "PRO@6": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-15 | 11 jours] HIÉRARCHIE@5[f]",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "classement Premier League après matchweek 15 saison 2026-27, positions 1 à 6 et écarts de points",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "calendrier Liverpool décembre 2026 matchs Premier League Tottenham Hull et reports éventuels",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "forme récente Liverpool cinq derniers matchs Premier League décembre 2026 buts marqués encaissés",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@5"
+   ],
+   "requete": "résultats des concurrents Brighton Brentford Leeds Hull en matchweek 16 et 17 décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@5",
+    "EME@5"
+   ],
+   "requete": "écart de points entre le 3e et le 5e de Premier League à Noël, fréquence historique de renversement en une journée",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "CRO@6"
+   ],
+   "requete": "impact des matchs reportés et de la charge de matchs sur le classement de Premier League en décembre",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@5"
+   ],
+   "requete": "incertitude sur les résultats de Liverpool Tottenham et Hull Liverpool, blessures van Dijk décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "différence de buts Liverpool +6 comparée à Brighton +17 et Brentford +15, tiebreak Premier League décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "HIÉRARCHIE@5 persiste",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "OUI si Liverpool occupe les positions 1, 2 ou 3 du classement de Premier League 2026-27 arrêté à 23h59 GMT le 26 décembre 2026, selon les règles de départage officielles (points, différence de buts, buts marqués) ; NON s'il est 4e ou moins.",
+   "source_resolution": {
+    "emetteur": "Premier League (premierleague.com), avec BBC Sport comme source de repli",
+    "document": "Classement officiel de la Premier League 2026-27 (https://www.premierleague.com/en/tables/premier-league/2026-27), snapshot archivé avant le coup d'envoi du premier match du 27 décembre 2026, ou reconstruction à partir des résultats officiels des matchs terminés au 26 décembre 2026",
+    "regle_ambiguite": "Les matchs du 27 décembre 2026 ou après ne comptent pas ; un match du 26 décembre reporté ou non terminé est exclu ; si le classement ne peut être établi, la question est annulée."
+   },
+   "vue_exterieure": {
+    "frequence": 0.17647058823529413,
+    "classe_de_reference": "saisons de Premier League où une équipe occupe une place dans le top 3 du classement à Noël (26 décembre) — événement de type « position dans le top 3 à une date fixe », et non « dépassement d'un niveau »",
+    "source": "ESPN, « Festive cheer or winter woes? » (liste des leaders à Noël 1992-2025 et classement final) ; Premier League, « How often do Christmas leaders go on to win the title? » ; Sports Mole, « Every Premier League team top at Christmas »",
+    "periode": "1992-2025",
+    "disponible_le": "2026-12-15",
+    "classe_alternative": {
+     "frequence": 0.97,
+     "classe_de_reference": "saisons de Premier League où l'équipe en tête à Noël termine dans le top 4",
+     "source": "Sports Mole, « Every Premier League team top at Christmas » (33 des 34 leaders à Noël ont terminé dans le top 4)",
+     "pourquoi_ecartee": "Cette classe mesure la persistance du leader à Noël, pas la présence de Liverpool dans le top 3 ; elle est plus large (top 4) et ne porte pas sur l'équipe d'intérêt."
+    },
+    "ecart_critere": "La classe de référence compte la présence d'une équipe (Liverpool) dans le top 3 à Noël sur l'ensemble des saisons, alors que le critère de résolution porte sur la position de Liverpool au 26 décembre 2026 précisément ; la classe est une fréquence de base historique, pas une prédiction de la saison en cours."
+   },
+   "programmation": {
+    "qui": "La Premier League fixe le calendrier des matchs (matchweek 17) et la date de résolution au 26 décembre 2026, 23:59 GMT ; les clubs et diffuseurs peuvent déplacer des matchs mais la date de clôture est fixée par la question.",
+    "engagement": "Calendrier officiel publié des 380 matchs de la saison 2026-27 (premierleague.com) et horaires confirmés pour la matchweek 17 (Hull v Liverpool le 26 décembre à 17:30 GMT)."
+   }
+  }
+ ],
+ "_reparations": [
+  "rejet ajouté pour EME@5 (candidate sans motif)",
+  "rejet ajouté pour CTR@6 (candidate sans motif)",
+  "rejet ajouté pour CRO@6 (candidate sans motif)",
+  "rejet ajouté pour INC@5 (candidate sans motif)",
+  "rejet ajouté pour PRO@6 (candidate sans motif)"
+ ]
+}

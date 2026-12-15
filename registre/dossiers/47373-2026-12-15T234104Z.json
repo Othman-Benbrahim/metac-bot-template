@@ -1,0 +1,176 @@
+{
+ "candidats": [
+  "CTR@11",
+  "INC@11",
+  "TRC@11",
+  "PER@11"
+ ],
+ "contre_candidate": [
+  "PER@11"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "PER@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "CTR@11": "non_cherchee",
+  "INC@11": "non_cherchee",
+  "TRC@11": "non_cherchee",
+  "PER@11": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "Twin Cities December 2026 temperature anomaly and snow depth, NWS CLI reports December 1-15 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "Minneapolis December average high temperature versus snowfall occurrence, historical relationship",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "Minneapolis measurable snow in December during warm El Niño winters, historical cases",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@11"
+   ],
+   "requete": "NWS 6-10 and 8-14 day outlook December 2026 Upper Mississippi Valley temperature and precipitation",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@11"
+   ],
+   "requete": "forecast skill for Minneapolis snowfall 10 days ahead, verification rates",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@11"
+   ],
+   "requete": "Minneapolis snow events that occurred despite above-normal temperature outlooks",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@11"
+   ],
+   "requete": "Twin Cities latest first measurable snow record 2026, 267 days since March 19 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@11"
+   ],
+   "requete": "Minneapolis snowfall after record-late first snow, historical analog seasons",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@11"
+   ],
+   "requete": "Minneapolis December snow after warm autumn, cases where late start did not preclude December snow",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@11"
+   ],
+   "requete": "MSP December 24 and 25 snowfall frequency 1991-2020 normals",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@11"
+   ],
+   "requete": "Minneapolis Christmas Day snowfall probability versus December 24, historical counts",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PER@11"
+   ],
+   "requete": "Minneapolis years with zero snow on both December 24 and 25, recent decades",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@11 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si le rapport CLI quotidien NWS MPX pour MSP indique une valeur SNOWFALL ≥ 0,1 po pour le 24 décembre 2026 ou le 25 décembre 2026 ; sinon NON.",
+   "source_resolution": {
+    "emetteur": "National Weather Service, bureau Twin Cities (MPX)",
+    "document": "Daily Climate Report (CLI) pour Minneapolis–St. Paul International Airport, ligne « SNOWFALL (IN) » des rapports datés du 24 et du 25 décembre 2026",
+    "regle_ambiguite": "Valeur « T » (trace) < 0,1 po ; en cas de version corrigée, la valeur corrigée prévaut ; les résumés de Chanhassen, St. Cloud et Eau Claire ne comptent pas."
+   },
+   "vue_exterieure": {
+    "frequence": 0.28346456692913385,
+    "classe_de_reference": "années où la station de Minneapolis–St. Paul (MSP) a enregistré une chute de neige mesurable d'au moins 0,1 pouce le 24 décembre ou le 25 décembre (valeur SNOWFALL du rapport climatique quotidien NWS, cumul des deux dates)",
+    "source": "Minnesota DNR / State Climatology Office, tableau annuel « Historical Chances of a White Christmas » (colonnes SNOW du 24 et du 25 décembre, Twin Cities, 1899-2025), recoupé avec les rapports CLI quotidiens NWS MPX pour MSP",
+    "periode": "1899-2025",
+    "disponible_le": "2026-12-15",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Les sources disponibles ne fournissent que des statistiques de profondeur au sol (« white Christmas », ≥ 1 po au sol le 25 déc., ~71-74 %), qui comptent la neige d'événements antérieurs et non la chute du jour même ; elles ne permettent pas de compter la classe imposée et sont donc écartées.",
+    "ecart_critere": "identique : la classe compte exactement les années avec SNOWFALL ≥ 0,1 po le 24 ou le 25 décembre à MSP, soit le critère de résolution (cumul des deux dates, « T » exclu)."
+   },
+   "programmation": {
+    "qui": "Le calendrier grégorien fixe les dates du 24 et du 25 décembre ; la météo (NWS) ne programme rien, mais l'échéance de résolution est fixée d'avance au 26 décembre 2026.",
+    "engagement": "Critères de résolution publiés : rapport CLI du NWS Twin Cities pour le 24 ou le 25 décembre 2026, valeur SNOWFALL ≥ 0,1 po."
+   }
+  }
+ ],
+ "_reparations": [
+  "question « Le rapport CLI du NWS Twin Cities pour l » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Le rapport CLI du NWS Twin Cities pour le 24 ou le 25 décemb",
+  "question « Les prévisions NWS 6-10 et 8-14 jours ém » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Les prévisions NWS 6-10 et 8-14 jours émises entre le 15 et ",
+  "rejet ajouté pour CTR@11 (candidate sans motif)",
+  "rejet ajouté pour INC@11 (candidate sans motif)",
+  "rejet ajouté pour TRC@11 (candidate sans motif)",
+  "rejet ajouté pour PER@11 (candidate sans motif)"
+ ]
+}
