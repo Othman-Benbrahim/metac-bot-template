@@ -1,0 +1,342 @@
+{
+ "candidats": [
+  "CRO@6",
+  "PRO@6",
+  "EME@6",
+  "CTR@6",
+  "HIE@5",
+  "RES@5",
+  "COM@5"
+ ],
+ "contre_candidate": [
+  "CTR@6",
+  "HIE@5"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le volume de tokens de DeepSeek V4.1 Flash 1017 sur OpenRouter est passé de 71,7 T sur sept jours (relevé du 2026-12-03) à 83,79 T pour la semaine du 7 au 13 décembre (relevé du 2026-12-14), soit une hausse mesurée d'environ 17 % sur une même grandeur, après une baisse de 14,10 % la semaine précédente.",
+   "objet": "volume hebdomadaire de tokens traités par DeepSeek V4.1 Flash 1017 sur OpenRouter",
+   "source": "China AI Dispatch, The Monday Brief №32 (2026-12-14) ; aiinfrainvestor.com, DeepSeek Token Share on OpenRouter (2026-12-03)",
+   "source_url": "https://chinaaidispatch.substack.com/p/the-monday-brief-32-the-handover",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "La même série montre une baisse de 14,10 % la semaine précédente (85,89 T pour la semaine au 6 décembre) et une chute du dimanche de 62,66 % ; la hausse n'est donc pas monotone.",
+   "portee": "substantielle",
+   "force_initiale": "F",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "deux producteurs distincts (une lettre d'analyse et un site de recherche) recalculant chacun les exports quotidiens d'OpenRouter à des dates différentes"
+   },
+   "passage": [
+    {
+     "localisation": "The Monday Brief №32, §1",
+     "relation": "soutient",
+     "extrait": "DeepSeek's 1017 build metered 83.79 trillion tokens last week, 33.17% of everything on OpenRouter"
+    },
+    {
+     "localisation": "aiinfrainvestor, tableau « Seven days »",
+     "relation": "soutient",
+     "extrait": "DeepSeek V4.1 Flash 1017 | 12.3 | 71.7 | 336"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une grandeur (tokens traités) augmente à un taux qui dépend de son propre niveau, jusqu'à une limite de capacité",
+    "support": {
+     "type": "donnee",
+     "reference": "exports quotidiens rankings-daily d'OpenRouter, séries hebdomadaires de tokens par modèle",
+     "disponible_le": "2026-12-14"
+    },
+    "attendu": "une série datée d'une même source dont l'accroissement suit le niveau atteint, avec une limite ou saturation visible",
+    "contredirait": "une hausse ponctuelle, ou à taux indépendant du niveau"
+   },
+   "option": {
+    "acteur": "OpenRouter / DeepSeek",
+    "avant": "volume hebdomadaire de 71,7 T (relevé du 3 décembre)",
+    "apres": "volume hebdomadaire de 83,79 T (semaine du 7 au 13 décembre)"
+   },
+   "a6": "CROISSANCE@6 : ÉMERGENCE → (aucune régularité collective apparue sans prescripteur ; il s'agit d'une grandeur mesurée) ; PROPORTION → (le rapport de parts est traité par PRO@6, la hausse de volume par CRO@6) ; TRANSFORMATION → (la grandeur augmente, l'entité ne change pas de forme)"
+  },
+  {
+   "carte": "PRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "La part de DeepSeek V4.1 Flash 1017 dans les tokens quotidiens d'OpenRouter est passée de 29,79 % le 2026-11-14 (export rankings-daily) à 33,17 % pour la semaine du 7 au 13 décembre 2026, et la part de DeepSeek comme laboratoire à 40,3 % des tokens de la semaine du 7 décembre contre 38,8 % quatre semaines plus tôt : un rapport entre parties mesuré à deux dates.",
+   "objet": "part de tokens d'OpenRouter détenue par DeepSeek V4.1 Flash 1017 et par le laboratoire DeepSeek",
+   "source": "OpenRouter, export rankings-daily du 2026-12-14 ; China AI Dispatch, The Monday Brief №32 (2026-12-14) ; BenchLeader, AI model usage (2026-11-12, mis à jour 15 déc. 2026)",
+   "source_url": "https://openrouter.ai/api/v1/datasets/exports/rankings-daily/2026-12-14.json",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "La part du laboratoire DeepSeek en requêtes texte est restée quasi stable (31,8 % la semaine du 9 novembre contre 31,6 % la semaine du 7 décembre), ce qui affaiblit la lecture d'une rupture de proportion.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "l'export primaire d'OpenRouter et un agrégateur tiers (BenchLeader) qui relit les mêmes points publics mais publie ses propres séries de parts"
+   },
+   "passage": [
+    {
+     "localisation": "export rankings-daily 2026-12-14, ligne du 2026-11-14",
+     "relation": "soutient",
+     "extrait": "\"share_of_daily_tokens\": 0.2978533084205903"
+    },
+    {
+     "localisation": "The Monday Brief №32, §1",
+     "relation": "soutient",
+     "extrait": "83.79 trillion tokens last week, 33.17% of everything on OpenRouter"
+    },
+    {
+     "localisation": "BenchLeader, tableau des laboratoires",
+     "relation": "soutient",
+     "extrait": "DeepSeek | 40.3% | 38.8% | +1.5 pts"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un rapport entre les grandeurs des parties d'un ensemble est conservé ou rompu quand l'ensemble change d'échelle",
+    "support": {
+     "type": "donnee",
+     "reference": "exports quotidiens rankings-daily d'OpenRouter, champ share_of_daily_tokens",
+     "disponible_le": "2026-12-14"
+    },
+    "attendu": "deux mesures du même rapport à deux dates, montrant conservation ou rupture",
+    "contredirait": "un rapport non mesuré, ou des grandeurs non comparables"
+   },
+   "option": {
+    "acteur": "DeepSeek",
+    "avant": "29,79 % des tokens quotidiens le 14 novembre 2026",
+    "apres": "33,17 % des tokens de la semaine du 7 au 13 décembre 2026"
+   },
+   "a6": "PROPORTION@6 : CROISSANCE → (la hausse de volume est traitée par CRO@6 ; ici c'est le rapport entre parties qui est mesuré) ; HIÉRARCHIE → (le rang est un ordre de préséance, pas un rapport de grandeurs)"
+  },
+  {
+   "carte": "EME",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Muse Ember 1.1, lancé le 2026-12-08 sur une route gratuite, a couru 14,5 T de tokens dans sa première semaine, soit 5,8 % de tous les tokens d'OpenRouter (semaine du 7 décembre), et est passé au 2e rang du classement OpenRouter deux jours après le lancement selon Alexandr Wang : une régularité de classement apparue sans consigne centrale, par adoption des utilisateurs.",
+   "objet": "position de Muse Ember 1.1 dans le classement quotidien d'OpenRouter",
+   "source": "Monetize Freedom (@BellwetherFCF) sur X (2026-12-14) ; digg.com, « Muse Ember 1.1 races to OpenRouter's No. 2 spot » (2026-12-10)",
+   "source_url": "https://x.com/BellwetherFCF/status/2132530147240648949",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "L'adoption est attribuée à la gratuité promotionnelle (route gratuite jusqu'au 15 décembre), ce qui suggère un déclencheur de prix plutôt qu'une convergence spontanée ; la régularité pourrait disparaître à la fin de la promotion.",
+   "portee": "substantielle",
+   "force_initiale": "F",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "un compte d'analyse financière recalculant les exports OpenRouter et une dépêche rapportant la déclaration d'un dirigeant de Meta : deux origines distinctes"
+   },
+   "passage": [
+    {
+     "localisation": "post X du 2026-12-14, §2",
+     "relation": "soutient",
+     "extrait": "It ran 14.5T tokens in its first week, 5.8% of all OpenRouter tokens (wk of Dec 7)"
+    },
+    {
+     "localisation": "digg.com, 2026-12-10, §1",
+     "relation": "soutient",
+     "extrait": "Two days after launch, Muse Ember 1.1 is the No. 2 model on OpenRouter, Alexandr Wang says."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une régularité collective (ici un classement d'usage) naît d'interactions locales d'utilisateurs sans prescripteur central",
+    "support": {
+     "type": "donnee",
+     "reference": "exports quotidiens rankings-daily d'OpenRouter, rangs et parts par modèle",
+     "disponible_le": "2026-12-14"
+    },
+    "attendu": "une diffusion de la régularité par imitation ou ajustement local, sans acte d'un centre",
+    "contredirait": "un acte central (décision, consigne) qui précède et prescrit la régularité"
+   },
+   "option": {
+    "acteur": "Meta",
+    "avant": "modèle absent du classement avant le 8 décembre 2026",
+    "apres": "2e rang quotidien et 5,8 % des tokens hebdomadaires"
+   },
+   "a6": "ÉMERGENCE@6 : CROISSANCE → (la hausse de volume est traitée par CRO@6 ; ici c'est l'apparition d'un rang collectif) ; INCERTITUDE → (aucune pluralité de possibles non tranchés n'est décrite) ; RÉCURSIVITÉ → (aucun indicateur publié ne réoriente l'activité vers lui-même) ; TRANSFORMATION → (le modèle est nouveau, il n'existe pas avant le 8 décembre)"
+  }
+ ],
+ "liaisons": [
+  "CRO@6 appui PRO@6",
+  "EME@6 renforcement PRO@6"
+ ],
+ "preuves_liaisons": [
+  "La hausse de volume de DeepSeek V4.1 Flash 1017 (71,7 T sur sept jours au 3 décembre → 83,79 T pour la semaine du 7 au 13 décembre, China AI Dispatch 2026-12-14) est le mouvement de grandeur qui porte la part mesurée à 33,17 % des tokens.",
+  "L'entrée de Muse Ember 1.1 à 14,5 T et 5,8 % des tokens dans la semaine du 7 décembre (post X du 2026-12-14) ajoute une part de laboratoire distincte (Meta, 7,9 % des tokens selon BenchLeader) au rapport de parts mesuré par PRO@6."
+ ],
+ "questions": [
+  {
+   "question": "Dans l'export rankings-daily daté du 2026-12-26, les cinq premières lignes du 2026-12-25 portent-elles au moins quatre slugs d'auteur distincts (par ex. deepseek, meta, z-ai, anthropic) ?",
+   "si_oui": "PRO@6",
+   "si_non": "indetermine",
+   "resolution": "export OpenRouter rankings-daily du 2026-12-26, lignes date = 2026-12-25, rank 1 à 5, slugs d'auteur avant le premier « / » de model_permaslug",
+   "justification": {
+    "oui": "quatre slugs distincts dans le top 5 confirment que la concentration par laboratoire reste mesurée à plusieurs parties, ce que PRO@6 décrit comme rapport entre parties",
+    "non": "moins de quatre slugs distincts signifierait une concentration accrue, sans que cela établisse une autre carte de l'état"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "La part hebdomadaire de DeepSeek V4.1 Flash 1017 dans les tokens d'OpenRouter dépasse-t-elle 33,17 % dans l'export du 2026-12-26 (semaine du 14 au 20 décembre) ?",
+   "si_oui": "CRO@6",
+   "si_non": "indetermine",
+   "resolution": "export OpenRouter rankings-daily du 2026-12-26, somme des total_tokens par jour pour deepseek/deepseek-v4.1-flash-20261017 rapportée au total quotidien",
+   "justification": {
+    "oui": "une part en hausse pour une troisième semaine consécutive confirme la dynamique de croissance auto-entretenue décrite par CRO@6",
+    "non": "une part en baisse ou stable ne tranche pas entre saturation et simple fluctuation"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "CTR@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "RES@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "COM@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-15 | 11 jours] CROISSANCE@6[f] + PROPORTION@6[f] + ÉMERGENCE@6[f]",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "OpenRouter daily token totals DeepSeek V4.1 Flash share trend December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "PRO@6"
+   ],
+   "requete": "OpenRouter top 5 daily share of tokens concentration December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "DeepSeek OpenRouter traffic decline week-over-week December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "OpenRouter daily top 5 percentage shares gap between rank 4 and rank 6 December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PRO@6",
+    "EME@6"
+   ],
+   "requete": "OpenRouter new model launch Muse Ember free tier ranking jump December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "OpenRouter top 50 models share of daily tokens other bucket December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "OpenRouter trending models Qwen4 Tinsel Alpha daily ranking December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@6",
+    "CTR@6"
+   ],
+   "requete": "OpenRouter free model variants share of daily tokens December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "OpenRouter new model launches failing to reach top 5 daily December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "OpenRouter author-level weekly market share OpenAI Google DeepSeek December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@5",
+    "RES@5"
+   ],
+   "requete": "OpenRouter OpenAI Google traffic spread across many models no single top 5 December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "OpenRouter single model dominance versus lab aggregate share December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si le nombre de slugs d'auteur distincts parmi les lignes rank 1 à 5 du 2026-12-25 dans l'export rankings-daily daté du 2026-12-26 (ou le premier export ultérieur contenant ces lignes) est strictement supérieur à 3.",
+   "source_resolution": {
+    "emetteur": "OpenRouter",
+    "document": "export rankings-daily daté du 2026-12-26 (https://openrouter.ai/api/v1/datasets/exports/rankings-daily/2026-12-26.json), à défaut le premier export ultérieur contenant les lignes du 2026-12-25",
+    "regle_ambiguite": "Les lignes rank 1 à 5 sont retenues sans départage ; l'organisation est le slug d'auteur précédant le premier « / » de model_permaslug ; les variantes :free et les versions datées comptent une seule fois par slug ; en cas de révision, l'export daté du 2026-12-26 fait foi."
+   },
+   "vue_exterieure": {
+    "frequence": 0.7272727272727273,
+    "classe_de_reference": "jours UTC où le nombre d'organisations distinctes (slugs d'auteur avant le premier « / » de model_permaslug) parmi les 5 premiers modèles du classement quotidien OpenRouter est strictement supérieur à 3",
+    "source": "exports OpenRouter rankings-daily (2026-12-14.json, latest.json) et classements OpenRouter/Kilo [R1][R2][R3]",
+    "periode": "2026-2026",
+    "disponible_le": "2026-12-15",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue comparable n'est fournie et aucune classe alternative honnête n'est documentée dans les sources.",
+    "ecart_critere": "identique : la classe compte exactement les jours UTC où le top 5 réunit strictement plus de 3 slugs d'auteur distincts, ce qui correspond au critère de résolution (valeur > 3 organisations)."
+   }
+  }
+ ]
+}
