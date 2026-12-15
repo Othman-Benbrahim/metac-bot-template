@@ -26,3 +26,8 @@
 - [moscow-man-fined-for-discrediting-the-army-with-a-poop-emoji](moscow-man-fined-for-discrediting-the-army-with-a-poop-emoji.md) (telephone/Qwen3-14B-Q4_0)
 - [putin-tells-g20-the-war-in-ukraine-is-not-an-illegal-invasio](putin-tells-g20-the-war-in-ukraine-is-not-an-illegal-invasio.md) (telephone/Qwen3-14B-Q4_0)
 - [ppp-meets-opposition-leaders-extends-invitation-to-join-elec](ppp-meets-opposition-leaders-extends-invitation-to-join-elec.md) (telephone/Qwen3-14B-Q4_0)
+- [govt-comes-under-fire-in-senate-over-rising-poverty-inflatio](govt-comes-under-fire-in-senate-over-rising-poverty-inflatio.md) (telephone/Qwen3-14B-Q4_0)
+- [nccia-clears-pml-n-mpa-saqib-chadhar-his-wife-of-harassment](nccia-clears-pml-n-mpa-saqib-chadhar-his-wife-of-harassment.md) (telephone/Qwen3-14B-Q4_0)
+- [great-improvement-being-reported-in-kps-security-situation-p](great-improvement-being-reported-in-kps-security-situation-p.md) (telephone/Qwen3-14B-Q4_0)
+- [iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-t](iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-t.md) (telephone/Qwen3-14B-Q4_0)
+- [a-closer-look-at-the-india-canada-cepa](a-closer-look-at-the-india-canada-cepa.md) (telephone/Qwen3-14B-Q4_0)
