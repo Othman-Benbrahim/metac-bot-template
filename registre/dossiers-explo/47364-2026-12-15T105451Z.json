@@ -1,0 +1,379 @@
+{
+ "candidats": [
+  "CTR@2",
+  "CRO@2",
+  "INC@2",
+  "TRC@2",
+  "REC@4",
+  "HIE@4",
+  "POL@4"
+ ],
+ "contre_candidate": [
+  "CRO@2",
+  "POL@4"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 2,
+   "intensite": "f",
+   "fait": "LeBron James, 41 ans, est soumis à une gestion de charge : six absences en 2026-27, toutes pour « low back/sciatica management », dont cinq dans le second match d'un back-to-back ; ni lui ni Embiid n'ont joué les deux matchs d'un back-to-back cette saison.",
+   "objet": "disponibilité de LeBron James pour le match du 25 décembre 2026",
+   "source": "covers.com, « Is LeBron James Playing Tonight? Latest Injury Updates & Odds Impact » (2026-12-15) ; AP News, « 76ers to sit LeBron James and Joel Embiid vs Rockets for injury management » (2026-11-28)",
+   "source_url": "https://covers.com/nba/is-lebron-james-playing-today-injury-updates&gsessionid=g9emc4vwolw66ye0kmc0nden1nhxu8p0xizljz7oexyrur4ovtwvog",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "covers.com, § absences",
+     "relation": "soutient",
+     "extrait": "James has missed six games in the 2026-27 season... All six absences were for low back/sciatica management."
+    },
+    {
+     "localisation": "AP News, 1er paragraphe",
+     "relation": "soutient",
+     "extrait": "Neither player has appeared in both games of a back-to-back this season."
+    }
+   ],
+   "contre_observation": "Le match de Noël n'est pas le second match d'un back-to-back (dernier match le 23 décembre à domicile contre Houston), et James a joué 29 minutes le 15 décembre ; la contrainte de gestion de charge ne s'applique donc pas mécaniquement à ce match.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "covers.com (site de paris/actualité) et AP News (agence de presse) rapportent séparément les mêmes absences et la même règle de back-to-back, sans se citer."
+   },
+   "garantie": {
+    "mecanisme": "une limite médicale et une règle de gestion de charge retirent des options de participation à un acteur nommé",
+    "support": {
+     "type": "donnee",
+     "reference": "journal des absences 2026-27 de LeBron James (six absences, toutes low back/sciatica management)",
+     "disponible_le": "2026-12-15"
+    },
+    "attendu": "des matchs où James est déclaré inactif ou limité en minutes, avec une règle de back-to-back appliquée",
+    "contredirait": "une participation sans restriction à tous les matchs, y compris les seconds de back-to-back"
+   },
+   "option": {
+    "acteur": "Philadelphia 76ers",
+    "avant": "aligner James sur tous les matchs",
+    "apres": "choisir entre l'aligner et le ménager selon le calendrier"
+   }
+  },
+  {
+   "carte": "CRO",
+   "strate": 2,
+   "intensite": "f",
+   "fait": "La moyenne de points de LeBron James en 2026-27 est de 16,8 à 17,5 points par match (23 matchs, 31,6 min), en baisse par rapport à 20,9 la saison précédente et 24,4 l'année d'avant ; ses cinq derniers matchs donnent 16, 28, 12, 16 et 14 points, et il a dépassé 25 points une seule fois (28 le 4 décembre).",
+   "objet": "production de points de LeBron James, saison 2026-27",
+   "source": "MatchWiz, « LeBron James — NBA Stats, Game Log & Props » (2026-12-15) ; NBC Sports, « LeBron James held to 14 points in blowout loss » (2026-12-15)",
+   "source_url": "https://matchwiz.ai/nba/player/lebron-james-1966",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "MatchWiz, ligne de saison",
+     "relation": "soutient",
+     "extrait": "LeBron James is averaging 16.8 points, 6.4 rebounds and 6.4 assists in 23 games for the 76ers in 2026-27, 31.6 minutes a night"
+    },
+    {
+     "localisation": "NBC Sports, 2e paragraphe",
+     "relation": "soutient",
+     "extrait": "averaging 17.5 points, 6.4 rebounds, 6.4 assists, 1.0 steals and 0.6 blocks through 21 games"
+    }
+   ],
+   "contre_observation": "James a inscrit 28 points le 4 décembre et 25 points le 25 novembre (triple-double) ; la baisse est une tendance moyenne, pas une saturation qui interdirait un match à 18+ points.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "MatchWiz (agrégateur de statistiques) et NBC Sports (média) publient séparément des moyennes concordantes (16,8 et 17,5) sur des fenêtres de matchs différentes."
+   },
+   "garantie": {
+    "mecanisme": "une grandeur (points par match) évolue à un taux qui dépend de son niveau, jusqu'à une limite liée à l'âge",
+    "support": {
+     "type": "donnee",
+     "reference": "séries de moyennes de points par saison de LeBron James, 2021-22 à 2026-27",
+     "disponible_le": "2026-12-15"
+    },
+    "attendu": "une série datée de moyennes en déclin progressif, avec un plateau bas",
+    "contredirait": "une hausse ponctuelle ou une moyenne stable indépendante de l'âge"
+   },
+   "option": {
+    "acteur": "Philadelphia 76ers",
+    "avant": "compter sur James comme premier scoreur",
+    "apres": "répartir le scoring sur Maxey et Embiid"
+   }
+  },
+  {
+   "carte": "INC",
+   "strate": 2,
+   "intensite": "f",
+   "fait": "La disponibilité de James pour le match de Noël reste indéterminée et organise les conduites : les 76ers ont jusqu'au 17 décembre pour publier leur premier rapport de blessures, et un marché de prédiction (« Will LeBron James play at the Lakers on Dec 25, 2026? ») est coté à 65 % ; la presse liste la lombalgie/sciatique récurrente comme principal risque.",
+   "objet": "participation de LeBron James au match du 25 décembre 2026",
+   "source": "covers.com, « Is LeBron James Playing Tonight? » (2026-12-15) ; llmodds.com, « Will LeBron James play at the Lakers on Dec 25, 2026? » (s.d.)",
+   "source_url": "https://llmodds.com/market/lebron-james-plays-76ers-christmas-at-lakers-2026",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "covers.com, § rapport de blessures",
+     "relation": "soutient",
+     "extrait": "The Sixers have until 5 p.m. ET on Wednesday to submit their first injury report for that game."
+    },
+    {
+     "localisation": "llmodds.com, § risque",
+     "relation": "soutient",
+     "extrait": "The main threat is his recurring sciatica or a new injury at age 41 during the seven weeks before the game."
+    }
+   ],
+   "contre_observation": "Le match de Noël est un retour très médiatisé à Los Angeles et ne suit pas un back-to-back ; les absences de James sont planifiées et non liées à une blessure aiguë, ce qui réduit l'indétermination.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "covers.com (média sportif) et llmodds.com (marché de prédiction) produisent séparément l'information sur l'échéance du rapport de blessures et sur le risque, sans se citer."
+   },
+   "garantie": {
+    "mecanisme": "plusieurs états futurs restent possibles et cette indétermination règle les conduites (attente du rapport, cotation, couverture)",
+    "support": {
+     "type": "donnee",
+     "reference": "cote du marché « Will LeBron James play at the Lakers on Dec 25, 2026? » à 65 %",
+     "disponible_le": "2026-12-15"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée : attente du rapport de blessures, cotation, scénarios concurrents",
+    "contredirait": "des conduites identiques quelle que soit l'issue, ou une participation déjà confirmée"
+   },
+   "option": {
+    "acteur": "Philadelphia 76ers",
+    "avant": "planifier la rotation sans savoir si James joue",
+    "apres": "attendre le rapport de blessures du 17 décembre pour fixer la rotation"
+   }
+  },
+  {
+   "carte": "TRC",
+   "strate": 2,
+   "intensite": "f",
+   "fait": "L'historique de Noël de James pèse sur l'attente : 26,3 points de moyenne en 20 matchs de Noël, mais 16 points le 25 décembre 2023 et 31 points le 25 décembre 2024 ; sa moyenne de saison 2026-27 est de 16,8 à 17,5 points.",
+   "objet": "performance de LeBron James les jours de Noël",
+   "source": "StatMuse, « Lebron Stats On Christmas » (2026-05-24) ; StatMuse, « Lebron Christmas Day Stats By Game Log » (2026-05-23)",
+   "source_url": "https://statmuse.com/nba/ask/lebron-stats-on-christmas",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "StatMuse, réponse agrégée",
+     "relation": "soutient",
+     "extrait": "has averaged 26.3 points, 7.3 rebounds and 7.1 assists in 20 games on December 25 in his career"
+    },
+    {
+     "localisation": "StatMuse, journal des matchs, ligne 12/25/2023",
+     "relation": "soutient",
+     "extrait": "12/25/2023 | vs | 37 | 16 | 9 | 8"
+    }
+   ],
+   "contre_observation": "La moyenne de 26,3 points sur 20 matchs de Noël est très supérieure au seuil de 17,5, ce qui joue contre la lecture d'un historique défavorable ; seule la dernière occurrence (16 points en 2023) est sous le seuil.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "unique",
+   "passage_note": "deux pages du même producteur (StatMuse) : une seule source",
+   "garantie": {
+    "mecanisme": "un résidu du passé (l'historique des performances de Noël) continue d'orienter les attentes présentes",
+    "support": {
+     "type": "donnee",
+     "reference": "journal des matchs de Noël de LeBron James, 2003-2024 (20 matchs)",
+     "disponible_le": "2026-05-24"
+    },
+    "attendu": "un trait présent (attente de performance) expliqué par un historique daté plutôt que par les seules forces actuelles",
+    "contredirait": "une performance entièrement expliquée par la forme actuelle, sans lien avec l'historique de Noël"
+   },
+   "option": {
+    "acteur": "observateurs et parieurs",
+    "avant": "attendre la moyenne de saison",
+    "apres": "ajuster l'attente selon l'historique de Noël"
+   }
+  }
+ ],
+ "liaisons": [
+  "CTR@2 appui INC@2",
+  "CRO@2 renforcement CTR@2"
+ ],
+ "preuves_liaisons": [
+  "Les six absences de James en 2026-27, toutes pour low back/sciatica management et cinq dans un second match de back-to-back (covers.com, 2026-12-15), sont le mécanisme qui laisse sa participation au 25 décembre indéterminée jusqu'au rapport de blessures du 17 décembre.",
+  "La baisse de moyenne à 16,8-17,5 points par match en 2026-27 (MatchWiz, 2026-12-15) rend la gestion de charge d'autant plus déterminante pour franchir 17,5 points."
+ ],
+ "questions": [
+  {
+   "question": "Le rapport de blessures des 76ers publié le 17 décembre 2026 liste-t-il LeBron James comme « out » ou « questionable » pour le match du 25 décembre ?",
+   "si_oui": "INC@2",
+   "si_non": "indetermine",
+   "resolution": "premier rapport de blessures des 76ers pour le match du 25 décembre, publié au plus tard le 17 décembre 2026 (covers.com, 2026-12-15)",
+   "justification": {
+    "oui": "une mention « out » ou « questionable » confirme que l'indétermination sur sa participation organise encore les conduites à la date d'information",
+    "non": "une absence de mention ne dit rien sur la production de points ni sur une autre carte"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "LeBron James a-t-il joué les deux matchs d'un back-to-back en 2026-27, ou le match du 25 décembre suit-il un back-to-back ?",
+   "si_oui": "CTR@2",
+   "si_non": "indetermine",
+   "resolution": "calendrier des 76ers (match du 23 décembre contre Houston, puis 25 décembre à Los Angeles) et journal des matchs 2026-27",
+   "justification": {
+    "oui": "un back-to-back précédant Noël activerait la règle de gestion de charge qui retire l'option de jouer les deux matchs",
+    "non": "l'absence de back-to-back ne désigne aucune autre carte"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "REC@4": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@4": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@4": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-15 | 11 jours] CONTRAINTE@2[f] + CROISSANCE@2[f] + INCERTITUDE@2[f] + TRACE·MÉMOIRE@2[f]",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@2"
+   ],
+   "requete": "LeBron James minutes restriction and load management games missed, 2026-27 76ers",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@2"
+   ],
+   "requete": "LeBron James points in games after rest days vs back-to-backs, 2026-27",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@2"
+   ],
+   "requete": "LeBron James 30+ minutes games scoring under 18 points, 2026-27",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@2"
+   ],
+   "requete": "LeBron James scoring average decline by age, age 40 and 41 seasons",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@2"
+   ],
+   "requete": "LeBron James points per game December 2026 76ers recent games",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@2"
+   ],
+   "requete": "LeBron James 25+ point games at age 41, 2026-27 season",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@2"
+   ],
+   "requete": "LeBron James injury report status December 2026 76ers Lakers Christmas",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@2"
+   ],
+   "requete": "LeBron James availability probability Christmas Day game 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@2"
+   ],
+   "requete": "LeBron James DNP or limited minutes games December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@2"
+   ],
+   "requete": "LeBron James Christmas Day scoring history last five games",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@2"
+   ],
+   "requete": "LeBron James Christmas Day points vs career average comparison",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "REC@4",
+    "HIE@4"
+   ],
+   "requete": "LeBron James first game vs Lakers and Bronny James December 25 2026 preview",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@2 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si la feuille de match officielle NBA.com du 76ers at Lakers du 25/12/2026 montre LeBron James avec une valeur PTS strictement supérieure à 17,5 (au moins 18 points) ; NON sinon (y compris 0 s'il ne joue pas).",
+   "source_resolution": {
+    "emetteur": "NBA.com (statistiques officielles de la ligue)",
+    "document": "Box score officiel du match Philadelphia 76ers at Los Angeles Lakers du 25 décembre 2026 (https://www.nba.com/game/phi-vs-lal-0022600012/box-score), colonne PTS de LeBron James",
+    "regle_ambiguite": "La feuille de match NBA.com publiée après le match fait foi ; les corrections statistiques rétroactives ultérieures ne sont pas prises en compte ; si James n'apparaît pas, valeur = 0 ; si le match n'est pas terminé le 25/12/2026 (heure de l'Est), question annulée ; à défaut de box score NBA.com, sources crédibles."
+   },
+   "vue_exterieure": {
+    "frequence": 0.5833333333333334,
+    "classe_de_reference": "matchs de LeBron James (saison régulière) où il marque strictement plus de 17,5 points, c'est-à-dire au moins 18 points",
+    "source": "Basketball-Reference, game log 2025-26 de LeBron James (répartition des points par match) [R3]",
+    "periode": "2025-2026",
+    "disponible_le": "2026-07-10",
+    "classe_alternative": {
+     "frequence": 0.947,
+     "classe_de_reference": "matchs de Noël de LeBron James où il marque au moins 18 points",
+     "source": "Sporting News / NBA.com, performances de Noël 2003-2025 [R1]",
+     "pourquoi_ecartee": "La classe de référence imposée porte sur tous les matchs de saison régulière de la période 2025-2027, pas seulement sur les matchs de Noël ; de plus, la moyenne de Noël (26,7 pts) est une moyenne, pas un taux de dépassement de 17,5, et l'échantillon de Noël est petit et non représentatif de la période imposée."
+    },
+    "ecart_critere": "Identique : le critère de résolution est PTS > 17,5 (soit ≥ 18) dans le match cible ; la classe compte exactement les matchs joués avec PTS ≥ 18, et le match cible est un match joué de la période."
+   },
+   "programmation": {
+    "qui": "La NBA (calendrier officiel de la saison 2026-27), avec le match 0022600012 fixé au 25 décembre 2026 à 17h00 ET au Crypto.com Arena.",
+    "engagement": "Calendrier NBA publié pour Noël 2026 (nba.com/news/nba-on-christmas-day-schedule-2026-27) et fiche de match 0022600012 ; la résolution est prévue le 2026-12-26."
+   }
+  }
+ ]
+}
