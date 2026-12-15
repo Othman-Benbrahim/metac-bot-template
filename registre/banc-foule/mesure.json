@@ -1,0 +1,25 @@
+{
+ "scellees": 2,
+ "resolues": 0,
+ "controles": {
+  "1_prevision_avant_resolution": true,
+  "2_aucun_doublon": true,
+  "3_echecs_sous_20pc": true,
+  "part_echecs": 0.0,
+  "4_issues_autres_comptees": 0,
+  "resolutions_sans_date": 0,
+  "valides": true
+ },
+ "arrondi_Q": {
+  "n": 2,
+  "multiple_005": 0.5,
+  "multiple_01": 0.5
+ },
+ "arrondi_G": {
+  "n": 2,
+  "multiple_005": 1.0,
+  "multiple_01": 0.0
+ },
+ "il_faut": 250,
+ "verdicts_rendus": {}
+}
