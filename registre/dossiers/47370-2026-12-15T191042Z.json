@@ -1,0 +1,236 @@
+{
+ "candidats": [
+  "CRO@7",
+  "CTR@7",
+  "POL@7",
+  "HIE@5",
+  "COM@5"
+ ],
+ "contre_candidate": [
+  "CTR@7",
+  "HIE@5"
+ ],
+ "mots": [
+  {
+   "carte": "POL",
+   "strate": 7,
+   "intensite": "f",
+   "fait": "Le gouvernement yéménite et les Houthis se définissent l'un par l'autre dans un échange de frappes : le gouvernement militaire annonce 133 frappes aériennes contre des cibles houthies à Sanaa sur 24 h, tandis que le porte-parole houthi Yahya Saree présente les frappes saoudiennes comme des représailles aux attaques houthies.",
+   "objet": "relation gouvernement yéménite – Houthis",
+   "source": "Al Jazeera, « Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows » (2026-12-10)",
+   "source_url": "https://aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "L'ONU et Oman maintiennent un canal de médiation : le Houthis a transmis une proposition de cessez-le-feu à Oman le 30 novembre, et l'envoyé spécial Hans Grundberg a repris des consultations régionales le 9 décembre.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "unique",
+   "passage": [
+    {
+     "localisation": "titre et 1er paragraphe",
+     "relation": "soutient",
+     "extrait": "Government forces said 133 air strikes had been carried out against the Houthis in Sanaa over a 24-hour period."
+    },
+    {
+     "localisation": "dernier paragraphe",
+     "relation": "soutient",
+     "extrait": "The Houthis said the attack was in retaliation for ongoing Saudi aerial attacks in areas under their control in Yemen."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "deux pôles se définissent l'un par l'autre et organisent le champ : chaque camp justifie ses frappes par celles de l'autre",
+    "support": {
+     "type": "texte",
+     "reference": "Wayman, F. W. (1984), « Bipolarity and War: The Role of Capability Concentration and Alliance Patterns among Major Powers, 1816-1965 », Journal of Peace Research 21(1), 61-78, p. 63 — « cluster bipolarity »",
+     "disponible_le": "1984-01-01"
+    },
+    "attendu": "des alignements exclusifs : rejoindre un pôle écarte de l'autre, et les positions intermédiaires sont disqualifiées",
+    "contredirait": "une troisième position stable, ou des alignements croisés durables"
+   },
+   "option": {
+    "acteur": "gouvernement yéménite",
+    "avant": "revendiquer des frappes sans cadrage binaire explicite",
+    "apres": "chaque communiqué s'inscrit dans l'opposition frontale au pôle houthi, ce qui rend toute concession publique coûteuse"
+   },
+   "tiers": {
+    "type": "mediateur",
+    "qui": "Oman et l'envoyé spécial de l'ONU Hans Grundberg",
+    "fait": "Le 30 novembre 2026, les Houthis ont transmis à Oman une proposition de cessez-le-feu global ; le 9 décembre 2026, Grundberg a repris des consultations régionales à Riyad pour relancer le dialogue politique."
+   }
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Les chiffres de frappes aériennes revendiqués par l'armée yéménite dans ses communiqués quotidiens dépassent-ils 60 pour une seule zone (Sanaa, Taiz) entre le 15 et le 26 décembre 2026 ?",
+   "si_oui": "POL@7",
+   "si_non": "indetermine",
+   "resolution": "communiqués du porte-parole militaire yéménite relayés par Arab News ou Anadolu entre le 15 et le 26 décembre 2026",
+   "justification": {
+    "oui": "un chiffre de frappes aériennes supérieur à 60 dans une déclaration gouvernementale confirme la poursuite de l'escalade revendiquée et le cadrage bipolaire",
+    "non": "des chiffres inférieurs à 60 n'établissent pas le franchissement du seuil mais ne nient pas la polarité"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "CRO@7": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@7": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "COM@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "CRO@7": "non_cherchee",
+  "CTR@7": "non_cherchee",
+  "HIE@5": "non_cherchee",
+  "COM@5": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-15 | 11 jours] POLARITÉ@7[f]",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@7"
+   ],
+   "requete": "Yemeni army airstrikes claimed per day increasing December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@7",
+    "CTR@7"
+   ],
+   "requete": "Yemen air campaign tempo constraints ceasefire December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@7"
+   ],
+   "requete": "Yemeni military airstrike claims plateau or decline December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@7"
+   ],
+   "requete": "Yemen ceasefire talks December 2026 Saudi coalition air campaign pause",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@7",
+    "POL@7"
+   ],
+   "requete": "Yemen Houthi Saudi escalation December 2026 political constraints on strikes",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@7"
+   ],
+   "requete": "Yemen government military operations uninterrupted December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@7"
+   ],
+   "requete": "Yemen Houthi government escalation polarization December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@7",
+    "CRO@7"
+   ],
+   "requete": "Yemen escalation intensity versus political framing December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@7"
+   ],
+   "requete": "Yemen de-escalation dialogue December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "Yemen Presidential Leadership Council military spokesman statement authority December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@5",
+    "COM@5"
+   ],
+   "requete": "Yemen government military statement versus coalition statement attribution December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "Yemen military statement disavowed or attributed to coalition December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@7 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si une déclaration de l'armée du gouvernement yéménite reconnu (ou de son porte-parole) rapportant ≥60 frappes aériennes contre les Houthis sur ≤24 h est premièrement rapportée par Arab News ou une source crédible entre 00:00 UTC le 24/12/2026 et 00:00 UTC le 26/12/2026.",
+   "source_resolution": {
+    "emetteur": "armée du gouvernement yéménite reconnu internationalement / porte-parole Maj. Gen. Majed al-Nuzaili",
+    "document": "déclaration militaire relayée par Arab News ou source crédible",
+    "regle_ambiguite": "seuls les chiffres explicitement présentés comme frappes aériennes sur ≤24 h comptent ; les totaux d'« opérations » et les bilans agrégés multi-jours sont exclus ; le plus grand chiffre d'une déclaration multi-zones compte ; le timestamp de la première reprise détermine l'appartenance à la fenêtre."
+   },
+   "vue_exterieure": {
+    "frequence": 0.33057851239669434,
+    "classe_de_reference": "déclarations de l'armée du gouvernement yéménite reconnu internationalement (ou de son porte-parole) rapportant un nombre d'opérations aériennes contre les Houthis sur une période d'au plus 24 heures, avec un chiffre de frappes aériennes distinct des frappes d'artillerie, de drones, de roquettes et de tireurs",
+    "source": "déclarations quotidiennes de l'armée yéménite / porte-parole Maj. Gen. Majed al-Nuzaili relayées par Al Jazeera [R1], Anadolu [R2] et Ajel [R3]",
+    "periode": "2026-2026",
+    "disponible_le": "2026-12-15",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine n'est fournie ; la classe de référence imposée est la seule base honnête disponible.",
+    "ecart_critere": "identique : la classe compte exactement les déclarations gouvernementales donnant un chiffre de frappes aériennes sur ≤24 h, seuil ≥60, dans la fenêtre 24-25/12/2026."
+   }
+  }
+ ],
+ "_reparations": [
+  "question « Une déclaration unique des forces armées » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Une déclaration unique des forces armées yéménites rapportée",
+  "rejet ajouté pour CRO@7 (candidate sans motif)",
+  "rejet ajouté pour CTR@7 (candidate sans motif)",
+  "rejet ajouté pour HIE@5 (candidate sans motif)",
+  "rejet ajouté pour COM@5 (candidate sans motif)"
+ ]
+}
