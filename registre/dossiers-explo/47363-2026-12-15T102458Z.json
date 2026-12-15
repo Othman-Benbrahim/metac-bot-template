@@ -1,0 +1,434 @@
+{
+ "candidats": [
+  "POL@7",
+  "CTR@7",
+  "INC@7",
+  "HIE@7",
+  "CRO@6",
+  "RES@6",
+  "PRO@6"
+ ],
+ "contre_candidate": [
+  "INC@7",
+  "PRO@6"
+ ],
+ "mots": [
+  {
+   "carte": "POL",
+   "strate": 7,
+   "intensite": "F",
+   "fait": "Depuis l'effondrement du cessez-le-feu américano-iranien en juillet 2026, Washington et Téhéran mènent des blocus concurrents : CENTCOM a redirigé 170 navires commerciaux et désactivé sept navires depuis le 14 juillet, tandis que l'Iran a annoncé le 14 décembre le début de la « rupture du blocus » et menace de frapper les navires de guerre américains ; les deux camps se définissent l'un par l'autre dans leur propre vocabulaire (« kicking the hell out of Iran » / « blockade-breaking has begun »).",
+   "objet": "relation États-Unis–Iran autour du détroit d'Ormuz",
+   "source": "Euronews (2026-12-15) ; Al Jazeera (2026-12-04) ; JMIC Advisory Update 122 (2026-12-13)",
+   "source_url": "https://euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Des puissances régionales (voisins de l'Iran) mènent une diplomatie active les 12-13 décembre pour éviter une reprise des combats à grande échelle, et des médiateurs du Golfe tentent de relancer les pourparlers.",
+   "portee": "marginale",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Euronews relayant la télévision d'État iranienne IRIB et Al Jazeera relayant des déclarations de Trump et d'analystes : deux producteurs distincts rendant compte de camps opposés."
+   },
+   "passage": [
+    {
+     "localisation": "Euronews, §1-2",
+     "relation": "soutient",
+     "extrait": "« So the first order to break the blockade has been given to the armed forces »"
+    },
+    {
+     "localisation": "Al Jazeera 2026-12-04, §3",
+     "relation": "soutient",
+     "extrait": "Trump said Washington was « kicking the hell out of Iran, with the best blockade in naval history »"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "deux pôles se définissent l'un par l'autre (blocus / rupture du blocus) et organisent le champ maritime : chaque acteur est situé par rapport à eux",
+    "support": {
+     "type": "texte",
+     "reference": "Wayman 1984, « Bipolarity and War », Journal of Peace Research 21(1), p. 63 — « cluster bipolarity »",
+     "disponible_le": "1984-01-01"
+    },
+    "attendu": "des alignements exclusifs : rejoindre un pôle écarte de l'autre, les positions intermédiaires sont disqualifiées",
+    "contredirait": "une troisième position stable, ou des alignements croisés durables"
+   },
+   "option": {
+    "acteur": "Iran",
+    "avant": "négocier la levée du blocus par les canaux diplomatiques",
+    "apres": "toute concession apparaît comme une capitulation face au blocus, la rupture du blocus devient la seule voie"
+   },
+   "tiers": {
+    "type": "mediateur",
+    "qui": "puissances régionales voisines de l'Iran et médiateurs du Golfe",
+    "fait": "Le 13 décembre 2026, les voisins de l'Iran intensifient leurs efforts diplomatiques pour éviter une reprise des combats à grande échelle, tandis que des médiateurs du Golfe tentent de relancer les pourparlers (Iran International, 2026-12-13 ; CNBC, 2026-12-07)."
+   },
+   "a6": "POLARITÉ@7 : CONTRAINTE → (le blocus retire des options mais ne crée pas l'opposition, il la borne) ; SEUIL → (aucun franchissement irréversible reconnu par les parties n'est daté à ce stade)"
+  },
+  {
+   "carte": "CTR",
+   "strate": 7,
+   "intensite": "f",
+   "fait": "Le blocus naval américain des ports iraniens, rétabli le 14 juillet 2026, retire une option nommée aux opérateurs : CENTCOM a redirigé 170 navires commerciaux, désactivé sept navires et arraisonné deux navires pour vérification ; le 6 décembre, le tanker Fogas, parti d'un port iranien, a été désactivé après avoir ignoré les ordres, et l'Iran a répondu le 14 décembre en ordonnant la « rupture du blocus ».",
+   "objet": "navigation commerciale vers les ports iraniens",
+   "source": "CNBC (2026-12-07) ; JMIC Advisory Update 122 (2026-12-13) ; Euronews (2026-12-15)",
+   "source_url": "https://cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html?doc=108566430",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Le blocus n'empêche pas la circulation : plus de 4 500 navires commerciaux ont transité par le détroit sous protection américaine ces derniers mois, et des tankers reprennent le 15 décembre leurs trajets vers les zones de transfert au large d'Oman et des Émirats.",
+   "portee": "marginale",
+   "test": "double",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un communiqué de CENTCOM relayé par CNBC et une note d'évaluation de JMIC/UKMTO : deux producteurs distincts, l'un militaire américain, l'autre centre maritime britannique."
+   },
+   "passage": [
+    {
+     "localisation": "CNBC, §1-2",
+     "relation": "soutient",
+     "extrait": "American forces have redirected 166 commercial vessels and disabled seven that refused to comply with its orders since July"
+    },
+    {
+     "localisation": "JMIC Update 122, §2C",
+     "relation": "soutient",
+     "extrait": "170 commercial vessels have been redirected, and seven merchant ships have been disabled as a result of blockade enforcement"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une limite matérielle (blocus naval) retire une option nommée — l'accès aux ports iraniens — et son contournement est sanctionné par la désactivation du navire",
+    "support": {
+     "type": "texte",
+     "reference": "Morgan, Bapat, Kobayashi 2014, « Threat and Imposition of Economic Sanctions », Conflict Management and Peace Science 31(5), p. 5 — « economic sanctions »",
+     "disponible_le": "2014-01-01"
+    },
+    "attendu": "une option nommée devenue inaccessible, avec un contournement tenté (Fogas) et une sanction appliquée (navire désactivé)",
+    "contredirait": "une option restée accessible, seulement plus coûteuse"
+   },
+   "option": {
+    "acteur": "armateurs et opérateurs de navires",
+    "avant": "transiter librement vers les ports iraniens",
+    "apres": "être redirigé, arraisonné ou désactivé en cas de refus"
+   },
+   "a6": "CONTRAINTE@7 : HIÉRARCHIE → (le blocus ne crée pas un ordre de préséance entre États, il exclut une route) ; INCERTITUDE → (le blocus réduit l'éventail des options, il n'ajoute pas d'aléa) ; POLARITÉ → (l'opposition est portée par POL@7, le blocus n'en est que l'instrument) ; SEUIL → (aucun franchissement irréversible reconnu par les parties n'est daté)"
+  },
+  {
+   "carte": "INC",
+   "strate": 7,
+   "intensite": "f",
+   "fait": "Les acteurs maritimes agissent sous indétermination sur la cause et l'étendue des incidents : CENTCOM dément les affirmations iraniennes selon lesquelles cinq tankers auraient heurté des mines (13 décembre), l'IRGC réplique que « ce sont les mines qui ont frappé les navires », et JMIC note que les rapports officiels attribuent les attaques à des projectiles inconnus tout en invitant les marins à rester vigilants face à des tentatives de mouillage de mines ; les opérateurs adaptent leurs conduites (transits AIS-on réduits, arrêts puis reprise des trajets vers les zones de transfert).",
+   "objet": "cause et étendue des incidents dans le détroit d'Ormuz",
+   "source": "Iran International (2026-12-13) ; JMIC Advisory Update 122 (2026-12-13) ; Oilprice (2026-12-15)",
+   "source_url": "https://iranintl.news/en/202612135631",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Les acteurs disposent d'une évaluation officielle ferme : JMIC maintient le niveau de menace du détroit d'Ormuz à SEVERE et celui du golfe d'Oman à SUBSTANTIAL, ce qui réduit l'indétermination sur le niveau de risque.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Iran International rapportant les déclarations opposées de l'IRGC et de CENTCOM, et JMIC/UKMTO produisant sa propre évaluation : deux producteurs distincts."
+   },
+   "passage": [
+    {
+     "localisation": "Iran International, §2-3",
+     "relation": "soutient",
+     "extrait": "CENTCOM dismissed the claims as false, saying no vessels had struck mines"
+    },
+    {
+     "localisation": "JMIC Update 122, §2B",
+     "relation": "soutient",
+     "extrait": "Official attack reports list unknown projectiles rather than mines as the cause of all attacks"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs états cachés (projectile, mine, cause inconnue) restent possibles pour les acteurs et cette indétermination règle leurs conduites (vigilance, réduction des transits, arrêt puis reprise)",
+    "support": {
+     "type": "texte",
+     "reference": "Chang-Liao, Fang 2021, « The Case for Maintaining Strategic Ambiguity in the Taiwan Strait », The Washington Quarterly 44(2), p. 46 — « strategic ambiguity »",
+     "disponible_le": "2021-01-01"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée (attente, couverture, report)",
+    "contredirait": "des conduites identiques quelle que soit l'issue, ou une issue déjà connue des acteurs"
+   },
+   "option": {
+    "acteur": "opérateurs de navires",
+    "avant": "transiter selon les routes habituelles",
+    "apres": "réduire les transits AIS-on, s'arrêter puis reprendre selon les évaluations de menace"
+   },
+   "a6": "INCERTITUDE@7 : CONTRAINTE → (le blocus exclut une option, il ne crée pas l'indétermination sur la cause des incidents) ; ÉMERGENCE → (aucune règle commune n'émerge de l'indétermination)"
+  },
+  {
+   "carte": "HIE",
+   "strate": 7,
+   "intensite": "f",
+   "fait": "Une chaîne de validation et de subordination s'observe dans la gestion des incidents : les compagnies (Company Security Officer) rapportent à UKMTO, qui publie les avertissements numérotés (245-26 du 14 décembre), tandis que JMIC évalue et classe les menaces (SEVERE / SUBSTANTIAL) et que CENTCOM impose ses ordres aux navires commerciaux (redirection, arraisonnement, désactivation) ; l'IRGC, de son côté, exige des permis de transit et revendique un contrôle du détroit.",
+   "objet": "chaîne d'autorité sur la navigation dans le détroit d'Ormuz",
+   "source": "UKMTO Warning 245-26 (2026-12-14) ; JMIC Advisory Update 122 (2026-12-13) ; hormuz.now (2026-12-15)",
+   "source_url": "https://ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_245-26.pdf?rev=887299c27d3e464c8bb74de7364520bc",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "L'ordre est contesté : l'Iran revendique le contrôle du détroit et exige ses propres permis de transit, et CENTCOM rejette les affirmations iraniennes, de sorte que la préséance n'est pas reconnue par les deux parties.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un avertissement opérationnel d'UKMTO et une évaluation de JMIC, plus un relevé indépendant (hormuz.now) : producteurs distincts."
+   },
+   "passage": [
+    {
+     "localisation": "UKMTO Warning 245-26, en-tête",
+     "relation": "soutient",
+     "extrait": "Source: Company Security Officer — UKMTO has received a report of an incident 11NM west of Khasab"
+    },
+    {
+     "localisation": "hormuz.now, §1",
+     "relation": "soutient",
+     "extrait": "Ships are crossing under US naval coordination; Iran claims control and requires transit permits"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une position prime sur une autre selon un ordre partiellement transitif : le rapport de la compagnie est validé par UKMTO, l'évaluation de JMIC classe la menace, CENTCOM ordonne aux navires",
+    "support": {
+     "type": "texte",
+     "reference": "Zarakol 2017, « Theorising Hierarchies: An Introduction », dans Hierarchies in World Politics, p. 1-2 — « vertical relations of super- and subordination »",
+     "disponible_le": "2017-01-01"
+    },
+    "attendu": "un arbitrage ou une validation de l'une sur l'autre, effectivement suivi",
+    "contredirait": "un arbitrage ignoré sans conséquence, ou un ordre circulaire"
+   },
+   "option": {
+    "acteur": "opérateurs de navires",
+    "avant": "choisir librement leur route et leur signalement",
+    "apres": "se conformer aux ordres de CENTCOM et aux avertissements d'UKMTO sous peine de redirection ou de désactivation"
+   },
+   "a6": "HIÉRARCHIE@7 : CTR → (le blocus retire une option, il ne crée pas l'ordre de préséance) ; INC → (l'indétermination sur la cause des incidents ne produit pas la chaîne d'autorité) ; PRO → (aucun rapport de grandeurs mesuré) ; REC → (aucune mesure en miroir datée) ; RES → (aucune topologie de liens nommés)"
+  },
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "F",
+   "fait": "Le flux d'attaques sur les navires s'accélère à mesure que le stock de cibles exposées demeure élevé : 16 attaques au large de Musandam pendant les 224 premiers jours de la guerre (une toutes les deux semaines), puis 21 attaques sur les 50 jours suivants (une tous les deux jours), dont huit entre le 16 et le 21 novembre ; UKMTO recense 30 attaques en novembre 2026 (191-26 à 228-26) et quatre tankers touchés dans le détroit d'Ormuz depuis le 1er décembre, alors que 161 à 217 navires restent au mouillage à l'est du détroit.",
+   "objet": "nombre d'alertes « Attack » UKMTO dans la zone VRA",
+   "source": "Al Jazeera (2026-12-06) ; The Red Zone Newsletter (2026-12-01) ; JMIC Advisory Update 122 (2026-12-13)",
+   "source_url": "https://aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Le rythme n'est pas monotone : JMIC ne signale aucune attaque confirmée dans le golfe d'Oman sur la période du 1er mars au 13 décembre, et le trafic commercial reste environ 80 % inférieur aux niveaux d'avant-guerre, ce qui plafonne le nombre de cibles exposées.",
+   "portee": "marginale",
+   "test": "double",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "un décompte de Reuters relayé par Al Jazeera et le relevé numéroté d'UKMTO relayé par The Red Zone Newsletter : deux origines de comptage distinctes."
+   },
+   "passage": [
+    {
+     "localisation": "Al Jazeera 2026-12-06, §4",
+     "relation": "soutient",
+     "extrait": "Over the next 50 days, the area saw 21 attacks, or nearly one every two days"
+    },
+    {
+     "localisation": "The Red Zone Newsletter 2026-12-01",
+     "relation": "soutient",
+     "extrait": "UKMTO issued 38 numbered warnings and advisories in November, 191-26 to 228-26 with no gaps: 30 attacks"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "le taux d'attaques dépend du stock de cibles exposées (navires au mouillage à l'est d'Ormuz) et de la capacité de frappe, produisant une accélération jusqu'à une limite de capacité",
+    "support": {
+     "type": "donnee",
+     "reference": "série des alertes UKMTO numérotées 191-26 à 245-26, novembre-décembre 2026",
+     "disponible_le": "2026-12-14"
+    },
+    "attendu": "une série datée d'une même source dont l'accroissement suit le niveau atteint",
+    "contredirait": "une hausse ponctuelle, ou à taux indépendant du niveau"
+   },
+   "option": {
+    "acteur": "Iran / IRGC",
+    "avant": "frappes épisodiques toutes les deux semaines",
+    "apres": "frappes quasi quotidiennes sur les navires au mouillage et en transit"
+   },
+   "a6": "CROISSANCE@6 : ÉMERGENCE → (aucune règle commune n'émerge du flux d'attaques) ; PROPORTION → (aucun rapport entre grandeurs suivi à deux dates) ; TRANSFORMATION → (aucune activité reconvertie en conservant site et acteurs)"
+  }
+ ],
+ "liaisons": [
+  "POL@7 transfert CRO@6",
+  "INC@7 averti CRO@6",
+  "HIE@7 appui CTR@7"
+ ],
+ "preuves_liaisons": [
+  "L'opposition américano-iranienne produit directement le flux d'attaques : depuis l'effondrement du cessez-le-feu en juillet 2026, l'Iran mène des frappes quasi quotidiennes sur les navires pour briser le blocus (Al Jazeera, 2026-12-04 ; Bloomberg, 2026-12-08).",
+  "L'indétermination sur la cause des incidents (projectiles inconnus ou mines, démentis croisés CENTCOM/IRGC) précède et accompagne la hausse des alertes : JMIC invite à la vigilance face aux tentatives de mouillage de mines tout en maintenant la menace SEVERE (JMIC Update 122, 2026-12-13).",
+  "La chaîne d'autorité appuie le blocus : CENTCOM ordonne aux navires de se conformer, UKMTO relaie les avertissements et JMIC évalue la menace, ce qui rend le blocus effectif (JMIC Update 122, 2026-12-13 ; UKMTO Warning 245-26, 2026-12-14)."
+ ],
+ "questions": [
+  {
+   "question": "UKMTO publiera-t-il au moins trois alertes distinctes de catégorie « Attack » avec une date d'incident les 24 ou 25 décembre 2026, avant le 26 décembre 2026 à 23:59 UTC ?",
+   "si_oui": "CRO@6",
+   "si_non": "indetermine",
+   "resolution": "tableau de bord UKMTO Maritime Security Alerts (zone UKMTO VRA), alertes numérotées publiées jusqu'au 2026-12-26 23:59 UTC",
+   "justification": {
+    "oui": "trois alertes « Attack » en 48 h confirment la persistance du régime de croissance auto-entretenue du flux d'attaques",
+    "non": "moins de trois alertes ne permet pas de conclure à la persistance du régime ; aucune autre carte de l'état n'est établie par ce seul constat"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Les alertes UKMTO des 24-25 décembre 2026 seront-elles majoritairement classées « Attack » plutôt que « Suspicious Activity » ou « Advisory » ?",
+   "si_oui": "CRO@6",
+   "si_non": "indetermine",
+   "resolution": "catégorie UKMTO de chaque alerte publiée pour les incidents des 24-25 décembre 2026",
+   "justification": {
+    "oui": "la catégorie « Attack » est celle qui compte pour la résolution et confirme le flux d'attaques",
+    "non": "un classement en activité suspecte ou avis ne compte pas et ne départage aucune carte de l'état"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "RES@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "PRO@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-15 | 11 jours] POLARITÉ@7[F] + CONTRAINTE@7[f] + INCERTITUDE@7[f] + HIÉRARCHIE@7[f] + CROISSANCE@6[F]",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@7"
+   ],
+   "requete": "Iran missile drone attacks merchant shipping Strait of Hormuz December 2026 daily tempo",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@7",
+    "CTR@7"
+   ],
+   "requete": "Iran US blockade Hormuz tanker seizures versus kinetic strikes December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@7"
+   ],
+   "requete": "ceasefire de-escalation Iran shipping attacks Hormuz December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@7"
+   ],
+   "requete": "US maritime blockade Iran-linked tankers Hormuz enforcement December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@7",
+    "INC@7"
+   ],
+   "requete": "Hormuz traffic reduction anchored vessels attack exposure December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@7"
+   ],
+   "requete": "Hormuz shipping resumes normal traffic December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@7"
+   ],
+   "requete": "JMIC advisory Hormuz severe Gulf of Oman substantial December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@7",
+    "HIE@7"
+   ],
+   "requete": "UKMTO alert categorisation attack versus advisory December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@7"
+   ],
+   "requete": "Houthi Red Sea shipping attack resumption December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "UKMTO attack alerts per day trend November December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "RES@6"
+   ],
+   "requete": "attack concentration Strait of Hormuz versus Gulf of Aden December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "decline in tanker attacks Hormuz late December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CROISSANCE@6 persiste",
+   "semantique": "continue",
+   "temporalite": "generique",
+   "resolution": "OUI si le tableau de bord UKMTO (zone UKMTO VRA, catégorie « Attack », dates d'incident 24 ou 25 décembre 2026, publiées au plus tard le 26 décembre 23:59 UTC) liste au moins 3 numéros de référence distincts ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "UKMTO (United Kingdom Maritime Trade Operations)",
+    "document": "Maritime Security Alerts dashboard (ukmto.org/recent-incidents), complété par les alertes individuelles UKMTO et les synthèses VRA Weekly Overview",
+    "regle_ambiguite": "la catégorie UKMTO fait foi ; la date d'incident prime sur la date de publication ; chaque numéro de référence distinct compte une fois ; une alerte réémise avec un nouveau numéro pour le même incident ne compte pas deux fois"
+   },
+   "vue_exterieure": {
+    "frequence": 0.24277679280141484,
+    "classe_de_reference": "alertes UKMTO de catégorie « Attack » dans la zone de reporting « UKMTO VRA », comptées par numéro de référence d'alerte distinct",
+    "source": "UKMTO Maritime Security Alerts dashboard et UKMTO VRA Weekly Overview Report No. 19 (11 décembre 2026)",
+    "periode": "2026-2026",
+    "disponible_le": "2026-12-15",
+    "classe_alternative": null,
+    "motif_sans_alternative": "aucune question résolue voisine n'est fournie ; le registre historique UKMTO ne permet pas un comptage vérifiable sur une fenêtre comparable sans les données du tableau de bord",
+    "ecart_critere": "identique : même catégorie « Attack », même zone UKMTO VRA, même comptage par numéro de référence distinct, même fenêtre de dates d'incident"
+   }
+  }
+ ]
+}

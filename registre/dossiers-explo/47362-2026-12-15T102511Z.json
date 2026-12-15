@@ -1,0 +1,174 @@
+{
+ "candidats": [
+  "CTR@6",
+  "INC@6",
+  "POL@6",
+  "TRC@6",
+  "CTR@10",
+  "INC@10",
+  "PRO@10"
+ ],
+ "contre_candidate": [
+  "TRC@6",
+  "INC@10"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "PRO@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "silver price Fed rate hike December 2026 dollar index impact",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "INC@6"
+   ],
+   "requete": "silver realised volatility December 2026 daily swings 3-8%",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "silver rebound above 44 December 2026 technical levels",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "silver 30-day implied volatility December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "POL@6"
+   ],
+   "requete": "gold silver ratio 85 December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "silver forecast range December 2026 analysts",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "silver supply deficit 35 million ounces 2026 Silver Institute",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@6",
+    "TRC@6"
+   ],
+   "requete": "silver 2026 collapse from 121 peak path dependence",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "silver industrial demand photovoltaic 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "Christmas Eve thin trading silver close illiquid 24 December",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@10",
+    "PRO@10"
+   ],
+   "requete": "silver moving averages 50-day 200-day December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "silver early close Christmas Eve historical price behaviour",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si la clôture XAG/USD du 24 décembre 2026 affichée par Investing.com (ou une source crédible à défaut) est strictement supérieure à 43 $/oz ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "Investing.com (tableau historique quotidien XAG/USD), à défaut source crédible selon les définitions Metaculus",
+    "document": "https://www.investing.com/currencies/xag-usd-historical-data, ligne datée du 24 décembre 2026, colonne « Price »",
+    "regle_ambiguite": "si aucune cotation le 24 décembre 2026, utiliser la dernière clôture antérieure ; ne pas utiliser l'ouverture, le plus-haut ni le plus-bas"
+   },
+   "vue_exterieure": {
+    "frequence": 0.5,
+    "classe_de_reference": "clôtures quotidiennes XAG/USD strictement supérieures à 43 $/oz",
+    "source": "série historique quotidienne XAG/USD (metalcharts.org, 11 525 séances depuis le 1er juillet 1982) ; niveau de référence 42,909 $/oz au 11 décembre 2026 et clôtures récentes de décembre 2026",
+    "periode": "1982-2026",
+    "disponible_le": "2026-12-15",
+    "classe_alternative": {
+     "frequence": 0.9,
+     "classe_de_reference": "séances de décembre 2026 dont la clôture XAG/USD est supérieure à 43 $/oz",
+     "source": "clôtures quotidiennes XAG/USD de décembre 2026 ([R2])",
+     "pourquoi_ecartee": "échantillon de 9 séances seulement, non représentatif de la fenêtre de 10 jours visée et biaisé par la volatilité exceptionnelle de décembre 2026"
+    },
+    "ecart_critere": "identique : la classe compte les clôtures quotidiennes XAG/USD strictement supérieures à 43 $/oz, exactement le critère de résolution (valeur « Price » du 24 décembre 2026 > 43 $/oz)"
+   },
+   "programmation": {
+    "qui": "Investing.com / le calendrier de cotation du marché (séance du 24 décembre 2026, clôture anticipée la veille de Noël)",
+    "engagement": "la date de résolution est fixée d'avance au 24 décembre 2026 dans les critères de la question ; la séance est programmée par le calendrier de marché"
+   }
+  }
+ ]
+}
