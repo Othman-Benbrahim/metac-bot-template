@@ -160,5 +160,30 @@ def lire() -> dict:
         return {}
 
 
+def archives() -> Path:
+    return fichier().parent / "dossiers-archive"
+
+
 def ecrire(D: dict, auj: date) -> None:
     fichier().write_text(json.dumps({"date": auj.isoformat(), "dossiers": D}, ensure_ascii=False), encoding="utf-8")
+    # 2026-12-15 : copie datée de l'état du jour. Un dossier réécrit prend la date du jour, ce qui empêchait de prouver
+    # qu'il existait avant une question (le banc ne trouvait plus rien) : le banc lit l'état d'un jour ANTÉRIEUR.
+    a = archives()
+    a.mkdir(parents=True, exist_ok=True)
+    (a / f"{auj.isoformat()}.json").write_text(json.dumps(D, ensure_ascii=False), encoding="utf-8")
+    limite = (auj - timedelta(days=JOURS_GARDES)).isoformat()
+    for f in a.glob("20*.json"):
+        if f.stem < limite:
+            f.unlink()
+
+
+def etat_avant(jour: str, dossier: Path | None = None) -> dict:
+    """Dossiers tels qu'ils étaient au dernier jour archivé STRICTEMENT avant `jour` ({} s'il n'y en a pas)."""
+    a = dossier or archives()
+    fs = sorted(f for f in a.glob("20*.json") if f.stem < jour) if a.exists() else []
+    if not fs:
+        return {}
+    try:
+        return json.loads(fs[-1].read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}

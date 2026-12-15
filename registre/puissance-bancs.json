@@ -1,0 +1,116 @@
+{
+ "objet": "puissance des bancs (simulation, aucun banc lancé n'est modifié)",
+ "graine": 20261215,
+ "verdict_1": [
+  {
+   "tau_a": 1.0,
+   "tau_b": 0.8,
+   "ecart_moyen": -0.0092,
+   "ecart_type": 0.1932,
+   "n_pour_80pc_intervalle_seul": 3464,
+   "puissance": {
+    "50": {
+     "critere_banc": 0.052,
+     "suivi_continu": 0.0
+    },
+    "100": {
+     "critere_banc": 0.072,
+     "suivi_continu": 0.001
+    },
+    "200": {
+     "critere_banc": 0.098,
+     "suivi_continu": 0.018
+    },
+    "400": {
+     "critere_banc": 0.12,
+     "suivi_continu": 0.068
+    }
+   }
+  },
+  {
+   "tau_a": 1.0,
+   "tau_b": 0.6,
+   "ecart_moyen": -0.0155,
+   "ecart_type": 0.1765,
+   "n_pour_80pc_intervalle_seul": 1012,
+   "puissance": {
+    "50": {
+     "critere_banc": 0.094,
+     "suivi_continu": 0.0
+    },
+    "100": {
+     "critere_banc": 0.14,
+     "suivi_continu": 0.002
+    },
+    "200": {
+     "critere_banc": 0.222,
+     "suivi_continu": 0.038
+    },
+    "400": {
+     "critere_banc": 0.42,
+     "suivi_continu": 0.226
+    }
+   }
+  },
+  {
+   "tau_a": 1.0,
+   "tau_b": 0.4,
+   "ecart_moyen": -0.0211,
+   "ecart_type": 0.1628,
+   "n_pour_80pc_intervalle_seul": 467,
+   "puissance": {
+    "50": {
+     "critere_banc": 0.162,
+     "suivi_continu": 0.0
+    },
+    "100": {
+     "critere_banc": 0.266,
+     "suivi_continu": 0.004
+    },
+    "200": {
+     "critere_banc": 0.49,
+     "suivi_continu": 0.095
+    },
+    "400": {
+     "critere_banc": 0.756,
+     "suivi_continu": 0.502
+    }
+   }
+  },
+  {
+   "tau_a": 0.8,
+   "tau_b": 0.6,
+   "ecart_moyen": -0.0079,
+   "ecart_type": 0.1535,
+   "n_pour_80pc_intervalle_seul": 2967,
+   "puissance": {
+    "50": {
+     "critere_banc": 0.052,
+     "suivi_continu": 0.0
+    },
+    "100": {
+     "critere_banc": 0.066,
+     "suivi_continu": 0.001
+    },
+    "200": {
+     "critere_banc": 0.104,
+     "suivi_continu": 0.006
+    },
+    "400": {
+     "critere_banc": 0.128,
+     "suivi_continu": 0.042
+    }
+   }
+  }
+ ],
+ "verdict_2": [
+  {
+   "tau_c": 1.0,
+   "probabilite_verdict_2_a_50": 0.936
+  },
+  {
+   "tau_c": 0.6,
+   "probabilite_verdict_2_a_50": 0.98
+  }
+ ]
+}

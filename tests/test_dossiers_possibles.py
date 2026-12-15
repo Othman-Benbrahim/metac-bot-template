@@ -100,7 +100,7 @@ def test_bras_c():
 def test_prevoir_scelle(tmp_path, monkeypatch):
     monkeypatch.setattr(bd, "DOSSIER", tmp_path)
     monkeypatch.setattr(bd, "PREV", tmp_path / "p.jsonl")
-    monkeypatch.setattr(bd.dp, "lire", _D)
+    monkeypatch.setattr(bd.dp, "etat_avant", lambda jour: _D())
     monkeypatch.setattr(bd.qe, "lire", lambda: [{"plateforme": "manifold", "id": "1", "titre": "Will Brent close above 100?",
                                                  "cree": "2026-12-15", "categorie": "BINARY", "cloture": "2026-12-30"}])
     vus = []
@@ -133,3 +133,14 @@ def test_angles_morts_decouverte():
                        {"nom": "Inconnu", "articles_17j": None, "mots": []}]}
     A = ds.angles_morts(L, {})
     assert len(A) == 1 and A[0]["titre"] == "Gaz — Le gaz ?" and A[0]["sources"] == ["ENTSOG"]
+
+
+def test_etat_avant_lit_un_jour_anterieur(tmp_path):
+    import json
+
+    import dossiers_possibles as dp
+    for j, n in (("2026-12-13", 1), ("2026-12-14", 2), ("2026-12-15", 3)):
+        (tmp_path / f"{j}.json").write_text(json.dumps({"x": {"date": j, "n": n}}))
+    assert dp.etat_avant("2026-12-15", tmp_path)["x"]["n"] == 2      # strictement avant
+    assert dp.etat_avant("2026-12-13", tmp_path) == {}
+    assert dp.etat_avant("2026-12-20", tmp_path)["x"]["n"] == 3

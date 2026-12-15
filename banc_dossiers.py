@@ -39,15 +39,23 @@ def _jsonl(f: Path) -> list[dict]:
     return out
 
 
-def candidates(externes: list[dict], deja: set[str], D: dict, auj: date) -> list[tuple[dict, list[dict]]]:
+def candidates(externes: list[dict], deja: set[str], D: dict | None, auj: date) -> list[tuple[dict, list[dict]]]:
     debut = max(DEBUT, (auj - timedelta(days=FRAICHEUR)).isoformat())
-    out = []
+    out, etats = [], {}
     for q in externes:
         if q.get("plateforme") != "manifold" or q.get("categorie") != "BINARY" or q["id"] in deja:
             continue
         if not (debut <= q.get("cree", "") <= auj.isoformat()) or qe.bruit(q["titre"]):
             continue
-        T = dp.trouver(q["titre"], D, avant=q["cree"])
+        # 2026-12-15 : dossiers tels qu'ils étaient AVANT le jour de création de la question (archive datée) ; `D`
+        # (état courant) ne sert plus que si aucune archive n'est fournie (tests)
+        if D is None:
+            if q["cree"] not in etats:
+                etats[q["cree"]] = dp.etat_avant(q["cree"])
+            Dq = etats[q["cree"]]
+        else:
+            Dq = D
+        T = dp.trouver(q["titre"], Dq, avant=q["cree"])
         if T:
             out.append((q, T))
     return out[:MAX_PAR_JOUR]
@@ -99,9 +107,8 @@ def prevoir(auj: date, demander=None, compteur=None, lire=None) -> dict:
     import contextlib
 
     import questions_possibles as qp
-    D = dp.lire()
     deja = {x["id"] for x in _jsonl(PREV)}
-    C = candidates(qe.lire(), deja, D, auj)
+    C = candidates(qe.lire(), deja, None, auj)
     DOSSIER.mkdir(parents=True, exist_ok=True)
     n = 0
     serveur = contextlib.nullcontext()

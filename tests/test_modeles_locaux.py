@@ -71,7 +71,7 @@ def test_banc_dossiers_survit_sans_modele(tmp_path, monkeypatch):
     monkeypatch.setattr(bd, "PREV", tmp_path / "p.jsonl")
     (tmp_path / "p.jsonl").write_text('{"id": "1"}\n{"id": "2", "tronq', encoding="utf-8")
     assert [x["id"] for x in bd._jsonl(tmp_path / "p.jsonl")] == ["1"]
-    monkeypatch.setattr(bd.dp, "lire", lambda: {"d": {"id": "d", "mots": ["Brent"], "date": "2026-12-13"}})
+    monkeypatch.setattr(bd.dp, "etat_avant", lambda jour: {"d": {"id": "d", "mots": ["Brent"], "date": "2026-12-13"}})
     monkeypatch.setattr(bd.qe, "lire", lambda: [{"plateforme": "manifold", "id": "9", "titre": "Will Brent rise?",
                                                  "cree": "2026-12-15", "categorie": "BINARY"}])
 
