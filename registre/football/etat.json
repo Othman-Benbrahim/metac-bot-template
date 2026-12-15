@@ -1,17 +1,17 @@
 {
- "calcule_le": "2026-12-14",
+ "calcule_le": "2026-12-15",
  "saison": 2026,
  "ligues": {
   "en.1": {
    "titre": "2026–27 Premier League",
-   "mise_a_jour": "2026-12-13",
+   "mise_a_jour": "2026-12-14",
    "complete": false,
    "equipes": {
     "ARS": {
      "nom": "Arsenal",
      "joues": 15,
      "points": 34,
-     "elo": 1763.3,
+     "elo": 1763.2,
      "cle": "arsenal"
     },
     "AVL": {
@@ -53,14 +53,14 @@
      "nom": "Coventry City",
      "joues": 15,
      "points": 15,
-     "elo": 1417.9,
+     "elo": 1417.7,
      "cle": "coventry city"
     },
     "CRY": {
      "nom": "Crystal Palace",
      "joues": 15,
      "points": 11,
-     "elo": 1470.7,
+     "elo": 1470.5,
      "cle": "crystal palace"
     },
     "EVE": {
@@ -74,28 +74,28 @@
      "nom": "Fulham",
      "joues": 15,
      "points": 13,
-     "elo": 1507.1,
+     "elo": 1506.9,
      "cle": "fulham"
     },
     "HUL": {
      "nom": "Hull City",
-     "joues": 14,
-     "points": 21,
-     "elo": 1476.9,
+     "joues": 15,
+     "points": 24,
+     "elo": 1484.8,
      "cle": "hull city"
     },
     "IPS": {
      "nom": "Ipswich Town",
      "joues": 15,
      "points": 12,
-     "elo": 1411.3,
+     "elo": 1411.1,
      "cle": "ipswich town"
     },
     "LEE": {
      "nom": "Leeds United",
      "joues": 15,
      "points": 24,
-     "elo": 1520.6,
+     "elo": 1520.4,
      "cle": "leeds"
     },
     "LIV": {
@@ -116,7 +116,7 @@
      "nom": "Manchester United",
      "joues": 15,
      "points": 11,
-     "elo": 1549.1,
+     "elo": 1548.9,
      "cle": "man united"
     },
     "NEW": {
@@ -137,14 +137,14 @@
      "nom": "Sunderland",
      "joues": 15,
      "points": 13,
-     "elo": 1464.6,
+     "elo": 1464.4,
      "cle": "sunderland"
     },
     "TOT": {
      "nom": "Tottenham Hotspur",
-     "joues": 14,
+     "joues": 15,
      "points": 20,
-     "elo": 1500.2,
+     "elo": 1493.7,
      "cle": "tottenham"
     }
    },
@@ -654,10 +654,6 @@
      "SUN"
     ],
     [
-     "HUL",
-     "TOT"
-    ],
-    [
      "IPS",
      "ARS"
     ],
@@ -1077,16 +1073,16 @@
    "H": 60.0,
    "p_nul": 0.2375,
    "controle": {
-    "matchs_classement": 149,
-    "resultats_lus": 149,
-    "restants": 231,
+    "matchs_classement": 150,
+    "resultats_lus": 150,
+    "restants": 230,
     "attendu_total": 380,
-    "resultats_ajoutes_elo": 99
+    "resultats_ajoutes_elo": 100
    }
   },
   "es.1": {
    "titre": "2026–27 La Liga",
-   "mise_a_jour": "2026-12-13",
+   "mise_a_jour": "2026-12-14",
    "complete": false,
    "equipes": {
     "ALA": {
@@ -1119,16 +1115,16 @@
     },
     "CEL": {
      "nom": "Celta Vigo",
-     "joues": 15,
-     "points": 13,
-     "elo": 1537.9,
+     "joues": 16,
+     "points": 14,
+     "elo": 1538.1,
      "cle": "celta"
     },
     "DEP": {
      "nom": "Deportivo A Coruña",
      "joues": 16,
      "points": 19,
-     "elo": 1511.6,
+     "elo": 1511.5,
      "cle": "deportivo alaves"
     },
     "ELC": {
@@ -1140,9 +1136,9 @@
     },
     "ESP": {
      "nom": "Espanyol",
-     "joues": 15,
-     "points": 17,
-     "elo": 1500.1,
+     "joues": 16,
+     "points": 18,
+     "elo": 1499.9,
      "cle": "espanyol"
     },
     "GET": {
@@ -1546,10 +1542,6 @@
     [
      "ESP",
      "BAR"
-    ],
-    [
-     "ESP",
-     "CEL"
     ],
     [
      "ESP",
@@ -2111,51 +2103,51 @@
    "H": 70.0,
    "p_nul": 0.248,
    "controle": {
-    "matchs_classement": 161,
-    "resultats_lus": 161,
-    "restants": 219,
+    "matchs_classement": 162,
+    "resultats_lus": 162,
+    "restants": 218,
     "attendu_total": 380,
-    "resultats_ajoutes_elo": 103
+    "resultats_ajoutes_elo": 104
    }
   },
   "it.1": {
    "titre": "2026–27 Serie A",
-   "mise_a_jour": "2026-12-13",
+   "mise_a_jour": "2026-12-14",
    "complete": false,
    "equipes": {
     "ATA": {
      "nom": "Atalanta",
-     "joues": 14,
-     "points": 19,
-     "elo": 1616.1,
+     "joues": 15,
+     "points": 22,
+     "elo": 1620.3,
      "cle": "atalanta"
     },
     "BOL": {
      "nom": "Bologna",
      "joues": 15,
      "points": 22,
-     "elo": 1603.6,
+     "elo": 1604.1,
      "cle": "bologna"
     },
     "CAG": {
      "nom": "Cagliari",
      "joues": 15,
      "points": 17,
-     "elo": 1483.7,
+     "elo": 1484.1,
      "cle": "cagliari"
     },
     "COM": {
      "nom": "Como",
      "joues": 15,
      "points": 32,
-     "elo": 1665.7,
+     "elo": 1666.0,
      "cle": "como"
     },
     "FIO": {
      "nom": "Fiorentina",
      "joues": 15,
      "points": 12,
-     "elo": 1510.1,
+     "elo": 1510.4,
      "cle": "fiorentina"
     },
     "FRO": {
@@ -2167,100 +2159,100 @@
     },
     "GEN": {
      "nom": "Genoa",
-     "joues": 14,
+     "joues": 15,
      "points": 17,
-     "elo": 1503.8,
+     "elo": 1500.1,
      "cle": "genoa"
     },
     "INT": {
      "nom": "Inter Milan",
      "joues": 15,
      "points": 34,
-     "elo": 1783.6,
+     "elo": 1783.9,
      "cle": "inter"
     },
     "JUV": {
      "nom": "Juventus",
-     "joues": 14,
-     "points": 24,
-     "elo": 1658.0,
+     "joues": 15,
+     "points": 21,
+     "elo": 1623.4,
      "cle": "juventus"
     },
     "LAZ": {
      "nom": "Lazio",
      "joues": 15,
      "points": 39,
-     "elo": 1684.9,
+     "elo": 1685.2,
      "cle": "lazio"
     },
     "LEC": {
      "nom": "Lecce",
      "joues": 15,
      "points": 13,
-     "elo": 1440.4,
+     "elo": 1439.6,
      "cle": "lecce"
     },
     "MIL": {
      "nom": "AC Milan",
      "joues": 15,
      "points": 34,
-     "elo": 1691.6,
+     "elo": 1691.5,
      "cle": "milan"
     },
     "MON": {
      "nom": "Monza",
-     "joues": 14,
-     "points": 13,
-     "elo": 1439.2,
+     "joues": 15,
+     "points": 16,
+     "elo": 1452.9,
      "cle": "monza"
     },
     "NAP": {
      "nom": "Napoli",
      "joues": 15,
      "points": 20,
-     "elo": 1649.3,
+     "elo": 1649.5,
      "cle": "napoli"
     },
     "PAR": {
      "nom": "Parma",
      "joues": 15,
      "points": 11,
-     "elo": 1466.4,
+     "elo": 1466.5,
      "cle": "parma"
     },
     "ROM": {
      "nom": "Roma",
      "joues": 15,
      "points": 33,
-     "elo": 1707.5,
+     "elo": 1707.6,
      "cle": "roma"
     },
     "SAS": {
      "nom": "Sassuolo",
      "joues": 15,
      "points": 12,
-     "elo": 1473.9,
+     "elo": 1474.4,
      "cle": "sassuolo"
     },
     "TOR": {
      "nom": "Torino",
      "joues": 15,
      "points": 16,
-     "elo": 1512.1,
+     "elo": 1512.4,
      "cle": "torino"
     },
     "UDI": {
      "nom": "Udinese",
      "joues": 15,
      "points": 9,
-     "elo": 1459.6,
+     "elo": 1459.8,
      "cle": "udinese"
     },
     "VEN": {
      "nom": "Venezia",
      "joues": 15,
-     "points": 11,
-     "elo": 1428.3,
+     "points": 14,
+     "elo": 1445.8,
      "cle": "venezia"
     }
    },
@@ -2275,10 +2267,6 @@
     ],
     [
      "ATA",
-     "GEN"
-    ],
-    [
-     "ATA",
      "JUV"
     ],
     [
@@ -2668,10 +2656,6 @@
     [
      "JUV",
      "LEC"
-    ],
-    [
-     "JUV",
-     "MON"
     ],
     [
      "JUV",
@@ -3197,11 +3181,11 @@
    "H": 60.0,
    "p_nul": 0.2408,
    "controle": {
-    "matchs_classement": 148,
-    "resultats_lus": 148,
-    "restants": 232,
+    "matchs_classement": 150,
+    "resultats_lus": 150,
+    "restants": 230,
     "attendu_total": 380,
-    "resultats_ajoutes_elo": 98
+    "resultats_ajoutes_elo": 100
    }
   },
   "de.1": {
