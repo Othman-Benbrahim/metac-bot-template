@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "listes_completes": 0,
  "par_mecanisme": {},
  "temoins": {
@@ -9,15 +9,130 @@
  "deja_vus": [
   {
    "jour": "2026-12-13",
+   "id": "moment:2026-12-27:Next Serbian presidential election",
+   "mecanisme": "calendrier",
+   "nom": "Next Serbian presidential election",
+   "compartiment": null,
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will Serbian government officially conclude that explosion at Prva Iskra weapons factory was caused by sabotage?",
+     "cree": "2026-12-14"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Serbian presidential election first round: voter turnout",
+     "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
+   "id": "moment:2027-01-01:2027 Serbian presidential election",
+   "mecanisme": "calendrier",
+   "nom": "2027 Serbian presidential election",
+   "compartiment": null,
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will Serbian government officially conclude that explosion at Prva Iskra weapons factory was caused by sabotage?",
+     "cree": "2026-12-14"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Serbian presidential election first round: voter turnout",
+     "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
+   "id": "moment:2026-12-14:Sommet du G20 (Doral (Miami), États-Unis)",
+   "mecanisme": "calendrier",
+   "nom": "Sommet du G20 (Doral (Miami), États-Unis)",
+   "compartiment": null,
+   "questions": 3,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will the G20 Miami summit end with a joint leaders' declaration?",
+     "cree": "2026-12-14"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Will the G20 agree to admit a new member?",
+     "cree": "2026-12-15"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Will the G20 issue a joint declaration for the Miami summit?",
+     "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
+   "id": "theme:organisations-internationales:clubs_puissances",
+   "mecanisme": "attention",
+   "nom": "Clubs de puissances (G7, G20, OCS, BRICS)",
+   "compartiment": null,
+   "questions": 3,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will the G20 Miami summit end with a joint leaders' declaration?",
+     "cree": "2026-12-14"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Will the G20 agree to admit a new member?",
+     "cree": "2026-12-15"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Will the G20 issue a joint declaration for the Miami summit?",
+     "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
    "id": "theme:politique-americaine:eau_fleuves",
    "mecanisme": "attention",
    "nom": "Fleuves et eau (Mississippi, Colorado)",
    "compartiment": null,
-   "questions": 1,
+   "questions": 3,
    "exemples": [
     {
      "plateforme": "manifold",
      "titre": "Carolina Hurricanes at Colorado Avalanche, Dec 18",
+     "cree": "2026-12-14"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Mississippi gas price tomorrow",
+     "cree": "2026-12-15"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Colorado gas price tomorrow",
+     "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
+   "id": "theme:politique-americaine:entourage",
+   "mecanisme": "attention",
+   "nom": "Entourage et coalition de soutien",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "Jensen Huang resigned or removed again & Nvidia above $4T end of 2027?",
      "cree": "2026-12-14"
     }
    ]
@@ -28,7 +143,7 @@
    "mecanisme": "seuil",
    "nom": "Chaleur et évaporation",
    "compartiment": "eau-moyen-orient:chaleur",
-   "questions": 4,
+   "questions": 57,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -44,6 +159,191 @@
      "plateforme": "kalshi",
      "titre": "Temperature in Coastal Los Angeles on Dec 14, 2026 at 12am EST?",
      "cree": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
+   "id": "seuil:crises-bancaires:cryptomonnaies",
+   "mecanisme": "seuil",
+   "nom": "Cryptomonnaies et sociétés exposées",
+   "compartiment": "crises-bancaires:cryptomonnaies",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Will Hong Kong grant a third stablecoin issuer license?",
+     "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
+   "id": "seuil:monnaie-pouvoir:monnaies_numeriques",
+   "mecanisme": "seuil",
+   "nom": "Stablecoins et monnaies numériques",
+   "compartiment": "monnaie-pouvoir:monnaies_numeriques",
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will bitcoin go back to 100k in the next 5 years?(14.11.26-14.11.30)",
+     "cree": "2026-12-14"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Will Hong Kong grant a third stablecoin issuer license?",
+     "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
+   "id": "moment:2026-12-27:Next Serbian presidential election",
+   "mecanisme": "calendrier",
+   "nom": "Next Serbian presidential election",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Serbian presidential election first round: voter turnout",
+     "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
+   "id": "moment:2027-01-01:2027 Serbian presidential election",
+   "mecanisme": "calendrier",
+   "nom": "2027 Serbian presidential election",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Serbian presidential election first round: voter turnout",
+     "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
+   "id": "moment:2026-12-14:Sommet du G20 (Doral (Miami), États-Unis)",
+   "mecanisme": "attention",
+   "nom": "Sommet du G20 (Doral (Miami), États-Unis)",
+   "compartiment": null,
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Will the G20 agree to admit a new member?",
+     "cree": "2026-12-15"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Will the G20 issue a joint declaration for the Miami summit?",
+     "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
+   "id": "theme:organisations-internationales:clubs_puissances",
+   "mecanisme": "attention",
+   "nom": "Clubs de puissances (G7, G20, OCS, BRICS)",
+   "compartiment": null,
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Will the G20 agree to admit a new member?",
+     "cree": "2026-12-15"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Will the G20 issue a joint declaration for the Miami summit?",
+     "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
+   "id": "moment:2026-12-15:economie_nationale",
+   "mecanisme": "calendrier",
+   "nom": "economie_nationale",
+   "compartiment": null,
+   "questions": 3,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Will U.S. officials inspect an AI lab in China?",
+     "cree": "2026-12-15"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Will the leaders of the U.S. and China meet in person for an AI summit?",
+     "cree": "2026-12-15"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Will the U.S. and China agree to pause frontier AI training?",
+     "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
+   "id": "moment:2026-12-15:immobilier",
+   "mecanisme": "calendrier",
+   "nom": "immobilier",
+   "compartiment": null,
+   "questions": 3,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Will U.S. officials inspect an AI lab in China?",
+     "cree": "2026-12-15"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Will the leaders of the U.S. and China meet in person for an AI summit?",
+     "cree": "2026-12-15"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Will the U.S. and China agree to pause frontier AI training?",
+     "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
+   "id": "seuil:crises-bancaires:cryptomonnaies",
+   "mecanisme": "seuil",
+   "nom": "Cryptomonnaies et sociétés exposées",
+   "compartiment": "crises-bancaires:cryptomonnaies",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Will Hong Kong grant a third stablecoin issuer license?",
+     "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
+   "id": "seuil:monnaie-pouvoir:monnaies_numeriques",
+   "mecanisme": "seuil",
+   "nom": "Stablecoins et monnaies numériques",
+   "compartiment": "monnaie-pouvoir:monnaies_numeriques",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Will Hong Kong grant a third stablecoin issuer license?",
+     "cree": "2026-12-15"
     }
    ]
   }
