@@ -1,0 +1,161 @@
+{
+ "candidats": [
+  "CRO@1",
+  "POL@1",
+  "INC@1",
+  "RES@10",
+  "EME@10"
+ ],
+ "contre_candidate": [
+  "INC@1",
+  "RES@10"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CRO@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "RES@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "EME@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@1"
+   ],
+   "requete": "Sheveluch lava dome growth explosive activity December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@1",
+    "POL@1"
+   ],
+   "requete": "Sheveluch eruption intensity trend December 2026 ash plume height",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@1"
+   ],
+   "requete": "Sheveluch activity decline January 2027",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@1"
+   ],
+   "requete": "Sheveluch ash plume direction NE NW December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@1",
+    "INC@1"
+   ],
+   "requete": "Sheveluch ash drift Tokyo vs Anchorage VAAC area December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@1"
+   ],
+   "requete": "Sheveluch ash plume south Pacific December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@1"
+   ],
+   "requete": "Sheveluch ash explosion up to 12 km could occur any time KVERT December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@1"
+   ],
+   "requete": "Sheveluch KVERT aviation colour code lowered December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@10"
+   ],
+   "requete": "Tokyo VAAC list Sheveluch advisories December 2026 advisory numbers",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RES@10",
+    "EME@10"
+   ],
+   "requete": "Tokyo VAAC Sheveluch advisories Tokyo-originated vs Anchorage relayed December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "RES@10"
+   ],
+   "requete": "Tokyo VAAC Sheveluch no further advisories transferred Anchorage December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@10"
+   ],
+   "requete": "Tokyo VAAC advisory cadence Sheveluch December 2026 per day",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@1 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si le nombre d'avis SHEVELUCH/Tokyo (VAAC: TOKYO, hors « _AN_ ») datés du 24 décembre 00:00 UTC au 25 décembre 23:59 UTC 2026 dans la liste/archive Tokyo VAAC est strictement supérieur à 4 ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "Tokyo VAAC (Japan Meteorological Agency)",
+    "document": "https://www.data.jma.go.jp/vaac/data/vaac_list.html (ou archive 2026_vaac_list.html) et textes VAA liés",
+    "regle_ambiguite": "Chaque numéro d'avis Tokyo distinct compte une fois ; un avis corrigé/amendé sous nouveau numéro compte en plus ; les entrées « _AN_ » avec « VAAC: ANCHORAGE » sont exclues ; si la liste glissante ne montre plus les entrées, utiliser l'archive 2026."
+   },
+   "vue_exterieure": {
+    "frequence": 0.5,
+    "classe_de_reference": "avis d'éruption volcanique (Volcanic Ash Advisory) émis par le Tokyo VAAC lui-même pour le volcan SHEVELUCH, c'est-à-dire les entrées de la liste Tokyo VAAC dont le champ VAAC du texte lié indique « VAAC: TOKYO » ; les avis de VAAC Anchorage retransmis par Tokyo (fichiers contenant « _AN_ », champ « VAAC: ANCHORAGE ») ne sont pas des cas",
+    "source": "liste officielle Tokyo VAAC du JMA (vaac_list.html et miroir ds.data.jma.go.jp), captures Wayback et données de décembre 2026 [R1], [R3], [R4]",
+    "periode": "2026-2026",
+    "disponible_le": "2026-12-15",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune classe alternative honnête : la seule classe voisine (tous les avis SHEVELUCH listés, y compris les retransmissions Anchorage) ne diffère que marginalement et n'est pas une classe distincte pertinente ; les questions résolues voisines sont absentes.",
+    "ecart_critere": "identique : la classe compte exactement les avis SHEVELUCH émis par le Tokyo VAAC (champ VAAC: TOKYO), hors retransmissions Anchorage, sur la fenêtre 24-25 décembre 2026, avec le même seuil strict > 4."
+   }
+  }
+ ]
+}
