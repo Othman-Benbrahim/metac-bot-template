@@ -289,6 +289,14 @@
    "etat": "fait",
    "fait": "les puits des hypothèses grises utilisaient déjà Keenable ; le chercheur de mesures manquantes des micro-hypothèses répondait de mémoire (adresses inventées) : il cherche désormais par Keenable et choisit dans les résultats (procédure de puits_grises.chercher_puits), et ne retombe sur la mémoire du modèle que si la recherche ne donne rien, en le disant (« par ») ; le trafic de conteneurs de Singapour (data.gov.sg) était déjà branché depuis le 13/12 sur « Ports et terminaux »",
    "reste": ""
+  },
+  {
+   "date": "2026-12-15",
+   "sujet": "Banc foule de modèles et extrémisation (méthodes des superprévisionnistes, tests 3 et 4)",
+   "source": "préenregistrement foule-extremisation.md, validé le 15/12 à 11 h 42 ; document « Méthodes des superprévisionnistes comparées aux nôtres »",
+   "etat": "en_cours",
+   "fait": "banc_foule.py (chaque jour à 5 h 47 UTC) : jusqu'à 20 nouvelles questions oui/non de Manifold, Qwen (Q) et Gemma (G) locaux, moyenne M, extrémisation E (facteur 1,3 sur logit) scellées ; contrôles d'intégrité fixés d'avance (prévision avant résolution à l'heure près, aucun doublon, échecs < 20 %, issues autres comptées) ; verdicts à 250 résolues (borne haute < 0), figés d'un bloc ; mesures arrondi et penchant vers le oui ; relecture indépendante appliquée (questions déjà résolues écartées avant de sceller, panne de modèle ≠ échec, relevé des issues tournant)",
+   "reste": "verdicts à 250 questions résolues ; si E gagne, préenregistrement à part pour la moyenne AB du bot ; test 5 (mises à jour fréquentes) plus tard"
   }
  ]
 }

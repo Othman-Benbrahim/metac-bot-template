@@ -1,6 +1,6 @@
 # Foule de modèles et extrémisation (préenregistrement)
 
-Écrit le 2026-12-15 vers 11 h 45, avant toute prévision. **En attente de validation par l'auteur.**
+Écrit le 2026-12-15 vers 11 h 41, avant toute prévision. **Validé par l'auteur le 2026-12-15 à 11 h 42** (« Oui »).
 Origine : comparaison avec les méthodes des superprévisionnistes (document « Méthodes des superprévisionnistes comparées
 aux nôtres », 15/12) ; l'auteur a choisi les tests 3 et 4, avec les mesures 1 et 2 (11 h 40 : « Oui »).
 
@@ -47,3 +47,14 @@ Un contrôle qui échoue rend le calcul invalide (publié comme tel, sans verdic
 - Si E gagne : un préenregistrement à part pour appliquer l'extrémisation à la moyenne AB du bot (rien ne touche le bot
   pendant ce banc).
 - Coût : modèles locaux du serveur seulement ; aucune donnée ni question Metaculus.
+
+## Précisions avant la première prévision (2026-12-15, relecture indépendante)
+Elles précisent l'application, sans changer les bras, les seuils ni les critères :
+- Une question qui ferme le jour même, ou déjà résolue au moment de sceller (état lu sur Manifold, jamais les cotes),
+  n'est pas prise ; le contrôle 1 compare l'heure exacte de la prévision et l'heure de résolution (à défaut, de
+  fermeture) ; une résolution sans aucune date fait échouer le contrôle 1.
+- Une panne de modèle (serveur local qui ne démarre pas) n'est pas une « réponse illisible » : rien n'est scellé ce
+  jour-là et les questions restent candidates pendant leurs 3 jours.
+- L'arrondi est mesuré sur la probabilité telle que le modèle l'a donnée, avant les bornes.
+- Un verdict rendu (ou un calcul invalide) est figé d'un bloc avec ses contrôles et la liste des questions ; il n'est
+  plus jamais recalculé.
