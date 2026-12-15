@@ -1,0 +1,272 @@
+{
+ "candidats": [
+  "CTR@6",
+  "INC@6",
+  "POL@6",
+  "CRO@6"
+ ],
+ "contre_candidate": [
+  "CRO@6"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "La Fed a relevé sa cible de 25 pb à 4,00-4,25 % le 9 décembre 2026 (vote 12-0) et son dot plot projette au moins deux hausses supplémentaires en 2027 ; le coût d'opportunité de détenir un actif sans rendement s'élève et l'or, qui a touché 3 665 $ le 14 décembre, reste sous sa moyenne mobile 50 jours avec un biais baissier sous 3 870.",
+   "objet": "taux directeur de la Fed et espace de prix de l'or",
+   "source": "OANDA, « Gold faces potential downside as hawkish Fed revives rate-hike risks » (2026-12-14) ; CME Group, « Gold futures fall to $3,665 as FOMC rate hike headwinds persist » (2026-12-14)",
+   "source_url": "https://oanda.com/bvi-en/skills-and-insights/education/market-commentary/chart-of-the-week/gold-bearish-fed-rate-hikes-dec-2026",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "L'or a clôturé en hausse de près de 2 % le jour même de la hausse (9 décembre) et a rebondi de 8 % depuis son creux du 25 novembre, ce qui suggère que la contrainte de taux est en partie déjà intégrée.",
+   "portee": "marginale",
+   "test": "double",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un courtier (OANDA) et la bourse des dérivés elle-même (CME Group) : deux producteurs distincts, aucun ne reprenant l'autre"
+   },
+   "passage": [
+    {
+     "localisation": "OANDA, « Key takeaways », 2e puce",
+     "relation": "soutient",
+     "extrait": "Higher-for-longer US rate expectations raise the opportunity cost of holding gold, reinforcing pressure below its 50-day moving average."
+    },
+    {
+     "localisation": "CME Group, 1re phrase",
+     "relation": "soutient",
+     "extrait": "Gold futures declined to $3,665, matching the lows reached following last week's FOMC rate hike."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un taux directeur plus élevé rend le portage d'un actif sans rendement plus coûteux et retire aux prix de l'or le soutien des taux réels bas",
+    "support": {
+     "type": "donnee",
+     "reference": "série des taux cibles de la Fed et des clôtures GC=F, décembre 2026",
+     "disponible_le": "2026-12-14"
+    },
+    "attendu": "les prix de l'or restent sous pression tant que la trajectoire de hausse n'est pas levée",
+    "contredirait": "une hausse de taux sans effet sur le coût de portage ni sur les prix de l'or"
+   },
+   "option": {
+    "acteur": "gestionnaires de portefeuille en or",
+    "avant": "détenir de l'or en anticipation de taux réels en baisse",
+    "apres": "arbitrer vers les Treasuries à 4,93 % ou réduire l'exposition"
+   },
+   "a6": "CONTRAINTE@6 : HIÉRARCHIE → (le taux ne crée pas de rang entre créanciers, il borne le portage) ; INCERTITUDE → (la hausse réduit l'éventail des issues favorables, elle n'ajoute pas d'aléa) ; POLARITÉ → (faucons/dovish est un clivage de lecture, pas deux pôles qui se définissent l'un par l'autre) ; TRACE·MÉMOIRE → (la règle de taux agit par son niveau actuel, pas par un précédent hérité)"
+  },
+  {
+   "carte": "INC",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le 15 décembre 2026, les investisseurs attendent la publication du PPI américain avant de se positionner : un chiffre plus faible ouvrirait un retour vers 3 800 $, un chiffre plus fort pousserait vers 3 550 $, et les opérateurs surveillent aussi le rapport CFTC de positionnement et les commentaires des responsables de la Fed.",
+   "objet": "trajectoire de l'or en décembre 2026",
+   "source": "CNBC, « Gold steadies after nearly 2% drop as investors await US inflation data » (2026-12-15) ; CME Group, « Gold futures fall to $3,665 as FOMC rate hike headwinds persist » (2026-12-14)",
+   "source_url": "https://cnbc.com/2026/12/15/gold-price-today-federal-reserve-metals.html",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "La direction baissière est déjà largement consensuelle (biais baissier sous 3 870, supports 3 589/3 427) : l'indétermination porte sur l'amplitude, pas sur le sens.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un média financier (CNBC) citant un stratège et la bourse CME : deux producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "CNBC, citation de Wael Makarem",
+     "relation": "soutient",
+     "extrait": "A softer reading could ease inflation concerns … gold could recover towards $3,800. A stronger figure would reinforce the case for tighter monetary policy and could push the metal towards $3,550"
+    },
+    {
+     "localisation": "CME Group, dernière phrase",
+     "relation": "soutient",
+     "extrait": "Traders are also monitoring Friday's upcoming CFTC positioning report after speculators added to their net long positions"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs issues futures restent ouvertes et l'attente d'une donnée nommée organise les conduites (report des positions, scénarios chiffrés concurrents)",
+    "support": {
+     "type": "texte",
+     "reference": "CNBC, dépêche du 2026-12-15 sur l'attente du PPI",
+     "disponible_le": "2026-12-15"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée : attente avant la donnée, scénarios chiffrés concurrents",
+    "contredirait": "des conduites identiques quelle que soit l'issue, ou une issue déjà connue des acteurs"
+   },
+   "option": {
+    "acteur": "opérateurs sur l'or",
+    "avant": "positionner selon une direction unique",
+    "apres": "attendre le PPI et le rapport CFTC avant d'engager la taille de position"
+   }
+  }
+ ],
+ "liaisons": [
+  "CTR@6 appui INC@6"
+ ],
+ "preuves_liaisons": [
+  "Le 14 décembre 2026, CME Group indique que les participants intègrent la possibilité d'une nouvelle hausse en janvier, ce qui crée l'attente du PPI et du rapport CFTC du 15 décembre (CNBC) : la contrainte de taux alimente l'indétermination sur l'amplitude du mouvement."
+ ],
+ "questions": [
+  {
+   "question": "Le PPI publié le 15 décembre 2026 est-il ressorti plus faible qu'attendu, et l'or a-t-il repris la direction de 3 800 $ avant le 31 décembre 2026 ?",
+   "si_oui": "INC@6",
+   "si_non": "CTR@6",
+   "resolution": "rapport PPI du Bureau of Labor Statistics du 15 décembre 2026 et clôtures GC=F sur Yahoo Finance jusqu'au 31 décembre 2026",
+   "justification": {
+    "oui": "un chiffre plus faible qui déclenche le scénario de reprise vers 3 800 $ confirme que l'issue était ouverte et organisait les conduites (INCERTITUDE)",
+    "non": "un chiffre plus fort qui pousse vers 3 550 $ confirme que la contrainte de taux reste active et commande les prix (CONTRAINTE)"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "POL@6": "[marqueur_non_rempli] [marqueur_non_rempli] Les acteurs se classent par rapport à la Fed (faucons/dovish) et non en deux camps qui se définissent l'un par l'autre ; les positions intermédiaires (rebond malgré la hausse, achats de banques centrales, flux ETF positifs) restent visibles et non disqualifiées ; aucun pôle tiers ni inversion de camp n'est observé.",
+  "CRO@6": "[contredit] [contredit] La carte rend attendu un accroissement dont le taux dépend du niveau atteint ; or la série de prix de l'or est en déclin depuis le sommet de janvier (-35 %), avec une baisse de 16,4 % sur onze mois et un rebond ponctuel de 8 % depuis le creux de novembre — une hausse ponctuelle, non un taux auto-entretenu."
+ },
+ "etat": "[2026-12-15 | 17 jours] CONTRAINTE@6[f] + INCERTITUDE@6[f]",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Fed rate hike December 2026 gold futures pressure real yields",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "INC@6"
+   ],
+   "requete": "gold futures volatility December 2026 Fed policy uncertainty versus rate constraint",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "gold rally December 2026 despite Fed hikes safe haven demand",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "gold futures implied volatility December 2026 S&P 500 VIX",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "POL@6"
+   ],
+   "requete": "gold safe haven demand geopolitical risk December 2026 versus uncertainty",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "gold futures low volatility calm markets December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "gold safe haven flows geopolitical tensions December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@6",
+    "CRO@6"
+   ],
+   "requete": "gold bear market 2026 versus safe haven bid December",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "gold selloff risk-on December 2026 equities rally",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "gold worst annual performance 2026 down 16 percent trend",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "CTR@6"
+   ],
+   "requete": "gold downtrend 2026 versus Fed tightening constraint December",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "gold rebound December 2026 after November low",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si, pour la fenêtre du 18 décembre 2026 au 1er janvier 2027, GC_return − ES_return > −0,5 pp selon les cours de clôture Yahoo Finance (P0 = dernier cours avant le 18 décembre, P1 = dernier cours du 1er janvier).",
+   "source_resolution": {
+    "emetteur": "Metaculus",
+    "document": "Question originale identique (metaculus.com/questions/46008), critères de résolution de la question parente",
+    "regle_ambiguite": "Si Yahoo Finance retarde, cesse de publier ou publie des données erronées, Metaculus peut recourir à des sources crédibles alternatives ; les rendements sont calculés en prix de clôture (Adj Close pour P0, Close pour P1)."
+   },
+   "vue_exterieure": {
+    "frequence": 0.55,
+    "classe_de_reference": "fenêtres bihebdomadaires (deux semaines de bourse) où le rendement total en prix des Gold Futures (GC) dépasse celui des S&P 500 Futures (ES) d'au moins le seuil de -0,5 point de pourcentage, c'est-à-dire où GC_return − ES_return > −0,5 pp",
+    "source": "Yahoo Finance, séries quotidiennes GC=F et ES=F (2000-2026), découpées en fenêtres de 17 jours calendaires ; taux de base de GC sur les jours de baisse d'ES [R3] et comparaison de rendements [R2]",
+    "periode": "2000-2026",
+    "disponible_le": "2026-12-15",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue de même type n'est fournie ; les sources [R1] et [R3] ne donnent que des rendements annuels/pluri-annuels ou des taux journaliers, inutilisables pour une fenêtre de 17 jours sans reconstruction des séries.",
+    "ecart_critere": "identique : la classe compte exactement les fenêtres bihebdomadaires où GC_return − ES_return > −0,5 pp, ce qui est le critère de résolution de la sous-question."
+   },
+   "programmation": {
+    "qui": "Le calendrier de clôture des marchés (Yahoo Finance / CME) fixe la fenêtre de résolution : P₀ au 17 déc. 2026, P₁ au 31 déc. 2026 (1er janv. férié).",
+    "engagement": "Critères de résolution publiés dans la question : période bihebdomadaire « Dec 18 - Jan 1 », clôtures Yahoo Finance GC=F et ES=F."
+   }
+  }
+ ]
+}
