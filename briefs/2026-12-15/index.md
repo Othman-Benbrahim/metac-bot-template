@@ -16,3 +16,8 @@
 - [operation-roumaine-contre-un-groupe-cybercriminel-lie-a-une](operation-roumaine-contre-un-groupe-cybercriminel-lie-a-une.md) (gemini/gemini-flash-latest)
 - [la-souverainete-des-semences-menacee-par-l-agrobusiness-en-b](la-souverainete-des-semences-menacee-par-l-agrobusiness-en-b.md) (gemini/gemini-flash-latest)
 - [senegal-le-president-faye-promulgue-le-budget-2027-par-decre](senegal-le-president-faye-promulgue-le-budget-2027-par-decre.md) (gemini/gemini-flash-latest)
+- [israel-strikes-lebanon-s-bekaa-valley-for-first-time-since-s](israel-strikes-lebanon-s-bekaa-valley-for-first-time-since-s.md) (telephone/Qwen3-14B-Q4_0)
+- [china-law-firm-claims-lawyer-died-of-exhaustion-after-months](china-law-firm-claims-lawyer-died-of-exhaustion-after-months.md) (telephone/Qwen3-14B-Q4_0)
+- [north-korea-blames-us-south-korea-japan-for-nuclear-posture](north-korea-blames-us-south-korea-japan-for-nuclear-posture.md) (telephone/Qwen3-14B-Q4_0)
+- [us-congress-passes-bill-to-lift-ban-on-supersonic-air-travel](us-congress-passes-bill-to-lift-ban-on-supersonic-air-travel.md) (telephone/Qwen3-14B-Q4_0)
+- [tariffs-vs-open-trade-trump-xi-set-out-competing-visions-bef](tariffs-vs-open-trade-trump-xi-set-out-competing-visions-bef.md) (telephone/Qwen3-14B-Q4_0)
