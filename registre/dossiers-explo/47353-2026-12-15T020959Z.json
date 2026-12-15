@@ -1,0 +1,241 @@
+{
+ "candidats": [
+  "CRO@2",
+  "RES@2"
+ ],
+ "contre_candidate": [
+  "RES@2"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 2,
+   "intensite": "F",
+   "fait": "Les séries officielles et synthèses récentes montrent une augmentation soutenue des cas confirmés nationaux pendant fin novembre–début décembre 2026 : la DRC est rapportée avec 12 366 cumulés (situation autour du 29 nov. / week 48) puis ~13 037 confirmés (SitRep N°209, situation au 9 déc. 2026), soit un taux quotidien estimable (~60–70 cas/jour) et une moyenne hebdomadaire élevée (58–71 cas/jour).",
+   "objet": "dynamique nationale des cas confirmés (cumulés et moyennes journalières)",
+   "source": "WHO (bitstream / situation week 48) ; Africa CDC (Daily Update / SitRep N°209)",
+   "source_url": "https://iris.who.int/bitstreams/724b2c0a-50d7-4d1c-99cc-51f2fb5c43e2/download",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Les bilans et analyses mentionnent une forte hétérogénéité provinciale et, sur 21 jours, une légère baisse globale confinée à certaines provinces (ex. baisse de -4.8% sur 3 semaines limitée à Ituri/Tshopo), et des fluctuations sans tendance baissière nette : cela nuance l'idée d'une accélération générale.",
+   "portee": "marginale",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un rapport technique/bitstream WHO (analyse épidémiologique) et une synthèse chiffrée d'Africa CDC/INSP : deux producteurs institutionnels distincts documentant la même série temporelle"
+   },
+   "passage": [
+    {
+     "localisation": "WHO bitstream, §‘Situation summary’",
+     "relation": "soutient",
+     "extrait": "the national seven-day average ranged between 58 and 71 cases per day"
+    },
+    {
+     "localisation": "Africa CDC Daily Update (published 10 Dec 2026, latest DRC data as of 9 Dec 2026)",
+     "relation": "soutient",
+     "extrait": "DRC 13,037 confirmed cases"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "les séries quotidiennes cumulées et les moyennes mobiles permettent d'estimer un taux de croissance quotidien et d'identifier si la série est en hausse soutenue ou en plateau",
+    "support": {
+     "type": "texte",
+     "reference": "WHO epidemiological bitstream (week 48) ; Africa CDC Daily Update (SitRep N°209)",
+     "disponible_le": "2026-12-10"
+    },
+    "attendu": "des comptages datés montrant une augmentation nette du cumul sur plusieurs jours, avec une moyenne journalière estimable (p.ex. ~60–70 cas/jour)",
+    "contredirait": "des séries montrant une décroissance soutenue et généralisée dans toutes provinces pendant la période, sans augmentation du cumul national"
+   },
+   "option": {
+    "acteur": "surveillance nationale (INSP)",
+    "avant": "rapports quotidiens montrant montées et replis locaux",
+    "apres": "une série continue avec moyenne journalière élevée et cumul croissant"
+   },
+   "a6": "CRO@2 : EME → (la hausse n'est pas un phénomène collectif sans chef, donc ÉMERGENCE écartée) ; PRO → (proportionnalité des provinces n'est pas l'explication principale) ; TRA → (pas une transformation de l'état, simplement une augmentation cumulative)"
+  },
+  {
+   "carte": "RES",
+   "strate": 2,
+   "intensite": "F",
+   "fait": "Les analyses de mobilité et les rapports sanitaires identifient de nombreux nœuds nommés et des liens forts entre health zones affectées : Bunia (Bunia, Rwampara), Butembo/Katwa, et Makiso-Kisangani sont cités comme hubs, et 60 des ~70 zones affectées forment une composante connectée, indiquant une topologie de réseau avec ponts et hubs jouant un rôle de relais.",
+   "objet": "topologie de connexion entre health zones affectées (mobilité et hubs)",
+   "source": "ReliefWeb (mobility cohort time-shares report) ; WHO Disease Outbreak News (DON632)",
+   "source_url": "https://reliefweb.int/report/democratic-republic-congo/mobility-and-around-health-zones-affected-2026-bundibugyo-ebola-outbreak-democratic-republic-congo-cohort-time-shares-origin-and-destination-health-zone-based-privacy-secure",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Quelques zones restent isolées ou peu connectées (quelques composantes séparées et zones sans estimate), et la diffusion hors du groupe connecté est limitée ; cela nuance l'universalité du réseau comme unique moteur.",
+   "portee": "marginale",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un rapport d'agrégat de mobilité (reliefweb) et un bulletin épidémiologique WHO/DON : deux producteurs distincts, l'un sur mobilité, l'autre sur distribution des cas"
+   },
+   "passage": [
+    {
+     "localisation": "ReliefWeb mobility report, §5–6",
+     "relation": "soutient",
+     "extrait": "A few health zones act as mobility hubs... Bunia (Bunia and Rwampara) and Butembo (Katwa and Butembo)... Makiso Kisangani has the widest reach"
+    },
+    {
+     "localisation": "WHO DON632, 'Confirmed cases (Total)' and geographic summary",
+     "relation": "soutient",
+     "extrait": "confirmed cases... reported across 69 health zones ... 44 of the 69 affected health zones reported at least one new case during the preceding 21 days"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "la topologie des déplacements (flux entre zones et hubs) détermine par où la transmission peut se propager ; l'existence de hubs augmente la probabilité de relais inter-zonal",
+    "support": {
+     "type": "texte",
+     "reference": "Mobility cohort time-shares report (ReliefWeb) ; WHO DON632",
+     "disponible_le": "2026-12-07"
+    },
+    "attendu": "nœuds et liens nommés (hubs et leurs connections) permettant d'identifier des chemins de transmission",
+    "contredirait": "une diffusion strictement locale et indépendante de la matrice de déplacements (i.e. cas apparaissant sans corrélation aux hubs)"
+   },
+   "option": {
+    "acteur": "programmes de surveillance et réponse",
+    "avant": "flux de population non caractérisés",
+    "apres": "priorisation des interventions sur hubs et corridors identifiés"
+   },
+   "a6": "RES@2 : COM → (la carte COMMUNAUTÉ n'explique pas la topologie des liens) ; HIE → (HIÉRARCHIE n'est pas la même chose que connectivité en graphe) ; REC → (RÉCIPROCITÉ non pertinente pour structure des liens)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Les séries officielles (INSP / synthèses WHO ou Africa CDC) montrent-elles une moyenne mobile nationale des nouveaux cas confirmés en hausse entre 29 novembre et 12 décembre 2026 (p.ex. une augmentation de la 7-day average) ?",
+   "si_oui": "CRO@2",
+   "si_non": "indetermine",
+   "resolution": "comparaison des moyennes mobiles 7 jours publiées par INSP (SitRep datés 29 nov–12 déc 2026) ou synthèses WHO/Africa CDC couvrant cette période ; documents officiels INSP archivés sur ebola-tracker.org ou SitRep PDF listés sur ebola-tracker.org/en/reports",
+   "justification": {
+    "oui": "une hausse nette de la moyenne mobile conforte l'ancrage CRO (croissance estimable du taux)",
+    "non": "l'absence d'une telle hausse rend l'interprétation d'une croissance accélérée moins certaine (maintien en plateau ou baisse localisée)"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {},
+ "etat": "[2026-12-15 | 10 jours] CROISSANCE@2[F] + RÉSEAU@2[F]",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@2"
+   ],
+   "requete": "daily new confirmed Bundibugyo Ebola cases DRC 1 Dec–12 Dec 2026 by date (national totals) time series",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@2"
+   ],
+   "requete": "evidence of recently accelerated vaccination impact or intervention-driven decline in transmission for Bundibugyo Ebola DRC Dec 2026 (vaccinations, trial results, rapid case declines)",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@2",
+    "RES@2"
+   ],
+   "requete": "are recent increases in confirmed cases (Dec 2026) driven by uniform per-zone growth (consistent daily increases across many zones) or by a few large clusters/cross-zone transmission events?",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@2"
+   ],
+   "requete": "number of health zones with active transmission and per-zone new confirmed cases distribution in DRC Bundibugyo outbreak 1 Dec–12 Dec 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "RES@2"
+   ],
+   "requete": "reports of new affected health zones or major cross-zone transmission events in DRC Bundibugyo Dec 2026 (evidence of network bridging events since 1 Dec 2026)",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RES@2",
+    "CRO@2"
+   ],
+   "requete": "are recent national increases concentrated in a small set of highly connected zones (network-driven) or broadly distributed (growth-driven) in DRC Dec 2026?",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@2 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "La réponse sera OUI si et seulement si le chiffre national cumulatif des cas confirmés publié dans le bulletin INSP 'Situation as of 23 Dec 2026' (tel que résumé sur ebola-tracker) est strictement supérieur à 14 030 cas.",
+   "source_resolution": {
+    "emetteur": "Institut National de Santé Publique (INSP) de la République Démocratique du Congo",
+    "document": "SitRep (bulletin) 'Situation as of 23 Dec 2026' tel qu'archivé et résumé par ebola-tracker.org (rubrique 'Bulletin No. N — Situation as of 23 Dec 2026')",
+    "regle_ambiguite": "Si plusieurs bulletins portent la date 'situation as of' 23 Dec 2026, utiliser le bulletin au numéro le plus élevé. Si aucun bulletin daté 23 Dec 2026 n'est disponible au 25 Dec 2026 23:59 UTC, utiliser le bulletin INSP avec la dernière date antérieure disponible."
+   },
+   "vue_exterieure": {
+    "frequence": 0.07741935483870968,
+    "classe_de_reference": "les cas confirmés cumulés de maladie à virus Bundibugyo (Ebola) tels que publiés dans les bulletins nationaux de l'INSP et résumés sur ebola-tracker.org (rubrique 'Bulletin No. N — Situation as of [date]')",
+    "source": "ebola-tracker.org — série journalière reconstituée des cumulés confirmés (et archives PDF des SitReps INSP référencés)",
+    "periode": "2026-2026",
+    "disponible_le": "2026-12-15",
+    "classe_alternative": {
+     "frequence": 0.07,
+     "classe_de_reference": "les cas confirmés cumulés nationaux tels que publiés dans les bulletins hebdomadaires externes de l'OMS (WHO External Situation Reports) reprenant les chiffres INSP",
+     "source": "WHO Weekly External Situation Reports (qui reprennent les chiffres INSP)",
+     "pourquoi_ecartee": "les rapports WHO reprennent les mêmes chiffres INSP mais peuvent paraître avec un délai hebdomadaire et ne sont pas l'archive primaire demandée par la classe imposée; la question exige explicitement la valeur publiée dans le bulletin INSP résumé sur ebola-tracker."
+    },
+    "ecart_critere": "identique : cumul national des cas confirmés rapportés par l'INSP et résumés sur ebola-tracker (même définition et unité)."
+   },
+   "programmation": {
+    "qui": "INSP (Institut National de Santé Publique, DRC)",
+    "engagement": "L'INSP publie des bulletins de situation ('SitRep') nationaux presque quotidiennement; la SitRep datée 23 décembre 2026 doit donc être produite selon ce rythme et sera sommairement disponible via ebola-tracker.org le 24–25 décembre 2026."
+   }
+  }
+ ],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "CRO@2",
+   "vers": "cible",
+   "extrait": "an Ebola outbreak that has surpassed 13,000 confirmed cases.",
+   "source": "https://news.un.org/en/story/2026/12/1168991"
+  },
+  {
+   "instruction": "lien",
+   "de": "RES@2",
+   "vers": "cible",
+   "extrait": "Since the outbreak began in May, 13,037 confirmed cases and 6,495 deaths have been recorded, according to Congolese health authorities.",
+   "source": "https://news.un.org/en/story/2026/12/1168991"
+  },
+  {
+   "instruction": "lien",
+   "de": "RES@2",
+   "vers": "cible",
+   "extrait": "DRC 13,037",
+   "source": "https://africacdc.org/download/bundibugyo-virus-disease-outbreak-situation-report-december-10-2026-2?filename=Daily_Update_of_BVD_Dec11_2026.pdf&ind=1796990161867&refresh=1b4b2226&wpdmdl=28413"
+  },
+  {
+   "instruction": "lien",
+   "de": "RES@2",
+   "vers": "cible",
+   "extrait": "As of 9 December 2026, the Democratic Republic of the Congo (DRC) has reported a total of 12 956 confirmed cases, including 6 445 related deaths (from data up until 8 December).",
+   "source": "https://ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10"
+  }
+ ]
+}
