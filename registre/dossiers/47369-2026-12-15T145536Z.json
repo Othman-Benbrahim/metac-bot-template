@@ -1,0 +1,188 @@
+{
+ "candidats": [
+  "CRO@7",
+  "CTR@7",
+  "POL@7",
+  "INC@7",
+  "CRO@10",
+  "CTR@10",
+  "RES@10"
+ ],
+ "contre_candidate": [
+  "INC@7",
+  "CTR@10"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CRO@7": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@7": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@7": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@7": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CRO@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "RES@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "CRO@7": "non_cherchee",
+  "CTR@7": "non_cherchee",
+  "POL@7": "non_cherchee",
+  "INC@7": "non_cherchee",
+  "CRO@10": "non_cherchee",
+  "CTR@10": "non_cherchee",
+  "RES@10": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@7"
+   ],
+   "requete": "Iran missile and drone launches per day December 2026 JINSA update increments",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@7",
+    "CTR@7"
+   ],
+   "requete": "Iran launches December 2026 pace versus JINSA update publication window coverage",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@7"
+   ],
+   "requete": "Iran ceasefire talks December 2026 halt missile launches",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@7"
+   ],
+   "requete": "JINSA Iran War Update publication dates December 2026 last update before December 25",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@7",
+    "POL@7"
+   ],
+   "requete": "Iran war escalation versus ceasefire December 2026 effect on launch counts",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@7"
+   ],
+   "requete": "JINSA update delayed or missing December 2026 Iran War Update",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@7"
+   ],
+   "requete": "Iran US Israel escalation December 2026 strikes on Iran",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@7",
+    "INC@7"
+   ],
+   "requete": "Iran ceasefire draft December 2026 Rubio unacceptable Trump no deal",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@7"
+   ],
+   "requete": "Iran US ceasefire agreement December 2026 signed",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@7"
+   ],
+   "requete": "Iran ceasefire negotiations December 2026 mediators Pakistan Qatar",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@10"
+   ],
+   "requete": "Iran missile drone production launch capacity December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "Iran missile launcher attrition US strikes December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@7 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si la dernière Iran War Update JINSA publiée au plus tard le 25 décembre 2026 indique « Iranian missiles and drones launched since July 7: At least N » avec N ≥ 800 ; NON si N ≤ 799 ; annulée si aucune mise à jour ne donne ce chiffre.",
+   "source_resolution": {
+    "emetteur": "Jewish Institute for National Security of America (JINSA)",
+    "document": "Liste des Iran War Updates sur https://jinsa.org/ et PDF liés (première page, ligne « Iranian missiles and drones launched since July 7: At least N »)",
+    "regle_ambiguite": "Si plusieurs mises à jour le 25 décembre 2026, retenir celle au dernier horodatage « information as of » ; sinon la plus récente antérieure donnant le chiffre."
+   },
+   "vue_exterieure": {
+    "frequence": 0.25,
+    "classe_de_reference": "incréments hebdomadaires du cumul « Iranian missiles and drones launched since July 7 » publiés dans les Iran War Updates de JINSA (une mise à jour = un cas, avec son delta depuis la mise à jour précédente)",
+    "source": "JINSA, Iran War Updates listées sur jinsa.org (PDF et pages jinsa_report), décembre 2026",
+    "periode": "2026-2026",
+    "disponible_le": "2026-12-15",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine ; la seule base honnête est la série de mises à jour JINSA de décembre 2026, trop courte pour une fréquence robuste (4 fenêtres).",
+    "ecart_critere": "Identique : le critère porte sur le cumul « At least N » de la dernière Iran War Update publiée au plus tard le 25 décembre 2026, exactement la grandeur dont on compte les incréments."
+   }
+  }
+ ],
+ "_reparations": [
+  "question « Le dernier Iran War Update publié par JI » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Le dernier Iran War Update publié par JINSA entre le 15 et l",
+  "question « Les incréments par fenêtre de publicatio » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Les incréments par fenêtre de publication JINSA (6, 9, 10, 1",
+  "rejet ajouté pour CRO@7 (candidate sans motif)",
+  "rejet ajouté pour CTR@7 (candidate sans motif)",
+  "rejet ajouté pour POL@7 (candidate sans motif)",
+  "rejet ajouté pour INC@7 (candidate sans motif)",
+  "rejet ajouté pour CRO@10 (candidate sans motif)",
+  "rejet ajouté pour CTR@10 (candidate sans motif)",
+  "rejet ajouté pour RES@10 (candidate sans motif)"
+ ]
+}
