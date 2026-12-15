@@ -1,0 +1,18 @@
+# Briefs du 2026-12-15
+
+- [openai-deploie-skydive-une-interface-de-commande-vocale-pour](openai-deploie-skydive-une-interface-de-commande-vocale-pour.md) (gemini/gemini-flash-latest)
+- [jensen-huang-decline-une-invitation-a-un-diner-de-donald-tru](jensen-huang-decline-une-invitation-a-un-diner-de-donald-tru.md) (gemini/gemini-flash-latest)
+- [poutine-affirme-a-la-g20-que-la-russie-n-a-jamais-envahi-l-u](poutine-affirme-a-la-g20-que-la-russie-n-a-jamais-envahi-l-u.md) (mistral/mistral-small-latest)
+- [jose-antonio-kast-marque-un-an-au-pouvoir-avec-22-dapprobati](jose-antonio-kast-marque-un-an-au-pouvoir-avec-22-dapprobati.md) (mistral/mistral-small-latest)
+- [mqm-p-participe-a-la-session-de-l-assemblee-nationale-pakist](mqm-p-participe-a-la-session-de-l-assemblee-nationale-pakist.md) (mistral/mistral-small-latest)
+- [trump-media-se-tourne-vers-la-fusion-nucleaire-apres-une-chu](trump-media-se-tourne-vers-la-fusion-nucleaire-apres-une-chu.md) (mistral/mistral-small-latest)
+- [l-allemagne-et-l-occident-prets-a-des-negociations-de-paix-e](l-allemagne-et-l-occident-prets-a-des-negociations-de-paix-e.md) (mistral/mistral-small-latest)
+- [plaidoyer-pour-une-relance-des-echanges-et-investissements-e](plaidoyer-pour-une-relance-des-echanges-et-investissements-e.md) (gemini/gemini-flash-latest)
+- [des-policiers-americains-justifient-des-recherches-de-survei](des-policiers-americains-justifient-des-recherches-de-survei.md) (gemini/gemini-flash-latest)
+- [une-usine-de-drones-liee-a-l-ukraine-visee-par-des-actes-hos](une-usine-de-drones-liee-a-l-ukraine-visee-par-des-actes-hos.md) (gemini/gemini-flash-latest)
+- [plaidoyer-pour-integrer-battling-siki-dans-le-recit-national](plaidoyer-pour-integrer-battling-siki-dans-le-recit-national.md) (gemini/gemini-flash-latest)
+- [previsions-de-rencontres-accrues-entre-xi-jinping-et-donald](previsions-de-rencontres-accrues-entre-xi-jinping-et-donald.md) (gemini/gemini-flash-latest)
+- [conflit-entre-tata-et-foxconn-pour-recruter-des-talents-dans](conflit-entre-tata-et-foxconn-pour-recruter-des-talents-dans.md) (mistral/mistral-small-latest)
+- [operation-roumaine-contre-un-groupe-cybercriminel-lie-a-une](operation-roumaine-contre-un-groupe-cybercriminel-lie-a-une.md) (gemini/gemini-flash-latest)
+- [la-souverainete-des-semences-menacee-par-l-agrobusiness-en-b](la-souverainete-des-semences-menacee-par-l-agrobusiness-en-b.md) (gemini/gemini-flash-latest)
+- [senegal-le-president-faye-promulgue-le-budget-2027-par-decre](senegal-le-president-faye-promulgue-le-budget-2027-par-decre.md) (gemini/gemini-flash-latest)

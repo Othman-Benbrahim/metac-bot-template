@@ -1,25 +1,22 @@
 {
- "jour": "2026-12-13",
+ "jour": "2026-12-14",
  "gdelt_lu": true,
  "alertes": [
   {
    "guerre": "russie_ukraine",
-   "jour": "2026-12-13",
+   "jour": "2026-12-14",
    "sources": {
+    "gdelt": {
+     "n": 70,
+     "moyenne_ref": 16.54
+    },
     "puits": {
-     "n": 11
+     "n": 15
     }
    },
    "statut": "a_verifier",
    "modele": "mistral/mistral-small-latest",
    "titres": [
-    {
-     "titre": "Trump says Putin agrees to Ukraine ceasefire during holidays",
-     "lien": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays",
-     "source": "axios.com",
-     "jour": "2026-12-11",
-     "classe": "treve_declaree"
-    },
     {
      "titre": "Russian forces increased Kherson attacks by up to 30% after Oleshky humanitarian ceasefire, Zelensky says",
      "lien": "https://kyivindependent.com/russian-forces-increased-kherson-attacks-by-up-to-30-after-oleshky-humanitarian-ceasefire-zelensky-says/",
@@ -33,13 +30,6 @@
      "source": "kyivindependent.com",
      "jour": "2026-12-13",
      "classe": "treve_proposee_ou_negociee"
-    },
-    {
-     "titre": "Putin Agrees to Holiday Ceasefire in Ukraine",
-     "lien": "https://www.themoscowtimes.com/2026/12/11/putin-agrees-to-holiday-ceasefire-in-ukraine-a812512",
-     "source": "themoscowtimes.com",
-     "jour": "2026-12-11",
-     "classe": "treve_declaree"
     },
     {
      "titre": "Russia and Ukraine agree New Year and Orthodox Christmas truce, Trump says",
@@ -56,20 +46,6 @@
      "classe": "treve_declaree"
     },
     {
-     "titre": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
-     "lien": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
-     "source": "cnbc.com",
-     "jour": "2026-12-11",
-     "classe": "treve_declaree"
-    },
-    {
-     "titre": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
-     "lien": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
-     "source": "nytimes.com",
-     "jour": "2026-12-11",
-     "classe": "treve_proposee_ou_negociee"
-    },
-    {
      "titre": "À la Une: des frappes russes meurtrières en Ukraine avant une possible trêve",
      "lien": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261212-%C3%A0-la-une-des-frappes-russes-meurtri%C3%A8res-en-ukraine-avant-une-possible-tr%C3%AAve",
      "source": "rfi.fr",
@@ -77,11 +53,67 @@
      "classe": "treve_proposee_ou_negociee"
     },
     {
-     "titre": "\"Une chance pour arrêter la guerre\" : Zelensky soutient le projet de cessez-le-feu pour les fêtes",
-     "lien": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie",
-     "source": "france24.com",
-     "jour": "2026-12-11",
+     "titre": "British PM Burnham says he won’t leave the room during Putin’s G20 address, vows to call for ceasefire. Trump says he expects ‘respectful’ treatment of the Russian president.",
+     "lien": "https://meduza.io/en/news/2026/12/14/british-pm-burnham-says-he-won-t-leave-the-room-during-putin-s-g20-address-vows-to-call-for-ceasefire-trump-says-he-expects-respectful-treatment-of-the-russian-president",
+     "source": "meduza.io",
+     "jour": "2026-12-14",
+     "classe": "sans_rapport"
+    },
+    {
+     "titre": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas",
+     "lien": "https://www.themoscowtimes.com/2026/12/14/russia-expands-holiday-ceasefire-in-ukraine-to-cover-dec-25-christmas-a812521",
+     "source": "themoscowtimes.com",
+     "jour": "2026-12-14",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "What we know about Russia-Ukraine ceasefire during Christmas, New Year holidays",
+     "lien": "https://tass.com/defense/2234743",
+     "source": "tass.com",
+     "jour": "2026-12-14",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "Russia announces ceasefire in special op zone for New Year, Christmas holidays — top brass",
+     "lien": "https://tass.com/defense/2234671",
+     "source": "tass.com",
+     "jour": "2026-12-14",
+     "classe": "sans_rapport"
+    },
+    {
+     "titre": "Guerre en Ukraine, régulation de l'IA, trêve commerciale entre la Chine et les Etats-Unis... Quels seront les sujets abordés lors du G20, qui démarre lundi en Floride ?",
+     "lien": "https://www.franceinfo.fr/monde/g20/guerre-en-ukraine-regulation-de-l-ia-treve-commerciale-entre-la-chine-et-les-etats-unis-quels-seront-les-sujets-abordes-lors-du-g20-qui-demarre-lundi-en-floride_8327454.html#xtor=RSS-3-[lestitres]",
+     "source": "franceinfo.fr",
+     "jour": "2026-12-14",
      "classe": "treve_proposee_ou_negociee"
+    },
+    {
+     "titre": "Meloni urges Putin to accept lasting Ukraine ceasefire and begin talks",
+     "lien": "https://www.indiatoday.in/world/story/ukraine-ceasefire-meloni-urges-putin-to-begin-peace-talks-ptag-3061348-2026-12-15?utm_source=rss",
+     "source": "indiatoday.in",
+     "jour": "2026-12-14",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
+     "lien": "https://tribune.com.pk/story/2645573/russia-says-it-will-observe-ukraine-ceasefire-for-western-christmas-on-december-24-25",
+     "source": "tribune.com.pk",
+     "jour": "2026-12-14",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "Trump announces 'traditional Christmas' ceasefire in Russia-Ukraine war",
+     "lien": "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war",
+     "source": "foxnews.com",
+     "jour": "2026-12-14",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "La Russie annonce neuf jours de trêve en Ukraine pendant les fêtes",
+     "lien": "https://www.france24.com/fr/europe/20261214-la-russie-annonce-neuf-jours-de-tr%C3%AAves-en-ukraine-pendant-les-f%C3%AAtes",
+     "source": "france24.com",
+     "jour": "2026-12-14",
+     "classe": "treve_declaree"
     }
    ]
   }
