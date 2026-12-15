@@ -1,0 +1,189 @@
+{
+ "candidats": [
+  "POL@7",
+  "CTR@7",
+  "INC@7",
+  "CRO@10",
+  "RES@10",
+  "CTR@10"
+ ],
+ "contre_candidate": [
+  "INC@7",
+  "CTR@10"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "POL@7": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@7": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@7": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CRO@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "RES@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "POL@7": "non_cherchee",
+  "CTR@7": "non_cherchee",
+  "INC@7": "non_cherchee",
+  "CRO@10": "non_cherchee",
+  "RES@10": "non_cherchee",
+  "CTR@10": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@7"
+   ],
+   "requete": "Houthi Saudi escalation intensity December 2026 strikes per day",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@7",
+    "CTR@7"
+   ],
+   "requete": "Houthi ceasefire proposal Oman mediation Saudi response December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@7"
+   ],
+   "requete": "Houthi de-escalation pause attacks Saudi Arabia December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@7"
+   ],
+   "requete": "Saudi air defence interception rate ballistic missiles drones December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@7",
+    "INC@7"
+   ],
+   "requete": "Saudi Civil Defence casualty reports revised retracted December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@7"
+   ],
+   "requete": "Saudi Arabia reopening Sanaa airport Houthi ports ceasefire December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@7"
+   ],
+   "requete": "Saudi official statements Houthi attack damage no casualties December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@7",
+    "CRO@10"
+   ],
+   "requete": "Houthi attack Saudi Arabia first fatality December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@7"
+   ],
+   "requete": "Saudi Arabia denies Houthi attack casualties December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@10"
+   ],
+   "requete": "Houthi drone missile production launch rate increase 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@10",
+    "RES@10"
+   ],
+   "requete": "Houthi attack targets Riyadh towers ports energy facilities December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "RES@10"
+   ],
+   "requete": "Houthi supply chain disruption missile components interdiction 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@7 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si, avant 23:59 UTC le 26 décembre 2026, les autorités saoudiennes (Civil Defence, coalition, SPA) ou une source crédible rapportent au moins un tué ou blessé en Arabie saoudite par un projectile aérien houthi frappant le 24 ou 25 décembre 2026 (heure locale UTC+3), y compris débris d'interception ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "General Directorate of Civil Defence (Arabie saoudite), Saudi-led coalition, Saudi Press Agency (SPA), ou source crédible (Al Jazeera, BBC, Euronews, Reuters, Anadolu, Yemen Monitor)",
+    "document": "Communiqué officiel Civil Defence/SPA ou rapport de presse crédible publié avant le 26 décembre 2026 23:59 UTC",
+    "regle_ambiguite": "La date de l'attaque est celle du premier rapport officiel saoudien ou crédible ; à défaut de date dans le rapport, la date du rapport (heure locale saoudienne) est utilisée. Les claims houthis seuls et les blessés hors territoire saoudien ne comptent pas. Une rétractation explicite des autorités saoudiennes avant l'échéance fait résoudre NON."
+   },
+   "vue_exterieure": {
+    "frequence": 0.6160047694391233,
+    "classe_de_reference": "journées (dates locales en Arabie saoudite) pour lesquelles une source officielle saoudienne ou crédible rapporte au moins une personne tuée ou blessée en Arabie saoudite par un projectile aérien houthi (missile, drone, roquette), y compris les débris d'interception, avec la date de l'attaque telle que rapportée",
+    "source": "Yemen Monitor (Monitoring Unit), Anadolu/Al-Ekhbariya, Al Jazeera, Euronews, BBC, Wikipedia — rapports Civil Defence/SPA/coalition",
+    "periode": "2026-2026",
+    "disponible_le": "2026-12-12",
+    "classe_alternative": {
+     "frequence": 0.55,
+     "classe_de_reference": "journées (dates locales en Arabie saoudite) pour lesquelles une source officielle saoudienne ou crédible rapporte au moins une personne tuée ou blessée en Arabie saoudite par un projectile aérien houthi (missile, drone, roquette), y compris les débris d'interception, avec la date de l'attaque telle que rapportée",
+     "source": "Yemen Monitor (Monitoring Unit), Anadolu/Al-Ekhbariya, Al Jazeera, Euronews, BBC, Wikipedia — rapports Civil Defence/SPA/coalition",
+     "pourquoi_ecartee": "La classe alternative (taux mensuel d'octobre ajusté à 11/30) donne 2,2 jours-cas attendus, ce qui n'est pas une probabilité dans ]0,1[ ; elle est cohérente avec la classe principale mais moins directement comparable à la fenêtre de 11 jours. La classe principale (taux journalier sur août–décembre) est retenue."
+    },
+    "ecart_critere": "Identique : la classe compte les journées avec au moins un tué ou blessé en Arabie saoudite par projectile aérien houthi (y compris débris d'interception), exactement le critère de résolution, sur la même période 2026 et la même définition de date d'attaque."
+   }
+  }
+ ],
+ "_reparations": [
+  "question « Entre le 24 et le 25 décembre 2026 (heur » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Entre le 24 et le 25 décembre 2026 (heure locale saoudienne)",
+  "question « Les Houthis revendiquent-ils une frappe  » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Les Houthis revendiquent-ils une frappe aérienne sur le terr",
+  "rejet ajouté pour POL@7 (candidate sans motif)",
+  "rejet ajouté pour CTR@7 (candidate sans motif)",
+  "rejet ajouté pour INC@7 (candidate sans motif)",
+  "rejet ajouté pour CRO@10 (candidate sans motif)",
+  "rejet ajouté pour RES@10 (candidate sans motif)",
+  "rejet ajouté pour CTR@10 (candidate sans motif)"
+ ]
+}
