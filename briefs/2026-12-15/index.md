@@ -31,3 +31,8 @@
 - [great-improvement-being-reported-in-kps-security-situation-p](great-improvement-being-reported-in-kps-security-situation-p.md) (telephone/Qwen3-14B-Q4_0)
 - [iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-t](iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-t.md) (telephone/Qwen3-14B-Q4_0)
 - [a-closer-look-at-the-india-canada-cepa](a-closer-look-at-the-india-canada-cepa.md) (telephone/Qwen3-14B-Q4_0)
+- [u-s-president-trump-says-vladimir-putin-agreed-to-ukraine-ho](u-s-president-trump-says-vladimir-putin-agreed-to-ukraine-ho.md) (telephone/Qwen3-14B-Q4_0)
+- [afghanistans-taliban-authorities-ban-women-health-workers-fr](afghanistans-taliban-authorities-ban-women-health-workers-fr.md) (telephone/Qwen3-14B-Q4_0)
+- [work-with-europe-kievs-legitimacy-confirmation-miami-signal](work-with-europe-kievs-legitimacy-confirmation-miami-signal.md) (telephone/Qwen3-14B-Q4_0)
+- [iran-begins-steps-to-break-through-us-naval-blockade-senior](iran-begins-steps-to-break-through-us-naval-blockade-senior.md) (telephone/Qwen3-14B-Q4_0)
+- [iran-has-not-yet-responded-to-us-vice-presidents-letter-seni](iran-has-not-yet-responded-to-us-vice-presidents-letter-seni.md) (telephone/Qwen3-14B-Q4_0)
