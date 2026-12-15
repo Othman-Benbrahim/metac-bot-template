@@ -1,0 +1,222 @@
+{
+ "candidats": [
+  "EME@2",
+  "POL@2",
+  "RES@2",
+  "CTR@2",
+  "HIE@5",
+  "COM@5"
+ ],
+ "contre_candidate": [
+  "CTR@2",
+  "COM@5"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 2,
+   "intensite": "f",
+   "fait": "Le collecteur de Jagtial a imposé une interdiction d'une semaine de collecte, transport, vente et consommation de toddy dans tout le district, puis le gouvernement a maintenu la suspension de la vente dans les mandals de Metpally et Raikal.",
+   "objet": "collecte et vente de toddy dans les districts de Jagtial et Karimnagar",
+   "source": "The Hindu (2026-12-08) ; The Hans India (2026-12-15)",
+   "source_url": "https://thehindu.com/news/national/telangana/week-long-ban-on-toddy-collection-sale-and-consumption-in-telanganas-jagtial-district-amid-nipah-cases/article71790587.ece/amp",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "Le gouvernement a levé les restrictions sur la récolte et la vente de toddy dans le district de Karimnagar et sur la récolte à Jagtial le 15 décembre, ne maintenant la vente que dans deux mandals.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un quotidien national rapportant l'ordre du collecteur et un quotidien régional rapportant la décision du ministre : deux producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "The Hindu, titre et 1er paragraphe",
+     "relation": "soutient",
+     "extrait": "The Jagtial district administration has imposed a week-long ban on the collection, transportation, sale and consumption of toddy across the district"
+    },
+    {
+     "localisation": "The Hans India, 2e paragraphe",
+     "relation": "soutient",
+     "extrait": "temporary restrictions on toddy sales will continue for a few more days in only Metpally and Raikal mandals of Jagtial district"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une interdiction administrative retire une option nommée (collecter, vendre, consommer du toddy) aux acteurs concernés",
+    "support": {
+     "type": "loi",
+     "reference": "ordre du collecteur de Jagtial et décision du gouvernement du Telangana sur la suspension du toddy (décembre 2026)",
+     "disponible_le": "2026-12-08"
+    },
+    "attendu": "les toddy tappers cessent la récolte et la vente dans les zones visées, et la levée de la mesure changerait leur activité",
+    "contredirait": "une option restée accessible, seulement plus coûteuse"
+   },
+   "option": {
+    "acteur": "toddy tappers de Jagtial et Karimnagar",
+    "avant": "récolter et vendre le toddy librement",
+    "apres": "cesser la vente dans les mandals visés ou attendre la levée de l'interdiction"
+   }
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Le bulletin quotidien du DPHFW du Telangana publié entre le 15 et le 26 décembre 2026 rapporte-t-il un huitième cas confirmé en laboratoire ?",
+   "si_oui": "indetermine",
+   "si_non": "CTR@2",
+   "resolution": "bulletin quotidien de l'Office of the Director of Public Health and Family Welfare, Telangana, relayé par la presse, du 15 au 26 décembre 2026",
+   "justification": {
+    "oui": "un huitième cas confirmé ferait passer le total cumulé au-dessus de 7 et trancherait la question en faveur du OUI, sans établir de carte de l'état",
+    "non": "l'absence de nouveau cas confirme que la suspension des restrictions reste la mesure active encadrant la situation"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "EME@2": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@2": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "RES@2": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "COM@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-15 | 11 jours] CONTRAINTE@2[f]",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@2"
+   ],
+   "requete": "Nipah Telangana new confirmed cases daily bulletin December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@2",
+    "POL@2"
+   ],
+   "requete": "Nipah Telangana cases among quarantined contacts versus community December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@2"
+   ],
+   "requete": "Nipah Telangana no new cases samples negative December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@2"
+   ],
+   "requete": "Telangana Nipah toddy ban quarantine contacts surveillance December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@2",
+    "RES@2"
+   ],
+   "requete": "Nipah Telangana incubation period 45 days contacts still under surveillance December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@2"
+   ],
+   "requete": "Telangana Nipah restrictions lifted toddy tapping resumed December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@2"
+   ],
+   "requete": "Nipah Telangana contact tracing network villages Jagtial Karimnagar December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RES@2",
+    "CTR@2"
+   ],
+   "requete": "Nipah Telangana contacts under surveillance count December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "RES@2"
+   ],
+   "requete": "Nipah Telangana outbreak declared over containment satisfactory December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "Telangana health department Nipah daily bulletin cumulative figure December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@5",
+    "COM@5"
+   ],
+   "requete": "Telangana Nipah state advisory versus district collector order December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "COM@5"
+   ],
+   "requete": "Telangana Nipah joint outbreak response team central teams bat samples December 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CROISSANCE@2 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si le cumul de cas confirmés en laboratoire signalé par le Director of Public Health and Family Welfare du Telangana au 26 décembre 2026 est strictement supérieur à 7.",
+   "source_resolution": {
+    "emetteur": "Office of the Director of Public Health and Family Welfare, Government of Telangana",
+    "document": "bulletin quotidien Nipah du Telangana, dernier publié au plus tard le 26 décembre 2026 (23:59 IST)",
+    "regle_ambiguite": "Si aucun bulletin n'est publié le 26 décembre, on retient le dernier cumul publié au plus tard à cette date ; les cas suspects ou probables ne comptent qu'après confirmation en laboratoire ; une personne testée plusieurs fois n'est comptée qu'une fois ; seuls les cas des districts du Telangana comptent."
+   },
+   "vue_exterieure": {
+    "frequence": 0.17809523809523808,
+    "classe_de_reference": "cas de Nipah confirmés en laboratoire, cumulés, signalés dans le bulletin quotidien du Director of Public Health and Family Welfare du Telangana",
+    "source": "séries d'épidémies de Nipah en Inde 2001-2026 (tableau du CD-Alert Nipah révisé du NCDC, 8 décembre 2026) : 15 flambées, 112 cas ; et étude de dynamique de transmission 2001-2026 (PLOS NTD) : 21 flambées avec transmission interhumaine, 245 cas",
+    "periode": "2001-2026",
+    "disponible_le": "2026-12-08",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine n'est fournie ; la seule base honnête est le registre des flambées de Nipah en Inde (NCDC/PLOS), qui compte des flambées et non des fenêtres de 11 jours, d'où une mise à l'échelle approximative.",
+    "ecart_critere": "La classe compte les flambées ayant dépassé 7 cas cumulés, alors que le critère porte sur l'évolution du cumul de la flambée Telangana entre le 13 et le 26 décembre 2026 ; la mise à l'échelle par la durée de la phase aiguë est une approximation."
+   }
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "candidats": [
+  "CTR@4",
+  "INC@4",
+  "HIE@4",
+  "EME@5",
+  "RES@5"
+ ],
+ "contre_candidate": [
+  "INC@4",
+  "RES@5"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@4": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@4": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@4": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "EME@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "RES@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "CTR@4": "non_cherchee",
+  "INC@4": "non_cherchee",
+  "HIE@4": "non_cherchee",
+  "EME@5": "non_cherchee",
+  "RES@5": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-15",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@4"
+   ],
+   "requete": "contraintes d'effectif et blessures des Bills et Broncos avant le 25 décembre 2026 (Rousseau, Alford, Palmer, Rapp)",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@4",
+    "INC@4"
+   ],
+   "requete": "impact des absences défensives de Buffalo sur la probabilité de victoire à Denver en décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@4"
+   ],
+   "requete": "cas où une équipe à domicile underdog a gagné malgré des contraintes d'effectif en NFL Week 16",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@4"
+   ],
+   "requete": "incertitude sur les records et la forme des Bills et Broncos après leurs matchs de Week 14 et 15 (décembre 2026)",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@4",
+    "HIE@4"
+   ],
+   "requete": "effet de l'enjeu de tête de série AFC sur la performance des équipes en fin de saison NFL",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@4"
+   ],
+   "requete": "matchs NFL où l'équipe favorite a perdu malgré un avantage au classement en décembre",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@4"
+   ],
+   "requete": "hiérarchie AFC fin 2026 : Bills No. 1 seed, Broncos No. 2 seed, tiebreakers head-to-head et common opponents",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@4",
+    "CTR@4"
+   ],
+   "requete": "comparaison de l'avantage du terrain à Mile High et de l'enjeu de classement sur le résultat Bills-Broncos",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@4"
+   ],
+   "requete": "cas où l'équipe mieux classée a perdu chez un rival direct en fin de saison NFL",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@5"
+   ],
+   "requete": "dynamique collective des Broncos à domicile en 2026 (6-0 à domicile, 7 victoires sur 8)",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@5",
+    "RES@5"
+   ],
+   "requete": "rôle de la défense et des sacks de Denver (4e NFL) face à Josh Allen et aux turnovers de Buffalo",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "RES@5"
+   ],
+   "requete": "matchs où une défense à domicile forte a échoué contre une attaque de haut niveau en NFL 2026",
+   "executee": true,
+   "date_execution": "2026-12-15"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@4 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si les Denver Broncos sont crédités d'une victoire contre les Buffalo Bills lors du match de Week 16 du 25 décembre 2026 au Empower Field at Mile High, selon la page officielle NFL Game Center ; NON si les Bills gagnent ou en cas de match nul.",
+   "source_resolution": {
+    "emetteur": "NFL (National Football League)",
+    "document": "Page officielle NFL Game Center du match Bills at Broncos 2026 Week 16 (https://www.nfl.com/games/bills-at-broncos-2026-reg-16)",
+    "regle_ambiguite": "Le résultat final officiel de la NFL (prolongations incluses) fait foi ; un match nul ne compte pas comme victoire ; si la page est indisponible, des sources crédibles sont utilisées ; un match reporté ou suspendu attend son achèvement, un match annulé et jamais joué annule la question."
+   },
+   "vue_exterieure": {
+    "frequence": 0.4323,
+    "classe_de_reference": "matchs de NFL joués le jour de Noël (25 décembre) où l'équipe à domicile a remporté la victoire, comparés aux matchs de NFL joués le jour de Noël où l'équipe à domicile a perdu ou fait match nul",
+    "source": "NFL Analytic (décompte des matchs de Noël 1999-2025) et thebestbetonsports.com (taux de victoire sèche des hôtes underdogs de 1 à 3 points, 1999-2025)",
+    "periode": "1999-2025",
+    "disponible_le": "2026-10-19",
+    "classe_alternative": {
+     "frequence": 0.448,
+     "classe_de_reference": "matchs de NFL joués le jour de Noël (25 décembre) où l'équipe à domicile a remporté la victoire, comparés aux matchs de NFL joués le jour de Noël où l'équipe à domicile a perdu ou fait match nul",
+     "source": "NFL Analytic, décompte 1999-2025",
+     "pourquoi_ecartee": "La fréquence brute de 13/29 (44,8 %) ignore le fait que Denver est underdog de 1 à 3 points ; l'ajustement par le taux des hôtes underdogs de 1 à 3 points (43,23 %) est plus proche du critère de résolution."
+    },
+    "ecart_critere": "La classe de référence compte les victoires de l'hôte le jour de Noël en général, alors que le critère de résolution porte sur un match précis (Broncos vs Bills) où Denver est l'hôte ; l'ajustement par le point spread (hôte underdog de 1 à 3 points) rapproche la classe du critère."
+   },
+   "programmation": {
+    "qui": "La NFL (calendrier officiel publié le 14 décembre 2026) et Netflix (diffusion du Christmas Day doubleheader)",
+    "engagement": "Calendrier NFL Week 16 publié le 14 décembre 2026 : Bills at Broncos, vendredi 25 décembre 2026, 16h30 ET, Empower Field at Mile High ; page officielle NFL Game Center et billetterie du stade confirmant la date."
+   }
+  }
+ ],
+ "_reparations": [
+  "question irréparable retirée : Un acteur de la situation (staff des Broncos ou des Bills) a",
+  "question irréparable retirée : Un règlement ou une limite matérielle (plafond, inéligibilit",
+  "rejet ajouté pour CTR@4 (candidate sans motif)",
+  "rejet ajouté pour INC@4 (candidate sans motif)",
+  "rejet ajouté pour HIE@4 (candidate sans motif)",
+  "rejet ajouté pour EME@5 (candidate sans motif)",
+  "rejet ajouté pour RES@5 (candidate sans motif)"
+ ]
+}
