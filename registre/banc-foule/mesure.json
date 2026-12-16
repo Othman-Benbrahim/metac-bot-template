@@ -1,6 +1,6 @@
 {
- "scellees": 2,
- "resolues": 0,
+ "scellees": 21,
+ "resolues": 1,
  "controles": {
   "1_prevision_avant_resolution": true,
   "2_aucun_doublon": true,
@@ -11,14 +11,14 @@
   "valides": true
  },
  "arrondi_Q": {
-  "n": 2,
-  "multiple_005": 0.5,
-  "multiple_01": 0.5
+  "n": 21,
+  "multiple_005": 0.714,
+  "multiple_01": 0.238
  },
  "arrondi_G": {
-  "n": 2,
+  "n": 21,
   "multiple_005": 1.0,
-  "multiple_01": 0.0
+  "multiple_01": 0.143
  },
  "il_faut": 250,
  "verdicts_rendus": {}
