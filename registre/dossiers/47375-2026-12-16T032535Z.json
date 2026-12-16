@@ -1,0 +1,197 @@
+{
+ "candidats": [
+  "CTR@5",
+  "SEU@5",
+  "TRC@5",
+  "CTR@10",
+  "SEU@10",
+  "TRC@10"
+ ],
+ "contre_candidate": [
+  "TRC@5",
+  "TRC@10"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "SEU@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "SEU@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "CTR@5": "non_cherchee",
+  "SEU@5": "non_cherchee",
+  "TRC@5": "non_cherchee",
+  "CTR@10": "non_cherchee",
+  "SEU@10": "non_cherchee",
+  "TRC@10": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-16",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "Anthropic changelog entries dated December 24 or 25 2026",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "Claude changelog RSS pubDate December 24 25 2026",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "SEU@5"
+   ],
+   "requete": "Anthropic changelog first entry after December 23 2026 holiday gap",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "SEU@10"
+   ],
+   "requete": "Claude changelog entries December 26 2026 catch-up batch",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@5",
+    "SEU@5"
+   ],
+   "requete": "Anthropic holiday slowdown December 2025 newsroom release notes gap",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@10",
+    "SEU@10"
+   ],
+   "requete": "Claude changelog daily posting cadence December 2026 weekends",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@5",
+    "TRC@5"
+   ],
+   "requete": "Anthropic year-end release freeze policy December 2026",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@10",
+    "TRC@10"
+   ],
+   "requete": "Claude changelog backfilled entries retroactive dates December 2026",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "Anthropic model launch hold safeguards December 2026 Opus 5.6",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "Anthropic IPO post-listing product release cadence December 2026",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "SEU@5",
+    "TRC@5"
+   ],
+   "requete": "Anthropic changelog entries dated December 24 2025 Christmas Eve",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "SEU@10",
+    "TRC@10"
+   ],
+   "requete": "Claude Platform release notes December 19 2025 January 5 2026 gap",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "PÉRIODICITÉ@5 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si la page claude.com/changelog (ou, à défaut, le RSS claude.com/changelog/rss.xml) affiche au 26 décembre 2026 (UTC) au moins une entrée dont la date affichée est le 24 ou le 25 décembre 2026 ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "Anthropic (claude.com/changelog, flux RSS claude.com/changelog/rss.xml)",
+    "document": "liste par défaut non filtrée du changelog Claude, telle qu'affichée le 26 décembre 2026 (UTC) ; à défaut de chargement, le champ pubDate du flux RSS",
+    "regle_ambiguite": "Seule la date affichée à côté de l'entrée dans la liste par défaut compte ; les entrées visibles uniquement en vue filtrée ou dans les release notes Claude Code séparées sont exclues ; une entrée publiée après le 26 décembre 2026 ne compte pas même si sa date est dans la fenêtre."
+   },
+   "vue_exterieure": {
+    "frequence": 0.16129032258064516,
+    "classe_de_reference": "entrées du changelog Claude datées du 24 ou du 25 décembre (date affichée dans la liste par défaut non filtrée de claude.com/changelog ; les entrées visibles uniquement en vue filtrée ou dans les release notes Claude Code séparées ne comptent pas)",
+    "source": "changelog Claude (claude.com/changelog) et flux RSS claude.com/changelog/rss.xml, captures Wayback [R4][R5], précédent 25 décembre 2025 [R2]",
+    "periode": "2025-2026",
+    "disponible_le": "2026-12-16",
+    "classe_alternative": {
+     "frequence": 0.08,
+     "classe_de_reference": "entrées de changelog de 24 entreprises SaaS B2B publiées la semaine du 22 au 26 décembre (toutes dates confondues)",
+     "source": "Spylert Blog, analyse de 1 089 entrées de changelog sur 24 entreprises SaaS, octobre 2025 - mars 2026 [R3]",
+     "pourquoi_ecartee": "La classe porte sur des entreprises SaaS tierces et sur toute la semaine 22-26 décembre, pas sur les seules dates 24-25 décembre du changelog Claude ; elle mesure un ralentissement générique de fin d'année, pas la présence d'une entrée à ces deux dates précises chez Anthropic."
+    },
+    "ecart_critere": "Identique : la classe compte exactement les entrées du changelog Claude dont la date affichée tombe le 24 ou le 25 décembre, dans la liste par défaut non filtrée, ce qui est le critère de résolution."
+   }
+  }
+ ],
+ "_reparations": [
+  "question « Le changelog Claude (https://claude.com/ » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Le changelog Claude (https://claude.com/changelog) affiche-t",
+  "question « Le changelog Claude montre-t-il, entre l » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Le changelog Claude montre-t-il, entre le 2026-12-16 et le 2",
+  "recherche « Anthropic changelog entries dated Decemb » : cartes ramenées à CTR@5",
+  "recherche « Claude changelog RSS pubDate December 24 » : cartes ramenées à CTR@10",
+  "recherche « Anthropic changelog first entry after De » : cartes ramenées à SEU@5",
+  "recherche « Claude changelog entries December 26 202 » : cartes ramenées à SEU@10",
+  "recherche « Anthropic model launch hold safeguards D » : cartes ramenées à CTR@5",
+  "recherche « Anthropic IPO post-listing product relea » : cartes ramenées à CTR@10",
+  "rejet ajouté pour CTR@5 (candidate sans motif)",
+  "rejet ajouté pour SEU@5 (candidate sans motif)",
+  "rejet ajouté pour TRC@5 (candidate sans motif)",
+  "rejet ajouté pour CTR@10 (candidate sans motif)",
+  "rejet ajouté pour SEU@10 (candidate sans motif)",
+  "rejet ajouté pour TRC@10 (candidate sans motif)"
+ ]
+}
