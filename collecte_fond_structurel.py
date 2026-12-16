@@ -91,15 +91,29 @@ def assembler(wgi: dict[str, dict], cpi: dict[str, tuple[float, int]]) -> dict:
     return pays
 
 
+def obtenir(c: httpx.Client, url: str, essais: int = 3) -> httpx.Response:
+    """L'API de la Banque mondiale est parfois très lente : trois essais espacés avant d'abandonner."""
+    import time
+    for i in range(essais):
+        try:
+            return c.get(url).raise_for_status()
+        except (httpx.TimeoutException, httpx.HTTPStatusError) as e:
+            if i == essais - 1:
+                raise
+            print(f"essai {i + 1} manqué ({type(e).__name__}) : {url[:90]}")
+            time.sleep(20 * (i + 1))
+    raise RuntimeError("inaccessible")
+
+
 def principal() -> int:
-    with httpx.Client(headers={"User-Agent": politesse.UA}, follow_redirects=True, timeout=90) as c:
+    with httpx.Client(headers={"User-Agent": politesse.UA}, follow_redirects=True, timeout=240) as c:
         for u in (PAYS_BM, URL_CPI):
             if not politesse.autorise(c, u):
                 print(f"robots.txt refuse : {u}")
                 return 2
-        reels = pays_reels(c.get(PAYS_BM).raise_for_status().json())
-        wgi = {k: lire_wgi(c.get(URL_WGI.format(k.upper())).raise_for_status().json(), reels) for k in WGI}
-        cpi = lire_cpi(c.get(URL_CPI).raise_for_status().text)
+        reels = pays_reels(obtenir(c, PAYS_BM).json())
+        wgi = {k: lire_wgi(obtenir(c, URL_WGI.format(k.upper())).json(), reels) for k in WGI}
+        cpi = lire_cpi(obtenir(c, URL_CPI).text)
     if min(len(t) for t in wgi.values()) < 150 or len(cpi) < 150:
         print(f"trop peu de pays (WGI {[len(t) for t in wgi.values()]}, CPI {len(cpi)}) : rien d'écrit")
         return 1

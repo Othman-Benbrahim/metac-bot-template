@@ -3,4 +3,4 @@
 COMMANDE="uv run python -u collecte_fond_structurel.py"
 FICHIERS="registre/fond-structurel.json"
 MESSAGE="fond structurel"
-DUREE_MAX="10m"
+DUREE_MAX="30m"
