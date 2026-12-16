@@ -358,9 +358,9 @@
    "date": "2026-12-16",
    "sujet": "Parcours de la carte, troisième essai (outil réparé : noms anglais, jamais de liste vide, amorce)",
    "source": "l'auteur reprend la piste, 16/12 14 h 42 (« On reprend »)",
-   "etat": "en_cours",
-   "fait": "préenregistrement proposé : preenregistrements/parcours-carte-3.md ; VALIDÉ 16/12 14 h 43 ; programme mise_au_point/parcours_carte_3.py et tests ; 445 questions sous le plafond",
-   "reste": "passe unique (GitHub Actions banc_parcours_carte_3), verdict publié tel quel"
+   "etat": "fait",
+   "fait": "préenregistrement proposé : preenregistrements/parcours-carte-3.md ; VALIDÉ 16/12 14 h 43 ; programme mise_au_point/parcours_carte_3.py et tests ; 445 questions sous le plafond ; passe unique 16/12 (19 min, 0,45 $ réels) : contrôle 5 ÉCHOUÉ (parcours sur 20 % des questions, seuil 80 %) → passe non valide, rien n'est conclu, aucun score calculé. Déroulement : traduction réussie pour 86 compartiments sur 886 seulement ; sur 356 questions sans parcours, 200 sans aucun appel malgré 2 rappels, 156 avec seulement « trouver ». Règle fixée d'avance : piste fermée, pas de quatrième essai",
+   "reste": "rien (piste fermée par la règle préenregistrée)"
   }
  ]
 }
