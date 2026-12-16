@@ -1,302 +1,310 @@
 {
- "role": "Registre des décisions validées par l'auteur (2026-12-13, après la reprévision sur annonce restée inachevée). Claude le relit au début de chaque séance et le met à jour à chaque construction. État : fait, en_cours, a_faire, attente (données ou rappel daté).",
- "mis_a_jour": "2026-12-13",
- "decisions": [
-  {
-   "date": "2026-12-13",
-   "sujet": "Atlas des possibles : page publique, carte du monde pour le grand public",
-   "source": "conversation du 13/12, 21 h 35 et 21 h 42",
-   "etat": "en_cours",
-   "fait": "lecteur-local docs/atlas.html (carte/atlas.py, régénérée chaque nuit) : violence observée (UCDP), ce qui se prépare, ce qui bouge, fiche par pays, tests préenregistrés gagnés et perdus ; sans service extérieur ; mobile et thème sombre ; 21 h 52 « rajoute tout ce qui est possible » : six fonds au choix (ce qui arrive dans les 30 jours, violence, coupures d'Internet IODA, censure OONI, feux inhabituels FIRMS, notre couverture), noms internes rendus lisibles. Non ajoutés : ports et détroits (pas par pays), ACLED (licence, reste sur le serveur)",
-   "reste": "couche « risque de conflit » quand le modèle C2 remplacera la brique en ombre ; capture animée pour le README ; nom public du projet et renommage du compte (anonymat, vers début janvier)"
-  },
-  {
-   "date": "2026-12-13",
-   "sujet": "Après la fin des crédits OVH (13 janvier 2027) : Gemini probablement modèle principal du bot",
-   "source": "conversation du 13/12, 21 h 28",
-   "etat": "attente",
-   "fait": "noté : précision de l'auteur, pas encore décidé ; Gemini a été retiré le 13/12 des tâches gratuites et du relais par défaut, cela ne touche pas ce choix",
-   "reste": "vers le 13/01/2027 : l'auteur décide ; si oui, Gemini en principal dans la chaîne du bot (alphabet_modeles), relecture indépendante et suite avant la mise en ligne ; les tâches gratuites restent sur les modèles locaux"
-  },
-  {
-   "date": "2026-12-13",
-   "sujet": "Les trois chantiers dans l'ordre : MNN sur le Honor, llama.cpp sur Ampere, profilage de la suite",
-   "source": "conversation du 13/12, 19 h 34",
-   "etat": "fait",
-   "fait": "MNN : mesuré sur le Honor (même texte, 4 cœurs) — 1,7 B égal à llama.cpp (lecture 109 contre 100, écriture 13,8 des deux côtés) ; 4 B lecture 64 contre 40 (8/12), écriture égale ; arrêté par l'auteur (« gain quasi nul ») ; Ampere : Q4_0 +46 % en lecture, +19 % en écriture sur 2 cœurs, Docker absent ; profilage : cache des CSV du registre (lignes en lecture seule, 40 Mo au plus) et YAML en C, suite 18,5 → 10,9 min, puis 7,8 min (tests des combinaisons de bots et des propriétés allégés)",
-   "reste": "Q4_0 du serveur : avec le passage au tout local (en attente)"
-  },
-  {
-   "date": "2026-12-13",
-   "sujet": "Tout local : se passer de Gemini (écriture par Qwen3 4B Q4_0, relecture par un second modèle local d'une autre famille, banc des dossiers sur le modèle local, alerte ntfy)",
-   "source": "conversation du 13/12, 19 h 52-19 h 53",
-   "etat": "en_cours",
-   "fait": "lancé le 13/12 à 20 h 51 : modeles_locaux.py (écrivain Qwen3 4B Q4_0, relecteur Gemma 3 4B Q4_0, alerte ntfy si échec) ; mots-clés des possibles, banc des dossiers (A et B), angles morts, relectures et vérifications du banc des hypothèses passent par eux ; préenregistrements amendés avant toute prévision ; banc des dossiers réactivé ; essai sur le serveur réussi (écrivain démarré en 20 s, réponse en 7 s ; relecteur 22 s et 4 s ; fichiers effacés) ; 21 h 15 (auteur) : Gemini retiré du relais par défaut, remplacé en dernier secours par Qwen de la passerelle (crédits gratuits)",
-   "reste": "vérifier le premier banc des dossiers (4 h 37 UTC) et le lot des hypothèses du dimanche 20/12"
-  },
-  {
-   "date": "2026-12-13",
-   "sujet": "Étalon VIEWS : la brique de conflit face aux prévisions VIEWS faites à l'avance (proposition n°2)",
-   "source": "preenregistrements/etalon-views.md (validé à 17 h 35)",
-   "etat": "en_cours",
-   "fait": "définition « dich » vérifiée (au moins 25 morts par pays-mois) ; banc_views.py écrit et essayé sur données factices ; 1er passage invalide (vérité = total UCDP au lieu de la violence d'État), marqué comme tel ; amendement option a validé à 18 h 43 ; verdict (passage unique, 18 h 03 UTC) : NE TIENT PAS — Brier brique 0,0469, VIEWS 0,0303, persistance 0,0435, matrice 0,0556 ; écart +0,0166 [+0,0046 ; +0,0330] ; déclenchements à égalité ; candidats (19 h 39 UTC) : C2 tient la route (Brier 0,0290 contre VIEWS 0,0303 ; borne haute +0,0011), C3 aussi, C1 non (+0,0023)",
-   "reste": "décision préenregistrée : C2 remplace la brique en ombre ; préenregistrement de confirmation sur 2026 à soumettre à l'auteur"
-  },
-  {
-   "date": "2026-12-13",
-   "sujet": "Rendre les questions possibles productives : n°1 dossiers prêts, n°2 taux de base notés hors Metaculus, n°3 angles morts vers la chasse aux sources",
-   "source": "preenregistrements/dossiers-possibles.md (validé à 16 h 43)",
-   "etat": "en_cours",
-   "fait": "n°1 dossiers mécaniques gardés 30 jours (privé) et recherche par mots-clés ; n°1+n°2 banc quotidien sur Manifold (A Gemini, B Gemini + dossiers, C taux de base), issues seules relevées ; n°3 trois angles morts par jour envoyés à la découverte de sources, modèle gratuit seul ; état du banc affiché sur la page des questions possibles",
-   "reste": "verdict n°1 à 100 questions résolues (dossier dans le bot si B gagne, avec relecture indépendante) ; verdict n°2 à 50 (taux de base dans le dossier si C gagne)"
-  },
-  {
-   "date": "2026-12-13",
-   "sujet": "Banc des hypothèses d'actualité alimenté par les questions possibles (seuil, calendrier) ; tout le banc sans modèle payant",
-   "source": "preenregistrements/hypotheses-actualite.md (ajout du 13/12, 16 h 08)",
-   "etat": "en_cours",
-   "fait": "sujets seuil (nouveaux épisodes, 7 jours, 20 au plus) et calendrier (10 au plus) ajoutés aux pics ; compartiment source jamais pris deux fois ; origine affichée et comptée ; relectures par Gemini seul (DECOUVERTE_MODELES forcé)",
-   "reste": "lire le premier lot avec ces sujets (dimanche 20/12, 5 h 17 UTC)"
-  },
-  {
-   "date": "2026-12-13",
-   "sujet": "Questions possibles : prévoir les questions posées à partir des possibles (proposition n°1)",
-   "source": "preenregistrements/questions-possibles.md",
-   "etat": "en_cours",
-   "fait": "collecte quotidienne des nouvelles questions de Manifold, Polymarket et Kalshi (titres et dates, jamais de cote ; 3 h 13 UTC) ; liste nocturne des possibles (calendrier, attention, seuil, induction) avec tournures apprises, pistes de réponse mécaniques (séries, puits, moteur interne) et témoins scellés ; page possibles.html reliée à la carte (lien dans chaque compartiment) ; mots-clés anglais par le modèle gratuit seul",
-   "reste": "vérifier la première collecte et la première liste ; verdict du test A (validé par l'auteur le 13/12 à 15 h 20) vers le 18 janvier 2027 : 21 listes, 30 nouveaux épisodes, 14 jours de suivi"
-  },
-  {
-   "date": "2026-11-27",
-   "sujet": "Brief en deux couches (visible, non visible) et signaux faibles",
-   "source": "claude/plan-brief-visible-invisible-2026-11-27.md",
-   "etat": "en_cours",
-   "fait": "couches.py en service (nuage, 3 détecteurs, classement en ombre) ; décisions du 12/12 : pas de places réservées, comparer avant de basculer",
-   "reste": "lire l'essai briefs-classement le 27/12 (rappel) ; décalage de jours de couches.traites corrigé le 13/12 (rapprochement sur les briefs de J à J+2) : le recouvrement reste faible (2 sur 304), ce n'était donc pas le décalage"
-  },
-  {
-   "date": "2026-12-02",
-   "sujet": "Fiches de procédure par famille de questions",
-   "source": "claude/plan-fiches-procedure-2026-12-02.md",
-   "etat": "retire",
-   "fait": "mesure préenregistrée faite le 13/12 (registre/banc-familles-etapes.json, 2,67 $) : dans aucun des 5 groupes le bras M ne fait pire que le point de départ mécanique ; il fait mieux sur élections (δ −0,24, IC [−0,49 ; −0,03]). Règle de l'auteur : « s'ils ne passent pas, on vire » → décision retirée",
-   "reste": ""
-  },
-  {
-   "date": "2026-12-03",
-   "sujet": "Moteur de recherche autonome et délocalisation sur Oracle",
-   "source": "claude/moteur-recherche-decisions-2026-12-03.md",
-   "etat": "fait",
-   "fait": "serveur en service, relais du bot (sans double prévision), moteur et page de recherche, tâches transférées",
-   "reste": ""
-  },
-  {
-   "date": "2026-12-04",
-   "sujet": "Sauvegardes (disque Oracle, données sur Hugging Face) et indicateur de place disque",
-   "source": "mémoire du projet",
-   "etat": "fait",
-   "fait": "tâches sauvegarde_hf et sauvegarde_index ; indicateur sur la page Metaculus",
-   "reste": ""
-  },
-  {
-   "date": "2026-12-05",
-   "sujet": "Z.AI (GLM Flash gratuits) en secours des briefs",
-   "source": "mémoire du projet",
-   "etat": "fait",
-   "fait": "brief.py, verif_zai.py",
-   "reste": ""
-  },
-  {
-   "date": "2026-12-05",
-   "sujet": "Reprévision dès qu'une annonce sort (défaut de Palisades)",
-   "source": "claude/plan-reprevision-sur-annonce-2026-12-05.md",
-   "etat": "fait",
-   "fait": "brique 1 : acteurs notés chaque jour ; briques 2 à 4 appliquées directement le 13/12 (décision de l'auteur, 6 h 26) : veille Keenable 2 fois par jour, tri par le code puis par un petit modèle, file registre/a-reprevoir.jsonl lue par le bot et le relais ; au plus 5 par jour, une par question tous les 3 jours ; ALPHABET_REPREVISION_ANNONCE=0 coupe",
-   "reste": "1er passage (13/12) : 0 question examinée, 32 fermées aux prévisions, 24 échues, 0 question ouverte sur Metaculus ce dimanche ; vérifier au prochain lot de questions ouvertes que la file se remplit (sinon la liste ouverte est vide par erreur)"
-  },
-  {
-   "date": "2026-12-06",
-   "sujet": "Briques de recherche à la main et lettres d'information",
-   "source": "claude/plan-briques-manuelles-lettres-2026-12-06.md",
-   "etat": "en_cours",
-   "fait": "onglet Briques, catégories nocturnes, propositions vérifiées, lettres en service",
-   "reste": "archivage ForecastBench déjà en service depuis le 6/12 ; mécanismes par induction : repris par la décision « Questions possibles » du 13/12"
-  },
-  {
-   "date": "2026-12-09",
-   "sujet": "Ménage de GitHub, tout passe par le serveur",
-   "source": "claude/menage-github-2026-12-09.md",
-   "etat": "fait",
-   "fait": "lots 1 et 2 supprimés (171 → 102 workflows) ; bot lancé par le relais du serveur",
-   "reste": "pistes non décidées : collecte UCDP par cellules et Wikipédia sur le serveur"
-  },
-  {
-   "date": "2026-12-11",
-   "sujet": "Modèle d'évaluation qui apprend (champion et challengers) pour les marchés",
-   "source": "claude/plan-apprentissage-champion-challengers-2026-12-11.md",
-   "etat": "fait",
-   "fait": "tâche apprentissage_marches chaque nuit, réglages réappris chaque mois, courbes sur la page des marchés",
-   "reste": ""
-  },
-  {
-   "date": "2026-12-11",
-   "sujet": "La lecture des énoncés vient du modèle, pas de mots-clés",
-   "source": "mémoire du projet",
-   "etat": "fait",
-   "fait": "lecture des seuils de prix par le modèle, fusionnée après relecture",
-   "reste": ""
-  },
-  {
-   "date": "2026-12-11",
-   "sujet": "Chronos-3 sur ONNX Runtime plutôt que PyTorch",
-   "source": "claude/chronos3-onnx-serveur-2026-12-12.md",
-   "etat": "fait",
-   "fait": "port ONNX, 2 relectures, installé sur le serveur",
-   "reste": ""
-  },
-  {
-   "date": "2026-12-12",
-   "sujet": "Sources osint-catalog, VoCLab exclu de la veille",
-   "source": "claude/osint-catalog-sources-2026-12-12.md",
-   "etat": "en_cours",
-   "fait": "alertes Ukraine, CCC, sanctions UK branchées ; VIEWS gardé comme étalon seulement ; veille/exclus.txt",
-   "reste": "portail GUR (lecture HTML), plus tard"
-  },
-  {
-   "date": "2026-12-12",
-   "sujet": "Veille apprise et propagation des choix (essais préenregistrés)",
-   "source": "preenregistrements/veille-apprise.md",
-   "etat": "attente",
-   "fait": "préenregistrements validés",
-   "reste": "assez de jours de tri : rappel le 18/12"
-  },
-  {
-   "date": "2026-12-12",
-   "sujet": "Point de départ quand une décision est programmée",
-   "source": "claude/resultat-depart-moment-2026-12-12.md",
-   "etat": "fait",
-   "fait": "essai gagné, en service dans le bras M (2 relectures, fenêtre ≤ 262 jours)",
-   "reste": ""
-  },
-  {
-   "date": "2026-12-12",
-   "sujet": "Autopsies : jamais « malchance » quand un mécanisme a lâché",
-   "source": "autopsie.py",
-   "etat": "fait",
-   "fait": "causes pas_de_mise_a_jour et decision_programmee_negligee, contrôle par le code ; Palisades et Fed refaites ; Zelensky → pas de mise à jour, MSTR → mauvaise lecture, Ir-192 → bonne prévision",
-   "reste": ""
-  },
-  {
-   "date": "2026-12-13",
-   "sujet": "Puits des hypothèses grises et pagination de la page d'actualité",
-   "source": "preenregistrements/puits-grises.md",
-   "etat": "attente",
-   "fait": "procédure en service (dimanche 7 h 17 UTC), recherche Keenable, fichier ressources manquantes ; tableau en pages de 15",
-   "reste": "6 propositions du 13/12 traitées : 2 branchées, ACLED en cours, 3 refusées (raisons dans la mémoire du puits)"
-  },
-  {
-   "date": "2026-12-13",
-   "sujet": "Tout ce qui repose sur Azure bascule temporairement sur Haiku, puis sur OVH",
-   "source": "mémoire du projet",
-   "etat": "fait",
-   "fait": "Haiku 5.5 en secours derrière Azure (bot, juge, relais des modèles gratuits), vérifié sur le serveur ; 14/12, 15 h 06 : abonnement OVH activé par l'auteur, nouvelle clé dans le secret OVH_AI_ENDPOINTS_ACCESS_TOKEN, copiée sur le serveur ; sonde : gpt-oss-120b et Mistral-Small-3.2 répondent (33 modèles proposés, dont DeepSeek-V4.1-Flash, Qwen3.5-397B, Qwen3.8-27B) ; ordre en place : Azure → OVH → Haiku → OpenRouter",
-   "reste": "prix de Haiku 5.5 inscrit dans le compteur le 13/12"
-  },
-  {
-   "date": "2026-12-13",
-   "sujet": "Brancher les ressources trouvées par le puits des grises (« branche tout ce que tu peux »), dont ACLED",
-   "source": "registre/puits-grises/memoire.json",
-   "etat": "en_cours",
-   "fait": "coupures d'internet (IODA) et conteneurs de Singapour (382 mois) branchés ; ACLED agrégé avec le compte de l'auteur (jeton OAuth, robots.txt respecté), serveur seulement, chaque mardi ; branché sur 7 compartiments (Sahel, Grands Lacs, Inde-Pakistan, Afghanistan-Pakistan, Ormuz force, Gaza, front ukrainien) ; pétrole russe : paiements quotidiens du Russia Fossil Tracker (CREA, depuis 02/2022) sur Économie de guerre russe",
-   "reste": "vérifier les séries ACLED sur le serveur et lire le lot d'hypothèses du dimanche 20/12"
-  },
-  {
-   "date": "2026-12-13",
-   "sujet": "Donner un rôle aux séries de la carte : le bot peut les lire",
-   "source": "alphabet_puits.py",
-   "etat": "fait",
-   "fait": "trois sources ajoutées au catalogue du bot (fossiles russes CREA, ACLED par pays, conteneurs de Singapour), bornées à la date d'information avec retard de publication ; relecture indépendante",
-   "reste": ""
-  },
-  {
-   "date": "2026-12-13",
-   "sujet": "Collectes en retard (liste de l'auteur, 22 h 05)",
-   "source": "conversation du 13/12, 22 h 05 et 22 h 13 « les retards »",
-   "etat": "en_cours",
-   "fait": "vraie panne : collecte_rss n'enregistrait plus rien depuis le 10/12 (rss-villes.csv suivi depuis le score de nuit, FICHIERS=\"registre\", mais hors FICHIERS de collecte_rss : « cannot pull with rebase ») ; corrigé (fichier ajouté ; tache.sh signale et remet les fichiers modifiés hors liste au lieu de bloquer) ; relance réussie le 13/12 à 21 h 26 UTC. Le reste n'est pas une panne : EIA, matières, prix alimentaires, PortWatch (FMI arrêté au 6/12), cartes (pas de nouvelle version UCDP) n'ont rien de nouveau ; Telegram : liste Whittaker injoignable ; Hacker News : robots.txt refuse ; GJP : jeu ponctuel ; contrôle de santé ajusté (22 h 30 « tu ne l'as pas encore fait ? ») : rythme propre des sources lentes (EIA, matières, prix alimentaires, PortWatch, cartes, calendrier Eurostat, gestes GDELT, sanctions chinoises, trêves, tennis en trêve), tolérance R + max(3, R/2) au lieu de 2,5 R, jeu GJP figé retiré, Hacker News arrêtée (robots.txt) ; tache.sh sort en code 3 quand des fichiers sont oubliés (visible sans bloquer l'envoi) ; relecture indépendante appliquée",
-   "reste": "Telegram : liste Whittaker injoignable depuis 11 jours (vraie panne de la source, laissée signalée) ; score de nuit : FICHIERS=\"registre\" trop large, à remplacer par une liste explicite ; donnees_gjp tourne chaque heure, à retirer quand le téléchargement est fini"
-  },
-  {
-   "date": "2026-12-13",
-   "sujet": "Atlas : couche « Tension qui monte (ACLED) », interprétation publiée sans les données",
-   "source": "conversation du 13/12, 21 h 59 et 22 h 01 « oui, merci »",
-   "etat": "fait",
-   "fait": "tension_acled.py (serveur, mardi 10 h 47 après la collecte) : un cran 0-3 par pays, changement des 4 semaines récentes (la plus récente écartée) contre les 52 d'avant, aucun chiffre ; régions en retard ou mal datées sans cran ; citation ACLED (date d'accès, filtres, transformation) dans le fichier et sur la légende ; collecte_acled : colonne région, journal sans ligne de données ; deux relectures indépendantes appliquées ; couche de l'Atlas cachée tant que rien n'est publié ; premier passage (13/12) : de petits nombres donnaient de fausses fortes hausses, seuils ajoutés (au moins 10 événements et 5 de plus qu'à l'habitude) ; couche en ligne, semaines jusqu'au 21/11 (retard des données agrégées ACLED)",
-   "reste": "un pays entré tard dans une région ancienne peut montrer une fausse hausse (noté par la relecture, non traité)"
-  },
-  {
-   "date": "2026-12-14",
-   "sujet": "Téléphone : reprise après les coupures de nuit de l'opérateur",
-   "source": "conversation du 14/12, 2 h 49-2 h 53 (« la deuxième solution me semble correcte »)",
-   "etat": "fait",
-   "fait": "nuit.sh : sans Internet après les essais de reconnexion du Wi-Fi, aucune tâche n'est tentée (pas de faux échec ni de notification) ; si la sauvegarde de la nuit était due, elle est notée (~/.rattrapage) et lancée au premier réveil où le réseau revient, à toute heure ; brief_relais.py : réseau coupé en cours de relais → arrêt sans marquer le jour comme fait, articles restants repris au réveil suivant (fenêtre 5 h-10 h)",
-   "reste": "flux relus par le téléphone (20 h-22 h) : pas de rattrapage si la coupure couvre toute la fenêtre (le serveur collecte quand même à 22 h 05)"
-  },
-  {
-   "date": "2026-12-14",
-   "sujet": "Atlas plus riche (au-delà de la violence et des catastrophes)",
-   "source": "conversation du 13/12, 22 h 11 « on peut faire mieux » ; 14/12, 6 h 29 « tu peux faire ça ? »",
-   "etat": "fait",
-   "fait": "thèmes dans l'interface (calendrier, conflits, liens entre pays, société, économie, Internet et environnement, couverture) ; liens entre pays (GDELT, paires mensuelles : volume et part de conflit, 2 derniers mois contre les 6 d'avant, traits sur la carte) ; usage de la force et coopération militaire sur 30 jours (GDELT) ; manifestations en hausse (GDELT, 4 crans) ; inflation alimentaire (Banque mondiale RTFP) ; statistiques à paraître ; sujets des briefs par écosystème ; ports et détroits (FMI PortWatch, trafic de la semaine contre les 8 d'avant) ; noms de pays courts en français ; cartes de l'alphabet par pays (14/12, 6 h 37 « je valide ») : règle mécanique sur les signaux déjà calculés — PÉRIODICITÉ = rendez-vous récurrent dans les 30 jours, SEUIL = série qui saute ou tension ACLED ≥ hausse marquée, CONTRAINTE = censure ≥ 5 % ou ≥ 5 jours de coupure, RÉSEAU = lien en hausse d'au moins 50 %, ÉMERGENCE = question nouvelle ; aucune lecture par un modèle ; thème « Cartes de l'alphabet » et pourquoi dans la fiche",
-   "reste": "« accords » : rss-accord.csv mesure l'accord entre codeurs, pas des traités — la coopération passe par GDELT ; manifestations : table FIPS de secours (environ 150 pays)"
-  },
-  {
-   "date": "2026-12-14",
-   "sujet": "Confirmation de C2 sur 2026 et couche « Risque le mois prochain » de l'Atlas",
-   "source": "préenregistrement c2-confirmation-2026.md, validé le 14/12 à 6 h 43 (« Oui, ensuite ? »)",
-   "etat": "en_cours",
-   "fait": "banc_c2_2026.py (partie A, un seul passage, gardes : CSV UCDP relu avec la façon de lire actuelle, aucun mois de 2026 absent) ; brique_c2.py (prévision du mois suivant, lundi 6 h 35 après la lecture UCDP ; retrait automatique si la partie A dit « ne tient pas ») ; couche Atlas cachée tant que rien n'est calculé ; correctif UCDP trouvé avant tout calcul : le fichier du mois remplaçait le cumul de l'année pour les événements codés en retard (Ukraine, septembre 2026 : 1 mort au lieu de plusieurs milliers ; 10 pays) — le cumul passe devant ; relecture indépendante appliquée ; 14/12 : UCDP relu (Ukraine septembre 2026 : 6 202 morts au lieu de 1) ; partie A, un seul passage (registre/banc-c2-2026-a.json) : « meilleure » — Brier C2 0,0339 contre VIEWS 0,0561 (persistance 0,0579), écart −0,0222, intervalle 95 % [−0,0360 ; −0,0111], 1 260 pays-mois, 10 mois, aucun mois retiré ; à noter sans changer le verdict : VIEWS fait bien moins bien qu'en 2022-2025 (0,030), à comprendre ; couche « Risque le mois prochain » en ligne sur l'Atlas (novembre 2026) ; diagnostic VIEWS 2026 (demande de l'auteur, 8 h 32 ; registre/diag-views-2026.json, sans verdict) : notre lecture de VIEWS est cohérente (bonne publication chaque mois, colonne main_dich, 126 pays) ; VIEWS a changé de génération de modèle (fatalities002 → fatalities003) à partir de la cible décembre 2025 ; depuis, il surestime (probabilité moyenne 0,18 contre 15 % de mois positifs) et fait souvent moins bien que la persistance ; la victoire de C2 est donc réelle face au VIEWS actuel",
-   "reste": "partie B vers mi-2027 (UCDP définitif 2026), verdict de confirmation ; "
-  },
-  {
-   "date": "2026-12-14",
-   "sujet": "Micro-hypothèses : filtres contre les faux positifs, et mesure GSCPI retenue",
-   "source": "conversation du 14/12, 15 h 20 (« ça évitera les faux positifs ; si tu retiens quelque chose parmi toutes ces propositions, je te laisse le rajouter »)",
-   "etat": "fait",
-   "fait": "ajout au préenregistrement micro-hypotheses.md : F1 même quantité non testée (série transformée, gestes A→B/B→A, trafic d'un même port ou détroit PortWatch, même lieu par deux sources météo, même taux par deux sources), F2 retard 0 → « co-mouvement » (jamais à rebours), F3 mesure proposée gardée si son adresse répond (motif sinon, retirée des pistes) ; page micro-hypothèses : co-mouvement affiché, mesures rejetées retirées ; retenu : GSCPI (Fed de New York, mensuel depuis 1998) en première série de « Chaînes d'approvisionnement » (collecte_gscpi.py, mercredi 23 h 41) ; relecture indépendante appliquée (règle de lieu limitée à PortWatch, préfixes PortWatch unifiés, statuts déjà écrits jamais réécrits, openpyxl) ; GSCPI collecté sur le serveur le 14/12 : 347 mois, de janvier 1998 à novembre 2026 (la Fed sert un ancien .xls sous le nom .xlsx, dates en texte)",
-   "reste": "premier lot avec les filtres (prochain passage) ; non retenus : trêve Russie-Ukraine → pétrole reste en ombre, sans promotion"
-  },
-  {
-   "date": "2026-12-15",
-   "sujet": "Suivi valide à tout moment et puissance des bancs (veille du 15/12, n°10 et n°4)",
-   "source": "conversation du 15/12, 10 h 49 (« On fait le 1 et le 2 »)",
-   "etat": "fait",
-   "fait": "suivi_continu.py : pari contre « l'écart moyen vaut au moins m » (Waudby-Smith et Ramdas), rejet et borne haute valables même en regardant après chaque donnée, pour les PROCHAINS préenregistrements ; puissance_bancs.py (simulation, registre/puissance-bancs.json) : avec un écart-type réaliste de 0,15 à 0,19 par question, 100 questions ne montrent un écart de Brier de 0,01 que dans 7 % des cas (0,02 : 27 %) ; il faudrait environ 3 000 questions pour 0,01 et 470 à 1 000 pour 0,02 ; le suivi continu coûte de la puissance sur de petits échantillons ; le verdict 2 du banc des dossiers (taux de base contre 0,25 à 50 questions) est atteint dans 94 à 98 % des cas, donc peu exigeant ; aucun banc lancé n'est modifié. Trouvé en préparant : le banc des dossiers n'avait aucune candidate depuis le 13/12 (chaque dossier réécrit prenait la date du jour, donc jamais « antérieur » à une question) ; corrigé : copie datée de l'état des dossiers chaque jour (privée, 30 jours), le banc lit l'état du dernier jour avant la création de la question",
-   "reste": "premiers candidats du banc des dossiers attendus pour les questions créées à partir du 16/12 ; utiliser ces chiffres pour dimensionner les prochains préenregistrements"
-  },
-  {
-   "date": "2026-12-15",
-   "sujet": "Banc des dossiers : verdict 1 à 250 questions (barre 0,03)",
-   "source": "conversation du 15/12, 11 h 08 (« Oui, bon on fait ça pour tester »)",
-   "etat": "fait",
-   "fait": "amendement de dossiers-possibles.md avant toute prévision : verdict 1 dès 250 questions résolues, B gagne si la borne haute de l'intervalle à 95 % de (Brier B − Brier A) est sous 0 (≈ 84 % de chances de voir un vrai gain de 0,03) ; un « non » se lit « gain probablement inférieur à 0,03, pas assez utile » ; verdict 2 inchangé ; coût nul (modèle local)",
-   "reste": "verdict 1 dans plusieurs mois (rythme : quelques questions Manifold par jour avec dossier, résolutions lointaines)"
-  },
-  {
-   "date": "2026-12-15",
-   "sujet": "Chercheur de mesures des micro-hypothèses branché sur Keenable",
-   "source": "conversation du 15/12, 11 h 23 (« branche la recherche du modèle à Keenable si ce n'est déjà fait »)",
-   "etat": "fait",
-   "fait": "les puits des hypothèses grises utilisaient déjà Keenable ; le chercheur de mesures manquantes des micro-hypothèses répondait de mémoire (adresses inventées) : il cherche désormais par Keenable et choisit dans les résultats (procédure de puits_grises.chercher_puits), et ne retombe sur la mémoire du modèle que si la recherche ne donne rien, en le disant (« par ») ; le trafic de conteneurs de Singapour (data.gov.sg) était déjà branché depuis le 13/12 sur « Ports et terminaux »",
-   "reste": ""
-  },
-  {
-   "date": "2026-12-15",
-   "sujet": "Banc foule de modèles et extrémisation (méthodes des superprévisionnistes, tests 3 et 4)",
-   "source": "préenregistrement foule-extremisation.md, validé le 15/12 à 11 h 42 ; document « Méthodes des superprévisionnistes comparées aux nôtres »",
-   "etat": "en_cours",
-   "fait": "banc_foule.py (chaque jour à 5 h 47 UTC) : jusqu'à 20 nouvelles questions oui/non de Manifold, Qwen (Q) et Gemma (G) locaux, moyenne M, extrémisation E (facteur 1,3 sur logit) scellées ; contrôles d'intégrité fixés d'avance (prévision avant résolution à l'heure près, aucun doublon, échecs < 20 %, issues autres comptées) ; verdicts à 250 résolues (borne haute < 0), figés d'un bloc ; mesures arrondi et penchant vers le oui ; relecture indépendante appliquée (questions déjà résolues écartées avant de sceller, panne de modèle ≠ échec, relevé des issues tournant)",
-   "reste": "verdicts à 250 questions résolues ; si E gagne, préenregistrement à part pour la moyenne AB du bot ; test 5 (mises à jour fréquentes) plus tard"
-  }
- ]
+  "role": "Registre des décisions validées par l'auteur (2026-12-13, après la reprévision sur annonce restée inachevée). Claude le relit au début de chaque séance et le met à jour à chaque construction. État : fait, en_cours, a_faire, attente (données ou rappel daté).",
+  "mis_a_jour": "2026-12-16",
+  "decisions": [
+    {
+      "date": "2026-12-13",
+      "sujet": "Atlas des possibles : page publique, carte du monde pour le grand public",
+      "source": "conversation du 13/12, 21 h 35 et 21 h 42",
+      "etat": "en_cours",
+      "fait": "lecteur-local docs/atlas.html (carte/atlas.py, régénérée chaque nuit) : violence observée (UCDP), ce qui se prépare, ce qui bouge, fiche par pays, tests préenregistrés gagnés et perdus ; sans service extérieur ; mobile et thème sombre ; 21 h 52 « rajoute tout ce qui est possible » : six fonds au choix (ce qui arrive dans les 30 jours, violence, coupures d'Internet IODA, censure OONI, feux inhabituels FIRMS, notre couverture), noms internes rendus lisibles. Non ajoutés : ports et détroits (pas par pays), ACLED (licence, reste sur le serveur)",
+      "reste": "couche « risque de conflit » quand le modèle C2 remplacera la brique en ombre ; capture animée pour le README ; nom public du projet et renommage du compte (anonymat, vers début janvier)"
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Après la fin des crédits OVH (13 janvier 2027) : Gemini probablement modèle principal du bot",
+      "source": "conversation du 13/12, 21 h 28",
+      "etat": "attente",
+      "fait": "noté : précision de l'auteur, pas encore décidé ; Gemini a été retiré le 13/12 des tâches gratuites et du relais par défaut, cela ne touche pas ce choix",
+      "reste": "vers le 13/01/2027 : l'auteur décide ; si oui, Gemini en principal dans la chaîne du bot (alphabet_modeles), relecture indépendante et suite avant la mise en ligne ; les tâches gratuites restent sur les modèles locaux"
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Les trois chantiers dans l'ordre : MNN sur le Honor, llama.cpp sur Ampere, profilage de la suite",
+      "source": "conversation du 13/12, 19 h 34",
+      "etat": "fait",
+      "fait": "MNN : mesuré sur le Honor (même texte, 4 cœurs) — 1,7 B égal à llama.cpp (lecture 109 contre 100, écriture 13,8 des deux côtés) ; 4 B lecture 64 contre 40 (8/12), écriture égale ; arrêté par l'auteur (« gain quasi nul ») ; Ampere : Q4_0 +46 % en lecture, +19 % en écriture sur 2 cœurs, Docker absent ; profilage : cache des CSV du registre (lignes en lecture seule, 40 Mo au plus) et YAML en C, suite 18,5 → 10,9 min, puis 7,8 min (tests des combinaisons de bots et des propriétés allégés)",
+      "reste": "Q4_0 du serveur : avec le passage au tout local (en attente)"
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Tout local : se passer de Gemini (écriture par Qwen3 4B Q4_0, relecture par un second modèle local d'une autre famille, banc des dossiers sur le modèle local, alerte ntfy)",
+      "source": "conversation du 13/12, 19 h 52-19 h 53",
+      "etat": "en_cours",
+      "fait": "lancé le 13/12 à 20 h 51 : modeles_locaux.py (écrivain Qwen3 4B Q4_0, relecteur Gemma 3 4B Q4_0, alerte ntfy si échec) ; mots-clés des possibles, banc des dossiers (A et B), angles morts, relectures et vérifications du banc des hypothèses passent par eux ; préenregistrements amendés avant toute prévision ; banc des dossiers réactivé ; essai sur le serveur réussi (écrivain démarré en 20 s, réponse en 7 s ; relecteur 22 s et 4 s ; fichiers effacés) ; 21 h 15 (auteur) : Gemini retiré du relais par défaut, remplacé en dernier secours par Qwen de la passerelle (crédits gratuits)",
+      "reste": "vérifier le premier banc des dossiers (4 h 37 UTC) et le lot des hypothèses du dimanche 20/12"
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Étalon VIEWS : la brique de conflit face aux prévisions VIEWS faites à l'avance (proposition n°2)",
+      "source": "preenregistrements/etalon-views.md (validé à 17 h 35)",
+      "etat": "en_cours",
+      "fait": "définition « dich » vérifiée (au moins 25 morts par pays-mois) ; banc_views.py écrit et essayé sur données factices ; 1er passage invalide (vérité = total UCDP au lieu de la violence d'État), marqué comme tel ; amendement option a validé à 18 h 43 ; verdict (passage unique, 18 h 03 UTC) : NE TIENT PAS — Brier brique 0,0469, VIEWS 0,0303, persistance 0,0435, matrice 0,0556 ; écart +0,0166 [+0,0046 ; +0,0330] ; déclenchements à égalité ; candidats (19 h 39 UTC) : C2 tient la route (Brier 0,0290 contre VIEWS 0,0303 ; borne haute +0,0011), C3 aussi, C1 non (+0,0023)",
+      "reste": "décision préenregistrée : C2 remplace la brique en ombre ; préenregistrement de confirmation sur 2026 à soumettre à l'auteur"
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Rendre les questions possibles productives : n°1 dossiers prêts, n°2 taux de base notés hors Metaculus, n°3 angles morts vers la chasse aux sources",
+      "source": "preenregistrements/dossiers-possibles.md (validé à 16 h 43)",
+      "etat": "en_cours",
+      "fait": "n°1 dossiers mécaniques gardés 30 jours (privé) et recherche par mots-clés ; n°1+n°2 banc quotidien sur Manifold (A Gemini, B Gemini + dossiers, C taux de base), issues seules relevées ; n°3 trois angles morts par jour envoyés à la découverte de sources, modèle gratuit seul ; état du banc affiché sur la page des questions possibles",
+      "reste": "verdict n°1 à 100 questions résolues (dossier dans le bot si B gagne, avec relecture indépendante) ; verdict n°2 à 50 (taux de base dans le dossier si C gagne)"
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Banc des hypothèses d'actualité alimenté par les questions possibles (seuil, calendrier) ; tout le banc sans modèle payant",
+      "source": "preenregistrements/hypotheses-actualite.md (ajout du 13/12, 16 h 08)",
+      "etat": "en_cours",
+      "fait": "sujets seuil (nouveaux épisodes, 7 jours, 20 au plus) et calendrier (10 au plus) ajoutés aux pics ; compartiment source jamais pris deux fois ; origine affichée et comptée ; relectures par Gemini seul (DECOUVERTE_MODELES forcé)",
+      "reste": "lire le premier lot avec ces sujets (dimanche 20/12, 5 h 17 UTC)"
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Questions possibles : prévoir les questions posées à partir des possibles (proposition n°1)",
+      "source": "preenregistrements/questions-possibles.md",
+      "etat": "en_cours",
+      "fait": "collecte quotidienne des nouvelles questions de Manifold, Polymarket et Kalshi (titres et dates, jamais de cote ; 3 h 13 UTC) ; liste nocturne des possibles (calendrier, attention, seuil, induction) avec tournures apprises, pistes de réponse mécaniques (séries, puits, moteur interne) et témoins scellés ; page possibles.html reliée à la carte (lien dans chaque compartiment) ; mots-clés anglais par le modèle gratuit seul",
+      "reste": "vérifier la première collecte et la première liste ; verdict du test A (validé par l'auteur le 13/12 à 15 h 20) vers le 18 janvier 2027 : 21 listes, 30 nouveaux épisodes, 14 jours de suivi"
+    },
+    {
+      "date": "2026-11-27",
+      "sujet": "Brief en deux couches (visible, non visible) et signaux faibles",
+      "source": "claude/plan-brief-visible-invisible-2026-11-27.md",
+      "etat": "en_cours",
+      "fait": "couches.py en service (nuage, 3 détecteurs, classement en ombre) ; décisions du 12/12 : pas de places réservées, comparer avant de basculer",
+      "reste": "lire l'essai briefs-classement le 27/12 (rappel) ; décalage de jours de couches.traites corrigé le 13/12 (rapprochement sur les briefs de J à J+2) : le recouvrement reste faible (2 sur 304), ce n'était donc pas le décalage"
+    },
+    {
+      "date": "2026-12-02",
+      "sujet": "Fiches de procédure par famille de questions",
+      "source": "claude/plan-fiches-procedure-2026-12-02.md",
+      "etat": "retire",
+      "fait": "mesure préenregistrée faite le 13/12 (registre/banc-familles-etapes.json, 2,67 $) : dans aucun des 5 groupes le bras M ne fait pire que le point de départ mécanique ; il fait mieux sur élections (δ −0,24, IC [−0,49 ; −0,03]). Règle de l'auteur : « s'ils ne passent pas, on vire » → décision retirée",
+      "reste": ""
+    },
+    {
+      "date": "2026-12-03",
+      "sujet": "Moteur de recherche autonome et délocalisation sur Oracle",
+      "source": "claude/moteur-recherche-decisions-2026-12-03.md",
+      "etat": "fait",
+      "fait": "serveur en service, relais du bot (sans double prévision), moteur et page de recherche, tâches transférées",
+      "reste": ""
+    },
+    {
+      "date": "2026-12-04",
+      "sujet": "Sauvegardes (disque Oracle, données sur Hugging Face) et indicateur de place disque",
+      "source": "mémoire du projet",
+      "etat": "fait",
+      "fait": "tâches sauvegarde_hf et sauvegarde_index ; indicateur sur la page Metaculus",
+      "reste": ""
+    },
+    {
+      "date": "2026-12-05",
+      "sujet": "Z.AI (GLM Flash gratuits) en secours des briefs",
+      "source": "mémoire du projet",
+      "etat": "fait",
+      "fait": "brief.py, verif_zai.py",
+      "reste": ""
+    },
+    {
+      "date": "2026-12-05",
+      "sujet": "Reprévision dès qu'une annonce sort (défaut de Palisades)",
+      "source": "claude/plan-reprevision-sur-annonce-2026-12-05.md",
+      "etat": "fait",
+      "fait": "brique 1 : acteurs notés chaque jour ; briques 2 à 4 appliquées directement le 13/12 (décision de l'auteur, 6 h 26) : veille Keenable 2 fois par jour, tri par le code puis par un petit modèle, file registre/a-reprevoir.jsonl lue par le bot et le relais ; au plus 5 par jour, une par question tous les 3 jours ; ALPHABET_REPREVISION_ANNONCE=0 coupe",
+      "reste": "1er passage (13/12) : 0 question examinée, 32 fermées aux prévisions, 24 échues, 0 question ouverte sur Metaculus ce dimanche ; vérifier au prochain lot de questions ouvertes que la file se remplit (sinon la liste ouverte est vide par erreur)"
+    },
+    {
+      "date": "2026-12-06",
+      "sujet": "Briques de recherche à la main et lettres d'information",
+      "source": "claude/plan-briques-manuelles-lettres-2026-12-06.md",
+      "etat": "en_cours",
+      "fait": "onglet Briques, catégories nocturnes, propositions vérifiées, lettres en service",
+      "reste": "archivage ForecastBench déjà en service depuis le 6/12 ; mécanismes par induction : repris par la décision « Questions possibles » du 13/12"
+    },
+    {
+      "date": "2026-12-09",
+      "sujet": "Ménage de GitHub, tout passe par le serveur",
+      "source": "claude/menage-github-2026-12-09.md",
+      "etat": "fait",
+      "fait": "lots 1 et 2 supprimés (171 → 102 workflows) ; bot lancé par le relais du serveur",
+      "reste": "pistes non décidées : collecte UCDP par cellules et Wikipédia sur le serveur"
+    },
+    {
+      "date": "2026-12-11",
+      "sujet": "Modèle d'évaluation qui apprend (champion et challengers) pour les marchés",
+      "source": "claude/plan-apprentissage-champion-challengers-2026-12-11.md",
+      "etat": "fait",
+      "fait": "tâche apprentissage_marches chaque nuit, réglages réappris chaque mois, courbes sur la page des marchés",
+      "reste": ""
+    },
+    {
+      "date": "2026-12-11",
+      "sujet": "La lecture des énoncés vient du modèle, pas de mots-clés",
+      "source": "mémoire du projet",
+      "etat": "fait",
+      "fait": "lecture des seuils de prix par le modèle, fusionnée après relecture",
+      "reste": ""
+    },
+    {
+      "date": "2026-12-11",
+      "sujet": "Chronos-3 sur ONNX Runtime plutôt que PyTorch",
+      "source": "claude/chronos3-onnx-serveur-2026-12-12.md",
+      "etat": "fait",
+      "fait": "port ONNX, 2 relectures, installé sur le serveur",
+      "reste": ""
+    },
+    {
+      "date": "2026-12-12",
+      "sujet": "Sources osint-catalog, VoCLab exclu de la veille",
+      "source": "claude/osint-catalog-sources-2026-12-12.md",
+      "etat": "en_cours",
+      "fait": "alertes Ukraine, CCC, sanctions UK branchées ; VIEWS gardé comme étalon seulement ; veille/exclus.txt",
+      "reste": "portail GUR (lecture HTML), plus tard"
+    },
+    {
+      "date": "2026-12-12",
+      "sujet": "Veille apprise et propagation des choix (essais préenregistrés)",
+      "source": "preenregistrements/veille-apprise.md",
+      "etat": "attente",
+      "fait": "préenregistrements validés",
+      "reste": "assez de jours de tri : rappel le 18/12"
+    },
+    {
+      "date": "2026-12-12",
+      "sujet": "Point de départ quand une décision est programmée",
+      "source": "claude/resultat-depart-moment-2026-12-12.md",
+      "etat": "fait",
+      "fait": "essai gagné, en service dans le bras M (2 relectures, fenêtre ≤ 262 jours)",
+      "reste": ""
+    },
+    {
+      "date": "2026-12-12",
+      "sujet": "Autopsies : jamais « malchance » quand un mécanisme a lâché",
+      "source": "autopsie.py",
+      "etat": "fait",
+      "fait": "causes pas_de_mise_a_jour et decision_programmee_negligee, contrôle par le code ; Palisades et Fed refaites ; Zelensky → pas de mise à jour, MSTR → mauvaise lecture, Ir-192 → bonne prévision",
+      "reste": ""
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Puits des hypothèses grises et pagination de la page d'actualité",
+      "source": "preenregistrements/puits-grises.md",
+      "etat": "attente",
+      "fait": "procédure en service (dimanche 7 h 17 UTC), recherche Keenable, fichier ressources manquantes ; tableau en pages de 15",
+      "reste": "6 propositions du 13/12 traitées : 2 branchées, ACLED en cours, 3 refusées (raisons dans la mémoire du puits)"
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Tout ce qui repose sur Azure bascule temporairement sur Haiku, puis sur OVH",
+      "source": "mémoire du projet",
+      "etat": "fait",
+      "fait": "Haiku 5.5 en secours derrière Azure (bot, juge, relais des modèles gratuits), vérifié sur le serveur ; 14/12, 15 h 06 : abonnement OVH activé par l'auteur, nouvelle clé dans le secret OVH_AI_ENDPOINTS_ACCESS_TOKEN, copiée sur le serveur ; sonde : gpt-oss-120b et Mistral-Small-3.2 répondent (33 modèles proposés, dont DeepSeek-V4.1-Flash, Qwen3.5-397B, Qwen3.8-27B) ; ordre en place : Azure → OVH → Haiku → OpenRouter",
+      "reste": "prix de Haiku 5.5 inscrit dans le compteur le 13/12"
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Brancher les ressources trouvées par le puits des grises (« branche tout ce que tu peux »), dont ACLED",
+      "source": "registre/puits-grises/memoire.json",
+      "etat": "en_cours",
+      "fait": "coupures d'internet (IODA) et conteneurs de Singapour (382 mois) branchés ; ACLED agrégé avec le compte de l'auteur (jeton OAuth, robots.txt respecté), serveur seulement, chaque mardi ; branché sur 7 compartiments (Sahel, Grands Lacs, Inde-Pakistan, Afghanistan-Pakistan, Ormuz force, Gaza, front ukrainien) ; pétrole russe : paiements quotidiens du Russia Fossil Tracker (CREA, depuis 02/2022) sur Économie de guerre russe",
+      "reste": "vérifier les séries ACLED sur le serveur et lire le lot d'hypothèses du dimanche 20/12"
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Donner un rôle aux séries de la carte : le bot peut les lire",
+      "source": "alphabet_puits.py",
+      "etat": "fait",
+      "fait": "trois sources ajoutées au catalogue du bot (fossiles russes CREA, ACLED par pays, conteneurs de Singapour), bornées à la date d'information avec retard de publication ; relecture indépendante",
+      "reste": ""
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Collectes en retard (liste de l'auteur, 22 h 05)",
+      "source": "conversation du 13/12, 22 h 05 et 22 h 13 « les retards »",
+      "etat": "en_cours",
+      "fait": "vraie panne : collecte_rss n'enregistrait plus rien depuis le 10/12 (rss-villes.csv suivi depuis le score de nuit, FICHIERS=\"registre\", mais hors FICHIERS de collecte_rss : « cannot pull with rebase ») ; corrigé (fichier ajouté ; tache.sh signale et remet les fichiers modifiés hors liste au lieu de bloquer) ; relance réussie le 13/12 à 21 h 26 UTC. Le reste n'est pas une panne : EIA, matières, prix alimentaires, PortWatch (FMI arrêté au 6/12), cartes (pas de nouvelle version UCDP) n'ont rien de nouveau ; Telegram : liste Whittaker injoignable ; Hacker News : robots.txt refuse ; GJP : jeu ponctuel ; contrôle de santé ajusté (22 h 30 « tu ne l'as pas encore fait ? ») : rythme propre des sources lentes (EIA, matières, prix alimentaires, PortWatch, cartes, calendrier Eurostat, gestes GDELT, sanctions chinoises, trêves, tennis en trêve), tolérance R + max(3, R/2) au lieu de 2,5 R, jeu GJP figé retiré, Hacker News arrêtée (robots.txt) ; tache.sh sort en code 3 quand des fichiers sont oubliés (visible sans bloquer l'envoi) ; relecture indépendante appliquée",
+      "reste": "Telegram : liste Whittaker injoignable depuis 11 jours (vraie panne de la source, laissée signalée) ; score de nuit : FICHIERS=\"registre\" trop large, à remplacer par une liste explicite ; donnees_gjp tourne chaque heure, à retirer quand le téléchargement est fini"
+    },
+    {
+      "date": "2026-12-13",
+      "sujet": "Atlas : couche « Tension qui monte (ACLED) », interprétation publiée sans les données",
+      "source": "conversation du 13/12, 21 h 59 et 22 h 01 « oui, merci »",
+      "etat": "fait",
+      "fait": "tension_acled.py (serveur, mardi 10 h 47 après la collecte) : un cran 0-3 par pays, changement des 4 semaines récentes (la plus récente écartée) contre les 52 d'avant, aucun chiffre ; régions en retard ou mal datées sans cran ; citation ACLED (date d'accès, filtres, transformation) dans le fichier et sur la légende ; collecte_acled : colonne région, journal sans ligne de données ; deux relectures indépendantes appliquées ; couche de l'Atlas cachée tant que rien n'est publié ; premier passage (13/12) : de petits nombres donnaient de fausses fortes hausses, seuils ajoutés (au moins 10 événements et 5 de plus qu'à l'habitude) ; couche en ligne, semaines jusqu'au 21/11 (retard des données agrégées ACLED)",
+      "reste": "un pays entré tard dans une région ancienne peut montrer une fausse hausse (noté par la relecture, non traité)"
+    },
+    {
+      "date": "2026-12-14",
+      "sujet": "Téléphone : reprise après les coupures de nuit de l'opérateur",
+      "source": "conversation du 14/12, 2 h 49-2 h 53 (« la deuxième solution me semble correcte »)",
+      "etat": "fait",
+      "fait": "nuit.sh : sans Internet après les essais de reconnexion du Wi-Fi, aucune tâche n'est tentée (pas de faux échec ni de notification) ; si la sauvegarde de la nuit était due, elle est notée (~/.rattrapage) et lancée au premier réveil où le réseau revient, à toute heure ; brief_relais.py : réseau coupé en cours de relais → arrêt sans marquer le jour comme fait, articles restants repris au réveil suivant (fenêtre 5 h-10 h)",
+      "reste": "flux relus par le téléphone (20 h-22 h) : pas de rattrapage si la coupure couvre toute la fenêtre (le serveur collecte quand même à 22 h 05)"
+    },
+    {
+      "date": "2026-12-14",
+      "sujet": "Atlas plus riche (au-delà de la violence et des catastrophes)",
+      "source": "conversation du 13/12, 22 h 11 « on peut faire mieux » ; 14/12, 6 h 29 « tu peux faire ça ? »",
+      "etat": "fait",
+      "fait": "thèmes dans l'interface (calendrier, conflits, liens entre pays, société, économie, Internet et environnement, couverture) ; liens entre pays (GDELT, paires mensuelles : volume et part de conflit, 2 derniers mois contre les 6 d'avant, traits sur la carte) ; usage de la force et coopération militaire sur 30 jours (GDELT) ; manifestations en hausse (GDELT, 4 crans) ; inflation alimentaire (Banque mondiale RTFP) ; statistiques à paraître ; sujets des briefs par écosystème ; ports et détroits (FMI PortWatch, trafic de la semaine contre les 8 d'avant) ; noms de pays courts en français ; cartes de l'alphabet par pays (14/12, 6 h 37 « je valide ») : règle mécanique sur les signaux déjà calculés — PÉRIODICITÉ = rendez-vous récurrent dans les 30 jours, SEUIL = série qui saute ou tension ACLED ≥ hausse marquée, CONTRAINTE = censure ≥ 5 % ou ≥ 5 jours de coupure, RÉSEAU = lien en hausse d'au moins 50 %, ÉMERGENCE = question nouvelle ; aucune lecture par un modèle ; thème « Cartes de l'alphabet » et pourquoi dans la fiche",
+      "reste": "« accords » : rss-accord.csv mesure l'accord entre codeurs, pas des traités — la coopération passe par GDELT ; manifestations : table FIPS de secours (environ 150 pays)"
+    },
+    {
+      "date": "2026-12-14",
+      "sujet": "Confirmation de C2 sur 2026 et couche « Risque le mois prochain » de l'Atlas",
+      "source": "préenregistrement c2-confirmation-2026.md, validé le 14/12 à 6 h 43 (« Oui, ensuite ? »)",
+      "etat": "en_cours",
+      "fait": "banc_c2_2026.py (partie A, un seul passage, gardes : CSV UCDP relu avec la façon de lire actuelle, aucun mois de 2026 absent) ; brique_c2.py (prévision du mois suivant, lundi 6 h 35 après la lecture UCDP ; retrait automatique si la partie A dit « ne tient pas ») ; couche Atlas cachée tant que rien n'est calculé ; correctif UCDP trouvé avant tout calcul : le fichier du mois remplaçait le cumul de l'année pour les événements codés en retard (Ukraine, septembre 2026 : 1 mort au lieu de plusieurs milliers ; 10 pays) — le cumul passe devant ; relecture indépendante appliquée ; 14/12 : UCDP relu (Ukraine septembre 2026 : 6 202 morts au lieu de 1) ; partie A, un seul passage (registre/banc-c2-2026-a.json) : « meilleure » — Brier C2 0,0339 contre VIEWS 0,0561 (persistance 0,0579), écart −0,0222, intervalle 95 % [−0,0360 ; −0,0111], 1 260 pays-mois, 10 mois, aucun mois retiré ; à noter sans changer le verdict : VIEWS fait bien moins bien qu'en 2022-2025 (0,030), à comprendre ; couche « Risque le mois prochain » en ligne sur l'Atlas (novembre 2026) ; diagnostic VIEWS 2026 (demande de l'auteur, 8 h 32 ; registre/diag-views-2026.json, sans verdict) : notre lecture de VIEWS est cohérente (bonne publication chaque mois, colonne main_dich, 126 pays) ; VIEWS a changé de génération de modèle (fatalities002 → fatalities003) à partir de la cible décembre 2025 ; depuis, il surestime (probabilité moyenne 0,18 contre 15 % de mois positifs) et fait souvent moins bien que la persistance ; la victoire de C2 est donc réelle face au VIEWS actuel",
+      "reste": "partie B vers mi-2027 (UCDP définitif 2026), verdict de confirmation ; "
+    },
+    {
+      "date": "2026-12-14",
+      "sujet": "Micro-hypothèses : filtres contre les faux positifs, et mesure GSCPI retenue",
+      "source": "conversation du 14/12, 15 h 20 (« ça évitera les faux positifs ; si tu retiens quelque chose parmi toutes ces propositions, je te laisse le rajouter »)",
+      "etat": "fait",
+      "fait": "ajout au préenregistrement micro-hypotheses.md : F1 même quantité non testée (série transformée, gestes A→B/B→A, trafic d'un même port ou détroit PortWatch, même lieu par deux sources météo, même taux par deux sources), F2 retard 0 → « co-mouvement » (jamais à rebours), F3 mesure proposée gardée si son adresse répond (motif sinon, retirée des pistes) ; page micro-hypothèses : co-mouvement affiché, mesures rejetées retirées ; retenu : GSCPI (Fed de New York, mensuel depuis 1998) en première série de « Chaînes d'approvisionnement » (collecte_gscpi.py, mercredi 23 h 41) ; relecture indépendante appliquée (règle de lieu limitée à PortWatch, préfixes PortWatch unifiés, statuts déjà écrits jamais réécrits, openpyxl) ; GSCPI collecté sur le serveur le 14/12 : 347 mois, de janvier 1998 à novembre 2026 (la Fed sert un ancien .xls sous le nom .xlsx, dates en texte)",
+      "reste": "premier lot avec les filtres (prochain passage) ; non retenus : trêve Russie-Ukraine → pétrole reste en ombre, sans promotion"
+    },
+    {
+      "date": "2026-12-15",
+      "sujet": "Suivi valide à tout moment et puissance des bancs (veille du 15/12, n°10 et n°4)",
+      "source": "conversation du 15/12, 10 h 49 (« On fait le 1 et le 2 »)",
+      "etat": "fait",
+      "fait": "suivi_continu.py : pari contre « l'écart moyen vaut au moins m » (Waudby-Smith et Ramdas), rejet et borne haute valables même en regardant après chaque donnée, pour les PROCHAINS préenregistrements ; puissance_bancs.py (simulation, registre/puissance-bancs.json) : avec un écart-type réaliste de 0,15 à 0,19 par question, 100 questions ne montrent un écart de Brier de 0,01 que dans 7 % des cas (0,02 : 27 %) ; il faudrait environ 3 000 questions pour 0,01 et 470 à 1 000 pour 0,02 ; le suivi continu coûte de la puissance sur de petits échantillons ; le verdict 2 du banc des dossiers (taux de base contre 0,25 à 50 questions) est atteint dans 94 à 98 % des cas, donc peu exigeant ; aucun banc lancé n'est modifié. Trouvé en préparant : le banc des dossiers n'avait aucune candidate depuis le 13/12 (chaque dossier réécrit prenait la date du jour, donc jamais « antérieur » à une question) ; corrigé : copie datée de l'état des dossiers chaque jour (privée, 30 jours), le banc lit l'état du dernier jour avant la création de la question",
+      "reste": "premiers candidats du banc des dossiers attendus pour les questions créées à partir du 16/12 ; utiliser ces chiffres pour dimensionner les prochains préenregistrements"
+    },
+    {
+      "date": "2026-12-15",
+      "sujet": "Banc des dossiers : verdict 1 à 250 questions (barre 0,03)",
+      "source": "conversation du 15/12, 11 h 08 (« Oui, bon on fait ça pour tester »)",
+      "etat": "fait",
+      "fait": "amendement de dossiers-possibles.md avant toute prévision : verdict 1 dès 250 questions résolues, B gagne si la borne haute de l'intervalle à 95 % de (Brier B − Brier A) est sous 0 (≈ 84 % de chances de voir un vrai gain de 0,03) ; un « non » se lit « gain probablement inférieur à 0,03, pas assez utile » ; verdict 2 inchangé ; coût nul (modèle local)",
+      "reste": "verdict 1 dans plusieurs mois (rythme : quelques questions Manifold par jour avec dossier, résolutions lointaines)"
+    },
+    {
+      "date": "2026-12-15",
+      "sujet": "Chercheur de mesures des micro-hypothèses branché sur Keenable",
+      "source": "conversation du 15/12, 11 h 23 (« branche la recherche du modèle à Keenable si ce n'est déjà fait »)",
+      "etat": "fait",
+      "fait": "les puits des hypothèses grises utilisaient déjà Keenable ; le chercheur de mesures manquantes des micro-hypothèses répondait de mémoire (adresses inventées) : il cherche désormais par Keenable et choisit dans les résultats (procédure de puits_grises.chercher_puits), et ne retombe sur la mémoire du modèle que si la recherche ne donne rien, en le disant (« par ») ; le trafic de conteneurs de Singapour (data.gov.sg) était déjà branché depuis le 13/12 sur « Ports et terminaux »",
+      "reste": ""
+    },
+    {
+      "date": "2026-12-15",
+      "sujet": "Banc foule de modèles et extrémisation (méthodes des superprévisionnistes, tests 3 et 4)",
+      "source": "préenregistrement foule-extremisation.md, validé le 15/12 à 11 h 42 ; document « Méthodes des superprévisionnistes comparées aux nôtres »",
+      "etat": "en_cours",
+      "fait": "banc_foule.py (chaque jour à 5 h 47 UTC) : jusqu'à 20 nouvelles questions oui/non de Manifold, Qwen (Q) et Gemma (G) locaux, moyenne M, extrémisation E (facteur 1,3 sur logit) scellées ; contrôles d'intégrité fixés d'avance (prévision avant résolution à l'heure près, aucun doublon, échecs < 20 %, issues autres comptées) ; verdicts à 250 résolues (borne haute < 0), figés d'un bloc ; mesures arrondi et penchant vers le oui ; relecture indépendante appliquée (questions déjà résolues écartées avant de sceller, panne de modèle ≠ échec, relevé des issues tournant)",
+      "reste": "verdicts à 250 questions résolues ; si E gagne, préenregistrement à part pour la moyenne AB du bot ; test 5 (mises à jour fréquentes) plus tard"
+    },
+    {
+      "date": "2026-12-16",
+      "sujet": "Sonde d'accès : WFP HungerMap, Frontex, ILOSTAT (repérés dans l'annuaire osintguide.com)",
+      "source": "accord de l'auteur, 16/12 à 3 h 09 (« Vérifie le 1, 2, 3 »)",
+      "etat": "en_cours",
+      "fait": "serveur/sondes/sonde_faim_frontex_ilo.py et tâche sonde_faim_frontex_ilo : robots.txt brut des six hôtes, puis quelques adresses seulement si robots.txt l'autorise ; rien d'écrit",
+      "reste": "lire le résultat de la sonde et les licences ; rien n'est collecté sans accord de l'auteur"
+    }
+  ]
 }
