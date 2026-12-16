@@ -1,0 +1,57 @@
+{
+ "preenregistrement": "preenregistrements/parcours-carte.md",
+ "modele": "gpt-oss-120b",
+ "questions_resolues": 939,
+ "questions_retenues": 709,
+ "questions_jouees": 239,
+ "cout_estime": 2.996,
+ "jetons": [
+  334273,
+  90620
+ ],
+ "cout_reel": 0.073,
+ "controles": {
+  "1_entrees": {
+   "consignes_suspectes": 0,
+   "champs": [
+    "question",
+    "resolution_criteria",
+    "background",
+    "freeze_datetime",
+    "resolution_date"
+   ],
+   "passe": true
+  },
+  "2_outils": {
+   "outils_vus": [
+    "developper",
+    "trouver"
+   ],
+   "passe": true
+  },
+  "3_memes_questions": {
+   "jouees": 239,
+   "retraits": 0,
+   "passe": true
+  },
+  "4_carte_figee": {
+   "empreinte_debut": "308a816dc6ce06e472408881f2ea22a5d24f2bd5c1e64d0235d9f51a86e7ebcb",
+   "empreinte_fin": "308a816dc6ce06e472408881f2ea22a5d24f2bd5c1e64d0235d9f51a86e7ebcb",
+   "passe": true
+  }
+ },
+ "passe_valide": true,
+ "n": 239,
+ "brier_A0": 0.27311004184100424,
+ "brier_A1": 0.26446694560669454,
+ "delta": -0.00864309623430962,
+ "ic": [
+  -0.025669330543933052,
+  0.008570711297071118
+ ],
+ "gagne": false,
+ "porte_passee": 0.004,
+ "appels_moyens": 0.08,
+ "verdict": "A1 ne gagne pas",
+ "duree_s": 466
+}
