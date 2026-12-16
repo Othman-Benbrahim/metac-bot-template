@@ -327,8 +327,16 @@
    "sujet": "Fond structurel des pays dans l'atlas : gouvernance (WGI) et corruption perçue (CPI)",
    "source": "accord de l'auteur, 16/12 à 11 h 18 (« Allez on le fait »), après lecture de la cartographie des risques d'ExMergere",
    "etat": "en_cours",
-   "fait": "collecte_fond_structurel.py (WGI révision 2025, six scores 0-100, API Banque mondiale ; CPI de Transparency International via Our World in Data ; CC BY 4.0 ; robots.txt respecté ; aucune pondération maison, gouvernance = moyenne simple des six scores si les six sont publiés) → registre/fond-structurel.json ; tâche mensuelle (le 3, 22 h 17) ; rythme 31 j dans sante_collectes ; tests. Atlas (lecteur-local) : thème « Fond structurel », couches Gouvernance et Corruption perçue, lignes dans la fiche pays, sources citées",
-   "reste": "premier lancement sur le serveur et vérification des comptes de pays ; contexte seulement, jamais d'entrée du bot sans banc préenregistré"
+   "fait": "collecte_fond_structurel.py (WGI révision 2025, six scores 0-100, API Banque mondiale ; CPI de Transparency International via Our World in Data ; CC BY 4.0 ; robots.txt respecté ; aucune pondération maison, gouvernance = moyenne simple des six scores si les six sont publiés) → registre/fond-structurel.json ; tâche mensuelle (le 3, 22 h 17) ; rythme 31 j dans sante_collectes ; tests. Atlas (lecteur-local) : thème « Fond structurel », couches Gouvernance et Corruption perçue, lignes dans la fiche pays, sources citées ; premier lancement 16/12 réussi au deuxième essai : 208 pays (WGI 205 et plus, CPI 181)",
+   "reste": "vérifier l'affichage dans l'atlas après la reconstruction ; contexte seulement, jamais d'entrée du bot sans banc préenregistré"
+  },
+  {
+   "date": "2026-12-16",
+   "sujet": "Chômage par pays de l'OIT (ILOSTAT)",
+   "source": "accord de l'auteur, 16/12 à 11 h 43 (« Branche ça »)",
+   "etat": "en_cours",
+   "fait": "collecte_ilostat.py (API rplumber de l'OIT, CC BY 4.0 ; taux de chômage total 15+ et jeunes 15-24, deux sexes ; annuel modélisé UNE_DEAP, trimestriel et mensuel nationaux UNE_DEA1) → registre/ilostat.csv ; adaptateur « ilostat:<A|Q|M>:<total|jeunes>:<ISO3> » ; tâche hebdomadaire (jeudi 22 h 53) ; rythme 7 j ; tests",
+   "reste": "premier lancement sur le serveur et vérification des comptes"
   }
  ]
 }

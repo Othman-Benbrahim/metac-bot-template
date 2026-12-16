@@ -73,6 +73,7 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 29 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_eia
 41 23 * * 3   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_gscpi   # 2026-12-14 : GSCPI (Fed de New York), mensuel
 17 22 3 * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_fond_structurel   # 2026-12-16 : fond structurel (WGI, CPI), mensuel
+53 21 * * 4   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_ilostat   # 2026-12-16 : chômage par pays (OIT, ILOSTAT), hebdomadaire
 35 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_ouvertes
 41 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_webamon
 47 23 * * *   bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh collecte_seismes
