@@ -1,0 +1,42 @@
+name: Banc parcours de la carte 3
+
+# 2026-12-16 : troisième essai préenregistré (preenregistrements/parcours-carte-3.md, validé par l'auteur à 14 h 43).
+# Une seule passe, lancée à la main. Étape 1 : noms anglais des compartiments (figés) ; étape 2 : la passe.
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: banc-parcours-carte-3
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  banc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+      - run: uv sync --locked
+      - name: Noms anglais (avant la passe)
+        run: uv run python -u mise_au_point/parcours_carte_3.py traduire
+        env:
+          OVH_AI_ENDPOINTS_ACCESS_TOKEN: ${{ secrets.OVH_AI_ENDPOINTS_ACCESS_TOKEN }}
+      - name: Passe unique
+        run: uv run python -u mise_au_point/parcours_carte_3.py
+        env:
+          OVH_AI_ENDPOINTS_ACCESS_TOKEN: ${{ secrets.OVH_AI_ENDPOINTS_ACCESS_TOKEN }}
+      - name: Enregistrer le résultat
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add registre/parcours-carte-3.json registre/parcours-carte-3-episodes.jsonl registre/carte-noms-anglais.json
+          git commit -m "Banc parcours de la carte : troisième essai, passe unique" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 10; done

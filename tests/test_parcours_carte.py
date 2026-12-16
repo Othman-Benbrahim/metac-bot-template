@@ -74,3 +74,32 @@ def test_second_essai_tirage_proportionnel():
         [{"type": "serie", "question": "q" * 2000} for _ in range(3000)]
     ch, cout = pc2.tirage(Q)
     assert cout <= 3.0 and abs(sum(q["type"] == "marche" for q in ch) - sum(q["type"] == "serie" for q in ch)) <= 1
+
+
+def test_troisieme_essai_trouver_bilingue_jamais_vide(tmp_path):
+    import parcours_carte_3 as pc3
+    C = pc3.preparer(carte(tmp_path), {"t:infl": {"nom": "Inflation", "elements": []},
+                                       "t:prix": {"nom": "Energy prices", "elements": ["crude oil"]},
+                                       "t:taux": {"nom": "Policy rates", "elements": []}})
+    assert pc3.trouver(C, "crude oil price")[0]["id"] == "t:prix"
+    assert len(pc3.trouver(C, "zzzz qqqq")) == 3                     # jamais vide
+    reponses = iter(['OUTIL: developper("t:infl")', "PROBABILITE: 0.3\nCHAINE: t#r1"])
+    vus = []
+
+    def M(msg):
+        vus.append(msg[0]["content"])
+        return next(reponses)
+    r = pc3.bras_a1(M, C, {"question": "Will inflation rise?"})
+    assert "t:infl" in vus[0] and r["parcouru"] and r["porte"] and r["appels"] == 1
+
+
+def test_troisieme_essai_traduction_lecture():
+    import parcours_carte_3 as pc3
+
+    class Faux:
+        def __call__(self, msg):
+            import json as j
+            lot = j.loads(msg[0]["content"].split("\n", 1)[1])
+            return j.dumps({x["id"]: {"nom": "EN " + x["nom"], "elements": []} for x in lot})
+    out = pc3.traduire(Faux())
+    assert out and all(v["nom"].startswith("EN ") for v in out.values())

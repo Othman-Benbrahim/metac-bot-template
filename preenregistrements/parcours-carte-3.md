@@ -1,6 +1,6 @@
 # Préenregistrement : parcours obligatoire de la carte, outil réparé (troisième essai, 2026-12-16)
 
-Statut : PROPOSÉ à l'auteur le 2026-12-16, avant tout calcul. L'auteur a repris la piste à 14 h 42 (« On reprend »)
+Statut : VALIDÉ par l'auteur le 2026-12-16 à 14 h 43 (« Yep »), avant tout calcul. Une seule passe. L'auteur a repris la piste à 14 h 42 (« On reprend »)
 après le second essai, déclaré non valide (contrôle 5 : parcours sur 61,2 % des questions ; l'outil « trouver »
 ne trouvait rien quand le modèle cherchait en anglais). Les deux premiers verdicts restent tels quels.
 
@@ -32,3 +32,12 @@ contrôles 1 à 5, plafond 3 $, décision), SAUF ce qui suit.
 - Passe non valide : la piste est fermée aussi (pas de quatrième essai sur ce point).
 
 Programme prévu : mise_au_point/parcours_carte_3.py ; résultat : registre/parcours-carte-3.json. Une seule passe.
+
+## Précisions techniques (écrites après la validation, AVANT tout appel au modèle)
+- Estimation : celle du second essai avec 6 appels au lieu de 5 et 1 000 jetons d'entrée de plus par appel (l'amorce),
+  plus 0,05 $ pour la traduction. Calculé avant tout appel : 445 questions jouées (et non 670 comme dit dans le message
+  de présentation : c'est la conséquence de cette estimation, fixée dans le texte validé). Ce sont les 445 premières
+  du même tirage (même graine), donc un sous-ensemble des 670 du second essai. Puissance : un écart d'environ 0,025.
+- Traduction : lots de 40 compartiments, réponse JSON ; un compartiment mal traduit garde seulement son nom français.
+- Lancement : GitHub Actions banc_parcours_carte_3, étape 1 la traduction (fichier écrit), étape 2 la passe ; le
+  fichier des noms anglais est publié avec le résultat.
