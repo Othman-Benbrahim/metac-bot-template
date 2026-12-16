@@ -1,6 +1,6 @@
 # Préenregistrement : parcours de la carte façon Prospector (2026-12-16)
 
-Statut : PROPOSÉ à l'auteur le 2026-12-16, avant tout calcul. Idée tirée de lamm-mit/Prospector (note du projet
+Statut : VALIDÉ par l'auteur le 2026-12-16 à 13 h 40 (« allons-y »), avant tout calcul. Une seule passe. Idée tirée de lamm-mit/Prospector (note du projet
 claude/veille-2026-12-16-prospector-arbre.md) ; accord de l'auteur pour le préenregistrement à 13 h 36 (« Oui, on n'a
 rien à perdre »).
 
@@ -69,5 +69,24 @@ Si les quatre contrôles passent, le verdict est celui du critère, sans autre v
   la question), attente modeste.
 - Le modèle n'a pas de recherche web dans les deux bras : l'essai mesure l'apport de la carte seule, pas le bot entier.
 
-Programme prévu : mise_au_point/parcours_carte.py ; tâche serveur (clé OVH dans les secrets) ; résultat :
-registre/parcours-carte.json. Une seule passe.
+Programme prévu : mise_au_point/parcours_carte.py ; résultat : registre/parcours-carte.json. Une seule passe.
+
+## Précisions techniques (écrites après la validation, AVANT tout appel au modèle ; ni les bras ni le critère ne changent)
+- Lancement par un travail GitHub Actions (clé OVH dans les secrets GitHub) plutôt que sur le serveur, pour ne pas
+  bloquer les tâches du serveur pendant la passe ; 6 questions traitées en parallèle.
+- Règle de correspondance, appliquée au mot près : les mots d'au moins 4 lettres (sans accents ni casse) des noms et
+  des éléments de tous les compartiments forment une liste ; une question est retenue si un mot de son titre (même
+  normalisation) y figure. Comptée avant tout appel : 709 questions sur 939. La règle est large (mots courants
+  compris) : elle est gardée telle quelle, puisqu'elle a été fixée avant.
+- Carte : les fiches ecosystemes/*.yaml qui ont des compartiments ; nœud = « thème:identifiant » ; relations internes
+  (de, vers, effet, délai, force, coupure, texte) et ponts (depuis/de, vers, nature, type/canal). Les champs statut,
+  vérification, séries, source et paramètres ne sont jamais montrés au modèle.
+- Protocole des outils en texte : le modèle écrit une ligne « OUTIL: trouver("…") », « OUTIL: developper("…") » ou
+  « OUTIL: relier("…", "…") » ; le programme répond par le résultat ; après 8 appels, la réponse finale est exigée.
+- Modèle : gpt-oss-120b, température 0, effort de raisonnement « low », jusqu'à 2 500 jetons de sortie par appel,
+  identique pour A0 et A1.
+- Estimation du coût avant appel (tarifs publics OVH relevés le 16/12 : 0,09 $ par million de jetons d'entrée,
+  0,47 $ en sortie) : A0 = consigne (caractères / 4) + 1 500 jetons de sortie ; A1 = 9 appels, chacun avec la consigne
+  plus 2 500 jetons de résultats d'outils par appel précédent, et 800 jetons de sortie par appel ; N = plus grand
+  nombre de questions sous 3 $, tiré au hasard avec la graine. Le coût réel (jetons comptés par l'API) est publié.
+
