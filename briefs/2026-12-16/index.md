@@ -16,3 +16,8 @@
 - [angela-minayo-detaille-les-defis-des-communautes-numeriques](angela-minayo-detaille-les-defis-des-communautes-numeriques.md) (mistral/mistral-small-latest)
 - [l-iran-tente-de-contourner-le-blocus-americain-selon-al-jaze](l-iran-tente-de-contourner-le-blocus-americain-selon-al-jaze.md) (mistral/mistral-small-latest)
 - [manifestants-visent-une-entreprise-britannique-liee-a-un-gro](manifestants-visent-une-entreprise-britannique-liee-a-un-gro.md) (mistral/mistral-small-latest)
+- [is-it-time-for-hong-kong-to-set-legal-social-media-age-limit](is-it-time-for-hong-kong-to-set-legal-social-media-age-limit.md) (telephone/Qwen3-14B-Q4_0)
+- [bulk-homebuyers-flock-to-select-hong-kong-new-launches-for-s](bulk-homebuyers-flock-to-select-hong-kong-new-launches-for-s.md) (telephone/Qwen3-14B-Q4_0)
+- [why-indias-new-us-trade-deal-is-sparking-warnings-of-a-one-s](why-indias-new-us-trade-deal-is-sparking-warnings-of-a-one-s.md) (telephone/Qwen3-14B-Q4_0)
+- [why-an-ex-microsoft-ai-materials-scientist-joined-the-brain](why-an-ex-microsoft-ai-materials-scientist-joined-the-brain.md) (telephone/Qwen3-14B-Q4_0)
+- [bloomberg-putin-confident-russia-will-capture-ukraines-donba](bloomberg-putin-confident-russia-will-capture-ukraines-donba.md) (telephone/Qwen3-14B-Q4_0)
