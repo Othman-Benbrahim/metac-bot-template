@@ -26,3 +26,8 @@
 - [kremlin-says-europes-criticism-of-putin-at-g20-shows-its-ref](kremlin-says-europes-criticism-of-putin-at-g20-shows-its-ref.md) (telephone/Qwen3-14B-Q4_0)
 - [balochistan-assembly-unanimously-adopts-resolution-condemnin](balochistan-assembly-unanimously-adopts-resolution-condemnin.md) (telephone/Qwen3-14B-Q4_0)
 - [senate-passes-bill-making-non-payment-of-petroleum-levy-crim](senate-passes-bill-making-non-payment-of-petroleum-levy-crim.md) (telephone/Qwen3-14B-Q4_0)
+- [inaugural-army-drone-competition-held-marking-step-toward-ta](inaugural-army-drone-competition-held-marking-step-toward-ta.md) (telephone/Qwen3-14B-Q4_0)
+- [plea-seeking-framework-for-administrative-devolution-filed-i](plea-seeking-framework-for-administrative-devolution-filed-i.md) (telephone/Qwen3-14B-Q4_0)
+- [trump-envoys-to-travel-to-belarus-on-december-16-for-russia](trump-envoys-to-travel-to-belarus-on-december-16-for-russia.md) (telephone/Qwen3-14B-Q4_0)
+- [chinese-executive-resigns-from-lettall-days-after-u-s-nvidia](chinese-executive-resigns-from-lettall-days-after-u-s-nvidia.md) (telephone/Qwen3-14B-Q4_0)
+- [u-s-vietnam-sign-trade-deal-that-includes-boeing-planes-and](u-s-vietnam-sign-trade-deal-that-includes-boeing-planes-and.md) (telephone/Qwen3-14B-Q4_0)
