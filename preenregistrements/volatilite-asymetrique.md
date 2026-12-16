@@ -1,6 +1,6 @@
 # Préenregistrement : volatilité asymétrique (haut et bas séparés) contre la brique des prix (2026-12-16)
 
-Statut : PROPOSÉ à l'auteur le 2026-12-16, avant tout calcul. Idée tirée du dépôt
+Statut : VALIDÉ par l'auteur le 2026-12-16 à 4 h 00 (« je valide le préenregistrement »), avant tout calcul. Une seule passe. Idée tirée du dépôt
 NQ-stats-MX/standard-deviation-and-vol-scaled-engine (accord de l'auteur, 3 h 54 : « Allez on le teste »).
 
 ## Question
@@ -64,3 +64,26 @@ Si les quatre contrôles passent, le verdict est celui du critère, sans autre v
 - Une seule passe, gratuite, dans l'espace de travail cloud. Rien n'entre dans le bot.
 
 Programme prévu : mise_au_point/volatilite_asymetrique.py ; résultat : registre/volatilite-asymetrique.json.
+
+## Précisions techniques (écrites après la validation, AVANT tout calcul ; elles ne changent ni les bras ni le critère)
+- A1, grille : celle de mise_au_point/modeles_fondation_prix.py (premier jour coté de chaque semaine ISO depuis le
+  2023-01-02, au moins 512 clôtures avant ; issue = dernière clôture au plus tard à départ + h jours civils), avec en
+  plus la forme « atteint avant » : y = 1 si une clôture du lendemain du départ à l'issue franchit le seuil (≥ au-dessus,
+  ≤ au-dessous).
+- A1, R : seuils_prix.estimer tel qu'en service (fiche « lue par le modèle », jugée à la clôture, date d'information =
+  lendemain du départ, échéance = départ + h). Nikkei (hors estimer) : mêmes formules que l'essai des modèles de
+  fondation (30 rendements, 252 jours par an, nu_seuil, sans dérive), et pour « atteint avant » p_atteint_avant avec la
+  correction de continuité à 252 jours par an ; bornes [0,01 ; 0,99] comme en service.
+- A1, bras : même calcul que R, la volatilité passée aux formules étant multipliée par s+/s̄ (seuil au-dessus du cours
+  de départ) ou s−/s̄ (au-dessous) ; s± sur les 126 rendements logarithmiques jusqu'au cours de départ inclus (même
+  convention que la fenêtre de 30 jours de la brique).
+- A2, grille et R : ceux de mise_au_point/marches_seance.py (un départ tous les 5 jours, ml.CHAUFFE, horizons et seuils
+  ci-dessus, y sur le plus haut ou le plus bas du lendemain à l'issue) ; R = son bras D1 (Parkinson 30 jours, Student
+  pour bitcoin et éther, normale sinon), avec le garde-fou du service (Parkinson > 3 × volatilité des clôtures : on
+  garde celle des clôtures). Départs depuis le 2023-01-01, échéance au plus tard à la dernière bougie.
+- A2, bras : σ du R multipliée par e+/ē ou e−/ē ; e± sur les 126 journées jusqu'au jour du départ inclus.
+- Contrôle 1 : un départ par actif et par grille, tiré avec la graine 20261216 ; toutes les valeurs après le jour du
+  départ multipliées par 1 000 ; écart maximal toléré 0,001 sur les probabilités de R et du bras.
+- Contrôle 4 : la grille A1 « à la date » recalculée sur les fichiers de prix tels qu'au commit du résultat des modèles
+  de fondation (07f18542, 2026-12-11 20 h 58), R seul.
+- Holm sur les deux bras ; rééchantillonnage par mois du départ, 2 000 tirages, graine 20261216, centiles 2,5 et 97,5.
