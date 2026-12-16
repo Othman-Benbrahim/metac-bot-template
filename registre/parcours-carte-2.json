@@ -1,0 +1,50 @@
+{
+ "preenregistrement": "preenregistrements/parcours-carte-2.md",
+ "modele": "gpt-oss-120b",
+ "questions_resolues": 2487,
+ "questions_jouees": 670,
+ "cout_estime": 2.996,
+ "jetons": [
+  4074327,
+  419842
+ ],
+ "cout_reel": 0.564,
+ "controles": {
+  "1_entrees": {
+   "consignes_suspectes": 0,
+   "champs": [
+    "question",
+    "resolution_criteria",
+    "background",
+    "freeze_datetime",
+    "resolution_date"
+   ],
+   "passe": true
+  },
+  "2_outils": {
+   "outils_vus": [
+    "developper",
+    "relier",
+    "trouver"
+   ],
+   "passe": true
+  },
+  "3_memes_questions": {
+   "jouees": 670,
+   "retraits": 0,
+   "passe": true
+  },
+  "4_carte_figee": {
+   "empreinte_debut": "308a816dc6ce06e472408881f2ea22a5d24f2bd5c1e64d0235d9f51a86e7ebcb",
+   "empreinte_fin": "308a816dc6ce06e472408881f2ea22a5d24f2bd5c1e64d0235d9f51a86e7ebcb",
+   "passe": true
+  },
+  "5_traitement_applique": {
+   "part_parcours": 0.612,
+   "passe": false
+  }
+ },
+ "passe_valide": false,
+ "verdict": "passe non valide : contrôle d'intégrité échoué, rien n'est conclu",
+ "duree_s": 1775
+}
