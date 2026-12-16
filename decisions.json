@@ -310,9 +310,9 @@
    "date": "2026-12-16",
    "sujet": "Volatilité asymétrique (haut et bas séparés) contre la brique des prix",
    "source": "accord de l'auteur, 16/12 à 3 h 54 (« Allez on le teste »), idée du dépôt NQ-stats-MX/standard-deviation-and-vol-scaled-engine",
-   "etat": "en_cours",
-   "fait": "préenregistrement VALIDÉ par l'auteur le 16/12 à 4 h 00 (preenregistrements/volatilite-asymetrique.md), précisions techniques écrites avant tout calcul",
-   "reste": "passe unique (mise_au_point/volatilite_asymetrique.py → registre/volatilite-asymetrique.json), puis verdict publié tel quel"
+   "etat": "fait",
+   "fait": "préenregistrement VALIDÉ par l'auteur le 16/12 à 4 h 00 (preenregistrements/volatilite-asymetrique.md), précisions techniques écrites avant tout calcul ; passe unique 16/12 (16 s) : 4 contrôles d'intégrité passés ; A1 δ +0,0016 [−0,0018 ; +0,0050], A2 δ +0,0039 [−0,0024 ; +0,0102], p de Holm 1,0 : aucun bras ne bat la brique, dossier fermé (registre/volatilite-asymetrique.json)",
+   "reste": "rien"
   }
  ]
 }

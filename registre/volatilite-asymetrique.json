@@ -1,0 +1,211 @@
+{
+ "preenregistrement": "preenregistrements/volatilite-asymetrique.md",
+ "controles": {
+  "1_aucune_donnee_future": {
+   "questions_recalculees": 272,
+   "ecart_max": 0.0,
+   "passe": true
+  },
+  "2_memes_questions": {
+   "manques": 0,
+   "passe": true
+  },
+  "3_valeurs": {
+   "valeurs_invalides": 0,
+   "passe": true
+  },
+  "4_sanite_R": {
+   "questions": 19200,
+   "perte_R": 0.4406468222302414,
+   "attendu": [
+    19200,
+    0.4406468
+   ],
+   "passe": true
+  }
+ },
+ "passe_valide": true,
+ "bras": {
+  "A1": {
+   "questions": 38496,
+   "mois": 48,
+   "delta": 0.001605168447672542,
+   "ic": [
+    -0.0017848454863889866,
+    0.004960603885908518
+   ],
+   "p": 0.821,
+   "perte_R": 0.4540915895788065,
+   "perte_bras": 0.455696758026479,
+   "p_holm": 1.0,
+   "gagne": false
+  },
+  "A2": {
+   "questions": 26896,
+   "mois": 48,
+   "delta": 0.0038854551329814834,
+   "ic": [
+    -0.0023815257858099386,
+    0.010201292758261104
+   ],
+   "p": 0.8885,
+   "perte_R": 0.5046798699182269,
+   "perte_bras": 0.5085653250512084,
+   "p_holm": 1.0,
+   "gagne": false
+  }
+ },
+ "verdict": {
+  "A1": "ne bat pas la brique",
+  "A2": "ne bat pas la brique"
+ },
+ "detail_A1": {
+  "CBBTCUSD date 30 j": {
+   "n": 1616,
+   "delta": -0.0015
+  },
+  "CBBTCUSD date 7 j": {
+   "n": 1648,
+   "delta": 0.00038
+  },
+  "CBBTCUSD date 90 j": {
+   "n": 1552,
+   "delta": -0.00602
+  },
+  "CBBTCUSD touche 30 j": {
+   "n": 1616,
+   "delta": -0.00115
+  },
+  "CBBTCUSD touche 7 j": {
+   "n": 1648,
+   "delta": 0.00056
+  },
+  "CBBTCUSD touche 90 j": {
+   "n": 1552,
+   "delta": -0.00484
+  },
+  "CBETHUSD date 30 j": {
+   "n": 1616,
+   "delta": 0.00522
+  },
+  "CBETHUSD date 7 j": {
+   "n": 1648,
+   "delta": 0.00158
+  },
+  "CBETHUSD date 90 j": {
+   "n": 1552,
+   "delta": 0.00356
+  },
+  "CBETHUSD touche 30 j": {
+   "n": 1616,
+   "delta": 0.0045
+  },
+  "CBETHUSD touche 7 j": {
+   "n": 1648,
+   "delta": 0.00168
+  },
+  "CBETHUSD touche 90 j": {
+   "n": 1552,
+   "delta": 0.0037
+  },
+  "NASDAQCOM date 30 j": {
+   "n": 1616,
+   "delta": 0.00317
+  },
+  "NASDAQCOM date 7 j": {
+   "n": 1648,
+   "delta": 0.00062
+  },
+  "NASDAQCOM date 90 j": {
+   "n": 1552,
+   "delta": 0.00423
+  },
+  "NASDAQCOM touche 30 j": {
+   "n": 1616,
+   "delta": 0.00184
+  },
+  "NASDAQCOM touche 7 j": {
+   "n": 1648,
+   "delta": 0.00081
+  },
+  "NASDAQCOM touche 90 j": {
+   "n": 1552,
+   "delta": 0.00266
+  },
+  "NIKKEI225 date 30 j": {
+   "n": 1616,
+   "delta": 0.00243
+  },
+  "NIKKEI225 date 7 j": {
+   "n": 1640,
+   "delta": 0.00183
+  },
+  "NIKKEI225 date 90 j": {
+   "n": 1544,
+   "delta": 0.00204
+  },
+  "NIKKEI225 touche 30 j": {
+   "n": 1616,
+   "delta": 0.00485
+  },
+  "NIKKEI225 touche 7 j": {
+   "n": 1640,
+   "delta": 0.00293
+  },
+  "NIKKEI225 touche 90 j": {
+   "n": 1544,
+   "delta": 0.00334
+  }
+ },
+ "detail_A2": {
+  "BCH-USD touche_seance 30 j": {
+   "n": 2264,
+   "delta": 0.00865
+  },
+  "BCH-USD touche_seance 7 j": {
+   "n": 2296,
+   "delta": 0.00604
+  },
+  "BCH-USD touche_seance 90 j": {
+   "n": 2168,
+   "delta": 0.00675
+  },
+  "BTC-USD touche_seance 30 j": {
+   "n": 2256,
+   "delta": 0.00174
+  },
+  "BTC-USD touche_seance 7 j": {
+   "n": 2296,
+   "delta": 0.00355
+  },
+  "BTC-USD touche_seance 90 j": {
+   "n": 2160,
+   "delta": -0.00078
+  },
+  "ETH-USD touche_seance 30 j": {
+   "n": 2264,
+   "delta": 0.00635
+  },
+  "ETH-USD touche_seance 7 j": {
+   "n": 2296,
+   "delta": 0.00248
+  },
+  "ETH-USD touche_seance 90 j": {
+   "n": 2168,
+   "delta": 0.00859
+  },
+  "LTC-USD touche_seance 30 j": {
+   "n": 2264,
+   "delta": 0.00264
+  },
+  "LTC-USD touche_seance 7 j": {
+   "n": 2296,
+   "delta": 0.00196
+  },
+  "LTC-USD touche_seance 90 j": {
+   "n": 2168,
+   "delta": -0.00146
+  }
+ },
+ "duree_s": 16
+}
