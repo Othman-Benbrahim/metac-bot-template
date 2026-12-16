@@ -1,0 +1,345 @@
+{
+ "candidats": [
+  "PER@11",
+  "CTR@11",
+  "INC@11",
+  "TRC@11",
+  "POL@1"
+ ],
+ "contre_candidate": [
+  "INC@11",
+  "POL@1"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 11,
+   "intensite": "f",
+   "fait": "Le seuil de nomination en vigueur dans le bassin Sud-Pacifique (vents de 34 nœuds / 65 km/h, galerne sur au moins la moitié du pourtour) fixe la limite qui sépare une dépression tropicale d'un cyclone nommé ; RSMC Nadi ne nomme qu'au franchissement de ce seuil, ce qui exclut la nomination en dessous.",
+   "objet": "seuil de nomination des cyclones tropicaux dans la zone RSMC Nadi",
+   "source": "Wikipédia — 2026–27 South Pacific cyclone season (révision du 2026-12-16) ; WeatherOrbit — South Pacific cyclone categories and warnings explained (2026-12-14)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391806938",
+   "date_consultation": "2026-12-16",
+   "classe_source": "contemporain",
+   "contre_observation": "Aucune : le seuil est appliqué sans exception dans les faits rapportés (TD03F reste « tropical depression » tant qu'elle n'atteint pas 34 nœuds).",
+   "portee": "aucune",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "une encyclopédie de saison et un article explicatif météorologique distinct : deux producteurs séparés rapportant la même règle de nomination"
+   },
+   "passage": [
+    {
+     "localisation": "Wikipédia, section Storm names",
+     "relation": "soutient",
+     "extrait": "a tropical depression is judged to have reached tropical cyclone intensity should it reach winds of 65 km/h (40 mph) and it is evident that gales are occurring at least halfway around the centre"
+    },
+    {
+     "localisation": "WeatherOrbit, section catégories",
+     "relation": "soutient",
+     "extrait": "The storm gets a name only when it reaches Category 1."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une règle de seuil retire l'option « nommer » tant que la vitesse soutenue reste sous 34 nœuds ; la levée du seuil (atteinte des 34 nœuds) change ce que fait le centre responsable",
+    "support": {
+     "type": "loi",
+     "reference": "critères de nomination du RSMC Nadi (échelle australienne, catégorie 1 = 34 nœuds)",
+     "disponible_le": "2026-12-14"
+    },
+    "attendu": "un système sous 34 nœuds reste désigné par un numéro (ex. 03F) et n'est pas nommé",
+    "contredirait": "un système nommé alors que ses vents soutenus restent sous 34 nœuds"
+   },
+   "option": {
+    "acteur": "RSMC Nadi",
+    "avant": "suivre le système comme dépression tropicale numérotée",
+    "apres": "nommer le système et émettre des avis de cyclone tropical"
+   },
+   "a6": "CONTRAINTE@11 : HIÉRARCHIE → (le seuil ne crée aucun rang, il borne l'accès à la nomination) ; INCERTITUDE → (le seuil réduit l'éventail des désignations, il n'ajoute pas d'aléa) ; POLARITÉ → (aucun champ à deux pôles n'est organisé par le seuil) ; SEUIL → (le franchissement des 34 nœuds est l'événement SEU@11 lui-même, non une contrainte distincte) ; TRACE·MÉMOIRE → (la règle est un critère courant, pas un résidu de chemin)"
+  },
+  {
+   "carte": "INC",
+   "strate": 11,
+   "intensite": "f",
+   "fait": "Les prévisionnistes tiennent explicitement des scénarios concurrents sur l'évolution de TD03F/Yani et sur l'activité à venir : risque « HIGH » de développement en cyclone du 13 au 15 décembre, puis incertitude sur la trajectoire (« uncertainty regarding its path ») et sur un éventuel virage est ou ouest en affaiblissement ; le CPC donne 20-40 % de chances d'activité accrue aux semaines 2-3 « although exact timing is more uncertain ».",
+   "objet": "évolution de TD03F/Yani et activité cyclonique de fin décembre dans la zone RSMC Nadi",
+   "source": "MetService — Tropical Cyclone Activity (bulletin au 2026-12-12) ; Fiji Sun — Fiji could face up to three cyclones this season (2026-12-14) ; CPC — Global Tropical Hazards Outlook",
+   "source_url": "https://metservice.com/warnings/tropical-cyclone-activity?tab=real-time",
+   "date_consultation": "2026-12-16",
+   "classe_source": "contemporain",
+   "contre_observation": "Le CPC note que les prévisions dynamiques de l'indice MJO ne montrent pas d'activité cohérente dans les prochaines semaines, ce qui réduit l'éventail des scénarios sans le trancher.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "MetService (Nouvelle-Zélande), Fiji Sun (presse fidjienne) et CPC (NOAA) : trois producteurs distincts rapportant chacun l'indétermination"
+   },
+   "passage": [
+    {
+     "localisation": "MetService, Outlook to 12:00 15 Dec 2026 UTC",
+     "relation": "soutient",
+     "extrait": "On Monday and Tuesday the low is expected to still be slow-moving with uncertainty regarding its path."
+    },
+    {
+     "localisation": "Fiji Sun, 2026-12-14",
+     "relation": "soutient",
+     "extrait": "Mr Singh said the cyclone could turn east or west as it weakened."
+    },
+    {
+     "localisation": "CPC, Global Tropical Hazards Outlook",
+     "relation": "soutient",
+     "extrait": "Heightened TC activity is favored to continue into weeks 2 and 3 given the strong El Nino conditions, although exact timing is more uncertain"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs états futurs restent possibles et cette indétermination organise les conduites des prévisionnistes (bulletins de risque, scénarios de trajectoire concurrents, fourchettes de probabilité)",
+    "support": {
+     "type": "donnee",
+     "reference": "bulletins de potentiel cyclonique MetService et Global Tropical Hazards Outlook du CPC",
+     "disponible_le": "2026-12-14"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée : risque chiffré, scénarios alternatifs, avertissements maintenus",
+    "contredirait": "des conduites identiques quelle que soit l'issue, ou une issue déjà connue des acteurs"
+   },
+   "option": {
+    "acteur": "RSMC Nadi / MetService",
+    "avant": "maintenir des avertissements et des fourchettes de risque",
+    "apres": "trancher la trajectoire et l'intensité de Yani"
+   },
+   "a6": "INCERTITUDE@11 : CTR → (le seuil de nomination borne l'option, il ne crée pas l'indétermination) ; EME → (aucune structure organisée n'apparaît encore des interactions locales)"
+  },
+  {
+   "carte": "TRC",
+   "strate": 11,
+   "intensite": "f",
+   "fait": "L'état présent de Xavier dépend de son chemin : dissipé le 8 décembre, il est réinitié en perturbation tropicale par le FMS le 14 décembre, après une reformation en catégorie 1 le 4 décembre « despite El Niño conditions » ; le même nom et le même historique continuent d'orienter le suivi.",
+   "objet": "Xavier (ex-cyclone reformé puis réinitié)",
+   "source": "Wikipédia — 2026–27 South Pacific cyclone season (révision du 2026-12-16) ; Pravda Report — Tropical Cyclone Xavier reforms north of Fiji despite El Niño conditions (2026-12-05)",
+   "source_url": "https://en.wikipedia.org/w/index.php?oldid=1391806938",
+   "date_consultation": "2026-12-16",
+   "classe_source": "contemporain",
+   "contre_observation": "La reformation est attribuée par le FMS à la chaleur de surface de la mer (« sufficient sea surface heat content »), c'est-à-dire à des forces présentes, ce qui affaiblit la lecture par le chemin.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "une encyclopédie de saison et un article de presse distinct rapportant la déclaration du FMS : deux producteurs séparés"
+   },
+   "passage": [
+    {
+     "localisation": "Wikipédia, section Severe Tropical Cyclone Xavier",
+     "relation": "soutient",
+     "extrait": "On 14 December, the FMS reinitiated advisories on Xavier as a tropical disturbance."
+    },
+    {
+     "localisation": "Pravda Report, 2026-12-05",
+     "relation": "soutient",
+     "extrait": "Tropical Cyclone Xavier has reformed as a category 1 system north of Fiji waters, near the Tuvalu group, marking a rare meteorological event"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un résidu du passé (le nom et l'historique de Xavier) continue d'agir : le système est suivi et nommé à nouveau selon son chemin antérieur, non comme un système neuf",
+    "support": {
+     "type": "cas",
+     "reference": "reformation de Xavier (novembre-décembre 2026) documentée par le FMS",
+     "disponible_le": "2026-12-14"
+    },
+    "attendu": "un trait présent inexplicable par les seules forces actuelles et expliqué par un événement passé daté",
+    "contredirait": "un état entièrement expliqué par les forces présentes"
+   },
+   "option": {
+    "acteur": "FMS",
+    "avant": "traiter le système comme une perturbation neuve",
+    "apres": "réinitier les avis sous le nom Xavier"
+   },
+   "a6": "TRACE·MÉMOIRE@11 : CTR → (le seuil de nomination borne l'option, il n'explique pas la persistance du nom) ; PER → (aucun retour régulier daté n'est constaté) ; SEU → (le franchissement de 34 nœuds est l'événement, pas la mémoire du chemin) ; TRA → (aucune déformation continue avec quantité conservée n'est décrite)"
+  }
+ ],
+ "liaisons": [
+  "CTR@11 appui INC@11",
+  "TRC@11 appui CTR@11"
+ ],
+ "preuves_liaisons": [
+  "Le seuil de nomination (34 nœuds) est le cadre dans lequel les prévisionnistes évaluent le risque « HIGH » de développement de TD03F en cyclone du 13 au 15 décembre (MetService, 2026-12-12) : la contrainte borne l'issue incertaine.",
+  "La réinitiation des avis sur Xavier le 14 décembre (Wikipédia, révision du 2026-12-16) se fait sous le régime du seuil de nomination : le nom persiste parce que le système est jugé pouvoir atteindre 34 nœuds."
+ ],
+ "questions": [
+  {
+   "question": "Yani est-il encore classé cyclone tropical (catégorie 1 ou plus, ≥ 34 nœuds) par RSMC Nadi à un moment valide entre le 24 et le 26 décembre 2026 ?",
+   "si_oui": "CTR@11",
+   "si_non": "indetermine",
+   "resolution": "avis RSMC Nadi (met.gov.fj/warnings) et enregistrement de la saison 2026–27 sur Wikipédia pour les 24-26 décembre 2026",
+   "justification": {
+    "oui": "un avis valide dans la fenêtre classant Yani cyclone tropical confirme que le seuil de nomination est franchi et que l'événement SEU@11 apparaît",
+    "non": "l'absence d'avis de cyclone tropical dans la fenêtre ne désigne aucune autre carte de l'état"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Un nouveau système est-il nommé par RSMC Nadi dans la zone entre le 24 et le 26 décembre 2026 (nom suivant de la liste Fiji, après Yani) ?",
+   "si_oui": "CTR@11",
+   "si_non": "indetermine",
+   "resolution": "enregistrement de la saison 2026–27 sur Wikipédia et avis RSMC Nadi pour les 24-26 décembre 2026",
+   "justification": {
+    "oui": "une nomination dans la fenêtre établit le franchissement du seuil de 34 nœuds et l'apparition de l'événement",
+    "non": "aucune nomination ne désigne aucune autre carte de l'état"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "PER@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "PER@11": "non_cherchee",
+  "POL@1": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-16 | 10 jours] CONTRAINTE@11[f] + INCERTITUDE@11[f] + TRACE·MÉMOIRE@11[f]",
+ "disponible_le": "2026-12-16",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@11"
+   ],
+   "requete": "South Pacific cyclone season December named storms timing 2026-27 RSMC Nadi",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@11",
+    "CTR@11"
+   ],
+   "requete": "South Pacific December cyclone activity MJO phase suppression vs seasonal calendar",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PER@11"
+   ],
+   "requete": "South Pacific quiet December no named cyclone despite active season",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "RSMC Nadi 5-day tropical cyclone outlook formation likelihood December 2026",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@11",
+    "INC@11"
+   ],
+   "requete": "South Pacific cyclone formation probability outlook vs MJO uncertainty December 2026",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "South Pacific tropical depression fails to reach 34 knots December 2026",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@11"
+   ],
+   "requete": "MJO phase 2 South Pacific suppressed convection December 2026 forecast",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@11",
+    "TRC@11"
+   ],
+   "requete": "South Pacific disturbance 34 knot threshold naming December 2026",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@11"
+   ],
+   "requete": "El Nino South Pacific December cyclone burst despite MJO suppression",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@11"
+   ],
+   "requete": "Tropical Cyclone Yani weakening forecast 16-18 December 2026 RSMC Nadi",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@11",
+    "POL@1"
+   ],
+   "requete": "South Pacific cyclone reformation after weakening December 2026 Xavier Yani",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@1"
+   ],
+   "requete": "South Pacific cyclone naming threshold 34 knots category 1 December 2026",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@11 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si, à un moment quelconque entre 00:00 UTC le 24 décembre 2026 et 23:59 UTC le 26 décembre 2026, un cyclone tropical nommé (catégorie 1 ou plus sur l'échelle australienne, vents soutenus 10 min ≥ 34 nœuds) est localisé dans la zone de responsabilité de RSMC Nadi (0°–25°S, 160°E–120°W, plus la partie sud de 25°S suivie par TCWC Wellington), selon les avis du centre responsable valides dans la fenêtre.",
+   "source_resolution": {
+    "emetteur": "RSMC Nadi (Fiji Meteorological Service) et TCWC Wellington",
+    "document": "Avis et avertissements RSMC Nadi (https://www.met.gov.fj/warnings) et enregistrement de la saison 2026-27 sur Wikipédia (https://en.wikipedia.org/wiki/2026%E2%80%9327_South_Pacific_cyclone_season)",
+    "regle_ambiguite": "En cas de conflit entre sources sur la classification d'un système comme cyclone tropical dans la zone pendant la fenêtre, les avis de RSMC Nadi prévalent ; un système désigné seulement par un numéro (ex. 04F, 04P) ne compte pas s'il n'a pas reçu de nom."
+   },
+   "vue_exterieure": {
+    "frequence": 0.22736827541041926,
+    "classe_de_reference": "saisons cycloniques du Pacifique Sud (RSMC Nadi) comportant au moins un cyclone tropical nommé présent dans la zone de responsabilité de RSMC Nadi pendant la fenêtre du 24 au 26 décembre",
+    "source": "archive RSMC Nadi (séries 1969-70 à 2007-08, 291 cyclones, 39 saisons) et climatologie CSU/NIWA du bassin ; [R1], [R2], [R3]",
+    "periode": "1969-2026",
+    "disponible_le": "2026-12-16",
+    "classe_alternative": null,
+    "motif_sans_alternative": "La classe de référence imposée est déjà la plus proche du critère de résolution ; aucune autre classe honnête n'est disponible dans les sources fournies.",
+    "ecart_critere": "La classe de référence compte les saisons où un cyclone tropical nommé est présent dans la zone RSMC Nadi pendant la fenêtre du 24 au 26 décembre, ce qui correspond exactement au critère de résolution (présence d'un cyclone tropical nommé dans la zone à un moment quelconque de la fenêtre). La seule différence est que la question porte sur la fenêtre du 16 au 26 décembre 2026 (10 jours), tandis que la classe de référence est définie sur 3 jours (24-26 décembre) ; la mise à l'échelle ajuste légèrement à la hausse pour les 7 jours supplémentaires."
+   }
+  }
+ ],
+ "_reparations": [
+  "rejet ajouté pour PER@11 (candidate sans motif)",
+  "rejet ajouté pour POL@1 (candidate sans motif)"
+ ]
+}
