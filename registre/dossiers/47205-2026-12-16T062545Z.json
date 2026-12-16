@@ -1,0 +1,292 @@
+{
+ "candidats": [
+  "HIE@8",
+  "INC@8",
+  "POL@13",
+  "HIE@13"
+ ],
+ "contre_candidate": [
+  "INC@8",
+  "POL@13"
+ ],
+ "mots": [
+  {
+   "carte": "HIE",
+   "strate": 8,
+   "intensite": "f",
+   "fait": "Le 28 novembre 2026, Trump déclare sur Truth Social que le Chairman de la SEC Paul Atkins « will soon be making that term mandatory » (le terme « super intelligence »), présentant la SEC comme l'exécutant de sa préférence terminologique ; l'Executive Order 14434 du 29 septembre 2026 impose déjà aux agences de l'exécutif d'utiliser « Super Intelligence »/« SI » à la place de « Artificial Intelligence »/« AI » dans leurs documents non statutaires.",
+   "objet": "relation Président – SEC (Atkins) sur la terminologie des dépôts",
+   "source": "The Hill (2026-11-28) ; Executive Order 14434, White House (2026-09-29)",
+   "source_url": "https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term",
+   "date_consultation": "2026-12-16",
+   "classe_source": "contemporain",
+   "contre_observation": "La SEC n'a annoncé aucune règle ni guidance et n'a pas répondu aux sollicitations ; l'ordre exécutif ne lie que les agences fédérales et n'impose rien aux sociétés cotées, de sorte que la préséance revendiquée n'est suivie d'aucun acte de validation ou d'arbitrage effectif.",
+   "portee": "substantielle",
+   "force_initiale": "F",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un média (The Hill) rapportant la déclaration présidentielle et le texte primaire de la Maison-Blanche (EO 14434) : deux producteurs distincts, aucun ne reprenant l'autre"
+   },
+   "passage": [
+    {
+     "localisation": "The Hill, 1er paragraphe",
+     "relation": "soutient",
+     "extrait": "our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory"
+    },
+    {
+     "localisation": "EO 14434, Sec. 2(a)",
+     "relation": "soutient",
+     "extrait": "executive departments and agencies (agencies) shall use “Super Intelligence” and “SI” in place of “Artificial Intelligence” and “AI”"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une position (Président) prescrit à une position subordonnée (Chairman de la SEC) un usage terminologique, et l'ordre exécutif fixe une préséance de vocabulaire dans l'exécutif",
+    "support": {
+     "type": "loi",
+     "reference": "Executive Order 14434, « Inaugurating the Era of Super Intelligence », 91 Fed. Reg. 63129 (2026-10-02)",
+     "disponible_le": "2026-10-02"
+    },
+    "attendu": "un arbitrage ou une validation de la position supérieure effectivement suivi par la position inférieure",
+    "contredirait": "un arbitrage ignoré sans conséquence, ou un ordre circulaire"
+   },
+   "option": {
+    "acteur": "SEC (Atkins)",
+    "avant": "employer « AI » dans ses documents et priorités d'examen sans contrainte de vocabulaire",
+    "apres": "devoir aligner son vocabulaire sur « SI » sous la pression publique du Président, sans base réglementaire pour l'imposer aux émetteurs"
+   },
+   "a6": "HIÉRARCHIE@8 : CTR → (l'ordre exécutif et la déclaration présidentielle sont des normes/consignes, pas un rang de positions ; la carte lue est la préséance, non la règle) ; PRO → (aucun rapport de grandeurs en jeu) ; REC → (aucune clause de réciprocité) ; RES → (aucun réseau de citations de jurisprudence)"
+  },
+  {
+   "carte": "HIE",
+   "strate": 13,
+   "intensite": "f",
+   "fait": "Le 28 novembre 2026, Trump, sur Truth Social, somme publiquement le Chairman de la SEC Paul Atkins de rendre le terme « super intelligence » obligatoire (« our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory »), après avoir critiqué Fox News et le Wall Street Journal pour leur usage de « AI » ; l'Executive Order 14434 du 29 septembre 2026 avait déjà imposé ce vocabulaire aux agences de l'exécutif.",
+   "objet": "discipline de l'exécutif sur la terminologie (Président → SEC)",
+   "source": "The Hill (2026-11-28) ; Bloomberg (2026-11-28)",
+   "source_url": "https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term",
+   "date_consultation": "2026-12-16",
+   "classe_source": "contemporain",
+   "contre_observation": "La SEC n'a ni confirmé ni démenti, n'a publié aucune règle et n'a pas répondu aux questions de presse ; Atkins, dans ses remarques du 9 novembre 2026, précise que ses vues « are my own as Chairman and do not necessarily reflect those of the Commission », ce qui affaiblit la lecture d'une consigne suivie.",
+   "portee": "substantielle",
+   "force_initiale": "F",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "The Hill et Bloomberg, deux rédactions distinctes rapportant le même post Truth Social : deux producteurs séparés"
+   },
+   "passage": [
+    {
+     "localisation": "The Hill, 1er paragraphe",
+     "relation": "soutient",
+     "extrait": "our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory"
+    },
+    {
+     "localisation": "Bloomberg, 1er paragraphe",
+     "relation": "soutient",
+     "extrait": "Donald Trump said the Securities and Exchange Commission is planning to make it mandatory to use the term “super intelligence”"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "l'exécutif fixe une consigne de vocabulaire à une agence et attend qu'elle s'y conforme, la déclaration publique valant mise en demeure",
+    "support": {
+     "type": "texte",
+     "reference": "Executive Order 14434 (2026-09-29) et post Truth Social du Président (2026-11-28)",
+     "disponible_le": "2026-11-28"
+    },
+    "attendu": "la consigne de l'exécutif s'impose à l'agence et se traduit par un acte de conformité",
+    "contredirait": "une consigne publiquement ignorée par l'agence sans conséquence"
+   },
+   "option": {
+    "acteur": "Président",
+    "avant": "obtenir le changement de terme par l'ordre exécutif, limité aux agences",
+    "apres": "revendiquer publiquement l'extension du terme aux dépôts via la SEC, sans instrument juridique identifié"
+   },
+   "a6": "HIÉRARCHIE@13 : CTR → (la consigne de vocabulaire est une règle, pas un ordre de préséance entre positions) ; SEU → (aucune bascule institutionnelle irréversible : pas de démission, de censure ni d'alternance)"
+  }
+ ],
+ "liaisons": [
+  "HIE@13 transfert HIE@8"
+ ],
+ "preuves_liaisons": [
+  "Le 28 novembre 2026, la déclaration présidentielle (HIE@13) vise explicitement le Chairman de la SEC et son pouvoir de rendre le terme obligatoire dans les dépôts, ce qui porte la préséance revendiquée sur le terrain réglementaire de la strate 8 (The Hill, 2026-11-28)."
+ ],
+ "questions": [
+  {
+   "question": "La SEC a-t-elle publié, avant le 7 janvier 2027, un avis de proposition de règle, une guidance du personnel ou une déclaration du Chairman annonçant l'examen d'une exigence d'employer « super intelligence »/« SI » dans au moins un type de dépôt ?",
+   "si_oui": "HIE@8",
+   "si_non": "indetermine",
+   "resolution": "registre des rulemakings et page « Staff Guidance » de sec.gov, ainsi que les discours et déclarations d'Atkins publiés entre le 2026-12-16 et le 2027-01-07",
+   "justification": {
+    "oui": "un acte public de la SEC examinant ou proposant une telle exigence confirmerait que la préséance revendiquée par l'exécutif s'est effectivement traduite en acte réglementaire",
+    "non": "l'absence de tout acte public laisserait la revendication présidentielle sans suite institutionnelle, sans pour autant établir une autre structure"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "La SEC a-t-elle répondu publiquement aux questions de presse sur la déclaration de Trump du 28 novembre 2026 avant le 7 janvier 2027 ?",
+   "si_oui": "HIE@8",
+   "si_non": "indetermine",
+   "resolution": "communiqués, déclarations ou réponses de presse de la SEC (sec.gov, dépêches) entre le 2026-12-16 et le 2027-01-07",
+   "justification": {
+    "oui": "une réponse officielle de la SEC sur le fond confirmerait qu'elle se saisit de la consigne présidentielle",
+    "non": "le silence prolongé ne désigne aucune carte de l'état"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "INC@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "INC@8": "non_cherchee",
+  "POL@13": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-16 | 22 jours] HIÉRARCHIE@8[f] + HIÉRARCHIE@13[f]",
+ "disponible_le": "2026-12-16",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@8"
+   ],
+   "requete": "Trump Truth Social SEC Atkins mandatory super intelligence term November 2026",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@8",
+    "INC@8"
+   ],
+   "requete": "SEC response to Trump super intelligence post unclear authority December 2026",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@8"
+   ],
+   "requete": "SEC independence Atkins principles-based disclosure materiality September 2026",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@8"
+   ],
+   "requete": "SEC how could mandate super intelligence rulemaking guidance scrutiny filings",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@8",
+    "HIE@8"
+   ],
+   "requete": "SEC formal rulemaking versus staff guidance super intelligence term",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@8"
+   ],
+   "requete": "SEC no comment White House no details super intelligence rule November 2026",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@13"
+   ],
+   "requete": "Executive Order 14434 super intelligence agencies terminology September 2026",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@13",
+    "HIE@13"
+   ],
+   "requete": "executive order binds agencies not private companies SEC filing requirement",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@13"
+   ],
+   "requete": "executive order does not rewrite statutes regulations private companies super intelligence",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@13"
+   ],
+   "requete": "President Trump pressure SEC chairman Atkins super intelligence mandate November 2026",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@13",
+    "POL@13"
+   ],
+   "requete": "presidential statement versus executive order SEC super intelligence term",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@13"
+   ],
+   "requete": "SEC chairman Atkins no requirement super intelligence remarks November 2026",
+   "executee": true,
+   "date_execution": "2026-12-16"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@8 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si, avant le 7 janvier 2027, la SEC ou son Chairman déclare publiquement développer, examiner ou envisager une politique, proposition ou demande de commentaire public imposant « super intelligence » ou « SI » à la place de « artificial intelligence »/« AI » dans au moins un type de dépôt SEC.",
+   "source_resolution": {
+    "emetteur": "Securities and Exchange Commission (Commission, Chairman Paul S. Atkins, Division of Corporation Finance)",
+    "document": "Déclarations publiques sur sec.gov, communiqués, discours, et documents de rulemaking au Federal Register (PRORULE)",
+    "regle_ambiguite": "Seules comptent les déclarations explicites de la SEC ou de son Chairman ; les commentaires de tiers, règles sans rapport terminologique et déclarations générales sur l'IA ne comptent pas."
+   },
+   "vue_exterieure": {
+    "frequence": 0.0005,
+    "classe_de_reference": "déclarations publiques de la SEC ou de son Chairman indiquant qu'ils développent, examinent ou envisagent une politique, proposition ou demande de commentaire public visant à imposer l'emploi du terme « super intelligence » ou « SI » à la place de « artificial intelligence » ou « AI » dans au moins un type de dépôt SEC",
+    "source": "Federal Register (PRORULE, recherche « super intelligence ») et sec.gov (déclarations du Chairman), période 2015-2026",
+    "periode": "2015-2026",
+    "disponible_le": "2026-12-16",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine n'est fournie ; la classe de référence imposée ne permet aucun comptage honnête (0 cas sur 11 ans), d'où une fréquence quasi nulle plutôt que null.",
+    "ecart_critere": "identique : la classe de référence reprend exactement le critère de résolution (déclaration publique SEC/Chairman envisageant d'imposer « super intelligence »/« SI » dans au moins un type de dépôt SEC)."
+   }
+  }
+ ],
+ "_reparations": [
+  "rejet ajouté pour INC@8 (candidate sans motif)",
+  "rejet ajouté pour POL@13 (candidate sans motif)"
+ ]
+}
