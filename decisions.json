@@ -337,6 +337,14 @@
    "etat": "fait",
    "fait": "collecte_ilostat.py (API rplumber de l'OIT, CC BY 4.0 ; taux de chômage total 15+ et jeunes 15-24, deux sexes ; annuel modélisé UNE_DEAP, trimestriel et mensuel nationaux UNE_DEA1) → registre/ilostat.csv ; adaptateur « ilostat:<A|Q|M>:<total|jeunes>:<ISO3> » ; tâche hebdomadaire (jeudi 22 h 53) ; rythme 7 j ; tests ; premier lancement 16/12 réussi : annuel 218 pays et 88 agrégats régionaux (codes X01…), trimestriel 71 pays, mensuel 40 pays (France jusqu'à octobre 2026), 61 604 lignes",
    "reste": "rien (série disponible pour les micro-hypothèses et les bancs ; aucune entrée du bot sans banc préenregistré)"
+  },
+  {
+   "date": "2026-12-16",
+   "sujet": "Piste : parcours de la carte façon Prospector (outils find / expand / connect et porte de vérification) pour le bot",
+   "source": "lecture de lamm-mit/Prospector ; remarque de l'auteur, 16/12 13 h 34 (« les deux projets sont liés »)",
+   "etat": "attente",
+   "fait": "note de lecture dans le projet (claude/veille-2026-12-16-prospector-arbre.md)",
+   "reste": "si l'auteur le veut : préenregistrement d'un banc sur questions résolues (bot avec et sans parcours de la carte, même modèle), puis construction"
   }
  ]
 }
