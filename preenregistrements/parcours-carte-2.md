@@ -1,6 +1,6 @@
 # Préenregistrement : parcours OBLIGATOIRE de la carte, sur toutes les questions résolues de ForecastBench (2026-12-16)
 
-Statut : PROPOSÉ à l'auteur le 2026-12-16, avant tout calcul. Fait suite à preenregistrements/parcours-carte.md
+Statut : VALIDÉ par l'auteur le 2026-12-16 à 14 h 03 (« Oui »), avant tout calcul. Une seule passe. Fait suite à preenregistrements/parcours-carte.md
 (A1 ne gagne pas, δ −0,0086 [−0,0257 ; +0,0086] ; le modèle n'avait ouvert la carte que sur une petite part des
 questions). Accord de l'auteur pour le rédiger à 14 h 01. C'est un NOUVEL essai, pas une reprise du premier : le premier
 verdict reste tel quel.
@@ -64,3 +64,11 @@ Si les cinq contrôles passent, le verdict est celui du critère, sans autre vé
 
 Programme prévu : mise_au_point/parcours_carte_2.py (reprend les outils du premier) ; travail GitHub Actions ; résultat :
 registre/parcours-carte-2.json. Une seule passe.
+
+## Précisions techniques (écrites après la validation, AVANT tout appel au modèle)
+- Tirage sous le plafond : chaque groupe (marché, séries) mélangé avec la graine, puis la même part de chaque groupe
+  (plafond / coût estimé total) est gardée. Calculé avant tout appel : 670 questions jouées sur 2 487 (coût estimé
+  3,00 $). Puissance attendue : un écart d'environ 0,02.
+- Refus d'une réponse précoce : si le modèle donne PROBABILITE sans avoir appelé developper ou relier, le programme
+  renvoie une consigne qui exige un appel (au plus 2 fois) ; ensuite sa réponse est prise telle quelle.
+- Lancement par GitHub Actions (banc_parcours_carte_2), 6 questions en parallèle, comme le premier essai.

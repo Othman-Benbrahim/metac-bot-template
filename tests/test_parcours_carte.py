@@ -57,3 +57,20 @@ def test_bras_a1_boucle_et_porte(tmp_path):
     reponses = iter(["PROBABILITE: 0.4\nCHAINE: t#r0", "PROBABILITE: 0.45\nCHAINE: t#r0"])
     r = pc.bras_a1(lambda msg: next(reponses), C, {"question": "Will inflation rise?"})
     assert r["p"] == 0.45 and not r["porte"] and r["relance"]
+
+
+def test_second_essai_parcours_obligatoire(tmp_path):
+    import parcours_carte_2 as pc2
+    C = carte(tmp_path)
+    reponses = iter(["PROBABILITE: 0.5\nCHAINE: x", 'OUTIL: trouver("inflation")', 'OUTIL: developper("t:infl")',
+                     "PROBABILITE: 0.3\nCHAINE: t#r1"])
+    r = pc2.bras_a1(lambda msg: next(reponses), C, {"question": "Will inflation rise?"})
+    assert r["rappels"] == 1 and r["parcouru"] and r["porte"] and r["p"] == 0.3
+
+
+def test_second_essai_tirage_proportionnel():
+    import parcours_carte_2 as pc2
+    Q = [{"type": "marche", "question": "q" * 2000} for _ in range(3000)] + \
+        [{"type": "serie", "question": "q" * 2000} for _ in range(3000)]
+    ch, cout = pc2.tirage(Q)
+    assert cout <= 3.0 and abs(sum(q["type"] == "marche" for q in ch) - sum(q["type"] == "serie" for q in ch)) <= 1

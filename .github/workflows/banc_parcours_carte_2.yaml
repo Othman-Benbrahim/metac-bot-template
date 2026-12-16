@@ -1,0 +1,39 @@
+name: Banc parcours de la carte 2
+
+# 2026-12-16 : essai préenregistré (preenregistrements/parcours-carte-2.md, validé par l auteur à 14 h 03). Une seule
+# passe, lancée à la main. Modèle gpt-oss-120b sur OVH AI Endpoints, plafond 3 $. Questions de marché ForecastBench
+# résolues (aucune donnée Metaculus, jamais la cote). Rien n'est posté.
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: banc-parcours-carte-2
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  banc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+      - run: uv sync --locked
+      - name: Passe unique
+        run: uv run python -u mise_au_point/parcours_carte_2.py
+        env:
+          OVH_AI_ENDPOINTS_ACCESS_TOKEN: ${{ secrets.OVH_AI_ENDPOINTS_ACCESS_TOKEN }}
+      - name: Enregistrer le résultat
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add registre/parcours-carte-2.json registre/parcours-carte-2-episodes.jsonl
+          git commit -m "Banc parcours de la carte : second essai, passe unique" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 10; done
