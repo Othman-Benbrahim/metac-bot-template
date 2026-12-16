@@ -1,0 +1,705 @@
+{
+ "elections-amerique-latine:regles": {
+  "nom": "Electoral rules",
+  "elements": [
+   "electoral laws",
+   "primaries",
+   "thresholds and voting systems",
+   "calendar"
+  ]
+ },
+ "elections-amerique-latine:scrutins": {
+  "nom": "Elections and primaries",
+  "elements": [
+   "presidential and legislative elections",
+   "mandatory primaries (e.g., PASO in Argentina)",
+   "voter participation"
+  ]
+ },
+ "energie-mondiale:chimie_combustion": {
+  "nom": "Combustion chemistry",
+  "elements": [
+   "carbon emissions",
+   "fuel sulfur",
+   "methane leaks"
+  ]
+ },
+ "energie-mondiale:climat": {
+  "nom": "Climate and seasons",
+  "elements": [
+   "cold or mild winters",
+   "hurricanes in the Gulf of Mexico",
+   "heat waves"
+  ]
+ },
+ "energie-mondiale:climat_regime": {
+  "nom": "Long‑term climate regime",
+  "elements": [
+   "average warming",
+   "milder winters, hotter summers",
+   "frequency of extremes"
+  ]
+ },
+ "energie-mondiale:conflits": {
+  "nom": "Conflicts and supply security",
+  "elements": [
+   "wars affecting producers or routes",
+   "attacks on infrastructure",
+   "ship seizures"
+  ]
+ },
+ "energie-mondiale:decisions": {
+  "nom": "Decisions and conventions",
+  "elements": [
+   "OPEC+ quotas",
+   "sanctions and price caps",
+   "strategic reserve sales",
+   "taxes and subsidies"
+  ]
+ },
+ "energie-mondiale:demande": {
+  "nom": "Demand",
+  "elements": [
+   "China",
+   "India",
+   "OECD countries",
+   "seasonal (summer driving, winter heating)",
+   "economic activity"
+  ]
+ },
+ "energie-mondiale:nucleaire_civil": {
+  "nom": "Civil nuclear",
+  "elements": [
+   "nuclear power plants",
+   "reactor availability",
+   "fuel (uranium)",
+   "shutdown or restart decisions"
+  ]
+ },
+ "energie-mondiale:prix": {
+  "nom": "Prices and markets",
+  "elements": [
+   "Brent",
+   "WTI",
+   "gas prices (Europe, Asia)",
+   "futures contracts",
+   "fund positions",
+   "dollar"
+  ]
+ },
+ "energie-mondiale:production": {
+  "nom": "Production",
+  "elements": [
+   "OPEC+ countries and quotas",
+   "U.S. shale oil",
+   "Russia",
+   "unused capacity (mainly Gulf)"
+  ]
+ },
+ "energie-mondiale:raffinage": {
+  "nom": "Refining",
+  "elements": [
+   "refining capacity",
+   "margins",
+   "shutdowns (incidents, maintenance, drone attacks)"
+  ]
+ },
+ "energie-mondiale:recits": {
+  "nom": "Narratives and expectations",
+  "elements": [
+   "producer statements",
+   "agency forecasts",
+   "media coverage",
+   "market sentiment"
+  ]
+ },
+ "energie-mondiale:stocks": {
+  "nom": "Stocks",
+  "elements": [
+   "commercial inventories",
+   "strategic reserves (U.S. and others)",
+   "floating storage"
+  ]
+ },
+ "energie-mondiale:transport": {
+  "nom": "Transport",
+  "elements": [
+   "straits (Hormuz, Bab‑el‑Mandeb, Malacca)",
+   "Suez Canal",
+   "pipelines",
+   "LNG carriers",
+   "freight"
+  ]
+ },
+ "environnement-dechets:biodiversite": {
+  "nom": "Biodiversity",
+  "elements": [
+   "nature and biodiversity (see biodiversity‑soil sheet)"
+  ]
+ },
+ "environnement-dechets:climat_politique": {
+  "nom": "Emissions and climate agreements",
+  "elements": [
+   "record global GHG emissions in 2024 (+2.3%); projected 2.8 °C warming by 2100 under current policies, 2.3‑2.5 °C if national pledges are met (UNEP, 2025)",
+   "COP30 in Belém (closed 22 Nov 2025) – no fossil‑fuel phase‑out roadmap; call to triple adaptation finance by 2035 (Carbon Brief)"
+  ]
+ },
+ "environnement-dechets:dechets": {
+  "nom": "Plastics (production, waste, recycling, leakage)",
+  "elements": [
+   "twice as much plastic waste as 20 years ago, 9 % recycled (OECD, Global Plastics Outlook)",
+   "production up 79 % from 2000‑2015 (Persson et al., 2022)",
+   "waste, disposal, valorisation",
+   "circular economy"
+  ]
+ },
+ "environnement-dechets:dechets_electroniques": {
+  "nom": "Electronic waste",
+  "elements": [
+   "62 Mt in 2022, 22.3 % formally collected and recycled; 82 Mt projected for 2030 (Global E‑waste Monitor 2024, UN‑UIT, 20 Mar 2024)",
+   "recoverable metals (copper, gold, rare earths) and toxic substances"
+  ]
+ },
+ "environnement-dechets:dechets_menagers": {
+  "nom": "Household and municipal waste",
+  "elements": [
+   "2.3 Gt municipal waste in 2023, 3.8 Gt projected for 2050; direct management cost ≈ $252 bn in 2020, up to $640 bn/yr by 2050 without action (UNEP, Global Waste Management Outlook 2024)",
+   "landfills, open burning, uneven collection across countries"
+  ]
+ },
+ "environnement-dechets:droit_contentieux": {
+  "nom": "Environmental law and litigation",
+  "elements": [
+   "ICJ advisory opinion 23 Jul 2025, unanimous – states must prevent significant environmental harm and cooperate on climate; failure may constitute an unlawful act giving rise to reparations (UN, UNRIC)",
+   "climate lawsuits against states and companies"
+  ]
+ },
+ "environnement-dechets:eaux_usees": {
+  "nom": "Wastewater and water pollution",
+  "elements": [
+   "42 % of domestic wastewater discharged untreated in 2022 (UN‑Water, 2024 indicator 6.3.1)",
+   "agricultural nitrates & phosphates, industrial discharges"
+  ]
+ },
+ "environnement-dechets:environnement": {
+  "nom": "Environment (general)",
+  "elements": [
+   "environment",
+   "environmental policies"
+  ]
+ },
+ "environnement-dechets:ozone": {
+  "nom": "Ozone layer",
+  "elements": [
+   "2025 ozone hole ~30 % smaller than 2006 record, closed 1 Dec (WMO)",
+   "return to 1980 values by 2066 in Antarctica, 2045 in Arctic, 2040 elsewhere (2022 assessment)",
+   "ozone‑depleting substances down ~1/3 since 2000 peak"
+  ]
+ },
+ "environnement-dechets:pollution_chimique": {
+  "nom": "New chemical substances (PFAS, pesticides, heavy metals, additives)",
+  "elements": [
+   "≈ 350 000 chemicals on the market; chemical production 50× since 1950 (Persson et al., 2022)",
+   "PFAS (“forever chemicals”)",
+   "pesticides",
+   "heavy metals (mercury, lead)",
+   "plastic additives (>10 000 substances)",
+   "solvents (hexane)"
+  ]
+ },
+ "environnement-dechets:pollution_sols": {
+  "nom": "Soil pollution",
+  "elements": [
+   "mostly anthropogenic – industry, mining, waste, pesticides & fertilizers, hydrocarbons; emerging pollutants (pharmaceuticals, endocrine disruptors, plastics, e‑waste); no systematic global assessment yet (FAO, Soil Pollution, a Hidden Reality, 2 May 2018)"
+  ]
+ },
+ "environnement-dechets:qualite_air": {
+  "nom": "Air quality (particles, ground‑level ozone, NO₂)",
+  "elements": [
+   "≈ 7 million premature deaths annually linked to outdoor and indoor air (WHO)",
+   "99 % of people exceed WHO guideline for fine particles"
+  ]
+ },
+ "environnement-dechets:traites": {
+  "nom": "Conventions and treaties (Montreal, Stockholm, Minamata, plastic treaty)",
+  "elements": [
+   "Montreal Protocol (1987), ratified by virtually all states (WMO)",
+   "Stockholm Convention (persistent organic pollutants)",
+   "Minamata Convention (mercury)",
+   "Plastic treaty: Geneva negotiations failed 15 Aug 2025 on production caps (Al Jazeera)"
+  ]
+ },
+ "epidemies:agent": {
+  "nom": "Infectious agent (virus, bacterium)",
+  "elements": [
+   "replication",
+   "mutation and variants",
+   "transmissibility",
+   "severity"
+  ]
+ },
+ "epidemies:autorites": {
+  "nom": "Health authorities",
+  "elements": [
+   "health ministries",
+   "national agencies",
+   "World Health Organization",
+   "International Health Regulations"
+  ]
+ },
+ "epidemies:comportements": {
+  "nom": "Behaviors and trust",
+  "elements": [
+   "contacts and travel",
+   "protective measures",
+   "trust in authorities",
+   "fatigue"
+  ]
+ },
+ "epidemies:convention": {
+  "nom": "Convention (naming, defining, counting, declaring)",
+  "elements": [
+   "disease and variant names",
+   "case definitions",
+   "official statistics",
+   "international public‑health emergency declaration",
+   "end of emergency"
+  ]
+ },
+ "epidemies:economie": {
+  "nom": "Economy (closures, supply chains)",
+  "elements": [
+   "business closures",
+   "absenteeism",
+   "supply‑chain disruptions",
+   "demand for goods and services"
+  ]
+ },
+ "epidemies:malades": {
+  "nom": "Patients and immunity (aggregate)",
+  "elements": [
+   "cases",
+   "hospitalizations",
+   "deaths",
+   "acquired or vaccine‑induced immunity"
+  ]
+ },
+ "epidemies:milieu": {
+  "nom": "Physical environment (seasons, heat, humidity)",
+  "elements": [
+   "cold season and indoor confinement",
+   "heat and vectors (mosquitoes)",
+   "humidity"
+  ]
+ },
+ "epidemies:recits": {
+  "nom": "Narratives and attention",
+  "elements": [
+   "media coverage",
+   "rumors and disinformation",
+   "polarisation over measures"
+  ]
+ },
+ "epidemies:reservoirs": {
+  "nom": "Animal reservoirs and livestock",
+  "elements": [
+   "wildlife reservoirs",
+   "intensive farms",
+   "live‑animal markets",
+   "epizootics (avian flu, swine fever)"
+  ]
+ },
+ "epidemies:technique": {
+  "nom": "Vaccines, tests and treatments",
+  "elements": [
+   "testing capacity",
+   "vaccines",
+   "therapies",
+   "production and distribution"
+  ]
+ },
+ "famille-genre:femmes_pouvoir": {
+  "nom": "Women in power",
+  "elements": [
+   "28 countries led by a woman and 27.5 % of parliamentary seats in 2026 (see leaders‑elected)"
+  ]
+ },
+ "famille-genre:heritage": {
+  "nom": "Inheritance and transmission",
+  "elements": [
+   "inheritance rules often unequal between sons and daughters; wealth transmission reproduces social positions"
+  ]
+ },
+ "securite-europeenne:menace": {
+  "nom": "Perceived threat (Russia)",
+  "elements": [
+   "war in Ukraine",
+   "border incidents",
+   "airspace violations"
+  ]
+ },
+ "securite-europeenne:opinions": {
+  "nom": "Public opinion",
+  "elements": [
+   "support for defence spending",
+   "war fatigue",
+   "parties opposed to rearmament"
+  ]
+ },
+ "securite-europeenne:otan_ue": {
+  "nom": "NATO and EU",
+  "elements": [
+   "summits",
+   "unanimity and veto",
+   "mutual defence articles",
+   "EU financial instruments"
+  ]
+ },
+ "securite-europeenne:peur_confiance": {
+  "nom": "Fear and confidence",
+  "elements": [
+   "threat perception",
+   "trust in ally protection",
+   "unity reflex in danger"
+  ]
+ },
+ "securite-publique:alertes": {
+  "nom": "Alerts and civil protection",
+  "elements": [
+   "public alerts",
+   "dangerous object notices",
+   "population instructions"
+  ]
+ },
+ "securite-publique:corruption": {
+  "nom": "Corruption",
+  "elements": [
+   "complicity",
+   "bribes",
+   "protection"
+  ]
+ },
+ "securite-publique:frontieres": {
+  "nom": "Borders and ports",
+  "elements": [
+   "customs checks",
+   "ports",
+   "crossing points"
+  ]
+ },
+ "securite-publique:justice": {
+  "nom": "Justice",
+  "elements": [
+   "trials",
+   "referrals to courts",
+   "sentences"
+  ]
+ },
+ "securite-publique:peur": {
+  "nom": "Fear and insecurity",
+  "elements": [
+   "crime fear",
+   "panic after alert",
+   "distrust of authorities"
+  ]
+ },
+ "securite-publique:polices": {
+  "nom": "Police and investigations",
+  "elements": [
+   "investigations",
+   "seizures",
+   "international cooperation"
+  ]
+ },
+ "securite-publique:politique": {
+  "nom": "Security policy",
+  "elements": [
+   "tough rhetoric",
+   "penal reforms",
+   "states of emergency"
+  ]
+ },
+ "securite-publique:prisons": {
+  "nom": "Prisons",
+  "elements": [
+   "overcrowding",
+   "gang control from prisons",
+   "escapes"
+  ]
+ },
+ "securite-publique:sanctions": {
+  "nom": "Sanctions and money‑laundering",
+  "elements": [
+   "designations of criminal networks",
+   "asset freezes",
+   "laundering circuits"
+  ]
+ },
+ "securite-publique:trafics": {
+  "nom": "Trafficking (drugs, weapons, humans, hazardous materials)",
+  "elements": [
+   "routes",
+   "illegal markets",
+   "street prices",
+   "hazardous material thefts (aggregated)"
+  ]
+ },
+ "societe-droits:droits_humains": {
+  "nom": "Human rights",
+  "elements": [
+   "human rights",
+   "indigenous peoples' rights",
+   "animal rights",
+   "global freedom decline for 20th year in 2025; 54 countries regressing, 35 improving; Bolivia, Fiji, Malawi moved from \"partly free\" to \"free\" (Freedom House, 19 Mar 2026)"
+  ]
+ },
+ "societe-droits:education": {
+  "nom": "Education",
+  "elements": [
+   "education and training",
+   "education aid and participation (Germany)",
+   "272 million children and youth out of school in 2023 (UNESCO, cited by HRW, Jul 2025; added 2026‑11‑22, social‑floor sheet)"
+  ]
+ },
+ "societe-droits:genre_minorites": {
+  "nom": "Gender and minorities",
+  "elements": [
+   "women's rights and gender",
+   "LGBTQ+ people (pride marches, CSD)",
+   "gender gap closed to 69.2 % in 2026 across 145 economies; full parity projected in 120 years at current pace; economic participation 61.7 %, political power 22.1 % (WEF Global Gender Gap Report, 16 Sep 2026)"
+  ]
+ },
+ "societe-droits:libertes_civiques": {
+  "nom": "Civic freedoms (expression, press, assembly, association)",
+  "elements": [
+   "freedom of expression and press, right to assemble, freedom of association",
+   "laws on \"foreign agents\", NGO restrictions"
+  ]
+ },
+ "societe-droits:sante_publique": {
+  "nom": "Public health (non‑epidemic)",
+  "elements": [
+   "cancers and screening",
+   "pregnancy",
+   "health insurance"
+  ]
+ },
+ "soleil-espace:alertes": {
+  "nom": "Alerts and scales (convention)",
+  "elements": [
+   "geomagnetic storm scales (G1‑G5)",
+   "radio and radiation alerts",
+   "operator instructions"
+  ]
+ },
+ "soleil-espace:debris": {
+  "nom": "Space debris",
+  "elements": [
+   "orbital fragments",
+   "collisions",
+   "possible chain reaction (Kessler syndrome)"
+  ]
+ },
+ "soleil-espace:gps": {
+  "nom": "Satellite navigation (GPS)",
+  "elements": [
+   "positioning accuracy",
+   "signal loss",
+   "jamming and spoofing (human‑caused, to be distinguished)"
+  ]
+ },
+ "soleil-espace:magnetosphere": {
+  "nom": "Magnetosphere and ionosphere",
+  "elements": [
+   "Earth's magnetic field",
+   "geomagnetic storms",
+   "ionospheric disturbances",
+   "auroras"
+  ]
+ },
+ "soleil-espace:meteorites": {
+  "nom": "Meteorites and near‑Earth objects (rare)",
+  "elements": [
+   "frequent small bolides",
+   "very rare dangerous objects",
+   "monitoring and deflection"
+  ]
+ },
+ "soleil-espace:radio": {
+  "nom": "Radio communications and aviation",
+  "elements": [
+   "high‑frequency radio",
+   "polar air routes",
+   "maritime communications"
+  ]
+ },
+ "soleil-espace:recits": {
+  "nom": "Stories and risk perception",
+  "elements": [
+   "spectacular auroras that attract attention",
+   "fear of a massive blackout",
+   "underestimation of rare risk"
+  ]
+ },
+ "soleil-espace:reseaux": {
+  "nom": "Power grids",
+  "elements": [
+   "transformers",
+   "geomagnetically induced currents",
+   "high‑voltage lines at high latitudes"
+  ]
+ },
+ "soleil-espace:satellites": {
+  "nom": "Satellites and constellations",
+  "elements": [
+   "communication and observation satellites",
+   "low‑earth‑orbit constellations",
+   "atmospheric drag during storms"
+  ]
+ },
+ "soleil-espace:soleil": {
+  "nom": "Solar activity",
+  "elements": [
+   "solar cycle",
+   "sunspots",
+   "flares",
+   "coronal mass ejections",
+   "solar wind"
+  ]
+ },
+ "soudan:armee": {
+  "nom": "Sudanese armed forces and allies",
+  "elements": [
+   "Sudanese Armed Forces (SAF)",
+   "militias and allied groups",
+   "government based in Port‑Soudan"
+  ]
+ },
+ "soudan:fsr": {
+  "nom": "Rapid Support Forces (RSF)",
+  "elements": [
+   "Rapid Support Forces",
+   "control of Darfur after El Fasher fell (Oct 2025)",
+   "announced parallel government (to verify)"
+  ]
+ },
+ "soudan:humanitaire": {
+  "nom": "Famine, displacement and aid",
+  "elements": [
+   "famine declared in several zones (to verify via IPC)",
+   "displaced persons and refugees",
+   "humanitarian access",
+   "aid system \"on the brink of collapse\" per UN (Sep 2026)"
+  ]
+ },
+ "soudan:mediation": {
+  "nom": "Mediators and truces",
+  "elements": [
+   "Djeddah declaration (May 2023, US & Saudi Arabia)",
+   "IGAD and AU efforts",
+   "ALPS initiative in Geneva (2025‑2026)",
+   "90‑day humanitarian ceasefire proposed by the US"
+  ]
+ },
+ "soudan:soutiens": {
+  "nom": "External support to belligerents",
+  "elements": [
+   "weapons and financing from abroad (source‑by‑source verification needed)",
+   "gold and trade routes"
+  ]
+ },
+ "surveillance-espionnage:biometrie": {
+  "nom": "Biometric and video surveillance",
+  "elements": [
+   "EU AI law bans real‑time remote biometric identification in public by police since 2 Feb 2025, with narrowly defined exceptions (European Commission, AI regulatory framework)"
+  ]
+ },
+ "surveillance-espionnage:cibles": {
+  "nom": "Surveilled persons (journalists, officials, opponents, private citizens)",
+  "elements": [
+   "documented spyware targets: legislators, civil servants, journalists (Stimson Center, 2026)",
+   "peer‑to‑peer surveillance (tracking software, shared data)"
+  ]
+ },
+ "surveillance-espionnage:contre_mesures": {
+  "nom": "Counter‑measures (encryption, alerts, litigation, parliamentary oversight)",
+  "elements": [
+   "end‑to‑end encryption and least‑privilege, recommended by FBI against Salt Typhoon (CyberScoop, 2026)",
+   "threat alerts from manufacturers; lawsuits against vendors; declassification of FISC decisions obtained by Senate in Apr 2026 (Washington Times, 30 Apr 2026)"
+  ]
+ },
+ "surveillance-espionnage:courtiers_donnees": {
+  "nom": "Data brokers and commercial surveillance",
+  "elements": [
+   "buying and reselling location and navigation data; a way for agencies to obtain data without a warrant that would otherwise be regulated"
+  ]
+ },
+ "surveillance-espionnage:espionnage_etats": {
+  "nom": "State‑to‑state espionage",
+  "elements": [
+   "Salt Typhoon (China‑linked group): intrusions into telecom networks, >80 countries affected per FBI, threat \"still very active\" (CyberScoop, 19 Feb 2026)",
+   "public attributions of one state’s espionage operations to another"
+  ]
+ },
+ "surveillance-espionnage:industrie_intrusion": {
+  "nom": "Commercial intrusion industry (spyware)",
+  "elements": [
+   "vendors of spyware and intrusion tools sold to states; market concentrated in Israel, India, Italy; sanctioned vendors re‑emerge under new names or subsidiaries (Dark Reading, 6 Sep 2024, DFRLab/Atlantic Council)",
+   "US sanctions: NSO Group & Candiru (2021), Intellexa (2023), seven entities at Treasury (Mar 2024) (Dark Reading, 2024)",
+   "Pall Mall process (France, UK): code of practice for states (2024) backed by 27 countries; voluntary industry guidelines adopted by 14 governments at Paris Peace Forum; AI lowers entry barriers (Stimson Center, 19 Nov 2026)",
+   "Apple threat alerts sent to 99 countries (Stimson Center, 2026)"
+  ]
+ },
+ "union-europeenne:etat_de_droit": {
+  "nom": "Rule of Law and Conditionality",
+  "elements": [
+   "Article 7 procedure, fund conditionality on rule‑of‑law compliance, Commission annual reports",
+   "Safeguards in Montenegro accession treaty if democratic backsliding occurs (PISM, 3 Aug 2026)"
+  ]
+ },
+ "union-europeenne:influence": {
+  "nom": "Interest‑Group Meetings with Parliament (declared)",
+  "elements": [
+   "Declared meetings of MEPs with interest groups (companies, federations, NGOs, third‑state actors) by legislative file",
+   "Break‑measure: since legislature 10 (July 2024) all MEPs must publish meetings; before only rapporteurs, fictitious rapporteurs and committee chairs (code of conduct) – comparable series from July 2024",
+   "114 331 meetings published 2019‑Nov 2026; top 2026 files: industrial accelerator 2026/0068 (COD) – 678 meetings; digital omnibus 2025/0360 (COD) – 477; sustainability omnibus 2025/0045 (COD) – 498 (Integrity Watch EU, project calculation)",
+   "≈40 % of contacted representatives not linked to transparency register (Integrity Watch EU); Transparency International EU noted June 2025 that one‑in‑two meetings are entered as free text",
+   "Omnibus X (food‑and‑feed safety) – two procedures (Parliament Legislative Observatory): Directive 2025/0409 (COD) amending Directive 2009/128/EC on sustainable pesticide use, and Regulation 2025/0410 (COD)",
+   "Cross‑check: 43 meetings of rapporteurs/fictitious rapporteurs on Directive 2025/0409 (figure cited by Challenges 19 Nov 2026); 61 total meetings on the directive, 97 on the regulation (Integrity Watch EU, 20 Nov 2026). NGO share (6 of 43 per Challenges) not recalculated as organization type not in data"
+  ]
+ },
+ "union-europeenne:institutions": {
+  "nom": "Institutions and Institutional Affairs",
+  "elements": [
+   "European Commission, European Parliament and its committees, Council of the EU, European Council",
+   "Legislative procedures (co‑decision), unanimity in foreign policy and long‑term budget",
+   "Institutional affairs"
+  ]
+ },
+ "union-europeenne:politiques_communes": {
+  "nom": "Common Policies",
+  "elements": [
+   "Cohesion",
+   "Single market",
+   "Consumer protection",
+   "Common Agricultural Policy",
+   "Mechanism: farmers caught between environmental standards, free trade, costs and large retailers protested across the EU early 2024 and secured concessions (set‑aside, crop rotation, reduced pesticide bans); 3 million farms disappeared 2010‑2020 (‑24.8 %), mainly small holdings; French Senate rejected CETA on 21 Mar 2024 (World Geopolitical Atlas 2025, drafted May 2023‑Apr 2024)"
+  ]
+ },
+ "union-europeenne:relations_exterieures": {
+  "nom": "External Relations",
+  "elements": [
+   "EU external relations",
+   "Relations with the United Kingdom",
+   "International relations (general)",
+   "Trade agreements, tariffs with the United States"
+  ]
+ },
+ "union-europeenne:sanctions_ue": {
+  "nom": "EU Sanctions (instrument)",
+  "elements": [
+   "20th sanctions package against Russia adopted 23 Apr 2026 – bans on transactions with 20 Russian banks, 46 additional ships barred from ports (632 total), prohibition of Russian crypto service providers, LNG terminal services barred to Russian entities from Jan 2027 (SEAE, 23 Apr 2026)",
+   "Unanimity required in the Council"
+  ]
+ }
+}
