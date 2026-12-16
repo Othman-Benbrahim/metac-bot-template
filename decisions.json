@@ -305,6 +305,14 @@
    "etat": "en_cours",
    "fait": "serveur/sondes/sonde_faim_frontex_ilo.py et tâche sonde_faim_frontex_ilo : robots.txt brut des six hôtes, puis quelques adresses seulement si robots.txt l'autorise ; rien d'écrit ; 16/12 3 h 23, décision de l'auteur : HungerMap gardé sur le serveur seulement, rien d'affiché (comme ACLED ; conditions du PAM : usage personnel et non commercial, pas de redistribution ni d'œuvre dérivée)",
    "reste": "lire le résultat de la sonde (robots.txt, adresse de données) ; si robots.txt l'autorise : collecte HungerMap sur le serveur, rien de publié ; Frontex et ILOSTAT selon la sonde"
+  },
+  {
+   "date": "2026-12-16",
+   "sujet": "Volatilité asymétrique (haut et bas séparés) contre la brique des prix",
+   "source": "accord de l'auteur, 16/12 à 3 h 54 (« Allez on le teste »), idée du dépôt NQ-stats-MX/standard-deviation-and-vol-scaled-engine",
+   "etat": "attente",
+   "fait": "préenregistrement proposé : preenregistrements/volatilite-asymetrique.md (bras A1 clôtures, A2 séance crypto ; contrôles d'intégrité fixés d'avance)",
+   "reste": "validation du texte par l'auteur, puis passe unique (mise_au_point/volatilite_asymetrique.py, registre/volatilite-asymetrique.json)"
   }
  ]
 }
