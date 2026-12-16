@@ -313,6 +313,14 @@
    "etat": "fait",
    "fait": "préenregistrement VALIDÉ par l'auteur le 16/12 à 4 h 00 (preenregistrements/volatilite-asymetrique.md), précisions techniques écrites avant tout calcul ; passe unique 16/12 (16 s) : 4 contrôles d'intégrité passés ; A1 δ +0,0016 [−0,0018 ; +0,0050], A2 δ +0,0039 [−0,0024 ; +0,0102], p de Holm 1,0 : aucun bras ne bat la brique, dossier fermé (registre/volatilite-asymetrique.json)",
    "reste": "rien"
+  },
+  {
+   "date": "2026-12-16",
+   "sujet": "Tests en échec depuis le 16/12 (courriels « Run failed ») : test dépendant du calendrier",
+   "source": "demande de l'auteur, 16/12 6 h 56 (« tu peux corriger cela ? »)",
+   "etat": "fait",
+   "fait": "tests/test_lecture_enonce.py::test_bot_chemin_complet_jusqu_au_texte_poste : le bot prend la date du jour, les faux prix s'arrêtent le 2026-12-10 ; au-delà de 5 jours la brique les jugeait trop anciens. Le « jour » du bot est figé au 2026-12-11 dans ce test ; code du bot inchangé",
+   "reste": "rien"
   }
  ]
 }

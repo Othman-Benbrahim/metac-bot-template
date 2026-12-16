@@ -162,6 +162,13 @@ def test_bot_refus_mis_en_cache_et_pas_de_brique(monkeypatch, tmp_path):
 
 def test_bot_chemin_complet_jusqu_au_texte_poste(monkeypatch, tmp_path):
     _prix(monkeypatch)
+    # 2026-12-16 : le bot prend la date du jour ; les faux prix s'arrêtent le 2026-12-10 → au-delà de 5 jours, la brique
+    # les juge trop anciens et le test cassait avec le calendrier. On fige le « jour » du bot au 2026-12-11.
+    class _Fige(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return datetime(2026, 12, 11, 12, 0, tzinfo=tz)
+    monkeypatch.setattr(ab, "datetime", _Fige)
     bot, _ = _bot(monkeypatch, tmp_path, [fiche()])
     bot._porte = lambda *a: True
     e = asyncio.run(bot._seuil_de_prix(_question(), SimpleNamespace(id=7, url="u", titre=TITRE), 0.3))
