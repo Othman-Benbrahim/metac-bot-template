@@ -21,3 +21,8 @@
 - [why-indias-new-us-trade-deal-is-sparking-warnings-of-a-one-s](why-indias-new-us-trade-deal-is-sparking-warnings-of-a-one-s.md) (telephone/Qwen3-14B-Q4_0)
 - [why-an-ex-microsoft-ai-materials-scientist-joined-the-brain](why-an-ex-microsoft-ai-materials-scientist-joined-the-brain.md) (telephone/Qwen3-14B-Q4_0)
 - [bloomberg-putin-confident-russia-will-capture-ukraines-donba](bloomberg-putin-confident-russia-will-capture-ukraines-donba.md) (telephone/Qwen3-14B-Q4_0)
+- [death-toll-from-ukraines-strike-on-the-russian-port-city-of](death-toll-from-ukraines-strike-on-the-russian-port-city-of.md) (telephone/Qwen3-14B-Q4_0)
+- [journalist-kostiantyn-skorkin-explains-why-putins-new-peace](journalist-kostiantyn-skorkin-explains-why-putins-new-peace.md) (telephone/Qwen3-14B-Q4_0)
+- [kremlin-says-europes-criticism-of-putin-at-g20-shows-its-ref](kremlin-says-europes-criticism-of-putin-at-g20-shows-its-ref.md) (telephone/Qwen3-14B-Q4_0)
+- [balochistan-assembly-unanimously-adopts-resolution-condemnin](balochistan-assembly-unanimously-adopts-resolution-condemnin.md) (telephone/Qwen3-14B-Q4_0)
+- [senate-passes-bill-making-non-payment-of-petroleum-levy-crim](senate-passes-bill-making-non-payment-of-petroleum-levy-crim.md) (telephone/Qwen3-14B-Q4_0)
