@@ -31,3 +31,8 @@
 - [trump-envoys-to-travel-to-belarus-on-december-16-for-russia](trump-envoys-to-travel-to-belarus-on-december-16-for-russia.md) (telephone/Qwen3-14B-Q4_0)
 - [chinese-executive-resigns-from-lettall-days-after-u-s-nvidia](chinese-executive-resigns-from-lettall-days-after-u-s-nvidia.md) (telephone/Qwen3-14B-Q4_0)
 - [u-s-vietnam-sign-trade-deal-that-includes-boeing-planes-and](u-s-vietnam-sign-trade-deal-that-includes-boeing-planes-and.md) (telephone/Qwen3-14B-Q4_0)
+- [israels-new-government-launches-inquiry-into-october-7-secur](israels-new-government-launches-inquiry-into-october-7-secur.md) (telephone/Qwen3-14B-Q4_0)
+- [trump-criticizes-zelenskys-leadership-says-kiev-not-seeking](trump-criticizes-zelenskys-leadership-says-kiev-not-seeking.md) (telephone/Qwen3-14B-Q4_0)
+- [us-special-envoy-coale-to-visit-belarus-to-attend-prisoner-s](us-special-envoy-coale-to-visit-belarus-to-attend-prisoner-s.md) (telephone/Qwen3-14B-Q4_0)
+- [eu-avoids-disclosing-data-on-cost-of-sanctions-against-russi](eu-avoids-disclosing-data-on-cost-of-sanctions-against-russi.md) (telephone/Qwen3-14B-Q4_0)
+- [lavrov-urges-to-protect-power-infrastructure-from-sanctions](lavrov-urges-to-protect-power-infrastructure-from-sanctions.md) (telephone/Qwen3-14B-Q4_0)
