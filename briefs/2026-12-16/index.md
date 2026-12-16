@@ -1,0 +1,18 @@
+# Briefs du 2026-12-16
+
+- [heurts-violents-a-berlin-lors-de-l-expulsion-d-un-lieu-milit](heurts-violents-a-berlin-lors-de-l-expulsion-d-un-lieu-milit.md) (gemini/gemini-flash-latest)
+- [effets-des-taxes-douanieres-americaines-sur-le-commerce-exte](effets-des-taxes-douanieres-americaines-sur-le-commerce-exte.md) (gemini/gemini-flash-latest)
+- [evacuation-obligatoire-ordonnee-dans-plusieurs-localites-de](evacuation-obligatoire-ordonnee-dans-plusieurs-localites-de.md) (gemini/gemini-flash-latest)
+- [pakistan-la-cour-federale-de-la-charia-recriminalise-la-tent](pakistan-la-cour-federale-de-la-charia-recriminalise-la-tent.md) (gemini/gemini-flash-latest)
+- [negociations-commerciales-entre-l-inde-et-les-etats-unis](negociations-commerciales-entre-l-inde-et-les-etats-unis.md) (gemini/gemini-flash-latest)
+- [ghana-adoption-dun-projet-de-loi-anti-lgbt-renforcant-les-pe](ghana-adoption-dun-projet-de-loi-anti-lgbt-renforcant-les-pe.md) (mistral/mistral-small-latest)
+- [preavis-mutuel-de-24-heures-pour-les-tirs-de-missiles-entre](preavis-mutuel-de-24-heures-pour-les-tirs-de-missiles-entre.md) (gemini/gemini-flash-latest)
+- [putin-reaffirme-son-rejet-de-toute-negociation-de-paix-lors](putin-reaffirme-son-rejet-de-toute-negociation-de-paix-lors.md) (mistral/mistral-small-latest)
+- [chypre-innocente-un-groupe-de-lobbying-russe-dans-le-vote-de](chypre-innocente-un-groupe-de-lobbying-russe-dans-le-vote-de.md) (mistral/mistral-small-latest)
+- [eff-lance-une-extension-pour-bloquer-les-resumes-ia-dans-les](eff-lance-une-extension-pour-bloquer-les-resumes-ia-dans-les.md) (mistral/mistral-small-latest)
+- [un-accord-de-paix-en-ukraine-pourrait-accroitre-la-menace-ru](un-accord-de-paix-en-ukraine-pourrait-accroitre-la-menace-ru.md) (mistral/mistral-small-latest)
+- [risque-d-operation-militaire-americaine-a-cuba-avant-fin-202](risque-d-operation-militaire-americaine-a-cuba-avant-fin-202.md) (mistral/mistral-small-latest)
+- [bresil-refus-de-signer-la-declaration-de-doral-du-g20-pour-d](bresil-refus-de-signer-la-declaration-de-doral-du-g20-pour-d.md) (mistral/mistral-small-latest)
+- [angela-minayo-detaille-les-defis-des-communautes-numeriques](angela-minayo-detaille-les-defis-des-communautes-numeriques.md) (mistral/mistral-small-latest)
+- [l-iran-tente-de-contourner-le-blocus-americain-selon-al-jaze](l-iran-tente-de-contourner-le-blocus-americain-selon-al-jaze.md) (mistral/mistral-small-latest)
+- [manifestants-visent-une-entreprise-britannique-liee-a-un-gro](manifestants-visent-une-entreprise-britannique-liee-a-un-gro.md) (mistral/mistral-small-latest)

@@ -1,63 +1,43 @@
 {
- "jour": "2026-12-14",
+ "jour": "2026-12-15",
  "gdelt_lu": true,
  "alertes": [
   {
-   "guerre": "russie_ukraine",
-   "jour": "2026-12-14",
+   "guerre": "etats_unis_iran",
+   "jour": "2026-12-15",
    "sources": {
     "gdelt": {
-     "n": 70,
-     "moyenne_ref": 16.54
-    },
+     "n": 6,
+     "moyenne_ref": 1.39
+    }
+   },
+   "statut": "non_filtree",
+   "motif": "aucun titre du puits à lire"
+  },
+  {
+   "guerre": "russie_ukraine",
+   "jour": "2026-12-15",
+   "sources": {
     "puits": {
-     "n": 15
+     "n": 12
     }
    },
    "statut": "a_verifier",
    "modele": "mistral/mistral-small-latest",
    "titres": [
     {
-     "titre": "Russian forces increased Kherson attacks by up to 30% after Oleshky humanitarian ceasefire, Zelensky says",
-     "lien": "https://kyivindependent.com/russian-forces-increased-kherson-attacks-by-up-to-30-after-oleshky-humanitarian-ceasefire-zelensky-says/",
-     "source": "kyivindependent.com",
-     "jour": "2026-12-12",
-     "classe": "treve_refusee_ou_rompue"
-    },
-    {
      "titre": "Trump claims Putin wants peace deal more than Zelensky despite Moscow rejecting ceasefire",
      "lien": "https://kyivindependent.com/trump-claims-putin-wants-peace-deal-more-than-zelensky-despite-moscow-rejecting-ceasefire/",
      "source": "kyivindependent.com",
      "jour": "2026-12-13",
-     "classe": "treve_proposee_ou_negociee"
-    },
-    {
-     "titre": "Russia and Ukraine agree New Year and Orthodox Christmas truce, Trump says",
-     "lien": "https://en.mercopress.com/2026/12/12/russia-and-ukraine-agree-new-year-and-orthodox-christmas-truce-trump-says?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "source": "en.mercopress.com",
-     "jour": "2026-12-12",
-     "classe": "treve_declaree"
-    },
-    {
-     "titre": "Russia hits Ukraine buses, killing 25, as Putin agrees to holiday truce",
-     "lien": "https://www.thehindu.com/news/international/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20/article71805394.ece",
-     "source": "thehindu.com",
-     "jour": "2026-12-12",
-     "classe": "treve_declaree"
-    },
-    {
-     "titre": "À la Une: des frappes russes meurtrières en Ukraine avant une possible trêve",
-     "lien": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261212-%C3%A0-la-une-des-frappes-russes-meurtri%C3%A8res-en-ukraine-avant-une-possible-tr%C3%AAve",
-     "source": "rfi.fr",
-     "jour": "2026-12-12",
-     "classe": "treve_proposee_ou_negociee"
+     "classe": "treve_refusee_ou_rompue"
     },
     {
      "titre": "British PM Burnham says he won’t leave the room during Putin’s G20 address, vows to call for ceasefire. Trump says he expects ‘respectful’ treatment of the Russian president.",
      "lien": "https://meduza.io/en/news/2026/12/14/british-pm-burnham-says-he-won-t-leave-the-room-during-putin-s-g20-address-vows-to-call-for-ceasefire-trump-says-he-expects-respectful-treatment-of-the-russian-president",
      "source": "meduza.io",
      "jour": "2026-12-14",
-     "classe": "sans_rapport"
+     "classe": "treve_proposee_ou_negociee"
     },
     {
      "titre": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas",
@@ -112,6 +92,13 @@
      "titre": "La Russie annonce neuf jours de trêve en Ukraine pendant les fêtes",
      "lien": "https://www.france24.com/fr/europe/20261214-la-russie-annonce-neuf-jours-de-tr%C3%AAves-en-ukraine-pendant-les-f%C3%AAtes",
      "source": "france24.com",
+     "jour": "2026-12-14",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "Guerre en Ukraine : l’armée russe confirme des cessez-le-feu pendant les fêtes",
+     "lien": "https://www.liberation.fr/international/europe/guerre-en-ukraine-larmee-russe-confirme-des-cessez-le-feu-pendant-les-fetes-20261214_3UBLLUQ3WBDCNACNYQGCNJH54Q/",
+     "source": "liberation.fr",
      "jour": "2026-12-14",
      "classe": "treve_declaree"
     }
