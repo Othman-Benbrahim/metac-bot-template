@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "listes_completes": 0,
  "par_mecanisme": {},
  "temoins": {
@@ -103,7 +103,7 @@
    "mecanisme": "attention",
    "nom": "Fleuves et eau (Mississippi, Colorado)",
    "compartiment": null,
-   "questions": 3,
+   "questions": 7,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -139,11 +139,26 @@
   },
   {
    "jour": "2026-12-13",
+   "id": "seuil:economie-chinoise:pouvoir",
+   "mecanisme": "seuil",
+   "nom": "Pouvoir et orientations politiques",
+   "compartiment": "economie-chinoise:pouvoir",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "Who will be the next Politburo member purged?",
+     "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
    "id": "seuil:eau-moyen-orient:chaleur",
    "mecanisme": "seuil",
    "nom": "Chaleur et évaporation",
    "compartiment": "eau-moyen-orient:chaleur",
-   "questions": 57,
+   "questions": 113,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -183,7 +198,7 @@
    "mecanisme": "seuil",
    "nom": "Stablecoins et monnaies numériques",
    "compartiment": "monnaie-pouvoir:monnaies_numeriques",
-   "questions": 2,
+   "questions": 3,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -193,6 +208,11 @@
     {
      "plateforme": "kalshi",
      "titre": "Will Hong Kong grant a third stablecoin issuer license?",
+     "cree": "2026-12-15"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Bitcoin back to 47k before midnight",
      "cree": "2026-12-15"
     }
    ]
@@ -273,7 +293,7 @@
    "mecanisme": "calendrier",
    "nom": "economie_nationale",
    "compartiment": null,
-   "questions": 3,
+   "questions": 4,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -298,7 +318,7 @@
    "mecanisme": "calendrier",
    "nom": "immobilier",
    "compartiment": null,
-   "questions": 3,
+   "questions": 4,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -313,6 +333,21 @@
     {
      "plateforme": "kalshi",
      "titre": "Will the U.S. and China agree to pause frontier AI training?",
+     "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
+   "id": "seuil:economie-chinoise:pouvoir",
+   "mecanisme": "seuil",
+   "nom": "Pouvoir et orientations politiques",
+   "compartiment": "economie-chinoise:pouvoir",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "Who will be the next Politburo member purged?",
      "cree": "2026-12-15"
     }
    ]
@@ -338,12 +373,47 @@
    "mecanisme": "seuil",
    "nom": "Stablecoins et monnaies numériques",
    "compartiment": "monnaie-pouvoir:monnaies_numeriques",
-   "questions": 1,
+   "questions": 2,
    "exemples": [
     {
      "plateforme": "kalshi",
      "titre": "Will Hong Kong grant a third stablecoin issuer license?",
      "cree": "2026-12-15"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Bitcoin back to 47k before midnight",
+     "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
+   "id": "entite:7588",
+   "mecanisme": "attention",
+   "nom": "Satya Nadella",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Microsoft revenue in Q2 2027",
+     "cree": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
+   "id": "seuil:monnaie-pouvoir:banques_centrales_puissance",
+   "mecanisme": "seuil",
+   "nom": "Banques centrales comme acteurs de puissance",
+   "compartiment": "monnaie-pouvoir:banques_centrales_puissance",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Next Fed rate hike?",
+     "cree": "2026-12-16"
     }
    ]
   }
