@@ -1,0 +1,6761 @@
+{
+ "titre": "Fond structurel : gouvernance et corruption perçue",
+ "acces": "2026-12-16",
+ "citations": {
+  "wgi": "Banque mondiale, Worldwide Governance Indicators (révision 2025), scores de 0 à 100, CC BY 4.0",
+  "cpi": "Transparency International, Corruption Perceptions Index, via Our World in Data, CC BY 4.0"
+ },
+ "wgi_libelles": {
+  "va": "Voix citoyenne et responsabilité",
+  "pv": "Stabilité politique et absence de violence",
+  "ge": "Efficacité des pouvoirs publics",
+  "rq": "Qualité de la réglementation",
+  "rl": "État de droit",
+  "cc": "Maîtrise de la corruption"
+ },
+ "gouvernance": "moyenne simple des six scores WGI (0 à 100), si les six sont publiés",
+ "pays": {
+  "AFG": {
+   "wgi": {
+    "va": {
+     "score": 17.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 29.8,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 12.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 30.8,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 28.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 21.7,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 17.0,
+    "annee": 2024
+   },
+   "gouvernance": 23.3
+  },
+  "ALB": {
+   "wgi": {
+    "va": {
+     "score": 60.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 67.2,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 62.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 60.7,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 58.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 42.0,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 42.0,
+    "annee": 2024
+   },
+   "gouvernance": 58.3
+  },
+  "DZA": {
+   "wgi": {
+    "va": {
+     "score": 37.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 54.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 48.4,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 41.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 47.9,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 37.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 34.0,
+    "annee": 2024
+   },
+   "gouvernance": 44.6
+  },
+  "ASM": {
+   "wgi": {
+    "va": {
+     "score": 76.8,
+     "annee": 2024
+    },
+    "pv": {
+     "score": 90.1,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 70.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 61.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 80.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 71.8,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 75.2
+  },
+  "AND": {
+   "wgi": {
+    "va": {
+     "score": 72.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 93.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 80.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 70.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 84.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 71.8,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 78.7
+  },
+  "AGO": {
+   "wgi": {
+    "va": {
+     "score": 39.4,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 57.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 37.8,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 42.7,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 40.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 34.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 32.0,
+    "annee": 2024
+   },
+   "gouvernance": 42.0
+  },
+  "ATG": {
+   "wgi": {
+    "va": {
+     "score": 67.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 86.8,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 61.4,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 66.2,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 68.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 59.9,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 68.3
+  },
+  "ARG": {
+   "wgi": {
+    "va": {
+     "score": 65.9,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 68.4,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 58.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 53.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 56.9,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 40.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 37.0,
+    "annee": 2024
+   },
+   "gouvernance": 57.2
+  },
+  "ARM": {
+   "wgi": {
+    "va": {
+     "score": 59.9,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 58.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 47.5,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 59.2,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 54.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 50.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 47.0,
+    "annee": 2024
+   },
+   "gouvernance": 54.9
+  },
+  "ABW": {
+   "wgi": {
+    "va": {
+     "score": 78.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 87.8,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 70.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 72.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 78.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 65.6,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 75.6
+  },
+  "AUS": {
+   "wgi": {
+    "va": {
+     "score": 83.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 79.3,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 88.2,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 84.2,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 82.7,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 85.1,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 77.0,
+    "annee": 2024
+   },
+   "gouvernance": 83.9
+  },
+  "AUT": {
+   "wgi": {
+    "va": {
+     "score": 83.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 74.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 83.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 73.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 85.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 74.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 67.0,
+    "annee": 2024
+   },
+   "gouvernance": 79.4
+  },
+  "AZE": {
+   "wgi": {
+    "va": {
+     "score": 29.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 64.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 54.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 56.4,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 51.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 32.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 22.0,
+    "annee": 2024
+   },
+   "gouvernance": 48.1
+  },
+  "BHS": {
+   "wgi": {
+    "va": {
+     "score": 69.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 83.5,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 65.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 54.0,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 62.4,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 69.1,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 65.0,
+    "annee": 2024
+   },
+   "gouvernance": 67.3
+  },
+  "BHR": {
+   "wgi": {
+    "va": {
+     "score": 30.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 59.8,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 61.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 72.8,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 61.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 53.7,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 53.0,
+    "annee": 2024
+   },
+   "gouvernance": 56.6
+  },
+  "BGD": {
+   "wgi": {
+    "va": {
+     "score": 44.5,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 49.1,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 43.2,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 39.4,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 43.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 28.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 23.0,
+    "annee": 2024
+   },
+   "gouvernance": 41.3
+  },
+  "BRB": {
+   "wgi": {
+    "va": {
+     "score": 77.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 88.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 64.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 62.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 70.5,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 72.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 68.0,
+    "annee": 2024
+   },
+   "gouvernance": 72.7
+  },
+  "BLR": {
+   "wgi": {
+    "va": {
+     "score": 25.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 62.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 36.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 33.8,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 38.4,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 36.5,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 33.0,
+    "annee": 2024
+   },
+   "gouvernance": 38.9
+  },
+  "BEL": {
+   "wgi": {
+    "va": {
+     "score": 83.9,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 68.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 79.3,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 76.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 79.5,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 75.6,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 69.0,
+    "annee": 2024
+   },
+   "gouvernance": 77.2
+  },
+  "BLZ": {
+   "wgi": {
+    "va": {
+     "score": 61.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 79.8,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 48.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 46.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 52.5,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 45.2,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 55.6
+  },
+  "BEN": {
+   "wgi": {
+    "va": {
+     "score": 51.5,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 58.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 48.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 50.4,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 51.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 43.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 45.0,
+    "annee": 2024
+   },
+   "gouvernance": 50.7
+  },
+  "BMU": {
+   "wgi": {
+    "va": {
+     "score": 76.6,
+     "annee": 2017
+    },
+    "pv": {
+     "score": 84.5,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 82.4,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 66.0,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 71.9,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 71.8,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 75.5
+  },
+  "BTN": {
+   "wgi": {
+    "va": {
+     "score": 61.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 90.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 66.8,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 53.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 70.5,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 77.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 72.0,
+    "annee": 2024
+   },
+   "gouvernance": 70.1
+  },
+  "BOL": {
+   "wgi": {
+    "va": {
+     "score": 54.5,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 62.7,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 39.7,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 34.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 36.4,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 24.1,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 28.0,
+    "annee": 2024
+   },
+   "gouvernance": 42.0
+  },
+  "BIH": {
+   "wgi": {
+    "va": {
+     "score": 53.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 59.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 42.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 48.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 53.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 38.4,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 33.0,
+    "annee": 2024
+   },
+   "gouvernance": 49.2
+  },
+  "BWA": {
+   "wgi": {
+    "va": {
+     "score": 65.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 84.5,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 61.2,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 61.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 63.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 59.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 57.0,
+    "annee": 2024
+   },
+   "gouvernance": 65.9
+  },
+  "BRA": {
+   "wgi": {
+    "va": {
+     "score": 65.5,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 58.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 51.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 47.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 50.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 40.4,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 34.0,
+    "annee": 2024
+   },
+   "gouvernance": 52.5
+  },
+  "BRN": {
+   "wgi": {
+    "va": {
+     "score": 40.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 91.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 70.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 72.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 69.7,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 68.1,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 60.0,
+    "annee": 2020
+   },
+   "gouvernance": 68.8
+  },
+  "BGR": {
+   "wgi": {
+    "va": {
+     "score": 62.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 69.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 54.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 61.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 57.9,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 42.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 43.0,
+    "annee": 2024
+   },
+   "gouvernance": 58.1
+  },
+  "BFA": {
+   "wgi": {
+    "va": {
+     "score": 35.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 34.1,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 36.2,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 44.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 43.5,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 43.5,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 41.0,
+    "annee": 2024
+   },
+   "gouvernance": 39.6
+  },
+  "BDI": {
+   "wgi": {
+    "va": {
+     "score": 29.5,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 44.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 26.7,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 40.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 35.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 17.0,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 17.0,
+    "annee": 2024
+   },
+   "gouvernance": 32.1
+  },
+  "CPV": {
+   "wgi": {
+    "va": {
+     "score": 73.9,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 80.7,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 62.8,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 55.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 66.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 66.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 62.0,
+    "annee": 2024
+   },
+   "gouvernance": 67.6
+  },
+  "KHM": {
+   "wgi": {
+    "va": {
+     "score": 27.5,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 71.5,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 44.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 45.4,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 41.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 22.6,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 21.0,
+    "annee": 2024
+   },
+   "gouvernance": 42.1
+  },
+  "CMR": {
+   "wgi": {
+    "va": {
+     "score": 34.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 36.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 36.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 41.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 39.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 23.7,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 26.0,
+    "annee": 2024
+   },
+   "gouvernance": 35.2
+  },
+  "CAN": {
+   "wgi": {
+    "va": {
+     "score": 85.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 79.8,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 88.3,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 80.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 83.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 80.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 75.0,
+    "annee": 2024
+   },
+   "gouvernance": 82.8
+  },
+  "CYM": {
+   "wgi": {
+    "va": {
+     "score": 78.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 91.7,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 74.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 67.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 74.5,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 60.2,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 74.3
+  },
+  "CAF": {
+   "wgi": {
+    "va": {
+     "score": 34.5,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 35.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 19.3,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 33.0,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 30.7,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 21.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 24.0,
+    "annee": 2024
+   },
+   "gouvernance": 29.1
+  },
+  "TCD": {
+   "wgi": {
+    "va": {
+     "score": 31.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 38.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 30.8,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 36.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 35.4,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 21.0,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 21.0,
+    "annee": 2024
+   },
+   "gouvernance": 32.1
+  },
+  "CHL": {
+   "wgi": {
+    "va": {
+     "score": 76.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 68.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 73.7,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 66.4,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 69.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 70.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 63.0,
+    "annee": 2024
+   },
+   "gouvernance": 70.9
+  },
+  "CHN": {
+   "wgi": {
+    "va": {
+     "score": 26.1,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 66.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 65.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 53.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 51.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 49.5,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 43.0,
+    "annee": 2024
+   },
+   "gouvernance": 52.0
+  },
+  "COL": {
+   "wgi": {
+    "va": {
+     "score": 58.5,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 48.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 50.4,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 52.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 48.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 41.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 39.0,
+    "annee": 2024
+   },
+   "gouvernance": 50.0
+  },
+  "COM": {
+   "wgi": {
+    "va": {
+     "score": 37.9,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 61.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 28.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 35.8,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 42.9,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 30.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 21.0,
+    "annee": 2024
+   },
+   "gouvernance": 39.6
+  },
+  "COD": {
+   "wgi": {
+    "va": {
+     "score": 35.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 28.3,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 18.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 32.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 31.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 18.0,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 20.0,
+    "annee": 2024
+   },
+   "gouvernance": 27.3
+  },
+  "COG": {
+   "wgi": {
+    "va": {
+     "score": 34.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 57.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 28.4,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 34.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 38.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 19.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 23.0,
+    "annee": 2024
+   },
+   "gouvernance": 35.3
+  },
+  "CRI": {
+   "wgi": {
+    "va": {
+     "score": 76.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 87.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 60.8,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 64.8,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 68.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 62.0,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 58.0,
+    "annee": 2024
+   },
+   "gouvernance": 70.0
+  },
+  "CIV": {
+   "wgi": {
+    "va": {
+     "score": 47.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 53.1,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 47.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 52.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 50.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 42.5,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 45.0,
+    "annee": 2024
+   },
+   "gouvernance": 48.9
+  },
+  "HRV": {
+   "wgi": {
+    "va": {
+     "score": 71.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 77.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 68.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 63.0,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 65.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 50.6,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 47.0,
+    "annee": 2024
+   },
+   "gouvernance": 66.0
+  },
+  "CUB": {
+   "wgi": {
+    "va": {
+     "score": 28.1,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 71.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 44.2,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 28.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 40.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 33.4,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 41.0,
+    "annee": 2024
+   },
+   "gouvernance": 41.0
+  },
+  "CYP": {
+   "wgi": {
+    "va": {
+     "score": 74.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 73.3,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 69.4,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 70.2,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 70.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 58.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 56.0,
+    "annee": 2024
+   },
+   "gouvernance": 69.5
+  },
+  "CZE": {
+   "wgi": {
+    "va": {
+     "score": 79.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 83.5,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 77.8,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 74.0,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 77.9,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 63.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 56.0,
+    "annee": 2024
+   },
+   "gouvernance": 76.0
+  },
+  "DNK": {
+   "wgi": {
+    "va": {
+     "score": 90.5,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 79.5,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 92.4,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 84.7,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 91.7,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 93.6,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 90.0,
+    "annee": 2024
+   },
+   "gouvernance": 88.7
+  },
+  "DJI": {
+   "wgi": {
+    "va": {
+     "score": 33.4,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 57.1,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 41.5,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 40.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 41.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 29.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 31.0,
+    "annee": 2024
+   },
+   "gouvernance": 40.6
+  },
+  "DMA": {
+   "wgi": {
+    "va": {
+     "score": 66.9,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 82.8,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 55.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 56.7,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 65.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 58.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 60.0,
+    "annee": 2024
+   },
+   "gouvernance": 64.4
+  },
+  "DOM": {
+   "wgi": {
+    "va": {
+     "score": 64.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 76.2,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 53.2,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 58.7,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 56.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 48.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 36.0,
+    "annee": 2024
+   },
+   "gouvernance": 59.5
+  },
+  "ECU": {
+   "wgi": {
+    "va": {
+     "score": 56.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 54.4,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 51.7,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 43.2,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 41.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 33.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 32.0,
+    "annee": 2024
+   },
+   "gouvernance": 46.7
+  },
+  "EGY": {
+   "wgi": {
+    "va": {
+     "score": 27.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 50.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 50.2,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 47.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 47.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 33.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 30.0,
+    "annee": 2024
+   },
+   "gouvernance": 42.8
+  },
+  "SLV": {
+   "wgi": {
+    "va": {
+     "score": 44.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 67.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 47.5,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 53.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 47.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 37.0,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 30.0,
+    "annee": 2024
+   },
+   "gouvernance": 49.4
+  },
+  "GNQ": {
+   "wgi": {
+    "va": {
+     "score": 24.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 62.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 27.3,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 30.8,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 33.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 18.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 13.0,
+    "annee": 2024
+   },
+   "gouvernance": 32.9
+  },
+  "ERI": {
+   "wgi": {
+    "va": {
+     "score": 14.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 55.1,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 21.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 19.2,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 29.5,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 15.6,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 13.0,
+    "annee": 2024
+   },
+   "gouvernance": 25.8
+  },
+  "EST": {
+   "wgi": {
+    "va": {
+     "score": 82.4,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 81.2,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 83.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 79.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 82.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 81.1,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 76.0,
+    "annee": 2024
+   },
+   "gouvernance": 81.5
+  },
+  "SWZ": {
+   "wgi": {
+    "va": {
+     "score": 31.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 55.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 35.2,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 43.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 45.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 31.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 27.0,
+    "annee": 2024
+   },
+   "gouvernance": 40.6
+  },
+  "ETH": {
+   "wgi": {
+    "va": {
+     "score": 34.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 33.1,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 39.7,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 42.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 43.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 40.5,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 37.0,
+    "annee": 2024
+   },
+   "gouvernance": 38.9
+  },
+  "FJI": {
+   "wgi": {
+    "va": {
+     "score": 61.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 82.8,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 63.2,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 56.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 65.5,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 58.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 55.0,
+    "annee": 2024
+   },
+   "gouvernance": 64.7
+  },
+  "FIN": {
+   "wgi": {
+    "va": {
+     "score": 88.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 82.3,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 92.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 83.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 91.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 91.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 88.0,
+    "annee": 2024
+   },
+   "gouvernance": 88.3
+  },
+  "FRA": {
+   "wgi": {
+    "va": {
+     "score": 79.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 64.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 77.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 72.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 74.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 73.1,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 67.0,
+    "annee": 2024
+   },
+   "gouvernance": 73.4
+  },
+  "PYF": {
+   "wgi": {
+    "va": {
+     "score": 73.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 75.7,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 69.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 44.1,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": null
+  },
+  "GAB": {
+   "wgi": {
+    "va": {
+     "score": 42.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 67.7,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 41.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 42.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 41.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 32.4,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 27.0,
+    "annee": 2024
+   },
+   "gouvernance": 44.8
+  },
+  "GMB": {
+   "wgi": {
+    "va": {
+     "score": 53.9,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 66.2,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 43.5,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 44.4,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 52.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 37.7,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 38.0,
+    "annee": 2024
+   },
+   "gouvernance": 49.6
+  },
+  "GEO": {
+   "wgi": {
+    "va": {
+     "score": 51.1,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 56.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 59.5,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 66.2,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 60.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 45.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 53.0,
+    "annee": 2024
+   },
+   "gouvernance": 56.5
+  },
+  "DEU": {
+   "wgi": {
+    "va": {
+     "score": 86.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 69.3,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 82.8,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 76.4,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 85.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 81.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 75.0,
+    "annee": 2024
+   },
+   "gouvernance": 80.2
+  },
+  "GHA": {
+   "wgi": {
+    "va": {
+     "score": 64.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 67.1,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 55.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 52.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 58.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 45.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 42.0,
+    "annee": 2024
+   },
+   "gouvernance": 57.2
+  },
+  "GRC": {
+   "wgi": {
+    "va": {
+     "score": 73.5,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 70.5,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 58.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 62.7,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 63.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 53.1,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 49.0,
+    "annee": 2024
+   },
+   "gouvernance": 63.7
+  },
+  "GRL": {
+   "wgi": {
+    "va": {
+     "score": 83.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 79.5,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 79.3,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 73.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 84.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 77.9,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 79.9
+  },
+  "GRD": {
+   "wgi": {
+    "va": {
+     "score": 66.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 87.3,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 52.5,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 55.0,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 68.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 58.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 56.0,
+    "annee": 2024
+   },
+   "gouvernance": 64.6
+  },
+  "GUM": {
+   "wgi": {
+    "va": {
+     "score": 77.3,
+     "annee": 2024
+    },
+    "pv": {
+     "score": 86.5,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 77.2,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 61.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 74.7,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 71.8,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 74.9
+  },
+  "GTM": {
+   "wgi": {
+    "va": {
+     "score": 51.5,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 61.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 36.5,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 49.7,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 41.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 29.4,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 25.0,
+    "annee": 2024
+   },
+   "gouvernance": 45.1
+  },
+  "GIN": {
+   "wgi": {
+    "va": {
+     "score": 36.1,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 52.8,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 33.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 39.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 38.7,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 26.6,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 28.0,
+    "annee": 2024
+   },
+   "gouvernance": 37.9
+  },
+  "GNB": {
+   "wgi": {
+    "va": {
+     "score": 38.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 56.3,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 22.2,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 34.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 37.7,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 19.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 21.0,
+    "annee": 2024
+   },
+   "gouvernance": 34.7
+  },
+  "GUY": {
+   "wgi": {
+    "va": {
+     "score": 58.9,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 69.2,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 55.4,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 48.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 53.5,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 40.4,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 39.0,
+    "annee": 2024
+   },
+   "gouvernance": 54.3
+  },
+  "HTI": {
+   "wgi": {
+    "va": {
+     "score": 35.1,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 41.4,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 10.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 29.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 32.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 17.0,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 16.0,
+    "annee": 2024
+   },
+   "gouvernance": 27.6
+  },
+  "HND": {
+   "wgi": {
+    "va": {
+     "score": 46.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 58.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 40.4,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 44.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 39.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 22.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 22.0,
+    "annee": 2024
+   },
+   "gouvernance": 42.0
+  },
+  "HKG": {
+   "wgi": {
+    "va": {
+     "score": 48.1,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 79.2,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 83.8,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 83.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 74.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 81.1,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 74.0,
+    "annee": 2024
+   },
+   "gouvernance": 74.9
+  },
+  "HUN": {
+   "wgi": {
+    "va": {
+     "score": 57.1,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 74.5,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 62.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 60.0,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 62.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 48.1,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 41.0,
+    "annee": 2024
+   },
+   "gouvernance": 60.7
+  },
+  "ISL": {
+   "wgi": {
+    "va": {
+     "score": 82.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 88.8,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 84.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 73.8,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 85.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 84.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 77.0,
+    "annee": 2024
+   },
+   "gouvernance": 83.2
+  },
+  "IND": {
+   "wgi": {
+    "va": {
+     "score": 54.9,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 55.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 62.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 52.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 56.5,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 42.4,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 38.0,
+    "annee": 2024
+   },
+   "gouvernance": 54.0
+  },
+  "IDN": {
+   "wgi": {
+    "va": {
+     "score": 54.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 52.7,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 57.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 57.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 54.4,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 37.7,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 37.0,
+    "annee": 2024
+   },
+   "gouvernance": 52.4
+  },
+  "IRN": {
+   "wgi": {
+    "va": {
+     "score": 27.9,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 36.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 34.8,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 29.2,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 38.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 25.0,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 23.0,
+    "annee": 2024
+   },
+   "gouvernance": 31.9
+  },
+  "IRQ": {
+   "wgi": {
+    "va": {
+     "score": 42.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 32.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 31.5,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 38.0,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 35.7,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 22.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 26.0,
+    "annee": 2024
+   },
+   "gouvernance": 33.9
+  },
+  "IRL": {
+   "wgi": {
+    "va": {
+     "score": 87.1,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 78.7,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 85.7,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 83.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 84.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 78.5,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 77.0,
+    "annee": 2024
+   },
+   "gouvernance": 82.9
+  },
+  "ISR": {
+   "wgi": {
+    "va": {
+     "score": 64.9,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 49.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 76.7,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 74.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 69.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 67.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 64.0,
+    "annee": 2024
+   },
+   "gouvernance": 67.2
+  },
+  "ITA": {
+   "wgi": {
+    "va": {
+     "score": 77.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 73.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 71.3,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 65.8,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 68.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 59.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 54.0,
+    "annee": 2024
+   },
+   "gouvernance": 69.4
+  },
+  "JAM": {
+   "wgi": {
+    "va": {
+     "score": 68.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 75.1,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 56.2,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 55.8,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 58.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 46.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 44.0,
+    "annee": 2024
+   },
+   "gouvernance": 60.0
+  },
+  "JPN": {
+   "wgi": {
+    "va": {
+     "score": 78.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 87.7,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 94.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 76.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 84.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 77.4,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 71.0,
+    "annee": 2024
+   },
+   "gouvernance": 82.9
+  },
+  "JOR": {
+   "wgi": {
+    "va": {
+     "score": 44.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 60.1,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 54.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 61.2,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 61.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 54.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 49.0,
+    "annee": 2024
+   },
+   "gouvernance": 56.0
+  },
+  "KAZ": {
+   "wgi": {
+    "va": {
+     "score": 40.1,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 62.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 54.5,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 55.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 51.9,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 42.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 40.0,
+    "annee": 2024
+   },
+   "gouvernance": 51.2
+  },
+  "KEN": {
+   "wgi": {
+    "va": {
+     "score": 51.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 46.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 50.5,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 49.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 50.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 30.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 32.0,
+    "annee": 2024
+   },
+   "gouvernance": 46.5
+  },
+  "KIR": {
+   "wgi": {
+    "va": {
+     "score": 76.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 87.5,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 44.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 48.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 73.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 54.0,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 64.1
+  },
+  "PRK": {
+   "wgi": {
+    "va": {
+     "score": 18.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 67.1,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 25.2,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 21.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 34.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 16.7,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 15.0,
+    "annee": 2024
+   },
+   "gouvernance": 30.5
+  },
+  "KOR": {
+   "wgi": {
+    "va": {
+     "score": 73.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 81.7,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 83.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 72.8,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 78.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 66.7,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 64.0,
+    "annee": 2024
+   },
+   "gouvernance": 76.1
+  },
+  "XKX": {
+   "wgi": {
+    "va": {
+     "score": 59.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 62.5,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 49.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 52.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 60.4,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 42.8,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 54.5
+  },
+  "KWT": {
+   "wgi": {
+    "va": {
+     "score": 40.9,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 73.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 57.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 61.7,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 61.9,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 53.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 46.0,
+    "annee": 2024
+   },
+   "gouvernance": 58.1
+  },
+  "KGZ": {
+   "wgi": {
+    "va": {
+     "score": 42.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 65.3,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 34.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 48.7,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 43.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 25.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 25.0,
+    "annee": 2024
+   },
+   "gouvernance": 43.4
+  },
+  "LAO": {
+   "wgi": {
+    "va": {
+     "score": 27.5,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 75.3,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 40.2,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 44.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 48.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 28.0,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 33.0,
+    "annee": 2024
+   },
+   "gouvernance": 43.9
+  },
+  "LVA": {
+   "wgi": {
+    "va": {
+     "score": 78.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 79.8,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 69.3,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 73.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 76.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 63.6,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 59.0,
+    "annee": 2024
+   },
+   "gouvernance": 73.4
+  },
+  "LBN": {
+   "wgi": {
+    "va": {
+     "score": 46.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 43.4,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 29.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 40.8,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 41.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 23.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 22.0,
+    "annee": 2024
+   },
+   "gouvernance": 37.6
+  },
+  "LSO": {
+   "wgi": {
+    "va": {
+     "score": 59.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 65.4,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 39.2,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 47.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 51.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 42.5,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 37.0,
+    "annee": 2024
+   },
+   "gouvernance": 50.8
+  },
+  "LBR": {
+   "wgi": {
+    "va": {
+     "score": 58.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 63.2,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 28.4,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 40.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 44.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 28.6,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 27.0,
+    "annee": 2024
+   },
+   "gouvernance": 43.9
+  },
+  "LBY": {
+   "wgi": {
+    "va": {
+     "score": 31.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 33.4,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 21.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 26.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 31.5,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 17.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 13.0,
+    "annee": 2024
+   },
+   "gouvernance": 27.0
+  },
+  "LIE": {
+   "wgi": {
+    "va": {
+     "score": 82.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 92.3,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 85.8,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 82.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 86.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 83.4,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 85.5
+  },
+  "LTU": {
+   "wgi": {
+    "va": {
+     "score": 79.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 82.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 77.8,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 77.4,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 81.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 68.6,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 63.0,
+    "annee": 2024
+   },
+   "gouvernance": 77.7
+  },
+  "LUX": {
+   "wgi": {
+    "va": {
+     "score": 87.1,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 86.5,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 92.8,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 83.8,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 86.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 86.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 81.0,
+    "annee": 2024
+   },
+   "gouvernance": 87.3
+  },
+  "MAC": {
+   "wgi": {
+    "va": {
+     "score": 50.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 84.3,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 76.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 79.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 72.7,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 59.6,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 70.3
+  },
+  "MDG": {
+   "wgi": {
+    "va": {
+     "score": 45.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 56.4,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 34.5,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 41.2,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 43.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 27.1,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 26.0,
+    "annee": 2024
+   },
+   "gouvernance": 41.3
+  },
+  "MWI": {
+   "wgi": {
+    "va": {
+     "score": 57.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 62.7,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 40.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 45.4,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 56.4,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 34.7,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 34.0,
+    "annee": 2024
+   },
+   "gouvernance": 49.5
+  },
+  "MYS": {
+   "wgi": {
+    "va": {
+     "score": 55.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 71.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 71.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 67.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 65.4,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 59.4,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 50.0,
+    "annee": 2024
+   },
+   "gouvernance": 65.2
+  },
+  "MDV": {
+   "wgi": {
+    "va": {
+     "score": 49.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 67.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 47.4,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 48.7,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 58.5,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 41.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 38.0,
+    "annee": 2024
+   },
+   "gouvernance": 52.0
+  },
+  "MLI": {
+   "wgi": {
+    "va": {
+     "score": 34.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 21.8,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 24.3,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 41.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 39.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 29.1,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 27.0,
+    "annee": 2024
+   },
+   "gouvernance": 31.8
+  },
+  "MLT": {
+   "wgi": {
+    "va": {
+     "score": 75.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 83.8,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 68.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 62.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 69.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 51.6,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 46.0,
+    "annee": 2024
+   },
+   "gouvernance": 68.5
+  },
+  "MHL": {
+   "wgi": {
+    "va": {
+     "score": 74.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 92.2,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 45.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 42.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 74.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 55.2,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 64.1
+  },
+  "MRT": {
+   "wgi": {
+    "va": {
+     "score": 41.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 54.1,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 36.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 43.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 45.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 29.0,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 30.0,
+    "annee": 2024
+   },
+   "gouvernance": 41.6
+  },
+  "MUS": {
+   "wgi": {
+    "va": {
+     "score": 68.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 81.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 69.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 71.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 69.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 56.0,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 51.0,
+    "annee": 2024
+   },
+   "gouvernance": 69.7
+  },
+  "MEX": {
+   "wgi": {
+    "va": {
+     "score": 52.5,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 55.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 48.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 51.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 39.4,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 29.0,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 26.0,
+    "annee": 2024
+   },
+   "gouvernance": 46.0
+  },
+  "FSM": {
+   "wgi": {
+    "va": {
+     "score": 74.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 92.2,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 50.8,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 42.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 74.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 61.6,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 65.9
+  },
+  "MDA": {
+   "wgi": {
+    "va": {
+     "score": 62.5,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 63.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 56.7,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 54.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 56.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 42.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 43.0,
+    "annee": 2024
+   },
+   "gouvernance": 56.1
+  },
+  "MCO": {
+   "wgi": {
+    "va": {
+     "score": 74.9,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 87.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 87.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 82.4,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 85.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 71.8,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 81.7
+  },
+  "MNG": {
+   "wgi": {
+    "va": {
+     "score": 62.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 75.5,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 48.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 54.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 56.7,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 39.0,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 33.0,
+    "annee": 2024
+   },
+   "gouvernance": 56.0
+  },
+  "MNE": {
+   "wgi": {
+    "va": {
+     "score": 65.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 73.5,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 62.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 59.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 62.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 49.6,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 46.0,
+    "annee": 2024
+   },
+   "gouvernance": 61.9
+  },
+  "MAR": {
+   "wgi": {
+    "va": {
+     "score": 45.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 56.1,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 56.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 55.2,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 53.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 37.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 37.0,
+    "annee": 2024
+   },
+   "gouvernance": 50.5
+  },
+  "MOZ": {
+   "wgi": {
+    "va": {
+     "score": 41.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 36.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 35.8,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 42.4,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 39.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 25.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 25.0,
+    "annee": 2024
+   },
+   "gouvernance": 36.9
+  },
+  "MMR": {
+   "wgi": {
+    "va": {
+     "score": 19.4,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 28.5,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 19.2,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 30.4,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 29.5,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 21.7,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 16.0,
+    "annee": 2024
+   },
+   "gouvernance": 24.8
+  },
+  "NAM": {
+   "wgi": {
+    "va": {
+     "score": 64.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 78.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 54.4,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 56.7,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 64.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 51.0,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 49.0,
+    "annee": 2024
+   },
+   "gouvernance": 61.7
+  },
+  "NRU": {
+   "wgi": {
+    "va": {
+     "score": 67.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 86.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 54.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 45.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 63.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 57.3,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 62.4
+  },
+  "NPL": {
+   "wgi": {
+    "va": {
+     "score": 54.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 57.8,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 36.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 44.2,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 53.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 32.5,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 34.0,
+    "annee": 2024
+   },
+   "gouvernance": 46.5
+  },
+  "NLD": {
+   "wgi": {
+    "va": {
+     "score": 86.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 75.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 88.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 80.2,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 86.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 85.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 78.0,
+    "annee": 2024
+   },
+   "gouvernance": 83.7
+  },
+  "NCL": {
+   "wgi": {
+    "va": {
+     "score": 59.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 70.7,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 62.9,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 50.8,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": null
+  },
+  "NZL": {
+   "wgi": {
+    "va": {
+     "score": 87.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 86.3,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 90.7,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 87.4,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 85.9,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 86.1,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 83.0,
+    "annee": 2024
+   },
+   "gouvernance": 87.3
+  },
+  "NIC": {
+   "wgi": {
+    "va": {
+     "score": 25.4,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 65.4,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 34.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 39.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 32.5,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 20.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 14.0,
+    "annee": 2024
+   },
+   "gouvernance": 36.1
+  },
+  "NER": {
+   "wgi": {
+    "va": {
+     "score": 36.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 34.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 34.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 42.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 40.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 33.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 34.0,
+    "annee": 2024
+   },
+   "gouvernance": 36.9
+  },
+  "NGA": {
+   "wgi": {
+    "va": {
+     "score": 45.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 35.1,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 33.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 44.4,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 43.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 26.5,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 26.0,
+    "annee": 2024
+   },
+   "gouvernance": 38.0
+  },
+  "MKD": {
+   "wgi": {
+    "va": {
+     "score": 61.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 72.2,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 56.4,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 63.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 56.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 42.0,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 40.0,
+    "annee": 2024
+   },
+   "gouvernance": 58.6
+  },
+  "NOR": {
+   "wgi": {
+    "va": {
+     "score": 91.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 84.5,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 90.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 82.8,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 90.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 87.0,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 81.0,
+    "annee": 2024
+   },
+   "gouvernance": 87.7
+  },
+  "OMN": {
+   "wgi": {
+    "va": {
+     "score": 37.4,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 76.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 60.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 67.4,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 66.9,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 58.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 55.0,
+    "annee": 2024
+   },
+   "gouvernance": 61.0
+  },
+  "PAK": {
+   "wgi": {
+    "va": {
+     "score": 37.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 31.4,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 39.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 39.7,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 41.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 26.5,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 27.0,
+    "annee": 2024
+   },
+   "gouvernance": 35.9
+  },
+  "PLW": {
+   "wgi": {
+    "va": {
+     "score": 76.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 88.4,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 54.5,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 63.2,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 77.9,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 58.4,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 69.8
+  },
+  "PAN": {
+   "wgi": {
+    "va": {
+     "score": 66.5,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 69.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 56.8,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 53.4,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 53.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 36.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 33.0,
+    "annee": 2024
+   },
+   "gouvernance": 56.2
+  },
+  "PNG": {
+   "wgi": {
+    "va": {
+     "score": 53.4,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 56.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 37.8,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 44.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 49.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 32.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 31.0,
+    "annee": 2024
+   },
+   "gouvernance": 45.6
+  },
+  "PRY": {
+   "wgi": {
+    "va": {
+     "score": 55.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 68.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 47.7,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 55.0,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 48.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 27.7,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 24.0,
+    "annee": 2024
+   },
+   "gouvernance": 50.3
+  },
+  "PER": {
+   "wgi": {
+    "va": {
+     "score": 56.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 56.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 49.4,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 57.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 47.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 32.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 31.0,
+    "annee": 2024
+   },
+   "gouvernance": 50.2
+  },
+  "PHL": {
+   "wgi": {
+    "va": {
+     "score": 53.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 51.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 56.3,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 58.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 50.9,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 36.5,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 33.0,
+    "annee": 2024
+   },
+   "gouvernance": 51.0
+  },
+  "POL": {
+   "wgi": {
+    "va": {
+     "score": 72.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 77.8,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 68.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 69.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 68.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 65.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 53.0,
+    "annee": 2024
+   },
+   "gouvernance": 70.2
+  },
+  "PRT": {
+   "wgi": {
+    "va": {
+     "score": 81.1,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 77.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 73.3,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 65.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 75.9,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 63.6,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 57.0,
+    "annee": 2024
+   },
+   "gouvernance": 72.8
+  },
+  "PRI": {
+   "wgi": {
+    "va": {
+     "score": 64.9,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 72.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 43.7,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 60.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 68.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 59.0,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 63.0,
+    "annee": 2014
+   },
+   "gouvernance": 61.3
+  },
+  "QAT": {
+   "wgi": {
+    "va": {
+     "score": 33.9,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 83.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 72.7,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 72.7,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 67.9,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 65.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 59.0,
+    "annee": 2024
+   },
+   "gouvernance": 66.2
+  },
+  "ROU": {
+   "wgi": {
+    "va": {
+     "score": 65.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 69.2,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 59.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 60.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 63.5,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 48.0,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 46.0,
+    "annee": 2024
+   },
+   "gouvernance": 61.1
+  },
+  "RUS": {
+   "wgi": {
+    "va": {
+     "score": 31.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 49.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 42.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 34.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 37.7,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 28.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 22.0,
+    "annee": 2024
+   },
+   "gouvernance": 37.2
+  },
+  "RWA": {
+   "wgi": {
+    "va": {
+     "score": 43.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 67.7,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 59.7,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 59.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 60.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 60.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 57.0,
+    "annee": 2024
+   },
+   "gouvernance": 58.7
+  },
+  "WSM": {
+   "wgi": {
+    "va": {
+     "score": 74.5,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 89.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 56.5,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 54.2,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 76.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 61.3,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 68.6
+  },
+  "SMR": {
+   "wgi": {
+    "va": {
+     "score": 80.5,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 90.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 70.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 70.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 82.4,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 71.8,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 77.6
+  },
+  "STP": {
+   "wgi": {
+    "va": {
+     "score": 61.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 75.2,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 36.7,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 39.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 51.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 50.6,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 45.0,
+    "annee": 2024
+   },
+   "gouvernance": 52.4
+  },
+  "SAU": {
+   "wgi": {
+    "va": {
+     "score": 26.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 65.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 67.5,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 67.0,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 63.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 64.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 59.0,
+    "annee": 2024
+   },
+   "gouvernance": 59.0
+  },
+  "SEN": {
+   "wgi": {
+    "va": {
+     "score": 60.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 62.7,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 57.5,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 51.0,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 55.5,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 51.1,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 45.0,
+    "annee": 2024
+   },
+   "gouvernance": 56.4
+  },
+  "SRB": {
+   "wgi": {
+    "va": {
+     "score": 50.1,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 59.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 53.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 56.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 53.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 35.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 35.0,
+    "annee": 2024
+   },
+   "gouvernance": 51.4
+  },
+  "SYC": {
+   "wgi": {
+    "va": {
+     "score": 70.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 86.1,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 68.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 60.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 68.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 72.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 72.0,
+    "annee": 2024
+   },
+   "gouvernance": 71.0
+  },
+  "SLE": {
+   "wgi": {
+    "va": {
+     "score": 49.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 58.8,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 33.3,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 36.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 44.7,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 32.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 33.0,
+    "annee": 2024
+   },
+   "gouvernance": 42.4
+  },
+  "SGP": {
+   "wgi": {
+    "va": {
+     "score": 54.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 89.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 95.2,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 91.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 83.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 87.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 84.0,
+    "annee": 2024
+   },
+   "gouvernance": 83.6
+  },
+  "SVK": {
+   "wgi": {
+    "va": {
+     "score": 73.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 77.3,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 64.3,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 62.0,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 66.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 49.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 49.0,
+    "annee": 2024
+   },
+   "gouvernance": 65.4
+  },
+  "SVN": {
+   "wgi": {
+    "va": {
+     "score": 77.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 81.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 74.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 66.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 73.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 60.7,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 60.0,
+    "annee": 2024
+   },
+   "gouvernance": 72.5
+  },
+  "SLB": {
+   "wgi": {
+    "va": {
+     "score": 69.1,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 78.7,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 35.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 39.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 61.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 44.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 43.0,
+    "annee": 2024
+   },
+   "gouvernance": 54.7
+  },
+  "SOM": {
+   "wgi": {
+    "va": {
+     "score": 28.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 27.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 13.3,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 26.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 22.9,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 13.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 9.0,
+    "annee": 2024
+   },
+   "gouvernance": 22.1
+  },
+  "ZAF": {
+   "wgi": {
+    "va": {
+     "score": 70.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 58.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 51.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 54.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 59.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 45.4,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 41.0,
+    "annee": 2024
+   },
+   "gouvernance": 56.7
+  },
+  "SSD": {
+   "wgi": {
+    "va": {
+     "score": 23.4,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 39.1,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 6.3,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 22.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 25.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 5.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 8.0,
+    "annee": 2024
+   },
+   "gouvernance": 20.4
+  },
+  "ESP": {
+   "wgi": {
+    "va": {
+     "score": 78.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 68.7,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 75.5,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 62.7,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 73.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 61.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 56.0,
+    "annee": 2024
+   },
+   "gouvernance": 69.9
+  },
+  "LKA": {
+   "wgi": {
+    "va": {
+     "score": 57.9,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 64.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 49.7,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 50.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 55.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 42.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 32.0,
+    "annee": 2024
+   },
+   "gouvernance": 53.4
+  },
+  "KNA": {
+   "wgi": {
+    "va": {
+     "score": 68.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 85.3,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 66.7,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 65.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 68.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 54.5,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 68.1
+  },
+  "LCA": {
+   "wgi": {
+    "va": {
+     "score": 71.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 85.4,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 58.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 59.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 68.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 57.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 59.0,
+    "annee": 2024
+   },
+   "gouvernance": 66.8
+  },
+  "VCT": {
+   "wgi": {
+    "va": {
+     "score": 69.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 87.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 56.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 57.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 68.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 62.6,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 63.0,
+    "annee": 2024
+   },
+   "gouvernance": 66.9
+  },
+  "SDN": {
+   "wgi": {
+    "va": {
+     "score": 21.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 29.3,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 12.4,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 25.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 28.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 16.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 15.0,
+    "annee": 2024
+   },
+   "gouvernance": 22.1
+  },
+  "SUR": {
+   "wgi": {
+    "va": {
+     "score": 62.1,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 76.1,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 52.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 41.8,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 55.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 40.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 40.0,
+    "annee": 2024
+   },
+   "gouvernance": 54.6
+  },
+  "SWE": {
+   "wgi": {
+    "va": {
+     "score": 87.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 80.5,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 89.5,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 82.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 87.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 87.5,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 80.0,
+    "annee": 2024
+   },
+   "gouvernance": 85.8
+  },
+  "CHE": {
+   "wgi": {
+    "va": {
+     "score": 85.9,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 85.2,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 92.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 84.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 87.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 88.1,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 81.0,
+    "annee": 2024
+   },
+   "gouvernance": 87.3
+  },
+  "SYR": {
+   "wgi": {
+    "va": {
+     "score": 28.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 25.0,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 19.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 24.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 28.7,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 15.4,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 12.0,
+    "annee": 2024
+   },
+   "gouvernance": 23.6
+  },
+  "TJK": {
+   "wgi": {
+    "va": {
+     "score": 25.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 60.4,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 38.3,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 41.7,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 38.5,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 22.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 19.0,
+    "annee": 2024
+   },
+   "gouvernance": 37.9
+  },
+  "TZA": {
+   "wgi": {
+    "va": {
+     "score": 43.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 57.3,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 47.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 47.0,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 49.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 41.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 41.0,
+    "annee": 2024
+   },
+   "gouvernance": 47.5
+  },
+  "THA": {
+   "wgi": {
+    "va": {
+     "score": 48.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 55.8,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 57.7,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 57.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 56.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 38.1,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 34.0,
+    "annee": 2024
+   },
+   "gouvernance": 52.3
+  },
+  "TLS": {
+   "wgi": {
+    "va": {
+     "score": 65.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 76.9,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 41.3,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 42.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 48.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 40.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 44.0,
+    "annee": 2024
+   },
+   "gouvernance": 52.5
+  },
+  "TGO": {
+   "wgi": {
+    "va": {
+     "score": 38.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 50.7,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 35.2,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 47.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 48.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 33.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 32.0,
+    "annee": 2024
+   },
+   "gouvernance": 42.3
+  },
+  "TON": {
+   "wgi": {
+    "va": {
+     "score": 72.5,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 88.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 51.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 51.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 71.4,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 39.6,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 62.4
+  },
+  "TTO": {
+   "wgi": {
+    "va": {
+     "score": 67.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 73.8,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 57.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 52.4,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 52.9,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 41.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 41.0,
+    "annee": 2024
+   },
+   "gouvernance": 57.5
+  },
+  "TUN": {
+   "wgi": {
+    "va": {
+     "score": 45.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 53.4,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 46.5,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 46.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 52.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 43.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 39.0,
+    "annee": 2024
+   },
+   "gouvernance": 48.0
+  },
+  "TUR": {
+   "wgi": {
+    "va": {
+     "score": 37.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 50.2,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 52.9,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 52.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 45.2,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 37.4,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 34.0,
+    "annee": 2024
+   },
+   "gouvernance": 45.9
+  },
+  "TKM": {
+   "wgi": {
+    "va": {
+     "score": 20.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 69.7,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 28.7,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 23.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 35.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 21.7,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 17.0,
+    "annee": 2024
+   },
+   "gouvernance": 33.2
+  },
+  "TUV": {
+   "wgi": {
+    "va": {
+     "score": 80.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 90.5,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 40.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 47.9,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 80.9,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 59.8,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 66.7
+  },
+  "UGA": {
+   "wgi": {
+    "va": {
+     "score": 39.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 50.4,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 46.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 45.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 47.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 25.8,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 26.0,
+    "annee": 2024
+   },
+   "gouvernance": 42.4
+  },
+  "UKR": {
+   "wgi": {
+    "va": {
+     "score": 56.2,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 59.8,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 40.1,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 50.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 45.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 34.1,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 35.0,
+    "annee": 2024
+   },
+   "gouvernance": 47.7
+  },
+  "ARE": {
+   "wgi": {
+    "va": {
+     "score": 38.1,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 80.1,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 75.4,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 75.7,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 67.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 71.3,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 68.0,
+    "annee": 2024
+   },
+   "gouvernance": 68.0
+  },
+  "GBR": {
+   "wgi": {
+    "va": {
+     "score": 81.3,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 70.7,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 77.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 80.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 79.5,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 78.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 71.0,
+    "annee": 2024
+   },
+   "gouvernance": 78.1
+  },
+  "USA": {
+   "wgi": {
+    "va": {
+     "score": 69.6,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 60.3,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 76.7,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 72.8,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 71.7,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 65.5,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 65.0,
+    "annee": 2024
+   },
+   "gouvernance": 69.4
+  },
+  "URY": {
+   "wgi": {
+    "va": {
+     "score": 80.0,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 88.4,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 70.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 65.0,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 74.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 79.4,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 76.0,
+    "annee": 2024
+   },
+   "gouvernance": 76.1
+  },
+  "UZB": {
+   "wgi": {
+    "va": {
+     "score": 34.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 67.4,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 48.3,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 46.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 48.1,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 34.1,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 32.0,
+    "annee": 2024
+   },
+   "gouvernance": 46.5
+  },
+  "VUT": {
+   "wgi": {
+    "va": {
+     "score": 67.8,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 82.3,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 37.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 49.6,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 67.3,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 44.4,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 50.0,
+    "annee": 2024
+   },
+   "gouvernance": 58.1
+  },
+  "VEN": {
+   "wgi": {
+    "va": {
+     "score": 25.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 39.2,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 23.8,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 21.3,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 22.4,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 16.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 10.0,
+    "annee": 2024
+   },
+   "gouvernance": 24.9
+  },
+  "VNM": {
+   "wgi": {
+    "va": {
+     "score": 34.5,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 67.7,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 56.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 53.1,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 55.7,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 45.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 40.0,
+    "annee": 2024
+   },
+   "gouvernance": 52.1
+  },
+  "VIR": {
+   "wgi": {
+    "va": {
+     "score": 72.6,
+     "annee": 2017
+    },
+    "pv": {
+     "score": 82.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 59.6,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 74.2,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 68.0,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 46.7,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 67.3
+  },
+  "PSE": {
+   "wgi": {
+    "va": {
+     "score": 35.9,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 32.1,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 25.4,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 48.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 42.8,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 36.3,
+     "annee": 2025
+    }
+   },
+   "cpi": null,
+   "gouvernance": 36.8
+  },
+  "YEM": {
+   "wgi": {
+    "va": {
+     "score": 25.7,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 21.7,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 14.0,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 30.2,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 26.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 14.2,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 13.0,
+    "annee": 2024
+   },
+   "gouvernance": 22.1
+  },
+  "ZMB": {
+   "wgi": {
+    "va": {
+     "score": 52.1,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 64.6,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 44.4,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 47.7,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 50.5,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 38.9,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 39.0,
+    "annee": 2024
+   },
+   "gouvernance": 49.7
+  },
+  "ZWE": {
+   "wgi": {
+    "va": {
+     "score": 33.9,
+     "annee": 2025
+    },
+    "pv": {
+     "score": 50.3,
+     "annee": 2025
+    },
+    "ge": {
+     "score": 34.2,
+     "annee": 2025
+    },
+    "rq": {
+     "score": 33.5,
+     "annee": 2025
+    },
+    "rl": {
+     "score": 38.6,
+     "annee": 2025
+    },
+    "cc": {
+     "score": 22.0,
+     "annee": 2025
+    }
+   },
+   "cpi": {
+    "score": 21.0,
+    "annee": 2024
+   },
+   "gouvernance": 35.4
+  },
+  "TWN": {
+   "wgi": {},
+   "cpi": {
+    "score": 67.0,
+    "annee": 2024
+   },
+   "gouvernance": null
+  }
+ }
+}
