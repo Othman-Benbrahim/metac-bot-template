@@ -52,6 +52,7 @@ ALIMENTE_LE_BOT = {
 # mensuelle ne fait de commit qu'une fois par mois) : rythme propre, en jours (premier bilan du serveur, 2026-12-04).
 RYTHME_FICHIER = {
     "registre/gscpi.csv": 31,                          # 2026-12-14 : GSCPI mensuel (Fed de New York)
+    "registre/fond-structurel.json": 31,               # 2026-12-16 : fond structurel (WGI, CPI), mensuel
     "registre/estat-tokyo-cpi.csv": 31, "registre/estat-meta-tokyo.json": 31, "registre/estat-tableaux-tokyo.json": 31,
     "registre/rougeole-cdc.csv": 7, "registre/tennis-wiki": 14,  # 14 : trêve du tennis en fin d'année (13/12)
     "registre/acaps-risques.csv": 31,
