@@ -1,6 +1,6 @@
 # Préenregistrement : Kronos (modèle de fondation des bougies financières) contre la brique en séance (2026-12-16)
 
-Statut : PROPOSÉ à l'auteur le 2026-12-16, avant tout calcul. Accord de l'auteur pour le rédiger à 21 h 08 (« Yep »).
+Statut : VALIDÉ par l'auteur le 2026-12-16 à 21 h 11, puis AMENDÉ à 21 h 22 (voir l'amendement), avant tout calcul de score. Une seule passe. Accord de l'auteur pour le rédiger à 21 h 08 (« Yep »).
 Dépôt : github.com/shiyu-coder/Kronos (MIT ; Shi et al., arXiv 2508.02739, AAAI 2026).
 
 ## Question
@@ -57,3 +57,17 @@ Si les quatre contrôles passent, le verdict est celui du critère, sans autre v
 - Gratuit : calcul sur processeur dans l'espace de travail cloud ou GitHub Actions ; modèles effacés après.
 
 Programme prévu : mise_au_point/kronos_seance.py ; résultat : registre/kronos-seance.json. Une seule passe.
+
+## Amendement du 2026-12-16, 21 h 22 (avant tout calcul de score ; accord de l'auteur : « va pour la version à 24 minutes »)
+Chronométrage fait avant toute prévision notée (pas de score) : sur nos 2 cœurs, une étape quotidienne de 100
+trajectoires prend 16 s avec Kronos-small et 59 s avec Kronos-base ; la grille d'origine demandait environ 150 h
+(small) et 600 h (base). Changements, et seulement eux :
+- **Kronos-base retiré** : un seul bras, K1 = Kronos-small, avec 100 trajectoires (inchangé). Holm sur un seul bras.
+- **Un départ tous les 15 jours** au lieu de 5 (indices de la grille marches-seance pris de 15 en 15, à partir du même
+  premier indice), toujours à partir du 1er septembre 2025.
+- Pour un départ dont l'horizon de 90 jours dépasse la dernière bougie, les trajectoires sont générées sur le plus
+  long horizon encore jugeable (7 ou 30 jours).
+- Calcul réparti sur des travaux GitHub Actions parallèles (actif × tranche de départs) ; la graine des trajectoires
+  est fixée par départ (20261216 + rang du départ), ce qui rend chaque départ reproductible quelle que soit la tranche.
+- Contrôle 3 : la référence de comparaison est la perte de D1 publiée (0,50441) recalculée par la fonction de
+  marches_seance sur le fichier de bougies au commit f18e9b86 (résultat du 11/12).

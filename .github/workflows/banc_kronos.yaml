@@ -1,0 +1,99 @@
+name: Banc Kronos en séance
+
+# 2026-12-16 : essai préenregistré (preenregistrements/kronos-seance.md, validé 21 h 11, amendé 21 h 22). Une seule
+# passe, lancée à la main. Kronos-small, 100 trajectoires, calcul sur processeur réparti en tranches parallèles,
+# puis une mesure unique. Gratuit (pas de clé). Rien n'est posté.
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: banc-kronos
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  KRONOS_SRC: ${{ github.workspace }}/kronos-src
+  KRONOS_COMMIT: "main"
+
+jobs:
+  tranches:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 17
+      matrix:
+        produit: [BTC-USD, ETH-USD, LTC-USD, BCH-USD]
+        k: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+      - run: git clone --depth 1 https://github.com/shiyu-coder/Kronos kronos-src
+      - name: Tranche
+        run: >
+          uv run --no-project --with "torch==2.9.1" --index-url https://download.pytorch.org/whl/cpu
+          --extra-index-url https://pypi.org/simple --with einops==0.8.1 --with huggingface_hub==0.33.1
+          --with safetensors --with pandas --with numpy --with scipy --with pyyaml --with tqdm
+          python -u mise_au_point/kronos_seance.py tranche ${{ matrix.produit }} ${{ matrix.k }} 4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tranche-${{ matrix.produit }}-${{ matrix.k }}
+          path: registre/kronos-seance-tranches/${{ matrix.produit }}-${{ matrix.k }}.json
+
+  controles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+      - run: git clone --depth 1 https://github.com/shiyu-coder/Kronos kronos-src
+      - name: Contrôles 1 et 4
+        run: >
+          uv run --no-project --with "torch==2.9.1" --index-url https://download.pytorch.org/whl/cpu
+          --extra-index-url https://pypi.org/simple --with einops==0.8.1 --with huggingface_hub==0.33.1
+          --with safetensors --with pandas --with numpy --with scipy --with pyyaml --with tqdm
+          python -u mise_au_point/kronos_seance.py controles
+      - uses: actions/upload-artifact@v4
+        with:
+          name: controles
+          path: registre/kronos-seance-tranches/controles.json
+
+  mesure:
+    needs: [tranches, controles]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+      - uses: actions/download-artifact@v4
+        with:
+          path: art
+      - run: mkdir -p registre/kronos-seance-tranches && cp art/*/*.json registre/kronos-seance-tranches/
+      - run: uv sync --locked
+      - name: Mesure unique
+        run: uv run python -u mise_au_point/kronos_seance.py mesure
+      - name: Enregistrer le résultat
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add registre/kronos-seance.json registre/kronos-seance-tranches
+          git commit -m "Banc Kronos en séance : résultat de la passe unique" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 10; done
