@@ -303,8 +303,8 @@
    "sujet": "Sonde d'accès : WFP HungerMap, Frontex, ILOSTAT (repérés dans l'annuaire osintguide.com)",
    "source": "accord de l'auteur, 16/12 à 3 h 09 (« Vérifie le 1, 2, 3 »)",
    "etat": "en_cours",
-   "fait": "serveur/sondes/sonde_faim_frontex_ilo.py et tâche sonde_faim_frontex_ilo : robots.txt brut des six hôtes, puis quelques adresses seulement si robots.txt l'autorise ; rien d'écrit",
-   "reste": "lire le résultat de la sonde et les licences ; rien n'est collecté sans accord de l'auteur"
+   "fait": "serveur/sondes/sonde_faim_frontex_ilo.py et tâche sonde_faim_frontex_ilo : robots.txt brut des six hôtes, puis quelques adresses seulement si robots.txt l'autorise ; rien d'écrit ; 16/12 3 h 23, décision de l'auteur : HungerMap gardé sur le serveur seulement, rien d'affiché (comme ACLED ; conditions du PAM : usage personnel et non commercial, pas de redistribution ni d'œuvre dérivée)",
+   "reste": "lire le résultat de la sonde (robots.txt, adresse de données) ; si robots.txt l'autorise : collecte HungerMap sur le serveur, rien de publié ; Frontex et ILOSTAT selon la sonde"
   }
  ]
 }
