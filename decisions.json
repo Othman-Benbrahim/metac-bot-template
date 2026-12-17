@@ -409,6 +409,14 @@
    "etat": "fait",
    "fait": "préenregistrement preenregistrements/fourchettes-familles.md ; programme mise_au_point/fourchettes_familles.py ; relecture indépendante « prêt » au second passage ; suite 1502 réussis ; VERDICT de la passe unique (contrôles 1, 2, 3 passés ; sanité 2 772 départs, 0,751/0,580/0,763/0,579) : taux CRITÈRE ATTEINT (80 % : 0,788 et 0,793 ; 60 % : 0,622 et 0,610 ; 1 398 fourchettes par horizon) ; changes CRITÈRE NON ATTEINT (80 % à 7 jours : 0,746, sous 0,75) ; métaux NON CONCLUE (Twelve Data n'a rendu aucune série) ; BRANCHÉ dans le bot (décision de l'auteur 17/12 21 h 41) : taux_fourchette.py, rendements du Trésor à 2, 10, 30 ans, questions numériques seulement, horizon ≤ 15 jours, garde des bornes de la question, reconnaissance étroite (Treasury/UST) ; distribution du modèle scellée à côté ; audit des briques étendu ; relecture indépendante « prêt » ; suite 1504 réussis",
    "reste": "DGS2 et DGS30 ajoutés à collecte_fred.py : la brique ne sert à 2 et 30 ans qu'après le prochain passage de la collecte FRED du serveur ; changes : ni branchés ni retouchés ; métaux : comprendre pourquoi Twelve Data n'a rien rendu"
+  },
+  {
+   "date": "2026-12-17",
+   "sujet": "Comptage par l'historique : règle commune pour toutes les questions « combien de… » (préenregistrement comptage-historique)",
+   "source": "diagnostic du 17/12 (choix multiples trop sûrs d'une case) ; rappel de l'auteur 22 h 04 (règles communes, pas question par question) ; voie 2 validée 22 h 06",
+   "etat": "en_cours",
+   "fait": "préenregistrement preenregistrements/comptage-historique.md (avec précisions techniques avant calcul) ; le préenregistrement « votes dissidents au FOMC » est abandonné (trop étroit)",
+   "reste": "programme, relecture indépendante, passe unique, verdict publié tel quel ; branchement = décision de l'auteur ; extraction des valeurs passées dans la recherche à construire et vérifier en production"
   }
  ]
 }
