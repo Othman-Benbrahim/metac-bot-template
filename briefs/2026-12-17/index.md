@@ -26,3 +26,8 @@
 - [fcc-moved-for-release-of-114-jui-f-workers-supporters-detain](fcc-moved-for-release-of-114-jui-f-workers-supporters-detain.md) (telephone/Qwen3-14B-Q4_0)
 - [bilawal-pm-shehbaz-discuss-national-political-matters-amid-r](bilawal-pm-shehbaz-discuss-national-political-matters-amid-r.md) (telephone/Qwen3-14B-Q4_0)
 - [electoral-rolls-frozen-in-21-punjab-districts-until-local-go](electoral-rolls-frozen-in-21-punjab-districts-until-local-go.md) (telephone/Qwen3-14B-Q4_0)
+- [fauji-fertiliser-not-entirely-govt-owned-cannot-be-taxed-as](fauji-fertiliser-not-entirely-govt-owned-cannot-be-taxed-as.md) (telephone/Qwen3-14B-Q4_0)
+- [russia-hits-ukraine-with-deadly-strikes-despite-start-of-pri](russia-hits-ukraine-with-deadly-strikes-despite-start-of-pri.md) (telephone/Qwen3-14B-Q4_0)
+- [yemens-houthis-say-saudi-strike-kills-15-mostly-children](yemens-houthis-say-saudi-strike-kills-15-mostly-children.md) (telephone/Qwen3-14B-Q4_0)
+- [eu-names-black-sea-deal-energy-ceasefire-as-conditions-for-n](eu-names-black-sea-deal-energy-ceasefire-as-conditions-for-n.md) (telephone/Qwen3-14B-Q4_0)
+- [eu-confirms-postponing-approval-of-additional-funding-progra](eu-confirms-postponing-approval-of-additional-funding-progra.md) (telephone/Qwen3-14B-Q4_0)
