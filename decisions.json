@@ -377,6 +377,14 @@
    "etat": "fait",
    "fait": "revue Metaculus en lecture seule (review_bot, 60 jours, 84 questions notées ; le journal du run imprime désormais une ligne par question) : score de pair moyen −11,1, somme −929 ; tournoi FutureEval −992 sur 19 questions, MiniBench ≈ 0 ; binaires −1,5 en moyenne, choix multiples −27, discrètes −22, numériques −10 ; familles les plus coûteuses : résultats d'entreprise (BPA, revenus) −231 sur 5, conflits −218 sur 10, Fed −159 sur 2. Briques : 2 questions numériques sur 140 ont reçu une fourchette ; aucune question binaire de seuil de prix reconnue depuis le 20/11. Constats : (1) Trump-Poutine (−240) : brique « rencontres » (en personne seulement) appliquée à « rencontre OU appel », choisie par le juge (0,049 posté contre 0,90 du pipeline) ; porte (27/11) et périmètre (02/12) ajoutés depuis, non revérifié sur ce cas ; (2) journal-bot garde la probabilité d'avant le juge : autopsie et score_registre ont mesuré 0,90 au lieu de 0,049 posté (1 binaire résolue sur 38 touchée) ; (3) reconnaissance manquée : « BTC_USD » (souligné), S&P 500 + « Nasdaq » dans la parenthèse (deux actifs → aucun), « NASDAQ close below … during December » (lire), inflation de Tokyo écrite « Tokyo 23-ward CPI … (\"core\") » (ordre des mots) ; Brent du 14/12 reconnu mais non servi (fraîcheur FRED probable, non vérifié)",
    "reste": "corrections proposées à l'auteur, non faites (touchent le bot : relecture indépendante + suite complète) : reconnaissance des actifs et de Tokyo ; journal de la probabilité réellement postée pour l'autopsie et le score ; examen des familles résultats d'entreprise (BPA) et Fed (votes dissidents)"
+  },
+  {
+   "date": "2026-12-17",
+   "sujet": "Corrections et amélioration du score (préenregistrement)",
+   "source": "validé par l'auteur 17/12 18 h 47 (« Je valide tout ») ; seuil de la partie C laissé à Claude",
+   "etat": "en_cours",
+   "fait": "préenregistrement preenregistrements/corrections-score-2026-12-17.md ; critère d'engagement officiel : ≥ 30 oui/non résolues après corrections, réussite ≥ 70 % ET score de pair moyen > 0",
+   "reste": "A1 reconnaissance (BTC_USD, deux actifs dont un en parenthèse, « during <mois> », Tokyo) ; A2 journal de la valeur réellement postée (autopsie, score, tableau) ; A3 constat Brent 14/12 ; B revue hebdomadaire avec alerte d'écart ; C préenregistrements BPA et Fed (votes dissidents) ; relevé du critère"
   }
  ]
 }
