@@ -1,0 +1,7235 @@
+{
+ "preenregistrement": "preenregistrements/comptage-historique-2pas.md",
+ "controles": {
+  "1_aucune_valeur_posterieure": {
+   "violations": 0,
+   "passe": true
+  },
+  "2_dates_communes_pas_quotidien": {
+   "dates": 415,
+   "premiere": "2019-01-04",
+   "derniere": "2026-12-11",
+   "violations": 0,
+   "passe": true
+  },
+  "3_series_ecartees_moins_de_100_questions": [
+   {
+    "serie": "ccc:evenements",
+    "questions": 92
+   },
+   {
+    "serie": "feux:AD",
+    "questions": 25
+   },
+   {
+    "serie": "feux:AE",
+    "questions": 25
+   },
+   {
+    "serie": "feux:AF",
+    "questions": 25
+   },
+   {
+    "serie": "feux:AG",
+    "questions": 25
+   },
+   {
+    "serie": "feux:AI",
+    "questions": 25
+   },
+   {
+    "serie": "feux:AL",
+    "questions": 25
+   },
+   {
+    "serie": "feux:AM",
+    "questions": 25
+   },
+   {
+    "serie": "feux:AO",
+    "questions": 25
+   },
+   {
+    "serie": "feux:AQ",
+    "questions": 25
+   },
+   {
+    "serie": "feux:AR",
+    "questions": 25
+   },
+   {
+    "serie": "feux:AS",
+    "questions": 25
+   },
+   {
+    "serie": "feux:AT",
+    "questions": 25
+   },
+   {
+    "serie": "feux:AU",
+    "questions": 25
+   },
+   {
+    "serie": "feux:AW",
+    "questions": 25
+   },
+   {
+    "serie": "feux:AX",
+    "questions": 25
+   },
+   {
+    "serie": "feux:AZ",
+    "questions": 25
+   },
+   {
+    "serie": "feux:BA",
+    "questions": 25
+   },
+   {
+    "serie": "feux:BB",
+    "questions": 25
+   },
+   {
+    "serie": "feux:BD",
+    "questions": 25
+   },
+   {
+    "serie": "feux:BE",
+    "questions": 25
+   },
+   {
+    "serie": "feux:BF",
+    "questions": 25
+   },
+   {
+    "serie": "feux:BG",
+    "questions": 25
+   },
+   {
+    "serie": "feux:BH",
+    "questions": 25
+   },
+   {
+    "serie": "feux:BI",
+    "questions": 25
+   },
+   {
+    "serie": "feux:BJ",
+    "questions": 25
+   },
+   {
+    "serie": "feux:BL",
+    "questions": 25
+   },
+   {
+    "serie": "feux:BM",
+    "questions": 25
+   },
+   {
+    "serie": "feux:BN",
+    "questions": 25
+   },
+   {
+    "serie": "feux:BO",
+    "questions": 25
+   },
+   {
+    "serie": "feux:BS",
+    "questions": 25
+   },
+   {
+    "serie": "feux:BT",
+    "questions": 25
+   },
+   {
+    "serie": "feux:BW",
+    "questions": 25
+   },
+   {
+    "serie": "feux:BY",
+    "questions": 25
+   },
+   {
+    "serie": "feux:BZ",
+    "questions": 25
+   },
+   {
+    "serie": "feux:CA",
+    "questions": 25
+   },
+   {
+    "serie": "feux:CD",
+    "questions": 25
+   },
+   {
+    "serie": "feux:CF",
+    "questions": 25
+   },
+   {
+    "serie": "feux:CG",
+    "questions": 25
+   },
+   {
+    "serie": "feux:CH",
+    "questions": 25
+   },
+   {
+    "serie": "feux:CI",
+    "questions": 25
+   },
+   {
+    "serie": "feux:CK",
+    "questions": 25
+   },
+   {
+    "serie": "feux:CL",
+    "questions": 25
+   },
+   {
+    "serie": "feux:CM",
+    "questions": 25
+   },
+   {
+    "serie": "feux:CO",
+    "questions": 25
+   },
+   {
+    "serie": "feux:CR",
+    "questions": 25
+   },
+   {
+    "serie": "feux:CU",
+    "questions": 25
+   },
+   {
+    "serie": "feux:CV",
+    "questions": 25
+   },
+   {
+    "serie": "feux:CW",
+    "questions": 25
+   },
+   {
+    "serie": "feux:CY",
+    "questions": 25
+   },
+   {
+    "serie": "feux:CZ",
+    "questions": 25
+   },
+   {
+    "serie": "feux:DE",
+    "questions": 25
+   },
+   {
+    "serie": "feux:DJ",
+    "questions": 25
+   },
+   {
+    "serie": "feux:DK",
+    "questions": 25
+   },
+   {
+    "serie": "feux:DM",
+    "questions": 25
+   },
+   {
+    "serie": "feux:DO",
+    "questions": 25
+   },
+   {
+    "serie": "feux:DZ",
+    "questions": 25
+   },
+   {
+    "serie": "feux:EC",
+    "questions": 25
+   },
+   {
+    "serie": "feux:EE",
+    "questions": 25
+   },
+   {
+    "serie": "feux:EG",
+    "questions": 25
+   },
+   {
+    "serie": "feux:EH",
+    "questions": 25
+   },
+   {
+    "serie": "feux:ER",
+    "questions": 25
+   },
+   {
+    "serie": "feux:ES",
+    "questions": 25
+   },
+   {
+    "serie": "feux:ET",
+    "questions": 25
+   },
+   {
+    "serie": "feux:FI",
+    "questions": 25
+   },
+   {
+    "serie": "feux:FJ",
+    "questions": 25
+   },
+   {
+    "serie": "feux:FK",
+    "questions": 25
+   },
+   {
+    "serie": "feux:FM",
+    "questions": 25
+   },
+   {
+    "serie": "feux:FO",
+    "questions": 25
+   },
+   {
+    "serie": "feux:FR",
+    "questions": 25
+   },
+   {
+    "serie": "feux:GA",
+    "questions": 25
+   },
+   {
+    "serie": "feux:GB",
+    "questions": 25
+   },
+   {
+    "serie": "feux:GD",
+    "questions": 25
+   },
+   {
+    "serie": "feux:GE",
+    "questions": 25
+   },
+   {
+    "serie": "feux:GG",
+    "questions": 25
+   },
+   {
+    "serie": "feux:GH",
+    "questions": 25
+   },
+   {
+    "serie": "feux:GL",
+    "questions": 25
+   },
+   {
+    "serie": "feux:GM",
+    "questions": 25
+   },
+   {
+    "serie": "feux:GN",
+    "questions": 25
+   },
+   {
+    "serie": "feux:GQ",
+    "questions": 25
+   },
+   {
+    "serie": "feux:GR",
+    "questions": 25
+   },
+   {
+    "serie": "feux:GS",
+    "questions": 25
+   },
+   {
+    "serie": "feux:GT",
+    "questions": 25
+   },
+   {
+    "serie": "feux:GU",
+    "questions": 25
+   },
+   {
+    "serie": "feux:GW",
+    "questions": 25
+   },
+   {
+    "serie": "feux:GY",
+    "questions": 25
+   },
+   {
+    "serie": "feux:HK",
+    "questions": 25
+   },
+   {
+    "serie": "feux:HM",
+    "questions": 25
+   },
+   {
+    "serie": "feux:HN",
+    "questions": 25
+   },
+   {
+    "serie": "feux:HR",
+    "questions": 25
+   },
+   {
+    "serie": "feux:HT",
+    "questions": 25
+   },
+   {
+    "serie": "feux:HU",
+    "questions": 25
+   },
+   {
+    "serie": "feux:ID",
+    "questions": 25
+   },
+   {
+    "serie": "feux:IE",
+    "questions": 25
+   },
+   {
+    "serie": "feux:IL",
+    "questions": 25
+   },
+   {
+    "serie": "feux:IM",
+    "questions": 25
+   },
+   {
+    "serie": "feux:IN",
+    "questions": 25
+   },
+   {
+    "serie": "feux:IO",
+    "questions": 25
+   },
+   {
+    "serie": "feux:IQ",
+    "questions": 25
+   },
+   {
+    "serie": "feux:IR",
+    "questions": 25
+   },
+   {
+    "serie": "feux:IS",
+    "questions": 25
+   },
+   {
+    "serie": "feux:IT",
+    "questions": 25
+   },
+   {
+    "serie": "feux:JE",
+    "questions": 25
+   },
+   {
+    "serie": "feux:JM",
+    "questions": 25
+   },
+   {
+    "serie": "feux:JO",
+    "questions": 25
+   },
+   {
+    "serie": "feux:JP",
+    "questions": 25
+   },
+   {
+    "serie": "feux:KE",
+    "questions": 25
+   },
+   {
+    "serie": "feux:KG",
+    "questions": 25
+   },
+   {
+    "serie": "feux:KH",
+    "questions": 25
+   },
+   {
+    "serie": "feux:KI",
+    "questions": 25
+   },
+   {
+    "serie": "feux:KM",
+    "questions": 25
+   },
+   {
+    "serie": "feux:KN",
+    "questions": 25
+   },
+   {
+    "serie": "feux:KP",
+    "questions": 25
+   },
+   {
+    "serie": "feux:KR",
+    "questions": 25
+   },
+   {
+    "serie": "feux:KW",
+    "questions": 25
+   },
+   {
+    "serie": "feux:KY",
+    "questions": 25
+   },
+   {
+    "serie": "feux:KZ",
+    "questions": 25
+   },
+   {
+    "serie": "feux:LA",
+    "questions": 25
+   },
+   {
+    "serie": "feux:LC",
+    "questions": 25
+   },
+   {
+    "serie": "feux:LI",
+    "questions": 25
+   },
+   {
+    "serie": "feux:LK",
+    "questions": 25
+   },
+   {
+    "serie": "feux:LR",
+    "questions": 25
+   },
+   {
+    "serie": "feux:LS",
+    "questions": 25
+   },
+   {
+    "serie": "feux:LT",
+    "questions": 25
+   },
+   {
+    "serie": "feux:LU",
+    "questions": 25
+   },
+   {
+    "serie": "feux:LV",
+    "questions": 25
+   },
+   {
+    "serie": "feux:LY",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MA",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MC",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MD",
+    "questions": 25
+   },
+   {
+    "serie": "feux:ME",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MF",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MG",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MH",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MK",
+    "questions": 25
+   },
+   {
+    "serie": "feux:ML",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MM",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MN",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MO",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MP",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MR",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MS",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MT",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MU",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MV",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MW",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MX",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MY",
+    "questions": 25
+   },
+   {
+    "serie": "feux:MZ",
+    "questions": 25
+   },
+   {
+    "serie": "feux:NA",
+    "questions": 25
+   },
+   {
+    "serie": "feux:NC",
+    "questions": 25
+   },
+   {
+    "serie": "feux:NE",
+    "questions": 25
+   },
+   {
+    "serie": "feux:NF",
+    "questions": 25
+   },
+   {
+    "serie": "feux:NG",
+    "questions": 25
+   },
+   {
+    "serie": "feux:NI",
+    "questions": 25
+   },
+   {
+    "serie": "feux:NL",
+    "questions": 25
+   },
+   {
+    "serie": "feux:NO",
+    "questions": 25
+   },
+   {
+    "serie": "feux:NP",
+    "questions": 25
+   },
+   {
+    "serie": "feux:NR",
+    "questions": 25
+   },
+   {
+    "serie": "feux:NU",
+    "questions": 25
+   },
+   {
+    "serie": "feux:NZ",
+    "questions": 25
+   },
+   {
+    "serie": "feux:OM",
+    "questions": 25
+   },
+   {
+    "serie": "feux:PA",
+    "questions": 25
+   },
+   {
+    "serie": "feux:PE",
+    "questions": 25
+   },
+   {
+    "serie": "feux:PF",
+    "questions": 25
+   },
+   {
+    "serie": "feux:PG",
+    "questions": 25
+   },
+   {
+    "serie": "feux:PH",
+    "questions": 25
+   },
+   {
+    "serie": "feux:PK",
+    "questions": 25
+   },
+   {
+    "serie": "feux:PL",
+    "questions": 25
+   },
+   {
+    "serie": "feux:PM",
+    "questions": 25
+   },
+   {
+    "serie": "feux:PN",
+    "questions": 25
+   },
+   {
+    "serie": "feux:PR",
+    "questions": 25
+   },
+   {
+    "serie": "feux:PS",
+    "questions": 25
+   },
+   {
+    "serie": "feux:PT",
+    "questions": 25
+   },
+   {
+    "serie": "feux:PW",
+    "questions": 25
+   },
+   {
+    "serie": "feux:PY",
+    "questions": 25
+   },
+   {
+    "serie": "feux:QA",
+    "questions": 25
+   },
+   {
+    "serie": "feux:RO",
+    "questions": 25
+   },
+   {
+    "serie": "feux:RS",
+    "questions": 25
+   },
+   {
+    "serie": "feux:RW",
+    "questions": 25
+   },
+   {
+    "serie": "feux:SA",
+    "questions": 25
+   },
+   {
+    "serie": "feux:SB",
+    "questions": 25
+   },
+   {
+    "serie": "feux:SC",
+    "questions": 25
+   },
+   {
+    "serie": "feux:SD",
+    "questions": 25
+   },
+   {
+    "serie": "feux:SE",
+    "questions": 25
+   },
+   {
+    "serie": "feux:SG",
+    "questions": 25
+   },
+   {
+    "serie": "feux:SH",
+    "questions": 25
+   },
+   {
+    "serie": "feux:SI",
+    "questions": 25
+   },
+   {
+    "serie": "feux:SK",
+    "questions": 25
+   },
+   {
+    "serie": "feux:SL",
+    "questions": 25
+   },
+   {
+    "serie": "feux:SM",
+    "questions": 25
+   },
+   {
+    "serie": "feux:SN",
+    "questions": 25
+   },
+   {
+    "serie": "feux:SO",
+    "questions": 25
+   },
+   {
+    "serie": "feux:SR",
+    "questions": 25
+   },
+   {
+    "serie": "feux:SS",
+    "questions": 25
+   },
+   {
+    "serie": "feux:ST",
+    "questions": 25
+   },
+   {
+    "serie": "feux:SV",
+    "questions": 25
+   },
+   {
+    "serie": "feux:SX",
+    "questions": 25
+   },
+   {
+    "serie": "feux:SZ",
+    "questions": 25
+   },
+   {
+    "serie": "feux:TC",
+    "questions": 25
+   },
+   {
+    "serie": "feux:TD",
+    "questions": 25
+   },
+   {
+    "serie": "feux:TF",
+    "questions": 25
+   },
+   {
+    "serie": "feux:TG",
+    "questions": 25
+   },
+   {
+    "serie": "feux:TH",
+    "questions": 25
+   },
+   {
+    "serie": "feux:TJ",
+    "questions": 25
+   },
+   {
+    "serie": "feux:TL",
+    "questions": 25
+   },
+   {
+    "serie": "feux:TM",
+    "questions": 25
+   },
+   {
+    "serie": "feux:TN",
+    "questions": 25
+   },
+   {
+    "serie": "feux:TO",
+    "questions": 25
+   },
+   {
+    "serie": "feux:TR",
+    "questions": 25
+   },
+   {
+    "serie": "feux:TT",
+    "questions": 25
+   },
+   {
+    "serie": "feux:TV",
+    "questions": 25
+   },
+   {
+    "serie": "feux:TW",
+    "questions": 25
+   },
+   {
+    "serie": "feux:TZ",
+    "questions": 25
+   },
+   {
+    "serie": "feux:UG",
+    "questions": 25
+   },
+   {
+    "serie": "feux:UY",
+    "questions": 25
+   },
+   {
+    "serie": "feux:UZ",
+    "questions": 25
+   },
+   {
+    "serie": "feux:VA",
+    "questions": 25
+   },
+   {
+    "serie": "feux:VC",
+    "questions": 25
+   },
+   {
+    "serie": "feux:VE",
+    "questions": 25
+   },
+   {
+    "serie": "feux:VG",
+    "questions": 25
+   },
+   {
+    "serie": "feux:VI",
+    "questions": 25
+   },
+   {
+    "serie": "feux:VN",
+    "questions": 25
+   },
+   {
+    "serie": "feux:VU",
+    "questions": 25
+   },
+   {
+    "serie": "feux:WF",
+    "questions": 25
+   },
+   {
+    "serie": "feux:WS",
+    "questions": 25
+   },
+   {
+    "serie": "feux:XK",
+    "questions": 25
+   },
+   {
+    "serie": "feux:YE",
+    "questions": 25
+   },
+   {
+    "serie": "feux:ZA",
+    "questions": 25
+   },
+   {
+    "serie": "feux:ZW",
+    "questions": 25
+   },
+   {
+    "serie": "rougeole:cdc",
+    "questions": 0
+   }
+  ]
+ },
+ "ensemble": {
+  "questions": 132611,
+  "series": 1044,
+  "couverture_80": 0.8278,
+  "couverture_60": 0.6227
+ },
+ "par_famille_descriptif": {
+  "alertes": {
+   "questions": 6125,
+   "couverture_80": 0.7837,
+   "couverture_60": 0.5794,
+   "series": 25
+  },
+  "feux": {
+   "questions": 3144,
+   "couverture_80": 0.7191,
+   "couverture_60": 0.5178,
+   "series": 8
+  },
+  "gdelt": {
+   "questions": 123342,
+   "couverture_80": 0.8328,
+   "couverture_60": 0.6275,
+   "series": 1011
+  }
+ },
+ "verdict": "critère atteint",
+ "par_serie_descriptif": {
+  "alertes:Cherkaska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.7592,
+   "couverture_60": 0.5551
+  },
+  "alertes:Chernihivska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.7347,
+   "couverture_60": 0.5388
+  },
+  "alertes:Chernivetska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.7673,
+   "couverture_60": 0.5837
+  },
+  "alertes:Dnipropetrovska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.8041,
+   "couverture_60": 0.5837
+  },
+  "alertes:Donetska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.7959,
+   "couverture_60": 0.5551
+  },
+  "alertes:Ivano-Frankivska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.849,
+   "couverture_60": 0.6122
+  },
+  "alertes:Kharkivska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.7673,
+   "couverture_60": 0.5429
+  },
+  "alertes:Khersonska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.7714,
+   "couverture_60": 0.5633
+  },
+  "alertes:Khmelnytska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.8,
+   "couverture_60": 0.551
+  },
+  "alertes:Kirovohradska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.7837,
+   "couverture_60": 0.5714
+  },
+  "alertes:Kyiv City": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.7796,
+   "couverture_60": 0.5673
+  },
+  "alertes:Kyivska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.7306,
+   "couverture_60": 0.5551
+  },
+  "alertes:Luhanska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.9143,
+   "couverture_60": 0.702
+  },
+  "alertes:Lvivska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.8327,
+   "couverture_60": 0.6531
+  },
+  "alertes:Mykolaivska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.7837,
+   "couverture_60": 0.5592
+  },
+  "alertes:Odeska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.7633,
+   "couverture_60": 0.5306
+  },
+  "alertes:Poltavska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.7224,
+   "couverture_60": 0.5061
+  },
+  "alertes:Rivnenska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.7837,
+   "couverture_60": 0.5714
+  },
+  "alertes:Sumska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.6816,
+   "couverture_60": 0.5347
+  },
+  "alertes:Ternopilska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.8245,
+   "couverture_60": 0.6449
+  },
+  "alertes:Vinnytska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.7878,
+   "couverture_60": 0.5714
+  },
+  "alertes:Volynska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.8163,
+   "couverture_60": 0.6286
+  },
+  "alertes:Zakarpatska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.8286,
+   "couverture_60": 0.6408
+  },
+  "alertes:Zaporizka oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.7878,
+   "couverture_60": 0.6286
+  },
+  "alertes:Zhytomyrska oblast": {
+   "famille": "alertes",
+   "questions": 245,
+   "couverture_80": 0.7224,
+   "couverture_60": 0.5347
+  },
+  "feux:BR": {
+   "famille": "feux",
+   "questions": 393,
+   "couverture_80": 0.6972,
+   "couverture_60": 0.5089
+  },
+  "feux:CN": {
+   "famille": "feux",
+   "questions": 393,
+   "couverture_80": 0.6947,
+   "couverture_60": 0.5293
+  },
+  "feux:LB": {
+   "famille": "feux",
+   "questions": 393,
+   "couverture_80": 0.8041,
+   "couverture_60": 0.5802
+  },
+  "feux:RU": {
+   "famille": "feux",
+   "questions": 393,
+   "couverture_80": 0.6565,
+   "couverture_60": 0.4606
+  },
+  "feux:SY": {
+   "famille": "feux",
+   "questions": 393,
+   "couverture_80": 0.7812,
+   "couverture_60": 0.57
+  },
+  "feux:UA": {
+   "famille": "feux",
+   "questions": 393,
+   "couverture_80": 0.7226,
+   "couverture_60": 0.4987
+  },
+  "feux:US": {
+   "famille": "feux",
+   "questions": 393,
+   "couverture_80": 0.7532,
+   "couverture_60": 0.5471
+  },
+  "feux:ZM": {
+   "famille": "feux",
+   "questions": 393,
+   "couverture_80": 0.6438,
+   "couverture_60": 0.4478
+  },
+  "gdelt:agressions:AE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6885
+  },
+  "gdelt:agressions:AF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6639
+  },
+  "gdelt:agressions:AG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6148
+  },
+  "gdelt:agressions:AL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9098,
+   "couverture_60": 0.6721
+  },
+  "gdelt:agressions:AM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5902
+  },
+  "gdelt:agressions:AO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.582
+  },
+  "gdelt:agressions:AQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6475
+  },
+  "gdelt:agressions:AR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.5984
+  },
+  "gdelt:agressions:AT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6475
+  },
+  "gdelt:agressions:AU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.623
+  },
+  "gdelt:agressions:AZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:BA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5984
+  },
+  "gdelt:agressions:BB": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6393
+  },
+  "gdelt:agressions:BD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.7049
+  },
+  "gdelt:agressions:BE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.623
+  },
+  "gdelt:agressions:BF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.5738
+  },
+  "gdelt:agressions:BG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6311
+  },
+  "gdelt:agressions:BH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.7213
+  },
+  "gdelt:agressions:BI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6148
+  },
+  "gdelt:agressions:BJ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.6475
+  },
+  "gdelt:agressions:BM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6148
+  },
+  "gdelt:agressions:BN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:BO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.5984
+  },
+  "gdelt:agressions:BQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.6639
+  },
+  "gdelt:agressions:BR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.623
+  },
+  "gdelt:agressions:BS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6475
+  },
+  "gdelt:agressions:BW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:BY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6475
+  },
+  "gdelt:agressions:BZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6639
+  },
+  "gdelt:agressions:CA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5984
+  },
+  "gdelt:agressions:CD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.5738
+  },
+  "gdelt:agressions:CF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7623,
+   "couverture_60": 0.582
+  },
+  "gdelt:agressions:CG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6803
+  },
+  "gdelt:agressions:CH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.7049
+  },
+  "gdelt:agressions:CI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6967
+  },
+  "gdelt:agressions:CK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.623
+  },
+  "gdelt:agressions:CL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.5984
+  },
+  "gdelt:agressions:CM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6967
+  },
+  "gdelt:agressions:CN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.5984
+  },
+  "gdelt:agressions:CO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6639
+  },
+  "gdelt:agressions:CR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6311
+  },
+  "gdelt:agressions:CU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5984
+  },
+  "gdelt:agressions:CY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6885
+  },
+  "gdelt:agressions:CZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6639
+  },
+  "gdelt:agressions:DE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:DJ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6639
+  },
+  "gdelt:agressions:DK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.623
+  },
+  "gdelt:agressions:DO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5164
+  },
+  "gdelt:agressions:DZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6475
+  },
+  "gdelt:agressions:EC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6639
+  },
+  "gdelt:agressions:EE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6885
+  },
+  "gdelt:agressions:EG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.7131
+  },
+  "gdelt:agressions:ER": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9098,
+   "couverture_60": 0.6967
+  },
+  "gdelt:agressions:ES": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6803
+  },
+  "gdelt:agressions:ET": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:FI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6803
+  },
+  "gdelt:agressions:FR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5984
+  },
+  "gdelt:agressions:GA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6311
+  },
+  "gdelt:agressions:GB": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:GD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6148
+  },
+  "gdelt:agressions:GE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6967
+  },
+  "gdelt:agressions:GF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5574
+  },
+  "gdelt:agressions:GH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.623
+  },
+  "gdelt:agressions:GL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9016,
+   "couverture_60": 0.6885
+  },
+  "gdelt:agressions:GM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.623
+  },
+  "gdelt:agressions:GN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6148
+  },
+  "gdelt:agressions:GQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6066
+  },
+  "gdelt:agressions:GR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6393
+  },
+  "gdelt:agressions:GT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6967
+  },
+  "gdelt:agressions:GU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6148
+  },
+  "gdelt:agressions:GY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6393
+  },
+  "gdelt:agressions:HK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6639
+  },
+  "gdelt:agressions:HR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9016,
+   "couverture_60": 0.6393
+  },
+  "gdelt:agressions:HT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6393
+  },
+  "gdelt:agressions:HU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:ID": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.623
+  },
+  "gdelt:agressions:IE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5984
+  },
+  "gdelt:agressions:IL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6066
+  },
+  "gdelt:agressions:IN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6475
+  },
+  "gdelt:agressions:IQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.6311
+  },
+  "gdelt:agressions:IR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6967
+  },
+  "gdelt:agressions:IS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.7131
+  },
+  "gdelt:agressions:IT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5328
+  },
+  "gdelt:agressions:JE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9098,
+   "couverture_60": 0.7623
+  },
+  "gdelt:agressions:JM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:JO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.5902
+  },
+  "gdelt:agressions:JP": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:KE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6475
+  },
+  "gdelt:agressions:KG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:KH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:KP": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.623
+  },
+  "gdelt:agressions:KR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6967
+  },
+  "gdelt:agressions:KW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.582
+  },
+  "gdelt:agressions:KZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5984
+  },
+  "gdelt:agressions:LA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6721
+  },
+  "gdelt:agressions:LB": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6066
+  },
+  "gdelt:agressions:LK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5738
+  },
+  "gdelt:agressions:LR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6475
+  },
+  "gdelt:agressions:LT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6393
+  },
+  "gdelt:agressions:LU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6148
+  },
+  "gdelt:agressions:LV": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6393
+  },
+  "gdelt:agressions:LY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6148
+  },
+  "gdelt:agressions:MA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6639
+  },
+  "gdelt:agressions:MC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:MD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6311
+  },
+  "gdelt:agressions:ME": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.623
+  },
+  "gdelt:agressions:MG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.623
+  },
+  "gdelt:agressions:MH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9426,
+   "couverture_60": 0.7459
+  },
+  "gdelt:agressions:MK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9098,
+   "couverture_60": 0.7377
+  },
+  "gdelt:agressions:ML": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.623
+  },
+  "gdelt:agressions:MM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5984
+  },
+  "gdelt:agressions:MN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:MO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6311
+  },
+  "gdelt:agressions:MT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9262,
+   "couverture_60": 0.6393
+  },
+  "gdelt:agressions:MU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:MV": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7623,
+   "couverture_60": 0.5656
+  },
+  "gdelt:agressions:MW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6475
+  },
+  "gdelt:agressions:MX": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9016,
+   "couverture_60": 0.623
+  },
+  "gdelt:agressions:MY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6066
+  },
+  "gdelt:agressions:MZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6311
+  },
+  "gdelt:agressions:NA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.5902
+  },
+  "gdelt:agressions:NE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.623
+  },
+  "gdelt:agressions:NF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6475
+  },
+  "gdelt:agressions:NG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.7377
+  },
+  "gdelt:agressions:NI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6148
+  },
+  "gdelt:agressions:NL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.5328
+  },
+  "gdelt:agressions:NO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6311
+  },
+  "gdelt:agressions:NP": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:NZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6475
+  },
+  "gdelt:agressions:OM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5656
+  },
+  "gdelt:agressions:PA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6967
+  },
+  "gdelt:agressions:PE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6475
+  },
+  "gdelt:agressions:PH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:PK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6148
+  },
+  "gdelt:agressions:PL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.7295
+  },
+  "gdelt:agressions:PR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:PS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6967
+  },
+  "gdelt:agressions:PT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6066
+  },
+  "gdelt:agressions:PW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.5574
+  },
+  "gdelt:agressions:QA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9098,
+   "couverture_60": 0.7295
+  },
+  "gdelt:agressions:RE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.623
+  },
+  "gdelt:agressions:RO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6721
+  },
+  "gdelt:agressions:RS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.582
+  },
+  "gdelt:agressions:RW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6311
+  },
+  "gdelt:agressions:SA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:SD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6475
+  },
+  "gdelt:agressions:SE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6639
+  },
+  "gdelt:agressions:SG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6803
+  },
+  "gdelt:agressions:SI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6639
+  },
+  "gdelt:agressions:SK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5328
+  },
+  "gdelt:agressions:SL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5984
+  },
+  "gdelt:agressions:SN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5902
+  },
+  "gdelt:agressions:SO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6148
+  },
+  "gdelt:agressions:SR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.623
+  },
+  "gdelt:agressions:SV": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.623
+  },
+  "gdelt:agressions:SY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.623
+  },
+  "gdelt:agressions:TD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.5902
+  },
+  "gdelt:agressions:TG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.7049
+  },
+  "gdelt:agressions:TH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.7049
+  },
+  "gdelt:agressions:TJ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6393
+  },
+  "gdelt:agressions:TM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9426,
+   "couverture_60": 0.6475
+  },
+  "gdelt:agressions:TN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:TR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.7295
+  },
+  "gdelt:agressions:TW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.918,
+   "couverture_60": 0.6967
+  },
+  "gdelt:agressions:TZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6311
+  },
+  "gdelt:agressions:UA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.4754
+  },
+  "gdelt:agressions:UG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6475
+  },
+  "gdelt:agressions:US": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7541,
+   "couverture_60": 0.5656
+  },
+  "gdelt:agressions:UY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.5656
+  },
+  "gdelt:agressions:UZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6475
+  },
+  "gdelt:agressions:VA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6721
+  },
+  "gdelt:agressions:VC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5902
+  },
+  "gdelt:agressions:VE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.582
+  },
+  "gdelt:agressions:VI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6311
+  },
+  "gdelt:agressions:VN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6557
+  },
+  "gdelt:agressions:XK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6885
+  },
+  "gdelt:agressions:YE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6721
+  },
+  "gdelt:agressions:YT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.5984
+  },
+  "gdelt:agressions:ZA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5738
+  },
+  "gdelt:agressions:ZM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6393
+  },
+  "gdelt:agressions:ZW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.623
+  },
+  "gdelt:combats:AE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5574
+  },
+  "gdelt:combats:AF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6639
+  },
+  "gdelt:combats:AG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6557
+  },
+  "gdelt:combats:AL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.623
+  },
+  "gdelt:combats:AM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5902
+  },
+  "gdelt:combats:AO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.623
+  },
+  "gdelt:combats:AQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5738
+  },
+  "gdelt:combats:AR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6311
+  },
+  "gdelt:combats:AT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6803
+  },
+  "gdelt:combats:AU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6066
+  },
+  "gdelt:combats:AZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.5984
+  },
+  "gdelt:combats:BA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.5984
+  },
+  "gdelt:combats:BB": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.623
+  },
+  "gdelt:combats:BD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6639
+  },
+  "gdelt:combats:BE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6639
+  },
+  "gdelt:combats:BF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6311
+  },
+  "gdelt:combats:BG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5984
+  },
+  "gdelt:combats:BH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6393
+  },
+  "gdelt:combats:BI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6557
+  },
+  "gdelt:combats:BJ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.582
+  },
+  "gdelt:combats:BM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6803
+  },
+  "gdelt:combats:BN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5902
+  },
+  "gdelt:combats:BO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.5738
+  },
+  "gdelt:combats:BQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6393
+  },
+  "gdelt:combats:BR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6148
+  },
+  "gdelt:combats:BS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6885
+  },
+  "gdelt:combats:BW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6885
+  },
+  "gdelt:combats:BY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.5738
+  },
+  "gdelt:combats:BZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6967
+  },
+  "gdelt:combats:CA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5656
+  },
+  "gdelt:combats:CD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6557
+  },
+  "gdelt:combats:CF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.7131
+  },
+  "gdelt:combats:CG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6639
+  },
+  "gdelt:combats:CH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.5492
+  },
+  "gdelt:combats:CI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6639
+  },
+  "gdelt:combats:CK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.541
+  },
+  "gdelt:combats:CL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6885
+  },
+  "gdelt:combats:CM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6393
+  },
+  "gdelt:combats:CN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6475
+  },
+  "gdelt:combats:CO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5656
+  },
+  "gdelt:combats:CR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.623
+  },
+  "gdelt:combats:CU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6557
+  },
+  "gdelt:combats:CY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7623,
+   "couverture_60": 0.5492
+  },
+  "gdelt:combats:CZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6311
+  },
+  "gdelt:combats:DE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5984
+  },
+  "gdelt:combats:DJ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6148
+  },
+  "gdelt:combats:DK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6311
+  },
+  "gdelt:combats:DO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.623
+  },
+  "gdelt:combats:DZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6557
+  },
+  "gdelt:combats:EC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6557
+  },
+  "gdelt:combats:EE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6967
+  },
+  "gdelt:combats:EG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.6066
+  },
+  "gdelt:combats:ER": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6393
+  },
+  "gdelt:combats:ES": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6475
+  },
+  "gdelt:combats:ET": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.623
+  },
+  "gdelt:combats:FI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.6148
+  },
+  "gdelt:combats:FR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6803
+  },
+  "gdelt:combats:GA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6148
+  },
+  "gdelt:combats:GB": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7541,
+   "couverture_60": 0.5328
+  },
+  "gdelt:combats:GD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7623,
+   "couverture_60": 0.4836
+  },
+  "gdelt:combats:GE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6803
+  },
+  "gdelt:combats:GF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5738
+  },
+  "gdelt:combats:GH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6721
+  },
+  "gdelt:combats:GL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6311
+  },
+  "gdelt:combats:GM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6803
+  },
+  "gdelt:combats:GN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6066
+  },
+  "gdelt:combats:GQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.582
+  },
+  "gdelt:combats:GR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6393
+  },
+  "gdelt:combats:GT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6639
+  },
+  "gdelt:combats:GU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6475
+  },
+  "gdelt:combats:GY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.5902
+  },
+  "gdelt:combats:HK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6885
+  },
+  "gdelt:combats:HR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.918,
+   "couverture_60": 0.6557
+  },
+  "gdelt:combats:HT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6475
+  },
+  "gdelt:combats:HU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6393
+  },
+  "gdelt:combats:ID": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6721
+  },
+  "gdelt:combats:IE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.582
+  },
+  "gdelt:combats:IL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5328
+  },
+  "gdelt:combats:IN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.5656
+  },
+  "gdelt:combats:IQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.623
+  },
+  "gdelt:combats:IR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5738
+  },
+  "gdelt:combats:IS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5902
+  },
+  "gdelt:combats:IT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6721
+  },
+  "gdelt:combats:JE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.918,
+   "couverture_60": 0.6639
+  },
+  "gdelt:combats:JM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6967
+  },
+  "gdelt:combats:JO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.5984
+  },
+  "gdelt:combats:JP": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6148
+  },
+  "gdelt:combats:KE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6475
+  },
+  "gdelt:combats:KG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.623
+  },
+  "gdelt:combats:KH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6885
+  },
+  "gdelt:combats:KP": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.6311
+  },
+  "gdelt:combats:KR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.7295
+  },
+  "gdelt:combats:KW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6393
+  },
+  "gdelt:combats:KZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9262,
+   "couverture_60": 0.6557
+  },
+  "gdelt:combats:LA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5574
+  },
+  "gdelt:combats:LB": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.7049
+  },
+  "gdelt:combats:LK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6557
+  },
+  "gdelt:combats:LR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5656
+  },
+  "gdelt:combats:LT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6148
+  },
+  "gdelt:combats:LU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.7049
+  },
+  "gdelt:combats:LV": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6148
+  },
+  "gdelt:combats:LY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5902
+  },
+  "gdelt:combats:MA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6148
+  },
+  "gdelt:combats:MC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5738
+  },
+  "gdelt:combats:MD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.582
+  },
+  "gdelt:combats:ME": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9098,
+   "couverture_60": 0.6393
+  },
+  "gdelt:combats:MG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5902
+  },
+  "gdelt:combats:MH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6066
+  },
+  "gdelt:combats:MK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5902
+  },
+  "gdelt:combats:ML": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6557
+  },
+  "gdelt:combats:MM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5656
+  },
+  "gdelt:combats:MN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.5656
+  },
+  "gdelt:combats:MO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6311
+  },
+  "gdelt:combats:MT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5246
+  },
+  "gdelt:combats:MU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.5574
+  },
+  "gdelt:combats:MV": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5492
+  },
+  "gdelt:combats:MW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.5902
+  },
+  "gdelt:combats:MX": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9016,
+   "couverture_60": 0.7049
+  },
+  "gdelt:combats:MY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.7295
+  },
+  "gdelt:combats:MZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6148
+  },
+  "gdelt:combats:NA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5984
+  },
+  "gdelt:combats:NE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6148
+  },
+  "gdelt:combats:NF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6148
+  },
+  "gdelt:combats:NG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6721
+  },
+  "gdelt:combats:NI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5984
+  },
+  "gdelt:combats:NL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9016,
+   "couverture_60": 0.6803
+  },
+  "gdelt:combats:NO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.5902
+  },
+  "gdelt:combats:NP": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6311
+  },
+  "gdelt:combats:NZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.6148
+  },
+  "gdelt:combats:OM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6066
+  },
+  "gdelt:combats:PA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6475
+  },
+  "gdelt:combats:PE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6721
+  },
+  "gdelt:combats:PH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5984
+  },
+  "gdelt:combats:PK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6148
+  },
+  "gdelt:combats:PL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.582
+  },
+  "gdelt:combats:PR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6311
+  },
+  "gdelt:combats:PS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.623
+  },
+  "gdelt:combats:PT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6066
+  },
+  "gdelt:combats:PW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.6475
+  },
+  "gdelt:combats:QA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5082
+  },
+  "gdelt:combats:RE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6475
+  },
+  "gdelt:combats:RO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.623
+  },
+  "gdelt:combats:RS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.623
+  },
+  "gdelt:combats:RW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6393
+  },
+  "gdelt:combats:SA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.5984
+  },
+  "gdelt:combats:SD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.5984
+  },
+  "gdelt:combats:SE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6967
+  },
+  "gdelt:combats:SG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6148
+  },
+  "gdelt:combats:SI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.5902
+  },
+  "gdelt:combats:SK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.918,
+   "couverture_60": 0.6803
+  },
+  "gdelt:combats:SL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5984
+  },
+  "gdelt:combats:SN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6639
+  },
+  "gdelt:combats:SO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6639
+  },
+  "gdelt:combats:SR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5574
+  },
+  "gdelt:combats:SV": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.5328
+  },
+  "gdelt:combats:SY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6721
+  },
+  "gdelt:combats:TD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6475
+  },
+  "gdelt:combats:TG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6148
+  },
+  "gdelt:combats:TH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6148
+  },
+  "gdelt:combats:TJ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6721
+  },
+  "gdelt:combats:TM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6066
+  },
+  "gdelt:combats:TN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.623
+  },
+  "gdelt:combats:TR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6557
+  },
+  "gdelt:combats:TW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6393
+  },
+  "gdelt:combats:TZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6311
+  },
+  "gdelt:combats:UA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5328
+  },
+  "gdelt:combats:UG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6885
+  },
+  "gdelt:combats:US": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7623,
+   "couverture_60": 0.4836
+  },
+  "gdelt:combats:UY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6393
+  },
+  "gdelt:combats:UZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6557
+  },
+  "gdelt:combats:VA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6475
+  },
+  "gdelt:combats:VC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.7459
+  },
+  "gdelt:combats:VE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.7131
+  },
+  "gdelt:combats:VI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.5492
+  },
+  "gdelt:combats:VN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6066
+  },
+  "gdelt:combats:XK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6885
+  },
+  "gdelt:combats:YE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6639
+  },
+  "gdelt:combats:YT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6393
+  },
+  "gdelt:combats:ZA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5738
+  },
+  "gdelt:combats:ZM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6311
+  },
+  "gdelt:combats:ZW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6148
+  },
+  "gdelt:emeutes:AD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6066
+  },
+  "gdelt:emeutes:AE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6639
+  },
+  "gdelt:emeutes:AF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.5984
+  },
+  "gdelt:emeutes:AG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5984
+  },
+  "gdelt:emeutes:AI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6475
+  },
+  "gdelt:emeutes:AL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6967
+  },
+  "gdelt:emeutes:AM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6393
+  },
+  "gdelt:emeutes:AO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6803
+  },
+  "gdelt:emeutes:AQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6721
+  },
+  "gdelt:emeutes:AR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:AS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6066
+  },
+  "gdelt:emeutes:AT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6885
+  },
+  "gdelt:emeutes:AU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6721
+  },
+  "gdelt:emeutes:AW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6475
+  },
+  "gdelt:emeutes:AZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6475
+  },
+  "gdelt:emeutes:BA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9016,
+   "couverture_60": 0.6557
+  },
+  "gdelt:emeutes:BB": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6803
+  },
+  "gdelt:emeutes:BD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.5738
+  },
+  "gdelt:emeutes:BE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5902
+  },
+  "gdelt:emeutes:BF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6066
+  },
+  "gdelt:emeutes:BG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.7049
+  },
+  "gdelt:emeutes:BH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6557
+  },
+  "gdelt:emeutes:BI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.582
+  },
+  "gdelt:emeutes:BJ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6967
+  },
+  "gdelt:emeutes:BM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6475
+  },
+  "gdelt:emeutes:BN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6393
+  },
+  "gdelt:emeutes:BO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:BQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6475
+  },
+  "gdelt:emeutes:BR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9098,
+   "couverture_60": 0.7377
+  },
+  "gdelt:emeutes:BS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6148
+  },
+  "gdelt:emeutes:BT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.7213
+  },
+  "gdelt:emeutes:BW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6639
+  },
+  "gdelt:emeutes:BY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:BZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.7459
+  },
+  "gdelt:emeutes:CA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.7049
+  },
+  "gdelt:emeutes:CD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6967
+  },
+  "gdelt:emeutes:CF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.582
+  },
+  "gdelt:emeutes:CG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:CH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6967
+  },
+  "gdelt:emeutes:CI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6557
+  },
+  "gdelt:emeutes:CK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.7131
+  },
+  "gdelt:emeutes:CL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.6066
+  },
+  "gdelt:emeutes:CM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6557
+  },
+  "gdelt:emeutes:CN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:CO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7541,
+   "couverture_60": 0.5492
+  },
+  "gdelt:emeutes:CR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6721
+  },
+  "gdelt:emeutes:CU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6393
+  },
+  "gdelt:emeutes:CV": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6557
+  },
+  "gdelt:emeutes:CX": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.6148
+  },
+  "gdelt:emeutes:CY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6557
+  },
+  "gdelt:emeutes:CZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9016,
+   "couverture_60": 0.6639
+  },
+  "gdelt:emeutes:DE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6475
+  },
+  "gdelt:emeutes:DJ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.582
+  },
+  "gdelt:emeutes:DK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:DM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6475
+  },
+  "gdelt:emeutes:DO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:DZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:EC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6066
+  },
+  "gdelt:emeutes:EE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6393
+  },
+  "gdelt:emeutes:EG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6066
+  },
+  "gdelt:emeutes:EH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6803
+  },
+  "gdelt:emeutes:ER": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:ES": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6066
+  },
+  "gdelt:emeutes:ET": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7459,
+   "couverture_60": 0.6148
+  },
+  "gdelt:emeutes:FI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6721
+  },
+  "gdelt:emeutes:FJ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6475
+  },
+  "gdelt:emeutes:FM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.582
+  },
+  "gdelt:emeutes:FO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:FR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7623,
+   "couverture_60": 0.5902
+  },
+  "gdelt:emeutes:GA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.582
+  },
+  "gdelt:emeutes:GB": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.541
+  },
+  "gdelt:emeutes:GD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9016,
+   "couverture_60": 0.6803
+  },
+  "gdelt:emeutes:GE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:GF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5738
+  },
+  "gdelt:emeutes:GG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6967
+  },
+  "gdelt:emeutes:GH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.5738
+  },
+  "gdelt:emeutes:GI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6475
+  },
+  "gdelt:emeutes:GL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:GM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6967
+  },
+  "gdelt:emeutes:GN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6066
+  },
+  "gdelt:emeutes:GP": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.5246
+  },
+  "gdelt:emeutes:GQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.6066
+  },
+  "gdelt:emeutes:GR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6557
+  },
+  "gdelt:emeutes:GT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:GU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:GW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.5984
+  },
+  "gdelt:emeutes:GY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6557
+  },
+  "gdelt:emeutes:HK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6475
+  },
+  "gdelt:emeutes:HN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5984
+  },
+  "gdelt:emeutes:HR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6721
+  },
+  "gdelt:emeutes:HT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6393
+  },
+  "gdelt:emeutes:HU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.6475
+  },
+  "gdelt:emeutes:ID": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.7049
+  },
+  "gdelt:emeutes:IE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:IL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.582
+  },
+  "gdelt:emeutes:IM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5574
+  },
+  "gdelt:emeutes:IN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6803
+  },
+  "gdelt:emeutes:IO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6721
+  },
+  "gdelt:emeutes:IQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.7131
+  },
+  "gdelt:emeutes:IR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7459,
+   "couverture_60": 0.5984
+  },
+  "gdelt:emeutes:IS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5738
+  },
+  "gdelt:emeutes:IT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7459,
+   "couverture_60": 0.582
+  },
+  "gdelt:emeutes:JE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6721
+  },
+  "gdelt:emeutes:JM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6557
+  },
+  "gdelt:emeutes:JO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6639
+  },
+  "gdelt:emeutes:JP": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6721
+  },
+  "gdelt:emeutes:KE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5738
+  },
+  "gdelt:emeutes:KG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6066
+  },
+  "gdelt:emeutes:KH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:KI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6066
+  },
+  "gdelt:emeutes:KM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6066
+  },
+  "gdelt:emeutes:KN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:KP": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6066
+  },
+  "gdelt:emeutes:KR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6639
+  },
+  "gdelt:emeutes:KW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6148
+  },
+  "gdelt:emeutes:KY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:KZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:LA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.918,
+   "couverture_60": 0.7295
+  },
+  "gdelt:emeutes:LB": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6393
+  },
+  "gdelt:emeutes:LC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5574
+  },
+  "gdelt:emeutes:LI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.7213
+  },
+  "gdelt:emeutes:LK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6557
+  },
+  "gdelt:emeutes:LR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6148
+  },
+  "gdelt:emeutes:LS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:LT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9098,
+   "couverture_60": 0.7459
+  },
+  "gdelt:emeutes:LU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:LV": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6721
+  },
+  "gdelt:emeutes:LY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6148
+  },
+  "gdelt:emeutes:MA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6721
+  },
+  "gdelt:emeutes:MC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6557
+  },
+  "gdelt:emeutes:MD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6148
+  },
+  "gdelt:emeutes:ME": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6148
+  },
+  "gdelt:emeutes:MF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6148
+  },
+  "gdelt:emeutes:MG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7623,
+   "couverture_60": 0.6066
+  },
+  "gdelt:emeutes:MH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5984
+  },
+  "gdelt:emeutes:MK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6475
+  },
+  "gdelt:emeutes:ML": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.5984
+  },
+  "gdelt:emeutes:MM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:MN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.5984
+  },
+  "gdelt:emeutes:MO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6803
+  },
+  "gdelt:emeutes:MP": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:MQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:MR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6066
+  },
+  "gdelt:emeutes:MS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6721
+  },
+  "gdelt:emeutes:MT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6148
+  },
+  "gdelt:emeutes:MU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6393
+  },
+  "gdelt:emeutes:MV": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6557
+  },
+  "gdelt:emeutes:MW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6639
+  },
+  "gdelt:emeutes:MX": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.5984
+  },
+  "gdelt:emeutes:MY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6639
+  },
+  "gdelt:emeutes:MZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.7049
+  },
+  "gdelt:emeutes:NA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:NC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6885
+  },
+  "gdelt:emeutes:NE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:NF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.5574
+  },
+  "gdelt:emeutes:NG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:NI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:NL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:NO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:NP": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.6066
+  },
+  "gdelt:emeutes:NR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5574
+  },
+  "gdelt:emeutes:NU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6557
+  },
+  "gdelt:emeutes:NZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.5984
+  },
+  "gdelt:emeutes:OM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5656
+  },
+  "gdelt:emeutes:PA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6885
+  },
+  "gdelt:emeutes:PE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6066
+  },
+  "gdelt:emeutes:PF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.7131
+  },
+  "gdelt:emeutes:PG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6967
+  },
+  "gdelt:emeutes:PH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6803
+  },
+  "gdelt:emeutes:PK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.541
+  },
+  "gdelt:emeutes:PL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.7131
+  },
+  "gdelt:emeutes:PM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6393
+  },
+  "gdelt:emeutes:PR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6639
+  },
+  "gdelt:emeutes:PS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:PT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6148
+  },
+  "gdelt:emeutes:PW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.5738
+  },
+  "gdelt:emeutes:PY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6475
+  },
+  "gdelt:emeutes:QA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7541,
+   "couverture_60": 0.5492
+  },
+  "gdelt:emeutes:RE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6639
+  },
+  "gdelt:emeutes:RO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.582
+  },
+  "gdelt:emeutes:RS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9098,
+   "couverture_60": 0.7049
+  },
+  "gdelt:emeutes:RU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7459,
+   "couverture_60": 0.5738
+  },
+  "gdelt:emeutes:RW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6721
+  },
+  "gdelt:emeutes:SA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.5902
+  },
+  "gdelt:emeutes:SB": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6557
+  },
+  "gdelt:emeutes:SC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:SD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7623,
+   "couverture_60": 0.5738
+  },
+  "gdelt:emeutes:SE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6639
+  },
+  "gdelt:emeutes:SG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5738
+  },
+  "gdelt:emeutes:SH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6557
+  },
+  "gdelt:emeutes:SI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9016,
+   "couverture_60": 0.6967
+  },
+  "gdelt:emeutes:SK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.5902
+  },
+  "gdelt:emeutes:SL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5984
+  },
+  "gdelt:emeutes:SM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6885
+  },
+  "gdelt:emeutes:SN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.7295
+  },
+  "gdelt:emeutes:SO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:SR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.918,
+   "couverture_60": 0.7295
+  },
+  "gdelt:emeutes:SS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.5738
+  },
+  "gdelt:emeutes:ST": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6148
+  },
+  "gdelt:emeutes:SV": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:SY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6557
+  },
+  "gdelt:emeutes:SZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:TD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.5902
+  },
+  "gdelt:emeutes:TG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:TH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.7049
+  },
+  "gdelt:emeutes:TJ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.7049
+  },
+  "gdelt:emeutes:TL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6803
+  },
+  "gdelt:emeutes:TM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6803
+  },
+  "gdelt:emeutes:TN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.5984
+  },
+  "gdelt:emeutes:TO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:TR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.582
+  },
+  "gdelt:emeutes:TT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.5902
+  },
+  "gdelt:emeutes:TV": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6311
+  },
+  "gdelt:emeutes:TW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.6148
+  },
+  "gdelt:emeutes:TZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6639
+  },
+  "gdelt:emeutes:UA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6803
+  },
+  "gdelt:emeutes:UG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6803
+  },
+  "gdelt:emeutes:US": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.4918
+  },
+  "gdelt:emeutes:UY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6967
+  },
+  "gdelt:emeutes:UZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6393
+  },
+  "gdelt:emeutes:VA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.5656
+  },
+  "gdelt:emeutes:VC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.582
+  },
+  "gdelt:emeutes:VE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.7213
+  },
+  "gdelt:emeutes:VG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6639
+  },
+  "gdelt:emeutes:VI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.5738
+  },
+  "gdelt:emeutes:VN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:VU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:WS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6721
+  },
+  "gdelt:emeutes:XK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5902
+  },
+  "gdelt:emeutes:YE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6803
+  },
+  "gdelt:emeutes:YT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.623
+  },
+  "gdelt:emeutes:ZA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6066
+  },
+  "gdelt:emeutes:ZM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5738
+  },
+  "gdelt:emeutes:ZW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6639
+  },
+  "gdelt:manifestations:AD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.5574
+  },
+  "gdelt:manifestations:AE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5328
+  },
+  "gdelt:manifestations:AF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.541
+  },
+  "gdelt:manifestations:AG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6803
+  },
+  "gdelt:manifestations:AI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6311
+  },
+  "gdelt:manifestations:AL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5574
+  },
+  "gdelt:manifestations:AM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7623,
+   "couverture_60": 0.5902
+  },
+  "gdelt:manifestations:AO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6639
+  },
+  "gdelt:manifestations:AQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.5656
+  },
+  "gdelt:manifestations:AR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6066
+  },
+  "gdelt:manifestations:AS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6475
+  },
+  "gdelt:manifestations:AT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7049,
+   "couverture_60": 0.4918
+  },
+  "gdelt:manifestations:AU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.5902,
+   "couverture_60": 0.4262
+  },
+  "gdelt:manifestations:AW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.5984
+  },
+  "gdelt:manifestations:AZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6475
+  },
+  "gdelt:manifestations:BA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6311
+  },
+  "gdelt:manifestations:BB": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.623
+  },
+  "gdelt:manifestations:BD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7459,
+   "couverture_60": 0.5656
+  },
+  "gdelt:manifestations:BE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.5574
+  },
+  "gdelt:manifestations:BF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9016,
+   "couverture_60": 0.7295
+  },
+  "gdelt:manifestations:BG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6148
+  },
+  "gdelt:manifestations:BH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.5902
+  },
+  "gdelt:manifestations:BI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6475
+  },
+  "gdelt:manifestations:BJ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6066
+  },
+  "gdelt:manifestations:BM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.582
+  },
+  "gdelt:manifestations:BN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.6066
+  },
+  "gdelt:manifestations:BO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7541,
+   "couverture_60": 0.6066
+  },
+  "gdelt:manifestations:BQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.6967,
+   "couverture_60": 0.4836
+  },
+  "gdelt:manifestations:BR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5656
+  },
+  "gdelt:manifestations:BS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6639
+  },
+  "gdelt:manifestations:BT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6148
+  },
+  "gdelt:manifestations:BW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6393
+  },
+  "gdelt:manifestations:BY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7459,
+   "couverture_60": 0.582
+  },
+  "gdelt:manifestations:BZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6803
+  },
+  "gdelt:manifestations:CA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5082
+  },
+  "gdelt:manifestations:CD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6475
+  },
+  "gdelt:manifestations:CF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6475
+  },
+  "gdelt:manifestations:CG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6721
+  },
+  "gdelt:manifestations:CH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.623
+  },
+  "gdelt:manifestations:CI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6885
+  },
+  "gdelt:manifestations:CK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.623
+  },
+  "gdelt:manifestations:CL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6475
+  },
+  "gdelt:manifestations:CM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6639
+  },
+  "gdelt:manifestations:CN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.6066
+  },
+  "gdelt:manifestations:CO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.7131
+  },
+  "gdelt:manifestations:CR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6721
+  },
+  "gdelt:manifestations:CU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.5656
+  },
+  "gdelt:manifestations:CV": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.5574
+  },
+  "gdelt:manifestations:CX": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.623
+  },
+  "gdelt:manifestations:CY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6311
+  },
+  "gdelt:manifestations:CZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.623
+  },
+  "gdelt:manifestations:DE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7377,
+   "couverture_60": 0.4836
+  },
+  "gdelt:manifestations:DJ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6475
+  },
+  "gdelt:manifestations:DK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7541,
+   "couverture_60": 0.582
+  },
+  "gdelt:manifestations:DM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5738
+  },
+  "gdelt:manifestations:DO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6148
+  },
+  "gdelt:manifestations:DZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6639
+  },
+  "gdelt:manifestations:EC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.6803
+  },
+  "gdelt:manifestations:EE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6148
+  },
+  "gdelt:manifestations:EG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7459,
+   "couverture_60": 0.5574
+  },
+  "gdelt:manifestations:EH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.623
+  },
+  "gdelt:manifestations:ER": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.623
+  },
+  "gdelt:manifestations:ES": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7049,
+   "couverture_60": 0.541
+  },
+  "gdelt:manifestations:ET": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.6066
+  },
+  "gdelt:manifestations:FI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6639
+  },
+  "gdelt:manifestations:FJ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9262,
+   "couverture_60": 0.7705
+  },
+  "gdelt:manifestations:FM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.7131
+  },
+  "gdelt:manifestations:FO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.541
+  },
+  "gdelt:manifestations:FR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7295,
+   "couverture_60": 0.5164
+  },
+  "gdelt:manifestations:GA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.7049
+  },
+  "gdelt:manifestations:GB": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.6557,
+   "couverture_60": 0.4672
+  },
+  "gdelt:manifestations:GD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.5492
+  },
+  "gdelt:manifestations:GE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5984
+  },
+  "gdelt:manifestations:GF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.582
+  },
+  "gdelt:manifestations:GG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6311
+  },
+  "gdelt:manifestations:GH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.5984
+  },
+  "gdelt:manifestations:GI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.5984
+  },
+  "gdelt:manifestations:GL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.6066
+  },
+  "gdelt:manifestations:GM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6967
+  },
+  "gdelt:manifestations:GN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6721
+  },
+  "gdelt:manifestations:GP": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6803
+  },
+  "gdelt:manifestations:GQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6639
+  },
+  "gdelt:manifestations:GR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7459,
+   "couverture_60": 0.5738
+  },
+  "gdelt:manifestations:GT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5738
+  },
+  "gdelt:manifestations:GU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.5574
+  },
+  "gdelt:manifestations:GW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6393
+  },
+  "gdelt:manifestations:GY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.5984
+  },
+  "gdelt:manifestations:HK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6557
+  },
+  "gdelt:manifestations:HN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.5246
+  },
+  "gdelt:manifestations:HR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6066
+  },
+  "gdelt:manifestations:HT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5984
+  },
+  "gdelt:manifestations:HU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7377,
+   "couverture_60": 0.5656
+  },
+  "gdelt:manifestations:ID": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7377,
+   "couverture_60": 0.5164
+  },
+  "gdelt:manifestations:IE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7459,
+   "couverture_60": 0.5656
+  },
+  "gdelt:manifestations:IL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.6639,
+   "couverture_60": 0.4262
+  },
+  "gdelt:manifestations:IM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6803
+  },
+  "gdelt:manifestations:IN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7213,
+   "couverture_60": 0.4836
+  },
+  "gdelt:manifestations:IO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.623
+  },
+  "gdelt:manifestations:IQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.6148
+  },
+  "gdelt:manifestations:IR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.6967,
+   "couverture_60": 0.4836
+  },
+  "gdelt:manifestations:IS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.7295
+  },
+  "gdelt:manifestations:IT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7459,
+   "couverture_60": 0.5738
+  },
+  "gdelt:manifestations:JE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6475
+  },
+  "gdelt:manifestations:JM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.6148
+  },
+  "gdelt:manifestations:JO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6393
+  },
+  "gdelt:manifestations:JP": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7377,
+   "couverture_60": 0.5738
+  },
+  "gdelt:manifestations:KE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7295,
+   "couverture_60": 0.4754
+  },
+  "gdelt:manifestations:KG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6066
+  },
+  "gdelt:manifestations:KH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.5984
+  },
+  "gdelt:manifestations:KI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6557
+  },
+  "gdelt:manifestations:KM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.6393
+  },
+  "gdelt:manifestations:KN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6066
+  },
+  "gdelt:manifestations:KP": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.5492
+  },
+  "gdelt:manifestations:KR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.6967,
+   "couverture_60": 0.5
+  },
+  "gdelt:manifestations:KW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6475
+  },
+  "gdelt:manifestations:KY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6803
+  },
+  "gdelt:manifestations:KZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.623
+  },
+  "gdelt:manifestations:LA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.6066
+  },
+  "gdelt:manifestations:LB": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.5328
+  },
+  "gdelt:manifestations:LC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.623
+  },
+  "gdelt:manifestations:LI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5656
+  },
+  "gdelt:manifestations:LK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7213,
+   "couverture_60": 0.5164
+  },
+  "gdelt:manifestations:LR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5984
+  },
+  "gdelt:manifestations:LS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6066
+  },
+  "gdelt:manifestations:LT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.7623
+  },
+  "gdelt:manifestations:LU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.623
+  },
+  "gdelt:manifestations:LV": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6803
+  },
+  "gdelt:manifestations:LY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.623
+  },
+  "gdelt:manifestations:MA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7295,
+   "couverture_60": 0.5574
+  },
+  "gdelt:manifestations:MC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6885
+  },
+  "gdelt:manifestations:MD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9098,
+   "couverture_60": 0.6557
+  },
+  "gdelt:manifestations:ME": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.7213
+  },
+  "gdelt:manifestations:MF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6803
+  },
+  "gdelt:manifestations:MG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.7131
+  },
+  "gdelt:manifestations:MH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5984
+  },
+  "gdelt:manifestations:MK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6885
+  },
+  "gdelt:manifestations:ML": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6557
+  },
+  "gdelt:manifestations:MM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6639
+  },
+  "gdelt:manifestations:MN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6148
+  },
+  "gdelt:manifestations:MO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6721
+  },
+  "gdelt:manifestations:MP": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6393
+  },
+  "gdelt:manifestations:MQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.623
+  },
+  "gdelt:manifestations:MR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6475
+  },
+  "gdelt:manifestations:MS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6311
+  },
+  "gdelt:manifestations:MT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6557
+  },
+  "gdelt:manifestations:MU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6639
+  },
+  "gdelt:manifestations:MV": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5984
+  },
+  "gdelt:manifestations:MW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6066
+  },
+  "gdelt:manifestations:MX": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.582
+  },
+  "gdelt:manifestations:MY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7623,
+   "couverture_60": 0.5656
+  },
+  "gdelt:manifestations:MZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.7131
+  },
+  "gdelt:manifestations:NA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6311
+  },
+  "gdelt:manifestations:NC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5984
+  },
+  "gdelt:manifestations:NE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6557
+  },
+  "gdelt:manifestations:NF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6721
+  },
+  "gdelt:manifestations:NG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.5
+  },
+  "gdelt:manifestations:NI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6557
+  },
+  "gdelt:manifestations:NL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6311
+  },
+  "gdelt:manifestations:NO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6311
+  },
+  "gdelt:manifestations:NP": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7131,
+   "couverture_60": 0.5656
+  },
+  "gdelt:manifestations:NR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6393
+  },
+  "gdelt:manifestations:NU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5328
+  },
+  "gdelt:manifestations:NZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.623
+  },
+  "gdelt:manifestations:OM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6311
+  },
+  "gdelt:manifestations:PA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6148
+  },
+  "gdelt:manifestations:PE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6393
+  },
+  "gdelt:manifestations:PF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6639
+  },
+  "gdelt:manifestations:PG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6639
+  },
+  "gdelt:manifestations:PH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7049,
+   "couverture_60": 0.4836
+  },
+  "gdelt:manifestations:PK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7459,
+   "couverture_60": 0.541
+  },
+  "gdelt:manifestations:PL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.623
+  },
+  "gdelt:manifestations:PM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6885
+  },
+  "gdelt:manifestations:PR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5656
+  },
+  "gdelt:manifestations:PS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.582
+  },
+  "gdelt:manifestations:PT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.5902
+  },
+  "gdelt:manifestations:PW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.7213
+  },
+  "gdelt:manifestations:PY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6066
+  },
+  "gdelt:manifestations:QA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.5902
+  },
+  "gdelt:manifestations:RE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6475
+  },
+  "gdelt:manifestations:RO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.7131
+  },
+  "gdelt:manifestations:RS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.5902
+  },
+  "gdelt:manifestations:RU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7459,
+   "couverture_60": 0.5246
+  },
+  "gdelt:manifestations:RW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.6311
+  },
+  "gdelt:manifestations:SA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.5738
+  },
+  "gdelt:manifestations:SB": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.582
+  },
+  "gdelt:manifestations:SC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.7131
+  },
+  "gdelt:manifestations:SD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.582
+  },
+  "gdelt:manifestations:SE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.5492
+  },
+  "gdelt:manifestations:SG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.5656
+  },
+  "gdelt:manifestations:SH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6148
+  },
+  "gdelt:manifestations:SI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6475
+  },
+  "gdelt:manifestations:SK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6885
+  },
+  "gdelt:manifestations:SL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6393
+  },
+  "gdelt:manifestations:SM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.918,
+   "couverture_60": 0.6885
+  },
+  "gdelt:manifestations:SN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6393
+  },
+  "gdelt:manifestations:SO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6475
+  },
+  "gdelt:manifestations:SR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6885
+  },
+  "gdelt:manifestations:SS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6803
+  },
+  "gdelt:manifestations:ST": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7623,
+   "couverture_60": 0.5738
+  },
+  "gdelt:manifestations:SV": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6393
+  },
+  "gdelt:manifestations:SY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7131,
+   "couverture_60": 0.5328
+  },
+  "gdelt:manifestations:SZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.918,
+   "couverture_60": 0.7377
+  },
+  "gdelt:manifestations:TD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6639
+  },
+  "gdelt:manifestations:TG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6148
+  },
+  "gdelt:manifestations:TH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6311
+  },
+  "gdelt:manifestations:TJ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6475
+  },
+  "gdelt:manifestations:TL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.5656
+  },
+  "gdelt:manifestations:TM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.5984
+  },
+  "gdelt:manifestations:TN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.623
+  },
+  "gdelt:manifestations:TO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6803
+  },
+  "gdelt:manifestations:TR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7131,
+   "couverture_60": 0.5492
+  },
+  "gdelt:manifestations:TT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6066
+  },
+  "gdelt:manifestations:TV": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5984
+  },
+  "gdelt:manifestations:TW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7623,
+   "couverture_60": 0.5738
+  },
+  "gdelt:manifestations:TZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.6148
+  },
+  "gdelt:manifestations:UA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.541
+  },
+  "gdelt:manifestations:UG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6066
+  },
+  "gdelt:manifestations:US": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7213,
+   "couverture_60": 0.4918
+  },
+  "gdelt:manifestations:UY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6311
+  },
+  "gdelt:manifestations:UZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6148
+  },
+  "gdelt:manifestations:VA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.7295
+  },
+  "gdelt:manifestations:VC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6475
+  },
+  "gdelt:manifestations:VE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7213,
+   "couverture_60": 0.5574
+  },
+  "gdelt:manifestations:VG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6639
+  },
+  "gdelt:manifestations:VI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7541,
+   "couverture_60": 0.623
+  },
+  "gdelt:manifestations:VN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7131,
+   "couverture_60": 0.5738
+  },
+  "gdelt:manifestations:VU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6803
+  },
+  "gdelt:manifestations:WS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6557
+  },
+  "gdelt:manifestations:XK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6311
+  },
+  "gdelt:manifestations:YE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.5902
+  },
+  "gdelt:manifestations:YT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6639
+  },
+  "gdelt:manifestations:ZA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.6885,
+   "couverture_60": 0.4672
+  },
+  "gdelt:manifestations:ZM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.5574
+  },
+  "gdelt:manifestations:ZW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7623,
+   "couverture_60": 0.6148
+  },
+  "gdelt:violence_masse:AE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6639
+  },
+  "gdelt:violence_masse:AF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.5984
+  },
+  "gdelt:violence_masse:AG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6066
+  },
+  "gdelt:violence_masse:AL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6721
+  },
+  "gdelt:violence_masse:AM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.623
+  },
+  "gdelt:violence_masse:AO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5902
+  },
+  "gdelt:violence_masse:AQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6803
+  },
+  "gdelt:violence_masse:AR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.5738
+  },
+  "gdelt:violence_masse:AT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6148
+  },
+  "gdelt:violence_masse:AU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6557
+  },
+  "gdelt:violence_masse:AZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9098,
+   "couverture_60": 0.6967
+  },
+  "gdelt:violence_masse:BA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5984
+  },
+  "gdelt:violence_masse:BB": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5902
+  },
+  "gdelt:violence_masse:BD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6393
+  },
+  "gdelt:violence_masse:BE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6066
+  },
+  "gdelt:violence_masse:BF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6967
+  },
+  "gdelt:violence_masse:BG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6885
+  },
+  "gdelt:violence_masse:BH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.6148
+  },
+  "gdelt:violence_masse:BI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.623
+  },
+  "gdelt:violence_masse:BJ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.5984
+  },
+  "gdelt:violence_masse:BM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.623
+  },
+  "gdelt:violence_masse:BN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6311
+  },
+  "gdelt:violence_masse:BO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.582
+  },
+  "gdelt:violence_masse:BQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5738
+  },
+  "gdelt:violence_masse:BR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6311
+  },
+  "gdelt:violence_masse:BS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6557
+  },
+  "gdelt:violence_masse:BW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5984
+  },
+  "gdelt:violence_masse:BY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6475
+  },
+  "gdelt:violence_masse:BZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.582
+  },
+  "gdelt:violence_masse:CA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5328
+  },
+  "gdelt:violence_masse:CD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5984
+  },
+  "gdelt:violence_masse:CF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6393
+  },
+  "gdelt:violence_masse:CG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.582
+  },
+  "gdelt:violence_masse:CH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7541,
+   "couverture_60": 0.5902
+  },
+  "gdelt:violence_masse:CI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5656
+  },
+  "gdelt:violence_masse:CK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.623
+  },
+  "gdelt:violence_masse:CL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.5738
+  },
+  "gdelt:violence_masse:CM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6803
+  },
+  "gdelt:violence_masse:CN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5738
+  },
+  "gdelt:violence_masse:CO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.7213
+  },
+  "gdelt:violence_masse:CR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6639
+  },
+  "gdelt:violence_masse:CU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.5902
+  },
+  "gdelt:violence_masse:CY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5902
+  },
+  "gdelt:violence_masse:CZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6885
+  },
+  "gdelt:violence_masse:DE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.5984
+  },
+  "gdelt:violence_masse:DJ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6639
+  },
+  "gdelt:violence_masse:DK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6557
+  },
+  "gdelt:violence_masse:DO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.5984
+  },
+  "gdelt:violence_masse:DZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5984
+  },
+  "gdelt:violence_masse:EC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6639
+  },
+  "gdelt:violence_masse:EE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6885
+  },
+  "gdelt:violence_masse:EG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6557
+  },
+  "gdelt:violence_masse:ER": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.5164
+  },
+  "gdelt:violence_masse:ES": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6311
+  },
+  "gdelt:violence_masse:ET": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.6066
+  },
+  "gdelt:violence_masse:FI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6148
+  },
+  "gdelt:violence_masse:FR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6639
+  },
+  "gdelt:violence_masse:GA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6721
+  },
+  "gdelt:violence_masse:GB": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6475
+  },
+  "gdelt:violence_masse:GD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6721
+  },
+  "gdelt:violence_masse:GE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6475
+  },
+  "gdelt:violence_masse:GF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6721
+  },
+  "gdelt:violence_masse:GH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.5984
+  },
+  "gdelt:violence_masse:GL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6475
+  },
+  "gdelt:violence_masse:GM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6066
+  },
+  "gdelt:violence_masse:GN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6803
+  },
+  "gdelt:violence_masse:GQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.5328
+  },
+  "gdelt:violence_masse:GR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6557
+  },
+  "gdelt:violence_masse:GT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.623
+  },
+  "gdelt:violence_masse:GU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6311
+  },
+  "gdelt:violence_masse:GY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6311
+  },
+  "gdelt:violence_masse:HK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9016,
+   "couverture_60": 0.6311
+  },
+  "gdelt:violence_masse:HR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6393
+  },
+  "gdelt:violence_masse:HT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6639
+  },
+  "gdelt:violence_masse:HU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6393
+  },
+  "gdelt:violence_masse:ID": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6475
+  },
+  "gdelt:violence_masse:IE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6148
+  },
+  "gdelt:violence_masse:IL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6148
+  },
+  "gdelt:violence_masse:IN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6066
+  },
+  "gdelt:violence_masse:IQ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6148
+  },
+  "gdelt:violence_masse:IR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.5574
+  },
+  "gdelt:violence_masse:IS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7623,
+   "couverture_60": 0.5492
+  },
+  "gdelt:violence_masse:IT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6311
+  },
+  "gdelt:violence_masse:JE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6639
+  },
+  "gdelt:violence_masse:JM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.5574
+  },
+  "gdelt:violence_masse:JO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6721
+  },
+  "gdelt:violence_masse:JP": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.623
+  },
+  "gdelt:violence_masse:KE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6148
+  },
+  "gdelt:violence_masse:KG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.5246
+  },
+  "gdelt:violence_masse:KH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5656
+  },
+  "gdelt:violence_masse:KP": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6148
+  },
+  "gdelt:violence_masse:KR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.5902
+  },
+  "gdelt:violence_masse:KW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6066
+  },
+  "gdelt:violence_masse:KZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6557
+  },
+  "gdelt:violence_masse:LA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5738
+  },
+  "gdelt:violence_masse:LB": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6148
+  },
+  "gdelt:violence_masse:LK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.6803
+  },
+  "gdelt:violence_masse:LR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9016,
+   "couverture_60": 0.7295
+  },
+  "gdelt:violence_masse:LT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.5984
+  },
+  "gdelt:violence_masse:LU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6557
+  },
+  "gdelt:violence_masse:LV": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9016,
+   "couverture_60": 0.6721
+  },
+  "gdelt:violence_masse:LY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6066
+  },
+  "gdelt:violence_masse:MA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6311
+  },
+  "gdelt:violence_masse:MC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6475
+  },
+  "gdelt:violence_masse:MD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.5984
+  },
+  "gdelt:violence_masse:ME": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.623
+  },
+  "gdelt:violence_masse:MG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.5984
+  },
+  "gdelt:violence_masse:MH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5656
+  },
+  "gdelt:violence_masse:MK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.6066
+  },
+  "gdelt:violence_masse:ML": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5902
+  },
+  "gdelt:violence_masse:MM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6885
+  },
+  "gdelt:violence_masse:MN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6721
+  },
+  "gdelt:violence_masse:MO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.7295
+  },
+  "gdelt:violence_masse:MT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.623
+  },
+  "gdelt:violence_masse:MU": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6393
+  },
+  "gdelt:violence_masse:MV": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6475
+  },
+  "gdelt:violence_masse:MW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6557
+  },
+  "gdelt:violence_masse:MX": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.623
+  },
+  "gdelt:violence_masse:MY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.5984
+  },
+  "gdelt:violence_masse:MZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6475
+  },
+  "gdelt:violence_masse:NA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5656
+  },
+  "gdelt:violence_masse:NE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6639
+  },
+  "gdelt:violence_masse:NF": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.582
+  },
+  "gdelt:violence_masse:NG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7787,
+   "couverture_60": 0.5902
+  },
+  "gdelt:violence_masse:NI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.5984
+  },
+  "gdelt:violence_masse:NL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.623
+  },
+  "gdelt:violence_masse:NO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6557
+  },
+  "gdelt:violence_masse:NP": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.5902
+  },
+  "gdelt:violence_masse:NZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.918,
+   "couverture_60": 0.7541
+  },
+  "gdelt:violence_masse:OM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6885
+  },
+  "gdelt:violence_masse:PA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6721
+  },
+  "gdelt:violence_masse:PE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6885
+  },
+  "gdelt:violence_masse:PH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6557
+  },
+  "gdelt:violence_masse:PK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.623
+  },
+  "gdelt:violence_masse:PL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7705,
+   "couverture_60": 0.5738
+  },
+  "gdelt:violence_masse:PR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6311
+  },
+  "gdelt:violence_masse:PS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.541
+  },
+  "gdelt:violence_masse:PT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9016,
+   "couverture_60": 0.5984
+  },
+  "gdelt:violence_masse:PW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.582
+  },
+  "gdelt:violence_masse:QA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.7131
+  },
+  "gdelt:violence_masse:RE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6557
+  },
+  "gdelt:violence_masse:RO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6967
+  },
+  "gdelt:violence_masse:RS": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6557
+  },
+  "gdelt:violence_masse:RW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.6639
+  },
+  "gdelt:violence_masse:SA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6885
+  },
+  "gdelt:violence_masse:SD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6066
+  },
+  "gdelt:violence_masse:SE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6475
+  },
+  "gdelt:violence_masse:SG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5
+  },
+  "gdelt:violence_masse:SI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.582
+  },
+  "gdelt:violence_masse:SK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.6311
+  },
+  "gdelt:violence_masse:SL": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6557
+  },
+  "gdelt:violence_masse:SN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.7213
+  },
+  "gdelt:violence_masse:SO": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.7213
+  },
+  "gdelt:violence_masse:SR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.5984
+  },
+  "gdelt:violence_masse:SV": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6721
+  },
+  "gdelt:violence_masse:SY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6148
+  },
+  "gdelt:violence_masse:TD": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.9098,
+   "couverture_60": 0.6803
+  },
+  "gdelt:violence_masse:TG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8934,
+   "couverture_60": 0.6393
+  },
+  "gdelt:violence_masse:TH": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.6475
+  },
+  "gdelt:violence_masse:TJ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.582
+  },
+  "gdelt:violence_masse:TM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.5984
+  },
+  "gdelt:violence_masse:TN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5984
+  },
+  "gdelt:violence_masse:TR": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.6639
+  },
+  "gdelt:violence_masse:TW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6639
+  },
+  "gdelt:violence_masse:TZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8607,
+   "couverture_60": 0.5492
+  },
+  "gdelt:violence_masse:UA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7869,
+   "couverture_60": 0.5738
+  },
+  "gdelt:violence_masse:UG": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.623
+  },
+  "gdelt:violence_masse:US": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6066
+  },
+  "gdelt:violence_masse:UY": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.623
+  },
+  "gdelt:violence_masse:UZ": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8279,
+   "couverture_60": 0.5656
+  },
+  "gdelt:violence_masse:VA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.582
+  },
+  "gdelt:violence_masse:VC": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.7951,
+   "couverture_60": 0.5984
+  },
+  "gdelt:violence_masse:VE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8525,
+   "couverture_60": 0.6311
+  },
+  "gdelt:violence_masse:VI": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8361,
+   "couverture_60": 0.6311
+  },
+  "gdelt:violence_masse:VN": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8033,
+   "couverture_60": 0.6475
+  },
+  "gdelt:violence_masse:XK": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8443,
+   "couverture_60": 0.6557
+  },
+  "gdelt:violence_masse:YE": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.877,
+   "couverture_60": 0.6557
+  },
+  "gdelt:violence_masse:YT": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8689,
+   "couverture_60": 0.6148
+  },
+  "gdelt:violence_masse:ZA": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8852,
+   "couverture_60": 0.6721
+  },
+  "gdelt:violence_masse:ZM": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8115,
+   "couverture_60": 0.6639
+  },
+  "gdelt:violence_masse:ZW": {
+   "famille": "gdelt",
+   "questions": 122,
+   "couverture_80": 0.8197,
+   "couverture_60": 0.6148
+  }
+ }
+}

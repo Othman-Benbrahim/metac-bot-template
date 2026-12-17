@@ -478,6 +478,26 @@ class AlphabetBot(FallTemplateBot2026):
         except Exception as e:
             logger.warning("tranches de chiffre d'affaires : non appliquées (%s)", type(e).__name__)
             extra = {}
+        try:   # 2026-12-17 (décision de l'auteur, 22 h 21) : comptage par l'historique (preenregistrements/comptage-historique.md)
+            import comptage_regle as cpr
+            v = rp.prediction_value
+            valeur = v.model_dump(mode="json") if hasattr(v, "model_dump") else v
+            noms = [str(o["option_name"]) for o in valeur["predicted_options"]]
+            if (cpr.est_comptage(question.question_text or "") and "resultats_entreprise_ombre" not in extra
+                    and cpr.options_lisibles(noms) is not None):
+                lu = await self._comptage_valeurs(question, research)
+                r_ = cpr.repartition(lu["valeurs"], noms, lu["plafond"], lu["continu"]) if lu["valeurs"] else None
+                if r_ is not None:
+                    mel = type(v).model_validate({"predicted_options": [{"option_name": k, "probability": q} for k, q in r_.items()]})
+                    rp = ReasonedPrediction(prediction_value=mel, reasoning=(rp.reasoning or "") + cpr.ligne_commentaire(lu["valeurs"]))
+                    return self._journaliser_autre(question, "choix_multiple", rp, ex,
+                                                   {**extra, "prediction_brute": valeur, "comptage": lu})
+                extra = {**extra, "comptage": lu if lu["motif"] else
+                         {**lu, "motif": "valeurs non entières ou heures : options non calculées"}}   # silence et motif
+        except RuntimeError:            # registre non écrit : la question échoue, rien n'est posté (comme ailleurs)
+            raise
+        except Exception as e:
+            logger.warning("comptage par l'historique (choix multiple) : non appliqué (%s)", type(e).__name__)
         try:
             import choix_multiple_ancre as cma
             v = rp.prediction_value
@@ -491,6 +511,36 @@ class AlphabetBot(FallTemplateBot2026):
             logger.warning("choix multiple : ancrage 1/N non appliqué (%s)", type(e).__name__)
             rp = brute
         return self._journaliser_autre(question, "choix_multiple", rp, ex, extra)
+
+    async def _comptage_valeurs(self, question, research: str) -> dict:
+        """Lecture du comptage par l'historique : valeurs passées du même compte, extraites par le modèle et vérifiées
+        par le code (comptage_regle.lire) ; moins de 5 valeurs, compte déjà commencé, horizon différent du pas ou compte
+        de scrutin → valeurs vides (la règle se tait). Une lecture par question et par passage."""
+        import comptage_regle as cpr
+        titre = question.question_text or ""
+        jour = datetime.now(timezone.utc).date().isoformat()
+        cle = (titre, question.resolution_criteria or "", jour)
+        cache = self.__dict__.setdefault("_comptages", {})
+        if cle not in cache:
+            if cpr.exclue(titre):
+                lu = {"valeurs": [], "citations": [], "motif": "compte de scrutin"}
+            else:
+                try:
+                    rep = await self._llm(cpr.consigne(titre, question.resolution_criteria or "", research or "", jour))
+                    lu = cpr.lire(rep, research or "", jour, q_fin(question))
+                except Exception as e:
+                    logger.warning("comptage : lecture non faite (%s)", type(e).__name__)
+                    lu = {"valeurs": [], "citations": [], "motif": f"lecture non faite ({type(e).__name__})"}
+            if not lu["motif"] and lu.get("genre") != "event":   # règle d'arrêt de l'auteur (17/12, 22 h 52)
+                lu = {**lu, "motif": "compte par période de temps : non branché (seuls les comptes par événement le sont)"}
+            if not lu["motif"] and len(lu["valeurs"]) < cpr.MINI:
+                lu = {**lu, "motif": f"{len(lu['valeurs'])} valeurs vérifiées (moins de {cpr.MINI})"}
+            if lu["motif"]:
+                lu = {**lu, "valeurs_lues": lu["valeurs"], "valeurs": []}
+            lu["plafond"] = 24.0 if cpr.heures_par_jour(titre) else None
+            lu["continu"] = cpr.heures_par_jour(titre)
+            cache[cle] = lu
+        return cache[cle]
 
     async def _run_forecast_on_date(self, question, research):
         rp = await super()._run_forecast_on_date(question, research)
