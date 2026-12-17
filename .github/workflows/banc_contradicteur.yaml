@@ -1,0 +1,38 @@
+name: Banc du contradicteur (modèle actuel)
+
+# 2026-12-17 (registre : points ouverts du 17/12, point 1, accord de l'auteur 19 h 19) : rejouer le banc étiqueté du
+# contradicteur (mise_au_point/banc_contradicteur_jeu.json, Trump-Poutine compris) avec le modèle contradicteur EN SERVICE
+# (variable ALPHABET_CONTRADICTEUR), le banc du 26/11 ayant été passé avec un autre modèle. Lancé à la main ; texte seul,
+# sans recherche ; rien n'est posté. Rapport dans le journal du run.
+on:
+  workflow_dispatch:
+
+jobs:
+  banc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+      - run: uv sync --locked
+      - name: Banc
+        run: |
+          uv run python banc_contradicteur.py
+          python -c "import json;d=json.load(open('banc_contradicteur.json'));print(json.dumps({k:d[k] for k in ('modele','n','n_hors','rappel','fausses_alertes','illisibles','critere_tenu')},ensure_ascii=False));[print(json.dumps({k:l.get(k) for k in ('titre','famille','hors_domaine','verdict','citation')},ensure_ascii=False)) for l in d['lignes']]"
+        env:
+          OPENAI_API_KEY: ${{ secrets.FANTASY_API_KEY || secrets.OPENAI_API_KEY }}
+          OPENAI_API_BASE: ${{ vars.ALPHABET_API_BASE }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          NVIDIA_NIM_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          AZURE_AI_API_KEY: ${{ secrets.AZURE_AI_API_KEY }}
+          AZURE_AI_API_BASE: ${{ secrets.AZURE_AI_API_BASE || vars.AZURE_AI_API_BASE }}
+          OVH_AI_ENDPOINTS_ACCESS_TOKEN: ${{ secrets.OVH_AI_ENDPOINTS_ACCESS_TOKEN }}
+          OVH_AI_ENDPOINTS_BASE: ${{ vars.OVH_AI_ENDPOINTS_BASE }}
+          ALPHABET_SECOURS_OVH_CONTRADICTEUR: ${{ vars.ALPHABET_SECOURS_OVH_CONTRADICTEUR }}
+          ALPHABET_CONTRADICTEUR: ${{ vars.ALPHABET_CONTRADICTEUR }}
