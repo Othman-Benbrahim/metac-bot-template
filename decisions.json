@@ -414,9 +414,9 @@
    "date": "2026-12-17",
    "sujet": "Comptage par l'historique : règle commune pour toutes les questions « combien de… » (préenregistrement comptage-historique)",
    "source": "diagnostic du 17/12 (choix multiples trop sûrs d'une case) ; rappel de l'auteur 22 h 04 (règles communes, pas question par question) ; voie 2 validée 22 h 06",
-   "etat": "en_cours",
-   "fait": "préenregistrement preenregistrements/comptage-historique.md (avec précisions techniques avant calcul) ; le préenregistrement « votes dissidents au FOMC » est abandonné (trop étroit)",
-   "reste": "programme, relecture indépendante, passe unique, verdict publié tel quel ; branchement = décision de l'auteur ; extraction des valeurs passées dans la recherche à construire et vérifier en production"
+   "etat": "fait",
+   "fait": "préenregistrement preenregistrements/comptage-historique.md (avec précisions techniques avant calcul) ; le préenregistrement « votes dissidents au FOMC » est abandonné (trop étroit) ; code relu deux fois (corrections inscrites avant calcul : rang aléatoire pour les heures, zéros GDELT, bornes, contrôles réels) ; VERDICT de la passe unique (contrôles 1 et 2 passés ; CCC, rougeole et feux 2026 écartés par le contrôle 3) : CRITÈRE ATTEINT sur l'ensemble, 133 622 questions, 1 044 séries : intervalle 80 % 0,830, 60 % 0,625. Descriptif par famille : GDELT 0,833/0,628 (124 353 questions, 93 % du total, annoncé avant calcul) ; alertes 0,806/0,613 ; feux 0,730/0,531 (trop étroit)",
+   "reste": "branchement de la règle complète (extraction des valeurs passées dans la recherche, vérifiées dans les sources, puis distribution par le code) pour les questions « combien de… » : décision de l'auteur ; l'extraction est à construire et à vérifier en production ; réserve : le verdict repose surtout sur GDELT, et les feux sont trop étroits"
   }
  ]
 }
