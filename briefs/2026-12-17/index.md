@@ -16,3 +16,8 @@
 - [l-indice-de-liberte-de-la-presse-a-hong-kong-atteint-un-nive](l-indice-de-liberte-de-la-presse-a-hong-kong-atteint-un-nive.md) (mistral/mistral-small-latest)
 - [attaque-des-houthis-contre-une-centrale-electrique-saoudienn](attaque-des-houthis-contre-une-centrale-electrique-saoudienn.md) (mistral/mistral-small-latest)
 - [l-armee-malienne-libere-18-otages-chinois-enleves-dans-des-m](l-armee-malienne-libere-18-otages-chinois-enleves-dans-des-m.md) (mistral/mistral-small-latest)
+- [us-senate-passes-chinese-car-ban-until-at-least-2042](us-senate-passes-chinese-car-ban-until-at-least-2042.md) (telephone/Qwen3-14B-Q4_0)
+- [pop-mart-to-open-fifth-avenue-flagship-betting-big-on-us-exp](pop-mart-to-open-fifth-avenue-flagship-betting-big-on-us-exp.md) (telephone/Qwen3-14B-Q4_0)
+- [alen-zheng-accused-of-planting-bomb-at-us-base-arrested-afte](alen-zheng-accused-of-planting-bomb-at-us-base-arrested-afte.md) (telephone/Qwen3-14B-Q4_0)
+- [putins-deadline-to-seize-donbas-slips-to-mid-2027-bloomberg](putins-deadline-to-seize-donbas-slips-to-mid-2027-bloomberg.md) (telephone/Qwen3-14B-Q4_0)
+- [russian-actor-marat-basharovs-israel-tour-is-canceled-for-te](russian-actor-marat-basharovs-israel-tour-is-canceled-for-te.md) (telephone/Qwen3-14B-Q4_0)
