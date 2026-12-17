@@ -1,0 +1,235 @@
+{
+ "preenregistrement": "preenregistrements/fourchettes-familles.md",
+ "controle_3_sanite": {
+  "obtenu": {
+   "7 j": [
+    2772,
+    0.751,
+    0.58
+   ],
+   "14 j": [
+    2772,
+    0.763,
+    0.579
+   ]
+  },
+  "attendu": {
+   "7 j": [
+    2772,
+    0.751,
+    0.58
+   ],
+   "14 j": [
+    2772,
+    0.763,
+    0.579
+   ]
+  },
+  "passe": true
+ },
+ "familles": {
+  "taux": {
+   "series": {
+    "DGS2": {
+     "7 j": {
+      "n": 466,
+      "couverture_80": 0.807,
+      "couverture_60": 0.629
+     },
+     "14 j": {
+      "n": 466,
+      "couverture_80": 0.815,
+      "couverture_60": 0.65
+     }
+    },
+    "DGS10": {
+     "7 j": {
+      "n": 466,
+      "couverture_80": 0.775,
+      "couverture_60": 0.624
+     },
+     "14 j": {
+      "n": 466,
+      "couverture_80": 0.777,
+      "couverture_60": 0.577
+     }
+    },
+    "DGS30": {
+     "7 j": {
+      "n": 466,
+      "couverture_80": 0.781,
+      "couverture_60": 0.612
+     },
+     "14 j": {
+      "n": 466,
+      "couverture_80": 0.788,
+      "couverture_60": 0.603
+     }
+    }
+   },
+   "ensemble": {
+    "7 j": {
+     "n": 1398,
+     "couverture_80": 0.788,
+     "couverture_60": 0.622
+    },
+    "14 j": {
+     "n": 1398,
+     "couverture_80": 0.793,
+     "couverture_60": 0.61
+    }
+   },
+   "violations_controle_1": 0,
+   "statut": "conclue",
+   "departs": 466,
+   "premier_depart": "2018-01-01",
+   "dernier_depart": "2026-11-30",
+   "manquantes": [],
+   "controle_1": true,
+   "controle_1_note": "tenu par construction (seules les valeurs strictement antérieures sont lues), vérifié à chaque fourchette",
+   "controle_2": true,
+   "diagnostic_series": {
+    "DGS2": {
+     "observations_par_an": 250.2,
+     "observations_week_end": 0,
+     "premiere": "2016-06-01"
+    },
+    "DGS10": {
+     "observations_par_an": 250.2,
+     "observations_week_end": 0,
+     "premiere": "2016-06-01"
+    },
+    "DGS30": {
+     "observations_par_an": 250.2,
+     "observations_week_end": 0,
+     "premiere": "2016-06-01"
+    }
+   },
+   "critere": true
+  },
+  "changes": {
+   "series": {
+    "DEXUSEU": {
+     "7 j": {
+      "n": 465,
+      "couverture_80": 0.733,
+      "couverture_60": 0.553
+     },
+     "14 j": {
+      "n": 465,
+      "couverture_80": 0.8,
+      "couverture_60": 0.581
+     }
+    },
+    "DEXJPUS": {
+     "7 j": {
+      "n": 465,
+      "couverture_80": 0.763,
+      "couverture_60": 0.568
+     },
+     "14 j": {
+      "n": 465,
+      "couverture_80": 0.781,
+      "couverture_60": 0.606
+     }
+    },
+    "DEXCHUS": {
+     "7 j": {
+      "n": 465,
+      "couverture_80": 0.766,
+      "couverture_60": 0.574
+     },
+     "14 j": {
+      "n": 465,
+      "couverture_80": 0.742,
+      "couverture_60": 0.583
+     }
+    },
+    "DEXMXUS": {
+     "7 j": {
+      "n": 465,
+      "couverture_80": 0.74,
+      "couverture_60": 0.555
+     },
+     "14 j": {
+      "n": 465,
+      "couverture_80": 0.746,
+      "couverture_60": 0.591
+     }
+    },
+    "DEXBZUS": {
+     "7 j": {
+      "n": 465,
+      "couverture_80": 0.729,
+      "couverture_60": 0.546
+     },
+     "14 j": {
+      "n": 465,
+      "couverture_80": 0.731,
+      "couverture_60": 0.544
+     }
+    }
+   },
+   "ensemble": {
+    "7 j": {
+     "n": 2325,
+     "couverture_80": 0.746,
+     "couverture_60": 0.559
+    },
+    "14 j": {
+     "n": 2325,
+     "couverture_80": 0.76,
+     "couverture_60": 0.581
+    }
+   },
+   "violations_controle_1": 0,
+   "statut": "conclue",
+   "departs": 465,
+   "premier_depart": "2018-01-01",
+   "dernier_depart": "2026-11-23",
+   "manquantes": [],
+   "controle_1": true,
+   "controle_1_note": "tenu par construction (seules les valeurs strictement antérieures sont lues), vérifié à chaque fourchette",
+   "controle_2": true,
+   "diagnostic_series": {
+    "DEXUSEU": {
+     "observations_par_an": 249.7,
+     "observations_week_end": 0,
+     "premiere": "2016-06-01"
+    },
+    "DEXJPUS": {
+     "observations_par_an": 249.7,
+     "observations_week_end": 0,
+     "premiere": "2016-06-01"
+    },
+    "DEXCHUS": {
+     "observations_par_an": 249.7,
+     "observations_week_end": 0,
+     "premiere": "2016-06-01"
+    },
+    "DEXMXUS": {
+     "observations_par_an": 249.7,
+     "observations_week_end": 0,
+     "premiere": "2016-06-01"
+    },
+    "DEXBZUS": {
+     "observations_par_an": 249.7,
+     "observations_week_end": 0,
+     "premiere": "2016-06-01"
+    }
+   },
+   "critere": false
+  },
+  "metaux": {
+   "statut": "non conclue (série manquante)",
+   "manquantes": [
+    "XAG/USD"
+   ]
+  }
+ },
+ "verdict": {
+  "taux": "critère atteint",
+  "changes": "critère non atteint",
+  "metaux": "non conclue (série manquante)"
+ }
+}
