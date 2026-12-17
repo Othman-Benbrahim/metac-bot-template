@@ -98,9 +98,23 @@ def familles(titre: str) -> list[str]:
 
 
 
+# 2026-12-17 (registre : points ouverts du 17/12, point 1 ; accord de l'auteur 19 h 19) : une brique se tait quand le
+# titre compte aussi ce qu'elle exclut par son périmètre (dossier_interne.DOMAINES). « rencontres » ne mesure que les
+# rencontres EN PERSONNE ; Trump-Poutine (« meet in person or talk on the phone », −240 le 2026-11-25) a montré que la
+# porte par familles la laissait passer. Règle fixe, sans modèle, en plus du contradicteur.
+# Contact à distance : UNE seule liste, partagée avec rencontres_regle.pays_du_titre (filtre du 2026-11-26, complété le
+# 2026-12-17 par telephone, téléconférence, visioconférence, zoom ; relecture indépendante : une seule liste).
+A_DISTANCE = re.compile(r"\b(phone|telephone|call|calls|talk|talks|speak|speaks|video\w*|virtual|virtually|remote|"
+                        r"remotely|tele\w*conferenc\w*|zoom)\b", re.I)
+EXCLUSIONS = {"rencontres": A_DISTANCE}
+
+
 def compatible(brique: str, titre: str) -> tuple[bool, list[str]]:
-    """(permise, familles de la question). Brique inconnue de la table, ou question sans famille : permise."""
+    """(permise, familles de la question). Brique inconnue de la table, ou question sans famille : permise, sauf
+    exclusion explicite de son périmètre (EXCLUSIONS)."""
     fs = familles(titre)
+    if brique in EXCLUSIONS and EXCLUSIONS[brique].search(titre or ""):
+        return False, fs
     if not fs or brique not in COMPATIBLE:
         return True, fs
     return bool(COMPATIBLE[brique] & set(fs)), fs

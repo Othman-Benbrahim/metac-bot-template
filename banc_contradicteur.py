@@ -44,8 +44,17 @@ async def principal(modele: str) -> dict:
     return res
 
 
+async def modele_en_service() -> str:
+    """2026-12-17 : le contradicteur retenu comme le bot le retient (suite du rôle, secours compris, premier modèle qui
+    répond), et non le premier nom de la variable (le 17/12, ce premier nom ne répondait plus : 37 erreurs sur 37)."""
+    for m in am.suite_role("contradicteur"):
+        if (await am.sonder(m)).get("json_ok"):
+            return m
+    raise SystemExit("aucun modèle contradicteur ne répond")
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("--modele", default=os.environ.get("ALPHABET_CONTRADICTEUR", "").split(",")[0])
+    p.add_argument("--modele", default="")
     a = p.parse_args()
-    asyncio.run(principal(a.modele))
+    asyncio.run(principal(a.modele or asyncio.run(modele_en_service())))

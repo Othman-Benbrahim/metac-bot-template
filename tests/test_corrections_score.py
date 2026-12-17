@@ -107,3 +107,23 @@ def test_controle_signale_un_ecart_et_rien_quand_les_valeurs_concordent(tmp_path
     _ecrire(tmp_path, "journal-juge.jsonl", [{"question_id": "1", "date_information": "2026-11-25", "p_poste": 0.049}])
     n, E = cvp.ecarts(revue, tmp_path)
     assert n == 2 and E == []
+
+
+# ---- points ouverts du 17/12, point 1 : la brique « rencontres » se tait si la question compte aussi un appel
+def test_rencontres_se_tait_quand_un_appel_compte():
+    import familles_situation as fsit
+    ok, fs = fsit.compatible("rencontres", "Will Donald Trump and Vladimir Putin meet in person or talk on the phone "
+                                           "before January 1, 2027?")
+    assert not ok and "rencontre" in fs
+    assert fsit.compatible("rencontres", "Will Xi Jinping and Joe Biden hold a video call before March 2027?")[0] is False
+    assert fsit.compatible("rencontres", "Will Donald Trump meet Vladimir Putin in person before 2027?")[0] is True
+    assert fsit.compatible("rencontres", "Will Modi and Xi hold a teleconference before 2027?")[0] is False
+
+
+def test_rencontres_regle_et_porte_partagent_la_meme_liste():
+    import familles_situation as fsit
+    import rencontres_regle as rr
+    t = "Will Donald Trump and Vladimir Putin meet in person or talk on the phone before January 1, 2027?"
+    assert rr.pays_du_titre(t) is None
+    assert rr.pays_du_titre("Will Donald Trump and Vladimir Putin meet by videoconference before 2027?") is None
+    assert fsit.A_DISTANCE.search("Will they hold a Zoom call?")
