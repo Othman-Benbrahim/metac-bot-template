@@ -45,6 +45,10 @@ jobs:
           METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
       - name: Show the summary in the run page
         run: cat review.md >> $GITHUB_STEP_SUMMARY
+      - name: Print the summary in the log (readable without downloading the artifact)
+        run: |
+          cat review.md
+          python -c "import json;d=json.load(open('review.json'));print(json.dumps(d,ensure_ascii=False)[:60000])"
       - name: Keep the review
         uses: actions/upload-artifact@v4
         with:
