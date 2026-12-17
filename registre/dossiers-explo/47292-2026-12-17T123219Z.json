@@ -1,0 +1,104 @@
+{
+ "candidats": [
+  "CTR@8",
+  "HIE@8",
+  "POL@8"
+ ],
+ "contre_candidate": [],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "",
+ "disponible_le": "2026-12-17",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@8"
+   ],
+   "requete": "court sentencing guidelines constraint life imprisonment federal homicide 2020-2025",
+   "executee": true,
+   "date_execution": "2026-12-17"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@8"
+   ],
+   "requete": "judicial hierarchy sentencing authority life term federal court decisions 2015-2025",
+   "executee": true,
+   "date_execution": "2026-12-17"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@8"
+   ],
+   "requete": "political pressure federal prosecutors life sentence request high‑profile homicide cases 2018-2024",
+   "executee": true,
+   "date_execution": "2026-12-17"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@8",
+    "HIE@8"
+   ],
+   "requete": "impact of sentencing constraints versus judicial hierarchy on life imprisonment decisions federal court",
+   "executee": true,
+   "date_execution": "2026-12-17"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@8",
+    "POL@8"
+   ],
+   "requete": "effect of statutory constraints compared to political considerations on federal life sentence imposition",
+   "executee": true,
+   "date_execution": "2026-12-17"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@8",
+    "POL@8"
+   ],
+   "requete": "role of judicial hierarchy versus political pressure in federal sentencing life term outcomes",
+   "executee": true,
+   "date_execution": "2026-12-17"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@8 apparait",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "Si la fréquence estimée dépasse 0,5, on répondra OUI (la sentence sera probablement « Life imprisonment »).",
+   "source_resolution": {
+    "emetteur": "U.S. Sentencing Commission",
+    "document": "§2A1.1 First Degree Murder: Federal Sentences, FY2016–2025 (R2)",
+    "regle_ambiguite": "On considère uniquement les peines de réclusion à perpétuité, en excluant les peines de probation ou de courte durée."
+   },
+   "vue_exterieure": {
+    "frequence": 0.7167123287671233,
+    "classe_de_reference": "condamnations à la réclusion à perpétuité dans les dossiers de sentencing fédéraux aux États‑Unis (FY2016‑2025)",
+    "source": "rapport « First Degree Murder: Federal Sentences, FY2016–2025 » (R2)",
+    "periode": "2016-2025",
+    "disponible_le": "2026-12-17",
+    "classe_alternative": null,
+    "motif_sans_alternative": "non fourni par le modèle (champ vide ; inscrit par le bot, 0.2.0)",
+    "ecart_critere": "identique : la classe de référence compte exactement les condamnations à la réclusion à perpétuité, qui est le critère de résolution demandé."
+   },
+   "programmation": {
+    "qui": "Judge Margaret Garnett",
+    "engagement": "Sentencing hearing scheduled for December 18, 2026 in the United States District Court for the Southern District of New York (court docket entry)."
+   }
+  }
+ ]
+}
