@@ -50,10 +50,21 @@ questions de comptage résolues hors Metaculus). Même logique que les fourchett
 - **Fenêtre** : les 20 dernières valeurs au même pas (moins si la série est plus courte, au moins 5).
 - **Lissage** : bornes lo = min − (max − min)/2 et hi = max + (max − min)/2, ramenées à 0 au plus bas ; si max = min,
   la demi-largeur vaut max(1, 10 % de la valeur). Comptes entiers (feux, GDELT, CCC, rougeole) : le poids uniforme
-  est réparti sur les entiers de [lo, hi] ; heures d'alerte (continues) : uniforme continue.
+  est réparti sur les entiers de [lo, hi] ; heures d'alerte (continues) : uniforme continue. [Remplacé par les
+  corrections de relecture ci-dessous : entiers de [lo, hi] arrondi vers l'intérieur ; heures plafonnées à 24.]
 - **Couverture pour des comptes entiers** : les ex aequo gonflent la couverture d'un intervalle de quantiles ; on
   utilise donc le rang aléatoire standard (PIT randomisé) : u = F(y−1) + V·(F(y) − F(y−1)), V uniforme (graine fixe
   20261217) ; « dans l'intervalle 80 % » si 0,1 ≤ u ≤ 0,9, « dans l'intervalle 60 % » si 0,2 ≤ u ≤ 0,8. Pour les heures
-  d'alerte, u = F(y).
+  d'alerte, u = F(y). [Remplacé : rang aléatoire aussi pour les heures, voir les corrections de relecture.]
 - **Ensemble** : toutes les questions de toutes les séries retenues, à poids égal par question ; par famille (feux,
   alertes, GDELT, CCC, rougeole) à titre descriptif.
+- **Corrections de relecture (avant tout calcul)** : (1) heures d'alerte : beaucoup de valeurs exactement 0 ou 24 ; le
+  rang aléatoire (u = F(y⁻) + V·(F(y) − F(y⁻))) s'applique aussi aux heures, et la borne haute est plafonnée à 24 ;
+  (2) GDELT : un pays sans événement un jour n'a pas de ligne ; chaque jour COLLECTÉ (présent dans le fichier pour au
+  moins un pays, du 2024-07-01 au 2026-12-15, sauf le trou de collecte du 2025-06-14 au 2025-07-01) vaut 0 pour chaque
+  pays présent, sinon les jours à zéro seraient écartés ; les jours du trou restent sans valeur ; (3) bornes entières :
+  entiers de [lo, hi] (arrondi vers l'intérieur) ; (4) contrôles 1 et 2 réellement vérifiés (toutes les dates de la
+  fenêtre avant la question ; dates de questions communes). Annoncé avant calcul : CCC (93 questions) et rougeole
+  (5 relevés) seront écartés par le contrôle 3 ; le verdict reposera sur feux (8 pays de 2012 à 2025, les autres n'ont
+  que 2026), alertes et GDELT ; à poids égal par question, GDELT pèsera le plus. Limite : la fenêtre des 20 dernières
+  valeurs peut enjamber un trou (feux : décembre 2025 → juin 2026, quelques questions).
