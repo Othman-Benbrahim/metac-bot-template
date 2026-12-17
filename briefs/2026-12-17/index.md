@@ -21,3 +21,8 @@
 - [alen-zheng-accused-of-planting-bomb-at-us-base-arrested-afte](alen-zheng-accused-of-planting-bomb-at-us-base-arrested-afte.md) (telephone/Qwen3-14B-Q4_0)
 - [putins-deadline-to-seize-donbas-slips-to-mid-2027-bloomberg](putins-deadline-to-seize-donbas-slips-to-mid-2027-bloomberg.md) (telephone/Qwen3-14B-Q4_0)
 - [russian-actor-marat-basharovs-israel-tour-is-canceled-for-te](russian-actor-marat-basharovs-israel-tour-is-canceled-for-te.md) (telephone/Qwen3-14B-Q4_0)
+- [putin-offers-up-to-119k-in-debt-relief-to-army-recruits-faci](putin-offers-up-to-119k-in-debt-relief-to-army-recruits-faci.md) (telephone/Qwen3-14B-Q4_0)
+- [russian-state-tv-reporter-arrested-in-u-s-flies-home-on-lavr](russian-state-tv-reporter-arrested-in-u-s-flies-home-on-lavr.md) (telephone/Qwen3-14B-Q4_0)
+- [fcc-moved-for-release-of-114-jui-f-workers-supporters-detain](fcc-moved-for-release-of-114-jui-f-workers-supporters-detain.md) (telephone/Qwen3-14B-Q4_0)
+- [bilawal-pm-shehbaz-discuss-national-political-matters-amid-r](bilawal-pm-shehbaz-discuss-national-political-matters-amid-r.md) (telephone/Qwen3-14B-Q4_0)
+- [electoral-rolls-frozen-in-21-punjab-districts-until-local-go](electoral-rolls-frozen-in-21-punjab-districts-until-local-go.md) (telephone/Qwen3-14B-Q4_0)
