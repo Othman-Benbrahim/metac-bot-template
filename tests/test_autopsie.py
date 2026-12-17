@@ -20,7 +20,7 @@ def _reg(tmp_path):
 def test_selection_et_scores(tmp_path):
     r = _reg(tmp_path)
     L = a.a_autopsier(r)
-    assert [x["question_id"] for x in L] == ["1"] and L[0]["p_poste"] == "0.3" and L[0]["previsions"] == 2   # essai exclu
+    assert [x["question_id"] for x in L] == ["1"] and L[0]["p_poste"] == 0.3 and L[0]["previsions"] == 2   # essai exclu ; p_poste en nombre depuis 2026-12-17 (valeur_postee)
     assert a.reference(L[0]["commentaire"]) == 0.129
     sc = a.scores(0.3, 1, 0.129)
     assert sc["gain_sur_reference"] > 0 and sc["reference_origine"] == "taux de base annoncé"

@@ -383,8 +383,8 @@
    "sujet": "Corrections et amélioration du score (préenregistrement)",
    "source": "validé par l'auteur 17/12 18 h 47 (« Je valide tout ») ; seuil de la partie C laissé à Claude",
    "etat": "en_cours",
-   "fait": "préenregistrement preenregistrements/corrections-score-2026-12-17.md ; critère d'engagement officiel : ≥ 30 oui/non résolues après corrections, réussite ≥ 70 % ET score de pair moyen > 0",
-   "reste": "A1 reconnaissance (BTC_USD, deux actifs dont un en parenthèse, « during <mois> », Tokyo) ; A2 journal de la valeur réellement postée (autopsie, score, tableau) ; A3 constat Brent 14/12 ; B revue hebdomadaire avec alerte d'écart ; C préenregistrements BPA et Fed (votes dissidents) ; relevé du critère"
+   "fait": "préenregistrement preenregistrements/corrections-score-2026-12-17.md ; critère d'engagement officiel : ≥ 30 oui/non résolues après corrections, réussite ≥ 70 % ET score de pair moyen > 0 ; A1 fait (BTC_USD, indices cités seulement entre parenthèses, Tokyo dans tous les ordres ; non-régression publiée dans le préenregistrement) ; A2 fait (valeur_postee.py ; autopsie, score interne et tableau public ; 39/39 concordent avec Metaculus ; tableau : 66,7 %, Brier 0,224) ; A3 constat (FRED Brent en retard de 6 jours) ; B fait (revue chaque lundi + controle_valeur_postee.py, 0 écart) ; relecture indépendante « prêt » au second passage ; suite 1481 réussis",
+   "reste": "« during <mois> » : vérifier la lecture par le modèle d'une fenêtre qui commence plus tard ; harmoniser les lignes servant aux clés de valeur_postee entre appelants (mineur) ; C : préenregistrements BPA et Fed (votes dissidents) ; relevé du critère d'engagement (≥ 30 oui/non résolues après le 17/12)"
   }
  ]
 }

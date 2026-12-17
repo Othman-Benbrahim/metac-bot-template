@@ -138,8 +138,24 @@ def etat(serie: str, avant: str, fenetre: int = 30) -> tuple[float, float] | Non
     return pts[-1], sd * math.sqrt(ACTIFS[serie][1])
 
 
+_PARENTHESES = re.compile(r"\([^()]*\)")
+_INDICES_EN_GLOSE = {"NASDAQCOM", "SP500", "DJIA"}
+
+
 def actif(titre: str) -> str | None:
-    trouves = [s for s, (rx, _) in ACTIFS.items() if rx.search(titre or "")]
+    """Actif suivi nommé par le titre (motif unique), ou None.
+    2026-12-17 (préenregistrement corrections-score-2026-12-17.md, partie A1) : le souligné compte comme un séparateur
+    (« Deribit BTC_USD index » n'était pas reconnu) ; si plusieurs actifs sont cités, ceux qui n'apparaissent QUE dans
+    une parenthèse sont écartés (« S&P 500 … (NYSE/Nasdaq early-close session) ») ; un titre qui nomme deux actifs dans
+    sa phrase principale (« ETH/BTC ratio ») reste sans actif."""
+    t = (titre or "").replace("_", " ")
+    trouves = [s for s, (rx, _) in ACTIFS.items() if rx.search(t)]
+    if len(trouves) > 1:
+        # seuls les INDICES boursiers cités uniquement entre parenthèses sont écartés (nom de place ou de séance :
+        # « (NYSE/Nasdaq early-close session) ») ; une glose de ticker « Strategy (MSTR) » ou une paire « ETH (in BTC) »
+        # n'est jamais écartée (relecture indépendante du 2026-12-17)
+        hors = _PARENTHESES.sub(" ", t)
+        trouves = [s for s in trouves if s not in _INDICES_EN_GLOSE or ACTIFS[s][0].search(hors)]
     return trouves[0] if len(trouves) == 1 else None
 
 

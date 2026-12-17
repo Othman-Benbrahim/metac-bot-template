@@ -83,14 +83,26 @@ def scores(p: float, y: int, ref: float | None) -> dict:
 
 def a_autopsier(registre: Path = REGISTRE, refaire: set[str] | None = None) -> list[dict]:
     """Dernière prévision publiée de chaque question binaire résolue, sans autopsie (ou dont l'autopsie est à refaire)."""
+    import valeur_postee as vp
     issues = {str(x["question_id"]): int(x["issue"]) for x in _jsonl(registre / "issues.jsonl") if "issue" in x}
-    faites = {str(x["question_id"]) for x in _jsonl(registre / "autopsies.jsonl")} - (refaire or set())
+    finales = vp.finales(registre)
+    journal = _jsonl(registre / "journal-bot.jsonl")
+    cles = vp.cles_journal(journal)
     derniere: dict[str, dict] = {}
-    for x in _jsonl(registre / "journal-bot.jsonl"):
+    for x in journal:
         q = str(x.get("question_id"))
-        if _essai(x) or q not in issues or q in faites or x.get("p_poste") in (None, ""):
+        if _essai(x) or q not in issues or x.get("p_poste") in (None, ""):
             continue
-        derniere[q] = {**x, "issue": issues[q], "previsions": derniere.get(q, {}).get("previsions", 0) + 1}
+        # 2026-12-17 (corrections-score-2026-12-17.md, A2) : la probabilité RÉELLEMENT postée (après juge et briques),
+        # pas celle de journal-bot, écrite avant ; celle du journal reste à côté pour mémoire.
+        derniere[q] = {**x, "p_poste_journal": x["p_poste"], "p_poste": vp.p_finale(x, finales, cles), "issue": issues[q],
+                       "previsions": derniere.get(q, {}).get("previsions", 0) + 1}
+    # une autopsie faite sur une autre probabilité que celle réellement postée est refaite
+    faites = {str(x["question_id"]) for x in _jsonl(registre / "autopsies.jsonl")
+              if str(x["question_id"]) not in derniere or x.get("p_poste") is None
+              or abs(float(x["p_poste"]) - float(derniere[str(x["question_id"])]["p_poste"])) <= 0.005}
+    faites -= (refaire or set())
+    derniere = {q: x for q, x in derniere.items() if q not in faites}
     return sorted(derniere.values(), key=lambda x: str(x.get("resolution_prevue") or ""))
 
 

@@ -70,7 +70,11 @@ def fourchette_publication(titre: str) -> dict | None:
 # guaranteed by government.
 MENTION_ESTAT = "This service uses API functions from e-Stat, however its contents are not guaranteed by government."
 _ESTAT = _Path("registre") / "estat-tokyo-cpi.csv"
-_TOKYO = _re.compile(r"\btokyo\b.*\bcore\b.*\b(cpi|consumer price|inflation)\b|\bcore\b.*\b(cpi|consumer price)\b.*\btokyo\b", _re.I)
+# 2026-12-17 (corrections-score-2026-12-17.md, partie A1) : « Tokyo », « core » (ou « excluding fresh food ») et l'indice
+# dans n'importe quel ordre (« Tokyo 23-ward CPI excluding fresh food ("core") » n'était pas reconnu). L'indice hors
+# produits frais ET énergie (« core-core ») est une autre série : il reste écarté.
+_TOKYO = _re.compile(r"^(?=.*\btokyo\b)(?=.*(\bcore\b|excluding fresh food))(?=.*\b(cpi|consumer price|inflation)\b)"
+                     r"(?!.*((and|&|,)\s*energy\b|core\s*[-‐‑–—]?\s*core|\bnew core\b))", _re.I | _re.S)
 _MOIS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
                                       "september", "october", "november", "december"], 1)}
 _MOIS_RX = _re.compile(r"\b(" + "|".join(_MOIS) + r")\s+(20\d\d)\b", _re.I)

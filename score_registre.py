@@ -40,14 +40,21 @@ ECART_TYPE_SUPPOSE = 40.0                 # points de score de pair par question
 
 
 def lignes(registre: Path) -> list[dict]:
+    import valeur_postee as vp
+    finales = vp.finales(registre)
+    bruts = [json.loads(b) for b in (registre / "journal-bot.jsonl").read_text(encoding="utf-8").splitlines() if b.strip()]
+    cles = vp.cles_journal(bruts)
     sortie = []
-    for brut in (registre / "journal-bot.jsonl").read_text(encoding="utf-8").splitlines():
-        if not brut.strip():
-            continue
-        x = json.loads(brut)
+    for x in bruts:
         s = x.pop("sceau", None)
         x["_intacte"] = s == ap.sceau(x)
         x["_dossier"] = etat_dossier(registre, x)
+        # 2026-12-17 (corrections-score-2026-12-17.md, A2) : p_poste = probabilité RÉELLEMENT postée (après juge et
+        # briques, journaux écrits après journal-bot) ; la valeur du journal reste dans p_poste_journal. Le sceau est
+        # vérifié AVANT ce remplacement.
+        if x.get("p_poste") not in (None, ""):
+            x["p_poste_journal"] = x["p_poste"]
+            x["p_poste"] = vp.p_finale(x, finales, cles)
         sortie.append(x)
     return sortie
 
