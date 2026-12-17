@@ -1,0 +1,98 @@
+{
+ "preenregistrement": "preenregistrements/kronos-seance.md",
+ "modele": "NeoQuasar/Kronos-small",
+ "trajectoires": 100,
+ "controles": {
+  "1_aucune_donnee_future": {
+   "BCH-USD": 0.0,
+   "BTC-USD": 0.0,
+   "ETH-USD": 0.0,
+   "LTC-USD": 0.0,
+   "passe": true
+  },
+  "2_memes_questions": {
+   "questions": 2712,
+   "sans_kronos": 0,
+   "invalides": 0,
+   "passe": true
+  },
+  "3_sanite_R": {
+   "questions": 26800,
+   "perte_D1": 0.50441,
+   "attendu": 0.50441,
+   "passe": true
+  },
+  "4_reproductibilite": {
+   "BCH-USD": 0.0,
+   "BTC-USD": 0.0,
+   "ETH-USD": 0.0,
+   "LTC-USD": 0.0,
+   "passe": true
+  }
+ },
+ "passe_valide": true,
+ "questions": 2712,
+ "mois": 16,
+ "departs": 123,
+ "perte_R": 0.5117973926685974,
+ "perte_K1": 0.9084445020269625,
+ "delta": 0.3966471093583652,
+ "ic": [
+  0.2381116622566682,
+  0.55838971762994
+ ],
+ "p": 1.0,
+ "p_holm": 1.0,
+ "gagne": false,
+ "verdict": "Kronos-small ne bat pas la brique",
+ "detail_hors_verdict": {
+  "BCH-USD 30 j": {
+   "n": 232,
+   "delta": 0.4475
+  },
+  "BCH-USD 7 j": {
+   "n": 248,
+   "delta": 0.3875
+  },
+  "BCH-USD 90 j": {
+   "n": 200,
+   "delta": 0.437
+  },
+  "BTC-USD 30 j": {
+   "n": 232,
+   "delta": 0.5069
+  },
+  "BTC-USD 7 j": {
+   "n": 248,
+   "delta": 0.2619
+  },
+  "BTC-USD 90 j": {
+   "n": 200,
+   "delta": 0.4431
+  },
+  "ETH-USD 30 j": {
+   "n": 232,
+   "delta": 0.2725
+  },
+  "ETH-USD 7 j": {
+   "n": 248,
+   "delta": 0.2274
+  },
+  "ETH-USD 90 j": {
+   "n": 200,
+   "delta": 0.2239
+  },
+  "LTC-USD 30 j": {
+   "n": 232,
+   "delta": 0.6736
+  },
+  "LTC-USD 7 j": {
+   "n": 240,
+   "delta": 0.1851
+  },
+  "LTC-USD 90 j": {
+   "n": 200,
+   "delta": 0.7607
+  }
+ }
+}
