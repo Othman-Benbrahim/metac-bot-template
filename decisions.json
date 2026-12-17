@@ -401,6 +401,14 @@
    "etat": "en_cours",
    "fait": "préenregistrement preenregistrements/bpa-annonce.md validé ; précisions techniques écrites avant toute collecte (BPA publié tiré du communiqué, contrôle 4 contre EDGAR) ; point 1 des solutions (prévoir juste avant l'heure de notation) mesuré : le bot poste déjà 2,4 à 2,9 h avant, levier abandonné ; banc écrit (mise_au_point/bpa_annonce.py, workflow banc_bpa_annonce) ; trois relectures indépendantes avant toute collecte (corrections inscrites au préenregistrement : fins de trimestre via reportDate, fractionnements, signe, passe incomplète non valide…) ; « prêt » ; suite 1498 réussis ; passe unique lancée",
    "reste": "lire le verdict de la passe unique et le publier tel quel ; puis (a) fourchettes numériques et (b) votes FOMC ; solutions : détecteur de « fait accompli », jalons par étapes datées, modèle de comptage"
+  },
+  {
+   "date": "2026-12-17",
+   "sujet": "Fourchettes numériques : extension aux taux, changes et métaux (préenregistrement fourchettes-familles)",
+   "source": "proposition (a) du diagnostic du 17/12 ; validé par l'auteur 21 h 19",
+   "etat": "fait",
+   "fait": "préenregistrement preenregistrements/fourchettes-familles.md ; programme mise_au_point/fourchettes_familles.py ; relecture indépendante « prêt » au second passage ; suite 1502 réussis ; VERDICT de la passe unique (contrôles 1, 2, 3 passés ; sanité 2 772 départs, 0,751/0,580/0,763/0,579) : taux CRITÈRE ATTEINT (80 % : 0,788 et 0,793 ; 60 % : 0,622 et 0,610 ; 1 398 fourchettes par horizon) ; changes CRITÈRE NON ATTEINT (80 % à 7 jours : 0,746, sous 0,75) ; métaux NON CONCLUE (Twelve Data n'a rendu aucune série)",
+   "reste": "branchement des taux (DGS2, DGS10, DGS30) dans le bot : décision de l'auteur ; changes : ni branchés ni retouchés ; métaux : comprendre pourquoi Twelve Data n'a rien rendu, puis nouveau préenregistrement si l'auteur le veut"
   }
  ]
 }
