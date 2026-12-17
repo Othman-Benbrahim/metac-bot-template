@@ -106,7 +106,7 @@ def familles(titre: str) -> list[str]:
 # 2026-12-17 par telephone, téléconférence, visioconférence, zoom ; relecture indépendante : une seule liste).
 A_DISTANCE = re.compile(r"\b(phone|telephone|call|calls|talk|talks|speak|speaks|video\w*|virtual|virtually|remote|"
                         r"remotely|tele\w*conferenc\w*|zoom)\b", re.I)
-EXCLUSIONS = {"rencontres": A_DISTANCE}
+EXCLUSIONS = {"rencontres": A_DISTANCE, "sommets": A_DISTANCE}   # sommets : présences physiques seulement
 
 
 def compatible(brique: str, titre: str) -> tuple[bool, list[str]]:

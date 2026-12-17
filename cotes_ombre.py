@@ -228,12 +228,18 @@ def suivi() -> int:
     derniere = {}
     for x in lignes:
         derniere[x["question_id"]] = x       # dernière relève par question
+    # 2026-12-17 : la ligne de journal-cotes est écrite AVANT le juge et les briques de base ; son « p_poste » n'est donc
+    # pas toujours la valeur envoyée. La comparaison prend la valeur réellement postée (valeur_postee.py) du même jour.
+    import valeur_postee as vp
+    finales, cles = vp.finales(REG), vp.cles_registre(REG)
     res = []
     for qid, x in derniere.items():
         if qid in issues and x.get("marche"):
             i = issues[qid]
-            res.append({"question_id": qid, "issue": i, "p_cote": x["marche"]["p_oui"], "p_poste": x["p_poste"],
-                        "ecart": _perte(x["marche"]["p_oui"], i) - _perte(x["p_poste"], i)})
+            p = vp.p_finale({"question_id": qid, "date_information": str(x.get("releve_le") or "")[:10],
+                             "p_poste": x["p_poste"]}, finales, cles)
+            res.append({"question_id": qid, "issue": i, "p_cote": x["marche"]["p_oui"], "p_poste": p,
+                        "p_avant_juge": x["p_poste"], "ecart": _perte(x["marche"]["p_oui"], i) - _perte(p, i)})
     r = {"relevees": len(derniere), "appariees": sum(1 for x in derniere.values() if x.get("marche")),
          "appariees_resolues": len(res),
          "ecart_moyen_perte_log": round(sum(z["ecart"] for z in res) / len(res), 4) if res else None,

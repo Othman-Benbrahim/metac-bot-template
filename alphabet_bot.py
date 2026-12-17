@@ -902,12 +902,19 @@ class AlphabetBot(FallTemplateBot2026):
             import justice_regle as jsr
             # 0.10.508 : justice (Supreme Court Database 1946-2025 : victoire du demandeur 67 %, départs 0,39 par an) ;
             # passé une fois : 0,226 contre 0,815 sur 2 questions (2026).
-            e = (aet.estimer(titre) or amd.estimer(titre) or agr.estimer(titre) or smr.estimer(titre)
-                 or rcr.estimer(titre) or jsr.estimer(titre) or arr.estimer_autres(titre))
+            # 2026-12-17 : la brique des sommets (classe « rencontre ») passe la porte sous son propre nom, « sommets »,
+            # comme dans le dossier interne (relecture indépendante : les deux chemins se contredisaient)
+            e, via = None, ""
+            for via_, f_ in (("", aet.estimer), ("", amd.estimer), ("", agr.estimer), ("sommets", smr.estimer),
+                             ("", rcr.estimer), ("", jsr.estimer), ("", arr.estimer_autres)):
+                e = f_(titre)
+                if e is not None:
+                    via = via_
+                    break
             if e is None:
                 return None
-            brique = {"cessez_le_feu": "cessez_le_feu", "accord_paix": "accord_guerre", "tenue": "tenue",
-                      "rencontre": "rencontres", "justice": "justice", "autre": "autres_accords"}.get(e.get("classe"), "")
+            brique = via or {"cessez_le_feu": "cessez_le_feu", "accord_paix": "accord_guerre", "tenue": "tenue",
+                             "rencontre": "rencontres", "justice": "justice", "autre": "autres_accords"}.get(e.get("classe"), "")
             if not self._porte(brique, question, q):
                 return None
             p = arr.melanger(p_pipeline, e["p"])

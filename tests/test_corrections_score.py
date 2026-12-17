@@ -127,3 +127,52 @@ def test_rencontres_regle_et_porte_partagent_la_meme_liste():
     assert rr.pays_du_titre(t) is None
     assert rr.pays_du_titre("Will Donald Trump and Vladimir Putin meet by videoconference before 2027?") is None
     assert fsit.A_DISTANCE.search("Will they hold a Zoom call?")
+
+
+# ---- point 7 : audit des briques en production ; garde « niveau de prix » des fourchettes
+def test_fourchette_refuse_un_ecart_de_rendements():
+    assert sp.fourchette_eligible("How much will Gold Futures total price returns exceed S&P 500 Futures in these "
+                                  "biweekly periods of Q4 2026? (Dec 7 - Dec 18)") is None
+    assert sp.fourchette_eligible("What will the ETH/BTC ratio be at Deribit's 25 December 2026 settlement?") is None
+    assert sp.fourchette_eligible("What will Bitcoin's USD price be at the close of December 11, 2026 (UTC)?") == "CBBTCUSD"
+    assert sp.fourchette_eligible("What will the S&P 500 close at on 31 December 2026 (rounded to 0.1 percent)?") == "SP500"
+    assert sp.fourchette_eligible("What will Bitcoin's price be at the close of 31 December 2026 (vs. the CME rate)?") == "CBBTCUSD"
+    assert sp.fourchette("How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures by 2026-12-18?",
+                         "2026-12-04", "2026-12-18") is None
+
+
+def test_audit_signale_une_lecture_absente_et_garde_l_historique(tmp_path):
+    import datetime as dt
+    import audit_briques as ab
+    _ecrire(tmp_path, "journal-bot.jsonl", [
+        {"question_id": "1", "date_information": "2026-12-20", "publie": True,
+         "titre": "Will the S&P 500 close above 7,000 on 24 December 2026?"},
+        {"question_id": "2", "date_information": "2026-12-14", "publie": True,
+         "titre": "Will the S&P 500 close above 7,000 on 24 December 2026 (NYSE/Nasdaq early-close session)?"},
+        {"question_id": "3", "date_information": "2026-12-20", "publie": True, "titre": "Will it rain in Paris?"}])
+    _ecrire(tmp_path, "journal-autres.jsonl", [
+        {"question_id": "4", "date_information": "2026-12-20", "publie": True, "type": "numerique",
+         "titre": "What will Bitcoin's USD price be at the close of December 28, 2026 (UTC)?"},
+        {"question_id": "5", "date_information": "2026-12-20", "publie": True, "type": "numerique",
+         "titre": "What will Deribit's ETH-USD delivery price be on 25 December 2026?", "fourchette_prix": {}}])
+    r = ab.auditer(tmp_path, 10, dt.date(2026, 12, 21))
+    assert [e["question_id"] for e in r["anomalies"]] == ["1"]
+    assert [e["question_id"] for e in r["historique"]] == ["2"]
+    assert [e["question_id"] for e in r["signales"]] == ["4"]
+    assert [e["question_id"] for e in r["servis"]] == ["5"]
+    _ecrire(tmp_path, "journal-lecture-prix.jsonl", [{"question_id": "1", "date_information": "2026-12-19"}])
+    assert ab.auditer(tmp_path, 10, dt.date(2026, 12, 21))["anomalies"] == []          # lue la veille (minuit)
+    _ecrire(tmp_path, "journal-lecture-prix.jsonl", [{"question_id": "9", "date_information": "2026-12-20",
+                                                      "titre": "Will the S&P 500 close above 7,000 on 24 December 2026?"}])
+    assert ab.auditer(tmp_path, 10, dt.date(2026, 12, 21))["anomalies"] == []          # jumelle de même titre
+
+
+def test_sommets_exclut_aussi_le_contact_a_distance():
+    import familles_situation as fsit
+    assert fsit.compatible("sommets", "Will Trump attend the NATO summit in person or virtually?")[0] is False
+    assert fsit.compatible("sommets", "Will Trump attend the 2027 NATO summit?")[0] is True
+
+
+def test_cles_registre_prend_toutes_les_lignes(tmp_path):
+    _ecrire(tmp_path, "journal-bot.jsonl", [{"question_id": "5", "date_information": "2026-12-02", "mode": "test_questions"}])
+    assert ("5", "2026-12-02") in vp.cles_registre(tmp_path)

@@ -74,6 +74,8 @@ def liens_de(titre: str) -> list[str]:
 
 def questions() -> list[dict]:
     import alphabet_pipeline as ap
+    import valeur_postee as vp          # 2026-12-17 : probabilité RÉELLEMENT postée (après juge et briques)
+    finales, cles = vp.finales(REG), vp.cles_registre(REG)
     par = {}
     f = REG / "journal-bot.jsonl"
     if f.exists():
@@ -83,7 +85,7 @@ def questions() -> list[dict]:
             if s == ap.sceau(x):
                 par[("bot", x["question_id"])] = {"origine": "journal du bot", "id": x["question_id"], "titre": x["titre"],
                                                   "jeu": x["date_information"], "fin": x.get("resolution_prevue"),
-                                                  "p_bot": x.get("p_poste")}
+                                                  "p_bot": vp.p_finale(x, finales, cles)}
     g = REG / "jugement-questions.jsonl"
     if g.exists():
         for l in filter(str.strip, g.read_text(encoding="utf-8").splitlines()):

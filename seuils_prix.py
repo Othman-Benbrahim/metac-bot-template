@@ -469,11 +469,29 @@ FAMILLE_FOURCHETTES = {"CBBTCUSD", "CBETHUSD", "DCOILBRENTEU", "NASDAQCOM", "SP5
 FAMILLE_FOURCHETTES |= set(ACTIONS)
 
 
+# 2026-12-17 (audit des briques en production) : une question sur un ÉCART de rendements, un ratio ou une variation en
+# pourcentage n'est pas un niveau de prix ; la fourchette du prix de clôture n'y répond pas (« How much will Gold
+# Futures total price returns exceed S&P 500 Futures… » était reconnue comme S&P 500 ; seule l'absence de date
+# lisible l'avait empêchée de servir).
+NON_NIVEAU = re.compile(r"\b(price returns?|total returns?|returns? (exceed|over|versus|vs)|exceed\w*|outperform\w*|"
+                        r"underperform\w*|ratio|spread|percent(age)? change|volatility|relative to)\b|% change", re.I)
+
+
+def fourchette_eligible(titre: str) -> str | None:
+    """Actif de la famille calibrée dont le titre demande un NIVEAU de prix (clôture, règlement, prix), ou None."""
+    a = actif(titre)
+    hors = _PARENTHESES.sub(" ", titre or "")      # les précisions entre parenthèses ne changent pas la nature
+    if a not in FAMILLE_FOURCHETTES or not CLOTURE.search(titre or "") or NON_NIVEAU.search(hors):
+        return None
+    return a
+
+
 def fourchette(titre: str, jour: str, fin: str | None) -> dict | None:
     """Percentiles du prix de clôture pour une question numérique « à combien clôturera l'actif à telle date ? ».
-    None si l'actif n'est pas dans la famille calibrée, si le titre porte un seuil, ou si les prix manquent."""
-    a = actif(titre)
-    if a not in FAMILLE_FOURCHETTES or not CLOTURE.search(titre or "") or not fin or fin <= jour:
+    None si l'actif n'est pas dans la famille calibrée, si le titre ne demande pas un niveau de prix, ou si les prix
+    manquent."""
+    a = fourchette_eligible(titre)
+    if a is None or not fin or fin <= jour:
         return None
     e = etat(a, jour, 30)
     pts = [j for j, _ in points(a) if j < jour]

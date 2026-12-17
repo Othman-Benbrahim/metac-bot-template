@@ -59,3 +59,6 @@ jobs:
           retention-days: 90
       - name: Contrôle de la valeur postée (alerte si écart > 0,005 ; aucune correction automatique)
         run: uv run python controle_valeur_postee.py review.json registre
+      - name: Audit des briques en production, 7 derniers jours (alerte si une brique repérée n'a pas été tentée)
+        if: always()
+        run: uv run python audit_briques.py 7 registre

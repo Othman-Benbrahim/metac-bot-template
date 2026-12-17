@@ -62,9 +62,11 @@ def questions(reg: Path = REG) -> list[dict]:
         q = str(d.get("question_id"))
         if q in issues and d.get("publie") in (True, "True", "true"):
             dernieres[q] = d                              # dernière prévision publiée (le journal est chronologique)
+    import valeur_postee as vp          # 2026-12-17 : probabilité RÉELLEMENT postée (après juge et briques)
+    finales, cles = vp.finales(reg), vp.cles_registre(reg)
     out = []
     for q, d in dernieres.items():
-        p = _p(d.get("p_poste"))
+        p = _p(vp.p_finale(d, finales, cles)) if d.get("p_poste") not in (None, "") else None
         if p is None:
             continue
         m = d.get("bras_M") if isinstance(d.get("bras_M"), dict) else {}

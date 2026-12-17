@@ -87,7 +87,7 @@ def a_autopsier(registre: Path = REGISTRE, refaire: set[str] | None = None) -> l
     issues = {str(x["question_id"]): int(x["issue"]) for x in _jsonl(registre / "issues.jsonl") if "issue" in x}
     finales = vp.finales(registre)
     journal = _jsonl(registre / "journal-bot.jsonl")
-    cles = vp.cles_journal(journal)
+    cles = vp.cles_registre(registre)
     derniere: dict[str, dict] = {}
     for x in journal:
         q = str(x.get("question_id"))

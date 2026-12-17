@@ -25,7 +25,7 @@ def ecarts(revue: dict, registre: Path) -> tuple[int, list[dict]]:
         if x.get("publie") is False or x.get("p_poste") in (None, ""):
             continue
         journal.setdefault(str(x.get("question_id")), []).append(x)
-    cles = vp.cles_journal(x for v in journal.values() for x in v)
+    cles = vp.cles_registre(registre)
     n, out = 0, []
     for q in revue.get("questions", []):
         if q.get("question_type") != "binary" or not q.get("forecast") or not q.get("forecast_time"):

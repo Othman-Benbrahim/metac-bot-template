@@ -59,6 +59,12 @@ def cles_journal(lignes) -> set[tuple[str, str]]:
     return {(str(x.get("question_id") or ""), str(x.get("date_information") or "")[:10]) for x in lignes}
 
 
+def cles_registre(registre: Path) -> set[tuple[str, str]]:
+    """Clés de TOUTES les lignes de journal-bot (essais et non publiées comprises) : la même base pour tous les
+    appelants (relecture indépendante du 2026-12-17)."""
+    return cles_journal(_jsonl(registre / "journal-bot.jsonl"))
+
+
 def p_finale(x: dict, table: dict[tuple[str, str], float], journal: set[tuple[str, str]] | None = None) -> float | None:
     """Probabilité réellement postée pour une ligne de journal-bot (p_poste du journal si rien de plus tardif).
     journal : les clés de journal-bot (cles_journal) ; sans elles, pas de recherche au lendemain."""

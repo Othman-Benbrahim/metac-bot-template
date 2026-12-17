@@ -43,7 +43,7 @@ def lignes(registre: Path) -> list[dict]:
     import valeur_postee as vp
     finales = vp.finales(registre)
     bruts = [json.loads(b) for b in (registre / "journal-bot.jsonl").read_text(encoding="utf-8").splitlines() if b.strip()]
-    cles = vp.cles_journal(bruts)
+    cles = vp.cles_registre(registre)
     sortie = []
     for x in bruts:
         s = x.pop("sceau", None)
