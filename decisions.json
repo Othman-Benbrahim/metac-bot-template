@@ -369,6 +369,14 @@
    "etat": "fait",
    "fait": "préenregistrement proposé : preenregistrements/kronos-seance.md (Kronos-small et Kronos-base, crypto en séance, départs depuis le 1er septembre 2025) ; VALIDÉ 21 h 11, AMENDÉ 21 h 22 avant tout score (chronométrage : 16 s par jour prévu pour small, 59 s pour base) : Kronos-small seul, 100 trajectoires, un départ tous les 15 jours (123 départs) ; programme mise_au_point/kronos_seance.py ; travail GitHub Actions banc_kronos (16 tranches + contrôles + mesure) ; PASSE FAITE 17/12 (run 49896555467), 4 contrôles passés : perte R 0,5118, K1 0,9084, δ +0,397 [+0,238 ; +0,558], p 1,0 → Kronos-small ne bat pas la brique ; dossier fermé (registre/kronos-seance.json, claude/resultat-kronos-seance-2026-12-17.md)",
    "reste": ""
+  },
+  {
+   "date": "2026-12-17",
+   "sujet": "Diagnostic des pertes, questions sans brique, audit des taux de base (pistes tirées de nos propres pertes)",
+   "source": "accord de l'auteur 17/12 18 h 17 (« on fait ça, les trois ») ; rappel de l'auteur : le bot change souvent, lire par version",
+   "etat": "fait",
+   "fait": "revue Metaculus en lecture seule (review_bot, 60 jours, 84 questions notées ; le journal du run imprime désormais une ligne par question) : score de pair moyen −11,1, somme −929 ; tournoi FutureEval −992 sur 19 questions, MiniBench ≈ 0 ; binaires −1,5 en moyenne, choix multiples −27, discrètes −22, numériques −10 ; familles les plus coûteuses : résultats d'entreprise (BPA, revenus) −231 sur 5, conflits −218 sur 10, Fed −159 sur 2. Briques : 2 questions numériques sur 140 ont reçu une fourchette ; aucune question binaire de seuil de prix reconnue depuis le 20/11. Constats : (1) Trump-Poutine (−240) : brique « rencontres » (en personne seulement) appliquée à « rencontre OU appel », choisie par le juge (0,049 posté contre 0,90 du pipeline) ; porte (27/11) et périmètre (02/12) ajoutés depuis, non revérifié sur ce cas ; (2) journal-bot garde la probabilité d'avant le juge : autopsie et score_registre ont mesuré 0,90 au lieu de 0,049 posté (1 binaire résolue sur 38 touchée) ; (3) reconnaissance manquée : « BTC_USD » (souligné), S&P 500 + « Nasdaq » dans la parenthèse (deux actifs → aucun), « NASDAQ close below … during December » (lire), inflation de Tokyo écrite « Tokyo 23-ward CPI … (\"core\") » (ordre des mots) ; Brent du 14/12 reconnu mais non servi (fraîcheur FRED probable, non vérifié)",
+   "reste": "corrections proposées à l'auteur, non faites (touchent le bot : relecture indépendante + suite complète) : reconnaissance des actifs et de Tokyo ; journal de la probabilité réellement postée pour l'autopsie et le score ; examen des familles résultats d'entreprise (BPA) et Fed (votes dissidents)"
   }
  ]
 }
