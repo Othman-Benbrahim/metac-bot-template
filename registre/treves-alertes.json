@@ -1,37 +1,18 @@
 {
- "jour": "2026-12-15",
+ "jour": "2026-12-16",
  "gdelt_lu": true,
  "alertes": [
   {
-   "guerre": "etats_unis_iran",
-   "jour": "2026-12-15",
-   "sources": {
-    "gdelt": {
-     "n": 6,
-     "moyenne_ref": 1.39
-    }
-   },
-   "statut": "non_filtree",
-   "motif": "aucun titre du puits à lire"
-  },
-  {
    "guerre": "russie_ukraine",
-   "jour": "2026-12-15",
+   "jour": "2026-12-16",
    "sources": {
     "puits": {
      "n": 12
     }
    },
    "statut": "a_verifier",
-   "modele": "mistral/mistral-small-latest",
+   "modele": "gemini/gemini-flash-latest",
    "titres": [
-    {
-     "titre": "Trump claims Putin wants peace deal more than Zelensky despite Moscow rejecting ceasefire",
-     "lien": "https://kyivindependent.com/trump-claims-putin-wants-peace-deal-more-than-zelensky-despite-moscow-rejecting-ceasefire/",
-     "source": "kyivindependent.com",
-     "jour": "2026-12-13",
-     "classe": "treve_refusee_ou_rompue"
-    },
     {
      "titre": "British PM Burnham says he won’t leave the room during Putin’s G20 address, vows to call for ceasefire. Trump says he expects ‘respectful’ treatment of the Russian president.",
      "lien": "https://meduza.io/en/news/2026/12/14/british-pm-burnham-says-he-won-t-leave-the-room-during-putin-s-g20-address-vows-to-call-for-ceasefire-trump-says-he-expects-respectful-treatment-of-the-russian-president",
@@ -58,21 +39,21 @@
      "lien": "https://tass.com/defense/2234671",
      "source": "tass.com",
      "jour": "2026-12-14",
-     "classe": "sans_rapport"
+     "classe": "treve_declaree"
     },
     {
      "titre": "Guerre en Ukraine, régulation de l'IA, trêve commerciale entre la Chine et les Etats-Unis... Quels seront les sujets abordés lors du G20, qui démarre lundi en Floride ?",
      "lien": "https://www.franceinfo.fr/monde/g20/guerre-en-ukraine-regulation-de-l-ia-treve-commerciale-entre-la-chine-et-les-etats-unis-quels-seront-les-sujets-abordes-lors-du-g20-qui-demarre-lundi-en-floride_8327454.html#xtor=RSS-3-[lestitres]",
      "source": "franceinfo.fr",
      "jour": "2026-12-14",
-     "classe": "treve_proposee_ou_negociee"
+     "classe": "sans_rapport"
     },
     {
      "titre": "Meloni urges Putin to accept lasting Ukraine ceasefire and begin talks",
      "lien": "https://www.indiatoday.in/world/story/ukraine-ceasefire-meloni-urges-putin-to-begin-peace-talks-ptag-3061348-2026-12-15?utm_source=rss",
      "source": "indiatoday.in",
      "jour": "2026-12-14",
-     "classe": "treve_declaree"
+     "classe": "treve_proposee_ou_negociee"
     },
     {
      "titre": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
@@ -101,6 +82,20 @@
      "source": "liberation.fr",
      "jour": "2026-12-14",
      "classe": "treve_declaree"
+    },
+    {
+     "titre": "Ukraine and Russia confirm ceasefire over end-of-year holidays",
+     "lien": "https://globalnation.inquirer.net/352792/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays",
+     "source": "globalnation.inquirer.net",
+     "jour": "2026-12-15",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky souhaite qu’un cessez-le-feu durable découle des trêves prévues pour les fêtes",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-volodymyr-zelensky-souhaite-qu-un-cessez-le-feu-durable-debouche-des-treves-prevues-pour-les-fetes_6821338_3210.html",
+     "source": "lemonde.fr",
+     "jour": "2026-12-16",
+     "classe": "treve_proposee_ou_negociee"
     }
    ]
   }

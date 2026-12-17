@@ -1,7 +1,95 @@
 {
- "calcule_le": "2026-12-16",
+ "calcule_le": "2026-12-17",
  "fenetre_jours": 7,
  "questions": [
+  {
+   "question_id": "47169",
+   "titre": "How much will Nvidia's stock price returns exceed Apple's in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+   "url": "https://www.metaculus.com/questions/46915",
+   "echeance": "2026-12-18",
+   "compartiments": [
+    "crises-bancaires:marches",
+    "economie-entreprises:entreprises",
+    "economie-entreprises:finance_entreprise",
+    "sciences-techniques:calcul"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-12",
+     "titre": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
+     "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
+     "fichier": "2026-12-12/baby-monkey-punch-global-internet-sensation-dies-in-japan-zo.md"
+    },
+    {
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/",
+     "fichier": "2026-12-14/le-nasdaq-etend-ses-horaires-de-cotation-et-plaide-pour-rela.md"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
+     "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece",
+     "fichier": "2026-12-15/trump-media-se-tourne-vers-la-fusion-nucleaire-apres-une-chu.md"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "Conflit entre Tata et Foxconn pour recruter des talents dans la fabrication d'iPhone en Inde",
+     "url": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+     "fichier": "2026-12-15/conflit-entre-tata-et-foxconn-pour-recruter-des-talents-dans.md"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "U.S., Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on U.S. goods",
+     "url": "https://www.thehindu.com/news/international/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/article71817018.ece",
+     "fichier": "2026-12-16/u-s-vietnam-sign-trade-deal-that-includes-boeing-planes-and.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47173",
+   "titre": "How much will Nvidia's stock price returns exceed Microsoft's in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+   "url": "https://www.metaculus.com/questions/46919",
+   "echeance": "2026-12-18",
+   "compartiments": [
+    "crises-bancaires:marches",
+    "economie-entreprises:entreprises",
+    "economie-entreprises:finance_entreprise",
+    "sciences-techniques:calcul"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-12",
+     "titre": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
+     "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
+     "fichier": "2026-12-12/baby-monkey-punch-global-internet-sensation-dies-in-japan-zo.md"
+    },
+    {
+     "jour": "2026-12-14",
+     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
+     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/",
+     "fichier": "2026-12-14/le-nasdaq-etend-ses-horaires-de-cotation-et-plaide-pour-rela.md"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
+     "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece",
+     "fichier": "2026-12-15/trump-media-se-tourne-vers-la-fusion-nucleaire-apres-une-chu.md"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "Conflit entre Tata et Foxconn pour recruter des talents dans la fabrication d'iPhone en Inde",
+     "url": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+     "fichier": "2026-12-15/conflit-entre-tata-et-foxconn-pour-recruter-des-talents-dans.md"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "U.S., Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on U.S. goods",
+     "url": "https://www.thehindu.com/news/international/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/article71817018.ece",
+     "fichier": "2026-12-16/u-s-vietnam-sign-trade-deal-that-includes-boeing-planes-and.md"
+    }
+   ]
+  },
   {
    "question_id": "47190",
    "titre": "Will the 2026 G20 Miami summit result in a leaders' declaration adopted by consensus before December 20, 2026?",
@@ -102,12 +190,6 @@
    ],
    "briefs": [
     {
-     "jour": "2026-12-09",
-     "titre": "Adoption d'une loi américaine protégeant les entreprises contre les jugements russes liés aux sanctions",
-     "url": "https://tass.com/world/2231571",
-     "fichier": "2026-12-09/adoption-d-une-loi-americaine-protegeant-les-entreprises-con.md"
-    },
-    {
      "jour": "2026-12-10",
      "titre": "Congress drops plan to merge US and Israeli military elements, with caveats",
      "url": "https://www.middleeasteye.net/news/congress-drops-plan-to-merge-us-and-israeli-military-elements-caveats",
@@ -130,6 +212,12 @@
      "titre": "PPP says PM phoned Bilawal, thanked him for appreciating govt's performance in Parliament address",
      "url": "https://www.dawn.com/news/2050109/ppp-says-pm-phoned-bilawal-thanked-him-for-appreciating-govts-performance-in-parliament-address",
      "fichier": "2026-12-10/ppp-says-pm-phoned-bilawal-thanked-him-for-appreciating-govt.md"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "Naqvi urges political parties to reach consensus on system reset, work towards ‘win-win situation’",
+     "url": "https://www.dawn.com/news/2050088/naqvi-urges-political-parties-to-reach-consensus-on-system-reset-work-towards-win-win-situation",
+     "fichier": "2026-12-10/naqvi-urges-political-parties-to-reach-consensus-on-system-r.md"
     }
    ]
   },
@@ -144,18 +232,6 @@
     "militaire:technologies"
    ],
    "briefs": [
-    {
-     "jour": "2026-12-09",
-     "titre": "L'Ukraine prépare un durcissement des exemptions de mobilisation militaire",
-     "url": "https://defence24.com/armed-forces/volunteers-arent-enough-ukraine-is-seeking-mobilisation-reserves",
-     "fichier": "2026-12-09/l-ukraine-prepare-un-durcissement-des-exemptions-de-mobilisa.md"
-    },
-    {
-     "jour": "2026-12-09",
-     "titre": "Tensions régionales : sanctions américaines accrues et tir houthi sur Riyad",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
-     "fichier": "2026-12-09/tensions-regionales-sanctions-americaines-accrues-et-tir-hou.md"
-    },
     {
      "jour": "2026-12-11",
      "titre": "Les revendications de victoires militaires russes contestées et raillées",
@@ -173,6 +249,18 @@
      "titre": "Moscow Protests Japan’s Plan to Deploy Hypersonic Missiles Near Disputed Islands",
      "url": "https://www.themoscowtimes.com/2026/12/08/moscow-protests-japan-s-plan-to-deploy-hypersonic-missiles-near-disputed-islands-a812480",
      "fichier": "2026-12-11/moscow-protests-japans-plan-to-deploy-hypersonic-missiles-ne.md"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "Cyberattaque visant le commandement militaire américain",
+     "url": "https://defence24.com/defence-policy/us-military-command-targeted-in-a-cyberattack-by-hackers",
+     "fichier": "2026-12-12/cyberattaque-visant-le-commandement-militaire-americain.md"
+    },
+    {
+     "jour": "2026-12-14",
+     "titre": "Exercice conjoint de frappes aériennes réelles en Écosse",
+     "url": "https://ukdefencejournal.org.uk/us-special-forces-call-in-air-strike-on-scottish-island/",
+     "fichier": "2026-12-14/exercice-conjoint-de-frappes-aeriennes-reelles-en-ecosse.md"
     }
    ]
   },
@@ -232,12 +320,6 @@
    ],
    "briefs": [
     {
-     "jour": "2026-12-09",
-     "titre": "CISA alerte sur 7 vulnérabilités critiques dans Malcolm affectant les infrastructures critiques",
-     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-     "fichier": "2026-12-09/cisa-alerte-sur-7-vulnerabilites-critiques-dans-malcolm-affe.md"
-    },
-    {
      "jour": "2026-12-10",
      "titre": "Enseignements sur la résilience énergétique d'après l'expérience ukrainienne",
      "url": "https://defence24.com/technology/power-in-independence-key-takeaways-from-the-energy-resilience-congress-2026",
@@ -260,48 +342,12 @@
      "titre": "Systerel S2OPC",
      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
      "fichier": "2026-12-13/systerel-s2opc.md"
-    }
-   ]
-  },
-  {
-   "question_id": "47196",
-   "titre": "Will the UK Maritime Trade Operations recent incidents portal record at least 4 ship attacks in the vicinity of Iran in the second complete week of December 2026?",
-   "url": "https://www.metaculus.com/questions/46942",
-   "echeance": "2026-12-26",
-   "compartiments": [
-    "militaire:doctrines",
-    "militaire:forces"
-   ],
-   "briefs": [
-    {
-     "jour": "2026-12-09",
-     "titre": "L'Ukraine prépare un durcissement des exemptions de mobilisation militaire",
-     "url": "https://defence24.com/armed-forces/volunteers-arent-enough-ukraine-is-seeking-mobilisation-reserves",
-     "fichier": "2026-12-09/l-ukraine-prepare-un-durcissement-des-exemptions-de-mobilisa.md"
     },
     {
-     "jour": "2026-12-11",
-     "titre": "Les revendications de victoires militaires russes contestées et raillées",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-opening-mocking-putin-as-russia-boasts-of-imaginary-victories/",
-     "fichier": "2026-12-11/les-revendications-de-victoires-militaires-russes-contestees.md"
-    },
-    {
-     "jour": "2026-12-12",
-     "titre": "Cyberattaque visant le commandement militaire américain",
-     "url": "https://defence24.com/defence-policy/us-military-command-targeted-in-a-cyberattack-by-hackers",
-     "fichier": "2026-12-12/cyberattaque-visant-le-commandement-militaire-americain.md"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "Exercice conjoint de frappes aériennes réelles en Écosse",
-     "url": "https://ukdefencejournal.org.uk/us-special-forces-call-in-air-strike-on-scottish-island/",
-     "fichier": "2026-12-14/exercice-conjoint-de-frappes-aeriennes-reelles-en-ecosse.md"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
-     "url": "https://www.thehindu.com/news/international/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/article71815560.ece",
-     "fichier": "2026-12-15/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-t.md"
+     "jour": "2026-12-13",
+     "titre": "Sunhillo Sureline",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+     "fichier": "2026-12-13/sunhillo-sureline.md"
     }
    ]
   },
@@ -316,12 +362,6 @@
    ],
    "briefs": [
     {
-     "jour": "2026-12-09",
-     "titre": "L'Ukraine prépare un durcissement des exemptions de mobilisation militaire",
-     "url": "https://defence24.com/armed-forces/volunteers-arent-enough-ukraine-is-seeking-mobilisation-reserves",
-     "fichier": "2026-12-09/l-ukraine-prepare-un-durcissement-des-exemptions-de-mobilisa.md"
-    },
-    {
      "jour": "2026-12-11",
      "titre": "Les revendications de victoires militaires russes contestées et raillées",
      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-opening-mocking-putin-as-russia-boasts-of-imaginary-victories/",
@@ -344,6 +384,12 @@
      "titre": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
      "url": "https://www.thehindu.com/news/international/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/article71815560.ece",
      "fichier": "2026-12-15/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-t.md"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "Iran begins steps to break through US naval blockade — senior security official",
+     "url": "https://tass.com/world/2235021",
+     "fichier": "2026-12-15/iran-begins-steps-to-break-through-us-naval-blockade-senior.md"
     }
    ]
   },
@@ -358,12 +404,6 @@
     "securite-publique:alertes"
    ],
    "briefs": [
-    {
-     "jour": "2026-12-09",
-     "titre": "L'Ukraine prépare un durcissement des exemptions de mobilisation militaire",
-     "url": "https://defence24.com/armed-forces/volunteers-arent-enough-ukraine-is-seeking-mobilisation-reserves",
-     "fichier": "2026-12-09/l-ukraine-prepare-un-durcissement-des-exemptions-de-mobilisa.md"
-    },
     {
      "jour": "2026-12-11",
      "titre": "Un séisme modéré réveille la peur au Venezuela sans faire de dégâts",
@@ -387,6 +427,12 @@
      "titre": "Cyberattaque visant le commandement militaire américain",
      "url": "https://defence24.com/defence-policy/us-military-command-targeted-in-a-cyberattack-by-hackers",
      "fichier": "2026-12-12/cyberattaque-visant-le-commandement-militaire-americain.md"
+    },
+    {
+     "jour": "2026-12-13",
+     "titre": "CTD claims 3 TTP terrorists planning to target sensitive institutions arrested in Karachi",
+     "url": "https://www.dawn.com/news/2050775/ctd-claims-3-ttp-terrorists-planning-to-target-sensitive-institutions-arrested-in-karachi",
+     "fichier": "2026-12-13/ctd-claims-3-ttp-terrorists-planning-to-target-sensitive-ins.md"
     }
    ]
   },
@@ -401,18 +447,6 @@
     "politique-interieure:gouvernement"
    ],
    "briefs": [
-    {
-     "jour": "2026-12-09",
-     "titre": "Atterrissage à Londres d'un vol officiel américain venu de Russie",
-     "url": "https://meduza.io/en/news/2026/12/08/a-u-s-government-plane-landed-in-london-after-flying-to-russia-the-flight-s-purpose-remains-unclear-but-another-prisoner-swap-is-a-possibility",
-     "fichier": "2026-12-09/atterrissage-a-londres-d-un-vol-officiel-americain-venu-de-r.md"
-    },
-    {
-     "jour": "2026-12-09",
-     "titre": "L'Ukraine prépare un durcissement des exemptions de mobilisation militaire",
-     "url": "https://defence24.com/armed-forces/volunteers-arent-enough-ukraine-is-seeking-mobilisation-reserves",
-     "fichier": "2026-12-09/l-ukraine-prepare-un-durcissement-des-exemptions-de-mobilisa.md"
-    },
     {
      "jour": "2026-12-10",
      "titre": "Le ministre de l'Intérieur pakistanais propose un partage des ressources pour Islamabad",
@@ -430,6 +464,18 @@
      "titre": "Hong Kong government whistle-blowers shouldn’t need to turn to TV",
      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3377274/hong-kong-government-whistle-blowers-shouldnt-need-turn-tv",
      "fichier": "2026-12-10/hong-kong-government-whistle-blowers-shouldnt-need-to-turn-t.md"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "Pakistan : remise du rapport d'enquête sur la centrale de Neelum-Jhelum",
+     "url": "https://www.dawn.com/news/2050487/neelum-jhelum-inquiry-report-on-pms-table-public-accounts-committee-told",
+     "fichier": "2026-12-11/pakistan-remise-du-rapport-d-enquete-sur-la-centrale-de-neel.md"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "Effondrement de la Ueno Bank et chute du gouvernement Peña au Paraguay",
+     "url": "https://globalvoices.org/2026/12/10/how-ueno-banks-collapse-triggered-the-downfall-of-paraguays-pena-government/",
+     "fichier": "2026-12-11/effondrement-de-la-ueno-bank-et-chute-du-gouvernement-pena-a.md"
     }
    ]
   },
@@ -486,12 +532,6 @@
    ],
    "briefs": [
     {
-     "jour": "2026-12-09",
-     "titre": "Hyon lance un GPU rivalisant avec les produits internationaux",
-     "url": "https://www.scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products",
-     "fichier": "2026-12-09/hyon-lance-un-gpu-rivalisant-avec-les-produits-internationau.md"
-    },
-    {
      "jour": "2026-12-11",
      "titre": "Contrat de maintenance décennal pour les avions Typhoon de la RAF",
      "url": "https://ukdefencejournal.org.uk/typhoon-support-deal-to-keep-raf-jets-flying-for-a-decade/",
@@ -514,6 +554,12 @@
      "titre": "OpenAI déploie Skydive, une interface de commande vocale pour ordinateur",
      "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
      "fichier": "2026-12-15/openai-deploie-skydive-une-interface-de-commande-vocale-pour.md"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Effets des taxes douanières américaines sur le commerce extérieur",
+     "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china",
+     "fichier": "2026-12-16/effets-des-taxes-douanieres-americaines-sur-le-commerce-exte.md"
     }
    ]
   },
@@ -529,18 +575,6 @@
     "militaire:forces"
    ],
    "briefs": [
-    {
-     "jour": "2026-12-09",
-     "titre": "CISA alerte sur 7 vulnérabilités critiques dans Malcolm affectant les infrastructures critiques",
-     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-     "fichier": "2026-12-09/cisa-alerte-sur-7-vulnerabilites-critiques-dans-malcolm-affe.md"
-    },
-    {
-     "jour": "2026-12-09",
-     "titre": "L'Ukraine prépare un durcissement des exemptions de mobilisation militaire",
-     "url": "https://defence24.com/armed-forces/volunteers-arent-enough-ukraine-is-seeking-mobilisation-reserves",
-     "fichier": "2026-12-09/l-ukraine-prepare-un-durcissement-des-exemptions-de-mobilisa.md"
-    },
     {
      "jour": "2026-12-10",
      "titre": "Enseignements sur la résilience énergétique d'après l'expérience ukrainienne",
@@ -558,6 +592,18 @@
      "titre": "Cyberattaque visant le commandement militaire américain",
      "url": "https://defence24.com/defence-policy/us-military-command-targeted-in-a-cyberattack-by-hackers",
      "fichier": "2026-12-12/cyberattaque-visant-le-commandement-militaire-americain.md"
+    },
+    {
+     "jour": "2026-12-14",
+     "titre": "Exercice conjoint de frappes aériennes réelles en Écosse",
+     "url": "https://ukdefencejournal.org.uk/us-special-forces-call-in-air-strike-on-scottish-island/",
+     "fichier": "2026-12-14/exercice-conjoint-de-frappes-aeriennes-reelles-en-ecosse.md"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "Opération roumaine contre un groupe cybercriminel lié à une vaste extorsion",
+     "url": "https://www.occrp.org/en/news/romania-targets-cybercrime-group-behind-355-million-euro-in-extortion",
+     "fichier": "2026-12-15/operation-roumaine-contre-un-groupe-cybercriminel-lie-a-une.md"
     }
    ]
   },
@@ -572,12 +618,6 @@
     "securite-publique:alertes"
    ],
    "briefs": [
-    {
-     "jour": "2026-12-09",
-     "titre": "L'Ukraine prépare un durcissement des exemptions de mobilisation militaire",
-     "url": "https://defence24.com/armed-forces/volunteers-arent-enough-ukraine-is-seeking-mobilisation-reserves",
-     "fichier": "2026-12-09/l-ukraine-prepare-un-durcissement-des-exemptions-de-mobilisa.md"
-    },
     {
      "jour": "2026-12-10",
      "titre": "Ukraine, États-Unis et Europe évaluent des négociations de paix avec la Russie",
@@ -601,6 +641,12 @@
      "titre": "Un séisme modéré réveille la peur au Venezuela sans faire de dégâts",
      "url": "https://en.mercopress.com/2026/12/11/tremor-revives-fear-in-caracas-and-la-guaira-after-june-earthquakes?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
      "fichier": "2026-12-11/un-seisme-modere-reveille-la-peur-au-venezuela-sans-faire-de.md"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "Les revendications de victoires militaires russes contestées et raillées",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraine-is-now-opening-mocking-putin-as-russia-boasts-of-imaginary-victories/",
+     "fichier": "2026-12-11/les-revendications-de-victoires-militaires-russes-contestees.md"
     }
    ]
   },
@@ -614,12 +660,6 @@
     "sciences-techniques:recherche"
    ],
    "briefs": [
-    {
-     "jour": "2026-12-09",
-     "titre": "Hyon lance un GPU rivalisant avec les produits internationaux",
-     "url": "https://www.scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products",
-     "fichier": "2026-12-09/hyon-lance-un-gpu-rivalisant-avec-les-produits-internationau.md"
-    },
     {
      "jour": "2026-12-11",
      "titre": "Contrat de maintenance décennal pour les avions Typhoon de la RAF",
@@ -643,6 +683,12 @@
      "titre": "OpenAI déploie Skydive, une interface de commande vocale pour ordinateur",
      "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
      "fichier": "2026-12-15/openai-deploie-skydive-une-interface-de-commande-vocale-pour.md"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Effets des taxes douanières américaines sur le commerce extérieur",
+     "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china",
+     "fichier": "2026-12-16/effets-des-taxes-douanieres-americaines-sur-le-commerce-exte.md"
     }
    ]
   },
@@ -684,49 +730,6 @@
      "titre": "Effets des taxes douanières américaines sur le commerce extérieur",
      "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china",
      "fichier": "2026-12-16/effets-des-taxes-douanieres-americaines-sur-le-commerce-exte.md"
-    }
-   ]
-  },
-  {
-   "question_id": "47080",
-   "titre": "Will the median of AfD's most recent 5 national polls in the INSA Sonntagsfrage be at least 29% on December 29, 2026?",
-   "url": "https://www.metaculus.com/questions/46822",
-   "echeance": "2026-12-30",
-   "compartiments": [
-    "calendriers-echeances:elections",
-    "humain:opinion_publique",
-    "politique-americaine:elections"
-   ],
-   "briefs": [
-    {
-     "jour": "2026-12-09",
-     "titre": "La Cour suprême américaine examine les règles électorales de l'Arizona",
-     "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
-     "fichier": "2026-12-09/la-cour-supreme-americaine-examine-les-regles-electorales-de.md"
-    },
-    {
-     "jour": "2026-12-09",
-     "titre": "La moitié des Français favorables au réarmement allemand",
-     "url": "https://legrandcontinent.eu/fr/2026/12/08/la-moitie-des-francais-accueille-favorablement-la-politique-de-rearmement-de-lallemagne/",
-     "fichier": "2026-12-09/la-moitie-des-francais-favorables-au-rearmement-allemand.md"
-    },
-    {
-     "jour": "2026-12-10",
-     "titre": "Adhésion européenne au retour du Royaume-Uni",
-     "url": "https://legrandcontinent.eu/fr/2026/12/09/plus-des-deux-tiers-des-europeens-veulent-le-retour-du-royaume-uni-dans-lunion/",
-     "fichier": "2026-12-10/adhesion-europeenne-au-retour-du-royaume-uni.md"
-    },
-    {
-     "jour": "2026-12-12",
-     "titre": "Élections régionales au Sarawak en Malaisie",
-     "url": "https://www.scmp.com/week-asia/politics/article/3377732/malaysias-oil-rich-sarawak-votes-ruling-coalition-eyes-another-landslide",
-     "fichier": "2026-12-12/elections-regionales-au-sarawak-en-malaisie.md"
-    },
-    {
-     "jour": "2026-12-13",
-     "titre": "Perception d'une fracture générationnelle chez les jeunes Européens",
-     "url": "https://legrandcontinent.eu/fr/2026/12/10/les-jeunes-europeens-se-considerent-comme-une-generation-sacrifiee/",
-     "fichier": "2026-12-13/perception-d-une-fracture-generationnelle-chez-les-jeunes-eu.md"
     }
    ]
   },
@@ -863,22 +866,9 @@
     "calendriers-echeances:elections",
     "dirigeants-elus:mandats_succession",
     "politique-americaine:congres",
-    "politique-americaine:elections",
     "politique-interieure:elections"
    ],
    "briefs": [
-    {
-     "jour": "2026-12-09",
-     "titre": "La Cour suprême américaine examine les règles électorales de l'Arizona",
-     "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
-     "fichier": "2026-12-09/la-cour-supreme-americaine-examine-les-regles-electorales-de.md"
-    },
-    {
-     "jour": "2026-12-09",
-     "titre": "Adoption d'une loi américaine protégeant les entreprises contre les jugements russes liés aux sanctions",
-     "url": "https://tass.com/world/2231571",
-     "fichier": "2026-12-09/adoption-d-une-loi-americaine-protegeant-les-entreprises-con.md"
-    },
     {
      "jour": "2026-12-10",
      "titre": "Congress drops plan to merge US and Israeli military elements, with caveats",
@@ -896,6 +886,18 @@
      "titre": "Rétrospective sur les manifestations de la place Bolotnaïa en 2011",
      "url": "https://meduza.io/en/feature/2026/12/10/fifteen-years-ago-russia-witnessed-the-most-remarkable-wave-of-civic-protest-in-its-recent-history-this-was-the-bolotnaya-square-movement",
      "fichier": "2026-12-11/retrospective-sur-les-manifestations-de-la-place-bolotnaia-e.md"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "L'EFF propose la loi VPPA de 1988 comme modèle pour la confidentialité des données",
+     "url": "https://www.eff.org/deeplinks/2026/12/congress-can-learn-lessons-video-privacy-law-passed-1980s",
+     "fichier": "2026-12-11/l-eff-propose-la-loi-vppa-de-1988-comme-modele-pour-la-confi.md"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "Netanyahu is the master of the political comeback. Will this time be different?",
+     "url": "https://www.middleeasteye.net/news/netanyahu-master-political-comeback-will-time-be-different",
+     "fichier": "2026-12-11/netanyahu-is-the-master-of-the-political-comeback-will-this.md"
     }
    ]
   },
@@ -908,18 +910,6 @@
     "politique-interieure:gouvernement"
    ],
    "briefs": [
-    {
-     "jour": "2026-12-09",
-     "titre": "Atterrissage à Londres d'un vol officiel américain venu de Russie",
-     "url": "https://meduza.io/en/news/2026/12/08/a-u-s-government-plane-landed-in-london-after-flying-to-russia-the-flight-s-purpose-remains-unclear-but-another-prisoner-swap-is-a-possibility",
-     "fichier": "2026-12-09/atterrissage-a-londres-d-un-vol-officiel-americain-venu-de-r.md"
-    },
-    {
-     "jour": "2026-12-09",
-     "titre": "L'Ukraine prépare un durcissement des exemptions de mobilisation militaire",
-     "url": "https://defence24.com/armed-forces/volunteers-arent-enough-ukraine-is-seeking-mobilisation-reserves",
-     "fichier": "2026-12-09/l-ukraine-prepare-un-durcissement-des-exemptions-de-mobilisa.md"
-    },
     {
      "jour": "2026-12-10",
      "titre": "Le ministre de l'Intérieur pakistanais propose un partage des ressources pour Islamabad",
@@ -937,6 +927,18 @@
      "titre": "Hong Kong government whistle-blowers shouldn’t need to turn to TV",
      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3377274/hong-kong-government-whistle-blowers-shouldnt-need-turn-tv",
      "fichier": "2026-12-10/hong-kong-government-whistle-blowers-shouldnt-need-to-turn-t.md"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "Pakistan : remise du rapport d'enquête sur la centrale de Neelum-Jhelum",
+     "url": "https://www.dawn.com/news/2050487/neelum-jhelum-inquiry-report-on-pms-table-public-accounts-committee-told",
+     "fichier": "2026-12-11/pakistan-remise-du-rapport-d-enquete-sur-la-centrale-de-neel.md"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "Effondrement de la Ueno Bank et chute du gouvernement Peña au Paraguay",
+     "url": "https://globalvoices.org/2026/12/10/how-ueno-banks-collapse-triggered-the-downfall-of-paraguays-pena-government/",
+     "fichier": "2026-12-11/effondrement-de-la-ueno-bank-et-chute-du-gouvernement-pena-a.md"
     }
    ]
   },
@@ -951,12 +953,6 @@
     "militaire:technologies"
    ],
    "briefs": [
-    {
-     "jour": "2026-12-09",
-     "titre": "L'Ukraine prépare un durcissement des exemptions de mobilisation militaire",
-     "url": "https://defence24.com/armed-forces/volunteers-arent-enough-ukraine-is-seeking-mobilisation-reserves",
-     "fichier": "2026-12-09/l-ukraine-prepare-un-durcissement-des-exemptions-de-mobilisa.md"
-    },
     {
      "jour": "2026-12-11",
      "titre": "Les revendications de victoires militaires russes contestées et raillées",
@@ -980,6 +976,12 @@
      "titre": "Cyberattaque visant le commandement militaire américain",
      "url": "https://defence24.com/defence-policy/us-military-command-targeted-in-a-cyberattack-by-hackers",
      "fichier": "2026-12-12/cyberattaque-visant-le-commandement-militaire-americain.md"
+    },
+    {
+     "jour": "2026-12-14",
+     "titre": "Exercice conjoint de frappes aériennes réelles en Écosse",
+     "url": "https://ukdefencejournal.org.uk/us-special-forces-call-in-air-strike-on-scottish-island/",
+     "fichier": "2026-12-14/exercice-conjoint-de-frappes-aeriennes-reelles-en-ecosse.md"
     }
    ]
   },
@@ -1078,12 +1080,6 @@
    ],
    "briefs": [
     {
-     "jour": "2026-12-09",
-     "titre": "Les États-Unis annoncent de nouvelles sanctions contre un réseau de transport maritime lié à l’Iran",
-     "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
-     "fichier": "2026-12-09/les-etats-unis-annoncent-de-nouvelles-sanctions-contre-un-re.md"
-    },
-    {
      "jour": "2026-12-11",
      "titre": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to International Criminal Court",
      "url": "https://www.thehindu.com/news/international/nobel-peace-prize-laureate-pillay-urges-europe-to-give-practical-support-to-international-criminal-court/article71799657.ece",
@@ -1106,6 +1102,12 @@
      "titre": "Demande d'aide d'un historien auprès d'une entité russe sanctionnée",
      "url": "https://www.occrp.org/en/project/dear-compatriots/a-latvia-based-historian-told-reporters-he-didnt-seek-funding-from-a-sanctioned-russian-organization-shortly-after-he-applied-for-more",
      "fichier": "2026-12-13/demande-d-aide-d-un-historien-aupres-d-une-entite-russe-sanc.md"
+    },
+    {
+     "jour": "2026-12-13",
+     "titre": "Israël : la poursuite de la colonisation pourrait fragiliser l’économie alertent des experts",
+     "url": "https://fr.hespress.com/500135-israel-la-poursuite-de-la-colonisation-pourrait-fragiliser-leconomie-alertent-des-experts.html",
+     "fichier": "2026-12-13/israel-la-poursuite-de-la-colonisation-pourrait-fragiliser-l.md"
     }
    ]
   },
@@ -1236,6 +1238,47 @@
    ]
   },
   {
+   "question_id": "47018",
+   "titre": "What will be the lowest temperature at Summit, Greenland during December 2026?",
+   "url": "https://www.metaculus.com/questions/46761",
+   "echeance": "2027-01-01",
+   "compartiments": [
+    "dirigeants-elus:diplomatie_personnelle"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-11",
+     "titre": "Australia backs Pakistan’s counterterror efforts",
+     "url": "https://www.dawn.com/news/2050485/australia-backs-pakistans-counterterror-efforts",
+     "fichier": "2026-12-11/australia-backs-pakistans-counterterror-efforts.md"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
+     "fichier": "2026-12-12/us-trade-chief-accuses-china-allies-of-distorting-trade-ahea.md"
+    },
+    {
+     "jour": "2026-12-13",
+     "titre": "Conclusion des négociations commerciales entre l'Inde et le Canada",
+     "url": "https://www.thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece",
+     "fichier": "2026-12-13/conclusion-des-negociations-commerciales-entre-l-inde-et-le.md"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Brésil : refus de signer la Déclaration de Doral du G20 pour des raisons climatiques",
+     "url": "https://en.mercopress.com/2026/12/15/brazil-refuses-to-sign-g20-doral-declaration-as-lula-says-summit-ignored-climate?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "fichier": "2026-12-16/bresil-refus-de-signer-la-declaration-de-doral-du-g20-pour-d.md"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Journalist Kostiantyn Skorkin explains why Putin’s new peace condition runs through Ukraine’s Constitutional Court and back to Zelensky’s 2020 feud with the oligarchs",
+     "url": "https://meduza.io/en/feature/2026/12/15/journalist-kostiantyn-skorkin-explains-why-putin-s-new-peace-condition-runs-through-ukraine-s-constitutional-court-and-back-to-zelensky-s-2020-feud-with-the-oligarchs",
+     "fichier": "2026-12-16/journalist-kostiantyn-skorkin-explains-why-putins-new-peace.md"
+    }
+   ]
+  },
+  {
    "question_id": "47023",
    "titre": "What will Donald Trump's net approval be on December 31, 2026?",
    "url": "https://www.metaculus.com/questions/46766",
@@ -1288,12 +1331,6 @@
    ],
    "briefs": [
     {
-     "jour": "2026-12-09",
-     "titre": "Hyon lance un GPU rivalisant avec les produits internationaux",
-     "url": "https://www.scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products",
-     "fichier": "2026-12-09/hyon-lance-un-gpu-rivalisant-avec-les-produits-internationau.md"
-    },
-    {
      "jour": "2026-12-11",
      "titre": "Contrat de maintenance décennal pour les avions Typhoon de la RAF",
      "url": "https://ukdefencejournal.org.uk/typhoon-support-deal-to-keep-raf-jets-flying-for-a-decade/",
@@ -1316,6 +1353,12 @@
      "titre": "OpenAI déploie Skydive, une interface de commande vocale pour ordinateur",
      "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
      "fichier": "2026-12-15/openai-deploie-skydive-une-interface-de-commande-vocale-pour.md"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Effets des taxes douanières américaines sur le commerce extérieur",
+     "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china",
+     "fichier": "2026-12-16/effets-des-taxes-douanieres-americaines-sur-le-commerce-exte.md"
     }
    ]
   },
@@ -1460,18 +1503,6 @@
    ],
    "briefs": [
     {
-     "jour": "2026-12-09",
-     "titre": "Atterrissage à Londres d'un vol officiel américain venu de Russie",
-     "url": "https://meduza.io/en/news/2026/12/08/a-u-s-government-plane-landed-in-london-after-flying-to-russia-the-flight-s-purpose-remains-unclear-but-another-prisoner-swap-is-a-possibility",
-     "fichier": "2026-12-09/atterrissage-a-londres-d-un-vol-officiel-americain-venu-de-r.md"
-    },
-    {
-     "jour": "2026-12-09",
-     "titre": "L'Ukraine prépare un durcissement des exemptions de mobilisation militaire",
-     "url": "https://defence24.com/armed-forces/volunteers-arent-enough-ukraine-is-seeking-mobilisation-reserves",
-     "fichier": "2026-12-09/l-ukraine-prepare-un-durcissement-des-exemptions-de-mobilisa.md"
-    },
-    {
      "jour": "2026-12-10",
      "titre": "Le ministre de l'Intérieur pakistanais propose un partage des ressources pour Islamabad",
      "url": "https://www.dawn.com/news/2050250/interior-minister-naqvi-seeks-nfc-share-for-islamabad",
@@ -1488,6 +1519,18 @@
      "titre": "Appel d'ONG pour soumettre la future police britannique au droit d'accès à l'information",
      "url": "https://www.eff.org/deeplinks/2026/12/eff-and-11-civil-society-groups-urge-government-protect-transparency-uk-launches",
      "fichier": "2026-12-10/appel-d-ong-pour-soumettre-la-future-police-britannique-au-d.md"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "Hong Kong government whistle-blowers shouldn’t need to turn to TV",
+     "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3377274/hong-kong-government-whistle-blowers-shouldnt-need-turn-tv",
+     "fichier": "2026-12-10/hong-kong-government-whistle-blowers-shouldnt-need-to-turn-t.md"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "US Federal Reserve raises rates by quarter percentage point, sees multiple hikes in 2027",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377490/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027",
+     "fichier": "2026-12-10/us-federal-reserve-raises-rates-by-quarter-percentage-point.md"
     }
    ]
   },
@@ -1500,18 +1543,6 @@
     "politique-interieure:gouvernement"
    ],
    "briefs": [
-    {
-     "jour": "2026-12-09",
-     "titre": "Atterrissage à Londres d'un vol officiel américain venu de Russie",
-     "url": "https://meduza.io/en/news/2026/12/08/a-u-s-government-plane-landed-in-london-after-flying-to-russia-the-flight-s-purpose-remains-unclear-but-another-prisoner-swap-is-a-possibility",
-     "fichier": "2026-12-09/atterrissage-a-londres-d-un-vol-officiel-americain-venu-de-r.md"
-    },
-    {
-     "jour": "2026-12-09",
-     "titre": "L'Ukraine prépare un durcissement des exemptions de mobilisation militaire",
-     "url": "https://defence24.com/armed-forces/volunteers-arent-enough-ukraine-is-seeking-mobilisation-reserves",
-     "fichier": "2026-12-09/l-ukraine-prepare-un-durcissement-des-exemptions-de-mobilisa.md"
-    },
     {
      "jour": "2026-12-10",
      "titre": "Le ministre de l'Intérieur pakistanais propose un partage des ressources pour Islamabad",
@@ -1529,6 +1560,18 @@
      "titre": "Hong Kong government whistle-blowers shouldn’t need to turn to TV",
      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3377274/hong-kong-government-whistle-blowers-shouldnt-need-turn-tv",
      "fichier": "2026-12-10/hong-kong-government-whistle-blowers-shouldnt-need-to-turn-t.md"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "Pakistan : remise du rapport d'enquête sur la centrale de Neelum-Jhelum",
+     "url": "https://www.dawn.com/news/2050487/neelum-jhelum-inquiry-report-on-pms-table-public-accounts-committee-told",
+     "fichier": "2026-12-11/pakistan-remise-du-rapport-d-enquete-sur-la-centrale-de-neel.md"
+    },
+    {
+     "jour": "2026-12-11",
+     "titre": "Effondrement de la Ueno Bank et chute du gouvernement Peña au Paraguay",
+     "url": "https://globalvoices.org/2026/12/10/how-ueno-banks-collapse-triggered-the-downfall-of-paraguays-pena-government/",
+     "fichier": "2026-12-11/effondrement-de-la-ueno-bank-et-chute-du-gouvernement-pena-a.md"
     }
    ]
   },
@@ -1547,12 +1590,6 @@
     "politique-interieure:partis"
    ],
    "briefs": [
-    {
-     "jour": "2026-12-09",
-     "titre": "Adoption d'une loi américaine protégeant les entreprises contre les jugements russes liés aux sanctions",
-     "url": "https://tass.com/world/2231571",
-     "fichier": "2026-12-09/adoption-d-une-loi-americaine-protegeant-les-entreprises-con.md"
-    },
     {
      "jour": "2026-12-10",
      "titre": "Congress drops plan to merge US and Israeli military elements, with caveats",
@@ -1576,6 +1613,12 @@
      "titre": "PPP says PM phoned Bilawal, thanked him for appreciating govt's performance in Parliament address",
      "url": "https://www.dawn.com/news/2050109/ppp-says-pm-phoned-bilawal-thanked-him-for-appreciating-govts-performance-in-parliament-address",
      "fichier": "2026-12-10/ppp-says-pm-phoned-bilawal-thanked-him-for-appreciating-govt.md"
+    },
+    {
+     "jour": "2026-12-10",
+     "titre": "Naqvi urges political parties to reach consensus on system reset, work towards ‘win-win situation’",
+     "url": "https://www.dawn.com/news/2050088/naqvi-urges-political-parties-to-reach-consensus-on-system-reset-work-towards-win-win-situation",
+     "fichier": "2026-12-10/naqvi-urges-political-parties-to-reach-consensus-on-system-r.md"
     }
    ]
   },
@@ -1621,115 +1664,6 @@
    ]
   },
   {
-   "question_id": "47169",
-   "titre": "How much will Nvidia's stock price returns exceed Apple's in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
-   "url": "https://www.metaculus.com/questions/46915",
-   "echeance": "2026-12-18",
-   "compartiments": [
-    "crises-bancaires:marches",
-    "economie-entreprises:entreprises",
-    "economie-entreprises:finance_entreprise"
-   ],
-   "briefs": [
-    {
-     "jour": "2026-12-12",
-     "titre": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
-     "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
-     "fichier": "2026-12-12/baby-monkey-punch-global-internet-sensation-dies-in-japan-zo.md"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
-     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/",
-     "fichier": "2026-12-14/le-nasdaq-etend-ses-horaires-de-cotation-et-plaide-pour-rela.md"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
-     "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece",
-     "fichier": "2026-12-15/trump-media-se-tourne-vers-la-fusion-nucleaire-apres-une-chu.md"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Conflit entre Tata et Foxconn pour recruter des talents dans la fabrication d'iPhone en Inde",
-     "url": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-     "fichier": "2026-12-15/conflit-entre-tata-et-foxconn-pour-recruter-des-talents-dans.md"
-    }
-   ]
-  },
-  {
-   "question_id": "47173",
-   "titre": "How much will Nvidia's stock price returns exceed Microsoft's in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
-   "url": "https://www.metaculus.com/questions/46919",
-   "echeance": "2026-12-18",
-   "compartiments": [
-    "crises-bancaires:marches",
-    "economie-entreprises:entreprises",
-    "economie-entreprises:finance_entreprise"
-   ],
-   "briefs": [
-    {
-     "jour": "2026-12-12",
-     "titre": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
-     "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
-     "fichier": "2026-12-12/baby-monkey-punch-global-internet-sensation-dies-in-japan-zo.md"
-    },
-    {
-     "jour": "2026-12-14",
-     "titre": "Le Nasdaq étend ses horaires de cotation et plaide pour relancer les introductions en bourse",
-     "url": "https://www.atlanticcouncil.org/news/transcripts/nasdaq-ceo-adena-friedman-lets-make-ipos-great-again/",
-     "fichier": "2026-12-14/le-nasdaq-etend-ses-horaires-de-cotation-et-plaide-pour-rela.md"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
-     "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece",
-     "fichier": "2026-12-15/trump-media-se-tourne-vers-la-fusion-nucleaire-apres-une-chu.md"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Conflit entre Tata et Foxconn pour recruter des talents dans la fabrication d'iPhone en Inde",
-     "url": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-     "fichier": "2026-12-15/conflit-entre-tata-et-foxconn-pour-recruter-des-talents-dans.md"
-    }
-   ]
-  },
-  {
-   "question_id": "47018",
-   "titre": "What will be the lowest temperature at Summit, Greenland during December 2026?",
-   "url": "https://www.metaculus.com/questions/46761",
-   "echeance": "2027-01-01",
-   "compartiments": [
-    "dirigeants-elus:diplomatie_personnelle"
-   ],
-   "briefs": [
-    {
-     "jour": "2026-12-11",
-     "titre": "Australia backs Pakistan’s counterterror efforts",
-     "url": "https://www.dawn.com/news/2050485/australia-backs-pakistans-counterterror-efforts",
-     "fichier": "2026-12-11/australia-backs-pakistans-counterterror-efforts.md"
-    },
-    {
-     "jour": "2026-12-12",
-     "titre": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
-     "fichier": "2026-12-12/us-trade-chief-accuses-china-allies-of-distorting-trade-ahea.md"
-    },
-    {
-     "jour": "2026-12-13",
-     "titre": "Conclusion des négociations commerciales entre l'Inde et le Canada",
-     "url": "https://www.thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece",
-     "fichier": "2026-12-13/conclusion-des-negociations-commerciales-entre-l-inde-et-le.md"
-    },
-    {
-     "jour": "2026-12-16",
-     "titre": "Brésil : refus de signer la Déclaration de Doral du G20 pour des raisons climatiques",
-     "url": "https://en.mercopress.com/2026/12/15/brazil-refuses-to-sign-g20-doral-declaration-as-lula-says-summit-ignored-climate?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "fichier": "2026-12-16/bresil-refus-de-signer-la-declaration-de-doral-du-g20-pour-d.md"
-    }
-   ]
-  },
-  {
    "question_id": "47082",
    "titre": "How many Falcon 9 or Falcon Heavy orbital launches will SpaceX have in the second half of December 2026?",
    "url": "https://www.metaculus.com/questions/46824",
@@ -1739,12 +1673,6 @@
     "soleil-espace:satellites"
    ],
    "briefs": [
-    {
-     "jour": "2026-12-09",
-     "titre": "Hyon lance un GPU rivalisant avec les produits internationaux",
-     "url": "https://www.scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products",
-     "fichier": "2026-12-09/hyon-lance-un-gpu-rivalisant-avec-les-produits-internationau.md"
-    },
     {
      "jour": "2026-12-11",
      "titre": "L'Allemagne prépare le lancement de satellites de surveillance et de brouillage d'ici 2028",
@@ -1762,6 +1690,12 @@
      "titre": "Russians Face Residency Hurdles in Armenia After Launch of New Migration Portal",
      "url": "https://www.themoscowtimes.com/2026/12/11/russians-face-residency-hurdles-in-armenia-after-launch-of-new-migration-portal-a812510",
      "fichier": "2026-12-13/russians-face-residency-hurdles-in-armenia-after-launch-of-n.md"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Why an ex-Microsoft AI materials scientist joined the brain drain from US to China",
+     "url": "https://www.scmp.com/news/china/science/article/3378129/why-ex-microsoft-ai-materials-scientist-joined-brain-drain-us-china",
+     "fichier": "2026-12-16/why-an-ex-microsoft-ai-materials-scientist-joined-the-brain.md"
     }
    ]
   },
@@ -1793,6 +1727,65 @@
      "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
      "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece",
      "fichier": "2026-12-15/trump-media-se-tourne-vers-la-fusion-nucleaire-apres-une-chu.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47080",
+   "titre": "Will the median of AfD's most recent 5 national polls in the INSA Sonntagsfrage be at least 29% on December 29, 2026?",
+   "url": "https://www.metaculus.com/questions/46822",
+   "echeance": "2026-12-30",
+   "compartiments": [
+    "calendriers-echeances:elections",
+    "humain:opinion_publique"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-10",
+     "titre": "Adhésion européenne au retour du Royaume-Uni",
+     "url": "https://legrandcontinent.eu/fr/2026/12/09/plus-des-deux-tiers-des-europeens-veulent-le-retour-du-royaume-uni-dans-lunion/",
+     "fichier": "2026-12-10/adhesion-europeenne-au-retour-du-royaume-uni.md"
+    },
+    {
+     "jour": "2026-12-12",
+     "titre": "Élections régionales au Sarawak en Malaisie",
+     "url": "https://www.scmp.com/week-asia/politics/article/3377732/malaysias-oil-rich-sarawak-votes-ruling-coalition-eyes-another-landslide",
+     "fichier": "2026-12-12/elections-regionales-au-sarawak-en-malaisie.md"
+    },
+    {
+     "jour": "2026-12-13",
+     "titre": "Perception d'une fracture générationnelle chez les jeunes Européens",
+     "url": "https://legrandcontinent.eu/fr/2026/12/10/les-jeunes-europeens-se-considerent-comme-une-generation-sacrifiee/",
+     "fichier": "2026-12-13/perception-d-une-fracture-generationnelle-chez-les-jeunes-eu.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47220",
+   "titre": "Will Tesla deliver a production Cybercab to an external retail customer before January 1, 2027?",
+   "url": "https://www.metaculus.com/questions/46966",
+   "echeance": "2027-01-01",
+   "compartiments": [
+    "economie-entreprises:entreprises"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-12",
+     "titre": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
+     "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
+     "fichier": "2026-12-12/baby-monkey-punch-global-internet-sensation-dies-in-japan-zo.md"
+    },
+    {
+     "jour": "2026-12-15",
+     "titre": "Conflit entre Tata et Foxconn pour recruter des talents dans la fabrication d'iPhone en Inde",
+     "url": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+     "fichier": "2026-12-15/conflit-entre-tata-et-foxconn-pour-recruter-des-talents-dans.md"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "U.S., Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on U.S. goods",
+     "url": "https://www.thehindu.com/news/international/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/article71817018.ece",
+     "fichier": "2026-12-16/u-s-vietnam-sign-trade-deal-that-includes-boeing-planes-and.md"
     }
    ]
   },
@@ -1869,6 +1862,52 @@
    ]
   },
   {
+   "question_id": "47030",
+   "titre": "Will Avengers: Doomsday set the all-time domestic gross opening weekend record?",
+   "url": "https://www.metaculus.com/questions/46773",
+   "echeance": "2026-12-21",
+   "compartiments": [
+    "medias-diffusion:cinema_series"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-12",
+     "titre": "China’s cinemas turn to live NBA and esports screenings to offset box office slump",
+     "url": "https://www.scmp.com/business/china-business/article/3377382/chinas-cinemas-turn-live-nba-and-esports-screenings-offset-box-office-slump",
+     "fichier": "2026-12-12/chinas-cinemas-turn-to-live-nba-and-esports-screenings-to-of.md"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "Sebastian Stan incarnera Zelensky dans un film basé sur le livre de Simon Shuster",
+     "url": "https://meduza.io/en/news/2026/12/17/sebastian-stan-who-portrayed-trump-in-the-apprentice-will-play-volodymyr-zelensky-in-a-film-based-on-time-journalist-simon-shuster-s-book-about-ukraine-s-president",
+     "fichier": "2026-12-17/sebastian-stan-incarnera-zelensky-dans-un-film-base-sur-le-l.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47012",
+   "titre": "How much will Dune: Part Three gross domestically during its opening weekend?",
+   "url": "https://www.metaculus.com/questions/46755",
+   "echeance": "2026-12-21",
+   "compartiments": [
+    "medias-diffusion:cinema_series"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-12",
+     "titre": "China’s cinemas turn to live NBA and esports screenings to offset box office slump",
+     "url": "https://www.scmp.com/business/china-business/article/3377382/chinas-cinemas-turn-live-nba-and-esports-screenings-offset-box-office-slump",
+     "fichier": "2026-12-12/chinas-cinemas-turn-to-live-nba-and-esports-screenings-to-of.md"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "Sebastian Stan incarnera Zelensky dans un film basé sur le livre de Simon Shuster",
+     "url": "https://meduza.io/en/news/2026/12/17/sebastian-stan-who-portrayed-trump-in-the-apprentice-will-play-volodymyr-zelensky-in-a-film-based-on-time-journalist-simon-shuster-s-book-about-ukraine-s-president",
+     "fichier": "2026-12-17/sebastian-stan-incarnera-zelensky-dans-un-film-base-sur-le-l.md"
+    }
+   ]
+  },
+  {
    "question_id": "47322",
    "titre": "Will the S&P 500 close above 7,000 on 24 December 2026 (NYSE/Nasdaq early-close session)?",
    "url": "https://www.metaculus.com/questions/47071",
@@ -1913,6 +1952,29 @@
      "titre": "CDWP clears Rs268.1bn worth of development schemes",
      "url": "https://www.dawn.com/news/2050784/cdwp-clears-rs2681bn-worth-of-development-schemes",
      "fichier": "2026-12-13/cdwp-clears-rs268-1bn-worth-of-development-schemes.md"
+    }
+   ]
+  },
+  {
+   "question_id": "47331",
+   "titre": "What will be the December 2026 year-on-year change in the Tokyo 23-ward CPI excluding fresh food (\"core\"), as first published on 25 December 2026?",
+   "url": "https://www.metaculus.com/questions/47080",
+   "echeance": "2026-12-24",
+   "compartiments": [
+    "inflation-mondiale:prix_conso"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-13",
+     "titre": "Pakistan : flambée des prix de la farine malgré les assurances de l'exécutif",
+     "url": "https://www.dawn.com/news/2050881/flour-gets-costlier-amid-govt-claims-of-ample-supplies",
+     "fichier": "2026-12-13/pakistan-flambee-des-prix-de-la-farine-malgre-les-assurances.md"
+    },
+    {
+     "jour": "2026-12-16",
+     "titre": "Bulk homebuyers flock to select Hong Kong new launches for steady rental returns",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378184/bulk-homebuyers-flock-select-hong-kong-new-launches-steady-rental-returns",
+     "fichier": "2026-12-16/bulk-homebuyers-flock-to-select-hong-kong-new-launches-for-s.md"
     }
    ]
   },
@@ -1963,6 +2025,29 @@
    ]
   },
   {
+   "question_id": "47361",
+   "titre": "Which film will post the highest domestic box office gross on Christmas Day 2026 (Friday, December 25), excluding Avengers: Doomsday?",
+   "url": "https://www.metaculus.com/questions/47110",
+   "echeance": "2026-12-26",
+   "compartiments": [
+    "medias-diffusion:cinema_series"
+   ],
+   "briefs": [
+    {
+     "jour": "2026-12-12",
+     "titre": "China’s cinemas turn to live NBA and esports screenings to offset box office slump",
+     "url": "https://www.scmp.com/business/china-business/article/3377382/chinas-cinemas-turn-live-nba-and-esports-screenings-offset-box-office-slump",
+     "fichier": "2026-12-12/chinas-cinemas-turn-to-live-nba-and-esports-screenings-to-of.md"
+    },
+    {
+     "jour": "2026-12-17",
+     "titre": "Sebastian Stan incarnera Zelensky dans un film basé sur le livre de Simon Shuster",
+     "url": "https://meduza.io/en/news/2026/12/17/sebastian-stan-who-portrayed-trump-in-the-apprentice-will-play-volodymyr-zelensky-in-a-film-based-on-time-journalist-simon-shuster-s-book-about-ukraine-s-president",
+     "fichier": "2026-12-17/sebastian-stan-incarnera-zelensky-dans-un-film-base-sur-le-l.md"
+    }
+   ]
+  },
+  {
    "question_id": "47015",
    "titre": "Which company will be the world's 2nd most valuable by market cap on December 29, 2026?",
    "url": "https://www.metaculus.com/questions/46758",
@@ -2007,29 +2092,6 @@
      "titre": "Trump Media se tourne vers la fusion nucléaire après une chute boursière",
      "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece",
      "fichier": "2026-12-15/trump-media-se-tourne-vers-la-fusion-nucleaire-apres-une-chu.md"
-    }
-   ]
-  },
-  {
-   "question_id": "47220",
-   "titre": "Will Tesla deliver a production Cybercab to an external retail customer before January 1, 2027?",
-   "url": "https://www.metaculus.com/questions/46966",
-   "echeance": "2027-01-01",
-   "compartiments": [
-    "economie-entreprises:entreprises"
-   ],
-   "briefs": [
-    {
-     "jour": "2026-12-12",
-     "titre": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
-     "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
-     "fichier": "2026-12-12/baby-monkey-punch-global-internet-sensation-dies-in-japan-zo.md"
-    },
-    {
-     "jour": "2026-12-15",
-     "titre": "Conflit entre Tata et Foxconn pour recruter des talents dans la fabrication d'iPhone en Inde",
-     "url": "https://restofworld.org/2026/tata-electronics-foxconn-iphone-manufacturing-india-talent-poaching/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-     "fichier": "2026-12-15/conflit-entre-tata-et-foxconn-pour-recruter-des-talents-dans.md"
     }
    ]
   },
@@ -2116,40 +2178,6 @@
    ]
   },
   {
-   "question_id": "47030",
-   "titre": "Will Avengers: Doomsday set the all-time domestic gross opening weekend record?",
-   "url": "https://www.metaculus.com/questions/46773",
-   "echeance": "2026-12-21",
-   "compartiments": [
-    "medias-diffusion:cinema_series"
-   ],
-   "briefs": [
-    {
-     "jour": "2026-12-12",
-     "titre": "China’s cinemas turn to live NBA and esports screenings to offset box office slump",
-     "url": "https://www.scmp.com/business/china-business/article/3377382/chinas-cinemas-turn-live-nba-and-esports-screenings-offset-box-office-slump",
-     "fichier": "2026-12-12/chinas-cinemas-turn-to-live-nba-and-esports-screenings-to-of.md"
-    }
-   ]
-  },
-  {
-   "question_id": "47012",
-   "titre": "How much will Dune: Part Three gross domestically during its opening weekend?",
-   "url": "https://www.metaculus.com/questions/46755",
-   "echeance": "2026-12-21",
-   "compartiments": [
-    "medias-diffusion:cinema_series"
-   ],
-   "briefs": [
-    {
-     "jour": "2026-12-12",
-     "titre": "China’s cinemas turn to live NBA and esports screenings to offset box office slump",
-     "url": "https://www.scmp.com/business/china-business/article/3377382/chinas-cinemas-turn-live-nba-and-esports-screenings-offset-box-office-slump",
-     "fichier": "2026-12-12/chinas-cinemas-turn-to-live-nba-and-esports-screenings-to-of.md"
-    }
-   ]
-  },
-  {
    "question_id": "47337",
    "titre": "Will currency in circulation exceed $2,535 billion in the H.4.1 released December 24, 2026?",
    "url": "https://www.metaculus.com/questions/47086",
@@ -2163,23 +2191,6 @@
      "titre": "Railways plans freight train to Russia by January",
      "url": "https://www.dawn.com/news/2050672/railways-plans-freight-train-to-russia-by-january",
      "fichier": "2026-12-12/railways-plans-freight-train-to-russia-by-january.md"
-    }
-   ]
-  },
-  {
-   "question_id": "47331",
-   "titre": "What will be the December 2026 year-on-year change in the Tokyo 23-ward CPI excluding fresh food (\"core\"), as first published on 25 December 2026?",
-   "url": "https://www.metaculus.com/questions/47080",
-   "echeance": "2026-12-24",
-   "compartiments": [
-    "inflation-mondiale:prix_conso"
-   ],
-   "briefs": [
-    {
-     "jour": "2026-12-13",
-     "titre": "Pakistan : flambée des prix de la farine malgré les assurances de l'exécutif",
-     "url": "https://www.dawn.com/news/2050881/flour-gets-costlier-amid-govt-claims-of-ample-supplies",
-     "fichier": "2026-12-13/pakistan-flambee-des-prix-de-la-farine-malgre-les-assurances.md"
     }
    ]
   },
@@ -2252,19 +2263,19 @@
    ]
   },
   {
-   "question_id": "47361",
-   "titre": "Which film will post the highest domestic box office gross on Christmas Day 2026 (Friday, December 25), excluding Avengers: Doomsday?",
-   "url": "https://www.metaculus.com/questions/47110",
+   "question_id": "47376",
+   "titre": "Will a named tropical cyclone be present in the South Pacific (RSMC Nadi area of responsibility) at any point between 24 and 26 December 2026?",
+   "url": "https://www.metaculus.com/questions/47125",
    "echeance": "2026-12-26",
    "compartiments": [
-    "medias-diffusion:cinema_series"
+    "climat-extremes:tempetes"
    ],
    "briefs": [
     {
      "jour": "2026-12-12",
-     "titre": "China’s cinemas turn to live NBA and esports screenings to offset box office slump",
-     "url": "https://www.scmp.com/business/china-business/article/3377382/chinas-cinemas-turn-live-nba-and-esports-screenings-offset-box-office-slump",
-     "fichier": "2026-12-12/chinas-cinemas-turn-to-live-nba-and-esports-screenings-to-of.md"
+     "titre": "Maldives hit by cyclone for first time in 150 years",
+     "url": "https://www.thehindu.com/news/international/maldives-hit-by-cyclone-for-first-time-in-150-years/article71802911.ece",
+     "fichier": "2026-12-12/maldives-hit-by-cyclone-for-first-time-in-150-years.md"
     }
    ]
   },

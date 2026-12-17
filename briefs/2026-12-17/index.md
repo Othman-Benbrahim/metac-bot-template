@@ -1,0 +1,18 @@
+# Briefs du 2026-12-17
+
+- [l-argentine-suspend-les-primaires-de-2027-renforcant-les-cha](l-argentine-suspend-les-primaires-de-2027-renforcant-les-cha.md) (mistral/mistral-small-latest)
+- [vote-d-impeachment-contre-sara-duterte-aux-philippines-incer](vote-d-impeachment-contre-sara-duterte-aux-philippines-incer.md) (mistral/mistral-small-latest)
+- [sebastian-stan-incarnera-zelensky-dans-un-film-base-sur-le-l](sebastian-stan-incarnera-zelensky-dans-un-film-base-sur-le-l.md) (mistral/mistral-small-latest)
+- [cyberattaque-majeure-au-port-de-santos-en-novembre-2026-impa](cyberattaque-majeure-au-port-de-santos-en-novembre-2026-impa.md) (mistral/mistral-small-latest)
+- [pakistan-commemore-l-attaque-de-l-aps-et-reclame-une-reponse](pakistan-commemore-l-attaque-de-l-aps-et-reclame-une-reponse.md) (mistral/mistral-small-latest)
+- [arrestation-de-deux-individus-transportant-des-puces-nvidia](arrestation-de-deux-individus-transportant-des-puces-nvidia.md) (gemini/gemini-flash-latest)
+- [israel-annonce-des-mesures-contre-les-agressions-visant-les](israel-annonce-des-mesures-contre-les-agressions-visant-les.md) (gemini/gemini-flash-latest)
+- [les-troupes-ukrainiennes-passeraient-sur-la-defensive-dans-l](les-troupes-ukrainiennes-passeraient-sur-la-defensive-dans-l.md) (gemini/gemini-flash-latest)
+- [appel-a-assumer-la-perspective-d-une-defaite-russe-en-ukrain](appel-a-assumer-la-perspective-d-une-defaite-russe-en-ukrain.md) (gemini/gemini-flash-latest)
+- [accord-entre-un-economiste-croate-et-le-regulateur-financier](accord-entre-un-economiste-croate-et-le-regulateur-financier.md) (gemini/gemini-flash-latest)
+- [l-eff-s-oppose-aux-restrictions-d-openai-et-anthropic-sur-la](l-eff-s-oppose-aux-restrictions-d-openai-et-anthropic-sur-la.md) (gemini/gemini-flash-latest)
+- [l-europe-cherche-une-alternative-au-patriot-et-elargit-sa-co](l-europe-cherche-une-alternative-au-patriot-et-elargit-sa-co.md) (mistral/mistral-small-latest)
+- [les-drones-assistes-par-lia-principale-cause-des-pertes-russ](les-drones-assistes-par-lia-principale-cause-des-pertes-russ.md) (mistral/mistral-small-latest)
+- [l-indice-de-liberte-de-la-presse-a-hong-kong-atteint-un-nive](l-indice-de-liberte-de-la-presse-a-hong-kong-atteint-un-nive.md) (mistral/mistral-small-latest)
+- [attaque-des-houthis-contre-une-centrale-electrique-saoudienn](attaque-des-houthis-contre-une-centrale-electrique-saoudienn.md) (mistral/mistral-small-latest)
+- [l-armee-malienne-libere-18-otages-chinois-enleves-dans-des-m](l-armee-malienne-libere-18-otages-chinois-enleves-dans-des-m.md) (mistral/mistral-small-latest)
