@@ -1,0 +1,41 @@
+name: Banc BPA annoncé (passe unique)
+
+# Préenregistrement preenregistrements/bpa-annonce.md (validé le 2026-12-17, 20 h 15). Collecte des communiqués de
+# résultats (8-K) à la SEC, extraction des chiffres par gpt-oss-120b (OVH, plafond 2 $), puis banc E1/E2. Seuls les
+# chiffres sont gardés (registre/bpa-communiques.jsonl), jamais le texte. Rien n'est posté ni branché dans le bot.
+on:
+  workflow_dispatch:
+
+jobs:
+  banc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+      - run: uv sync --locked
+      - name: Collecte et extraction
+        timeout-minutes: 300                  # le banc et l'enregistrement tournent même si la collecte est coupée
+        run: uv run python -u mise_au_point/bpa_annonce.py collecter
+        env:
+          SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
+          OVH_AI_ENDPOINTS_ACCESS_TOKEN: ${{ secrets.OVH_AI_ENDPOINTS_ACCESS_TOKEN }}
+          OVH_AI_ENDPOINTS_BASE: ${{ vars.OVH_AI_ENDPOINTS_BASE }}
+      - name: Banc
+        if: always()
+        run: uv run python -u mise_au_point/bpa_annonce.py banc
+      - name: Enregistrer
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add registre/bpa-communiques.jsonl registre/bpa-trimestres.json registre/bpa-collecte-bilan.json registre/bpa-annonce.json || true
+          git commit -m "Banc BPA annoncé : collecte et résultat de la passe unique" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 10; done

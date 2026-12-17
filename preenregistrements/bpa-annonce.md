@@ -53,3 +53,33 @@ partie des questions ; E1 sert pour le reste.
 - **Tirage** : 2 000 tirages par blocs d'entreprise ; écart = E2 − E1.
 - **Réduction du texte envoyé au modèle** : seuls les paragraphes qui contiennent « per share », « EPS », « outlook »,
   « guidance », « expects » ou « quarter » sont envoyés (coût) ; le reste n'est jamais lu.
+
+## Corrections après relecture indépendante (2026-12-17, 21 h, AVANT toute collecte et tout calcul)
+La relecture du code a jugé « pas prêt ». Corrections, sans rien avoir vu des données :
+- **Fins de trimestre** prises dans les dates de période (reportDate) des 10-Q et 10-K (API submissions), et non dans
+  le chiffre d'affaires d'EDGAR, qui n'a pas le quatrième trimestre pour une trentaine d'entreprises.
+- **E1 sans exigence de suite ininterrompue** : il faut x(t−1), x(t−4), x(t−5) et au moins 12 écarts g(s) − g(s−1)
+  disponibles parmi les 20 derniers trimestres (un seul communiqué raté ne coupe plus tout l'historique).
+- **Contrôle 4 précisé** : un écart avec EDGAR qui correspond à un fractionnement d'actions (rapport 2, 3, 4, 5, 10, 20…
+  à 3 % près) n'exclut pas le trimestre ; tout autre écart de plus de 0,02 $ l'exclut.
+- **Contrôle 5 (ajouté)** : une prévision dont la fenêtre mélange des BPA d'avant et d'après un fractionnement est
+  écartée et comptée.
+- **Contrôle 1 réel** : toutes les dates utilisées (trimestres, annonce, écarts passés) sont comparées à la date de
+  prévision ; la passe n'est valide que s'il n'y a aucune violation.
+- **Extraction** : tirets typographiques et « non GAAP » normalisés avant le contrôle ; signe vérifié (une valeur entre
+  parenthèses ou sous « loss » est une perte) ; lignes de tableau gardées entières ; « excluding » n'exclut plus le BPA
+  publié ; une phrase qui mêle annonce GAAP et non GAAP reste écartée par prudence (limite : couverture d'E2 réduite).
+- **Annonce d'origine** : si un 8-K ultérieur met à jour l'annonce, la première est gardée.
+- **Repli commun d'E2** : les écarts des autres entreprises sont ramenés à l'échelle de chaque entreprise (médiane des
+  |BPA| connus avant l'annonce), au lieu d'être mélangés en dollars.
+- **Fenêtre jugée** : fins de trimestre du 2018-01-01 au 2025-12-31.
+- **Passe incomplète** : une ligne coupée par le plafond de coût ou en échec du modèle est reprise au lancement suivant ;
+  tant qu'il en reste, le banc rend « PASSE NON VALIDE » et aucun critère n'est lu. Extrait réduit à 8 000 caractères
+  pour tenir sous 2 $ ; échecs de la SEC repris (403, 429, 5xx) et comptés.
+- **Second passage de relecture (avant toute collecte)** : la passe n'est valide que si la collecte s'est terminée
+  (drapeau « terminé » du bilan, communiqués traités = prévus) ; le signe se lit sur le chiffre lui-même (parenthèses ou
+  « - » collé), plus sur le mot « loss » ; les annonces de perte extraites en positif sont rejetées ; le coût est
+  cumulé d'un lancement à l'autre (plafond 2 $ au total) ; une entreprise dont la liste des dépôts est illisible est
+  comptée et nommée dans le bilan ; les écarts propres d'E2 sont pris dans la même base (fractionnements). Limites
+  déclarées : le quatrième trimestre n'a pas de contrôle EDGAR ; le contrôle 5 écarte aussi, par prudence, l'année qui
+  précède un fractionnement.

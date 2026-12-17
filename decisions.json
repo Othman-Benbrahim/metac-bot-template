@@ -399,8 +399,8 @@
    "sujet": "BPA trimestriel : fourchette annoncée par l'entreprise comme point de départ (préenregistrement bpa-annonce)",
    "source": "diagnostic du 17/12 ; demande de l'auteur « trouver des solutions » ; validé 20 h 15",
    "etat": "en_cours",
-   "fait": "préenregistrement preenregistrements/bpa-annonce.md validé ; précisions techniques écrites avant toute collecte (BPA publié tiré du communiqué, contrôle 4 contre EDGAR) ; point 1 des solutions (prévoir juste avant l'heure de notation) mesuré : le bot poste déjà 2,4 à 2,9 h avant, levier abandonné",
-   "reste": "collecte des communiqués 8-K (GitHub Actions, SEC), extraction OVH (< 2 $), banc E1/E2, verdict publié tel quel ; puis (a) fourchettes numériques et (b) votes FOMC ; solutions proposées : détecteur de « fait accompli », jalons par étapes datées, modèle de comptage pour les choix multiples"
+   "fait": "préenregistrement preenregistrements/bpa-annonce.md validé ; précisions techniques écrites avant toute collecte (BPA publié tiré du communiqué, contrôle 4 contre EDGAR) ; point 1 des solutions (prévoir juste avant l'heure de notation) mesuré : le bot poste déjà 2,4 à 2,9 h avant, levier abandonné ; banc écrit (mise_au_point/bpa_annonce.py, workflow banc_bpa_annonce) ; trois relectures indépendantes avant toute collecte (corrections inscrites au préenregistrement : fins de trimestre via reportDate, fractionnements, signe, passe incomplète non valide…) ; « prêt » ; suite 1498 réussis ; passe unique lancée",
+   "reste": "lire le verdict de la passe unique et le publier tel quel ; puis (a) fourchettes numériques et (b) votes FOMC ; solutions : détecteur de « fait accompli », jalons par étapes datées, modèle de comptage"
   }
  ]
 }
