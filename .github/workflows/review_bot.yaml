@@ -48,7 +48,7 @@ jobs:
       - name: Print the summary in the log (readable without downloading the artifact)
         run: |
           cat review.md
-          python -c "import json;d=json.load(open('review.json'));print(json.dumps(d,ensure_ascii=False)[:60000])"
+          python -c "import json;[print(json.dumps({k:q.get(k) for k in ('question_id','question_type','resolution','spot_scoring_time','forecast_time','forecast','project_name')}|{'spot_peer':(q.get('scores') or {}).get('spot_peer_score'),'titre':q.get('title','')[:120]},ensure_ascii=False)) for q in json.load(open('review.json'))['questions']]"
       - name: Keep the review
         uses: actions/upload-artifact@v4
         with:
