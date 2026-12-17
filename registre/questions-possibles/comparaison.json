@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "listes_completes": 0,
  "par_mecanisme": {},
  "temoins": {
@@ -103,7 +103,7 @@
    "mecanisme": "attention",
    "nom": "Fleuves et eau (Mississippi, Colorado)",
    "compartiment": null,
-   "questions": 7,
+   "questions": 9,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -158,7 +158,7 @@
    "mecanisme": "seuil",
    "nom": "Chaleur et évaporation",
    "compartiment": "eau-moyen-orient:chaleur",
-   "questions": 113,
+   "questions": 187,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -183,12 +183,22 @@
    "mecanisme": "seuil",
    "nom": "Cryptomonnaies et sociétés exposées",
    "compartiment": "crises-bancaires:cryptomonnaies",
-   "questions": 1,
+   "questions": 3,
    "exemples": [
     {
      "plateforme": "kalshi",
      "titre": "Will Hong Kong grant a third stablecoin issuer license?",
      "cree": "2026-12-15"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Russia x Ukraine prisoner exchange by...?",
+     "cree": "2026-12-16"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Russia x Ukraine major prisoner exchange by...?",
+     "cree": "2026-12-16"
     }
    ]
   },
@@ -214,6 +224,41 @@
      "plateforme": "manifold",
      "titre": "Bitcoin back to 47k before midnight",
      "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
+   "id": "seuil:dette-emergents:inflation_locale",
+   "mecanisme": "seuil",
+   "nom": "Inflation locale",
+   "compartiment": "dette-emergents:inflation_locale",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "European Central Bank rate decision in February",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
+   "id": "seuil:elections-amerique-latine:recoltes_exports",
+   "mecanisme": "seuil",
+   "nom": "Récoltes et exportations",
+   "compartiment": "elections-amerique-latine:recoltes_exports",
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Will Trump announce a general U.S. tariff cut for India?",
+     "cree": "2026-12-17"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "What will the U.S. tariff on Vietnam be on Apr 1, 2027?",
+     "cree": "2026-12-17"
     }
    ]
   },
@@ -244,6 +289,36 @@
      "plateforme": "kalshi",
      "titre": "Serbian presidential election first round: voter turnout",
      "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
+   "id": "moment:2026-12-18:réunion de politique monétaire de la Banque du Japon",
+   "mecanisme": "calendrier",
+   "nom": "réunion de politique monétaire de la Banque du Japon",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Bank of Japan rate decision in January",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
+   "id": "entite:7787",
+   "mecanisme": "attention",
+   "nom": "Jamie Iannone",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "Will GameStop acquire eBay by...?",
+     "cree": "2026-12-16"
     }
    ]
   },
@@ -358,12 +433,22 @@
    "mecanisme": "seuil",
    "nom": "Cryptomonnaies et sociétés exposées",
    "compartiment": "crises-bancaires:cryptomonnaies",
-   "questions": 1,
+   "questions": 3,
    "exemples": [
     {
      "plateforme": "kalshi",
      "titre": "Will Hong Kong grant a third stablecoin issuer license?",
      "cree": "2026-12-15"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Russia x Ukraine prisoner exchange by...?",
+     "cree": "2026-12-16"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Russia x Ukraine major prisoner exchange by...?",
+     "cree": "2026-12-16"
     }
    ]
   },
@@ -388,6 +473,86 @@
    ]
   },
   {
+   "jour": "2026-12-14",
+   "id": "seuil:dette-emergents:inflation_locale",
+   "mecanisme": "seuil",
+   "nom": "Inflation locale",
+   "compartiment": "dette-emergents:inflation_locale",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "European Central Bank rate decision in February",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
+   "id": "seuil:elections-amerique-latine:recoltes_exports",
+   "mecanisme": "seuil",
+   "nom": "Récoltes et exportations",
+   "compartiment": "elections-amerique-latine:recoltes_exports",
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Will Trump announce a general U.S. tariff cut for India?",
+     "cree": "2026-12-17"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "What will the U.S. tariff on Vietnam be on Apr 1, 2027?",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
+   "id": "moment:2026-12-18:réunion de politique monétaire de la Banque du Japon",
+   "mecanisme": "calendrier",
+   "nom": "réunion de politique monétaire de la Banque du Japon",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Bank of Japan rate decision in January",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
+   "id": "entite:7654",
+   "mecanisme": "attention",
+   "nom": "Jamie Iannone",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "Will GameStop acquire eBay by...?",
+     "cree": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
+   "id": "theme:reseaux-sociaux:proprietaires_ligne",
+   "mecanisme": "attention",
+   "nom": "Propriétaires et ligne des plateformes",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Meta revenue in Q4 2026",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
    "jour": "2026-12-15",
    "id": "entite:7588",
    "mecanisme": "attention",
@@ -408,12 +573,197 @@
    "mecanisme": "seuil",
    "nom": "Banques centrales comme acteurs de puissance",
    "compartiment": "monnaie-pouvoir:banques_centrales_puissance",
-   "questions": 1,
+   "questions": 2,
    "exemples": [
     {
      "plateforme": "kalshi",
      "titre": "Next Fed rate hike?",
      "cree": "2026-12-16"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "HKMA Base Rate after the January Fed decision",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
+   "id": "seuil:politique-americaine:reserve_federale",
+   "mecanisme": "seuil",
+   "nom": "Réserve fédérale (institution)",
+   "compartiment": "politique-americaine:reserve_federale",
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Next Canadian Federal election by May 30, 2029",
+     "cree": "2026-12-17"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "How will the Cologne court rule on the federal AfD's \"confirmed right-wing extremist\" label by 30 June 2027?",
+     "cree": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
+   "id": "seuil:economie-chinoise:activite",
+   "mecanisme": "seuil",
+   "nom": "Activité économique",
+   "compartiment": "economie-chinoise:activite",
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Hong Kong real GDP growth YoY in Q4 2026",
+     "cree": "2026-12-17"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "US retail sales in December",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
+   "id": "seuil:crises-bancaires:cryptomonnaies",
+   "mecanisme": "seuil",
+   "nom": "Cryptomonnaies et sociétés exposées",
+   "compartiment": "crises-bancaires:cryptomonnaies",
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "Russia x Ukraine prisoner exchange by...?",
+     "cree": "2026-12-16"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Russia x Ukraine major prisoner exchange by...?",
+     "cree": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
+   "id": "seuil:dette-emergents:inflation_locale",
+   "mecanisme": "seuil",
+   "nom": "Inflation locale",
+   "compartiment": "dette-emergents:inflation_locale",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "European Central Bank rate decision in February",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
+   "id": "seuil:elections-amerique-latine:recoltes_exports",
+   "mecanisme": "seuil",
+   "nom": "Récoltes et exportations",
+   "compartiment": "elections-amerique-latine:recoltes_exports",
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Will Trump announce a general U.S. tariff cut for India?",
+     "cree": "2026-12-17"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "What will the U.S. tariff on Vietnam be on Apr 1, 2027?",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-16",
+   "id": "theme:reseaux-sociaux:proprietaires_ligne",
+   "mecanisme": "attention",
+   "nom": "Propriétaires et ligne des plateformes",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Meta revenue in Q4 2026",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-16",
+   "id": "theme:politique-americaine:eau_fleuves",
+   "mecanisme": "attention",
+   "nom": "Fleuves et eau (Mississippi, Colorado)",
+   "compartiment": null,
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Mississippi gas price tomorrow",
+     "cree": "2026-12-17"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Colorado gas price tomorrow",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-16",
+   "id": "seuil:monnaie-pouvoir:banques_centrales_puissance",
+   "mecanisme": "seuil",
+   "nom": "Banques centrales comme acteurs de puissance",
+   "compartiment": "monnaie-pouvoir:banques_centrales_puissance",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "HKMA Base Rate after the January Fed decision",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-16",
+   "id": "seuil:politique-americaine:reserve_federale",
+   "mecanisme": "seuil",
+   "nom": "Réserve fédérale (institution)",
+   "compartiment": "politique-americaine:reserve_federale",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Next Canadian Federal election by May 30, 2029",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-16",
+   "id": "seuil:economie-chinoise:activite",
+   "mecanisme": "seuil",
+   "nom": "Activité économique",
+   "compartiment": "economie-chinoise:activite",
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Hong Kong real GDP growth YoY in Q4 2026",
+     "cree": "2026-12-17"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "US retail sales in December",
+     "cree": "2026-12-17"
     }
    ]
   }
