@@ -1,0 +1,79 @@
+{
+ "preenregistrement": "preenregistrements/bpa-annonce.md",
+ "collecte": {
+  "lignes": 3911,
+  "echecs": 0,
+  "illisibles": 0,
+  "bilan": {
+   "termine": true,
+   "communiques_prevus": 3911,
+   "communiques_traites": 3911,
+   "cout_usd": 0.892,
+   "cout_usd_cumule": 0.892,
+   "jetons": [
+    6412481,
+    669114
+   ],
+   "echecs_sec": 0,
+   "entreprises_illisibles": [],
+   "communiques_sans_trimestre": 14
+  }
+ },
+ "controles": {
+  "1_aucune_donnee_future": {
+   "violations": 0,
+   "passe": true
+  },
+  "2_annonces_verifiees": {
+   "rejets_extraction": {
+    "publie_signe": 116,
+    "annonce_citation_introuvable": 24,
+    "annonce_sans_gaap": 104,
+    "publie_citation_introuvable": 128,
+    "annonce_chiffre_absent": 66,
+    "publie_non_gaap": 65,
+    "annonce_other": 4,
+    "publie_chiffre_absent": 24,
+    "annonce_full_year": 485,
+    "annonce_non_gaap": 13,
+    "annonce_signe": 5
+   }
+  },
+  "3_memes_trimestres": {
+   "paires": 57,
+   "passe": true
+  },
+  "4_ecart_edgar": {
+   "compares": 2205,
+   "exclus": 133,
+   "fractionnements": 65
+  },
+  "5_fractionnements": {
+   "previsions_ecartees": 98,
+   "note": "prudent : les trimestres de l'année qui précède un fractionnement (retraités par EDGAR) sont vus comme une autre base"
+  }
+ },
+ "E1": {
+  "trimestres": 593,
+  "entreprises": 46,
+  "couverture_80": 0.6678,
+  "couverture_60": 0.484,
+  "critere_1": false
+ },
+ "E2": {
+  "paires": 57,
+  "entreprises": 5,
+  "avec_residus_propres": 49,
+  "delta_pinball_normalise": -0.25151,
+  "ic95": [
+   -0.47954,
+   -0.10544
+  ],
+  "critere_2": true,
+  "couverture_80_E2": 0.7193
+ },
+ "verdict": {
+  "E1_secours": "non",
+  "E2_remplace_E1": "oui"
+ }
+}
