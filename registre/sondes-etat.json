@@ -1,10 +1,10 @@
 {
- "calcule_le": "2026-12-16",
+ "calcule_le": "2026-12-17",
  "fenetre_etalon": [
-  "2026-06-17",
-  "2026-12-16"
+  "2026-06-18",
+  "2026-12-17"
  ],
- "questions_fenetre": 810,
+ "questions_fenetre": 804,
  "sondes": {
   "relations": {
    "actif": true,
@@ -12,9 +12,9 @@
    "k": -0.4,
    "etalon": {
     "k": -0.4,
-    "lues": 24,
+    "lues": 20,
     "perte_base": 0.5651,
-    "perte_k": 0.543
+    "perte_k": 0.5454
    },
    "log_e": 0.0,
    "resolues": 0
