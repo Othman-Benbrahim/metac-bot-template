@@ -398,9 +398,9 @@
    "date": "2026-12-17",
    "sujet": "BPA trimestriel : fourchette annoncée par l'entreprise comme point de départ (préenregistrement bpa-annonce)",
    "source": "diagnostic du 17/12 ; demande de l'auteur « trouver des solutions » ; validé 20 h 15",
-   "etat": "en_cours",
-   "fait": "préenregistrement preenregistrements/bpa-annonce.md validé ; précisions techniques écrites avant toute collecte (BPA publié tiré du communiqué, contrôle 4 contre EDGAR) ; point 1 des solutions (prévoir juste avant l'heure de notation) mesuré : le bot poste déjà 2,4 à 2,9 h avant, levier abandonné ; banc écrit (mise_au_point/bpa_annonce.py, workflow banc_bpa_annonce) ; trois relectures indépendantes avant toute collecte (corrections inscrites au préenregistrement : fins de trimestre via reportDate, fractionnements, signe, passe incomplète non valide…) ; « prêt » ; suite 1498 réussis ; passe unique lancée",
-   "reste": "lire le verdict de la passe unique et le publier tel quel ; puis (a) fourchettes numériques et (b) votes FOMC ; solutions : détecteur de « fait accompli », jalons par étapes datées, modèle de comptage"
+   "etat": "fait",
+   "fait": "préenregistrement preenregistrements/bpa-annonce.md validé ; précisions techniques écrites avant toute collecte (BPA publié tiré du communiqué, contrôle 4 contre EDGAR) ; point 1 des solutions (prévoir juste avant l'heure de notation) mesuré : le bot poste déjà 2,4 à 2,9 h avant, levier abandonné ; banc écrit (mise_au_point/bpa_annonce.py, workflow banc_bpa_annonce) ; trois relectures indépendantes avant toute collecte (corrections inscrites au préenregistrement : fins de trimestre via reportDate, fractionnements, signe, passe incomplète non valide…) ; « prêt » ; suite 1498 réussis ; passe unique lancée ; VERDICT de la passe unique (run 50144148844, 3 911 communiqués, 0 échec, 0,89 $ ; contrôles 1, 3, 4, 5 passés) : E1 critère 1 NON ATTEINT (couverture 80 % 0,668, 60 % 0,484 ; 593 trimestres, 46 entreprises ; pas de secours) ; E2 critère 2 ATTEINT (57 paires, 5 entreprises, δ pinball normalisé −0,252, IC95 [−0,480 ; −0,105] ; couverture 80 % 0,719) : E2 remplace E1 ; limites : 5 entreprises seulement, 485 annonces annuelles rejetées",
+   "reste": "branchement de E2 dans le bot : décision de l'auteur ; puis (a) fourchettes numériques (fait, voir fourchettes-familles) ; solutions : détecteur de « fait accompli », jalons par étapes datées"
   },
   {
    "date": "2026-12-17",
