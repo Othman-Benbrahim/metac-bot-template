@@ -531,8 +531,6 @@ class AlphabetBot(FallTemplateBot2026):
                 except Exception as e:
                     logger.warning("comptage : lecture non faite (%s)", type(e).__name__)
                     lu = {"valeurs": [], "citations": [], "motif": f"lecture non faite ({type(e).__name__})"}
-            if not lu["motif"] and lu.get("genre") != "event":   # règle d'arrêt de l'auteur (17/12, 22 h 52)
-                lu = {**lu, "motif": "compte par période de temps : non branché (seuls les comptes par événement le sont)"}
             if not lu["motif"] and len(lu["valeurs"]) < cpr.MINI:
                 lu = {**lu, "motif": f"{len(lu['valeurs'])} valeurs vérifiées (moins de {cpr.MINI})"}
             if lu["motif"]:

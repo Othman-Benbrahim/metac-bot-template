@@ -1,7 +1,7 @@
-"""Comptage par l'historique : règle commune pour les questions « How many… ». BRANCHÉ : choix multiples, comptes par
-événement (réunions, éditions) seulement — règle d'arrêt de l'auteur du 2026-12-17, 22 h 52, après la 5ᵉ relecture
+"""Comptage par l'historique : règle commune pour les questions « How many… ». BRANCHÉ : choix multiples ; comptes par
+événement au pas suivant, comptes par période de temps jusqu'au 2ᵉ pas (banc à 2 pas, critère atteint, 17/12) — règle d'arrêt de l'auteur du 2026-12-17, 22 h 52, après la 5ᵉ relecture
 (points_cdf, la voie numérique, a deux défauts bloquants : plantage à la publication sur les plages larges, masse du 0
-faussée près d'une borne fermée ; elle n'est pas branchée). Le banc à 2 pas (critère atteint) reste à brancher.
+faussée près d'une borne fermée ; elle n'est pas branchée).
 
 Branchement décidé par l'auteur le 2026-12-17 à 22 h 21, après le banc préenregistré
 (preenregistrements/comptage-historique.md, registre/comptage-historique.json : critère atteint, intervalle 80 % 0,830,
@@ -180,7 +180,8 @@ def lire(rep: str, recherche: str, aujourd_hui: str = "", resolution: str | None
         p_ = ec[len(ec) // 2]
         if ec[0] <= 0 or ec[-1] > 1.6 * ec[0]:
             return {**vide, "motif": f"historique à trous (écarts de {ec[0]} à {ec[-1]} j)"}
-        if (fin - lus[-1][0]).days > 1.5 * p_:              # comme au banc : la question est le pas suivant
+        tol = 1.5 if pq.get("genre") == "event" else 2.5     # fenêtres : jusqu'au 2ᵉ pas (banc à 2 pas, critère atteint)
+        if (fin - lus[-1][0]).days > tol * p_:              # comme aux bancs : pas suivant (événements) ou 2ᵉ pas
             return {**vide, "motif": f"la question n'est pas le pas suivant (dernière valeur {lus[-1][0]}, pas {p_} j)"}
         longueur = (fin - deb).days + 1
         if pq.get("genre") != "event" and not (0.5 * p_ <= longueur <= 1.5 * p_):

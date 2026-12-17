@@ -154,7 +154,7 @@ def test_relecture_3():
     vs2 = [_v(f"week {i}", (date(2026, 10, 29) + timedelta(days=7 * (i - 1))).isoformat(), n, f"Week {i}: {n} strikes")
            for i, n in enumerate((4, 5, 6, 5, 4), start=1)]
     assert cr.verifier(_rep(vs2, {"debut": "2026-11-28", "fin": "2026-12-04"}), R2, "2026-11-27") == [4, 5, 6, 5, 4]
-    assert "pas suivant" in cr.lire(_rep(vs2, {"debut": "2026-12-05", "fin": "2026-12-11"}), R2, "2026-11-27")["motif"]
+    assert "pas suivant" in cr.lire(_rep(vs2, {"debut": "2026-12-12", "fin": "2026-12-18"}), R2, "2026-11-27")["motif"]
     # trous, booléen, même date de fin, période après la résolution
     trous = [vs2[0], vs2[2], vs2[3], vs2[4]]
     assert "trous" in cr.lire(_rep(trous, {"debut": "2026-11-28", "fin": "2026-12-04"}), R2, "2026-11-27")["motif"]
@@ -182,3 +182,19 @@ def test_masse_postee_egale_au_banc():
 def test_libelle_vide_admis():
     vs = [{**_v(*m), "periode": ""} for m in MOIS]
     assert cr.verifier(_rep(vs), RECH, JOUR) == [0, 1, 0, 1, 0, 2]
+
+
+def test_fenetre_jusqu_au_deuxieme_pas():
+    from datetime import date, timedelta
+    R = " ".join(f"Week {i}: {n} strikes." for i, n in enumerate((4, 5, 6, 5, 4), start=1))
+    vs = [_v(f"week {i}", (date(2026, 10, 29) + timedelta(days=7 * (i - 1))).isoformat(), n, f"Week {i}: {n} strikes")
+          for i, n in enumerate((4, 5, 6, 5, 4), start=1)]
+    # semaine en cours (11-27 → 12-03) sautée, question sur la suivante : 2ᵉ pas, admis
+    assert cr.verifier(_rep(vs, {"debut": "2026-12-04", "fin": "2026-12-10"}), R, "2026-11-28") == [4, 5, 6, 5, 4]
+    # 3ᵉ pas : silence
+    assert "pas suivant" in cr.lire(_rep(vs, {"debut": "2026-12-11", "fin": "2026-12-17"}), R, "2026-11-28")["motif"]
+    # événement : toujours le pas suivant seulement
+    ev = {"debut": "2026-12-04", "fin": "2026-12-04", "genre": "event"}   # 1er pas : admis
+    assert cr.verifier(_rep(vs, ev), R, "2026-11-28") == [4, 5, 6, 5, 4]
+    ev = {"debut": "2026-12-08", "fin": "2026-12-08", "genre": "event"}   # au-delà de 1,5 pas : silence
+    assert "pas suivant" in cr.lire(_rep(vs, ev), R, "2026-11-28")["motif"]
