@@ -39,6 +39,9 @@ SERIES = {
     "DFEDTARL": "borne basse de la fourchette cible de la Fed, quotidien (banques centrales : brique d'inertie) ; 0.10.499",
     "ECBDFR": "taux de la facilité de dépôt de la BCE (inflation mondiale : banques centrales)",
     "DGS10": "taux américain à 10 ans, quotidien (inflation mondiale : marchés financiers)",
+    # 2026-12-17 (décision de l'auteur, 21 h 41) : brique des rendements à 2 et 30 ans (taux_fourchette.py)
+    "DGS2": "taux américain à 2 ans, quotidien (brique des rendements, fourchettes-familles)",
+    "DGS30": "taux américain à 30 ans, quotidien (brique des rendements, fourchettes-familles)",
     "DTWEXBGS": "indice large du dollar, quotidien (inflation mondiale : monnaies)",
     "CPIAUCSL": "indice des prix à la consommation américain, mensuel (inflation mondiale : prix à la consommation)",
     "CPILFESL": "inflation sous-jacente américaine, mensuel (inflation mondiale : prix à la consommation)",

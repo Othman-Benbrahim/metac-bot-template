@@ -28,7 +28,7 @@ DEBUT_LECTURE_MODELE = "2026-12-11"
 DEBUT_AUDIT = "2026-12-18"   # avant : erreurs déjà connues et corrigées le 17/12, rapportées comme « historique »
 # date de mise en service de chaque brique numérique (avant : rien n'était attendu)
 LANCEMENT = {"prix": "2026-11-20", "indicateur": "2026-11-20", "rougeole": "2026-11-20", "serie": "2026-11-30",
-             "revenu": "2026-11-20"}
+             "revenu": "2026-11-20", "taux": "2026-12-18"}
 
 
 def _jsonl(f: Path) -> list[dict]:
@@ -55,6 +55,9 @@ def repere_numerique(titre: str) -> str | None:
     a = spx.fourchette_eligible(titre)
     if a:
         return f"prix:{a}"
+    import taux_fourchette as txf
+    if txf.serie_du_titre(titre):
+        return f"taux:{txf.serie_du_titre(titre)}"
     if ilx._TOKYO.search(titre or ""):
         return "indicateur:tokyo"
     if ilx._US.search(titre or "") and not ilx._AILLEURS.search(titre or "") and any(rx.search(titre or "") for rx, _, _ in ilx.SERIES):

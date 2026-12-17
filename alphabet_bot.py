@@ -372,6 +372,10 @@ class AlphabetBot(FallTemplateBot2026):
             jour = datetime.now(timezone.utc).date().isoformat()
             fin = spx.echeance(question.question_text or "", jour)
             f = spx.fourchette(question.question_text or "", jour, fin)
+            if f is None:   # 2026-12-17 (décision de l'auteur, 21 h 41) : rendements du Trésor à 2, 10, 30 ans
+                import taux_fourchette as txf      # (preenregistrements/fourchettes-familles.md, critère atteint)
+                f = txf.fourchette(question.question_text or "", jour, fin or q_fin(question),
+                                   getattr(question, "lower_bound", None), getattr(question, "upper_bound", None))
             ombre_ind = None
             if f is None:   # 0.10.404 : indicateurs lents (séries FRED), prochaine publication
                 import indicateurs_lents as ilx
