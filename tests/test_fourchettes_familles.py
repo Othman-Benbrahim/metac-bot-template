@@ -52,3 +52,30 @@ def test_famille_sans_donnees_non_conclue_sans_annuler_les_autres(tmp_path, monk
     r = ff.principal()
     assert r["verdict"]["metaux"] == "non conclue (série manquante)"
     assert r["verdict"]["taux"] in ("critère atteint", "critère non atteint")
+
+
+def test_avenant_metaux_jours_ouvres():
+    import fourchettes_familles as ff
+    pts = [("2026-12-11", 1.0), ("2026-12-12", 1.0), ("2026-12-13", 1.0), ("2026-12-14", 2.0)]
+    assert ff.jours_ouvres(pts) == [("2026-12-11", 1.0), ("2026-12-14", 2.0)]
+    assert ff.METAUX_AVENANT["series"]["XAG"] == "alphavantage"
+
+
+def test_avenant_metaux_passe_simulee(tmp_path, monkeypatch):
+    import types
+
+    import fourchettes_familles as ff
+    from datetime import timedelta
+    j0 = date(2017, 1, 2)
+    pts = [((j0 + timedelta(days=i)).isoformat(), 100 * math.exp(0.001 * i)) for i in range(3000)]
+    monkeypatch.setattr(ff, "sanite", lambda: {"passe": True})
+    monkeypatch.setattr(ff, "alphavantage", lambda s, m=None: pts)
+    monkeypatch.setattr(ff, "SORTIE_METAUX", tmp_path / "m.json")
+    monkeypatch.setattr(ff.time, "sleep", lambda s: None)
+    monkeypatch.setitem(sys.modules, "collecte_actions", types.SimpleNamespace(cours=lambda s, d: tuple(pts)))
+    r = ff.metaux()
+    assert r["verdict"] in ("critère atteint", "critère non atteint") and r["controle_2"] and r["controle_1"]
+    assert r["diagnostic_series"]["XAG"]["week_ends_retires"] > 0
+    monkeypatch.setattr(ff, "alphavantage", lambda s, m=None: (m.append("quota") if m is not None else None) or [])
+    r = ff.metaux()
+    assert r["verdict"].startswith("non conclue") and r["motifs"]["XAG"] == ["quota"]

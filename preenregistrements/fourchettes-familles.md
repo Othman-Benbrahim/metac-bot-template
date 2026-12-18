@@ -49,3 +49,15 @@ la fourchette du modèle. Coût : 0 $ (aucun modèle de langue).
   réussite ni échec, et n'annule pas les autres familles ; robots.txt de FRED vérifié ; contrôle 2 vérifié (mêmes
   nombres de fourchettes pour toutes les séries d'une famille) ; diagnostic sans effet sur le verdict : observations
   par an et observations de week-end de chaque série (une série cotée le week-end aurait une volatilité diluée avec 252).
+
+## Avenant du 2026-12-18 : famille métaux (écrit AVANT tout calcul sur les métaux)
+La passe du 17/12 a laissé les métaux « non conclue » : l'argent (XAG/USD) n'est pas dans l'offre gratuite de Twelve
+Data (sonde du 18/12 : « available starting with the Grow or Venture plan »). Décision de l'auteur (18/12, 5 h 08) :
+clé gratuite Alpha Vantage. Rien d'autre ne change.
+- Or : Twelve Data XAU/USD, comme prévu. Argent : Alpha Vantage, GOLD_SILVER_HISTORY, symbole XAG, quotidien
+  (sonde du 18/12 : 5 335 valeurs de 2012-01-02 au 2026-12-17 ; robots.txt d'alphavantage.co absent, rien d'interdit).
+- Alpha Vantage donne 7 jours sur 7 : pour les deux séries des métaux, samedis et dimanches retirés (volatilité
+  annualisée avec 252 jours, comme prévu).
+- Mêmes départs communs, horizons, critère et contrôles 1 à 3 ; passe unique des métaux seuls (workflow
+  banc_fourchettes_metaux.yaml, `--metaux`) ; résultat dans registre/fourchettes-familles-metaux.json (le résultat du
+  17/12 pour les taux et les changes n'est pas touché).

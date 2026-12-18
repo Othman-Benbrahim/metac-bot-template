@@ -1,0 +1,38 @@
+name: Banc des fourchettes, métaux (avenant, passe unique)
+
+# Avenant du 2026-12-18 à preenregistrements/fourchettes-familles.md : argent chez Alpha Vantage, jours ouvrés.
+on:
+  workflow_dispatch:
+
+jobs:
+  banc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0                 # contrôle 3 : fred.csv du commit de référence
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+      - run: uv sync --locked
+      - name: Passe unique (refus si déjà faite)
+        run: test ! -e registre/fourchettes-familles-metaux.json
+      - name: Banc
+        run: uv run python -u mise_au_point/fourchettes_familles.py --metaux
+        env:
+          TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
+          ALPHAVANTAGE_API_KEY: ${{ secrets.ALPHAVANTAGE_API_KEY }}
+      - name: Enregistrer
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add registre/fourchettes-familles-metaux.json || true
+          git commit -m "Banc des fourchettes, métaux : résultat de la passe unique (avenant)" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; git rebase --abort 2>/dev/null || true; sleep 10; done

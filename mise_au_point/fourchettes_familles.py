@@ -32,6 +32,9 @@ FAMILLES = {
     "changes": {"series": ["DEXUSEU", "DEXJPUS", "DEXCHUS", "DEXMXUS", "DEXBZUS"], "loi": "lognormale", "source": "fred"},
     "metaux": {"series": ["XAU/USD", "XAG/USD"], "loi": "lognormale", "source": "twelvedata"},
 }
+# avenant du 2026-12-18 : passe des métaux seule (python … --metaux), argent chez Alpha Vantage, jours ouvrés seulement
+METAUX_AVENANT = {"series": {"XAU/USD": "twelvedata", "XAG": "alphavantage"}, "loi": "lognormale"}
+SORTIE_METAUX = ICI / "registre" / "fourchettes-familles-metaux.json"
 PS = (0.1, 0.2, 0.4, 0.6, 0.8, 0.9)
 FENETRE, JOURS_AN = 30, 252
 DEBUT = "2018-01-01"
@@ -70,6 +73,49 @@ def fred(serie: str) -> list[tuple[str, float]]:
             except ValueError:
                 continue
     return out
+
+
+def alphavantage(symbole: str, motif: list | None = None) -> list[tuple[str, float]]:
+    """Avenant du 2026-12-18 (avant tout calcul sur les métaux) : l'argent n'est pas dans l'offre gratuite de Twelve
+    Data ; historique quotidien d'Alpha Vantage (GOLD_SILVER_HISTORY, dollars par once), clé gratuite en secret.
+    robots.txt vérifié (politesse.autorise ; absent chez alphavantage.co). `motif` reçoit la raison d'un échec, sans
+    l'adresse ni la clé."""
+    import os
+
+    import httpx
+    import politesse
+    motif = motif if motif is not None else []
+    cle = os.environ.get("ALPHAVANTAGE_API_KEY", "")
+    if not cle:
+        motif.append("clé Alpha Vantage absente")
+        return []
+    url = "https://www.alphavantage.co/query"
+    try:
+        with httpx.Client(headers={"User-Agent": politesse.UA}, timeout=60) as c:
+            if not politesse.autorise(c, url):
+                motif.append("refus du robots.txt")
+                return []
+            r = c.get(url, params={"function": "GOLD_SILVER_HISTORY", "symbol": symbole, "interval": "daily",
+                                   "apikey": cle})
+        d = r.json()
+        if not isinstance(d, dict) or not isinstance(d.get("data"), list):
+            motif.append(f"réponse sans données (http {r.status_code}, clés {list(d)[:4] if isinstance(d, dict) else type(d).__name__})")
+            return []
+        out = []
+        for x in d["data"]:
+            try:
+                out.append((str(x["date"])[:10], float(x["price"])))
+            except (KeyError, TypeError, ValueError):
+                continue
+        return sorted(out)
+    except Exception as e:
+        motif.append(f"échec de la requête ({type(e).__name__})")
+        return []
+
+
+def jours_ouvres(pts: list[tuple[str, float]]) -> list[tuple[str, float]]:
+    """Avenant du 2026-12-18 : métaux, samedis et dimanches retirés (Alpha Vantage donne 7 jours sur 7 ; 252 jours/an)."""
+    return [(j, v) for j, v in pts if date.fromisoformat(j).weekday() < 5]
 
 
 def etat(pts: list[tuple[str, float]], avant: str, loi: str, jours_an: int = JOURS_AN) -> tuple[float, float, str] | None:
@@ -210,5 +256,52 @@ def principal() -> dict:
     return res
 
 
+def metaux() -> dict:
+    """Passe unique de la famille métaux selon l'avenant du 2026-12-18 (mêmes départs, mêmes critères, mêmes contrôles
+    1 et 2 ; contrôle 3 relancé tel quel)."""
+    import collecte_actions as ca
+    ctl3 = sanite()
+    S, motifs, we = {}, {}, {}
+    for s, src in METAUX_AVENANT["series"].items():
+        m_ = []
+        brut = sorted(list(ca.cours(s, "2016-06-01")) if src == "twelvedata" else alphavantage(s, m_))
+        pts = jours_ouvres(brut)
+        we[s] = len(brut) - len(pts)
+        if len(pts) > FENETRE + 30:
+            S[s] = pts
+        else:
+            motifs[s] = m_ or [f"{len(pts)} valeurs seulement"]
+            print(f"::warning::{s} : {motifs[s]}")
+        time.sleep(2)
+    res = {"preenregistrement": "preenregistrements/fourchettes-familles.md (avenant métaux du 2026-12-18)",
+           "controle_3_sanite": ctl3}
+    manquantes = [s for s in METAUX_AVENANT["series"] if s not in S]
+    dep = departs_communs(S) if not manquantes else []
+    if manquantes:
+        res.update({"statut": "non conclue (série manquante)", "manquantes": manquantes, "motifs": motifs,
+                    "verdict": "non conclue (série manquante)"})
+    elif not dep:
+        res.update({"statut": "non conclue (aucun départ commun)", "verdict": "non conclue (aucun départ commun)"})
+    else:
+        m = mesurer(S, METAUX_AVENANT["loi"], dep)
+        e = m["ensemble"]
+        ok = all(e[f"{h} j"]["couverture_80"] is not None and 0.75 <= e[f"{h} j"]["couverture_80"] <= 0.85
+                 and 0.55 <= e[f"{h} j"]["couverture_60"] <= 0.65 for h in (7, 14))
+        ns = {(h, m["series"][x][f"{h} j"]["n"]) for x in S for h in (7, 14)}
+        ctl2 = len({n for h, n in ns if h == 7}) == 1 and len({n for h, n in ns if h == 14}) == 1
+        valide = ctl3["passe"] and m["violations_controle_1"] == 0 and ctl2
+        res.update({**m, "departs": len(dep), "premier_depart": dep[0].isoformat() if dep else None,
+                    "dernier_depart": dep[-1].isoformat() if dep else None, "controle_2": ctl2,
+                    "controle_1": m["violations_controle_1"] == 0,
+                    "diagnostic_series": {x: {"premiere": p[0][0], "derniere": p[-1][0], "observations": len(p),
+                                              "observations_par_an": round(len([1 for j, _ in p if "2019-01-01" <= j < "2025-01-01"]) / 6, 1),
+                                              "week_ends_retires": we.get(x)} for x, p in S.items()},
+                    "verdict": ("critère atteint" if ok else "critère non atteint") if valide
+                    else "PASSE NON VALIDE (contrôle 3, 1 ou 2 en défaut)"})
+    SORTIE_METAUX.write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(json.dumps(res, ensure_ascii=False, indent=1))
+    return res
+
+
 if __name__ == "__main__":
-    principal()
+    metaux() if "--metaux" in sys.argv else principal()
