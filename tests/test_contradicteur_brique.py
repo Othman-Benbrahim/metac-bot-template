@@ -59,7 +59,7 @@ def test_mesure_texte_et_consigne_fourchette():
     assert m == "P10 6,800.000, P90 7,200.000"
     assert cb.mesure_texte(options={"0": 0.5, "1+": 0.5}) == "0: 0.50, 1+: 0.50"
     c = cb.consigne("What will X close at?", "", "prix_cloture", cb.DOMAINES_FOURCHETTES["prix_cloture"], m)
-    assert "MEASURE: P10 6,800.000" in c and "closing price" in c
+    assert "MEASURE: P10 6,800.000" in c and "settlement" in c
 
 
 def test_famille_fourchette():
