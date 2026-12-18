@@ -7,7 +7,9 @@ pas de la prévision ; rien n'entre dans la carte sans l'accord de l'auteur.
 - WGI, révision 2025 : six scores de 0 à 100 (GOV_WGI_*_SC), dernière valeur publiée par pays, API de la Banque
   mondiale, licence CC BY 4.0.
 - CPI : score de 0 à 100, dernière année par pays, fichier de Transparency International republié par Our World in Data
-  (licence CC BY 4.0).
+  (licence CC BY 4.0) ; 2026-12-18 (décision de l'auteur) : l'année la plus récente vient du fichier direct de TI
+  (CPI2025_Results.xlsx, licence CC BY-ND 4.0 : scores repris tels quels, sans modification, avec l'attribution) ; le
+  site de TI n'a pas de robots.txt (403), donc rien d'interdit selon politesse.autorise.
 Aucune pondération maison : les valeurs sont gardées telles que publiées. robots.txt respecté.
 Sortie : registre/fond-structurel.json.
 """
@@ -31,9 +33,11 @@ WGI = {"va": "Voix citoyenne et responsabilité", "pv": "Stabilité politique et
        "cc": "Maîtrise de la corruption"}
 URL_WGI = "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_{}_SC?format=json&per_page=1000&mrnev=1"
 URL_CPI = "https://ourworldindata.org/grapher/corruption-perceptions-index.csv?v=1&csvType=full&useColumnShortNames=true"
+URL_CPI_TI = "https://images.transparencycdn.org/images/CPI{an}_Results.xlsx"
 CITATIONS = {
     "wgi": "Banque mondiale, Worldwide Governance Indicators (révision 2025), scores de 0 à 100, CC BY 4.0",
-    "cpi": "Transparency International, Corruption Perceptions Index, via Our World in Data, CC BY 4.0",
+    "cpi": "Transparency International, Corruption Perceptions Index (2012-2024 via Our World in Data, CC BY 4.0 ; "
+           "année la plus récente : fichier direct de Transparency International, CC BY-ND 4.0, scores non modifiés)",
 }
 
 
@@ -77,6 +81,68 @@ def lire_cpi(texte: str) -> dict[str, tuple[float, int]]:
     return out
 
 
+def lire_xlsx_feuille(contenu: bytes, nom: str) -> list[list]:
+    """Lignes d'une feuille d'un classeur .xlsx, par la bibliothèque standard (zip + XML) : chaînes partagées et nombres."""
+    import re
+    import xml.etree.ElementTree as ET
+    import zipfile
+    ns = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main",
+          "r": "http://schemas.openxmlformats.org/officeDocument/2006/relationships",
+          "p": "http://schemas.openxmlformats.org/package/2006/relationships"}
+    z = zipfile.ZipFile(io.BytesIO(contenu))
+    wb = ET.fromstring(z.read("xl/workbook.xml"))
+    rid = next(f.get(f"{{{ns['r']}}}id") for f in wb.iter(f"{{{ns['m']}}}sheet") if f.get("name") == nom)
+    rels = ET.fromstring(z.read("xl/_rels/workbook.xml.rels"))
+    cible = next(r.get("Target") for r in rels.iter(f"{{{ns['p']}}}Relationship") if r.get("Id") == rid)
+    chemin = "xl/" + cible.lstrip("/").removeprefix("xl/")
+    partagees = []
+    if "xl/sharedStrings.xml" in z.namelist():
+        for si in ET.fromstring(z.read("xl/sharedStrings.xml")).iter(f"{{{ns['m']}}}si"):
+            partagees.append("".join(t.text or "" for t in si.iter(f"{{{ns['m']}}}t")))
+    lignes = []
+    for row in ET.fromstring(z.read(chemin)).iter(f"{{{ns['m']}}}row"):
+        L = {}
+        for c in row.iter(f"{{{ns['m']}}}c"):
+            col = re.match(r"[A-Z]+", c.get("r", "A")).group(0)
+            k = 0
+            for ch in col:
+                k = k * 26 + ord(ch) - 64
+            v = c.find(f"{{{ns['m']}}}v")
+            if c.get("t") == "s" and v is not None:
+                L[k - 1] = partagees[int(v.text)]
+            elif c.get("t") == "inlineStr":
+                L[k - 1] = "".join(t.text or "" for t in c.iter(f"{{{ns['m']}}}t"))
+            elif v is not None:
+                try:
+                    L[k - 1] = float(v.text)
+                except (TypeError, ValueError):
+                    L[k - 1] = v.text
+        lignes.append([L.get(i) for i in range(max(L) + 1)] if L else [])
+    return lignes
+
+
+def lire_cpi_ti(contenu: bytes, an: int) -> dict[str, tuple[float, int]]:
+    """Feuille « CPI<an> » du fichier de TI : colonnes ISO3 et « CPI <an> score », valeurs reprises telles quelles."""
+    L = lire_xlsx_feuille(contenu, f"CPI{an}")
+    i_tete = next(i for i, l in enumerate(L) if "ISO3" in l)
+    tete = [str(x or "").strip() for x in L[i_tete]]
+    ii, iv = tete.index("ISO3"), tete.index(f"CPI {an} score")
+    out = {}
+    for l in L[i_tete + 1:]:
+        if len(l) > max(ii, iv) and isinstance(l[ii], str) and len(l[ii]) == 3 and isinstance(l[iv], float):
+            out[l[ii]] = (l[iv], an)
+    return out
+
+
+def fusionner_cpi(owid: dict, ti: dict) -> dict:
+    """L'année la plus récente l'emporte, pays par pays."""
+    out = dict(owid)
+    for a3, (v, an) in ti.items():
+        if a3 not in out or an >= out[a3][1]:
+            out[a3] = (v, an)
+    return out
+
+
 def assembler(wgi: dict[str, dict], cpi: dict[str, tuple[float, int]]) -> dict:
     pays: dict[str, dict] = {}
     for k, table in wgi.items():
@@ -114,6 +180,19 @@ def principal() -> int:
         reels = pays_reels(obtenir(c, PAYS_BM).json())
         wgi = {k: lire_wgi(obtenir(c, URL_WGI.format(k.upper())).json(), reels) for k in WGI}
         cpi = lire_cpi(obtenir(c, URL_CPI).text)
+        # année suivant la dernière d'Our World in Data, chez TI directement (si publiée et lisible)
+        an_ti = max((an for _, an in cpi.values()), default=2024) + 1
+        u = URL_CPI_TI.format(an=an_ti)
+        try:
+            if politesse.autorise(c, u):
+                ti = lire_cpi_ti(obtenir(c, u, essais=1).content, an_ti)
+                if len(ti) >= 150:
+                    cpi = fusionner_cpi(cpi, ti)
+                    print(f"CPI {an_ti} : {len(ti)} pays (fichier direct de TI)")
+            else:
+                print(f"robots.txt refuse : {u}")
+        except Exception as e:
+            print(f"CPI {an_ti} direct indisponible ({type(e).__name__}) : Our World in Data seul")
     if min(len(t) for t in wgi.values()) < 150 or len(cpi) < 150:
         print(f"trop peu de pays (WGI {[len(t) for t in wgi.values()]}, CPI {len(cpi)}) : rien d'écrit")
         return 1

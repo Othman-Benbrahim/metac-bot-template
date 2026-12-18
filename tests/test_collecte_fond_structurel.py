@@ -25,3 +25,30 @@ def test_assembler_gouvernance_seulement_si_six_scores():
     p = f.assembler(wgi, {"FRA": (69.0, 2025)})
     assert p["FRA"]["gouvernance"] == 60.0 and p["FRA"]["cpi"] == {"score": 69.0, "annee": 2025}
     assert p["SOM"]["gouvernance"] is None and p["SOM"]["cpi"] is None
+
+
+def test_lire_cpi_ti_et_fusion():
+    import io
+    import zipfile
+
+    import collecte_fond_structurel as cf
+    wb = ('<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" '
+          'xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets>'
+          '<sheet name="CPI2025" sheetId="1" r:id="rId1"/></sheets></workbook>')
+    rels = ('<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+            '<Relationship Id="rId1" Target="worksheets/sheet1.xml" Type="x"/></Relationships>')
+    ss = ('<sst xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><si><t>ISO3</t></si>'
+          '<si><t>CPI 2025 score</t></si><si><t>DNK</t></si><si><t>Titre</t></si></sst>')
+    sh = ('<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData>'
+          '<row r="1"><c r="A1" t="s"><v>3</v></c></row>'
+          '<row r="3"><c r="B3" t="s"><v>0</v></c><c r="D3" t="s"><v>1</v></c></row>'
+          '<row r="4"><c r="B4" t="s"><v>2</v></c><c r="D4"><v>89</v></c></row></sheetData></worksheet>')
+    b = io.BytesIO()
+    with zipfile.ZipFile(b, "w") as z:
+        z.writestr("xl/workbook.xml", wb)
+        z.writestr("xl/_rels/workbook.xml.rels", rels)
+        z.writestr("xl/sharedStrings.xml", ss)
+        z.writestr("xl/worksheets/sheet1.xml", sh)
+    ti = cf.lire_cpi_ti(b.getvalue(), 2025)
+    assert ti == {"DNK": (89.0, 2025)}
+    assert cf.fusionner_cpi({"DNK": (90.0, 2024), "FRA": (67.0, 2024)}, ti) == {"DNK": (89.0, 2025), "FRA": (67.0, 2024)}
