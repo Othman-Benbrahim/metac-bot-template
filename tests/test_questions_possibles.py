@@ -260,3 +260,17 @@ def test_kalshi_plafond(monkeypatch):
     assert len(K) == 5 and complet is False
     K, complet = qe.kalshi(_Client([{"events": [{"event_ticker": "A", "title": "t", "category": "Sports"}], "cursor": ""}]))
     assert K == [] and complet is True
+
+
+def test_mecanisme_frequence():
+    import re
+    from datetime import date
+    noeuds = {"competitions-culture:forme": {"nom": "Forme"}, "sciences-techniques:ia": {"nom": "IA"}}
+    termes = [("EPL", re.compile(r"(?<![\w-])EPL(?![\w-])"), {"competitions-culture:forme"}),
+              ("huggingface", re.compile(r"huggingface", re.I), {"sciences-techniques:ia"})]
+    ext = [{"titre": f"EPL: Will Team{i} beat Team{i + 1}?", "cree": "2026-12-1" + str(i), "plateforme": "manifold"}
+           for i in range(4)] + [{"titre": "Will a model leave huggingface?", "cree": "2026-12-15", "plateforme": "manifold"},
+                                 {"titre": "EPL: Will A beat B?", "cree": "2026-12-18", "plateforme": "manifold"}]
+    P = qp.depuis_frequence(ext, date(2026, 12, 18), noeuds, {"competitions-culture:forme": ["match"]}, termes)
+    assert [p["id"] for p in P] == ["frequence:competitions-culture:forme"]      # 4 questions avant le jour ; IA : 1 seule
+    assert P[0]["mots"] == ["EPL", "match"] and P[0]["mecanisme"] == "frequence"

@@ -51,3 +51,14 @@ vrai gain de 0,01 que dans 7 % des cas, et de 0,02 que dans 27 % : un « non » 
   (gain franc, environ 15 % d'erreur en moins). Lecture d'un « non » : le gain des dossiers est probablement inférieur
   à 0,03, donc pas assez utile pour entrer dans le bot.
 - Verdict n°2 inchangé (50 questions ; jugé peu exigeant par la même simulation : atteint dans 94 à 98 % des cas).
+
+## Amendement du 2026-12-18 (validé par l'auteur le 18/12 vers 9 h 20, « Je valide » ; 1 seule prévision scellée à ce jour)
+Constat (mesure du 18/12, registre/angle-mort-manifold-2026-12-18.json) : en cinq jours le banc n'a trouvé qu'une
+question, car les dossiers ne naissent que des quatre mécanismes des questions possibles (calendrier, attention,
+seuil, induction), centrés sur nos séries et nos sources, alors que Manifold parle surtout de sport, d'IA, de cinéma
+et de marchés. Correction : un 5ᵉ mécanisme, « fréquence » (questions_possibles.depuis_frequence) : chaque nuit, les
+compartiments rattachés (listes de termes validées) par au moins 3 questions des plateformes créées dans les 14 jours
+AVANT le jour de la liste, 80 au plus ; mots du dossier = termes qui ont rattaché ces questions + mots-clés du
+compartiment. Aucune issue ni cote n'est lue. Le test A de questions-possibles n'est pas touché (il ne compte que
+seuil et induction). Dans ce banc : mêmes règles, mêmes verdicts ; l'origine des dossiers trouvés (identifiant
+« frequence:… ») est déjà scellée avec chaque prévision et sera rapportée à part, à titre descriptif.

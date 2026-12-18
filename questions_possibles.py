@@ -224,6 +224,43 @@ def depuis_probables(liste: dict) -> list[dict]:
     return out
 
 
+# 2026-12-18 (angle mort de la carte vu par Manifold, « Fait le » de l'auteur) : 5ᵉ mécanisme, hors test A du
+# préenregistrement questions-possibles (qui ne compte que seuil et induction) : les compartiments que les
+# plateformes de questions touchent souvent ces 14 derniers jours (sport, IA, cinéma, marchés…), pour qu'un dossier
+# existe avant les prochaines questions du même genre.
+FREQ_JOURS, FREQ_MIN, MAXI_FREQUENCE = 14, 3, 80
+
+
+def depuis_frequence(externes: list[dict], auj: date, noeuds: dict, mots: dict, termes=None) -> list[dict]:
+    """Compartiments rattachés (listes de termes validées, mise_au_point/lecture_mecanique) par au moins FREQ_MIN
+    questions des plateformes créées dans les FREQ_JOURS jours AVANT aujourd'hui ; mots = termes qui ont rattaché ces
+    questions, plus les mots-clés du compartiment."""
+    import questions_externes as qe
+    if termes is None:
+        from mise_au_point import lecture_mecanique as lm
+        termes = [(t, lm._motif(t), rs) for t, rs in lm.routage(brut=True).items()]
+    debut = (auj - timedelta(days=FREQ_JOURS)).isoformat()
+    compte, vus = {}, {}
+    for q in externes:
+        if not (debut <= q.get("cree", "") < auj.isoformat()) or qe.bruit(q.get("titre", "")):
+            continue
+        touches = {}
+        for t, m, rs in termes:
+            if m.search(q["titre"]):
+                for r in rs:
+                    if r in noeuds:
+                        touches.setdefault(r, set()).add(t)
+        for r, ts in touches.items():
+            compte[r] = compte.get(r, 0) + 1
+            vus.setdefault(r, set()).update(ts)
+    garde = sorted((r for r, n in compte.items() if n >= FREQ_MIN), key=lambda r: (-compte[r], r))[:MAXI_FREQUENCE]
+    fin = (auj + timedelta(days=HORIZON)).isoformat()
+    return [{"id": f"frequence:{r}", "mecanisme": "frequence", "nom": noeuds[r].get("nom", r),
+             "mots": sorted(vus[r] | set(mots.get(r) or []))[:30],
+             "pourquoi": f"{compte[r]} questions des plateformes en {FREQ_JOURS} jours", "jusquau": fin,
+             "compartiment": r} for r in garde]
+
+
 def _mvt(serie, auj):
     try:
         return mouvement(serie, auj)
@@ -276,7 +313,12 @@ def construire(auj: date, noeuds: dict, relations: list[dict], series: dict, mot
     seuils = seuils[:MAXI_SEUIL]
     for p in seuils + induction:
         p.pop("force", None)
-    tous = P + seuils + induction
+    try:
+        frequents = depuis_frequence(externes, auj, noeuds, mots)
+    except Exception as e:                          # le 5ᵉ mécanisme ne fait jamais perdre la liste du jour
+        print(f"mécanisme fréquence non calculé ({type(e).__name__})")
+        frequents = []
+    tous = P + seuils + induction + frequents
     for p in tous:
         p["tournures"], p["formes_apprises"] = tournures(p, externes, auj)
         if p.get("tournures_probables") and not p["formes_apprises"]:
@@ -298,7 +340,7 @@ def construire(auj: date, noeuds: dict, relations: list[dict], series: dict, mot
             "preenregistrement": "preenregistrements/questions-possibles.md",
             "comptes": {"calendrier": sum(p["mecanisme"] == "calendrier" for p in tous),
                         "attention": sum(p["mecanisme"] == "attention" for p in tous),
-                        "seuil": len(seuils), "induction": len(induction),
+                        "seuil": len(seuils), "induction": len(induction), "frequence": len(frequents),
                         "nouveaux_episodes": sum(p["nouveau"] for p in seuils + induction),
                         "series_suivies": len(series), "series_recentes": sum(m is not None for _, m in mvt.values()),
                         "liens_verifies": len(liens_verifies(relations)), "questions_externes_connues": len(externes)},
