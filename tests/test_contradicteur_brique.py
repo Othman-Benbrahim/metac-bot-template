@@ -67,3 +67,13 @@ def test_famille_fourchette():
     assert ab.famille_fourchette({"actif": "taux DGS10"}) == "taux"
     assert ab.famille_fourchette({"actif": "BPA CRM"}) == "bpa"
     assert ab.famille_fourchette({"actif": "SP500"}) == "prix_cloture"
+
+
+def test_citation_minimale():
+    import contradicteur_brique as cb
+    t = "Will the G7 issue a joint statement on annual EPS targets?"
+    assert cb.analyser('{"verdict":"hors_domaine","citation":"the"}', t)["motif"] == "citation_trop_courte"
+    assert cb.analyser('{"verdict":"hors_domaine","citation":"annual"}', t)["motif"] == "citation_trop_courte"
+    assert cb.analyser('{"verdict":"hors_domaine","citation":"G7"}', t)["verdict"] == "hors_domaine"
+    assert cb.analyser('{"verdict":"hors_domaine","citation":"annual EPS"}', t)["verdict"] == "hors_domaine"
+    assert cb.analyser('{"verdict":"hors_domaine","citation":"g7"}', t)["verdict"] == "rejete"   # sigle tel quel

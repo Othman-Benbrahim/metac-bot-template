@@ -84,9 +84,16 @@ def analyser(rep: str, titre: str, criteres: str = "") -> dict:
         return {"verdict": "illisible"}
     v = x["verdict"]
     if v == "hors_domaine":
-        c = _norm(x.get("citation") if isinstance(x.get("citation"), str) else "")
-        if len(c) < 3 or c not in _norm(titre + " " + (criteres or "")):
+        brut = x.get("citation") if isinstance(x.get("citation"), str) else ""
+        c = _norm(brut)
+        # 2026-12-18 (décision de l'auteur, 17 h 52) : au moins deux mots, sauf un sigle écrit tel quel dans la
+        # question ou les critères (G7, EPS, NFL…) ; un mot seul (« the », « annual ») ne suffit plus
+        sigle = re.fullmatch(r"[A-Z0-9&.\-]{2,6}", brut.strip()) and re.search(
+            r"(?<![\w])" + re.escape(brut.strip()) + r"(?![\w])", titre + " " + (criteres or ""))
+        if (len(c) < 3 and not sigle) or c not in _norm(titre + " " + (criteres or "")):
             return {"verdict": "rejete", "motif": "citation_introuvable", "brut": x}
+        if len(c.split()) < 2 and not sigle:
+            return {"verdict": "rejete", "motif": "citation_trop_courte", "brut": x}
         return {"verdict": v, "citation": x["citation"]}
     if v == "contre_terrain":
         S = [s for s in (x.get("sources") or []) if isinstance(s, dict) and s.get("url") and s.get("date")]

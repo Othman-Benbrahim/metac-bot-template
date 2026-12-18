@@ -150,6 +150,89 @@ class TestsConfiguration(unittest.TestCase):
                     ap.REGISTRE = ancien_reg
             self.assertEqual("Price-range rule" in (rp.reasoning or ""), attendu_brique, verdict)
 
+    def test_contradicteur_ecarte_les_briques_choix_multiples(self):   # 2026-12-18
+        import asyncio, tempfile
+        from datetime import datetime, timedelta, timezone
+        import alphabet_pipeline as ap
+        import main
+        import resultats_entreprises as rex
+        from forecasting_tools import MultipleChoiceQuestion, PredictedOptionList, ReasonedPrediction
+        opts = ["0", "1", "2", "3 or more"]
+        bot_pred = PredictedOptionList(predicted_options=[{"option_name": o, "probability": 0.25} for o in opts])
+
+        async def faux(self, question, research):
+            return ReasonedPrediction(prediction_value=bot_pred, reasoning="r")
+        cas = [("How many FOMC members will dissent at the December meeting?", "comptage"),
+               ("What will Salesforce's quarterly revenue be?", "revenu")]
+        for titre, fam in cas:
+            for verdict, applique in (({"verdict": "hors_domaine", "citation": "x y"}, False), ({"verdict": "conforme"}, True)):
+                vus = []
+
+                async def contra(self, question, research, famille, mesure, v=verdict):
+                    vus.append(famille)
+                    return v
+
+                async def lu(self, question, research):
+                    return {"valeurs": [0, 1, 0, 2, 1, 0], "citations": [], "motif": None, "plafond": None,
+                            "continu": False}
+                q = MultipleChoiceQuestion(question_text=titre, id_of_question=9, options=opts,
+                                           page_url="https://www.metaculus.com/questions/9/",
+                                           scheduled_resolution_time=datetime.now(timezone.utc) + timedelta(days=9))
+                ancien_reg, ap.REGISTRE = ap.REGISTRE, Path(tempfile.mkdtemp(prefix="registre-contra-mc-"))
+                rex_rep = {o: p for o, p in zip(opts, (0.7, 0.2, 0.05, 0.05))} if fam == "revenu" else None
+                with mock.patch.object(main.FallTemplateBot2026, "_run_forecast_on_multiple_choice", faux), \
+                        mock.patch.object(ab.AlphabetBot, "_contradicteur_fourchette", contra), \
+                        mock.patch.object(ab.AlphabetBot, "_comptage_valeurs", lu), \
+                        mock.patch.object(rex, "entreprise", lambda t: "CRM" if fam == "revenu" else None), \
+                        mock.patch.object(rex, "modele", lambda tk, j: {"dernier_trimestre": "2026-10-31"}), \
+                        mock.patch.object(rex, "repartition", lambda m, o: rex_rep), \
+                        mock.patch.object(rex, "info_publiee", lambda r: False), \
+                        mock.patch.object(rex, "ligne_commentaire", lambda m: " revenue rule"):
+                    b, _ = bot(dict(BASE, EXA_API_KEY="x", ALPHABET_LLM="anthropic/claude-sonnet-5-5",
+                                    ALPHABET_CHERCHEUR="smart-searcher/anthropic/claude-sonnet-5-5"))
+                    try:
+                        rp = asyncio.run(b._run_forecast_on_multiple_choice(q, "recherche"))
+                    finally:
+                        ap.REGISTRE = ancien_reg
+                self.assertIn(fam, vus, titre)
+                p0 = {o.option_name: o.probability for o in rp.prediction_value.predicted_options}["0"]
+                # appliquée : la brique place plus de masse sur 0 que le bot (0,25), même après l'ancre 1/N ;
+                # écartée : on retrouve le bot (0,25) passé par l'ancre
+                self.assertEqual(p0 > 0.3, applique, (titre, verdict, p0))
+
+    def test_contradicteur_ecarte_le_comptage_numerique(self):   # 2026-12-18
+        import asyncio, tempfile
+        from datetime import datetime, timedelta, timezone
+        import alphabet_pipeline as ap
+        import main
+        from forecasting_tools import NumericDistribution, NumericQuestion, Percentile, ReasonedPrediction
+        q = NumericQuestion(question_text="How many earthquakes above M6 will occur in January 2027?", id_of_question=10,
+                            page_url="https://www.metaculus.com/questions/10/", upper_bound=50, lower_bound=0,
+                            open_upper_bound=True, open_lower_bound=False, unit_of_measure="",
+                            scheduled_resolution_time=datetime.now(timezone.utc) + timedelta(days=40))
+        bot_dist = NumericDistribution.from_question([Percentile(percentile=0.1, value=5.0),
+                                                      Percentile(percentile=0.9, value=30.0)], q)
+
+        async def faux(self, question, research):
+            return ReasonedPrediction(prediction_value=bot_dist, reasoning="r")
+
+        async def lu(self, question, research):
+            return {"valeurs": [10, 12, 11, 13, 9, 12], "citations": [], "motif": None, "plafond": None, "continu": False}
+        for verdict, applique in (({"verdict": "hors_domaine", "citation": "x y"}, False), ({"verdict": "conforme"}, True)):
+            async def contra(self, *a, v=verdict, **k):
+                return v
+            ancien_reg, ap.REGISTRE = ap.REGISTRE, Path(tempfile.mkdtemp(prefix="registre-contra-cpt-"))
+            with mock.patch.object(main.FallTemplateBot2026, "_run_forecast_on_numeric", faux), \
+                    mock.patch.object(ab.AlphabetBot, "_contradicteur_fourchette", contra), \
+                    mock.patch.object(ab.AlphabetBot, "_comptage_valeurs", lu):
+                b, _ = bot(dict(BASE, EXA_API_KEY="x", ALPHABET_LLM="anthropic/claude-sonnet-5-5",
+                                ALPHABET_CHERCHEUR="smart-searcher/anthropic/claude-sonnet-5-5"))
+                try:
+                    rp = asyncio.run(b._run_forecast_on_numeric(q, "recherche"))
+                finally:
+                    ap.REGISTRE = ancien_reg
+            self.assertEqual(rp.prediction_value is not bot_dist, applique, verdict)
+
     def test_plafond_quotidien(self):
         import tempfile
         import alphabet_pipeline as ap
