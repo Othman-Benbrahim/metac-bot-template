@@ -1,0 +1,11 @@
+{
+ "note": "Table fixe des délais minimaux légaux (préenregistrement fait-accompli-et-jalons.md, règle 2), écrite le 2026-12-18 AVANT tout calcul et corrigée après relecture indépendante le même jour, avant le premier passage ; son empreinte SHA-256 est scellée au premier passage. Jours calendaires. « mots » : la question doit nommer le pays pour que la clé compte.",
+ "delais": {
+  "royaume_uni_election_apres_dissolution": {"jours": 35, "mots": ["uk", "united kingdom", "britain", "british", "england"], "quoi": "UK general election: 25 working days from dissolution to polling day", "source": "Electoral Registration and Administration Act 2013 (25 working days), Representation of the People Act 1983, sch. 1"},
+  "france_legislatives_apres_dissolution": {"jours": 20, "mots": ["france", "french"], "quoi": "France legislative elections: at least 20 days after dissolution", "source": "Constitution de 1958, article 12"},
+  "canada_election_federale_campagne": {"jours": 36, "mots": ["canada", "canadian"], "quoi": "Canada federal election: at least 36 days from writ to polling day", "source": "Loi électorale du Canada, art. 57 (1.2) (36 à 50 jours depuis 2018)"},
+  "australie_election_federale_brefs": {"jours": 33, "mots": ["australia", "australian"], "quoi": "Australia federal election: at least 33 days from issue of writs to polling day", "source": "Commonwealth Electoral Act 1918, ss. 156-157"},
+  "italie_elections_apres_decret": {"jours": 45, "mots": ["italy", "italian"], "quoi": "Italy general election: decree published at least 45 days before the vote", "source": "DPR 361/1957, art. 11"},
+  "espagne_elections_apres_convocation": {"jours": 54, "mots": ["spain", "spanish"], "quoi": "Spain general election: held on the 54th day after the convocation decree", "source": "LOREG, art. 42"}
+ }
+}
