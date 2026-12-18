@@ -29,7 +29,9 @@ PREV, RES = DOSSIER / "previsions.jsonl", DOSSIER / "resolutions.jsonl"
 TABLE = Path("donnees") / "delais-minimaux.json"
 EMPREINTE_TABLE = DOSSIER / "table-delais.sha256"
 DEBUT, MAX_PAR_JOUR, MAX_ISSUES = "2026-11-28", 25, 80
-N_MIN, FIN_MESURE = 30, "2027-03-31"
+# amendement du 2026-12-18 (validé par l'auteur, avant tout calcul) : collecte jusqu'au 31/03/2027, passe unique au
+# plus tard le 30/06/2027, et un déclenchement ne compte que si l'échéance écrite dans le titre est passée
+N_MIN, FIN_COLLECTE, FIN_MESURE = 30, "2027-03-31", "2027-06-30"
 MARCHE = "https://api.manifold.markets/v0/market/"
 
 _MOIS_RE = r"(?:january|february|march|april|may|june|july|august|september|october|november|december)"
@@ -257,7 +259,7 @@ def verifier_jalons(rep: dict | None, q: dict, titres: list[dict], tab: dict, jo
 # ---------------------------------------------------------------- passage du jour
 def prevoir(auj: date, demander=None, compteur=None, relire=None, chercher=None) -> dict:
     import contextlib
-    if auj.isoformat() > FIN_MESURE:
+    if auj.isoformat() > FIN_COLLECTE:
         return {"fini": "collecte close (31/03/2027)"}
     DOSSIER.mkdir(parents=True, exist_ok=True)
     emp = empreinte_table()
@@ -387,9 +389,10 @@ def wilson(k: int, n: int, z: float = 1.959964) -> tuple[float, float]:
 
 def mesurer(prev: list[dict], res: list[dict], auj: date) -> dict:
     """Passe unique (préenregistrement) : le verdict n'est calculé qu'une fois, quand LES DEUX règles ont chacune au
-    moins 30 déclenchements résolus, ou après le 31/03/2027 ; avant, seulement les effectifs."""
+    moins 30 déclenchements résolus À ÉCHÉANCE PASSÉE (amendement du 18/12 : sur Manifold un OUI arrive dès
+    l'événement, un NON seulement à l'échéance), ou après le 30/06/2027 ; avant, seulement les effectifs."""
     issues = {r["id"]: r["issue"] for r in res if r.get("issue") in (0, 1)}
-    P = [x for x in prev if x["id"] in issues and not x.get("exclue")]
+    P = [x for x in prev if x["id"] in issues and not x.get("exclue") and (echeance(x) or date.max) <= auj]
     D = {regle: [x for x in P if (x.get(regle) or {}).get("declenche")] for regle in ("fait_accompli", "jalons")}
     out = {"resolues": len(P), "declenchements_resolus": {k: len(v) for k, v in D.items()}}
     pret = all(len(v) >= N_MIN for v in D.values())
@@ -405,7 +408,7 @@ def mesurer(prev: list[dict], res: list[dict], auj: date) -> dict:
             out[cle] = {"n": n, "oui": k, "part_oui": round(k / n, 4), "wilson_95": [round(lo, 4), round(hi, 4)],
                         "verdict": "critère atteint" if test(lo, hi, k / n) else "critère non atteint"}
         else:
-            out[cle] = {"n": n, "oui": k, "verdict": "non conclue (moins de 30 déclenchements au 31/03/2027)"}
+            out[cle] = {"n": n, "oui": k, "verdict": "non conclue (moins de 30 déclenchements au 30/06/2027)"}
     out["passe_unique"] = auj.isoformat()
     return out
 

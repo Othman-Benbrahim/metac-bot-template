@@ -47,3 +47,17 @@ seront réunis, au plus tard le 31/03/2027 (sinon : non conclue, verdict publié
 ## Limites connues
 Manifold n'est pas Metaculus (questions plus faciles ou plus légères) ; les titres seuls peuvent manquer un fait ; le
 modèle local est petit (la vérification du code compense en partie).
+
+## Corrections après relectures indépendantes (2026-12-18, avant tout passage)
+Construction : banc_fait_accompli.py, table donnees/delais-minimaux.json (Canada 36 jours ; Sénat américain retiré, pas
+un vrai minimum), tâche serveur quotidienne. Le détecteur refuse les négations ; années et mois ne prouvent pas le
+sujet ; l'échéance est lue dans le titre seulement (jamais la clôture Manifold) ; « by » doit être suivi d'une date ;
+une clé de la table ne compte qu'une fois et seulement si la question nomme le pays ; un délai cité doit se lire « n
+days » ; les réponses vides ne sont pas scellées (3 reprises au plus). Limite ajoutée : les questions créées du 9 au
+17/12 sont scellées après coup, avec les seuls titres datés au plus tard le jour de prévision.
+
+## Amendement du 2026-12-18 (validé par l'auteur, avant tout calcul)
+Sur Manifold, une question se résout OUI dès que l'événement a lieu, mais NON seulement à l'échéance : mesurer trop
+tôt gonflerait la part de OUI de la règle 1. Un déclenchement ne compte que si l'échéance écrite dans le titre est
+passée le jour de la passe. Collecte jusqu'au 31/03/2027 ; passe unique quand les deux règles ont chacune au moins 30
+déclenchements résolus à échéance passée, au plus tard le 30/06/2027 (sinon non conclue).

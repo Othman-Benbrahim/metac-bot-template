@@ -97,7 +97,8 @@ def test_controle_1_titre_futur(tmp_path, monkeypatch):
 
 
 def test_mesure():
-    prev = [{"id": str(i), "fait_accompli": {"declenche": True}, "jalons": {"declenche": i < 30}} for i in range(40)]
+    prev = [{"id": str(i), "titre": "Will X happen by December 1, 2026?", "fait_accompli": {"declenche": True},
+             "jalons": {"declenche": i < 30}} for i in range(40)]
     res = [{"id": str(i), "issue": 1} for i in range(40)]      # 40 OUI sur 40 : borne basse de Wilson 0,912
     m = bf.mesurer(prev, res, date(2027, 1, 1))
     assert m["regle_1"]["verdict"] == "critère atteint" and m["passe_unique"]
@@ -106,7 +107,9 @@ def test_mesure():
     p2 = [{**x, "jalons": {"declenche": False}} for x in prev]
     assert bf.mesurer(p2, res, date(2027, 1, 1)) == {"resolues": 40, "declenchements_resolus":
                                                     {"fait_accompli": 40, "jalons": 0}, "pret": False}
-    assert bf.mesurer(prev[:5], res, date(2027, 4, 1))["regle_1"]["verdict"].startswith("non conclue")
+    assert bf.mesurer(prev[:5], res, date(2027, 7, 1))["regle_1"]["verdict"].startswith("non conclue")
+    futur = [{**x, "titre": "Will X happen by December 1, 2027?"} for x in prev]      # échéance pas passée : ne compte pas
+    assert bf.mesurer(futur, res, date(2027, 1, 1))["resolues"] == 0
 
 
 def test_reponse_vide_pas_scellee(tmp_path, monkeypatch):
