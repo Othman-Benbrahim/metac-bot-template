@@ -4,11 +4,11 @@
  "par_type": [
   [
    "amont sans série",
-   2482
+   2507
   ],
   [
    "aucune relation entrante",
-   2033
+   2043
   ],
   [
    "sens du oui illisible",
@@ -16,29 +16,29 @@
   ],
   [
    "série sans état récent",
-   371
+   416
   ],
   [
    "aucune relation retenue aux échelles de la question",
-   304
+   303
   ],
   [
    "aucun compartiment rattaché",
-   239
+   230
   ]
  ],
  "par_compartiment": [
   [
    "competitions-culture:psychologie → competitions-culture:forme",
-   357
+   365
   ],
   [
    "competitions-culture:milieu → competitions-culture:forme",
-   357
+   365
   ],
   [
    "competitions-culture:calendrier → competitions-culture:forme",
-   337
+   345
   ],
   [
    "competitions-culture:calendrier",
@@ -58,11 +58,11 @@
   ],
   [
    "competitions-culture:forme → competitions-culture:forme",
-   135
+   139
   ],
   [
    "competitions-culture:precurseurs_recompenses",
-   118
+   121
   ],
   [
    "crises-bancaires:levier_plateformes → crises-bancaires:cryptomonnaies",
@@ -78,7 +78,7 @@
   ],
   [
    "competitions-culture:argent → competitions-culture:forme",
-   71
+   72
   ],
   [
    "partis-politiques:adhesion_militantisme",
@@ -97,15 +97,15 @@
    55
   ],
   [
+   "sciences-techniques:recherche",
+   54
+  ],
+  [
    "competitions-culture:geopolitique",
    54
   ],
   [
    "politique-interieure:dirigeants",
-   53
-  ],
-  [
-   "sciences-techniques:recherche",
    53
   ],
   [
@@ -293,6 +293,10 @@
    16
   ],
   [
+   "ormuz:force → ormuz:navigation",
+   16
+  ],
+  [
    "eau-moyen-orient:maladies_hydriques → eau-moyen-orient:villes",
    15
   ],
@@ -333,6 +337,10 @@
    12
   ],
   [
+   "dirigeants-elus:justice_immunites",
+   12
+  ],
+  [
    "economie-entreprises:services → economie-entreprises:conjoncture",
    11
   ],
@@ -350,6 +358,10 @@
   ],
   [
    "russie-ukraine:hiver_saisons",
+   11
+  ],
+  [
+   "russie-ukraine:front → russie-ukraine:mer_noire",
    11
   ],
   [
@@ -373,15 +385,15 @@
    10
   ],
   [
-   "dirigeants-elus:justice_immunites",
-   10
-  ],
-  [
    "organisations-internationales:retraits → organisations-internationales:justice_internationale",
    10
   ],
   [
    "culture-memoire:patrimoine_en_guerre",
+   9
+  ],
+  [
+   "guerre-levant:gaza → guerre-levant:humanitaire",
    9
   ],
   [
@@ -462,6 +474,10 @@
   ],
   [
    "iran-nucleaire:verification → iran-nucleaire:conseil_securite",
+   5
+  ],
+  [
+   "organisations-internationales:clubs_puissances",
    5
   ],
   [
@@ -629,6 +645,10 @@
    2
   ],
   [
+   "asie-du-sud:inde_pakistan → asie-du-sud:indus",
+   2
+  ],
+  [
    "partis-politiques:partis_dominants → partis-politiques:systemes_partisans",
    2
   ],
@@ -761,10 +781,6 @@
    1
   ],
   [
-   "organisations-internationales:clubs_puissances",
-   1
-  ],
-  [
    "famille-genre:mariage",
    1
   ],
@@ -773,11 +789,23 @@
    1
   ],
   [
+   "russie-ukraine:front → russie-ukraine:atomique",
+   1
+  ],
+  [
+   "russie-ukraine:front → russie-ukraine:economie_ukraine",
+   1
+  ],
+  [
    "russie-ukraine:mer_noire → russie-ukraine:economie_ukraine",
    1
   ],
   [
    "russie-ukraine:relief_fleuves",
+   1
+  ],
+  [
+   "russie-ukraine:front → russie-ukraine:sols_agriculture",
    1
   ],
   [
@@ -798,34 +826,6 @@
   ],
   [
    "culture-memoire:restitutions → culture-memoire:usages_memoire",
-   1
-  ],
-  [
-   "afrique-subsaharienne:demographie_jeunesse",
-   1
-  ],
-  [
-   "frontieres:frontieres_contestees",
-   1
-  ],
-  [
-   "frontieres:frontieres_contestees → frontieres:etats",
-   1
-  ],
-  [
-   "economie-chinoise:activite → economie-chinoise:emploi",
-   1
-  ],
-  [
-   "rivalite-sino-americaine:commerce → rivalite-sino-americaine:economie_chine",
-   1
-  ],
-  [
-   "amerique-latine:ressources_latam",
-   1
-  ],
-  [
-   "insularite:caraibes",
    1
   ]
  ],
