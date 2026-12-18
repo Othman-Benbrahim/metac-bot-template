@@ -11,9 +11,13 @@ print("clé présente :", bool(cle))
 rp = urllib.robotparser.RobotFileParser("https://www.alphavantage.co/robots.txt")
 try:
     rp.read()
-    print("robots.txt autorise /query :", rp.can_fetch("alphabet-situationnel", "https://www.alphavantage.co/query"))
+    ok = rp.can_fetch("alphabet-situationnel", "https://www.alphavantage.co/query")
 except Exception as e:
     print("robots.txt illisible :", type(e).__name__)
+    ok = False
+print("robots.txt autorise /query :", ok)
+if not ok:                                   # règle du projet : un refus du robots.txt arrête tout, aucun appel
+    raise SystemExit(0)
 r = httpx.get("https://www.alphavantage.co/query", timeout=60,
               params={"function": "GOLD_SILVER_HISTORY", "symbol": "XAG", "interval": "daily", "apikey": cle})
 print("http", r.status_code)
