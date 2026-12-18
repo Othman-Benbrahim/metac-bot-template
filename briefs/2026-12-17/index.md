@@ -31,3 +31,7 @@
 - [yemens-houthis-say-saudi-strike-kills-15-mostly-children](yemens-houthis-say-saudi-strike-kills-15-mostly-children.md) (telephone/Qwen3-14B-Q4_0)
 - [eu-names-black-sea-deal-energy-ceasefire-as-conditions-for-n](eu-names-black-sea-deal-energy-ceasefire-as-conditions-for-n.md) (telephone/Qwen3-14B-Q4_0)
 - [eu-confirms-postponing-approval-of-additional-funding-progra](eu-confirms-postponing-approval-of-additional-funding-progra.md) (telephone/Qwen3-14B-Q4_0)
+- [un-confirms-death-of-four-peacekeepers-after-israels-shellin](un-confirms-death-of-four-peacekeepers-after-israels-shellin.md) (telephone/Qwen3-14B-Q4_0)
+- [un-chief-advises-successor-to-remain-independent](un-chief-advises-successor-to-remain-independent.md) (telephone/Qwen3-14B-Q4_0)
+- [experts-react-why-officials-arent-ruling-out-sabotage-after](experts-react-why-officials-arent-ruling-out-sabotage-after.md) (telephone/Qwen3-14B-Q4_0)
+- [just-the-links-giving-you-control-over-ai-overviews](just-the-links-giving-you-control-over-ai-overviews.md) (telephone/Qwen3-14B-Q4_0)
