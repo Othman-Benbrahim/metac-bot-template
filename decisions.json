@@ -457,6 +457,14 @@
    "etat": "fait",
    "fait": "angles_morts_briques.py (sans modèle, sans réseau, diagnostic seulement) : pour chaque question ouverte prévue par le bot (journal-bot et journal-autres, dernière prévision, ni résolue ni échue) : servie, écartée par le contradicteur, ombre, « reconnue sans servir » (une brique en service reconnaît le titre et rien n'a servi : panne), « reconnue depuis la prévision » (brique ou correction postérieure à la prévision), non couverte (rangée par type et forme du titre, compartiments de la carte) ; reconnaissances = fonctions des titres pièges + estimer() des 15 briques oui/non ; registre/angles-morts-briques.json ; lancé chaque nuit dans serveur/score_nuit.sh ; premier passage (18/12) : 153 questions ouvertes, 3 servies, 27 reconnues depuis la prévision (comptage 20, prix 2, taux, série, indicateur, escalade 2), aucune panne, 123 non couvertes ; premières formes non couvertes : numérique prix ou rendement 21 (actions hors liste, écarts de rendements, écart de crédit), numérique autre 17, oui/non autre 15, choix multiple 11 ; tests/test_angles_morts_briques.py",
    "reste": "lire le rapport chaque matin : une ligne « reconnue sans servir » = panne à corriger d'abord ; le classement des formes non couvertes oriente les prochaines briques (famille déjà testée et refusée : changes)"
+  },
+  {
+   "date": "2026-12-18",
+   "sujet": "Taux d'erreur des briques sur des questions résolues hors de Metaculus (préenregistrement)",
+   "source": "proposition n° 3 du 18/12 ; accord de l'auteur : « Oui » (18/12, 19 h 08)",
+   "etat": "en_cours",
+   "fait": "projet de préenregistrement écrit (preenregistrements/erreurs-briques-hors-metaculus.md) : questions Manifold, Kalshi, Polymarket vues après validation, sorties des briques scellées chaque jour, trois taux d'erreur (domaine, couverture 80/60 %, Brier), alarmes à 30, 60 et 120 issues, aucun coupage automatique, 0 $",
+   "reste": "validation du texte par l'auteur ; puis construction (scellement quotidien sur le serveur, relevé des issues, lecture), relecture indépendante, suite complète"
   }
  ]
 }
