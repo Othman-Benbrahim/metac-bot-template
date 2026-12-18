@@ -1,7 +1,6 @@
-"""Comptage par l'historique : règle commune pour les questions « How many… ». BRANCHÉ : choix multiples ; comptes par
-événement au pas suivant, comptes par période de temps jusqu'au 2ᵉ pas (banc à 2 pas, critère atteint, 17/12) — règle d'arrêt de l'auteur du 2026-12-17, 22 h 52, après la 5ᵉ relecture
-(points_cdf, la voie numérique, a deux défauts bloquants : plantage à la publication sur les plages larges, masse du 0
-faussée près d'une borne fermée ; elle n'est pas branchée).
+"""Comptage par l'historique : règle commune pour les questions « How many… ». BRANCHÉ : choix multiples et, depuis le
+2026-12-18, numériques et discrètes (répartition du banc posée sur la grille de la question, distribution_directe.py) ;
+comptes par événement au pas suivant, comptes par période de temps jusqu'au 2ᵉ pas (banc à 2 pas, critère atteint).
 
 Branchement décidé par l'auteur le 2026-12-17 à 22 h 21, après le banc préenregistré
 (preenregistrements/comptage-historique.md, registre/comptage-historique.json : critère atteint, intervalle 80 % 0,830,
@@ -269,32 +268,6 @@ def percentiles(vals: list[float], ps=(0.1, 0.2, 0.4, 0.6, 0.8, 0.9),
             if out[i][1] >= out[i + 1][1]:
                 out[i][1] = out[i + 1][1] - pas / (i + 2)
     return [(p, x) for p, x in out]
-
-
-def points_cdf(vals: list[float], plafond: float | None = None, continu: bool = False) -> list[tuple[float, float]]:
-    """Points (probabilité cumulée, valeur) à poster : la fonction de répartition du banc elle-même, pas 6 quantiles.
-    Comptes entiers (plage ≤ 150) : un point à chaque limite de case, (F(k), k + 0,5), si bien que la masse postée
-    sur chaque entier vaut celle du banc (relecture du 17/12 : 6 quantiles déplaçaient la masse d'un demi-pas).
-    Sinon : les quantiles 1 % … 99 % ; les sauts (valeurs répétées) sont gardés, la bibliothèque les écarte elle-même."""
-    F, _, entier, lo, hi = cdf(vals, plafond, continu)
-    lo, hi = float(lo), float(hi)
-    if entier and hi - lo <= 150:
-        pts = [(F(k), k + 0.5) for k in range(int(lo) - 1, int(hi) + 1)]
-    else:
-        pts = []
-        for i in range(1, 100):
-            p = i / 100
-            a, b = lo, hi
-            for _ in range(60):
-                m = (a + b) / 2
-                a, b = (m, b) if F(m) < p else (a, m)
-            pts.append((p, b))
-    out: list[tuple[float, float]] = []
-    for p, x in pts:
-        p = min(max(p, 0.0005), 0.9995)
-        if not out or (p - out[-1][0] >= 5e-5 and x >= out[-1][1]):
-            out.append((p, x))
-    return [z for i, z in enumerate(out) if not (0 < i < len(out) - 1 and out[i - 1][1] == z[1] == out[i + 1][1])]
 
 
 # ---------------------------------------------------------------- choix multiples : options → intervalles d'entiers

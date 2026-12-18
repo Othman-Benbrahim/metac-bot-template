@@ -165,20 +165,6 @@ def test_relecture_3():
                                    "2026-11-30")["motif"]
 
 
-def test_masse_postee_egale_au_banc():
-    """Ce qui est posté (après NumericDistribution.from_question) garde la masse du banc sur chaque entier."""
-    from forecasting_tools import NumericDistribution, NumericQuestion, Percentile
-    q = NumericQuestion(question_text="How many x?", lower_bound=-0.5, upper_bound=20.5, open_lower_bound=False,
-                        open_upper_bound=False, cdf_size=22, zero_point=None)
-    for vals in ([3, 4, 3, 4, 3, 5, 3, 2, 3, 4], [0, 0, 1, 0, 2, 0]):
-        d = NumericDistribution.from_question([Percentile(percentile=p, value=x) for p, x in cr.points_cdf(vals)], q)
-        cd = d.get_cdf()
-        F = {round(z.value, 6): z.percentile for z in cd}
-        Fb, _ = banc.cdf(vals, True)
-        for k in sorted(set(vals)):
-            assert abs((F[round(k + 0.5, 6)] - F.get(round(k - 0.5, 6), 0.0)) - (Fb(k) - Fb(k - 1))) < 0.02
-
-
 def test_libelle_vide_admis():
     vs = [{**_v(*m), "periode": ""} for m in MOIS]
     assert cr.verifier(_rep(vs), RECH, JOUR) == [0, 1, 0, 1, 0, 2]

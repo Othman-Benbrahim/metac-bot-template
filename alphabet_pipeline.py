@@ -26,7 +26,7 @@ import statistics
 import tempfile
 import unicodedata
 from dataclasses import dataclass, field
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Awaitable, Callable
 import garde_injection as gi
@@ -1945,7 +1945,8 @@ SÉRIE EN CROISSANCE (0.10.19) : si la question demande qu'une grandeur qui cro�
 
 QUESTION : {q.titre}
 CRITÈRES DE RÉSOLUTION : {q.criteres}
-FENÊTRE : {jours} jours (du {aujourdhui} au {q.resolution.isoformat()}).
+FENÊTRE : {jours} jours (du {max(date.fromisoformat(aujourdhui), debut_fenetre(q.titre) or date.min).isoformat()
+if jours < (q.resolution - date.fromisoformat(aujourdhui)).days else aujourdhui} au {q.resolution.isoformat()}).
 
 RÉSULTATS DES RECHERCHES SUR LE TAUX DE BASE :
 {res or "(aucun)"}
@@ -2917,6 +2918,31 @@ def issue_derivee(derivee: dict, issue: str) -> int | None:
         return None
 
 
+_MOIS_FEN = {m: i for i, m in enumerate(("january", "february", "march", "april", "may", "june", "july", "august",
+                                         "september", "october", "november", "december"), start=1)}
+
+
+def debut_fenetre(titre: str) -> date | None:
+    """2026-12-18 (« during <mois> ») : une question « in/during <Month> <Year> » ne compte qu'à partir du 1er du mois ;
+    posée avant, sa fenêtre ne commence pas aujourd'hui. Rend ce premier jour, ou None."""
+    m = re.search(r"\b(?:in|during|throughout)\s+(" + "|".join(_MOIS_FEN) + r")\s+(20\d{2})\b", titre or "", re.I)
+    return date(int(m.group(2)), _MOIS_FEN[m.group(1).lower()], 1) if m else None
+
+
+def jours_fenetre(titre: str, resolution: date, auj: date) -> int:
+    """Jours de la fenêtre de la question : de son début (aujourd'hui, ou le 1er du mois nommé s'il est plus tard)
+    jusqu'à la résolution. Relecture du 18/12 : le mois nommé ne compte que s'il est la fenêtre de la question (la
+    résolution tombe dans ce mois ou dans les 10 jours qui suivent) et pas pour « or earlier / or before / still /
+    by » (questions d'état ou de délai)."""
+    d = debut_fenetre(titre)
+    if d is not None:
+        fin_mois = date(d.year + (d.month == 12), d.month % 12 + 1, 1)
+        if (not (d <= resolution <= fin_mois + timedelta(days=10))
+                or re.search(r"\b(or earlier|or before|still|by)\b", titre or "", re.I)):
+            d = None
+    return max(1, (resolution - max(auj, d) if d else resolution - auj).days)
+
+
 async def explorer_derivee(derivee: dict, ident: str, url: str, contexte: str, precisions: str, resolution: date,
                            recherche: str, llm: Llm, chercher: Chercheur, recherche_reelle: bool,
                            historique: Historique | None = None) -> dict:
@@ -2924,7 +2950,7 @@ async def explorer_derivee(derivee: dict, ident: str, url: str, contexte: str, p
     soit la strate : rien n'est posté. Le dossier est scellé à part (dossiers-explo/)."""
     maintenant = datetime.now(timezone.utc)
     aujourdhui = maintenant.date().isoformat()
-    jours = max(1, (resolution - maintenant.date()).days)
+    jours = jours_fenetre(derivee["titre"], resolution, maintenant.date())
     q = Question(id=f"{ident}-derivee", url=url, titre=derivee["titre"], contexte=contexte, criteres=derivee["criteres"],
                  precisions=precisions, resolution=resolution)
     try:
@@ -2995,7 +3021,7 @@ async def prevoir_binaire(q: Question, recherche: str, p_A: float, a_raison: str
                           negation: dict | None = None, matriochka: dict | None = None) -> Resultat:
     maintenant = maintenant or datetime.now(timezone.utc)
     aujourdhui = maintenant.date().isoformat()
-    jours = max(1, (q.resolution - maintenant.date()).days)
+    jours = jours_fenetre(q.titre, q.resolution, maintenant.date())
     bras_a = {"p": p_A, "horodatage": maintenant.isoformat(timespec="seconds")}
     if essais_A:   # 0.10.5 (skill §35, Murphy 2026) : K essais du modèle seul, en ombre ; le premier reste le bras A
         bras_a["essais"] = repetition_A([p_A] + list(essais_A))

@@ -84,7 +84,9 @@ def calculer(journal: list[dict], issues: list[dict]) -> dict:
         if not x:
             continue
         prev = x["prediction"]
-        cent = [(float(c["percentile"]), float(c["value"])) for c in prev.get("declared_percentiles") or []]
+        # 2026-12-18 : une distribution posée sur la grille (distribution_directe.CdfDirecte) est lue telle que postée
+        grille = prev.get("cdf_directe") or prev.get("declared_percentiles") or []
+        cent = [(float(c["percentile"]), float(c["value"])) for c in grille]
         v = valeur(i.get("issue"), prev)
         if v is None or len(cent) < 2:
             continue
