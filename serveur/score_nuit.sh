@@ -19,6 +19,7 @@ uv run python sondes_etat.py || true
 uv run python mise_au_point/lacunes_carte.py || true
 uv run python mise_au_point/couverture_donnees.py || true
 uv run python juge.py || true
+uv run python angles_morts_briques.py || true   # 2026-12-18 : angles morts des briques (n° 1)
 rm -f alarmes-nouvelles.txt
 uv run python alarme_nuisance.py || true
 if [ -s alarmes-nouvelles.txt ]; then

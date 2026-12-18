@@ -8,6 +8,6 @@ FICHIERS="registre/score.json registre/issues.jsonl registre/issues-autres.jsonl
  registre/couverture-numerique.json registre/choix-multiple-ancre.json registre/suivi-liens.json registre/suivi-cotes.json
  registre/sonde-cotes.json registre/sondes-etat.json registre/carte-lacunes.json registre/carte-couverture.json
  registre/verification-relations.json registre/juge-etat.json registre/alarme-nuisance.json registre/pepiniere.json
- registre/episodes.csv registre/lambda-appris-*.json"
+ registre/episodes.csv registre/lambda-appris-*.json registre/angles-morts-briques.json"
 MESSAGE="issues et score"
 DUREE_MAX="60m"
