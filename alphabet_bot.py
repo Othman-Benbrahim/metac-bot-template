@@ -423,6 +423,16 @@ class AlphabetBot(FallTemplateBot2026):
                              "commentaire": rex.ligne_commentaire(m_)}
             if ombre or ombre_ind:
                 extra = {**(ombre or {}), **(ombre_ind or {})}
+            if f is None and ombre is None and ombre_ind is None:   # 2026-12-18 (auteur : « Brancher E2 ») : BPA annoncé
+                import bpa_regle as bpr
+                txt_ = " ".join(str(getattr(question, k, "") or "") for k in ("resolution_criteria", "fine_print",
+                                                                              "background_info"))
+                b_ = bpr.fourchette(question.question_text or "", jour, q_fin(question), texte=txt_,
+                                    bornes=(getattr(question, "lower_bound", None), getattr(question, "upper_bound", None)))
+                if b_ is not None:
+                    f = {"actif": f"BPA {b_['ticker']}", "dernier_prix": b_["centre"], "date_prix": b_["annonce_le"],
+                         "sigma_annuel": 0.0, "echeance": fin or q_fin(question), "percentiles": b_["percentiles"],
+                         "commentaire": bpr.ligne_commentaire(b_), "bpa": b_}
             if f is None and ombre is None and ombre_ind is None:   # 2026-12-18 : comptage par l'historique, voie numérique
                 import comptage_regle as cpr
                 if cpr.est_comptage(question.question_text or ""):
@@ -442,7 +452,8 @@ class AlphabetBot(FallTemplateBot2026):
             if f is not None:
                 v = rp.prediction_value
                 extra = {"prediction_brute": v.model_dump(mode="json") if hasattr(v, "model_dump") else str(v),
-                         "fourchette_prix": {k: f[k] for k in ("actif", "dernier_prix", "date_prix", "sigma_annuel", "echeance")}}
+                         "fourchette_prix": {k: f[k] for k in ("actif", "dernier_prix", "date_prix", "sigma_annuel", "echeance")},
+                         **({"bpa_e2": f["bpa"]} if f.get("bpa") else {})}
                 dist = NumericDistribution.from_question([Percentile(percentile=p, value=x) for p, x in f["percentiles"]], question)
                 pct = ", ".join(f"P{int(p*100)} {x:,.2f}" for p, x in f["percentiles"])
                 if f.get("commentaire"):

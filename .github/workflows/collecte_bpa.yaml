@@ -1,0 +1,49 @@
+name: Collecte BPA annoncés (hebdomadaire)
+
+# Branchement de E2 (preenregistrements/bpa-annonce.md, décision de l'auteur du 2026-12-18) : nouveaux communiqués de
+# résultats (8-K) à la SEC, chiffres extraits par gpt-oss-120b (OVH, plafond cumulé du banc), jamais le texte. Le banc
+# n'est pas relancé.
+on:
+  schedule:
+    - cron: "17 6 * * 2"
+  workflow_dispatch:
+
+concurrency:
+  group: collecte-bpa
+  cancel-in-progress: false
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+      - run: uv sync --locked
+      - name: Collecte et extraction
+        run: BPA_FIN_COLLECTE=$(date -u +%F) uv run python -u mise_au_point/bpa_annonce.py collecter
+        env:
+          SEC_CONTACT_EMAIL: ${{ secrets.SEC_CONTACT_EMAIL }}
+          OVH_AI_ENDPOINTS_ACCESS_TOKEN: ${{ secrets.OVH_AI_ENDPOINTS_ACCESS_TOKEN }}
+          OVH_AI_ENDPOINTS_BASE: ${{ vars.OVH_AI_ENDPOINTS_BASE }}
+      - name: Enregistrer
+        if: always()
+        run: |
+          # une ligne coupée (tâche interrompue en pleine écriture) bloquerait la lecture : retirée avant l'enregistrement
+          python3 -c "import json,pathlib;p=pathlib.Path('registre/bpa-communiques.jsonl');L=[l for l in p.read_text(encoding='utf-8').splitlines() if l.strip()];ok=[]
+          for l in L:
+              try: json.loads(l); ok.append(l)
+              except ValueError: pass
+          p.write_text(''.join(x+'\n' for x in ok),encoding='utf-8')" || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add registre/bpa-communiques.jsonl registre/bpa-trimestres.json registre/bpa-collecte-bilan.json || true
+          git commit -m "registre : BPA annoncés, collecte hebdomadaire" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; git rebase --abort 2>/dev/null || true; sleep 10; done

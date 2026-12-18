@@ -40,6 +40,9 @@ SORTIE_BILAN = REG / "bpa-collecte-bilan.json"
 SORTIE_BANC = REG / "bpa-annonce.json"
 EDGAR = REG / "edgar-trimestres.csv"
 DEBUT_COLLECTE, FIN_COLLECTE = "2013-01-01", "2026-03-31"
+# 2026-12-18 (branchement de E2, décision de l'auteur) : la collecte hebdomadaire (collecte_bpa.yaml) prolonge la fin
+# jusqu'au jour même ; le banc (passe unique déjà faite) n'est pas relancé.
+FIN_COLLECTE = os.environ.get("BPA_FIN_COLLECTE") or FIN_COLLECTE
 DEBUT_JUGE, FIN_JUGE = "2018-01-01", "2025-12-31"          # fins de trimestre jugées
 PS = (0.1, 0.2, 0.4, 0.6, 0.8, 0.9)
 MODELE = "gpt-oss-120b"
