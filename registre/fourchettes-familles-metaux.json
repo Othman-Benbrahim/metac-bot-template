@@ -1,0 +1,91 @@
+{
+ "preenregistrement": "preenregistrements/fourchettes-familles.md (avenant métaux du 2026-12-18)",
+ "controle_3_sanite": {
+  "obtenu": {
+   "7 j": [
+    2772,
+    0.751,
+    0.58
+   ],
+   "14 j": [
+    2772,
+    0.763,
+    0.579
+   ]
+  },
+  "attendu": {
+   "7 j": [
+    2772,
+    0.751,
+    0.58
+   ],
+   "14 j": [
+    2772,
+    0.763,
+    0.579
+   ]
+  },
+  "passe": true
+ },
+ "series": {
+  "XAU/USD": {
+   "7 j": {
+    "n": 466,
+    "couverture_80": 0.758,
+    "couverture_60": 0.599
+   },
+   "14 j": {
+    "n": 466,
+    "couverture_80": 0.753,
+    "couverture_60": 0.601
+   }
+  },
+  "XAG": {
+   "7 j": {
+    "n": 466,
+    "couverture_80": 0.76,
+    "couverture_60": 0.588
+   },
+   "14 j": {
+    "n": 466,
+    "couverture_80": 0.736,
+    "couverture_60": 0.59
+   }
+  }
+ },
+ "ensemble": {
+  "7 j": {
+   "n": 932,
+   "couverture_80": 0.759,
+   "couverture_60": 0.593
+  },
+  "14 j": {
+   "n": 932,
+   "couverture_80": 0.745,
+   "couverture_60": 0.595
+  }
+ },
+ "violations_controle_1": 0,
+ "departs": 466,
+ "premier_depart": "2018-01-01",
+ "dernier_depart": "2026-11-30",
+ "controle_2": true,
+ "controle_1": true,
+ "diagnostic_series": {
+  "XAU/USD": {
+   "premiere": "2016-06-01",
+   "derniere": "2026-12-18",
+   "observations": 2746,
+   "observations_par_an": 260.3,
+   "week_ends_retires": 18
+  },
+  "XAG": {
+   "premiere": "2012-01-02",
+   "derniere": "2026-12-17",
+   "observations": 3904,
+   "observations_par_an": 261.0,
+   "week_ends_retires": 1431
+  }
+ },
+ "verdict": "critère non atteint"
+}
