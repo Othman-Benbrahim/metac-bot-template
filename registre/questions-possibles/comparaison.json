@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "listes_completes": 0,
  "par_mecanisme": {},
  "temoins": {
@@ -74,11 +74,26 @@
   },
   {
    "jour": "2026-12-13",
+   "id": "theme:relief-et-montagnes:cotes_detroits",
+   "mecanisme": "attention",
+   "nom": "Côtes et détroits",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "French Presidential Election First Round: 1st Place in Côtes-d'Armor",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
    "id": "theme:organisations-internationales:clubs_puissances",
    "mecanisme": "attention",
    "nom": "Clubs de puissances (G7, G20, OCS, BRICS)",
    "compartiment": null,
-   "questions": 3,
+   "questions": 4,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -103,7 +118,7 @@
    "mecanisme": "attention",
    "nom": "Fleuves et eau (Mississippi, Colorado)",
    "compartiment": null,
-   "questions": 9,
+   "questions": 11,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -158,7 +173,7 @@
    "mecanisme": "seuil",
    "nom": "Chaleur et évaporation",
    "compartiment": "eau-moyen-orient:chaleur",
-   "questions": 187,
+   "questions": 262,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -229,6 +244,26 @@
   },
   {
    "jour": "2026-12-13",
+   "id": "seuil:inflation-mondiale:salaires",
+   "mecanisme": "seuil",
+   "nom": "Salaires et emploi",
+   "compartiment": "inflation-mondiale:salaires",
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Hong Kong unemployment rate (Oct–Dec)",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Australia unemployment rate in December",
+     "cree": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
    "id": "seuil:dette-emergents:inflation_locale",
    "mecanisme": "seuil",
    "nom": "Inflation locale",
@@ -259,6 +294,21 @@
      "plateforme": "kalshi",
      "titre": "What will the U.S. tariff on Vietnam be on Apr 1, 2027?",
      "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
+   "id": "seuil:australie:climat_aus",
+   "mecanisme": "seuil",
+   "nom": "Climat extrême (feux, sécheresses, Grande Barrière)",
+   "compartiment": "australie:climat_aus",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Australia unemployment rate in December",
+     "cree": "2026-12-18"
     }
    ]
   },
@@ -348,7 +398,7 @@
    "mecanisme": "attention",
    "nom": "Clubs de puissances (G7, G20, OCS, BRICS)",
    "compartiment": null,
-   "questions": 2,
+   "questions": 3,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -359,6 +409,11 @@
      "plateforme": "kalshi",
      "titre": "Will the G20 issue a joint declaration for the Miami summit?",
      "cree": "2026-12-15"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will the G7 become the G8 (or larger) at some point before the end of 2032?",
+     "cree": "2026-12-17"
     }
    ]
   },
@@ -368,7 +423,7 @@
    "mecanisme": "calendrier",
    "nom": "economie_nationale",
    "compartiment": null,
-   "questions": 4,
+   "questions": 7,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -393,7 +448,7 @@
    "mecanisme": "calendrier",
    "nom": "immobilier",
    "compartiment": null,
-   "questions": 4,
+   "questions": 7,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -409,6 +464,21 @@
      "plateforme": "kalshi",
      "titre": "Will the U.S. and China agree to pause frontier AI training?",
      "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
+   "id": "seuil:guerre-levant:gaza",
+   "mecanisme": "seuil",
+   "nom": "Gaza et territoires palestiniens",
+   "compartiment": "guerre-levant:gaza",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will the Haitian conflict be over by EOY 2027?",
+     "cree": "2026-12-17"
     }
    ]
   },
@@ -474,6 +544,26 @@
   },
   {
    "jour": "2026-12-14",
+   "id": "seuil:inflation-mondiale:salaires",
+   "mecanisme": "seuil",
+   "nom": "Salaires et emploi",
+   "compartiment": "inflation-mondiale:salaires",
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Hong Kong unemployment rate (Oct–Dec)",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Australia unemployment rate in December",
+     "cree": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
    "id": "seuil:dette-emergents:inflation_locale",
    "mecanisme": "seuil",
    "nom": "Inflation locale",
@@ -504,6 +594,21 @@
      "plateforme": "kalshi",
      "titre": "What will the U.S. tariff on Vietnam be on Apr 1, 2027?",
      "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
+   "id": "seuil:australie:climat_aus",
+   "mecanisme": "seuil",
+   "nom": "Climat extrême (feux, sécheresses, Grande Barrière)",
+   "compartiment": "australie:climat_aus",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Australia unemployment rate in December",
+     "cree": "2026-12-18"
     }
    ]
   },
@@ -539,6 +644,21 @@
   },
   {
    "jour": "2026-12-15",
+   "id": "theme:organisations-internationales:clubs_puissances",
+   "mecanisme": "attention",
+   "nom": "Clubs de puissances (G7, G20, OCS, BRICS)",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will the G7 become the G8 (or larger) at some point before the end of 2032?",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
    "id": "theme:reseaux-sociaux:proprietaires_ligne",
    "mecanisme": "attention",
    "nom": "Propriétaires et ligne des plateformes",
@@ -548,6 +668,21 @@
     {
      "plateforme": "kalshi",
      "titre": "Meta revenue in Q4 2026",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
+   "id": "theme:union-europeenne:sanctions_ue",
+   "mecanisme": "attention",
+   "nom": "Sanctions de l'Union (instrument)",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "If the Israeli invasion of Lebanon continues into 2027, will the EU impose broad-based sanctions on Israel?",
      "cree": "2026-12-17"
     }
    ]
@@ -573,7 +708,7 @@
    "mecanisme": "seuil",
    "nom": "Banques centrales comme acteurs de puissance",
    "compartiment": "monnaie-pouvoir:banques_centrales_puissance",
-   "questions": 2,
+   "questions": 3,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -583,6 +718,11 @@
     {
      "plateforme": "kalshi",
      "titre": "HKMA Base Rate after the January Fed decision",
+     "cree": "2026-12-17"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "If the Israeli invasion of Lebanon continues into 2027, will the EU impose broad-based sanctions on Israel?",
      "cree": "2026-12-17"
     }
    ]
@@ -649,6 +789,56 @@
   },
   {
    "jour": "2026-12-15",
+   "id": "seuil:australie:climat_aus",
+   "mecanisme": "seuil",
+   "nom": "Climat extrême (feux, sécheresses, Grande Barrière)",
+   "compartiment": "australie:climat_aus",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Australia unemployment rate in December",
+     "cree": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
+   "id": "seuil:guerre-levant:gaza",
+   "mecanisme": "seuil",
+   "nom": "Gaza et territoires palestiniens",
+   "compartiment": "guerre-levant:gaza",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will the Haitian conflict be over by EOY 2027?",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
+   "id": "seuil:inflation-mondiale:salaires",
+   "mecanisme": "seuil",
+   "nom": "Salaires et emploi",
+   "compartiment": "inflation-mondiale:salaires",
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Hong Kong unemployment rate (Oct–Dec)",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Australia unemployment rate in December",
+     "cree": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
    "id": "seuil:dette-emergents:inflation_locale",
    "mecanisme": "seuil",
    "nom": "Inflation locale",
@@ -684,6 +874,21 @@
   },
   {
    "jour": "2026-12-16",
+   "id": "theme:organisations-internationales:clubs_puissances",
+   "mecanisme": "attention",
+   "nom": "Clubs de puissances (G7, G20, OCS, BRICS)",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will the G7 become the G8 (or larger) at some point before the end of 2032?",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-16",
    "id": "theme:reseaux-sociaux:proprietaires_ligne",
    "mecanisme": "attention",
    "nom": "Propriétaires et ligne des plateformes",
@@ -699,11 +904,26 @@
   },
   {
    "jour": "2026-12-16",
+   "id": "theme:union-europeenne:sanctions_ue",
+   "mecanisme": "attention",
+   "nom": "Sanctions de l'Union (instrument)",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "If the Israeli invasion of Lebanon continues into 2027, will the EU impose broad-based sanctions on Israel?",
+     "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-16",
    "id": "theme:politique-americaine:eau_fleuves",
    "mecanisme": "attention",
    "nom": "Fleuves et eau (Mississippi, Colorado)",
    "compartiment": null,
-   "questions": 2,
+   "questions": 4,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -714,6 +934,26 @@
      "plateforme": "kalshi",
      "titre": "Colorado gas price tomorrow",
      "cree": "2026-12-17"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Mississippi gas price tomorrow",
+     "cree": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-16",
+   "id": "theme:transport-maritime:droit",
+   "mecanisme": "attention",
+   "nom": "Droit, sanctions et règles",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "If the Israeli invasion of Lebanon continues into 2027, will the EU impose broad-based sanctions on Israel?",
+     "cree": "2026-12-17"
     }
    ]
   },
@@ -723,11 +963,16 @@
    "mecanisme": "seuil",
    "nom": "Banques centrales comme acteurs de puissance",
    "compartiment": "monnaie-pouvoir:banques_centrales_puissance",
-   "questions": 1,
+   "questions": 2,
    "exemples": [
     {
      "plateforme": "kalshi",
      "titre": "HKMA Base Rate after the January Fed decision",
+     "cree": "2026-12-17"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "If the Israeli invasion of Lebanon continues into 2027, will the EU impose broad-based sanctions on Israel?",
      "cree": "2026-12-17"
     }
    ]
@@ -764,6 +1009,106 @@
      "plateforme": "kalshi",
      "titre": "US retail sales in December",
      "cree": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-16",
+   "id": "seuil:inflation-mondiale:salaires",
+   "mecanisme": "seuil",
+   "nom": "Salaires et emploi",
+   "compartiment": "inflation-mondiale:salaires",
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Hong Kong unemployment rate (Oct–Dec)",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Australia unemployment rate in December",
+     "cree": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-16",
+   "id": "seuil:australie:climat_aus",
+   "mecanisme": "seuil",
+   "nom": "Climat extrême (feux, sécheresses, Grande Barrière)",
+   "compartiment": "australie:climat_aus",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Australia unemployment rate in December",
+     "cree": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "moment:2026-12-27:profits_industriels",
+   "mecanisme": "calendrier",
+   "nom": "profits_industriels",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Will the U.S. raise its AI chip export ceiling for China?",
+     "cree": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "moment:2026-12-31:pmi",
+   "mecanisme": "calendrier",
+   "nom": "pmi",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Will the U.S. raise its AI chip export ceiling for China?",
+     "cree": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:inflation-mondiale:salaires",
+   "mecanisme": "seuil",
+   "nom": "Salaires et emploi",
+   "compartiment": "inflation-mondiale:salaires",
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Hong Kong unemployment rate (Oct–Dec)",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Australia unemployment rate in December",
+     "cree": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:australie:climat_aus",
+   "mecanisme": "seuil",
+   "nom": "Climat extrême (feux, sécheresses, Grande Barrière)",
+   "compartiment": "australie:climat_aus",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Australia unemployment rate in December",
+     "cree": "2026-12-18"
     }
    ]
   }
