@@ -198,3 +198,50 @@ def test_fenetre_jusqu_au_deuxieme_pas():
     assert cr.verifier(_rep(vs, ev), R, "2026-11-28") == [4, 5, 6, 5, 4]
     ev = {"debut": "2026-12-08", "fin": "2026-12-08", "genre": "event"}   # au-delà de 1,5 pas : silence
     assert "pas suivant" in cr.lire(_rep(vs, ev), R, "2026-11-28")["motif"]
+
+
+def _q(lb, ub, ol, ou, cs=201, zp=None):
+    from forecasting_tools import NumericQuestion
+    return NumericQuestion(question_text="How many x?", lower_bound=lb, upper_bound=ub, open_lower_bound=ol,
+                           open_upper_bound=ou, cdf_size=cs, zero_point=zp)
+
+
+def test_distribution_directe_egale_au_banc_sur_la_grille():
+    import distribution_directe as dd
+    for vals, q, plaf, cont in (([3, 4, 3, 4, 3, 5, 3, 2, 3, 4], _q(-0.5, 20.5, False, False, 22), None, False),
+                                ([200, 250, 220, 300, 280], _q(0, 1000, False, True), None, False),
+                                ([20, 12, 24, 18, 22], _q(0, 24, False, False), 24.0, True)):
+        F, Fg, *_ = cr.cdf(vals, plaf, cont)
+        c = dd.construire(q, F, Fg, cr.percentiles(vals, plafond=plaf, continu=cont)).get_cdf()
+        assert len(c) == (q.cdf_size or 201)
+        assert max(abs(z.percentile - (F(z.value) if i else 0.0)) for i, z in enumerate(c)) < 0.015
+
+
+def test_distribution_directe_zero_pres_d_une_borne_fermee():
+    """La masse du 0 n'est plus écrasée : elle va au plafond de Metaculus par case quand elle le dépasse."""
+    import distribution_directe as dd
+    vals = [0, 0, 1, 0, 2, 0]
+    F, Fg, *_ = cr.cdf(vals)
+    for q in (_q(0, 50, False, True), _q(0, 300, False, True), _q(-0.5, 100.5, False, True, 102)):
+        c = dd.construire(q, F, Fg, cr.percentiles(vals)).get_cdf()
+        from forecasting_tools.data_models.numeric_report import NumericDefaults as ND
+        cap = ND.get_max_pmf_value(len(c), include_wiggle_room=False)
+        assert c[1].percentile - c[0].percentile >= 0.9 * cap
+
+
+def test_agregation_laisse_passer_la_distribution_directe():
+    import asyncio
+    import distribution_directe as dd
+    from alphabet_bot import AlphabetBot
+    vals = [0, 0, 1, 0, 2, 0]
+    F, Fg, *_ = cr.cdf(vals)
+    q = _q(0, 50, False, True)
+    d = dd.construire(q, F, Fg, cr.percentiles(vals))
+    bot = AlphabetBot.__new__(AlphabetBot)
+    assert asyncio.run(bot._aggregate_predictions([d], q)) is d
+
+
+def test_votes_dissidents_admis():
+    assert not cr.exclue("How many dissenting votes will there be at the December FOMC meeting?")
+    assert not cr.exclue("How many votes against the rate decision will be cast at the FOMC?")
+    assert cr.exclue("How many votes will Smith receive?") and cr.exclue("How many seats will the CDU win?")

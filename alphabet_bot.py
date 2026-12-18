@@ -423,6 +423,22 @@ class AlphabetBot(FallTemplateBot2026):
                              "commentaire": rex.ligne_commentaire(m_)}
             if ombre or ombre_ind:
                 extra = {**(ombre or {}), **(ombre_ind or {})}
+            if f is None and ombre is None and ombre_ind is None:   # 2026-12-18 : comptage par l'historique, voie numérique
+                import comptage_regle as cpr
+                if cpr.est_comptage(question.question_text or ""):
+                    lu = await self._comptage_valeurs(question, research)
+                    extra = {"comptage": lu}            # lecture, citations et motif du silence au journal
+                    if lu["valeurs"]:
+                        import distribution_directe as dd
+                        F_, Fg_, *_ = cpr.cdf(lu["valeurs"], lu["plafond"], lu["continu"])
+                        aff = cpr.percentiles(lu["valeurs"], plafond=lu["plafond"], continu=lu["continu"])
+                        dist = dd.construire(question, F_, Fg_, aff)    # lève si la grille ne passe pas : bot gardé
+                        v = rp.prediction_value
+                        pct = ", ".join(f"P{int(p*100)} {x:,.2f}" for p, x in aff)
+                        rp = ReasonedPrediction(prediction_value=dist, reasoning=(rp.reasoning or "")
+                                                + cpr.ligne_commentaire(lu["valeurs"]) + f" Percentiles: {pct}.")
+                        extra = {"prediction_brute": v.model_dump(mode="json") if hasattr(v, "model_dump") else str(v),
+                                 "comptage": lu}
             if f is not None:
                 v = rp.prediction_value
                 extra = {"prediction_brute": v.model_dump(mode="json") if hasattr(v, "model_dump") else str(v),
@@ -447,7 +463,8 @@ class AlphabetBot(FallTemplateBot2026):
                 rp = ReasonedPrediction(prediction_value=dist, reasoning=(rp.reasoning or "") + texte)
         except Exception as e:      # la fourchette qui échoue ne bloque rien : on garde celle du bot
             logger.warning("fourchette de prix : non appliquée (%s)", type(e).__name__)
-            extra = {}
+            lu_ = extra.get("comptage") if isinstance(extra, dict) else None
+            extra = {"comptage": {**lu_, "motif": f"distribution refusée ({type(e).__name__})"}} if lu_ else {}
         return self._journaliser_autre(question, "numerique", rp, ex, extra)
 
     async def _run_forecast_on_multiple_choice(self, question, research):
@@ -511,6 +528,14 @@ class AlphabetBot(FallTemplateBot2026):
             logger.warning("choix multiple : ancrage 1/N non appliqué (%s)", type(e).__name__)
             rp = brute
         return self._journaliser_autre(question, "choix_multiple", rp, ex, extra)
+
+    async def _aggregate_predictions(self, predictions, question):
+        """Une distribution posée directement sur la grille de la question (distribution_directe.CdfDirecte) et seule
+        passe telle quelle : la repasser par from_question écraserait la masse près d'une borne fermée."""
+        import distribution_directe as dd
+        if len(predictions) == 1 and isinstance(predictions[0], dd.CdfDirecte):
+            return predictions[0]
+        return await super()._aggregate_predictions(predictions, question)
 
     async def _comptage_valeurs(self, question, research: str) -> dict:
         """Lecture du comptage par l'historique : valeurs passées du même compte, extraites par le modèle et vérifiées

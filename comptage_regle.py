@@ -56,8 +56,10 @@ the ones you found."""
 
 # 2026-12-17 (relecture) : la règle se tait sur les comptes de scrutin (sièges, voix, sondages), qui ne se répètent pas
 # à l'identique d'une période à l'autre.
-SCRUTIN = re.compile(r"\b(seats?|votes|vote (?:cast|share)|electoral|elections?|polls?|polling|ballots?|delegates?|"
-                     r"referend(?:um|a|ums))\b", re.I)
+# 2026-12-18 (décision de l'auteur) : les votes dissidents ou contre (« dissenting votes », « votes against ») passent,
+# comme « vote against » ; les voix d'une élection restent exclues.
+SCRUTIN = re.compile(r"\b(seats?|(?<!dissenting )(?<!dissent )votes(?! against)|vote (?:cast|share)|electoral|elections?|"
+                     r"polls?|polling|ballots?|delegates?|referend(?:um|a|ums))\b", re.I)
 
 
 def exclue(titre: str) -> bool:
