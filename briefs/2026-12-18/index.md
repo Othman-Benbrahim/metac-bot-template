@@ -21,3 +21,7 @@
 - [russians-who-took-part-in-the-invasion-of-ukraine-can-no-lon](russians-who-took-part-in-the-invasion-of-ukraine-can-no-lon.md) (telephone/Qwen3-14B-Q4_0)
 - [at-the-largest-prisoner-exchange-of-the-war-in-ukraine-famil](at-the-largest-prisoner-exchange-of-the-war-in-ukraine-famil.md) (telephone/Qwen3-14B-Q4_0)
 - [polands-largest-energy-company-hit-by-major-cyberattack-from](polands-largest-energy-company-hit-by-major-cyberattack-from.md) (telephone/Qwen3-14B-Q4_0)
+- [journalists-found-russian-billionaire-roman-abramovichs-secr](journalists-found-russian-billionaire-roman-abramovichs-secr.md) (telephone/Qwen3-14B-Q4_0)
+- [argentina-receives-first-us-black-hawk-helicopters](argentina-receives-first-us-black-hawk-helicopters.md) (telephone/Qwen3-14B-Q4_0)
+- [argentina-moves-closer-to-sanctions-on-firms-exploiting-falk](argentina-moves-closer-to-sanctions-on-firms-exploiting-falk.md) (telephone/Qwen3-14B-Q4_0)
+- [ancap-to-appeal-ruling-suspending-uruguay-s-offshore-oil-exp](ancap-to-appeal-ruling-suspending-uruguay-s-offshore-oil-exp.md) (telephone/Qwen3-14B-Q4_0)
