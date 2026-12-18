@@ -6,7 +6,6 @@ import sys
 import urllib.robotparser
 
 import httpx
-import openpyxl
 
 UA = "alphabet-situationnel/1.0"
 URL = "https://images.transparencycdn.org/images/CPI2025_Results.xlsx"
@@ -22,12 +21,18 @@ if not ok:
     sys.exit(0)
 r = httpx.get(URL, timeout=60, follow_redirects=True, headers={"User-Agent": UA})
 print("http", r.status_code, "octets", len(r.content))
-wb = openpyxl.load_workbook(io.BytesIO(r.content), data_only=True)
-for ws in wb.worksheets:
-    print("== feuille", repr(ws.title), "dimensions", ws.dimensions, "lignes", ws.max_row, "colonnes", ws.max_column)
+import zipfile
+z = zipfile.ZipFile(io.BytesIO(r.content))
+print("parties :", [n for n in z.namelist() if n.startswith("xl/") and n.count("/") <= 2][:30])
+from python_calamine import CalamineWorkbook
+wb = CalamineWorkbook.from_filelike(io.BytesIO(r.content))
+print("feuilles :", wb.sheet_names)
+for nom in wb.sheet_names:
+    rows = wb.get_sheet_by_name(nom).to_python()
+    print("== feuille", repr(nom), "lignes", len(rows))
     n = 0
-    for row in ws.iter_rows(values_only=True):
-        if any(c is not None for c in row):
+    for row in rows:
+        if any(c not in (None, "") for c in row):
             print([c for c in row[:10]])
             n += 1
         if n >= 6:
