@@ -32,7 +32,7 @@
    "questions": 2,
    "resolues": 2,
    "part_oui": 0.5,
-   "perte_log_bot": 0.3081,
+   "perte_log_bot": 1.7594,
    "franchissent_echeance": 0,
    "exemples": [
     "Will Donald Trump and Vladimir Putin meet in person or talk on the phone before January 1, 2027?",
@@ -53,9 +53,9 @@
   "ue_sanctions_renouvelees_tous_les_six_mois": {
    "relation": "depend_de",
    "questions": 1,
-   "resolues": 0,
-   "part_oui": null,
-   "perte_log_bot": null,
+   "resolues": 1,
+   "part_oui": 1.0,
+   "perte_log_bot": 1.3863,
    "franchissent_echeance": 0,
    "exemples": [
     "Will the EU formally adopt a 22nd package of sanctions against Russia before January 1, 2027?"
