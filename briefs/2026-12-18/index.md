@@ -1,0 +1,18 @@
+# Briefs du 2026-12-18
+
+- [republicains-contournent-le-veto-de-trump-pour-publier-des-d](republicains-contournent-le-veto-de-trump-pour-publier-des-d.md) (mistral/mistral-small-latest)
+- [risques-accrus-d-inondations-en-indonesie-apres-les-feux-de](risques-accrus-d-inondations-en-indonesie-apres-les-feux-de.md) (mistral/mistral-small-latest)
+- [sophie-marceau-soutient-une-metteuse-en-scene-russe-condamne](sophie-marceau-soutient-une-metteuse-en-scene-russe-condamne.md) (mistral/mistral-small-latest)
+- [uruguay-favorable-aux-negociations-commerciales-bresil-canad](uruguay-favorable-aux-negociations-commerciales-bresil-canad.md) (mistral/mistral-small-latest)
+- [discussion-entre-le-pakistan-et-le-royaume-uni-sur-la-select](discussion-entre-le-pakistan-et-le-royaume-uni-sur-la-select.md) (mistral/mistral-small-latest)
+- [liberation-d-une-adolescente-liee-a-une-agression-mortelle-d](liberation-d-une-adolescente-liee-a-une-agression-mortelle-d.md) (gemini/gemini-flash-latest)
+- [proces-bollore-quatre-ans-de-prison-avec-sursis-requis-pour](proces-bollore-quatre-ans-de-prison-avec-sursis-requis-pour.md) (mistral/mistral-small-latest)
+- [api-bank-de-serbie-conteste-son-inclusion-dans-le-22e-paquet](api-bank-de-serbie-conteste-son-inclusion-dans-le-22e-paquet.md) (mistral/mistral-small-latest)
+- [rejet-des-exigences-russes-sur-l-ordre-de-securite-europeen](rejet-des-exigences-russes-sur-l-ordre-de-securite-europeen.md) (mistral/mistral-small-latest)
+- [le-pentagone-attribue-un-contrat-petrolier-a-un-homme-d-affa](le-pentagone-attribue-un-contrat-petrolier-a-un-homme-d-affa.md) (mistral/mistral-small-latest)
+- [vol-de-donnees-personnelles-de-cinq-millions-d-habitants-de](vol-de-donnees-personnelles-de-cinq-millions-d-habitants-de.md) (mistral/mistral-small-latest)
+- [sanctions-europeennes-contre-la-russie-et-desaccords-sur-les](sanctions-europeennes-contre-la-russie-et-desaccords-sur-les.md) (gemini/gemini-flash-latest)
+- [retrospective-2026-des-enjeux-climatiques-et-politiques-dans](retrospective-2026-des-enjeux-climatiques-et-politiques-dans.md) (gemini/gemini-flash-latest)
+- [vers-une-verification-internationale-de-l-intelligence-artif](vers-une-verification-internationale-de-l-intelligence-artif.md) (gemini/gemini-flash-latest)
+- [tensions-en-mer-baltique-liees-a-l-escorte-militaire-de-petr](tensions-en-mer-baltique-liees-a-l-escorte-militaire-de-petr.md) (gemini/gemini-flash-latest)
+- [manifestations-en-tunisie-contre-kais-saied-lors-de-l-annive](manifestations-en-tunisie-contre-kais-saied-lors-de-l-annive.md) (gemini/gemini-flash-latest)
