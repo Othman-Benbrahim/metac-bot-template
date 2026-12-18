@@ -82,36 +82,43 @@ def lire_cpi(texte: str) -> dict[str, tuple[float, int]]:
 
 
 def lire_xlsx_feuille(contenu: bytes, nom: str) -> list[list]:
-    """Lignes d'une feuille d'un classeur .xlsx, par la bibliothèque standard (zip + XML) : chaînes partagées et nombres."""
+    """Lignes d'une feuille d'un classeur .xlsx, par la bibliothèque standard (zip + XML) : chaînes partagées et nombres.
+    Indifférent aux espaces de noms (le fichier de TI est au format « strict », que openpyxl ne lit pas)."""
     import re
     import xml.etree.ElementTree as ET
     import zipfile
-    ns = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main",
-          "r": "http://schemas.openxmlformats.org/officeDocument/2006/relationships",
-          "p": "http://schemas.openxmlformats.org/package/2006/relationships"}
+
+    def loc(x):
+        return x.rsplit("}", 1)[-1]
+
+    def attr(e, nom_):
+        return next((v for k, v in e.attrib.items() if loc(k) == nom_), None)
+
+    def iterloc(e, nom_):
+        return (x for x in e.iter() if loc(x.tag) == nom_)
     z = zipfile.ZipFile(io.BytesIO(contenu))
     wb = ET.fromstring(z.read("xl/workbook.xml"))
-    rid = next(f.get(f"{{{ns['r']}}}id") for f in wb.iter(f"{{{ns['m']}}}sheet") if f.get("name") == nom)
+    rid = next(attr(f, "id") for f in iterloc(wb, "sheet") if f.get("name") == nom)
     rels = ET.fromstring(z.read("xl/_rels/workbook.xml.rels"))
-    cible = next(r.get("Target") for r in rels.iter(f"{{{ns['p']}}}Relationship") if r.get("Id") == rid)
+    cible = next(r.get("Target") for r in iterloc(rels, "Relationship") if r.get("Id") == rid)
     chemin = "xl/" + cible.lstrip("/").removeprefix("xl/")
     partagees = []
     if "xl/sharedStrings.xml" in z.namelist():
-        for si in ET.fromstring(z.read("xl/sharedStrings.xml")).iter(f"{{{ns['m']}}}si"):
-            partagees.append("".join(t.text or "" for t in si.iter(f"{{{ns['m']}}}t")))
+        for si in iterloc(ET.fromstring(z.read("xl/sharedStrings.xml")), "si"):
+            partagees.append("".join(t.text or "" for t in iterloc(si, "t")))
     lignes = []
-    for row in ET.fromstring(z.read(chemin)).iter(f"{{{ns['m']}}}row"):
+    for row in iterloc(ET.fromstring(z.read(chemin)), "row"):
         L = {}
-        for c in row.iter(f"{{{ns['m']}}}c"):
+        for c in iterloc(row, "c"):
             col = re.match(r"[A-Z]+", c.get("r", "A")).group(0)
             k = 0
             for ch in col:
                 k = k * 26 + ord(ch) - 64
-            v = c.find(f"{{{ns['m']}}}v")
+            v = next(iterloc(c, "v"), None)
             if c.get("t") == "s" and v is not None:
                 L[k - 1] = partagees[int(v.text)]
             elif c.get("t") == "inlineStr":
-                L[k - 1] = "".join(t.text or "" for t in c.iter(f"{{{ns['m']}}}t"))
+                L[k - 1] = "".join(t.text or "" for t in iterloc(c, "t"))
             elif v is not None:
                 try:
                     L[k - 1] = float(v.text)
@@ -124,13 +131,14 @@ def lire_xlsx_feuille(contenu: bytes, nom: str) -> list[list]:
 def lire_cpi_ti(contenu: bytes, an: int) -> dict[str, tuple[float, int]]:
     """Feuille « CPI<an> » du fichier de TI : colonnes ISO3 et « CPI <an> score », valeurs reprises telles quelles."""
     L = lire_xlsx_feuille(contenu, f"CPI{an}")
-    i_tete = next(i for i, l in enumerate(L) if "ISO3" in l)
+    i_tete = next(i for i, l in enumerate(L) if "ISO3" in [str(x or "").strip() for x in l])
     tete = [str(x or "").strip() for x in L[i_tete]]
     ii, iv = tete.index("ISO3"), tete.index(f"CPI {an} score")
     out = {}
     for l in L[i_tete + 1:]:
-        if len(l) > max(ii, iv) and isinstance(l[ii], str) and len(l[ii]) == 3 and isinstance(l[iv], float):
-            out[l[ii]] = (l[iv], an)
+        a3 = str(l[ii] or "").strip() if len(l) > max(ii, iv) else ""
+        if len(a3) == 3 and isinstance(l[iv], float):
+            out[a3] = (l[iv], an)
     return out
 
 
@@ -192,7 +200,7 @@ def principal() -> int:
             else:
                 print(f"robots.txt refuse : {u}")
         except Exception as e:
-            print(f"CPI {an_ti} direct indisponible ({type(e).__name__}) : Our World in Data seul")
+            print(f"CPI {an_ti} direct indisponible ({type(e).__name__} {str(e)[:120]}) : Our World in Data seul")
     if min(len(t) for t in wgi.values()) < 150 or len(cpi) < 150:
         print(f"trop peu de pays (WGI {[len(t) for t in wgi.values()]}, CPI {len(cpi)}) : rien d'écrit")
         return 1

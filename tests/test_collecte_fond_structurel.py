@@ -52,3 +52,24 @@ def test_lire_cpi_ti_et_fusion():
     ti = cf.lire_cpi_ti(b.getvalue(), 2025)
     assert ti == {"DNK": (89.0, 2025)}
     assert cf.fusionner_cpi({"DNK": (90.0, 2024), "FRA": (67.0, 2024)}, ti) == {"DNK": (89.0, 2025), "FRA": (67.0, 2024)}
+
+
+def test_lire_xlsx_format_strict():
+    import io
+    import zipfile
+
+    import collecte_fond_structurel as cf
+    M = "http://purl.oclc.org/ooxml/spreadsheetml/main"
+    R = "http://purl.oclc.org/ooxml/officeDocument/relationships"
+    b = io.BytesIO()
+    with zipfile.ZipFile(b, "w") as z:
+        z.writestr("xl/workbook.xml", f'<workbook xmlns="{M}" xmlns:r="{R}"><sheets><sheet name="CPI2025" sheetId="1" '
+                                      'r:id="rId7"/></sheets></workbook>')
+        z.writestr("xl/_rels/workbook.xml.rels", '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/'
+                                                 'relationships"><Relationship Id="rId7" Target="/xl/worksheets/s1.xml" '
+                                                 'Type="x"/></Relationships>')
+        z.writestr("xl/worksheets/s1.xml", f'<worksheet xmlns="{M}"><sheetData><row r="3"><c r="B3" t="inlineStr"><is><t>'
+                                           'ISO3 </t></is></c><c r="D3" t="inlineStr"><is><t>CPI 2025 score</t></is></c>'
+                                           '</row><row r="4"><c r="B4" t="inlineStr"><is><t>FIN</t></is></c><c r="D4">'
+                                           '<v>88</v></c></row></sheetData></worksheet>')
+    assert cf.lire_cpi_ti(b.getvalue(), 2025) == {"FIN": (88.0, 2025)}
