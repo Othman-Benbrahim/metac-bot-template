@@ -16,3 +16,8 @@
 - [vers-une-verification-internationale-de-l-intelligence-artif](vers-une-verification-internationale-de-l-intelligence-artif.md) (gemini/gemini-flash-latest)
 - [tensions-en-mer-baltique-liees-a-l-escorte-militaire-de-petr](tensions-en-mer-baltique-liees-a-l-escorte-militaire-de-petr.md) (gemini/gemini-flash-latest)
 - [manifestations-en-tunisie-contre-kais-saied-lors-de-l-annive](manifestations-en-tunisie-contre-kais-saied-lors-de-l-annive.md) (gemini/gemini-flash-latest)
+- [why-howard-lutnick-is-testifying-to-us-congress-about-nvidia](why-howard-lutnick-is-testifying-to-us-congress-about-nvidia.md) (telephone/Qwen3-14B-Q4_0)
+- [us-lawmakers-vote-to-ban-chinese-car-imports-pending-trumps](us-lawmakers-vote-to-ban-chinese-car-imports-pending-trumps.md) (telephone/Qwen3-14B-Q4_0)
+- [russians-who-took-part-in-the-invasion-of-ukraine-can-no-lon](russians-who-took-part-in-the-invasion-of-ukraine-can-no-lon.md) (telephone/Qwen3-14B-Q4_0)
+- [at-the-largest-prisoner-exchange-of-the-war-in-ukraine-famil](at-the-largest-prisoner-exchange-of-the-war-in-ukraine-famil.md) (telephone/Qwen3-14B-Q4_0)
+- [polands-largest-energy-company-hit-by-major-cyberattack-from](polands-largest-energy-company-hit-by-major-cyberattack-from.md) (telephone/Qwen3-14B-Q4_0)
