@@ -36,8 +36,40 @@ SERIES = [  # (motif du titre, série FRED, transformation)
 
 
 _US = _re.compile(r"\b(u\.?s\.?|united states|american|bls)\b", _re.I)
+# 2026-12-18 : les titres « University of Michigan » sans « US » ne passent pas ce filtre (UMCSENT ne s'est jamais
+# déclenché) ; le réactiver est une décision de l'auteur (registre, « reste »).
+# 2026-12-18 (titres pièges) : une sous-population, un autre indice ou une statistique sur l'année n'est pas la série
+_PAS_LA_SERIE = _re.compile(r"\b(u-?[1245]|u-?6|cpi-w|wage earners|shelter|super[- ]?core|for (food|energy|gasoline|services|goods|rent)|"
+                            r"california|texas|new york|florida|illinois|ohio|michigan unemployment|youth|teens?|teenage|black|white|hispanic|latino|asian|women|men|female|male|"
+                            r"veterans?|college|graduates?|disabilit\w*|current conditions|expectations?|average|mean|"
+                            r"highest|lowest|peak|maximum|minimum|change in)\b|(?<!united )\bstates?\b", _re.I)
 _AILLEURS = _re.compile(r"\b(tokyo|japan\w*|euro\w*|uk|britain|british|china|chinese|canada|canadian|germany|german|"
                         r"france|french|india\w*|brazil\w*|mexic\w*|korea\w*|australia\w*|turkey|turkish|argentin\w*)\b", _re.I)
+
+
+def serie_publication(titre: str) -> str | None:
+    """Série FRED nommée par une question américaine sans autre pays, ou None."""
+    if not _US.search(titre or "") or _AILLEURS.search(titre or "") or _PAS_LA_SERIE.search(titre or ""):
+        return None
+    for rx, serie, _tr in SERIES:
+        if rx.search(titre or ""):
+            return serie
+    return None
+
+
+_MOIS_PUB = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
+                                          "september", "october", "november", "december"], 1)}
+_MOIS_PUB_RX = _re.compile(r"\b(" + "|".join(_MOIS_PUB) + r")\s+(20\d\d)\b", _re.I)
+
+
+def mois_suivant_demande(titre: str, pts: list[tuple[str, float]]) -> bool:
+    """2026-12-18 (titres pièges) : la brique ne sait que la PROCHAINE publication (h = 1). Si le titre nomme un mois,
+    ce doit être le mois qui suit la dernière valeur connue ; sans mois nommé, on garde la prochaine publication."""
+    ms = _MOIS_PUB_RX.findall(titre or "")
+    if not ms:
+        return True
+    a, mo = int(pts[-1][0][:4]), int(pts[-1][0][5:7])
+    return (a + mo // 12, mo % 12 + 1) in {(int(y), _MOIS_PUB[n.lower()]) for n, y in ms}
 
 
 def fourchette_publication(titre: str) -> dict | None:
@@ -46,16 +78,13 @@ def fourchette_publication(titre: str) -> dict | None:
     t_ = fourchette_tokyo(titre)
     if t_ is not None:
         return t_
-    if not _US.search(titre or "") or _AILLEURS.search(titre or ""):
+    serie = serie_publication(titre)
+    if serie is None or not _FRED.exists():
         return None
-    for rx, serie, tr in SERIES:
-        if rx.search(titre or ""):
-            break
-    else:
-        return None
-    if not _FRED.exists():
-        return None
+    tr = next(t for _, s, t in SERIES if s == serie)
     pts = sorted((r["jour"], float(r["valeur"])) for r in _csv.DictReader(_FRED.open(encoding="utf-8")) if r["serie"] == serie)
+    if not pts or not mois_suivant_demande(titre, pts):
+        return None
     x = [v for _, v in pts]
     if tr == "glissement":
         x = [100 * (x[i] / x[i - 12] - 1) for i in range(12, len(x))]

@@ -39,8 +39,31 @@ _INFO_PUBLIEE = re.compile(
     r"\bcompany (expects|projects|forecasts)\b", re.I)
 
 
+# 2026-12-18 (titres pièges, tests/test_titres_pieges.py) : le modèle prévoit le chiffre d'affaires TOTAL d'un trimestre ;
+# un segment, une région, une croissance, l'année entière ou une recette publique n'en sont pas.
+_PAS_TOTAL = re.compile(
+    r"\b(growth|grow|percent(age)?|year[- ]over[- ]year|yoy|annual\w*|full[- ]year|fiscal year|calendar year|yearly|"
+    r"run[- ]rate|annuali[sz]ed|segment|division|data cent(er|re)|iphone|ipad|mac|wearables|services|cloud|aws|azure|"
+    r"advertising|ads?|subscriptions?|gaming|automotive|energy|china|greater china|europe|americas|international|"
+    r"(revenue|sales) targets?|fees?|tax(es)?|tariffs?|guidance|consensus|beat|miss|exceed\w*|deferred|per share|"
+    r"trailing|ttm|twelve[- ]months?|cumulative|first (three|nine|six)|nine months|six months|first half|second half|h[12]|"
+    r"net income|profit|margin|earnings per share|earnings (growth|beat|miss)|on revenue|visualization|parks|experiences|products)\b|%|"
+    r"\brevenue (from|in) (?!q[1-4]\b|its\b|fiscal\b|fy|the (first|second|third|fourth|quarter|three|fiscal)\b|20\d\d\b)",
+    re.I)
+_TRIMESTRE = re.compile(r"\b(q[1-4]|quarter\w*|three months|first reported|next reported|reported revenues?)\b", re.I)
+_ANNEE_SEULE = re.compile(r"\b(in|for|during)\s+(fy\s?)?20\d\d\b|\b20\d\d\s+(revenue|net sales|total sales)", re.I)
+# noms de sociétés qui sont aussi des mots courants : comptés seulement avec la majuscule du titre
+_NOMS_COMMUNS = {"target": "Target", "visa": "Visa", "oracle": "Oracle", "intel": "Intel", "deere": "Deere",
+                 "colgate": "Colgate", "apple": "Apple", "amazon": "Amazon", "meta platforms": "Meta Platforms"}
+
+
 def entreprise(titre: str) -> str | None:
-    if not _REVENU.search(titre or ""):
+    t0 = titre or ""
+    # précisions entre parenthèses et « including … » ne changent pas la grandeur demandée
+    t1 = re.sub(r"\b(including|incl\.)\b.*", " ", re.sub(r"\([^()]*\)", " ", t0), flags=re.I)
+    if not _REVENU.search(t0) or _PAS_TOTAL.search(t1):
+        return None
+    if _ANNEE_SEULE.search(t0) and not _TRIMESTRE.search(t0):
         return None
     m = re.search(r"\(([A-Z]{1,5})\)", titre or "")
     tickers = set(NOMS.values())
@@ -49,6 +72,8 @@ def entreprise(titre: str) -> str | None:
     bas = (titre or "").lower()
     for nom, t in sorted(NOMS.items(), key=lambda x: -len(x[0])):
         if re.search(r"(?<![a-z])" + re.escape(nom) + r"(?![a-z])", bas):
+            if nom in _NOMS_COMMUNS and not re.search(r"(?<![A-Za-z])" + re.escape(_NOMS_COMMUNS[nom]) + r"(?![a-z])", t0):
+                continue
             return t
     return None
 

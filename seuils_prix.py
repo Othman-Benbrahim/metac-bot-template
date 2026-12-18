@@ -16,13 +16,13 @@ from pathlib import Path
 
 FRED = Path("registre") / "fred.csv"
 ACTIFS = {  # motif du titre → (série FRED, jours de cotation par an)
-    "CBBTCUSD": (re.compile(r"\b(bitcoin|btc)\b", re.I), 365),
-    "CBETHUSD": (re.compile(r"\b(ethereum|ether|eth)\b", re.I), 365),
+    "CBBTCUSD": (re.compile(r"(?<!wrapped )\b(bitcoin|btc)\b(?![\s-]*(cash|sv|gold|dominance|etfs?|gas)\b)", re.I), 365),
+    "CBETHUSD": (re.compile(r"(?<!wrapped )\b(ethereum|ether|eth)\b(?![\s-]*(classic|gas|etfs?)\b)", re.I), 365),
     "DCOILBRENTEU": (re.compile(r"\bbrent\b", re.I), 252),
     # 0.10.523 (avenant seuils-de-prix-wti.md) : WTI au comptant (EIA via FRED) ; « Crude Oil (CL) » = contrat NYMEX sur le WTI
     "DCOILWTICO": (re.compile(r"\bwti\b|\bcrude oil \(cl\)", re.I), 252),
-    "NASDAQCOM": (re.compile(r"\bnasdaq\b(?!\s*(ticker|:|-?listed))(?!.{0,40}\bper share\b)", re.I), 252),
-    "SP500": (re.compile(r"\b(s&p ?500|spx)\b", re.I), 252),
+    "NASDAQCOM": (re.compile(r"\bnasdaq\b(?!\s*(ticker|:|-?listed|-?\s*100\b))(?!.{0,40}\bper share\b)", re.I), 252),
+    "SP500": (re.compile(r"\b(s&p ?500|spx)\b(?!\s*(equal|equal-weight|ew)\b)", re.I), 252),
     "DJIA": (re.compile(r"\bdow jones\b|\bdjia\b", re.I), 252),
 }
 # 0.10.400 : actions, cours lus à la demande chez Twelve Data (collecte_actions.cours), jamais écrits dans le dépôt.
@@ -474,7 +474,12 @@ FAMILLE_FOURCHETTES |= set(ACTIONS)
 # Futures total price returns exceed S&P 500 Futures… » était reconnue comme S&P 500 ; seule l'absence de date
 # lisible l'avait empêchée de servir).
 NON_NIVEAU = re.compile(r"\b(price returns?|total returns?|returns? (exceed|over|versus|vs)|exceed\w*|outperform\w*|"
-                        r"underperform\w*|ratio|spread|percent(age)? change|volatility|relative to)\b|% change", re.I)
+                        r"underperform\w*|ratio|spread|percent(age)? change|volatility|relative to|"
+                        # 2026-12-18 (titres pièges) : moyenne, extrême ou variation sur une période ne sont pas un niveau
+                        r"average|mean|highest|lowest|peak|max|maximum|min|minimum|intraday|changes? (in|of)|"
+                        r"(price|weekly|daily|monthly|yearly|annual|net) changes?|rises?|falls?(?!\s+20\d\d)|gains?|loss(es)?|"
+                        r"drawdowns?)\b|% change",
+                        re.I)
 
 
 def fourchette_eligible(titre: str) -> str | None:

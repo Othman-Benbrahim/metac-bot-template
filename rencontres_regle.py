@@ -85,6 +85,14 @@ def pays_du_titre(titre: str) -> tuple[str, ...] | None:
         return None
     if not re.search(r"\b(meet|meeting|summit|trilateral)\b", t) or re.search(r"\bnot meet\b", t):
         return None
+    # 2026-12-18 (titres pièges) : négation ou annulation (la probabilité serait inversée), lieu imposé (COLT compte les
+    # rencontres où qu'elles aient lieu)
+    if re.search(r"\b(fail\w* to|refus\w*|declin\w* to|cancel\w*|postpon\w*|called off|call off|without meeting|"
+                 r"never meet|no meeting|not hold|delay\w*|scrap\w*)\b|\b(in|at) (the )?(white house|oval office|kremlin|mar-a-lago|camp david)\b", t):
+        return None
+    if re.search(r"\s(?i:in|at)\s+(?!(?i:person|january|february|march|april|may|june|july|august|september|october|"
+                 r"november|december|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec|q[1-4]|any|least|some|all|most|the)\b)[A-Z][A-Za-z]", titre or ""):
+        return None
     # Hors domaine (correction du 2026-11-26) : COLT ne compte que les rencontres en personne ; une question qui accepte
     # aussi un appel ou un échange à distance (« meet in person or talk on the phone ») n'est pas mesurée par cette
     # brique. Cas d'origine : Trump–Putin, Metaculus 46751, mesuré à 0,049 alors que les appels sont fréquents.

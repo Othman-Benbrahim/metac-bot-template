@@ -57,6 +57,17 @@ from pathlib import Path as _Path
 
 ROUGEOLE = _Path("registre") / "rougeole-cdc.csv"
 MOTIF_ROUGEOLE = _re.compile(r"\bmeasles\b.*\b(cdc|confirmed)\b|\b(cdc|confirmed)\b.*\bmeasles\b", _re.I)
+# 2026-12-18 (titres pièges) : le total CDC des cas aux États-Unis, pas un autre pays, un État, des décès ou des foyers
+_CDC_OU_US = _re.compile(r"\b(cdc|centers for disease control|u\.?s\.?|united states|american|nationwide)\b", _re.I)
+_PAS_TOTAL_ROUGEOLE = _re.compile(r"\b(deaths?|died|fatalit\w*|outbreaks?|hospitali\w*|counties|county|unvaccinated|vaccinated|children|kids|"
+                                  r"new (cases|confirmed|measles)|weekly cases|(?-i:WHO)|world health|"
+                                  r"alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|"
+                                  r"idaho|illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|"
+                                  r"minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire|new jersey|new york|"
+                                  r"north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|"
+                                  r"south dakota|tennessee|utah|vermont|virginia|washington state|west virginia|wisconsin|wyoming|"
+                                  r"canada|canadian|mexic\w*|europe\w*|uk|england|texas|dshs|new mexico|ontario|alberta|"
+                                  r"province\w*)\b|\b(how many|number of|which)\s+(u\.?s\.?\s+)?states\b", _re.I)
 
 
 def totaux_hebdomadaires(f: _Path | None = None) -> list[tuple[str, float]]:
@@ -66,13 +77,26 @@ def totaux_hebdomadaires(f: _Path | None = None) -> list[tuple[str, float]]:
     return sorted((x["jour"], float(x["total"])) for x in _csv.DictReader(f.open(encoding="utf-8")))
 
 
+def est_total_rougeole(titre: str) -> bool:
+    t = titre or ""
+    t1 = _re.sub(r"\b(including|incl\.)\b.*", " ", _re.sub(r"\([^()]*\)", " ", t), flags=_re.I)
+    return bool(MOTIF_ROUGEOLE.search(t) and _CDC_OU_US.search(t) and not _PAS_TOTAL_ROUGEOLE.search(t1))
+
+
+def annee_compatible(titre: str, jour_total: str) -> bool:
+    """Le total CDC repart de zéro chaque année : une année nommée (« for 2027 », « in 2027 ») doit être celle du dernier
+    total connu."""
+    ans = {int(a) for a in _re.findall(r"\b(?:for|in|during|of)\s+(20\d\d)\b", titre or "", _re.I)}
+    return not ans or int(jour_total[:4]) in ans
+
+
 def fourchette_rougeole(titre: str, jour: str, fin: str | None) -> dict | None:
     """Percentiles du total CDC de rougeole à l'échéance (version 1). None tant qu'il n'y a pas 9 relevés hebdomadaires
     consécutifs (8 incidences), ou si la question n'est pas une question de total CDC."""
-    if not MOTIF_ROUGEOLE.search(titre or "") or not fin:
+    if not est_total_rougeole(titre) or not fin:
         return None
     t = [(j, v) for j, v in totaux_hebdomadaires() if j < jour]
-    if len(t) < 9:
+    if len(t) < 9 or not annee_compatible(titre, t[-1][0]):
         return None
     t = t[-57:]
     # relevés hebdomadaires seulement (écart de 6 à 8 jours), sinon on ne calcule pas
