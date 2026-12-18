@@ -1,22 +1,22 @@
 {
- "calcule_le": "2026-12-17T10:29Z",
- "autopsies": 36,
+ "calcule_le": "2026-12-18T10:30Z",
+ "autopsies": 38,
  "causes": {
   "pas_de_mise_a_jour": {
    "n": 5,
    "gain_moyen": -4.3
   },
   "mauvaise_lecture": {
-   "n": 7,
-   "gain_moyen": 3.8
+   "n": 8,
+   "gain_moyen": -15.6
   },
   "bonne_prevision": {
    "n": 20,
-   "gain_moyen": 15.1
+   "gain_moyen": 8.6
   },
   "decision_programmee_negligee": {
-   "n": 1,
-   "gain_moyen": 83.1
+   "n": 2,
+   "gain_moyen": 88.9
   },
   "information_manquante": {
    "n": 3,
@@ -24,10 +24,10 @@
   }
  },
  "types_de_pistes": {
-  "recherche": 36,
-  "calibration": 36,
+  "recherche": 38,
+  "calibration": 38,
   "autre": 12,
-  "lecture": 20,
+  "lecture": 22,
   "question": 3
  },
  "lecture": "Descriptif. Une piste n'est testée (préenregistrée) que si elle revient sur plusieurs questions ; « malchance » et « bonne_prevision » ne demandent aucun changement ; « malchance » n'est admise que si aucun mécanisme n'a lâché (contrôlé par le code depuis le 2026-12-12)."
