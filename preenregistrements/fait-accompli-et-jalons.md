@@ -1,5 +1,5 @@
 # Deux règles communes pour les questions oui/non « avant telle date » : le fait accompli et les jalons datés
-(PROJET de préenregistrement, 2026-12-18 — à valider par l'auteur avant toute collecte et tout calcul)
+(préenregistrement, 2026-12-18 ; validé par l'auteur le 2026-12-18 à 5 h 04, « Je valide », avant toute collecte et tout calcul)
 
 Origine : diagnostic du 17/12 (pertes du tournoi) et consigne de l'auteur : « il ne suffit pas de calibrer, il faut
 trouver des solutions », corriger par des règles communes et non question par question. Mesuré hors de Metaculus
