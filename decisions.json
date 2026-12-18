@@ -48,7 +48,7 @@
    "source": "preenregistrements/dossiers-possibles.md (validé à 16 h 43)",
    "etat": "en_cours",
    "fait": "n°1 dossiers mécaniques gardés 30 jours (privé) et recherche par mots-clés ; n°1+n°2 banc quotidien sur Manifold (A Gemini, B Gemini + dossiers, C taux de base), issues seules relevées ; n°3 trois angles morts par jour envoyés à la découverte de sources, modèle gratuit seul ; état du banc affiché sur la page des questions possibles",
-   "reste": "verdict n°1 à 100 questions résolues (dossier dans le bot si B gagne, avec relecture indépendante) ; verdict n°2 à 50 (taux de base dans le dossier si C gagne)"
+   "reste": "verdict n°1 à 100 questions résolues (dossier dans le bot si B gagne, avec relecture indépendante) ; verdict n°2 à 50 (taux de base dans le dossier si C gagne) ; 18/12 : constat : le banc des dossiers n'a scellé qu'1 prévision depuis le 13/12 (rapprochement douteux : élection canadienne ↔ Réserve fédérale) ; diagnostic serveur lancé, à lire"
   },
   {
    "date": "2026-12-13",
@@ -327,8 +327,8 @@
    "sujet": "Fond structurel des pays dans l'atlas : gouvernance (WGI) et corruption perçue (CPI)",
    "source": "accord de l'auteur, 16/12 à 11 h 18 (« Allez on le fait »), après lecture de la cartographie des risques d'ExMergere",
    "etat": "en_cours",
-   "fait": "collecte_fond_structurel.py (WGI révision 2025, six scores 0-100, API Banque mondiale ; CPI de Transparency International via Our World in Data ; CC BY 4.0 ; robots.txt respecté ; aucune pondération maison, gouvernance = moyenne simple des six scores si les six sont publiés) → registre/fond-structurel.json ; tâche mensuelle (le 3, 22 h 17) ; rythme 31 j dans sante_collectes ; tests. Atlas (lecteur-local) : thème « Fond structurel », couches Gouvernance et Corruption perçue, lignes dans la fiche pays, sources citées ; premier lancement 16/12 réussi au deuxième essai : 208 pays (WGI 205 et plus, CPI 181)",
-   "reste": "vérifier l'affichage dans l'atlas après la reconstruction ; contexte seulement, jamais d'entrée du bot sans banc préenregistré ; CPI 2025 : le fichier direct de TI (images.transparencycdn.org, licence CC BY-ND 4.0) est INTERDIT par son robots.txt pour notre robot ; on attend la mise à jour d'Our World in Data (incident du 18/12 : la sonde a téléchargé le fichier une fois avant de tenir compte du refus ; sonde retirée, rien gardé)"
+   "fait": "collecte_fond_structurel.py (WGI révision 2025, six scores 0-100, API Banque mondiale ; CPI de Transparency International via Our World in Data ; CC BY 4.0 ; robots.txt respecté ; aucune pondération maison, gouvernance = moyenne simple des six scores si les six sont publiés) → registre/fond-structurel.json ; tâche mensuelle (le 3, 22 h 17) ; rythme 31 j dans sante_collectes ; tests. Atlas (lecteur-local) : thème « Fond structurel », couches Gouvernance et Corruption perçue, lignes dans la fiche pays, sources citées ; premier lancement 16/12 réussi au deuxième essai : 208 pays (WGI 205 et plus, CPI 181) ; 18/12 : affichage vérifié dans l'atlas reconstruit (thème Fond structurel, couches Gouvernance et Corruption perçue, aucune erreur de page)",
+   "reste": "contexte seulement, jamais d'entrée du bot sans banc préenregistré ; CPI 2025 : le fichier direct de TI (images.transparencycdn.org, licence CC BY-ND 4.0) est INTERDIT par son robots.txt pour notre robot ; on attend la mise à jour d'Our World in Data (incident du 18/12 : la sonde a téléchargé le fichier une fois avant de tenir compte du refus ; sonde retirée, rien gardé)"
   },
   {
    "date": "2026-12-16",
