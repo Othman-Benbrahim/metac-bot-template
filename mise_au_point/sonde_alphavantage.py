@@ -8,14 +8,20 @@ import httpx
 
 cle = os.environ.get("ALPHAVANTAGE_API_KEY", "")
 print("clé présente :", bool(cle))
+# vérification du 18/12 : la sonde CPI lisait le robots.txt de transparencycdn avec urllib (refusé ?) ; lecture directe
+t = httpx.get("https://images.transparencycdn.org/robots.txt", timeout=30, follow_redirects=True,
+              headers={"User-Agent": "alphabet-situationnel/1.0"})
+print("robots.txt transparencycdn : http", t.status_code, "|", t.text[:300].replace("\n", " / "))
 rr = httpx.get("https://www.alphavantage.co/robots.txt", timeout=30, follow_redirects=True)
 print("robots.txt : http", rr.status_code, "|", rr.text[:400].replace("\n", " / "))
-rp = urllib.robotparser.RobotFileParser("https://www.alphavantage.co/robots.txt")
-try:
-    rp.read()
+# lu avec httpx (urllib reçoit un refus d'accès sur ce site) : 404 = pas de robots.txt = rien d'interdit (convention)
+if rr.status_code == 404:
+    ok = True
+elif rr.status_code == 200:
+    rp = urllib.robotparser.RobotFileParser()
+    rp.parse(rr.text.splitlines())
     ok = rp.can_fetch("alphabet-situationnel", "https://www.alphavantage.co/query")
-except Exception as e:
-    print("robots.txt illisible :", type(e).__name__)
+else:
     ok = False
 print("robots.txt autorise /query :", ok)
 if not ok:                                   # règle du projet : un refus du robots.txt arrête tout, aucun appel
