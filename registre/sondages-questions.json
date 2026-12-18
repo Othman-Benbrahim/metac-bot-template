@@ -6,11 +6,11 @@
    "statut": "introuvable",
    "essais": [
     [
-     "Democratic Republic of the Congo",
+     "2024 Russian presidential election",
      "page refusée"
     ],
     [
-     "2024 Russian presidential election",
+     "Democratic Republic of the Congo",
      "page refusée"
     ],
     [
@@ -24,6 +24,10 @@
     [
      "List of heads of the executive by approval rating",
      "page refusée"
+    ],
+    [
+     "2026 Republic of the Congo presidential election",
+     "aucun tableau lisible (HTTP 200)"
     ]
    ]
   },
@@ -205,7 +209,7 @@
    "statut": "introuvable",
    "essais": [
     [
-     "Opinion polling for the 2027 French presidential election",
+     "Opinion polling for the 2026 Brazilian presidential election",
      "page refusée"
     ],
     [
@@ -213,15 +217,15 @@
      "page refusée"
     ],
     [
-     "Opinion polling for the 2026 Brazilian presidential election",
+     "Opinion polling for the 2027 French presidential election",
+     "page refusée"
+    ],
+    [
+     "Opinion polling for the 2026 Portuguese presidential election",
      "page refusée"
     ],
     [
      "Opinion polling for United States presidential elections",
-     "page refusée"
-    ],
-    [
-     "Opinion polling for the 2028 Philippine presidential election",
      "page refusée"
     ],
     [
@@ -373,11 +377,11 @@
    "statut": "introuvable",
    "essais": [
     [
-     "2026 Colombian presidential election",
+     "2026 United States elections",
      "page refusée"
     ],
     [
-     "2026 United States elections",
+     "2026 Colombian presidential election",
      "page refusée"
     ],
     [
@@ -596,96 +600,33 @@
   },
   "polymarket:0x112fc8452dde2a783a2dc139bae65454a317532858336b61ad6744d63b1bb569": {
    "election": "next Russian parliamentary election",
-   "statut": "ok",
-   "source": "wikipedia",
-   "page": "Opinion polling for the 2026 Russian legislative election",
-   "sujet": "the Liberal Democratic Party of Russia (LDPR)",
-   "colonne_sujet": "LDPR",
-   "jeu": "2026-08-02",
-   "moyennes": {
-    "UR": {
-     "moyenne": 41.6,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "CPRF": {
-     "moyenne": 8.8,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "LDPR": {
-     "moyenne": 9.4,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "SRZP": {
-     "moyenne": 3.4,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "NP": {
-     "moyenne": 2.6,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "RPPSJ": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "Yabloko": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "CR": {
-     "moyenne": 0.2,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "Greens": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "Rodina": {
-     "moyenne": 0.2,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "RPFJ": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "GA": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "PG": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "CP": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    }
-   },
-   "relecture_lead": {
-    "lignes_verifiees": 52,
-    "accord": 1.0
-   },
-   "relecture_wikitexte": {
-    "colonne": "LDPR",
-    "moyenne": 9.4,
-    "n": 5,
-    "ecart_points": 0.0
-   },
-   "alertes": [],
-   "verification": "confirme_lead"
+   "statut": "introuvable",
+   "essais": [
+    [
+     "Opinion polling on Scottish independence",
+     "page refusée"
+    ],
+    [
+     "Opinion polling for the 2025 Canadian federal election",
+     "page refusée"
+    ],
+    [
+     "2024 Russian presidential election",
+     "page refusée"
+    ],
+    [
+     "2024 Indian general election",
+     "page refusée"
+    ],
+    [
+     "Nationwide opinion polling for the 2020 Democratic Party presidential primaries",
+     "page refusée"
+    ],
+    [
+     "Next Moldovan parliamentary election",
+     "page refusée"
+    ]
+   ]
   },
   "polymarket:0x1572a7888f388ba02102e118f7829cf151f5e961d63e8ed9be8ce55d882512a4": {
    "election": "2026 Tocantins Senate election",
@@ -1304,96 +1245,33 @@
   },
   "polymarket:0x502a94e5c525766d5ee7f16c6568131ba1b2cbadb69c703af05a6ef00336ed64": {
    "election": "next Russian parliamentary election",
-   "statut": "ok",
-   "source": "wikipedia",
-   "page": "Opinion polling for the 2026 Russian legislative election",
-   "sujet": "United Russia (ER)",
-   "colonne_sujet": "UR",
-   "jeu": "2026-04-12",
-   "moyennes": {
-    "UR": {
-     "moyenne": 44.6,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "CPRF": {
-     "moyenne": 9.2,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "LDPR": {
-     "moyenne": 8.8,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "SRZP": {
-     "moyenne": 3.4,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "NP": {
-     "moyenne": 2.6,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "RPPSJ": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "Yabloko": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "CR": {
-     "moyenne": 0.6,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "Greens": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "Rodina": {
-     "moyenne": 0.2,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "RPFJ": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "GA": {
-     "moyenne": 0.2,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "PG": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "CP": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    }
-   },
-   "relecture_lead": {
-    "lignes_verifiees": 52,
-    "accord": 1.0
-   },
-   "relecture_wikitexte": {
-    "colonne": "UR",
-    "moyenne": 44.6,
-    "n": 5,
-    "ecart_points": 0.0
-   },
-   "alertes": [],
-   "verification": "confirme_lead"
+   "statut": "introuvable",
+   "essais": [
+    [
+     "Opinion polling on Scottish independence",
+     "page refusée"
+    ],
+    [
+     "Opinion polling for the 2025 Canadian federal election",
+     "page refusée"
+    ],
+    [
+     "2024 Russian presidential election",
+     "page refusée"
+    ],
+    [
+     "2024 Indian general election",
+     "page refusée"
+    ],
+    [
+     "Nationwide opinion polling for the 2020 Democratic Party presidential primaries",
+     "page refusée"
+    ],
+    [
+     "Next Moldovan parliamentary election",
+     "page refusée"
+    ]
+   ]
   },
   "polymarket:0x521d35b8e294b0e0560063a9ed113cef947281fc4d3fea796f1bfb517e68b795": {
    "election": "2026 Arizona Governor Republican primary",
@@ -1433,11 +1311,11 @@
    "statut": "introuvable",
    "essais": [
     [
-     "2024 Russian presidential election",
+     "Next Libyan presidential election",
      "page refusée"
     ],
     [
-     "Next Libyan presidential election",
+     "2024 Russian presidential election",
      "page refusée"
     ],
     [
@@ -1449,7 +1327,7 @@
      "page refusée"
     ],
     [
-     "2008 Spanish general election",
+     "Sharren Haskel",
      "page refusée"
     ],
     [
@@ -1460,96 +1338,33 @@
   },
   "polymarket:0x5b14589f33d6496a9e235856d2a4d1b82f50cd36006ebcdef44bcbf9915a643a": {
    "election": "next Russian parliamentary election",
-   "statut": "ok",
-   "source": "wikipedia",
-   "page": "Opinion polling for the 2026 Russian legislative election",
-   "sujet": "United Russia (ER)",
-   "colonne_sujet": "UR",
-   "jeu": "2026-08-02",
-   "moyennes": {
-    "UR": {
-     "moyenne": 41.6,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "CPRF": {
-     "moyenne": 8.8,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "LDPR": {
-     "moyenne": 9.4,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "SRZP": {
-     "moyenne": 3.4,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "NP": {
-     "moyenne": 2.6,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "RPPSJ": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "Yabloko": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "CR": {
-     "moyenne": 0.2,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "Greens": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "Rodina": {
-     "moyenne": 0.2,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "RPFJ": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "GA": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "PG": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "CP": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    }
-   },
-   "relecture_lead": {
-    "lignes_verifiees": 52,
-    "accord": 1.0
-   },
-   "relecture_wikitexte": {
-    "colonne": "UR",
-    "moyenne": 41.6,
-    "n": 5,
-    "ecart_points": 0.0
-   },
-   "alertes": [],
-   "verification": "confirme_lead"
+   "statut": "introuvable",
+   "essais": [
+    [
+     "Opinion polling on Scottish independence",
+     "page refusée"
+    ],
+    [
+     "Opinion polling for the 2025 Canadian federal election",
+     "page refusée"
+    ],
+    [
+     "2024 Russian presidential election",
+     "page refusée"
+    ],
+    [
+     "2024 Indian general election",
+     "page refusée"
+    ],
+    [
+     "Nationwide opinion polling for the 2020 Democratic Party presidential primaries",
+     "page refusée"
+    ],
+    [
+     "Next Moldovan parliamentary election",
+     "page refusée"
+    ]
+   ]
   },
   "polymarket:0x5e460d226d35c34c2922af0b4993a8ddf881332fe06039e321eaee9ae85c21f1": {
    "election": "2026 São Paulo Senate election",
@@ -1594,11 +1409,11 @@
      "page refusée"
     ],
     [
-     "2026 Brazilian legislative election",
+     "2026 Federal District gubernatorial election",
      "page refusée"
     ],
     [
-     "2026 Federal District gubernatorial election",
+     "2026 Brazilian legislative election",
      "page refusée"
     ],
     [
@@ -1694,7 +1509,7 @@
      "page refusée"
     ],
     [
-     "Leadership opinion polling for the 2026 Spanish general election",
+     "Leadership approval opinion polling for the next United Kingdom general election",
      "page refusée"
     ],
     [
@@ -1705,96 +1520,33 @@
   },
   "polymarket:0x65d9ff5dd4b1cd8974f14335c2bd1fc5f133c1228aeb6e5d83c80f7432a120f0": {
    "election": "next Russian parliamentary election",
-   "statut": "ok",
-   "source": "wikipedia",
-   "page": "Opinion polling for the 2026 Russian legislative election",
-   "sujet": "New People (NL)",
-   "colonne_sujet": "NP",
-   "jeu": "2026-06-21",
-   "moyennes": {
-    "UR": {
-     "moyenne": 43.0,
-     "n": 5,
-     "dernier": "2026-06-18"
-    },
-    "CPRF": {
-     "moyenne": 8.6,
-     "n": 5,
-     "dernier": "2026-06-18"
-    },
-    "LDPR": {
-     "moyenne": 9.4,
-     "n": 5,
-     "dernier": "2026-06-18"
-    },
-    "SRZP": {
-     "moyenne": 3.8,
-     "n": 5,
-     "dernier": "2026-06-18"
-    },
-    "NP": {
-     "moyenne": 2.8,
-     "n": 5,
-     "dernier": "2026-06-18"
-    },
-    "RPPSJ": {
-     "moyenne": 1.2,
-     "n": 5,
-     "dernier": "2026-06-18"
-    },
-    "Yabloko": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-06-18"
-    },
-    "CR": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-06-18"
-    },
-    "Greens": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-06-18"
-    },
-    "Rodina": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-06-18"
-    },
-    "RPFJ": {
-     "moyenne": 0.4,
-     "n": 5,
-     "dernier": "2026-06-18"
-    },
-    "GA": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-06-18"
-    },
-    "PG": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-06-18"
-    },
-    "CP": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-06-18"
-    }
-   },
-   "relecture_lead": {
-    "lignes_verifiees": 52,
-    "accord": 1.0
-   },
-   "relecture_wikitexte": {
-    "colonne": "NP",
-    "moyenne": 2.8,
-    "n": 5,
-    "ecart_points": 0.0
-   },
-   "alertes": [],
-   "verification": "confirme_lead"
+   "statut": "introuvable",
+   "essais": [
+    [
+     "Opinion polling on Scottish independence",
+     "page refusée"
+    ],
+    [
+     "Opinion polling for the 2025 Canadian federal election",
+     "page refusée"
+    ],
+    [
+     "2024 Russian presidential election",
+     "page refusée"
+    ],
+    [
+     "2024 Indian general election",
+     "page refusée"
+    ],
+    [
+     "Nationwide opinion polling for the 2020 Democratic Party presidential primaries",
+     "page refusée"
+    ],
+    [
+     "Next Moldovan parliamentary election",
+     "page refusée"
+    ]
+   ]
   },
   "polymarket:0x6b59b736ef8ec2c0f88139eb426dfcdbe7a0549e3415884f28b07a9b66602544": {
    "election": "2026 Colorado Governor Democratic primary",
@@ -2082,96 +1834,33 @@
   },
   "polymarket:0x7b91997c6c8ca00643ab322f63af50acf1a0e9b86be130b67e5a19005215e252": {
    "election": "next Russian parliamentary election",
-   "statut": "ok",
-   "source": "wikipedia",
-   "page": "Opinion polling for the 2026 Russian legislative election",
-   "sujet": "the Communist Party of the Russian Federation (KPRF)",
-   "colonne_sujet": "CPRF",
-   "jeu": "2026-08-16",
-   "moyennes": {
-    "UR": {
-     "moyenne": 41.0,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "CPRF": {
-     "moyenne": 9.4,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "LDPR": {
-     "moyenne": 9.2,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "SRZP": {
-     "moyenne": 3.8,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "NP": {
-     "moyenne": 2.8,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "RPPSJ": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "Yabloko": {
-     "moyenne": 1.6,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "CR": {
-     "moyenne": 0.8,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "Greens": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "Rodina": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "RPFJ": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "GA": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "PG": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "CP": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-08-13"
-    }
-   },
-   "relecture_lead": {
-    "lignes_verifiees": 52,
-    "accord": 1.0
-   },
-   "relecture_wikitexte": {
-    "colonne": "CPRF",
-    "moyenne": 9.4,
-    "n": 5,
-    "ecart_points": 0.0
-   },
-   "alertes": [],
-   "verification": "confirme_lead"
+   "statut": "introuvable",
+   "essais": [
+    [
+     "Opinion polling on Scottish independence",
+     "page refusée"
+    ],
+    [
+     "Opinion polling for the 2025 Canadian federal election",
+     "page refusée"
+    ],
+    [
+     "2024 Russian presidential election",
+     "page refusée"
+    ],
+    [
+     "2024 Indian general election",
+     "page refusée"
+    ],
+    [
+     "Nationwide opinion polling for the 2020 Democratic Party presidential primaries",
+     "page refusée"
+    ],
+    [
+     "Next Moldovan parliamentary election",
+     "page refusée"
+    ]
+   ]
   },
   "polymarket:0x7db131f56117dd3883cb0f6ce289af6176a0f322f943cb4f226122a46619544b": {
    "election": "2026 Alabama Governor Democratic primary",
@@ -2313,96 +2002,33 @@
   },
   "polymarket:0x8c48f3acf4177b5ceb012a8a2dc7a9c219eeae4a032d6ddcbc3c2ffab907439a": {
    "election": "next Russian parliamentary election",
-   "statut": "ok",
-   "source": "wikipedia",
-   "page": "Opinion polling for the 2026 Russian legislative election",
-   "sujet": "the Liberal Democratic Party of Russia (LDPR)",
-   "colonne_sujet": "LDPR",
-   "jeu": "2026-04-12",
-   "moyennes": {
-    "UR": {
-     "moyenne": 44.6,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "CPRF": {
-     "moyenne": 9.2,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "LDPR": {
-     "moyenne": 8.8,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "SRZP": {
-     "moyenne": 3.4,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "NP": {
-     "moyenne": 2.6,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "RPPSJ": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "Yabloko": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "CR": {
-     "moyenne": 0.6,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "Greens": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "Rodina": {
-     "moyenne": 0.2,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "RPFJ": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "GA": {
-     "moyenne": 0.2,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "PG": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "CP": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    }
-   },
-   "relecture_lead": {
-    "lignes_verifiees": 52,
-    "accord": 1.0
-   },
-   "relecture_wikitexte": {
-    "colonne": "LDPR",
-    "moyenne": 8.8,
-    "n": 5,
-    "ecart_points": 0.0
-   },
-   "alertes": [],
-   "verification": "confirme_lead"
+   "statut": "introuvable",
+   "essais": [
+    [
+     "Opinion polling on Scottish independence",
+     "page refusée"
+    ],
+    [
+     "Opinion polling for the 2025 Canadian federal election",
+     "page refusée"
+    ],
+    [
+     "2024 Russian presidential election",
+     "page refusée"
+    ],
+    [
+     "2024 Indian general election",
+     "page refusée"
+    ],
+    [
+     "Nationwide opinion polling for the 2020 Democratic Party presidential primaries",
+     "page refusée"
+    ],
+    [
+     "Next Moldovan parliamentary election",
+     "page refusée"
+    ]
+   ]
   },
   "polymarket:0x8c51f57113fa7c705af2a3b2450a42cf0d0192a49b16db4235fb7d08738a9b07": {
    "election": "2026 California Governor primary",
@@ -2482,96 +2108,33 @@
   },
   "polymarket:0x93657cd9bb7f8f7d7721ace577bc44194716a3f1e2c9dff20e4e454ea51a8842": {
    "election": "next Russian parliamentary election",
-   "statut": "ok",
-   "source": "wikipedia",
-   "page": "Opinion polling for the 2026 Russian legislative election",
-   "sujet": "New People (NL)",
-   "colonne_sujet": "NP",
-   "jeu": "2026-08-16",
-   "moyennes": {
-    "UR": {
-     "moyenne": 41.0,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "CPRF": {
-     "moyenne": 9.4,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "LDPR": {
-     "moyenne": 9.2,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "SRZP": {
-     "moyenne": 3.8,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "NP": {
-     "moyenne": 2.8,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "RPPSJ": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "Yabloko": {
-     "moyenne": 1.6,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "CR": {
-     "moyenne": 0.8,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "Greens": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "Rodina": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "RPFJ": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "GA": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "PG": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-08-13"
-    },
-    "CP": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-08-13"
-    }
-   },
-   "relecture_lead": {
-    "lignes_verifiees": 52,
-    "accord": 1.0
-   },
-   "relecture_wikitexte": {
-    "colonne": "NP",
-    "moyenne": 2.8,
-    "n": 5,
-    "ecart_points": 0.0
-   },
-   "alertes": [],
-   "verification": "confirme_lead"
+   "statut": "introuvable",
+   "essais": [
+    [
+     "Opinion polling on Scottish independence",
+     "page refusée"
+    ],
+    [
+     "Opinion polling for the 2025 Canadian federal election",
+     "page refusée"
+    ],
+    [
+     "2024 Russian presidential election",
+     "page refusée"
+    ],
+    [
+     "2024 Indian general election",
+     "page refusée"
+    ],
+    [
+     "Nationwide opinion polling for the 2020 Democratic Party presidential primaries",
+     "page refusée"
+    ],
+    [
+     "Next Moldovan parliamentary election",
+     "page refusée"
+    ]
+   ]
   },
   "polymarket:0x93897d7b3c157488d634a23c538b6540a181a91e249c863df9b0b0a8fab65405": {
    "election": "2026 Brazilian presidential election",
@@ -2603,96 +2166,33 @@
   },
   "polymarket:0x94ffc785f73c9d70c0c9550b2412842d025d20d02f9e9e20a18cc4598944cbc5": {
    "election": "next Russian parliamentary election",
-   "statut": "ok",
-   "source": "wikipedia",
-   "page": "Opinion polling for the 2026 Russian legislative election",
-   "sujet": "United Russia (ER)",
-   "colonne_sujet": "UR",
-   "jeu": "2026-04-12",
-   "moyennes": {
-    "UR": {
-     "moyenne": 44.6,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "CPRF": {
-     "moyenne": 9.2,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "LDPR": {
-     "moyenne": 8.8,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "SRZP": {
-     "moyenne": 3.4,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "NP": {
-     "moyenne": 2.6,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "RPPSJ": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "Yabloko": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "CR": {
-     "moyenne": 0.6,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "Greens": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "Rodina": {
-     "moyenne": 0.2,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "RPFJ": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "GA": {
-     "moyenne": 0.2,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "PG": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "CP": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    }
-   },
-   "relecture_lead": {
-    "lignes_verifiees": 52,
-    "accord": 1.0
-   },
-   "relecture_wikitexte": {
-    "colonne": "UR",
-    "moyenne": 44.6,
-    "n": 5,
-    "ecart_points": 0.0
-   },
-   "alertes": [],
-   "verification": "confirme_lead"
+   "statut": "introuvable",
+   "essais": [
+    [
+     "Opinion polling on Scottish independence",
+     "page refusée"
+    ],
+    [
+     "Opinion polling for the 2025 Canadian federal election",
+     "page refusée"
+    ],
+    [
+     "2024 Russian presidential election",
+     "page refusée"
+    ],
+    [
+     "2024 Indian general election",
+     "page refusée"
+    ],
+    [
+     "Nationwide opinion polling for the 2020 Democratic Party presidential primaries",
+     "page refusée"
+    ],
+    [
+     "Next Moldovan parliamentary election",
+     "page refusée"
+    ]
+   ]
   },
   "polymarket:0x988e8c8f6e048dc5d1780da3945e7f0b7ea4e015f670b338e1a87b8ad1e85052": {
    "election": "2026 Mato Grosso do Sul Senate election",
@@ -2703,19 +2203,19 @@
      "page refusée"
     ],
     [
-     "Same-sex marriage in Brazil",
-     "page refusée"
-    ],
-    [
-     "2026 Federal District gubernatorial election",
-     "page refusée"
-    ],
-    [
      "Flávio Bolsonaro 2026 presidential campaign",
      "page refusée"
     ],
     [
      "2026 Brazilian presidential election",
+     "page refusée"
+    ],
+    [
+     "Same-sex marriage in Brazil",
+     "page refusée"
+    ],
+    [
+     "2026 Federal District gubernatorial election",
      "page refusée"
     ],
     [
@@ -3078,11 +2578,11 @@
      "page refusée"
     ],
     [
-     "2026 Brazilian legislative election",
+     "2026 Federal District gubernatorial election",
      "page refusée"
     ],
     [
-     "2026 Federal District gubernatorial election",
+     "2026 Brazilian legislative election",
      "page refusée"
     ],
     [
@@ -3111,96 +2611,33 @@
   },
   "polymarket:0xc9615bb82d6535d630ff98e8094060bc767d8b9446516e98f84d2001a35e50e7": {
    "election": "next Russian parliamentary election",
-   "statut": "ok",
-   "source": "wikipedia",
-   "page": "Opinion polling for the 2026 Russian legislative election",
-   "sujet": "New People (NL)",
-   "colonne_sujet": "NP",
-   "jeu": "2026-04-12",
-   "moyennes": {
-    "UR": {
-     "moyenne": 44.6,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "CPRF": {
-     "moyenne": 9.2,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "LDPR": {
-     "moyenne": 8.8,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "SRZP": {
-     "moyenne": 3.4,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "NP": {
-     "moyenne": 2.6,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "RPPSJ": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "Yabloko": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "CR": {
-     "moyenne": 0.6,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "Greens": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "Rodina": {
-     "moyenne": 0.2,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "RPFJ": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "GA": {
-     "moyenne": 0.2,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "PG": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    },
-    "CP": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-04-09"
-    }
-   },
-   "relecture_lead": {
-    "lignes_verifiees": 52,
-    "accord": 1.0
-   },
-   "relecture_wikitexte": {
-    "colonne": "NP",
-    "moyenne": 2.6,
-    "n": 5,
-    "ecart_points": 0.0
-   },
-   "alertes": [],
-   "verification": "confirme_lead"
+   "statut": "introuvable",
+   "essais": [
+    [
+     "Opinion polling on Scottish independence",
+     "page refusée"
+    ],
+    [
+     "Opinion polling for the 2025 Canadian federal election",
+     "page refusée"
+    ],
+    [
+     "2024 Russian presidential election",
+     "page refusée"
+    ],
+    [
+     "2024 Indian general election",
+     "page refusée"
+    ],
+    [
+     "Nationwide opinion polling for the 2020 Democratic Party presidential primaries",
+     "page refusée"
+    ],
+    [
+     "Next Moldovan parliamentary election",
+     "page refusée"
+    ]
+   ]
   },
   "polymarket:0xcba20965509d04b5f3ae2c51a221747317aff9387c197ca6d5919e85e5a20ee9": {
    "election": "2026 Brazilian presidential election",
@@ -3320,174 +2757,63 @@
   },
   "polymarket:0xd78b6917ee08627da7a527ed3b18700b5479da7b241ce1264cf1a8da806caf72": {
    "election": "next Russian parliamentary election",
-   "statut": "ok",
-   "source": "wikipedia",
-   "page": "Opinion polling for the 2026 Russian legislative election",
-   "sujet": "United Russia (ER)",
-   "colonne_sujet": "UR",
-   "jeu": "2026-08-02",
-   "moyennes": {
-    "UR": {
-     "moyenne": 41.6,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "CPRF": {
-     "moyenne": 8.8,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "LDPR": {
-     "moyenne": 9.4,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "SRZP": {
-     "moyenne": 3.4,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "NP": {
-     "moyenne": 2.6,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "RPPSJ": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "Yabloko": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "CR": {
-     "moyenne": 0.2,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "Greens": {
-     "moyenne": 1.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "Rodina": {
-     "moyenne": 0.2,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "RPFJ": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "GA": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "PG": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    },
-    "CP": {
-     "moyenne": 0.0,
-     "n": 5,
-     "dernier": "2026-07-30"
-    }
-   },
-   "relecture_lead": {
-    "lignes_verifiees": 52,
-    "accord": 1.0
-   },
-   "relecture_wikitexte": {
-    "colonne": "UR",
-    "moyenne": 41.6,
-    "n": 5,
-    "ecart_points": 0.0
-   },
-   "alertes": [],
-   "verification": "confirme_lead"
+   "statut": "introuvable",
+   "essais": [
+    [
+     "Opinion polling on Scottish independence",
+     "page refusée"
+    ],
+    [
+     "Opinion polling for the 2025 Canadian federal election",
+     "page refusée"
+    ],
+    [
+     "2024 Russian presidential election",
+     "page refusée"
+    ],
+    [
+     "2024 Indian general election",
+     "page refusée"
+    ],
+    [
+     "Nationwide opinion polling for the 2020 Democratic Party presidential primaries",
+     "page refusée"
+    ],
+    [
+     "Next Moldovan parliamentary election",
+     "page refusée"
+    ]
+   ]
   },
   "polymarket:0xd8dcf41c1c938ffcf4ed95da62baff3c17a102fb56a6fe524db23145213ffef0": {
    "election": "next Russian parliamentary election",
-   "statut": "ok",
-   "source": "wikipedia",
-   "page": "Opinion polling for the 2026 Russian legislative election",
-   "sujet": "the Communist Party of the Russian Federation (KPRF)",
-   "colonne_sujet": "CPRF",
-   "jeu": "2026-09-13",
-   "moyennes": {
-    "UR": {
-     "moyenne": 32.34,
-     "n": 5,
-     "dernier": "2026-09-10"
-    },
-    "CPRF": {
-     "moyenne": 15.92,
-     "n": 5,
-     "dernier": "2026-09-10"
-    },
-    "LDPR": {
-     "moyenne": 9.36,
-     "n": 5,
-     "dernier": "2026-09-10"
-    },
-    "SR": {
-     "moyenne": 4.5,
-     "n": 5,
-     "dernier": "2026-09-10"
-    },
-    "NP": {
-     "moyenne": 10.54,
-     "n": 5,
-     "dernier": "2026-09-10"
-    },
-    "RPPSJ": {
-     "moyenne": 2.58,
-     "n": 5,
-     "dernier": "2026-09-10"
-    },
-    "Yabloko": {
-     "moyenne": 8.56,
-     "n": 5,
-     "dernier": "2026-09-10"
-    },
-    "CR": {
-     "moyenne": 1.22,
-     "n": 5,
-     "dernier": "2026-09-10"
-    },
-    "Greens": {
-     "moyenne": 1.9,
-     "n": 5,
-     "dernier": "2026-09-10"
-    },
-    "Rodina": {
-     "moyenne": 1.56,
-     "n": 5,
-     "dernier": "2026-09-10"
-    },
-    "PPD": {
-     "moyenne": 1.02,
-     "n": 5,
-     "dernier": "2026-09-10"
-    }
-   },
-   "relecture_lead": {
-    "lignes_verifiees": 21,
-    "accord": 0.905
-   },
-   "relecture_wikitexte": {
-    "colonne": "CPRF",
-    "moyenne": 15.92,
-    "n": 5,
-    "ecart_points": 0.0
-   },
-   "alertes": [],
-   "verification": "confirme_lead"
+   "statut": "introuvable",
+   "essais": [
+    [
+     "Opinion polling on Scottish independence",
+     "page refusée"
+    ],
+    [
+     "Opinion polling for the 2025 Canadian federal election",
+     "page refusée"
+    ],
+    [
+     "2024 Russian presidential election",
+     "page refusée"
+    ],
+    [
+     "2024 Indian general election",
+     "page refusée"
+    ],
+    [
+     "Nationwide opinion polling for the 2020 Democratic Party presidential primaries",
+     "page refusée"
+    ],
+    [
+     "Next Moldovan parliamentary election",
+     "page refusée"
+    ]
+   ]
   },
   "polymarket:0xdf8e2dc5860027decbe6164555c3c1c9645c3bd33e16b9dc57ca87125047d4a8": {
    "election": "2026 Brazilian presidential election",
@@ -3625,7 +2951,7 @@
      "page refusée"
     ],
     [
-     "Leadership opinion polling for the 2026 Spanish general election",
+     "Leadership approval opinion polling for the next United Kingdom general election",
      "page refusée"
     ],
     [
@@ -3709,15 +3035,15 @@
      "page refusée"
     ],
     [
+     "2000 Republican Party presidential primaries",
+     "page refusée"
+    ],
+    [
      "Nationwide opinion polling for the 2016 Republican Party presidential primaries",
      "page refusée"
     ],
     [
      "Statewide opinion polling for the 2016 Republican Party presidential primaries",
-     "page refusée"
-    ],
-    [
-     "Statewide opinion polling for the 2008 Republican Party presidential primaries",
      "page refusée"
     ],
     [
