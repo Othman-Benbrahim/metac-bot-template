@@ -8,6 +8,8 @@ import httpx
 
 cle = os.environ.get("ALPHAVANTAGE_API_KEY", "")
 print("clé présente :", bool(cle))
+rr = httpx.get("https://www.alphavantage.co/robots.txt", timeout=30, follow_redirects=True)
+print("robots.txt : http", rr.status_code, "|", rr.text[:400].replace("\n", " / "))
 rp = urllib.robotparser.RobotFileParser("https://www.alphavantage.co/robots.txt")
 try:
     rp.read()
