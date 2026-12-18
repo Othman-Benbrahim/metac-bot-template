@@ -12,7 +12,38 @@ import re
 VERDICTS = ("conforme", "hors_domaine", "contre_terrain")
 
 
-def consigne(titre: str, criteres: str, famille: str, domaine: str, p_mesure: float, recherche: str = "") -> str:
+# 2026-12-18 (décision de l'auteur, 16 h 54) : le contradicteur relit aussi les briques numériques et à choix multiples,
+# avec la même règle (« hors domaine », citation vérifiée par le code → la brique est écartée ; « contre le terrain » :
+# en ombre). Domaines écrits ici, une ligne par famille.
+DOMAINES_FOURCHETTES = {
+    "prix_cloture": "the closing, settlement or end-of-day price (or level), or the price at a stated time, of ONE named "
+                    "asset, index, commodity or cryptocurrency on ONE given date; NOT intraday highs or lows, averages "
+                    "over a period, changes in percent, another asset, or a ratio",
+    "taux": "the daily US Treasury yield for the 2, 10 or 30-year maturity on one given date (Treasury par yield curve "
+            "rates, the same as FRED DGS2/DGS10/DGS30); NOT bills, TIPS, spreads, auction results, averages, or "
+            "another country's bonds",
+    "indicateur": "the next official release of one named economic indicator (as published in the official series); "
+                  "NOT a revised figure, a different measure (core vs headline, month vs year), or a later release",
+    "serie_date": "the value of one named published data series on one given date",
+    "rougeole": "the cumulative count of measles cases reported by the US CDC for the current year at a given date",
+    "revenu": "a company's total quarterly revenue (GAAP, as reported) for one quarter; NOT segment revenue, annual "
+              "revenue, guidance, growth rates, or another company",
+    "bpa": "a company's quarterly GAAP diluted earnings per share for the quarter the company gave guidance for; NOT "
+           "adjusted or non-GAAP EPS, annual EPS, EPS growth, or beats versus consensus",
+    "comptage": "a count of the same recurring event per period (per meeting, edition, day, week or month), for the "
+                "next period or the one after; NOT a cumulative total, a count over several periods, a count already "
+                "in progress, or an election result",
+}
+
+
+def mesure_texte(percentiles: list[tuple[float, float]] | None = None, options: dict | None = None) -> str:
+    """Résumé lisible de la mesure d'une brique numérique (centiles) ou à choix multiples (probabilités)."""
+    if options:
+        return ", ".join(f"{k}: {v:.2f}" for k, v in options.items())
+    return ", ".join(f"P{int(round(p * 100))} {x:,.3f}" for p, x in (percentiles or []))
+
+
+def consigne(titre: str, criteres: str, famille: str, domaine: str, p_mesure: float | str, recherche: str = "") -> str:
     rech = recherche.strip() or "(none: judge the scope from the text only; do not use \"contre_terrain\")"
     return f"""You are the CONTRADICTOR of a forecasting bot. A coded rule (a "brick") produced a MEASURE for the
 question below. Your only job is to check that the brick applies, and that its measure is not contradicted by facts.
@@ -21,7 +52,7 @@ QUESTION: {titre}
 RESOLUTION CRITERIA: {criteres or "(not given)"}
 BRICK FAMILY: {famille}
 BRICK SCOPE (what it counts, and what it does not): {domaine}
-MEASURE: {p_mesure:.3f}
+MEASURE: {p_mesure if isinstance(p_mesure, str) else f"{p_mesure:.3f}"}
 RESEARCH: {rech}
 
 Verdicts:

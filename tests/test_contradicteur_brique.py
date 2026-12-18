@@ -51,3 +51,19 @@ def test_contradicteur_juge_la_brique_appliquee(monkeypatch):
         vus.clear()
         asyncio.run(bot._contradicteur_brique(None, Q(), "", 0.5, 0.5, fam))
         assert (vus[0] if vus else None) == attendu, fam
+
+
+def test_mesure_texte_et_consigne_fourchette():
+    import contradicteur_brique as cb
+    m = cb.mesure_texte([(0.1, 6800.0), (0.9, 7200.0)])
+    assert m == "P10 6,800.000, P90 7,200.000"
+    assert cb.mesure_texte(options={"0": 0.5, "1+": 0.5}) == "0: 0.50, 1+: 0.50"
+    c = cb.consigne("What will X close at?", "", "prix_cloture", cb.DOMAINES_FOURCHETTES["prix_cloture"], m)
+    assert "MEASURE: P10 6,800.000" in c and "closing price" in c
+
+
+def test_famille_fourchette():
+    import alphabet_bot as ab
+    assert ab.famille_fourchette({"actif": "taux DGS10"}) == "taux"
+    assert ab.famille_fourchette({"actif": "BPA CRM"}) == "bpa"
+    assert ab.famille_fourchette({"actif": "SP500"}) == "prix_cloture"

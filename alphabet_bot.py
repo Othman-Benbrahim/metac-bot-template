@@ -438,20 +438,36 @@ class AlphabetBot(FallTemplateBot2026):
                 if cpr.est_comptage(question.question_text or ""):
                     lu = await self._comptage_valeurs(question, research)
                     extra = {"comptage": lu}            # lecture, citations et motif du silence au journal
+                    cv_ = None
                     if lu["valeurs"]:
+                        import contradicteur_brique as cb
+                        aff = cpr.percentiles(lu["valeurs"], plafond=lu["plafond"], continu=lu["continu"])
+                        cv_ = await self._contradicteur_fourchette(question, research, "comptage", cb.mesure_texte(aff))
+                        extra = {**extra, **({"contradicteur": cv_} if cv_ else {}),
+                                 **({"brique_ecartee": "comptage"} if cv_ and cv_.get("verdict") == "hors_domaine" else {})}
+                    if lu["valeurs"] and not (cv_ and cv_.get("verdict") == "hors_domaine"):
                         import distribution_directe as dd
                         F_, Fg_, *_ = cpr.cdf(lu["valeurs"], lu["plafond"], lu["continu"])
-                        aff = cpr.percentiles(lu["valeurs"], plafond=lu["plafond"], continu=lu["continu"])
                         dist = dd.construire(question, F_, Fg_, aff)    # lève si la grille ne passe pas : bot gardé
                         v = rp.prediction_value
                         pct = ", ".join(f"P{int(p*100)} {x:,.2f}" for p, x in aff)
                         rp = ReasonedPrediction(prediction_value=dist, reasoning=(rp.reasoning or "")
                                                 + cpr.ligne_commentaire(lu["valeurs"]) + f" Percentiles: {pct}.")
                         extra = {"prediction_brute": v.model_dump(mode="json") if hasattr(v, "model_dump") else str(v),
-                                 "comptage": lu}
+                                 "comptage": lu, **({"contradicteur": cv_} if cv_ else {})}
+            if f is not None:   # 2026-12-18 : relecture par le contradicteur ; « hors domaine » écarte la brique
+                import contradicteur_brique as cb
+                cv_ = await self._contradicteur_fourchette(question, research, famille_fourchette(f),
+                                                           cb.mesure_texte(f["percentiles"]))
+                if cv_ is not None and cv_.get("verdict") == "hors_domaine":
+                    extra = {**extra, "contradicteur": cv_, "brique_ecartee": str(f["actif"])}
+                    f = None
+                elif cv_ is not None:
+                    f = {**f, "contradicteur": cv_}
             if f is not None:
                 v = rp.prediction_value
                 extra = {"prediction_brute": v.model_dump(mode="json") if hasattr(v, "model_dump") else str(v),
+                         **({"contradicteur": f["contradicteur"]} if f.get("contradicteur") else {}),
                          "fourchette_prix": {k: f[k] for k in ("actif", "dernier_prix", "date_prix", "sigma_annuel", "echeance")},
                          **({"bpa_e2": f["bpa"]} if f.get("bpa") else {})}
                 dist = NumericDistribution.from_question([Percentile(percentile=p, value=x) for p, x in f["percentiles"]], question)
@@ -499,10 +515,16 @@ class AlphabetBot(FallTemplateBot2026):
                     extra = {"resultats_entreprise_ombre": {"ticker": tk, "repartition": r_,
                                                             "dernier_trimestre": m_["dernier_trimestre"]}}
                 else:
-                    mel = type(v).model_validate({"predicted_options": [{"option_name": k, "probability": q} for k, q in r_.items()]})
-                    rp = ReasonedPrediction(prediction_value=mel, reasoning=(rp.reasoning or "") + rex.ligne_commentaire(m_))
-                    return self._journaliser_autre(question, "choix_multiple", rp, ex,
-                                                   {"prediction_brute": valeur, "resultats_entreprise": tk})
+                    import contradicteur_brique as cb      # 2026-12-18 : relecture ; « hors domaine » écarte la brique
+                    cv_ = await self._contradicteur_fourchette(question, research, "revenu", cb.mesure_texte(options=r_))
+                    if cv_ is not None and cv_.get("verdict") == "hors_domaine":
+                        extra = {"contradicteur": cv_, "brique_ecartee": f"revenu {tk}"}
+                    else:
+                        mel = type(v).model_validate({"predicted_options": [{"option_name": k, "probability": q} for k, q in r_.items()]})
+                        rp = ReasonedPrediction(prediction_value=mel, reasoning=(rp.reasoning or "") + rex.ligne_commentaire(m_))
+                        return self._journaliser_autre(question, "choix_multiple", rp, ex,
+                                                       {"prediction_brute": valeur, "resultats_entreprise": tk,
+                                                        **({"contradicteur": cv_} if cv_ else {})})
         except Exception as e:
             logger.warning("tranches de chiffre d'affaires : non appliquées (%s)", type(e).__name__)
             extra = {}
@@ -515,11 +537,19 @@ class AlphabetBot(FallTemplateBot2026):
                     and cpr.options_lisibles(noms) is not None):
                 lu = await self._comptage_valeurs(question, research)
                 r_ = cpr.repartition(lu["valeurs"], noms, lu["plafond"], lu["continu"]) if lu["valeurs"] else None
+                cv_ = None
+                if r_ is not None:                  # 2026-12-18 : relecture ; « hors domaine » écarte la brique
+                    import contradicteur_brique as cb
+                    cv_ = await self._contradicteur_fourchette(question, research, "comptage", cb.mesure_texte(options=r_))
+                    if cv_ is not None and cv_.get("verdict") == "hors_domaine":
+                        extra = {**extra, "contradicteur": cv_, "brique_ecartee": "comptage"}
+                        r_ = None
                 if r_ is not None:
                     mel = type(v).model_validate({"predicted_options": [{"option_name": k, "probability": q} for k, q in r_.items()]})
                     rp = ReasonedPrediction(prediction_value=mel, reasoning=(rp.reasoning or "") + cpr.ligne_commentaire(lu["valeurs"]))
                     return self._journaliser_autre(question, "choix_multiple", rp, ex,
-                                                   {**extra, "prediction_brute": valeur, "comptage": lu})
+                                                   {**extra, "prediction_brute": valeur, "comptage": lu,
+                                                    **({"contradicteur": cv_} if cv_ else {})})
                 extra = {**extra, "comptage": lu if lu["motif"] else
                          {**lu, "motif": "valeurs non entières ou heures : options non calculées"}}   # silence et motif
         except RuntimeError:            # registre non écrit : la question échoue, rien n'est posté (comme ailleurs)
@@ -857,6 +887,30 @@ class AlphabetBot(FallTemplateBot2026):
             return v
         except Exception as ex:   # le contradicteur qui échoue ne bloque rien : la brique reste appliquée
             logger.warning("contradicteur des briques : non appliqué (%s)", type(ex).__name__)
+            return None
+
+    async def _contradicteur_fourchette(self, question, research: str, famille: str, mesure: str) -> dict | None:
+        """2026-12-18 (décision de l'auteur, 16 h 54) : verdict du contradicteur sur une brique numérique ou à choix
+        multiples, journalisé dans registre/journal-contradicteur.jsonl ; « hors domaine » (citation vérifiée par le
+        code) écarte la brique, comme pour les oui/non. Rien ne bloque : en cas d'échec, None (la brique reste)."""
+        if not os.environ.get("ALPHABET_CONTRADICTEUR") or os.environ.get("ALPHABET_CONTRADICTEUR_BRIQUE") == "0":
+            return None
+        try:
+            import contradicteur_brique as cb
+            titre, crit = question.question_text or "", question.resolution_criteria or ""
+            rep = await self._critique(cb.consigne(titre, crit, famille, cb.DOMAINES_FOURCHETTES.get(famille, ""), mesure,
+                                                   research or ""))
+            v = cb.analyser(rep, titre, crit)
+            ident = question.id_of_question or getattr(question, "id_of_post", None) or question.page_url
+            ligne = {"version_bot": ap.VERSION_BOT, "question_id": str(ident), "url": question.page_url,
+                     "titre": titre, "date_information": datetime.now(timezone.utc).date().isoformat(), "famille": famille,
+                     "type": "fourchette", "mesure": mesure, "verdict": v, "applique": v.get("verdict") == "hors_domaine"}
+            ligne["sceau"] = ap.sceau(ligne)
+            with open(ap.registre_ecrivable() / "journal-contradicteur.jsonl", "a", encoding="utf-8", newline="\n") as f:
+                f.write(json.dumps(ligne, ensure_ascii=False, sort_keys=True, default=str) + "\n")
+            return v
+        except Exception as ex:
+            logger.warning("contradicteur des fourchettes : non appliqué (%s)", type(ex).__name__)
             return None
 
     async def _juge(self, question, q, research: str, p_A: float, p_mesure: float) -> dict | None:
@@ -1264,6 +1318,16 @@ class AlphabetBot(FallTemplateBot2026):
 
 
 # 2026-11-28 : familles du bot (_tag) → familles du dossier interne, pour que le contradicteur juge la brique appliquée
+def famille_fourchette(f: dict) -> str:
+    """Famille d'une fourchette numérique, d'après son champ « actif » (pour le contradicteur, 2026-12-18)."""
+    a = str(f.get("actif") or "")
+    for debut, fam in (("taux ", "taux"), ("indicateur ", "indicateur"), ("serie ", "serie_date"),
+                       ("rougeole", "rougeole"), ("revenu ", "revenu"), ("BPA ", "bpa")):
+        if a.startswith(debut):
+            return fam
+    return "prix_cloture"
+
+
 FAMILLES_DOSSIER = {"accords": {"accord_guerre", "cessez_le_feu", "tenue", "rencontres", "sommets", "justice",
                                 "autres_accords"},
                     "competitions": {"competitions", "tennis_elo", "scrutin", "football_elo"},

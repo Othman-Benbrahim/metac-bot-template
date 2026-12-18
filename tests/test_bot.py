@@ -116,6 +116,40 @@ class TestsConfiguration(unittest.TestCase):
         self.assertIn("NOT percentages", vues[1])
         self.assertEqual(q.unit_of_measure, "")                 # l'unité d'origine est rétablie
 
+    def test_contradicteur_ecarte_une_fourchette(self):       # 2026-12-18 (décision de l'auteur, 16 h 54)
+        import asyncio, tempfile
+        from datetime import datetime, timedelta, timezone
+        import alphabet_pipeline as ap
+        import main
+        import seuils_prix as spx
+        from forecasting_tools import NumericDistribution, NumericQuestion, Percentile, ReasonedPrediction
+        q = NumericQuestion(question_text="What will the S&P 500 close at on December 31, 2026?", id_of_question=8,
+                            page_url="https://www.metaculus.com/questions/8/", upper_bound=9000, lower_bound=5000,
+                            open_upper_bound=True, open_lower_bound=True, unit_of_measure="",
+                            scheduled_resolution_time=datetime.now(timezone.utc) + timedelta(days=9))
+        bot_dist = NumericDistribution.from_question([Percentile(percentile=0.1, value=6000.0),
+                                                      Percentile(percentile=0.9, value=8000.0)], q)
+
+        async def faux(self, question, research):
+            return ReasonedPrediction(prediction_value=bot_dist, reasoning="r")
+        f = {"actif": "SP500", "dernier_prix": 7000.0, "date_prix": "2026-12-17", "sigma_annuel": 0.15,
+             "echeance": "2026-12-31", "percentiles": [(0.1, 6800.0), (0.5, 7000.0), (0.9, 7200.0)]}
+        for verdict, attendu_brique in (({"verdict": "hors_domaine", "citation": "close"}, False),
+                                        ({"verdict": "conforme"}, True)):
+            async def contra(self, *a, **k):
+                return verdict
+            ancien_reg, ap.REGISTRE = ap.REGISTRE, Path(tempfile.mkdtemp(prefix="registre-contra-"))
+            with mock.patch.object(main.FallTemplateBot2026, "_run_forecast_on_numeric", faux), \
+                    mock.patch.object(spx, "fourchette", lambda *a, **k: dict(f)), \
+                    mock.patch.object(ab.AlphabetBot, "_contradicteur_fourchette", contra):
+                b, _ = bot(dict(BASE, EXA_API_KEY="x", ALPHABET_LLM="anthropic/claude-sonnet-5-5",
+                                ALPHABET_CHERCHEUR="smart-searcher/anthropic/claude-sonnet-5-5"))
+                try:
+                    rp = asyncio.run(b._run_forecast_on_numeric(q, "recherche"))
+                finally:
+                    ap.REGISTRE = ancien_reg
+            self.assertEqual("Price-range rule" in (rp.reasoning or ""), attendu_brique, verdict)
+
     def test_plafond_quotidien(self):
         import tempfile
         import alphabet_pipeline as ap
