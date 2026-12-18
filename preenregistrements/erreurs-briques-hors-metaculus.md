@@ -56,3 +56,40 @@ Une alarme ouvre un ticket et s'écrit au registre. Rien n'est coupé automatiqu
   dit tel quel, sans conclusion.
 - Les marchés Kalshi à tranches posent une question oui/non sur une tranche ; pour une brique numérique on compare la
   valeur finale publiée à ses percentiles, pas la tranche.
+
+## Validation
+
+Validé par l'auteur le 2026-12-18 à 19 h 12 (« Oui »).
+
+## Précisions techniques (écrites après validation, avant tout calcul)
+
+- Contradicteur : même consigne et même vérification de citation que dans le bot (`contradicteur_brique.consigne`,
+  `analyser`), passées par le modèle local du serveur (Qwen3 4B, « ecrivain » de `modeles_locaux`). Le contradicteur du
+  bot est un service distant ; le texte validé dit « local, gratuit » : c'est le local qui juge ici. Critères de la
+  question = texte de la plateforme (description Manifold, règles Kalshi, description Polymarket), lu au moment du
+  jugement.
+- Briques lancées : oui/non = la chaîne du dossier interne (`dossier_interne._briques`, même ordre que le bot) ;
+  numériques = prix de clôture, taux, indicateurs, rougeole, série à une date. Non lancées : comptage, BPA, chiffre
+  d'affaires (elles ont besoin de la recherche du bot ou des bornes de la question Metaculus) ; dit tel quel.
+- Jour de scellement = jour où la question est vue (`cree`) ; échéance = clôture de la plateforme, sinon celle lue dans
+  le titre.
+- Issue : Manifold `resolution` YES/NO ; Kalshi `result` (oui/non, événement à un seul marché) ou `expiration_value`
+  (numérique) une fois le marché réglé ; Polymarket : prix final 1/0 d'un événement à un seul marché fermé et réglé
+  (c'est le règlement, pas une cote).
+- Doublons : même titre normalisé (minuscules, lettres et chiffres) ; la première vue compte.
+- Relecture indépendante (avant tout calcul) :
+  - « scellé avant l'issue » : date de scellement strictement antérieure à la date de règlement donnée par la
+    plateforme (Manifold `resolutionTime`, Kalshi `settlement_ts` ou à défaut `close_time`, Polymarket `closedTime`) ;
+    date absente ou égale : exclue et comptée ;
+  - « données d'avant le jour » : vérifiable pour les briques numériques (dernière date rendue) ; une date absente est
+    exclue et comptée ; les briques oui/non ne rendent pas leur dernière date : elles filtrent elles-mêmes sur le jour
+    (même code que le bot), sans contrôle supplémentaire ;
+  - verdicts du contradicteur : « illisible » et « rejete » (citation refusée) laissent la brique s'appliquer, comme
+    dans le bot ; ils sont comptés à part ; « rejete » compte comme jugé dans le taux de domaine, « illisible » non ;
+    une réponse sans JSON lisible n'écrit rien (reprise le lendemain, comptée), au troisième essai « illisible » est écrit ; critères de plateforme illisibles comptés ; files relevées et jugées en tournant chaque jour ;
+  - issue réglée mais inutilisable (choix multiple Manifold, événement Polymarket à plusieurs marchés…) : « non
+    admissible », gardée et comptée, plus relevée ; une question sans échéance connue est relevée quand même, les
+    autres en tournant chaque jour ;
+  - Manifold numérique : `resolutionValue` comme valeur finale ;
+  - toute question vue est gardée (une ligne, même sans brique déclenchée) pour garder le dénominateur ; seules les
+    déclenchées sont suivies ; sceau de chaque ligne revérifié à la lecture.

@@ -461,10 +461,10 @@
   {
    "date": "2026-12-18",
    "sujet": "Taux d'erreur des briques sur des questions résolues hors de Metaculus (préenregistrement)",
-   "source": "proposition n° 3 du 18/12 ; accord de l'auteur : « Oui » (18/12, 19 h 08)",
+   "source": "proposition n° 3 du 18/12 ; accord de l'auteur : « Oui » (18/12, 19 h 08) ; texte validé par l'auteur (« Oui », 18/12, 19 h 12)",
    "etat": "en_cours",
-   "fait": "projet de préenregistrement écrit (preenregistrements/erreurs-briques-hors-metaculus.md) : questions Manifold, Kalshi, Polymarket vues après validation, sorties des briques scellées chaque jour, trois taux d'erreur (domaine, couverture 80/60 %, Brier), alarmes à 30, 60 et 120 issues, aucun coupage automatique, 0 $",
-   "reste": "validation du texte par l'auteur ; puis construction (scellement quotidien sur le serveur, relevé des issues, lecture), relecture indépendante, suite complète"
+   "fait": "préenregistrement validé (preenregistrements/erreurs-briques-hors-metaculus.md) + précisions techniques et corrections de relecture écrites avant tout calcul ; banc_erreurs_briques.py : scellement quotidien (une ligne par question vue, sha256 ; briques oui/non = chaîne du dossier interne, numériques = prix, taux, indicateurs, rougeole, série à une date ; comptage, BPA et chiffre d'affaires non lancés, faute de la recherche du bot), relevé des issues Manifold, Kalshi, Polymarket (jamais la cote ; non admissibles comptées ; files en rotation), domaine jugé par le contradicteur du bot passé par le modèle local (Qwen3 4B), lectures figées à 30, 60 et 120 issues (Wilson, bootstrap), contrôles d'intégrité (sceau revérifié, scellé avant le règlement, donnée d'avant le jour), échecs comptés dans lectures.json, alarme → ticket ; tâche serveur banc_erreurs_briques (8 h 43 UTC) ; essai à blanc sur les 419 questions du 18/12 : 1 seule déclenchée (escalade) : les événements Kalshi de prix se règlent le jour même (horizon nul : les briques se taisent) ; relecture indépendante (2 tours) ; tests/test_banc_erreurs_briques.py",
+   "reste": "premier passage serveur à vérifier (8 h 43 UTC) ; lectures à 30, 60, 120 issues par brique ; peu de déclenchements attendus hors Metaculus : les briques rares n'atteindront peut-être jamais 30 issues (dit tel quel)"
   }
  ]
 }

@@ -129,6 +129,8 @@ PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
 # 2026-12-18 : banc du fait accompli et des jalons datés (après le banc des dossiers)
 13 6 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh banc_fait_accompli
 47 5 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh banc_foule   # 2026-12-15 : foule de modèles et extrémisation (préenregistré)
+# 2026-12-18 : taux d'erreur des briques hors Metaculus (préenregistré, validé à 19 h 12)
+43 8 * * *    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh banc_erreurs_briques
 # 2026-12-05 : boucle des notes de la page de recherche, chaque lundi (fichiers privés, sauvegardés sur Hugging Face).
 27 4 * * 1    bash /home/ubuntu/alphabet/metac-bot-template/serveur/tache.sh recherche_hebdo
 # 2026-12-05 : titres traduits en français par MyMemory (gratuit, 45 000 caractères par jour au plus), dix minutes après l'index.
