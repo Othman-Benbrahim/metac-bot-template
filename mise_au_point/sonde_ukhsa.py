@@ -10,10 +10,13 @@ sys.path.insert(0, ".")
 import politesse  # noqa: E402
 
 with httpx.Client(headers={"User-Agent": politesse.UA}, timeout=60) as c:
-    for u in ("https://api.ukhsa-dashboard.data.gov.uk/alerts/v1/cold",
-              "https://api.ukhsa-dashboard.data.gov.uk/alerts/v1/cold/E12000007",
-              "https://api.ukhsa-dashboard.data.gov.uk/alerts/v1/heat",
-              "https://api.ukhsa-dashboard.data.gov.uk/alerts/v1/cold?page=2"):
+    r = c.get("https://ukhsa-dashboard.data.gov.uk/robots.txt")
+    print("robots ukhsa-dashboard :", r.status_code, r.text[:500].replace("\n", " | "))
+    time.sleep(5)
+    for u in ("https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/cold",
+              "https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/cold/E12000007",
+              "https://api.ukhsa-dashboard.data.gov.uk/alerts/v1/cold/E12000007/",
+              "https://api.ukhsa-dashboard.data.gov.uk/alerts/v1/cold/"):
         print("\n==", u, "autorisé" if politesse.autorise(c, u) else "REFUSÉ")
         if not politesse.autorise(c, u):
             continue
