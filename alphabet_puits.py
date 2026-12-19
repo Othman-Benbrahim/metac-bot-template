@@ -624,7 +624,7 @@ MISSILES = Path("registre") / "missiles-ukraine.csv"
 
 def lire_missiles(lignes: list[dict], famille: str = "total", mesure: str = "lances") -> list[dict]:
     col = "abattus" if str(mesure).lower().startswith(("abat", "destr", "intercept")) else "lances"
-    f = famille if famille in ("drones", "missiles", "reconnaissance", "total") else "total"
+    f = famille if famille in ("drones", "missiles", "reconnaissance", "total", "bilan_national") else "total"
     return [{"date": r["jour"], "publie_le": r.get("vu_le") or r["jour"], "valeur": float(r[col])}
             for r in lignes if r.get("famille") == f and r.get(col) not in (None, "")]
 
@@ -1670,11 +1670,12 @@ CATALOGUE_EXOTIQUES = {
                                              "datés, avec référence de cas (APHA/Défra, gov.uk) : questions sur un "
                                              "nombre de foyers dans une saison"},
     "missiles_ukraine": {"fn": missiles_ukraine, "nature": "flux", "comptable": True,
-                         "params": '{"famille": "total (défaut), drones (attaque et leurres), missiles ou reconnaissance", '
+                         "params": '{"famille": "total (défaut), bilan_national (chiffre du bilan du matin, cité par les dépêches), '
+                                   'drones (attaque et leurres), missiles ou reconnaissance", '
                                    '"mesure": "lances (défaut) ou abattus"}',
                          "pour": "missiles et drones lancés contre l'Ukraine et abattus, par jour depuis 2022 (bilans de "
                                  "l'armée de l'air ukrainienne) : questions sur un nombre d'attaques, de drones ou de "
-                                 "missiles, un taux d'interception"},
+                                 "missiles, un taux d'interception ; le total peut recouper le bilan national (lignes régionales)"},
     "alertes_sante_uk": {"fn": alertes_sante_uk, "nature": "niveau", "comptable": False,
                          "params": '{"type_alerte": "cold (défaut) ou heat"}',
                          "pour": "alertes santé-météo de l'UKHSA (froid ou chaleur) par région d'Angleterre en ce "

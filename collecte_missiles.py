@@ -4,7 +4,9 @@ l'armée de l'air ukrainienne, licence CC BY-NC-SA 4.0 (attribution, usage non c
 Nous ne gardons que des totaux par jour et par famille (drones, missiles, total), sous la même licence.
 
 Jour = date de fin de la période d'attaque (le bilan du matin couvre la nuit). Familles : drones (drones d'attaque et
-leurres), missiles, reconnaissance (drones de reconnaissance, à part), total (tout). Une ligne qui mêle des familles
+leurres), missiles, reconnaissance (drones de reconnaissance, à part), total (tout), bilan_national (lignes « Ukraine »
+du bilan du matin, le chiffre cité par les dépêches ; les lignes régionales des commandements peuvent le recouper,
+contrôle sur le vrai fichier du 19/12 : doute non levé). Une ligne qui mêle des familles
 (« Kalibr and Shahed-136/131 ») ne compte que dans le total. Pas de regard vers l'avant : `vu_le` est le jour où la
 ligne a été vue pour la première fois avec ces valeurs ; une valeur révisée plus tard prend la date de sa révision.
 Lignes de la première collecte (historique) : vu_le = jour + 1 (le jeu Kaggle suit le bilan avec retard), et ces
@@ -16,6 +18,7 @@ from __future__ import annotations
 
 import csv
 import io
+import re
 import os
 import zipfile
 from datetime import date, timedelta
@@ -59,7 +62,11 @@ def famille(modele: str, table: dict[str, str]) -> str:
     m = (modele or "").strip()
     if m in table:
         return table[m]
-    fams = {table.get(p.strip()) or _famille_de(p.strip()) for p in m.split(" and ") if p.strip()}
+    parts = [p.strip() for p in m.split(" and ") if p.strip()]
+    # modèle inconnu écrit en cyrillique, ou bombe : famille incertaine, compté dans le total seulement
+    if any(p not in table and (re.search(r"[\u0400-\u04ff]", p) or "bomb" in p.lower()) for p in parts):
+        return "mixte"
+    fams = {table.get(p) or _famille_de(p) for p in parts}
     return fams.pop() if len(fams) == 1 else "mixte"
 
 
@@ -70,7 +77,12 @@ def totaux(attaques: list[dict], table: dict[str, str]) -> dict[tuple[str, str],
         if len(j) != 10:
             continue
         f = famille(str(x.get("model") or ""), table)
-        for k in ((j, f), (j, "total")) if f != "mixte" else ((j, "total"),):
+        cles = [(j, "total")] + ([(j, f)] if f != "mixte" else [])
+        # bilan national : les lignes « Ukraine » du bilan du matin (le chiffre que citent les dépêches) ; les lignes
+        # régionales (commandements Ouest, Sud…) peuvent recouper ce bilan, d'où cette famille à part
+        if str(x.get("target") or "").strip().lower() == "ukraine":
+            cles.append((j, "bilan_national"))
+        for k in cles:
             v = t.setdefault(k, [0.0, 0.0])
             v[0] += _num(x.get("launched"))
             v[1] += _num(x.get("destroyed"))

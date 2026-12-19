@@ -16,6 +16,7 @@ def test_familles_et_totaux():
     assert t[("2026-12-19", "drones")] == (155.0, 126.0)
     assert t[("2026-12-19", "missiles")] == (10.0, 0.0)
     assert t[("2026-12-19", "total")] == (165.0, 126.0)
+    assert ("2026-12-19", "bilan_national") not in t                      # aucune ligne « Ukraine » ici
 
 
 def test_fusion_sans_regard_vers_l_avant():
@@ -51,3 +52,14 @@ def test_mixte_et_reconnaissance():
     t = cm.totaux([{"time_end": "2026-12-19 07:30", "model": "Kalibr and Shahed-136/131", "launched": "30",
                     "destroyed": "20"}], table)
     assert t == {("2026-12-19", "total"): (30.0, 20.0)}                     # mêlée : total seulement
+
+
+def test_bilan_national_et_incertains():
+    table = cm.familles_modeles([{"model": "Shahed-136/131", "category": "UAV"}])
+    t = cm.totaux([
+        {"time_end": "2026-12-19 07:30", "model": "Shahed-136/131", "target": "Ukraine", "launched": "155", "destroyed": "126"},
+        {"time_end": "2026-12-19 07:30", "model": "Geran-4 and Geran-5", "target": "west", "launched": "23", "destroyed": "23"},
+        {"time_end": "2026-12-19 07:30", "model": "Картограф", "target": "east", "launched": "1", "destroyed": "1"}], table)
+    assert t[("2026-12-19", "bilan_national")] == (155.0, 126.0)
+    assert t[("2026-12-19", "drones")] == (178.0, 149.0)
+    assert t[("2026-12-19", "total")] == (179.0, 150.0)                   # le modèle en cyrillique : total seulement
