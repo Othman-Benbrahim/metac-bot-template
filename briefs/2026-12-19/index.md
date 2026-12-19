@@ -16,3 +16,8 @@
 - [entretien-avec-raphael-glucksmann-sur-sa-candidature-preside](entretien-avec-raphael-glucksmann-sur-sa-candidature-preside.md) (mistral/mistral-small-latest)
 - [condamnations-lourdes-pour-des-pompiers-et-ouvriers-forestie](condamnations-lourdes-pour-des-pompiers-et-ouvriers-forestie.md) (mistral/mistral-small-latest)
 - [effondrement-du-pib-cubain-et-durcissement-des-sanctions-ame](effondrement-du-pib-cubain-et-durcissement-des-sanctions-ame.md) (gemini/gemini-flash-latest)
+- [chinese-researcher-uses-openai-to-crack-encryption-maths-bef](chinese-researcher-uses-openai-to-crack-encryption-maths-bef.md) (telephone/Qwen3-14B-Q4_0)
+- [indonesias-new-vice-president-chases-trust-in-papua-after-de](indonesias-new-vice-president-chases-trust-in-papua-after-de.md) (telephone/Qwen3-14B-Q4_0)
+- [france-deploys-70-000-police-to-prevent-repeat-of-october-ri](france-deploys-70-000-police-to-prevent-repeat-of-october-ri.md) (telephone/Qwen3-14B-Q4_0)
+- [2-years-on-why-a-us-drone-hellscape-for-taiwan-remains-aspir](2-years-on-why-a-us-drone-hellscape-for-taiwan-remains-aspir.md) (telephone/Qwen3-14B-Q4_0)
+- [russias-top-general-valery-gerasimov-claims-nato-could-deplo](russias-top-general-valery-gerasimov-claims-nato-could-deplo.md) (telephone/Qwen3-14B-Q4_0)
