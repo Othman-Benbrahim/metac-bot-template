@@ -26,3 +26,8 @@
 - [zelensky-calls-for-uninterrupted-ceasefire-from-december-24](zelensky-calls-for-uninterrupted-ceasefire-from-december-24.md) (telephone/Qwen3-14B-Q4_0)
 - [jui-f-demands-leaders-release-in-quetta](jui-f-demands-leaders-release-in-quetta.md) (telephone/Qwen3-14B-Q4_0)
 - [minister-says-islamabad-will-become-an-independent-administr](minister-says-islamabad-will-become-an-independent-administr.md) (telephone/Qwen3-14B-Q4_0)
+- [5-arrested-in-nccia-raid-of-karachi-call-centre-allegedly-in](5-arrested-in-nccia-raid-of-karachi-call-centre-allegedly-in.md) (telephone/Qwen3-14B-Q4_0)
+- [sc-suggests-setting-up-forward-thinking-cybercrime-courts-to](sc-suggests-setting-up-forward-thinking-cybercrime-courts-to.md) (telephone/Qwen3-14B-Q4_0)
+- [world-cannot-silently-accept-u-s-blockade-against-cuba-cuban](world-cannot-silently-accept-u-s-blockade-against-cuba-cuban.md) (telephone/Qwen3-14B-Q4_0)
+- [japan-warns-of-possible-major-earthquake-after-magnitude-7-2](japan-warns-of-possible-major-earthquake-after-magnitude-7-2.md) (telephone/Qwen3-14B-Q4_0)
+- [ukraine-hits-crimea-bridge-to-russia-with-fresh-strike](ukraine-hits-crimea-bridge-to-russia-with-fresh-strike.md) (telephone/Qwen3-14B-Q4_0)
