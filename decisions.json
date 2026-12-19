@@ -473,6 +473,14 @@
    "etat": "fait",
    "fait": "lecteur-local : carte/metaculus.py lit angles-morts-briques.json, banc-erreurs-briques/lectures.json, banc-fait-accompli et banc-dossiers ; docs/metaculus.html, section « Bancs et angles morts des briques » (tuiles des états, pannes, briques arrivées après la prévision, formes sans brique, avancement des bancs) ; titres Metaculus et nos chiffres seulement ; vérifié en largeur bureau et téléphone ; les 26 questions : une reprévision par brique a été écrite puis retirée avant tout envoi : les questions du tournoi et du minibench ne restent ouvertes aux prévisions que peu de temps (la reprévision sur annonce relève 0 ou 1 question ouverte sur environ 85 chaque jour depuis le 15/12 : 57 « fermées aux prévisions », 27 « échéance passée ») ; les 26 sont donc fermées : rien à reprévoir, les briques serviront sur les questions suivantes de même forme (comptage 20) ; noté sur la page",
    "reste": ""
+  },
+  {
+   "date": "2026-12-19",
+   "sujet": "Veille : arXiv répondait 429 depuis le 17/12 ; exception documentée pour l'API d'arXiv",
+   "source": "demande de l'auteur (« voir où se trouve le problème d'arXiv, et le réparer si possible », 15 h 33) ; décision : « L'API avec une exception » (15 h 41)",
+   "etat": "fait",
+   "fait": "diagnostic par sonde depuis le serveur (retirée) : une requête isolée passe, la rafale de la veille (20 requêtes de 500 résultats à 3 s) était limitée ; robots.txt de export.arxiv.org : « Disallow: / » : la veille appelait l'API sans le lire depuis le 24/11 (règle enfreinte, signalée à l'auteur) ; la série quotidienne arxiv_cs_ai / arxiv_cs_lg, elle, était refusée par robots.txt et n'a jamais eu de valeur ; exception documentée dans politesse.API_OFFICIELLES limitée au chemin /api/ (les flux RSS de export.arxiv.org restent soumis au robots.txt) ; veille_articles.py : 16 expressions par requête (10 requêtes), 200 résultats au plus, 10 s entre deux, 429 : Retry-After (au moins 60 s), un seul nouvel essai, puis arrêt d'arXiv pour la journée en gardant les lots lus ; lot plein signalé ; collecte_series_publiques.py : https, au plus 20 requêtes par nuit, 10 s entre deux, arrêt au premier refus ; fiche sciences-techniques mise à jour ; tests ; relecture indépendante ; suite complète",
+   "reste": "vérifier la veille de demain 4 h 37 UTC (arXiv présent, pas de 429) et la série arXiv de la nuit (0 h 25 UTC)"
   }
  ]
 }

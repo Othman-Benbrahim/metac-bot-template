@@ -40,3 +40,53 @@ def test_titres_exclus(tmp_path):
     arts = [{"id": "z:1", "titre": "VocLab: SKOS Controlled Vocabulary Management", "resume": "SKOS SKOS", "source": "Zenodo"},
             {"id": "z:2", "titre": "Autre outil SKOS", "resume": "SKOS", "source": "Zenodo"}]
     assert [a["id"] for a in va.trier(arts, mots, set(), 10, exclus=["voclab"])] == ["z:2"]
+
+
+def test_arxiv_exception_lots_et_arret():
+    """2026-12-19 : exception arXiv : 10 s entre deux requêtes, arrêt au premier échec en gardant les lots lus."""
+    import urllib.error
+
+    import veille_articles as v
+    atom = (b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><id>http://arxiv.org/abs/2612.00001v1</id>'
+            b'<title>T</title><summary>S</summary><published>2026-12-18T00:00:00Z</published></entry></feed>')
+    pauses, appels = [], []
+
+    def lire(u):
+        appels.append(u)
+        if len(appels) == 2:
+            raise urllib.error.HTTPError(u, 429, "Too Many", {}, None)
+        return atom
+    mots = {"fort": [f"terme{i}" for i in range(40)], "faible": []}
+    lus, err = v.arxiv(mots, 2, attendre=pauses.append, lire=lire)
+    assert len(appels) == 2 and pauses == [10]          # 40 expressions → 3 lots prévus, arrêt au 2e
+    assert [a["id"] for a in lus] == ["arxiv:2612.00001"] and "lot 2" in err
+
+
+def test_get_arxiv_429_retry_after(monkeypatch):
+    import urllib.error
+    import urllib.request
+
+    import veille_articles as v
+    n = []
+
+    class R:
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+        def read(self): return b"ok"
+
+    def ouvrir(req, timeout=60):
+        n.append(1)
+        if len(n) == 1:
+            raise urllib.error.HTTPError("u", 429, "x", {"Retry-After": "120"}, None)
+        return R()
+    monkeypatch.setattr(urllib.request, "urlopen", ouvrir)
+    attentes = []
+    assert v._get_arxiv("https://export.arxiv.org/api/query", attendre=attentes.append) == b"ok" and attentes == [120]
+
+
+def test_arxiv_exception_politesse():
+    import politesse
+    assert politesse.autorise(None, "https://export.arxiv.org/api/query?search_query=x")
+    # l'exception ne couvre que /api/ : les flux de export.arxiv.org restent soumis au robots.txt
+    assert not any(k.endswith("/") and "https://export.arxiv.org/rss/cs.AI".startswith(k) for k in politesse.API_OFFICIELLES)
+    assert "https://export.arxiv.org" not in politesse.API_OFFICIELLES

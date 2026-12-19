@@ -126,20 +126,61 @@ def parser_atom(xml: bytes) -> list[dict]:
     return out
 
 
-def arxiv(mots: dict[str, list[str]], jours: int) -> list[dict]:
+# 2026-12-19 (décision de l'auteur, 15 h 41 : « L'API avec une exception ») : le robots.txt de export.arxiv.org refuse
+# tout aux robots d'exploration ; l'API est documentée pour les programmes (info.arxiv.org/help/api). Exception
+# documentée dans politesse.API_OFFICIELLES. Conditions : identité claire (UA), moins de requêtes (16 expressions par
+# requête, 200 résultats au plus), 10 s entre deux requêtes, 429 respecté (Retry-After, au moins 60 s, un seul nouvel
+# essai, puis arrêt d'arXiv pour la journée en gardant ce qui est déjà lu). Avant : 20 requêtes de 500 à 3 s, sans
+# lecture du robots.txt (429 du serveur depuis le 17/12).
+PAR_REQUETE_ARXIV = 16
+MAX_RESULTATS_ARXIV = 200
+
+
+def _get_arxiv(url: str, attendre=time.sleep) -> bytes:
+    for essai in (1, 2):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or essai == 2:
+                raise
+            try:
+                attendre(max(60, int(e.headers.get("Retry-After") or 60)))
+            except ValueError:
+                attendre(60)
+        except Exception:
+            if essai == 2:
+                raise
+            attendre(10)
+    return b""
+
+
+def arxiv(mots: dict[str, list[str]], jours: int, attendre=time.sleep, lire=None) -> tuple[list[dict], str | None]:
+    """(articles lus, erreur ou None) : une erreur arrête arXiv pour la journée sans perdre les lots déjà lus."""
+    import politesse
+    lire = lire or (lambda u: _get_arxiv(u, attendre))
     fin = date.today()
     debut = fin - timedelta(days=jours)
     vus, out = set(), []
     fortes = mots["fort"]
-    for i in range(0, len(fortes), 8):         # 8 expressions par requête : des URL raisonnables
-        q = requete_arxiv(fortes[i:i + 8], debut, fin)
-        url = f"{ARXIV}?{urllib.parse.urlencode({'search_query': q, 'start': 0, 'max_results': 500, 'sortBy': 'submittedDate'})}"
-        for a in parser_atom(_get(url)):
+    if not politesse.autorise(None, ARXIV):    # exception documentée : vrai sans lire le robots.txt
+        return out, "refusé par robots.txt"
+    for n, i in enumerate(range(0, len(fortes), PAR_REQUETE_ARXIV)):
+        if n:
+            attendre(politesse.PAUSE_API)
+        q = requete_arxiv(fortes[i:i + PAR_REQUETE_ARXIV], debut, fin)
+        url = f"{ARXIV}?{urllib.parse.urlencode({'search_query': q, 'start': 0, 'max_results': MAX_RESULTATS_ARXIV, 'sortBy': 'submittedDate'})}"
+        try:
+            lot = parser_atom(lire(url))
+        except Exception as e:
+            return out, f"{type(e).__name__}: {str(e)[:120]} (lot {n + 1} ; {len(out)} articles gardés)"
+        if len(lot) >= MAX_RESULTATS_ARXIV:
+            print(f"arXiv : lot {n + 1} plein ({len(lot)} résultats) : les plus anciens peuvent manquer", flush=True)
+        for a in lot:
             if a["id"] not in vus:
                 vus.add(a["id"])
                 out.append(a)
-        time.sleep(3)                          # règle d'usage de l'API arXiv
-    return out
+    return out, None
 
 
 GITHUB = "https://api.github.com/search/repositories"
@@ -321,10 +362,10 @@ def main() -> int:
     deja = set(json.loads(f_vus.read_text(encoding="utf-8"))) if f_vus.is_file() else set()
     articles, erreurs, semaine = [], [], ""
     if not a.sans_arxiv:
-        try:
-            articles += arxiv(mots, a.jours)
-        except Exception as e:
-            erreurs.append(f"arXiv ({type(e).__name__}: {str(e)[:120]})")
+        lus, err = arxiv(mots, a.jours)
+        articles += lus
+        if err:
+            erreurs.append(f"arXiv ({err})")
     if not a.sans_dair:
         try:
             semaine, d = dair()

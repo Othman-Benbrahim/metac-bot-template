@@ -22,7 +22,12 @@ API_OFFICIELLES = {"https://query.wikidata.org": "Wikidata:Data_access (interfac
                    # 2026-12-04 (décision de l'auteur) : API en lecture seule de 4chan, documentée pour les programmes
                    # (github.com/4chan/4chan-API) ; robots.txt de a.4cdn.org refuse les robots d'exploration. Règles de
                    # l'API tenues dans collecte_pol.py : 1 requête/s au plus, If-Modified-Since, source citée.
-                   "https://a.4cdn.org": "API officielle de 4chan (github.com/4chan/4chan-API), règles de l'API respectées"}
+                   "https://a.4cdn.org": "API officielle de 4chan (github.com/4chan/4chan-API), règles de l'API respectées",
+                   # 2026-12-19, 15 h 41 (décision de l'auteur, « L'API avec une exception ») : robots.txt de
+                   # export.arxiv.org refuse tout aux robots d'exploration ; l'API est documentée pour les programmes
+                   # (info.arxiv.org/help/api). Conditions : identité claire, peu de requêtes, 10 s entre deux,
+                   # Retry-After respecté (veille_articles.py, collecte_series_publiques.py).
+                   "https://export.arxiv.org/api/": "API d'arXiv (chemin /api/ seulement ; les flux RSS restent soumis au robots.txt) (info.arxiv.org/help/api), requêtes peu nombreuses et espacées"}
 PAUSE_API = 10   # secondes entre deux requêtes à une interface officielle
 
 
@@ -42,8 +47,8 @@ def autorise(client, url: str) -> bool:
     """robots.txt du site lu une fois par passage ; absent ou illisible = autorisé (usage courant), refus explicite = non."""
     p = urlparse(url)
     base = f"{p.scheme}://{p.netloc}"
-    if base in API_OFFICIELLES:
-        return True
+    if base in API_OFFICIELLES or any(k.endswith("/") and url.startswith(k) for k in API_OFFICIELLES):
+        return True                              # exception documentée (hôte entier, ou chemin quand la clé finit par /)
     if base not in _ROBOTS:
         try:
             r = client.get(base + "/robots.txt", headers={"User-Agent": UA}, timeout=20)

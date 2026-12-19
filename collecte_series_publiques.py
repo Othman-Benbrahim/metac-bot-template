@@ -68,10 +68,10 @@ TRESOR_TAUX = "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v
 PSD = {"grains": "https://apps.fas.usda.gov/psdonline/downloads/psd_grains_pulses_csv.zip",
        "oleagineux": "https://apps.fas.usda.gov/psdonline/downloads/psd_oilseeds_csv.zip"}
 CULTURES = {"Wheat": "ble", "Corn": "mais", "Rice, Milled": "riz", "Oilseed, Soybean": "soja"}
-ARXIV = "http://export.arxiv.org/api/query"
+ARXIV = "https://export.arxiv.org/api/query"   # 2026-12-19 : https (http renvoie 301)
 ARXIV_CATS = {"arxiv_cs_ai": "cs.AI", "arxiv_cs_lg": "cs.LG"}
 ARXIV_JOURS = 45
-ARXIV_MAX = 60
+ARXIV_MAX = 20   # 2026-12-19 : exception arXiv (politesse) : au plus 20 requêtes par nuit, 10 s entre deux
 PAUSE = 2.0
 PIED3 = 0.0283168
 
@@ -378,9 +378,12 @@ def principal() -> int:
                 q = f"cat:{cat} AND submittedDate:[{j:%Y%m%d}0000 TO {j:%Y%m%d}2359]"
                 r = get(ARXIV, params={"search_query": q, "max_results": 0})
                 n += 1
+                if r is None:                       # refus ou 429 : arXiv arrêté pour la nuit (exception : aucune rafale)
+                    n = ARXIV_MAX
+                    continue
                 if r is not None and (t := total_arxiv(r.text)) is not None:
                     series[nom][j.isoformat()] = float(t)
-                time.sleep(1.0)                                      # 3 s au total entre deux requêtes arXiv
+                politesse.pause_api(r)                               # 10 s (exception arXiv), 429 : Retry-After
         print(f"arXiv : {n} requêtes", flush=True)
     if not any(series.values()):
         print("::warning::aucune série ; rien écrit.")
