@@ -1,25 +1,18 @@
 {
- "jour": "2026-12-17",
+ "jour": "2026-12-18",
  "gdelt_lu": true,
  "alertes": [
   {
    "guerre": "russie_ukraine",
-   "jour": "2026-12-17",
+   "jour": "2026-12-18",
    "sources": {
     "puits": {
-     "n": 3
+     "n": 7
     }
    },
    "statut": "a_verifier",
    "modele": "gemini/gemini-flash-latest",
    "titres": [
-    {
-     "titre": "Ukraine and Russia confirm ceasefire over end-of-year holidays",
-     "lien": "https://globalnation.inquirer.net/352792/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays",
-     "source": "globalnation.inquirer.net",
-     "jour": "2026-12-15",
-     "classe": "treve_declaree"
-    },
     {
      "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky souhaite qu’un cessez-le-feu durable découle des trêves prévues pour les fêtes",
      "lien": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-volodymyr-zelensky-souhaite-qu-un-cessez-le-feu-durable-debouche-des-treves-prevues-pour-les-fetes_6821338_3210.html",
@@ -33,6 +26,41 @@
      "source": "themoscowtimes.com",
      "jour": "2026-12-17",
      "classe": "treve_declaree"
+    },
+    {
+     "titre": "Ukraine hits Crimea’s Kerch Bridge again as Zelensky urges extended ceasefire",
+     "lien": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire",
+     "source": "scmp.com",
+     "jour": "2026-12-18",
+     "classe": "treve_proposee_ou_negociee"
+    },
+    {
+     "titre": "Zelensky calls for uninterrupted ceasefire from December 24 to January 8, rather than three shorter holiday truces",
+     "lien": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia",
+     "source": "meduza.io",
+     "jour": "2026-12-18",
+     "classe": "treve_proposee_ou_negociee"
+    },
+    {
+     "titre": "Europe's ceasefire demands on Russia meant to buy time for Kiev again — diplomat",
+     "lien": "https://tass.com/politics/2237849",
+     "source": "tass.com",
+     "jour": "2026-12-18",
+     "classe": "treve_proposee_ou_negociee"
+    },
+    {
+     "titre": "Ukraine strikes Putin's flagship Crimean Bridge ahead of US-brokered holiday truce",
+     "lien": "https://www.indiatoday.in/world/story/ukraine-hits-crimean-bridge-days-before-us-brokered-holiday-ceasefire-3064579-2026-12-19?utm_source=rss",
+     "source": "indiatoday.in",
+     "jour": "2026-12-18",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "Ukraine en direct : les trêves de Noël offrent une \"bonne chance\" pour un cessez-le-feu permanent, selon Zelensky",
+     "lien": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie",
+     "source": "france24.com",
+     "jour": "2026-12-18",
+     "classe": "treve_proposee_ou_negociee"
     }
    ]
   }

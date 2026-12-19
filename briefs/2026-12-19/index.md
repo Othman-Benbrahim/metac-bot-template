@@ -1,0 +1,18 @@
+# Briefs du 2026-12-19
+
+- [lex-vice-presidente-des-philippines-sara-duterte-accepte-sa](lex-vice-presidente-des-philippines-sara-duterte-accepte-sa.md) (mistral/mistral-small-latest)
+- [japon-emet-une-alerte-d-une-semaine-apres-un-seisme-au-large](japon-emet-une-alerte-d-une-semaine-apres-un-seisme-au-large.md) (mistral/mistral-small-latest)
+- [en-georgie-une-loi-renforcee-sur-les-animaux-errants-suscite](en-georgie-une-loi-renforcee-sur-les-animaux-errants-suscite.md) (mistral/mistral-small-latest)
+- [un-depute-argentin-dechire-le-drapeau-britannique-au-congres](un-depute-argentin-dechire-le-drapeau-britannique-au-congres.md) (mistral/mistral-small-latest)
+- [le-pakistan-exhorte-la-communaute-internationale-a-agir-cont](le-pakistan-exhorte-la-communaute-internationale-a-agir-cont.md) (mistral/mistral-small-latest)
+- [sanctions-americaines-contre-des-entites-indiennes-liees-au](sanctions-americaines-contre-des-entites-indiennes-liees-au.md) (gemini/gemini-flash-latest)
+- [le-congres-americain-passe-outre-le-veto-presidentiel-sur-le](le-congres-americain-passe-outre-le-veto-presidentiel-sur-le.md) (gemini/gemini-flash-latest)
+- [le-royaume-uni-accelererait-lenvoi-dun-successeur-a-zelensky](le-royaume-uni-accelererait-lenvoi-dun-successeur-a-zelensky.md) (mistral/mistral-small-latest)
+- [les-tensions-tarifaires-entre-les-etats-unis-et-le-bresil-af](les-tensions-tarifaires-entre-les-etats-unis-et-le-bresil-af.md) (mistral/mistral-small-latest)
+- [l-europe-pointe-un-controle-insuffisant-sur-la-gestation-pou](l-europe-pointe-un-controle-insuffisant-sur-la-gestation-pou.md) (mistral/mistral-small-latest)
+- [l-italie-adopte-une-loi-limitant-l-acces-aux-reseaux-sociaux](l-italie-adopte-une-loi-limitant-l-acces-aux-reseaux-sociaux.md) (mistral/mistral-small-latest)
+- [cooperation-franco-belge-sur-la-dissuasion-nucleaire-avancee](cooperation-franco-belge-sur-la-dissuasion-nucleaire-avancee.md) (gemini/gemini-flash-latest)
+- [opposition-mondiale-aux-centres-de-donnees-et-enjeux-de-regu](opposition-mondiale-aux-centres-de-donnees-et-enjeux-de-regu.md) (mistral/mistral-small-latest)
+- [entretien-avec-raphael-glucksmann-sur-sa-candidature-preside](entretien-avec-raphael-glucksmann-sur-sa-candidature-preside.md) (mistral/mistral-small-latest)
+- [condamnations-lourdes-pour-des-pompiers-et-ouvriers-forestie](condamnations-lourdes-pour-des-pompiers-et-ouvriers-forestie.md) (mistral/mistral-small-latest)
+- [effondrement-du-pib-cubain-et-durcissement-des-sanctions-ame](effondrement-du-pib-cubain-et-durcissement-des-sanctions-ame.md) (gemini/gemini-flash-latest)

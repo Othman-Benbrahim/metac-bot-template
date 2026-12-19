@@ -1,21 +1,21 @@
 {
- "genere_le": "2026-12-18",
+ "genere_le": "2026-12-19",
  "compartiments_sans_serie": [
   [
    "dirigeants-elus:executifs",
-   58
+   59
   ],
   [
    "politique-interieure:gouvernement",
-   38
+   39
+  ],
+  [
+   "militaire:forces",
+   26
   ],
   [
    "asie-du-sud:pakistan_interieur",
    26
-  ],
-  [
-   "militaire:forces",
-   23
   ],
   [
    "politique-interieure:contestation",
@@ -34,20 +34,20 @@
    15
   ],
   [
+   "monnaie-pouvoir:sanctions_financieres",
+   15
+  ],
+  [
+   "politique-interieure:procedures",
+   15
+  ],
+  [
    "politique-interieure:partis",
    14
   ],
   [
-   "monnaie-pouvoir:sanctions_financieres",
-   13
-  ],
-  [
    "politique-americaine:commerce",
-   13
-  ],
-  [
-   "politique-interieure:procedures",
-   12
+   14
   ],
   [
    "dirigeants-elus:diplomatie_personnelle",
@@ -63,18 +63,22 @@
   ],
   [
    "dirigeants-elus:justice_immunites",
-   8
+   9
   ],
   [
    "union-europeenne:sanctions_ue",
-   8
+   9
+  ],
+  [
+   "dirigeants-elus:departs",
+   7
   ],
   [
    "organisations-internationales:justice_internationale",
    7
   ],
   [
-   "dirigeants-elus:departs",
+   "medias-diffusion:plateformes_sociales",
    6
   ],
   [
@@ -82,8 +86,8 @@
    6
   ],
   [
-   "medias-diffusion:plateformes_sociales",
-   5
+   "securite-publique:prisons",
+   6
   ],
   [
    "medias-diffusion:cinema_series",
@@ -98,7 +102,7 @@
    5
   ],
   [
-   "securite-publique:prisons",
+   "sciences-techniques:regulation",
    5
   ],
   [
@@ -110,11 +114,11 @@
    4
   ],
   [
-   "sciences-techniques:regulation",
+   "information-cyber:plateformes",
    4
   ],
   [
-   "information-cyber:plateformes",
+   "union-europeenne:institutions",
    4
   ],
   [
@@ -130,8 +134,20 @@
    4
   ],
   [
+   "economie-entreprises:conjoncture",
+   4
+  ],
+  [
    "humain:opinion_publique",
    4
+  ],
+  [
+   "organisations-internationales:conseil_securite",
+   4
+  ],
+  [
+   "information-cyber:recits",
+   3
   ],
   [
    "militaire:alliances",
@@ -158,15 +174,15 @@
    3
   ],
   [
-   "union-europeenne:institutions",
+   "organisations-internationales:onu",
+   3
+  ],
+  [
+   "frontieres:etats",
    3
   ],
   [
    "plancher-social:pauvrete",
-   3
-  ],
-  [
-   "economie-entreprises:conjoncture",
    3
   ],
   [
@@ -180,14 +196,6 @@
   [
    "asie-du-sud:inde_puissance",
    3
-  ],
-  [
-   "organisations-internationales:conseil_securite",
-   3
-  ],
-  [
-   "information-cyber:recits",
-   2
   ],
   [
    "surveillance-espionnage:biometrie",
@@ -214,10 +222,6 @@
    2
   ],
   [
-   "organisations-internationales:onu",
-   2
-  ],
-  [
    "corruption:grande_corruption",
    2
   ],
@@ -226,15 +230,15 @@
    2
   ],
   [
-   "frontieres:etats",
-   2
-  ],
-  [
    "societe-droits:genre_minorites",
    2
   ],
   [
    "societe-droits:droits_humains",
+   2
+  ],
+  [
+   "minerais-critiques:controles_export",
    2
   ],
   [
@@ -326,10 +330,6 @@
    1
   ],
   [
-   "minerais-critiques:controles_export",
-   1
-  ],
-  [
    "union-europeenne:politiques_communes",
    1
   ],
@@ -379,6 +379,10 @@
   ],
   [
    "corruption:corruption_quotidienne",
+   1
+  ],
+  [
+   "partis-politiques:gauche_sociale_democrate",
    1
   ]
  ]
