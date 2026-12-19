@@ -1,24 +1,24 @@
 {
- "scellees": 61,
+ "scellees": 81,
  "resolues": 2,
  "controles": {
   "1_prevision_avant_resolution": true,
   "2_aucun_doublon": true,
   "3_echecs_sous_20pc": true,
-  "part_echecs": 0.016,
+  "part_echecs": 0.012,
   "4_issues_autres_comptees": 1,
   "resolutions_sans_date": 0,
   "valides": true
  },
  "arrondi_Q": {
-  "n": 60,
-  "multiple_005": 0.783,
-  "multiple_01": 0.4
+  "n": 80,
+  "multiple_005": 0.812,
+  "multiple_01": 0.375
  },
  "arrondi_G": {
-  "n": 60,
-  "multiple_005": 0.983,
-  "multiple_01": 0.15
+  "n": 80,
+  "multiple_005": 0.988,
+  "multiple_01": 0.138
  },
  "il_faut": 250,
  "verdicts_rendus": {}
