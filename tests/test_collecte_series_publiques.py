@@ -129,3 +129,13 @@ def test_lire_tresor_taux():
                       {"record_date": "2026-09-30", "security_desc": "Total Interest-bearing Debt", "avg_interest_rate_amt": "3.37"}]}
     pts, vus = c.lire_tresor_taux(corps)
     assert pts == [("2026-09-30", 3.37), ("2026-10-31", 3.385)] and "Treasury Bills" in vus
+
+
+def test_compter_ukhsa():
+    import pytest
+
+    import collecte_series_publiques as csp
+    d = [{"status": s} for s in ("Green", "Yellow", "Amber", "Red", "Green")]
+    assert csp.compter_ukhsa(d) == (3, 2)
+    with pytest.raises(ValueError):
+        csp.compter_ukhsa([])

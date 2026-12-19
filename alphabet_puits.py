@@ -587,6 +587,36 @@ async def maladies_animales_angleterre(maladie: str = "bird-flu", avant: date | 
                    "https://www.gov.uk/animal-disease-cases-england", lire_cas_animaux(d), avant, **extra)
 
 
+# 2026-12-19 (« Branche ce que tu peux ») : alertes santé-météo de l'UKHSA (froid, chaleur), par région d'Angleterre.
+# Adresse du tableau de bord (robots.txt : « Allow: / ») ; état présent seulement : l'historique est collecté chaque
+# nuit dans les séries publiques (ukhsa_cold_*, ukhsa_heat_*).
+NIVEAUX_UKHSA = {"green": 0, "yellow": 1, "amber": 2, "red": 3}
+
+
+def lire_alertes_ukhsa(d) -> list[dict]:
+    pts = []
+    for x in d if isinstance(d, list) else []:
+        st = str(x.get("status") or "")
+        if st.lower() not in NIVEAUX_UKHSA:
+            continue
+        pts.append({"date": _jour(x.get("refresh_date")) or "", "valeur": float(NIVEAUX_UKHSA[st.lower()]),
+                    "titre": f"{x.get('geography_name')} ({x.get('geography_code')}) : {st} (mis à jour le "
+                             f"{x.get('refresh_date')})"})
+    return [p for p in pts if p["date"]]
+
+
+async def alertes_sante_uk(type_alerte: str = "cold", avant: date | None = None) -> dict:
+    if avant is not None and avant < datetime.now(timezone.utc).date():
+        raise ErreurSource("alertes_sante_uk : état présent seulement (historique : séries publiques ukhsa_*)")
+    t = "heat" if str(type_alerte).lower().startswith(("heat", "chal")) else "cold"
+    d = await _get(f"https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/{t}")
+    pts = lire_alertes_ukhsa(d)
+    n = sum(1 for p in pts if p["valeur"] >= 1)
+    return _releve("UKHSA", f"alertes santé-météo ({'froid' if t == 'cold' else 'chaleur'}) par région d'Angleterre : "
+                   f"0 vert, 1 jaune, 2 orange, 3 rouge ; {n} région(s) sur {len(pts)} en alerte",
+                   f"https://ukhsa-dashboard.data.gov.uk/weather-health-alerts/{t}", pts, None)
+
+
 async def alertes_ukraine(avant: date | None = None) -> dict:
     """Régions d'Ukraine sous alerte aérienne en ce moment (alerts.com.ua). Pas d'historique : refusé pour une date
     passée (sinon ce serait un regard vers l'avant)."""
@@ -1615,6 +1645,10 @@ CATALOGUE_EXOTIQUES = {
                                              "aviaire dans les élevages et chez les oiseaux captifs, fièvre catarrhale…), "
                                              "datés, avec référence de cas (APHA/Défra, gov.uk) : questions sur un "
                                              "nombre de foyers dans une saison"},
+    "alertes_sante_uk": {"fn": alertes_sante_uk, "nature": "niveau", "comptable": False,
+                         "params": '{"type_alerte": "cold (défaut) ou heat"}',
+                         "pour": "alertes santé-météo de l'UKHSA (froid ou chaleur) par région d'Angleterre en ce "
+                                 "moment : vert, jaune, orange, rouge (état présent seulement, aucun historique)"},
     "alertes_ukraine": {"fn": alertes_ukraine, "nature": "evenements", "comptable": False,
                         "params": "{}",
                         "pour": "régions d'Ukraine sous alerte aérienne en ce moment (état courant, sans historique)"},

@@ -40,3 +40,12 @@ def test_cas_animaux_sans_regard_vers_l_avant():
     assert len(pts) == 1 and pts[0]["publie_le"] == "2026-12-12"
     assert ap_._releve("s", "t", "u", pts, date(2026, 12, 11))["points"] == []
     assert len(ap_._releve("s", "t", "u", pts, date(2026, 12, 12))["points"]) == 1
+
+
+def test_alertes_ukhsa():
+    import alphabet_puits as ap_
+    d = [{"status": "Green", "geography_name": "London", "geography_code": "E12000007", "refresh_date": "2026-12-13T09:00:00Z"},
+         {"status": "Amber", "geography_name": "North East", "geography_code": "E12000001", "refresh_date": "2026-12-13T09:00:00Z"}]
+    pts = ap_.lire_alertes_ukhsa(d)
+    assert [p["valeur"] for p in pts] == [0.0, 2.0] and pts[0]["date"] == "2026-12-13"
+    assert "alertes_sante_uk" in ap_.CATALOGUE

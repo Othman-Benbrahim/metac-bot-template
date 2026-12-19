@@ -20,6 +20,8 @@ n'empêche pas les autres ; robots.txt vérifié pour chacune.
 - psd_<culture>_production, psd_<culture>_stocks : production et stocks de fin de campagne MONDIAUX prévus par l'USDA
   pour la dernière campagne (PSD Online, mêmes chiffres que le rapport WASDE), datés du jour de la collecte : la
   série montre les révisions mensuelles ; millions de tonnes ;
+- ukhsa_cold_regions_alerte, ukhsa_cold_regions_orange_rouge, ukhsa_heat_* (2026-12-19) : régions d'Angleterre en
+  alerte santé-météo de l'UKHSA (jaune ou plus ; orange ou rouge), un point par nuit (l'API n'a pas d'historique).
 - arxiv_cs_ai, arxiv_cs_lg : prépublications soumises par jour (API arXiv, 3 s entre deux requêtes).
 
 Registre : registre/series-publiques.csv (serie, jour, valeur), fusionné à chaque passage (les séries à historique court
@@ -256,6 +258,14 @@ def lire_psd(contenu_zip: bytes) -> dict[str, float]:
     return out
 
 
+def compter_ukhsa(d) -> tuple[int, int]:
+    """(régions en alerte jaune ou plus, régions en orange ou rouge) ; une réponse sans région lève ValueError."""
+    st = [str(x.get("status") or "").lower() for x in d if isinstance(x, dict)] if isinstance(d, list) else []
+    if not st:
+        raise ValueError("aucune région")
+    return sum(s in ("yellow", "amber", "red") for s in st), sum(s in ("amber", "red") for s in st)
+
+
 def total_arxiv(xml: str) -> int | None:
     m = re.search(r"<opensearch:totalResults[^>]*>(\d+)<", xml)
     return int(m.group(1)) if m else None
@@ -360,6 +370,17 @@ def principal() -> int:
                             poser(nom, v)
                 except Exception as e:
                     print(f"::warning::sécheresse suisse ({cle}) : {type(e).__name__}")
+        # 2026-12-19 : alertes santé-météo de l'UKHSA (robots.txt du tableau de bord : permis) : nombre de régions
+        # d'Angleterre en alerte (jaune ou plus) et en alerte orange ou rouge, un point par jour (l'API n'a pas
+        # d'historique : la série se construit ici)
+        for typ in ("cold", "heat"):
+            if (r := get(f"https://ukhsa-dashboard.data.gov.uk/api/proxy/alerts/v1/{typ}")) is not None:
+                try:
+                    n_alerte, n_orange = compter_ukhsa(r.json())
+                    poser(f"ukhsa_{typ}_regions_alerte", [(aujourdhui.isoformat(), float(n_alerte))])
+                    poser(f"ukhsa_{typ}_regions_orange_rouge", [(aujourdhui.isoformat(), float(n_orange))])
+                except Exception as e:
+                    print(f"::warning::UKHSA ({typ}) : {type(e).__name__}")
         dernier_psd = max(series.get("psd_ble_stocks", {}) or {"": 0})
         if not dernier_psd or dernier_psd < (aujourdhui - timedelta(days=6)).isoformat():
             for _, url in PSD.items():

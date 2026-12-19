@@ -27,11 +27,8 @@ API_OFFICIELLES = {"https://query.wikidata.org": "Wikidata:Data_access (interfac
                    # export.arxiv.org refuse tout aux robots d'exploration ; l'API est documentée pour les programmes
                    # (info.arxiv.org/help/api). Conditions : identité claire, peu de requêtes, 10 s entre deux,
                    # Retry-After respecté (veille_articles.py, collecte_series_publiques.py).
-                   # 2026-12-19, 18 h 47 (décision de l'auteur, « Oui ») : robots.txt de api.ukhsa-dashboard.data.gov.uk
-                   # refuse tout ; l'API du tableau de bord de l'UKHSA est documentée pour les programmes, sans clé
-                   # (ukhsa-dashboard.data.gov.uk/access-our-data). Chemin /alerts/ seulement (alertes santé-météo),
-                   # requêtes rares (une par question), identité claire.
-                   "https://api.ukhsa-dashboard.data.gov.uk/alerts/": "API de l'UKHSA, alertes santé-météo (chemin /alerts/ seulement)",
+                   # 2026-12-19 : l'exception UKHSA accordée à 18 h 47 s'est révélée inutile : les mêmes alertes sont
+                   # servies par ukhsa-dashboard.data.gov.uk/api/proxy/alerts/, que son robots.txt permet (« Allow: / »).
                    "https://export.arxiv.org/api/": "API d'arXiv (chemin /api/ seulement ; les flux RSS restent soumis au robots.txt) (info.arxiv.org/help/api), requêtes peu nombreuses et espacées"}
 PAUSE_API = 10   # secondes entre deux requêtes à une interface officielle
 
