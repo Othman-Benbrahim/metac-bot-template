@@ -1,0 +1,446 @@
+{
+ "candidats": [
+  "CRO@6",
+  "CTR@6",
+  "INC@6",
+  "POL@6",
+  "RES@4",
+  "RSN@4"
+ ],
+ "contre_candidate": [
+  "CTR@6",
+  "RES@4"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le cours d'ANT passe de 83 $ (IPO du 19 novembre 2026) à 97,17 $ en clôture du premier jour, puis à 155,07 $ le 19 décembre 2026 (+12,78 % en une séance), soit environ +53 % au-dessus du prix d'introduction au 14 décembre.",
+   "objet": "cours de l'action Anthropic (ANT) au Nasdaq",
+   "source": "20min.ch (2026-12-19) ; fool.com (2026-12-19)",
+   "source_url": "https://20min.ch/fr/story/intelligence-artificielle-anthropic-au-dessus-des-2-000-milliards-de-dollars-en-bourse-103688327",
+   "date_consultation": "2026-12-19",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "20min.ch, §2",
+     "relation": "soutient",
+     "extrait": "Le titre Anthropic s'est envolé de plus de 12,78 % à 155,07 dollars"
+    },
+    {
+     "localisation": "fool.com, §2",
+     "relation": "soutient",
+     "extrait": "shares have performed extremely well over the past few weeks and now sit roughly 53% above the IPO price (as of Dec. 14)"
+    }
+   ],
+   "contre_observation": "Le titre a chuté de 28 % depuis son plus haut dès le 27 novembre 2026 et est retombé près du prix d'IPO de 83 $, puis a de nouveau reculé d'environ 8,2 % le 7 décembre après un appel à une pause sur l'IA.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un média généraliste suisse et un site d'analyse financière américain : deux producteurs distincts rapportant les mêmes cotations"
+   },
+   "garantie": {
+    "mecanisme": "une grandeur augmente à un taux qui dépend de son propre niveau, jusqu'à une limite de capacité",
+    "support": {
+     "type": "donnee",
+     "reference": "série de clôtures ANT depuis l'IPO du 19 novembre 2026 (83 $ ; 97,17 $ ; 106,45 $ le 30/11 ; 115,68 $ le 07/12 ; 125,68 $ le 14/12 ; 141,82 $ le 18/12 ; 155,07 $ le 19/12)",
+     "disponible_le": "2026-12-19"
+    },
+    "attendu": "une série datée dont l'accroissement suit le niveau atteint, avec une limite ou une saturation identifiée",
+    "contredirait": "une hausse ponctuelle, ou à taux indépendant du niveau"
+   },
+   "option": {
+    "acteur": "investisseurs sur ANT",
+    "avant": "valoriser ANT sur la base du prix d'IPO de 83 $",
+    "apres": "valoriser ANT sur une trajectoire de croissance du chiffre d'affaires annualisé (47 Md$ en mai à 81 Md$ fin octobre) et un cours supérieur à 150 $"
+   },
+   "a6": "CROISSANCE@6 : ÉMERGENCE → (le prix de marché est formé par l'offre et la demande, non par un taux auto-entretenu) ; PROPORTION → (aucun ratio publié n'est le mécanisme de la hausse) ; TRANSFORMATION → (l'entreprise et son activité restent les mêmes, seule la cotation change)"
+  },
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le 15 décembre 2026, jusqu'à 303 millions d'actions ANT sortent du lock-up (2,2 % du capital en circulation), avec des échéances suivantes le 5 janvier, le 19 janvier et le 2 février 2027 ; le 14 décembre, le titre recule jusqu'à 4 % avant cette échéance.",
+   "objet": "offre d'actions ANT disponible à la vente",
+   "source": "Bloomberg (2026-12-14) ; Reuters via Boursorama (2026-12-14)",
+   "source_url": "https://bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
+   "date_consultation": "2026-12-19",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "Bloomberg, §1",
+     "relation": "soutient",
+     "extrait": "a lockup on as many as 303 million shares is set to expire on December 15"
+    },
+    {
+     "localisation": "Reuters/Boursorama, §3",
+     "relation": "soutient",
+     "extrait": "Jusqu'à 303 millions d'actions, représentant 2,2% du capital en circulation de la société, pourront être vendues d'ici le 15 décembre"
+    }
+   ],
+   "contre_observation": "Le 14 décembre, malgré l'échéance de lock-up, le titre progresse de 3,2 % à 125,68 $ grâce aux recommandations optimistes de Wall Street (Morgan Stanley premier choix), et le 18 décembre il atteint 141,82 $ puis 155,07 $ le 19 décembre.",
+   "portee": "substantielle",
+   "force_initiale": "F",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Bloomberg et Reuters : deux agences de presse financière distinctes, chacune citant les documents déposés par la société"
+   },
+   "garantie": {
+    "mecanisme": "une limite contractuelle (lock-up) retire des options de vente aux actionnaires initiaux jusqu'à une date fixée",
+    "support": {
+     "type": "texte",
+     "reference": "prospectus d'Anthropic, calendrier de libération des actions bloquées (cité par Morningstar, 2026-11-20)",
+     "disponible_le": "2026-11-20"
+    },
+    "attendu": "une option nommée (vendre ses titres) devient accessible à une date donnée, avec un effet de pression sur le cours",
+    "contredirait": "une option restée accessible, seulement plus coûteuse"
+   },
+   "option": {
+    "acteur": "actionnaires initiaux d'Anthropic",
+    "avant": "ne pas pouvoir céder leurs actions avant le 15 décembre 2026",
+    "apres": "pouvoir céder jusqu'à 303 millions d'actions à partir du 15 décembre 2026"
+   },
+   "a6": "CONTRAINTE@6 : HIÉRARCHIE → (le lock-up ne crée pas de rang de créanciers, il borne la cession) ; INCERTITUDE → (la limite fixe une date, elle n'ouvre pas d'éventail d'issues) ; POLARITÉ → (aucune opposition bipolaire structurante n'est portée par le lock-up) ; TRACE·MÉMOIRE → (le lock-up est une règle contractuelle en cours, pas un précédent hérité)"
+  },
+  {
+   "carte": "INC",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le 14 décembre 2026, ANT recule jusqu'à 4 % avant l'expiration du lock-up et le lancement par OpenAI de GPT-6.3 Astra ; les traders attendent le « déblocage » du 15 décembre pour savoir si la demande résiste, et les analystes affichent des cibles dispersées de 105 $ à 300 $.",
+   "objet": "trajectoire du cours ANT après le 15 décembre 2026",
+   "source": "Bloomberg (2026-12-14) ; vtmarkets.com (2026-12-09) ; fool.com (2026-11-27)",
+   "source_url": "https://bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
+   "date_consultation": "2026-12-19",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "Bloomberg, §1",
+     "relation": "soutient",
+     "extrait": "Anthropic PBC shares fell in overnight trading ahead of the expiry of post-IPO lockup restrictions"
+    },
+    {
+     "localisation": "vtmarkets, §2",
+     "relation": "soutient",
+     "extrait": "Le prochain test sera le « déblocage » (fin de la période pendant laquelle certaines actions ne peuvent pas être vendues), qui dira si cette demande résiste"
+    },
+    {
+     "localisation": "fool.com, §4",
+     "relation": "soutient",
+     "extrait": "Among 15 analysts, Anthropic has a median target price of $137.50 per share"
+    }
+   ],
+   "contre_observation": "Le 18 décembre, le titre s'échange à 141,82 $ avec une probabilité de poursuite de la hausse estimée à 73 % et une bande de volatilité 131,75–151,89 $, puis clôture à 155,07 $ le 19 décembre : l'indétermination s'est en partie résorbée à la hausse.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Bloomberg, un courtier (vtmarkets) et un site d'analyse (fool.com) : trois producteurs distincts"
+   },
+   "garantie": {
+    "mecanisme": "plusieurs états futurs restent possibles et cette indétermination règle les conduites (attente, couverture, report)",
+    "support": {
+     "type": "donnee",
+     "reference": "dispersion des objectifs d'analystes sur ANT (105 $ à 300 $, médiane 137,50 $) et calendrier de lock-up",
+     "disponible_le": "2026-12-14"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée (attente du déblocage, positions couvertes)",
+    "contredirait": "des conduites identiques quelle que soit l'issue, ou une issue déjà connue des acteurs"
+   },
+   "option": {
+    "acteur": "traders et analystes sur ANT",
+    "avant": "anticiper la résistance de la demande sans connaître l'effet du déblocage",
+    "apres": "conditionner leurs positions à l'issue du lock-up du 15 décembre et au lancement de GPT-6.3 Astra"
+   },
+   "a6": "INCERTITUDE@6 : CTR → (le lock-up fixe une date, il n'ouvre pas d'éventail d'issues) ; ÉMERGENCE → (aucun prix ou moyen d'échange adopté sans autorité n'est en jeu)"
+  },
+  {
+   "carte": "POL",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le 14 décembre 2026, la baisse d'ANT est attribuée à la concurrence d'OpenAI, dont GPT-6.3 Astra est classé deuxième sur 111 modèles ; le 16 décembre, Citi décrit Anthropic, Google et OpenAI comme « neck and neck » et juge qu'il n'y aura pas de marché « winner-take-all ».",
+   "objet": "opposition Anthropic / OpenAI sur le marché des modèles d'IA",
+   "source": "Bloomberg (2026-12-14) ; Yahoo Finance / Stocktwits (2026-12-16)",
+   "source_url": "https://bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
+   "date_consultation": "2026-12-19",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "Bloomberg, §1",
+     "relation": "soutient",
+     "extrait": "rival OpenAI heightened competition"
+    },
+    {
+     "localisation": "Yahoo Finance, §3",
+     "relation": "soutient",
+     "extrait": "neck and neck"
+    }
+   ],
+   "contre_observation": "Citi place Google comme troisième acteur « incredibly well positioned » et affirme l'absence de marché winner-take-all : la lecture bipolaire Anthropic/OpenAI est explicitement relativisée.",
+   "portee": "substantielle",
+   "force_initiale": "F",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Bloomberg (agence) et Stocktwits/Yahoo Finance (compte rendu d'un analyste Citi) : deux producteurs distincts"
+   },
+   "garantie": {
+    "mecanisme": "deux pôles se définissent l'un par l'autre et organisent le champ ; rejoindre un pôle écarte de l'autre",
+    "support": {
+     "type": "texte",
+     "reference": "vtmarkets, « Anthropic contre OpenAI : la rivalité dans l'IA à 1 500 milliards de dollars » (2026-11-19)",
+     "disponible_le": "2026-11-19"
+    },
+    "attendu": "des alignements exclusifs : les gains de l'un se lisent comme des pertes de l'autre",
+    "contredirait": "une troisième position stable, ou des alignements croisés durables"
+   },
+   "option": {
+    "acteur": "investisseurs sur ANT",
+    "avant": "lire ANT comme une valeur IA sans rival coté identifié",
+    "apres": "lire chaque annonce d'OpenAI comme un risque direct pour le cours d'ANT"
+   },
+   "tiers": {
+    "type": "aucun",
+    "qui": "Google est cité comme troisième concurrent, non comme médiateur ou arbitre",
+    "fait": "Citi (2026-12-16) : « Competition among Anthropic, Google and OpenAI remains neck and neck »"
+   },
+   "a6": "POLARITÉ@6 : CTR → (le lock-up borne les cessions, il ne crée pas l'opposition)"
+  },
+  {
+   "carte": "RES",
+   "strate": 4,
+   "intensite": "f",
+   "fait": "Le 21 novembre 2026, la fin du rôle de stabilisation de Morgan Stanley (greenshoe exercé en totalité) fait chuter ANT d'environ 11 % vers 85 $ ; le 14 décembre, les recommandations de Morgan Stanley (premier choix) soutiennent le titre à 125,68 $, et un placement privé de 26 Md$ lie AMD, Google et Microsoft à Anthropic.",
+   "objet": "liens entre Anthropic et ses soutiens financiers (Morgan Stanley, AMD, Google, Microsoft)",
+   "source": "cmc.io (2026-11-21) ; Reuters via Boursorama (2026-12-14)",
+   "source_url": "https://cmc.io/fr/stories/581/anthropic-action-ipo-morgan-stanley-soutien",
+   "date_consultation": "2026-12-19",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "cmc.io, §1",
+     "relation": "soutient",
+     "extrait": "Morgan Stanley, qui faisait office d'agent de stabilisation pour son introduction en Bourse, a entièrement utilisé l'option de surallocation"
+    },
+    {
+     "localisation": "Reuters/Boursorama, §2",
+     "relation": "soutient",
+     "extrait": "Morgan Stanley a désigné Anthropic comme son premier choix"
+    }
+   ],
+   "contre_observation": "Le 14 décembre, la hausse de 3,2 % est attribuée aux recommandations de courtiers et non à un flux d'investisseurs lié ; le lien Morgan Stanley est une relation d'analyse, pas un pont de transmission de capitaux.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "cmc.io (courtier) et Reuters via Boursorama : deux producteurs distincts"
+   },
+   "garantie": {
+    "mecanisme": "la topologie des liens détermine les chemins par lesquels un flux passe ; un pont qui disparaît coupe le flux",
+    "support": {
+     "type": "cas",
+     "reference": "retrait de l'agent de stabilisation Morgan Stanley (2026-11-21) suivi d'une baisse d'environ 11 %",
+     "disponible_le": "2026-11-21"
+    },
+    "attendu": "un flux (soutien du cours) qui passe par un lien nommé, ou qui se bloque quand ce lien manque",
+    "contredirait": "une circulation indépendante des liens nommés"
+   },
+   "option": {
+    "acteur": "Anthropic",
+    "avant": "bénéficier d'un agent de stabilisation soutenant le cours post-IPO",
+    "apres": "dépendre des recommandations d'analystes et du placement privé (AMD, Google, Microsoft) pour soutenir le titre"
+   },
+   "a6": "RÉSEAU@4 : COMMUNAUTÉ → (aucune ressource partagée avec règles d'accès et sanctions n'est décrite) ; HIÉRARCHIE → (aucun ordre de décision tranché par un même acteur n'est établi) ; RÉCIPROCITÉ → (le placement privé est une souscription, aucun contre-don rappelé n'est observé)"
+  }
+ ],
+ "liaisons": [
+  "CRO@6 appui CTR@6",
+  "CTR@6 tension INC@6",
+  "INC@6 appui POL@6"
+ ],
+ "preuves_liaisons": [
+  "Le 19 décembre 2026, la hausse de 12,78 % à 155,07 $ s'inscrit dans une dynamique haussière persistante au-dessus des moyennes mobiles (tradersunion, 2026-12-18), malgré le lock-up du 15 décembre : la croissance du cours s'appuie sur la contrainte de libération des titres sans être bloquée par elle.",
+  "Le 14 décembre 2026, ANT recule jusqu'à 4 % avant l'expiration du lock-up du 15 décembre et le lancement de GPT-6.3 Astra (Bloomberg) : la contrainte datée et l'indétermination sur la demande se tendent l'une l'autre.",
+  "Le 14 décembre 2026, la baisse d'ANT est attribuée au lancement par OpenAI de GPT-6.3 Astra, classé deuxième sur 111 modèles (Bloomberg) : l'incertitude sur la trajectoire s'organise autour de l'opposition Anthropic/OpenAI."
+ ],
+ "questions": [
+  {
+   "question": "La clôture officielle Nasdaq d'ANT le 31 décembre 2026 est-elle strictement supérieure à 108 $ ?",
+   "si_oui": "CRO@6",
+   "si_non": "indetermine",
+   "resolution": "Nasdaq Official Closing Price d'ANT (ANT.O) le 31 décembre 2026, publié par le Nasdaq",
+   "justification": {
+    "oui": "une clôture supérieure à 108 $ confirme la poursuite de la trajectoire de croissance au-dessus du seuil après le pic de 155,07 $ du 19 décembre",
+    "non": "une clôture inférieure ou égale à 108 $ signalerait une correction qui ne désigne aucune carte de l'état"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Le 31 décembre 2026, le cours d'ANT est-il resté dans la bande de volatilité 131,75–151,89 $ identifiée le 18 décembre, ou l'a-t-il franchie ?",
+   "si_oui": "INC@6",
+   "si_non": "CRO@6",
+   "resolution": "cours de clôture ANT du 31 décembre 2026 comparé à la bande 131,75–151,89 $ (tradersunion, 2026-12-18)",
+   "justification": {
+    "oui": "le maintien dans la bande confirme que l'indétermination sur la trajectoire organise encore les positions",
+    "non": "une cassure nette au-dessus de la résistance prolonge la dynamique de croissance"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "RSN@4": "[non_cherchee] candidate du plan, non examinée par le lecteur (ajoutée par le bot)"
+ },
+ "etat": "[2026-12-19 | 13 jours] CROISSANCE@6[f] + CONTRAINTE@6[f] + INCERTITUDE@6[f] + POLARITÉ@6[f] + RÉSEAU@4[f]",
+ "disponible_le": "2026-12-19",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "croissance du cours d'Anthropic ANT depuis l'IPO du 19 novembre 2026, variation en pourcentage au 19 décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-19"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "CTR@6"
+   ],
+   "requete": "Anthropic ANT : le cours progresse-t-il par tendance de fond ou reste-t-il borné par la volatilité et les pauses de release ?",
+   "executee": true,
+   "date_execution": "2026-12-19"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Anthropic ANT : signes de retournement ou de correction du cours après le pic de +36 % en un mois",
+   "executee": true,
+   "date_execution": "2026-12-19"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "contraintes pesant sur Anthropic ANT : pause de release safety, lock-up, liquidité, calendrier de clôture Nasdaq du 31 décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-19"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "INC@6"
+   ],
+   "requete": "Anthropic ANT : la limite de 108 $ est-elle une contrainte active ou une simple incertitude de trajectoire ?",
+   "executee": true,
+   "date_execution": "2026-12-19"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Anthropic ANT : levée ou relâchement des contraintes (fin de pause de release, annonces réglementaires) avant le 31 décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-19"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "incertitude sur le cours d'Anthropic ANT : dispersion des attentes, newsflow OpenAI et pause de release en décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-19"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "POL@6"
+   ],
+   "requete": "Anthropic ANT : l'indétermination du cours s'organise-t-elle autour d'un affrontement bipolaire (Anthropic vs OpenAI) ou d'une simple dispersion ?",
+   "executee": true,
+   "date_execution": "2026-12-19"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Anthropic ANT : résolution de l'incertitude par annonces officielles avant le 31 décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-19"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "polarisation du secteur IA en décembre 2026 : Anthropic vs OpenAI, effets sur les cours respectifs",
+   "executee": true,
+   "date_execution": "2026-12-19"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@4"
+   ],
+   "requete": "réseau d'investisseurs et de partenaires d'Anthropic après l'IPO : flux et soutien du cours ANT",
+   "executee": true,
+   "date_execution": "2026-12-19"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RSN@4"
+   ],
+   "requete": "synchronisation des cours des valeurs IA (Anthropic, OpenAI, pairs) en décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-19"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "OUI si le Nasdaq Official Closing Price d'ANT le 31/12/2026 (ou la dernière clôture officielle précédente) est strictement supérieur à 108 $.",
+   "source_resolution": {
+    "emetteur": "Nasdaq Stock Market (Nasdaq Official Closing Price)",
+    "document": "Nasdaq Official Closing Price pour Anthropic Class A common stock (ANT) le 31/12/2026",
+    "regle_ambiguite": "Si le Nasdaq ne fixe aucun cours de clôture officiel ce jour-là, utiliser la dernière clôture officielle précédente."
+   },
+   "vue_exterieure": {
+    "frequence": 0.5,
+    "classe_de_reference": "séances de clôture où le cours d'une action nouvellement introduite en bourse (IPO) dépasse un seuil fixé par rapport à son prix d'introduction ou à sa dernière valeur connue, sur une fenêtre de même durée",
+    "source": "Étude Sapians sur les IPO tech (drawdown maximal médian de -54 % sur la première année ; performance médiane à 1 mois +2 %) et observatoire EY des opérations de marché 2025 (performances post-IPO positives)",
+    "periode": "2024-2026",
+    "disponible_le": "2026-12-19",
+    "classe_alternative": {
+     "frequence": 0.0,
+     "classe_de_reference": "questions résolues de même type (clôture d'une action IPO au-dessus d'un seuil le jour de la cotation ou peu après)",
+     "source": "questions résolues [M1], [M2]",
+     "pourquoi_ecartee": "Moins de 5 questions gardées (2 seulement), et elles portent sur le jour de cotation (listing day) et non sur une fenêtre de 13 jours après introduction ; la règle interdit de l'utiliser seule."
+    },
+    "ecart_critere": "La classe compte des séances de clôture où le cours dépasse un seuil relatif à la dernière valeur connue sur une fenêtre de 13 jours ; le critère de résolution porte sur la clôture du 31/12/2026 strictement supérieure à 108 $, soit une baisse d'au moins ~30 % par rapport à 155,07 $. La classe est proche mais mesure un franchissement de seuil sur plusieurs séances, alors que la résolution ne regarde qu'une seule clôture."
+   },
+   "programmation": {
+    "qui": "Nasdaq (calendrier officiel de clôture) et Anthropic (premier exercice coté depuis l'IPO du 19 novembre 2026)",
+    "engagement": "Date de clôture officielle du 31 décembre 2026 publiée dans le calendrier Nasdaq ; critère de résolution fixé à l'avance (Nasdaq Official Closing Price du 31/12/2026)."
+   }
+  }
+ ]
+}
