@@ -1,0 +1,44 @@
+name: Collecte missiles et drones (Ukraine, quotidienne)
+
+# 2026-12-19 (« Branche ce que tu peux ») : totaux par jour du jeu Kaggle « Massive Missile Attacks on Ukraine »
+# (CC BY-NC-SA 4.0, Petro Ivaniuk), d'après les bilans de l'armée de l'air ukrainienne. Clé Kaggle en secret.
+on:
+  schedule:
+    - cron: "23 10 * * *"
+  workflow_dispatch:
+    inputs:
+      diagnostic:
+        description: "contrôle seulement (aucune écriture)"
+        required: false
+        default: "non"
+
+concurrency:
+  group: collecte-missiles
+  cancel-in-progress: false
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install httpx==0.28.1
+      - run: python -u collecte_missiles.py ${{ github.event.inputs.diagnostic == 'oui' && '--diagnostic' || '' }}
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+      - name: Enregistrer
+        if: github.event.inputs.diagnostic != 'oui'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add registre/missiles-ukraine.csv
+          git commit -m "registre : missiles et drones (Ukraine), collecte quotidienne" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep 10; done
+          exit 1

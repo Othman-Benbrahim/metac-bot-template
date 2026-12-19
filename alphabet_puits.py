@@ -617,6 +617,30 @@ async def alertes_sante_uk(type_alerte: str = "cold", avant: date | None = None)
                    f"https://ukhsa-dashboard.data.gov.uk/weather-health-alerts/{t}", pts, None)
 
 
+# 2026-12-19 : missiles et drones lancés contre l'Ukraine, totaux par jour (collecte_missiles.py, jeu Kaggle de
+# P. Ivaniuk d'après l'armée de l'air ukrainienne, CC BY-NC-SA 4.0). Lu dans le registre ; `vu_le` borne la lecture.
+MISSILES = Path("registre") / "missiles-ukraine.csv"
+
+
+def lire_missiles(lignes: list[dict], famille: str = "total", mesure: str = "lances") -> list[dict]:
+    col = "abattus" if str(mesure).lower().startswith(("abat", "destr", "intercept")) else "lances"
+    f = famille if famille in ("drones", "missiles", "reconnaissance", "total") else "total"
+    return [{"date": r["jour"], "publie_le": r.get("vu_le") or r["jour"], "valeur": float(r[col])}
+            for r in lignes if r.get("famille") == f and r.get(col) not in (None, "")]
+
+
+async def missiles_ukraine(famille: str = "total", mesure: str = "lances", avant: date | None = None) -> dict:
+    import csv as _csv
+    if not MISSILES.exists():
+        raise ErreurSource("missiles_ukraine : fichier absent (registre/missiles-ukraine.csv)")
+    pts = lire_missiles(list(_csv.DictReader(MISSILES.open(encoding="utf-8"))), famille, mesure)
+    return _releve("Armée de l'air ukrainienne, via Kaggle (P. Ivaniuk, CC BY-NC-SA 4.0)",
+                   f"{'drones' if famille == 'drones' else 'missiles' if famille == 'missiles' else 'missiles et drones'} "
+                   f"{'abattus' if mesure.startswith(('abat', 'destr', 'intercept')) else 'lancés'} contre l'Ukraine, par jour "
+                   "(jour du bilan du matin, qui couvre la nuit)",
+                   "https://www.kaggle.com/datasets/piterfm/massive-missile-attacks-on-ukraine", pts, avant)
+
+
 async def alertes_ukraine(avant: date | None = None) -> dict:
     """Régions d'Ukraine sous alerte aérienne en ce moment (alerts.com.ua). Pas d'historique : refusé pour une date
     passée (sinon ce serait un regard vers l'avant)."""
@@ -1645,6 +1669,12 @@ CATALOGUE_EXOTIQUES = {
                                              "aviaire dans les élevages et chez les oiseaux captifs, fièvre catarrhale…), "
                                              "datés, avec référence de cas (APHA/Défra, gov.uk) : questions sur un "
                                              "nombre de foyers dans une saison"},
+    "missiles_ukraine": {"fn": missiles_ukraine, "nature": "flux", "comptable": True,
+                         "params": '{"famille": "total (défaut), drones (attaque et leurres), missiles ou reconnaissance", '
+                                   '"mesure": "lances (défaut) ou abattus"}',
+                         "pour": "missiles et drones lancés contre l'Ukraine et abattus, par jour depuis 2022 (bilans de "
+                                 "l'armée de l'air ukrainienne) : questions sur un nombre d'attaques, de drones ou de "
+                                 "missiles, un taux d'interception"},
     "alertes_sante_uk": {"fn": alertes_sante_uk, "nature": "niveau", "comptable": False,
                          "params": '{"type_alerte": "cold (défaut) ou heat"}',
                          "pour": "alertes santé-météo de l'UKHSA (froid ou chaleur) par région d'Angleterre en ce "
