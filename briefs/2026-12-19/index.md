@@ -21,3 +21,8 @@
 - [france-deploys-70-000-police-to-prevent-repeat-of-october-ri](france-deploys-70-000-police-to-prevent-repeat-of-october-ri.md) (telephone/Qwen3-14B-Q4_0)
 - [2-years-on-why-a-us-drone-hellscape-for-taiwan-remains-aspir](2-years-on-why-a-us-drone-hellscape-for-taiwan-remains-aspir.md) (telephone/Qwen3-14B-Q4_0)
 - [russias-top-general-valery-gerasimov-claims-nato-could-deplo](russias-top-general-valery-gerasimov-claims-nato-could-deplo.md) (telephone/Qwen3-14B-Q4_0)
+- [valerii-zaluzhnyi-ukraines-former-commander-in-chief-tenders](valerii-zaluzhnyi-ukraines-former-commander-in-chief-tenders.md) (telephone/Qwen3-14B-Q4_0)
+- [two-senior-officials-from-russias-new-people-party-have-left](two-senior-officials-from-russias-new-people-party-have-left.md) (telephone/Qwen3-14B-Q4_0)
+- [zelensky-calls-for-uninterrupted-ceasefire-from-december-24](zelensky-calls-for-uninterrupted-ceasefire-from-december-24.md) (telephone/Qwen3-14B-Q4_0)
+- [jui-f-demands-leaders-release-in-quetta](jui-f-demands-leaders-release-in-quetta.md) (telephone/Qwen3-14B-Q4_0)
+- [minister-says-islamabad-will-become-an-independent-administr](minister-says-islamabad-will-become-an-independent-administr.md) (telephone/Qwen3-14B-Q4_0)
