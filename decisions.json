@@ -465,6 +465,14 @@
    "etat": "en_cours",
    "fait": "préenregistrement validé (preenregistrements/erreurs-briques-hors-metaculus.md) + précisions techniques et corrections de relecture écrites avant tout calcul ; banc_erreurs_briques.py : scellement quotidien (une ligne par question vue, sha256 ; briques oui/non = chaîne du dossier interne, numériques = prix, taux, indicateurs, rougeole, série à une date ; comptage, BPA et chiffre d'affaires non lancés, faute de la recherche du bot), relevé des issues Manifold, Kalshi, Polymarket (jamais la cote ; non admissibles comptées ; files en rotation), domaine jugé par le contradicteur du bot passé par le modèle local (Qwen3 4B), lectures figées à 30, 60 et 120 issues (Wilson, bootstrap), contrôles d'intégrité (sceau revérifié, scellé avant le règlement, donnée d'avant le jour), échecs comptés dans lectures.json, alarme → ticket ; tâche serveur banc_erreurs_briques (8 h 43 UTC) ; essai à blanc sur les 419 questions du 18/12 : 1 seule déclenchée (escalade) : les événements Kalshi de prix se règlent le jour même (horizon nul : les briques se taisent) ; relecture indépendante (2 tours) ; tests/test_banc_erreurs_briques.py",
    "reste": "premier passage serveur à vérifier (8 h 43 UTC) ; lectures à 30, 60, 120 issues par brique ; peu de déclenchements attendus hors Metaculus : les briques rares n'atteindront peut-être jamais 30 issues (dit tel quel)"
+  },
+  {
+   "date": "2026-12-19",
+   "sujet": "Bancs et angles morts visibles sur le Tableau Metaculus ; les 26 questions « brique arrivée après la prévision »",
+   "source": "question de l'auteur (« Il y a une interface graphique pour visualiser tout cela ? ») et accord : « Oui, on va s'occuper des 26 questions aussi » (19/12, 11 h 03)",
+   "etat": "fait",
+   "fait": "lecteur-local : carte/metaculus.py lit angles-morts-briques.json, banc-erreurs-briques/lectures.json, banc-fait-accompli et banc-dossiers ; docs/metaculus.html, section « Bancs et angles morts des briques » (tuiles des états, pannes, briques arrivées après la prévision, formes sans brique, avancement des bancs) ; titres Metaculus et nos chiffres seulement ; vérifié en largeur bureau et téléphone ; les 26 questions : une reprévision par brique a été écrite puis retirée avant tout envoi : les questions du tournoi et du minibench ne restent ouvertes aux prévisions que peu de temps (la reprévision sur annonce relève 0 ou 1 question ouverte sur environ 85 chaque jour depuis le 15/12 : 57 « fermées aux prévisions », 27 « échéance passée ») ; les 26 sont donc fermées : rien à reprévoir, les briques serviront sur les questions suivantes de même forme (comptage 20) ; noté sur la page",
+   "reste": ""
   }
  ]
 }
