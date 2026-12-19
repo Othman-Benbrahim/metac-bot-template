@@ -537,6 +537,56 @@ async def alertes_israel(avant: date | None = None) -> dict:
                    "https://www.tzevaadom.co.il/", pts, avant)
 
 
+# 2026-12-19 (« Branche ce que tu peux », 18 h 15 ; boîtes à outils UNISHKA) : cas de maladies animales réglementées en
+# Angleterre (APHA/Défra), lus dans l'API de recherche de gov.uk (robots.txt de www.gov.uk : permis, sonde du 19/12).
+_MOIS_EN = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
+                                         "september", "october", "november", "december"], 1)}
+_REF_CAS = re.compile(r"\(([A-Z]{2,4}) ?(\d{4}/\d+)\)")   # « (AIV2026/44) » ou « (AIV 2026/48) »
+_DATE_CAS = re.compile(r"\bon (\d{1,2}) (" + "|".join(_MOIS_EN) + r") (20\d\d)\b", re.I)
+
+
+def lire_cas_animaux(d: dict) -> list[dict]:
+    """Cas confirmés (une référence de cas, ex. AIV2026/44, dans le titre) ; zones et déclarations écartées. Date = date
+    de confirmation écrite dans la description (« on 11 December 2026 »), sinon date de publication."""
+    pts = []
+    for x in (d or {}).get("results") or []:
+        t, desc = str(x.get("title") or ""), str(x.get("description") or "")
+        ref = _REF_CAS.search(t)
+        if not ref:
+            continue
+        m = _DATE_CAS.search(desc)
+        j = (f"{m.group(3)}-{_MOIS_EN[m.group(2).lower()]:02d}-{int(m.group(1)):02d}" if m
+             else str(x.get("public_timestamp") or "")[:10])
+        if not j:
+            continue
+        bas = desc.lower()
+        genre = ("volailles commerciales" if "commercial poultry" in bas else "autres oiseaux captifs"
+                 if "captive birds" in bas else "volailles" if "poultry" in bas else "non précisé")
+        souche = (re.search(r"\bH\d+N\d+\b", desc) or re.search(r"\bH\d+N\d+\b", t))
+        cle = f"{ref.group(1)}{ref.group(2)}"
+        # publié le : jamais avant la mise en ligne (un cas confirmé le 11 et publié le 12 n'est pas lisible le 11)
+        pub = max(j, str(x.get("public_timestamp") or "")[:10] or j)
+        pts.append({"cle": cle, "date": j, "publie_le": pub, "valeur": 1.0,
+                    "titre": f"{cle} : {t.split(' (')[0]} ; {genre}" + (f" ; {souche.group(0)}" if souche else "")})
+    uniques = {}
+    for p in sorted(pts, key=lambda p: p["publie_le"]):          # une seule ligne par référence de cas
+        uniques.setdefault(p.pop("cle"), p)
+    return sorted(uniques.values(), key=lambda p: p["date"])
+
+
+async def maladies_animales_angleterre(maladie: str = "bird-flu", avant: date | None = None) -> dict:
+    d = await _get("https://www.gov.uk/api/search.json",
+                   params={"filter_format": "animal_disease_case", "filter_disease_type": maladie or "bird-flu",
+                           "count": 1000, "order": "-public_timestamp",
+                           "fields": "title,description,public_timestamp,link"})
+    extra = {}
+    if isinstance(d, dict) and int(d.get("total") or 0) > len(d.get("results") or []):
+        extra = {"tronque": True, "total": int(d["total"])}            # au-delà de 1 000 pages : compte incomplet
+    return _releve("APHA / Défra (gov.uk)", f"cas confirmés en Angleterre : {maladie} (un point par cas, date de "
+                   "confirmation ; référence, lieu, volailles ou autres oiseaux captifs, souche)",
+                   "https://www.gov.uk/animal-disease-cases-england", lire_cas_animaux(d), avant, **extra)
+
+
 async def alertes_ukraine(avant: date | None = None) -> dict:
     """Régions d'Ukraine sous alerte aérienne en ce moment (alerts.com.ua). Pas d'historique : refusé pour une date
     passée (sinon ce serait un regard vers l'avant)."""
@@ -1558,6 +1608,13 @@ CATALOGUE_EXOTIQUES = {
     "alertes_israel": {"fn": alertes_israel, "nature": "flux", "comptable": True,
                        "params": "{}",
                        "pour": "nombre d'alertes de défense passive (roquettes, drones…) par jour en Israël, historique récent"},
+    "maladies_animales_angleterre": {"fn": maladies_animales_angleterre, "nature": "evenements", "comptable": True,
+                                     "params": '{"maladie": "bird-flu (défaut), bluetongue, african-swine-fever, '
+                                               'foot-and-mouth-disease, newcastle-disease…"}',
+                                     "pour": "cas confirmés de maladies animales réglementées en Angleterre (grippe "
+                                             "aviaire dans les élevages et chez les oiseaux captifs, fièvre catarrhale…), "
+                                             "datés, avec référence de cas (APHA/Défra, gov.uk) : questions sur un "
+                                             "nombre de foyers dans une saison"},
     "alertes_ukraine": {"fn": alertes_ukraine, "nature": "evenements", "comptable": False,
                         "params": "{}",
                         "pour": "régions d'Ukraine sous alerte aérienne en ce moment (état courant, sans historique)"},
