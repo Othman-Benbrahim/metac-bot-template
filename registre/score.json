@@ -131,7 +131,7 @@
     "lecture": "recouvrement haut et stable : la présélection retrouve le choix du planificateur ; bas : le planificateur voit autre chose que le texte de la question"
   },
   "couts": {
-    "total_usd": 36.24,
+    "total_usd": 36.39,
     "par_modele": {
       "azure_ai/gpt-5-mini": {
         "questions": 195,
@@ -144,9 +144,9 @@
         "moyenne_usd": 0.03
       },
       "ovh/gpt-oss-120b": {
-        "questions": 3,
-        "total_usd": 0.09,
-        "moyenne_usd": 0.03
+        "questions": 10,
+        "total_usd": 0.24,
+        "moyenne_usd": 0.024
       }
     },
     "par_jour": {
@@ -181,7 +181,7 @@
       "2026-12-15": 1.25,
       "2026-12-16": 0.12,
       "2026-12-17": 0.06,
-      "2026-12-18": 0.03
+      "2026-12-18": 0.18
     }
   },
   "negation_A": {
@@ -667,9 +667,9 @@
   },
   "exploratoire_non_binaire": {
     "note": "hors verdict ; questions non binaires ramenées à une question binaire dérivée (§29)",
-    "questions": 135,
+    "questions": 142,
     "statuts": {
-      "sans_vue": 98,
+      "sans_vue": 105,
       "estime": 16,
       "etat_nul": 8,
       "refuse": 8,
@@ -1627,5 +1627,5 @@
       "C_sur_B_verdict": null
     }
   },
-  "calcule_le": "2026-12-18T03:39:21+00:00"
+  "calcule_le": "2026-12-19T03:37:56+00:00"
 }

@@ -1,10 +1,10 @@
 {
- "genere_le": "2026-12-18",
- "questions_ouvertes": 153,
+ "genere_le": "2026-12-19",
+ "questions_ouvertes": 143,
  "etats": {
-  "aucune": 123,
+  "aucune": 114,
   "servie": 3,
-  "reconnue depuis la prévision": 27
+  "reconnue depuis la prévision": 26
  },
  "reconnues_sans_servir": [],
  "reconnues_depuis_la_prevision": [
@@ -106,17 +106,6 @@
    "prevue_le": "2026-12-02",
    "version_bot": "0.10.410",
    "url": "https://www.metaculus.com/questions/46275"
-  },
-  {
-   "question_id": "47171",
-   "titre": "What will be the ending value of the UST 10Y Yield for these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
-   "type": "numerique",
-   "briques": [
-    "taux"
-   ],
-   "prevue_le": "2026-12-04",
-   "version_bot": "0.10.411",
-   "url": "https://www.metaculus.com/questions/46917"
   },
   {
    "question_id": "47078",
@@ -308,36 +297,6 @@
  ],
  "non_couvertes": [
   {
-   "type": "numerique",
-   "forme": "prix ou rendement",
-   "questions": 21,
-   "compartiments": {
-    "crises-bancaires:marches": 11,
-    "economie-entreprises:finance_entreprise": 11,
-    "crises-bancaires:seuils_de_prix": 11
-   },
-   "exemples": [
-    "What will Moderna's closing stock price be on December 31, 2026?",
-    "How much will Gold Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
-    "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026? (Dec 7 - Dec 18 (wider range))"
-   ]
-  },
-  {
-   "type": "numerique",
-   "forme": "autre",
-   "questions": 17,
-   "compartiments": {
-    "dirigeants-elus:executifs": 2,
-    "politique-americaine:executif": 2,
-    "crises-bancaires:marches": 2
-   },
-   "exemples": [
-    "What will net outlays by the US government be in millions of dollars in FY 2028?",
-    "What will be Donald Trump's net approval on December 31, 2026?",
-    "What will the average new forecasters per day be on this question before this question closes?"
-   ]
-  },
-  {
    "type": "binaire",
    "forme": "autre",
    "questions": 15,
@@ -350,6 +309,36 @@
     "Will a US governor, congressperson or cabinet member formally declare a 2028 presidential run before 2027?",
     "Will Senegal's National Assembly be dissolved before January 1, 2027?",
     "Will VVD withdraw from the Dutch government before January 1, 2027?"
+   ]
+  },
+  {
+   "type": "numerique",
+   "forme": "autre",
+   "questions": 15,
+   "compartiments": {
+    "dirigeants-elus:executifs": 2,
+    "politique-americaine:executif": 2,
+    "politique-interieure:gouvernement": 1
+   },
+   "exemples": [
+    "What will net outlays by the US government be in millions of dollars in FY 2028?",
+    "What will be Donald Trump's net approval on December 31, 2026?",
+    "What will the average new forecasters per day be on this question before this question closes?"
+   ]
+  },
+  {
+   "type": "numerique",
+   "forme": "prix ou rendement",
+   "questions": 15,
+   "compartiments": {
+    "crises-bancaires:seuils_de_prix": 7,
+    "crises-bancaires:marches": 6,
+    "economie-entreprises:finance_entreprise": 6
+   },
+   "exemples": [
+    "What will Moderna's closing stock price be on December 31, 2026?",
+    "What will be the average air quality index in Delhi on December 20, 2026?",
+    "What will be the Italian 10Y Bond Yield on December 30, 2026?"
    ]
   },
   {
@@ -502,17 +491,6 @@
    ]
   },
   {
-   "type": "choix_multiple",
-   "forme": "prix ou rendement",
-   "questions": 3,
-   "compartiments": {},
-   "exemples": [
-    "What will the first reported earnings per share after November 2026 be for Micron?",
-    "What will be Voyager 1's data-return status as of December 23, 2026?",
-    "In which price range will the ICE EUA December 2027 futures settle on 24 December 2026?"
-   ]
-  },
-  {
    "type": "binaire",
    "forme": "accord, rencontre, diplomatie",
    "questions": 2,
@@ -564,6 +542,16 @@
    "exemples": [
     "Which party's nominee will win the 2028 US presidential election?",
     "Which parties will hold the speaker and deputy speaker posts of the New Taipei City Council after the 25 December 2026 election?"
+   ]
+  },
+  {
+   "type": "choix_multiple",
+   "forme": "prix ou rendement",
+   "questions": 2,
+   "compartiments": {},
+   "exemples": [
+    "What will be Voyager 1's data-return status as of December 23, 2026?",
+    "In which price range will the ICE EUA December 2027 futures settle on 24 December 2026?"
    ]
   },
   {
