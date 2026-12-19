@@ -1,26 +1,24 @@
-"""Sonde (2026-12-19, demande de l'auteur : trouver pourquoi arXiv répond 429 à la veille depuis le 17/12) : quatre
-requêtes espacées de 5 s depuis le serveur ; statut, en-têtes utiles (Retry-After…), début du corps. robots.txt lu
-d'abord (règle du projet). À retirer après lecture."""
+"""Sonde (2026-12-19) : robots.txt de rss.arxiv.org et taille du flux combiné des rubriques de la veille. À retirer."""
 import time
+import xml.etree.ElementTree as ET
 
 import httpx
 
 UA = {"User-Agent": "alphabet-bot-veille/1.0 (https://github.com/Othman-Benbrahim/metac-bot-template)"}
-with httpx.Client(headers=UA, timeout=60, follow_redirects=False) as c:
-    for url in ("https://export.arxiv.org/robots.txt",
-                "https://export.arxiv.org/api/query?search_query=ti:forecasting&max_results=1",
-                "http://export.arxiv.org/api/query?search_query=cat:cs.AI&max_results=0",
-                "https://rss.arxiv.org/rss/cs.AI"):
-        try:
-            r = c.get(url)
-            h = {k: v for k, v in r.headers.items() if k.lower() in ("retry-after", "x-ratelimit-limit",
-                 "x-ratelimit-remaining", "x-ratelimit-reset", "server", "location", "via", "cf-ray", "x-cache")}
-            print(f"{url} -> {r.status_code} {h}")
-            print("   ", r.text[:300].replace("\n", " ") if "robots" in url or r.status_code != 200 else f"{len(r.text)} car.")
-        except Exception as e:
-            print(f"{url} -> {type(e).__name__} {e}"[:300])
-        time.sleep(5)
+CATS = "cs.AI+cs.CL+cs.LG+cs.SI+cs.CY+stat.ML+stat.ME+stat.AP+econ.EM+econ.GN+physics.soc-ph"
+with httpx.Client(headers=UA, timeout=60) as c:
+    r = c.get("https://rss.arxiv.org/robots.txt")
+    print("robots rss :", r.status_code, r.text[:400].replace("\n", " | "))
+    time.sleep(5)
+    r = c.get(f"https://rss.arxiv.org/rss/{CATS}")
+    print("flux combiné :", r.status_code, len(r.text), "car.")
     try:
-        print("IP sortante :", c.get("https://api.ipify.org").text[:40].split(".")[0] + ".x.x.x")
+        items = ET.fromstring(r.content).findall(".//item")
+        print("articles :", len(items))
+        import collections
+        print("types :", collections.Counter((i.findtext("{http://arxiv.org/schemas/atom}announce_type") or "?") for i in items))
+        if items:
+            i = items[0]
+            print("exemple :", [(e.tag, (e.text or "")[:80]) for e in i])
     except Exception as e:
-        print("IP sortante : ?", type(e).__name__)
+        print("lecture :", type(e).__name__, e)
