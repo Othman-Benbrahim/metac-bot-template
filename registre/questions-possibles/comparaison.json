@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "listes_completes": 0,
  "par_mecanisme": {},
  "temoins": {
@@ -74,6 +74,21 @@
   },
   {
    "jour": "2026-12-13",
+   "id": "theme:medias-diffusion:jeux_video",
+   "mecanisme": "attention",
+   "nom": "Jeux vidéo",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will the Nintendo Switch 2 outsell the Nintendo Switch?",
+     "cree": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
    "id": "theme:relief-et-montagnes:cotes_detroits",
    "mecanisme": "attention",
    "nom": "Côtes et détroits",
@@ -118,7 +133,7 @@
    "mecanisme": "attention",
    "nom": "Fleuves et eau (Mississippi, Colorado)",
    "compartiment": null,
-   "questions": 11,
+   "questions": 13,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -173,7 +188,7 @@
    "mecanisme": "seuil",
    "nom": "Chaleur et évaporation",
    "compartiment": "eau-moyen-orient:chaleur",
-   "questions": 262,
+   "questions": 336,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -223,7 +238,7 @@
    "mecanisme": "seuil",
    "nom": "Stablecoins et monnaies numériques",
    "compartiment": "monnaie-pouvoir:monnaies_numeriques",
-   "questions": 3,
+   "questions": 6,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -248,7 +263,7 @@
    "mecanisme": "seuil",
    "nom": "Salaires et emploi",
    "compartiment": "inflation-mondiale:salaires",
-   "questions": 2,
+   "questions": 5,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -258,6 +273,11 @@
     {
      "plateforme": "kalshi",
      "titre": "Australia unemployment rate in December",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Sep-Nov Unemployment Rate - U.K.",
      "cree": "2026-12-18"
     }
    ]
@@ -419,11 +439,41 @@
   },
   {
    "jour": "2026-12-14",
+   "id": "theme:medias-diffusion:jeux_video",
+   "mecanisme": "attention",
+   "nom": "Jeux vidéo",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will the Nintendo Switch 2 outsell the Nintendo Switch?",
+     "cree": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
+   "id": "theme:humain:passage_acte",
+   "mecanisme": "attention",
+   "nom": "Passage à l'acte collectif (manifestation, émeute, violence, vote sanction)",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Credible demonstration of substantially superhuman economic forecasting in some broad domain [eigenrobot 2027]",
+     "cree": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
    "id": "moment:2026-12-15:economie_nationale",
    "mecanisme": "calendrier",
    "nom": "economie_nationale",
    "compartiment": null,
-   "questions": 7,
+   "questions": 8,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -448,7 +498,7 @@
    "mecanisme": "calendrier",
    "nom": "immobilier",
    "compartiment": null,
-   "questions": 7,
+   "questions": 8,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -464,6 +514,21 @@
      "plateforme": "kalshi",
      "titre": "Will the U.S. and China agree to pause frontier AI training?",
      "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
+   "id": "seuil:politique-americaine:tribunaux",
+   "mecanisme": "seuil",
+   "nom": "Tribunaux",
+   "compartiment": "politique-americaine:tribunaux",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "What will Rocket Lab USA, Inc. (RKLB) hit Week of December 21 2026?",
+     "cree": "2026-12-18"
     }
    ]
   },
@@ -528,7 +593,7 @@
    "mecanisme": "seuil",
    "nom": "Stablecoins et monnaies numériques",
    "compartiment": "monnaie-pouvoir:monnaies_numeriques",
-   "questions": 2,
+   "questions": 5,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -539,6 +604,11 @@
      "plateforme": "manifold",
      "titre": "Bitcoin back to 47k before midnight",
      "cree": "2026-12-15"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will Bitcoin be over $40,000... on Christmas Day?",
+     "cree": "2026-12-18"
     }
    ]
   },
@@ -548,7 +618,7 @@
    "mecanisme": "seuil",
    "nom": "Salaires et emploi",
    "compartiment": "inflation-mondiale:salaires",
-   "questions": 2,
+   "questions": 5,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -558,6 +628,11 @@
     {
      "plateforme": "kalshi",
      "titre": "Australia unemployment rate in December",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Sep-Nov Unemployment Rate - U.K.",
      "cree": "2026-12-18"
     }
    ]
@@ -659,16 +734,41 @@
   },
   {
    "jour": "2026-12-15",
+   "id": "theme:medias-diffusion:jeux_video",
+   "mecanisme": "attention",
+   "nom": "Jeux vidéo",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will the Nintendo Switch 2 outsell the Nintendo Switch?",
+     "cree": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
    "id": "theme:reseaux-sociaux:proprietaires_ligne",
    "mecanisme": "attention",
    "nom": "Propriétaires et ligne des plateformes",
    "compartiment": null,
-   "questions": 1,
+   "questions": 6,
    "exemples": [
     {
      "plateforme": "kalshi",
      "titre": "Meta revenue in Q4 2026",
      "cree": "2026-12-17"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "What will Meta Platforms, Inc. (META) hit Week of December 21 2026?",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Will Meta (META) finish week of December 21 above___?",
+     "cree": "2026-12-18"
     }
    ]
   },
@@ -693,12 +793,37 @@
    "mecanisme": "attention",
    "nom": "Satya Nadella",
    "compartiment": null,
-   "questions": 1,
+   "questions": 6,
    "exemples": [
     {
      "plateforme": "kalshi",
      "titre": "Microsoft revenue in Q2 2027",
      "cree": "2026-12-16"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "What will Microsoft Corporation (MSFT) hit Week of December 21 2026?",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Will Microsoft (MSFT) finish week of December 21 above___?",
+     "cree": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
+   "id": "theme:dirigeants-elus:executifs",
+   "mecanisme": "attention",
+   "nom": "Chefs d'État et de gouvernement",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "If Donald Trump is impeached again, what will be the reason?",
+     "cree": "2026-12-18"
     }
    ]
   },
@@ -733,7 +858,7 @@
    "mecanisme": "seuil",
    "nom": "Réserve fédérale (institution)",
    "compartiment": "politique-americaine:reserve_federale",
-   "questions": 2,
+   "questions": 4,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -744,6 +869,26 @@
      "plateforme": "manifold",
      "titre": "How will the Cologne court rule on the federal AfD's \"confirmed right-wing extremist\" label by 30 June 2027?",
      "cree": "2026-12-16"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "What will Rocket Lab USA, Inc. (RKLB) hit Week of December 21 2026?",
+     "cree": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
+   "id": "seuil:politique-americaine:tribunaux",
+   "mecanisme": "seuil",
+   "nom": "Tribunaux",
+   "compartiment": "politique-americaine:tribunaux",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "What will Rocket Lab USA, Inc. (RKLB) hit Week of December 21 2026?",
+     "cree": "2026-12-18"
     }
    ]
   },
@@ -753,7 +898,7 @@
    "mecanisme": "seuil",
    "nom": "Activité économique",
    "compartiment": "economie-chinoise:activite",
-   "questions": 2,
+   "questions": 4,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -764,6 +909,11 @@
      "plateforme": "kalshi",
      "titre": "US retail sales in December",
      "cree": "2026-12-17"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Brazil GDP Growth in Q4 2026 (QoQ)?",
+     "cree": "2026-12-18"
     }
    ]
   },
@@ -784,6 +934,31 @@
      "plateforme": "polymarket",
      "titre": "Russia x Ukraine major prisoner exchange by...?",
      "cree": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
+   "id": "seuil:monnaie-pouvoir:monnaies_numeriques",
+   "mecanisme": "seuil",
+   "nom": "Stablecoins et monnaies numériques",
+   "compartiment": "monnaie-pouvoir:monnaies_numeriques",
+   "questions": 3,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will Bitcoin be over $40,000... on Christmas Day?",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Well Bitcoin be under 35k by New Year's Day?",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will Bitcoin be under 40K by New Year's Day?",
+     "cree": "2026-12-18"
     }
    ]
   },
@@ -823,7 +998,7 @@
    "mecanisme": "seuil",
    "nom": "Salaires et emploi",
    "compartiment": "inflation-mondiale:salaires",
-   "questions": 2,
+   "questions": 5,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -833,6 +1008,11 @@
     {
      "plateforme": "kalshi",
      "titre": "Australia unemployment rate in December",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Sep-Nov Unemployment Rate - U.K.",
      "cree": "2026-12-18"
     }
    ]
@@ -893,12 +1073,22 @@
    "mecanisme": "attention",
    "nom": "Propriétaires et ligne des plateformes",
    "compartiment": null,
-   "questions": 1,
+   "questions": 6,
    "exemples": [
     {
      "plateforme": "kalshi",
      "titre": "Meta revenue in Q4 2026",
      "cree": "2026-12-17"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "What will Meta Platforms, Inc. (META) hit Week of December 21 2026?",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Will Meta (META) finish week of December 21 above___?",
+     "cree": "2026-12-18"
     }
    ]
   },
@@ -923,7 +1113,7 @@
    "mecanisme": "attention",
    "nom": "Fleuves et eau (Mississippi, Colorado)",
    "compartiment": null,
-   "questions": 4,
+   "questions": 6,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -974,141 +1164,6 @@
      "plateforme": "manifold",
      "titre": "If the Israeli invasion of Lebanon continues into 2027, will the EU impose broad-based sanctions on Israel?",
      "cree": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-16",
-   "id": "seuil:politique-americaine:reserve_federale",
-   "mecanisme": "seuil",
-   "nom": "Réserve fédérale (institution)",
-   "compartiment": "politique-americaine:reserve_federale",
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Next Canadian Federal election by May 30, 2029",
-     "cree": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-16",
-   "id": "seuil:economie-chinoise:activite",
-   "mecanisme": "seuil",
-   "nom": "Activité économique",
-   "compartiment": "economie-chinoise:activite",
-   "questions": 2,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Hong Kong real GDP growth YoY in Q4 2026",
-     "cree": "2026-12-17"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "US retail sales in December",
-     "cree": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-16",
-   "id": "seuil:inflation-mondiale:salaires",
-   "mecanisme": "seuil",
-   "nom": "Salaires et emploi",
-   "compartiment": "inflation-mondiale:salaires",
-   "questions": 2,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Hong Kong unemployment rate (Oct–Dec)",
-     "cree": "2026-12-18"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "Australia unemployment rate in December",
-     "cree": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-16",
-   "id": "seuil:australie:climat_aus",
-   "mecanisme": "seuil",
-   "nom": "Climat extrême (feux, sécheresses, Grande Barrière)",
-   "compartiment": "australie:climat_aus",
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Australia unemployment rate in December",
-     "cree": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-17",
-   "id": "moment:2026-12-27:profits_industriels",
-   "mecanisme": "calendrier",
-   "nom": "profits_industriels",
-   "compartiment": null,
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Will the U.S. raise its AI chip export ceiling for China?",
-     "cree": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-17",
-   "id": "moment:2026-12-31:pmi",
-   "mecanisme": "calendrier",
-   "nom": "pmi",
-   "compartiment": null,
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Will the U.S. raise its AI chip export ceiling for China?",
-     "cree": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-17",
-   "id": "seuil:inflation-mondiale:salaires",
-   "mecanisme": "seuil",
-   "nom": "Salaires et emploi",
-   "compartiment": "inflation-mondiale:salaires",
-   "questions": 2,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Hong Kong unemployment rate (Oct–Dec)",
-     "cree": "2026-12-18"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "Australia unemployment rate in December",
-     "cree": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-17",
-   "id": "seuil:australie:climat_aus",
-   "mecanisme": "seuil",
-   "nom": "Climat extrême (feux, sécheresses, Grande Barrière)",
-   "compartiment": "australie:climat_aus",
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Australia unemployment rate in December",
-     "cree": "2026-12-18"
     }
    ]
   }
