@@ -5,7 +5,9 @@ import time
 
 import httpx
 
-import politesse
+import sys
+sys.path.insert(0, ".")
+import politesse  # noqa: E402
 
 URLS = ["https://api.ukhsa-dashboard.data.gov.uk/alerts/v1/cold",
         "https://api.ukhsa-dashboard.data.gov.uk/alerts/v1/cold/E12000007",
