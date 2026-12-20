@@ -200,7 +200,20 @@
    },
    "resolutions": 209,
    "resolutions_le": "2026-12-17"
+  },
+  "2026-12-20": {
+   "questions": 458,
+   "archive_le": "2026-12-20",
+   "sources": {
+    "acled": 50,
+    "dbnomics": 25,
+    "fred": 50,
+    "kalshi": 104,
+    "polymarket": 104,
+    "serpapi": 75,
+    "yfinance": 50
+   }
   }
  },
- "mis_a_jour": "2026-12-19"
+ "mis_a_jour": "2026-12-20"
 }
