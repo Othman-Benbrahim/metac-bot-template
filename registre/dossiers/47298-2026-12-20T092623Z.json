@@ -1,0 +1,298 @@
+{
+ "candidats": [
+  "COM@6",
+  "EME@6",
+  "POL@6",
+  "REC@6"
+ ],
+ "contre_candidate": [
+  "REC@6"
+ ],
+ "mots": [
+  {
+   "carte": "COM",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le 14 décembre 2026, 51 des 65 analystes couvrant Nvidia sont à l'achat ou achat fort, avec un objectif moyen de 235,63 $ contre un cours de 126,45 $ (hausse implicite 86,3 %), tandis qu'Alphabet affiche 44,4 % de hausse implicite ; le 20 novembre 2026, 30 achats et 4 conservations donnent à Alphabet une note « Strong Buy » contre « Moderate Buy » pour Nvidia (30 achats, 13 conservations, 1 vente).",
+   "objet": "consensus des analystes sur Nvidia et Alphabet fin 2026",
+   "source": "The Motley Fool (2026-12-14) ; TipRanks (2026-11-20)",
+   "source_url": "https://fool.com/investing/2026/12/14/ranking-the-magnificent-seven-by-upside-into-2027-here-s-where-nvidia-lands?referring_guid=d0fde0f3-3875-41c8-bbb3-831185f750be",
+   "date_consultation": "2026-12-20",
+   "classe_source": "contemporain",
+   "contre_observation": "Les flux de capitaux divergent des recommandations : L1 Capital a renforcé Nvidia de 21 % et Alphabet de 55 % au T3, et le consensus d'objectifs sur Nvidia est retombé de 329 $ à 244 $ fin octobre (TIKR, 2026-11-23).",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "deux agrégateurs distincts (Yahoo! Finance via Motley Fool ; TipRanks) compilant des panels d'analystes différents à deux dates différentes"
+   },
+   "passage": [
+    {
+     "localisation": "tableau des objectifs, ligne Nvidia",
+     "relation": "soutient",
+     "extrait": "Nvidia | $126.45 | $235.63 | 86.3%"
+    },
+    {
+     "localisation": "section consensus, §2",
+     "relation": "soutient",
+     "extrait": "Alphabet looks even more popular among analysts, with 30 Buys and just 4 Holds, giving it a Strong Buy consensus rating"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un collectif d'analystes converge sur une évaluation commune des deux titres, avec des règles de contribution (couverture, notation) et un risque de passager clandestin (recommandations non suivies par les flux)",
+    "support": {
+     "type": "donnee",
+     "reference": "panels d'analystes Yahoo! Finance (65 analystes) et TipRanks (34 analystes) sur NVDA et GOOGL, novembre-décembre 2026",
+     "disponible_le": "2026-12-14"
+    },
+    "attendu": "des règles de contribution et un écart de contribution reproché entre membres du collectif",
+    "contredirait": "une coopération sans règle, ou à deux parties seulement"
+   },
+   "option": {
+    "acteur": "investisseurs institutionnels",
+    "avant": "s'appuyer sur les objectifs d'analystes pour arbitrer NVDA/GOOGL",
+    "apres": "constater l'écart entre recommandations et flux de capitaux avant d'agir"
+   },
+   "a6": "COMMUNAUTÉ@6 : RÉCIPROCITÉ → (les échanges Nvidia-Alphabet sont concurrentiels, pas une boucle don/retour) ; RÉSEAU → (aucune topologie de liens n'est décrite, seulement des opinions agrégées) ; RÉSONANCE → (pas de synchronisation de rythmes, mais un agrégat d'évaluations)"
+  },
+  {
+   "carte": "POL",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le 20 novembre 2026, Alphabet dépasse Nvidia en capitalisation (3,323 T$ contre 3,260 T$) pour la première fois en plus de deux ans, après sept semaines consécutives de baisse de Nvidia (-40 % depuis son plus haut) ; le 14 décembre 2026, Investing.com constate que « the Magnificent 7 no longer moves as one », Nvidia -26,8 % sur un an contre Alphabet en tête du groupe, les investisseurs séparant les entreprises qui gagnent de l'argent avec l'IA de celles qui ne font que dépenser.",
+   "objet": "classement de capitalisation Nvidia / Alphabet",
+   "source": "Morningstar/MarketWatch (2026-11-20) ; Investing.com (2026-12-14)",
+   "source_url": "https://morningstar.com/news/marketwatch/20261120188/alphabet-just-overtook-nvidia-in-market-value-for-the-first-time-in-over-2-years",
+   "date_consultation": "2026-12-20",
+   "classe_source": "contemporain",
+   "contre_observation": "La corrélation à un an entre GOOGL et NVDA reste modérée (0,46) et Alphabet est décrit comme une valeur « cœur » du thème IA plutôt que comme le pôle opposé de Nvidia (Anantys, 2026-03-10) ; Apple et Microsoft occupent les deux premiers rangs, ce qui atténue la lecture en dyade.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un média financier (MarketWatch via Morningstar) et un site d'analyse de marché (Investing.com) : deux producteurs distincts, aucun ne reprenant l'autre"
+   },
+   "passage": [
+    {
+     "localisation": "§2",
+     "relation": "soutient",
+     "extrait": "Alphabet currently has a market capitalization of $3.323 trillion"
+    },
+    {
+     "localisation": "§1",
+     "relation": "soutient",
+     "extrait": "The Magnificent 7 no longer moves as one"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "deux pôles se définissent l'un par l'autre (puces IA contre plateformes IA) et organisent le champ de la valorisation",
+    "support": {
+     "type": "donnee",
+     "reference": "capitalisations de clôture NVDA et GOOGL, novembre-décembre 2026 (Morningstar, Investing.com)",
+     "disponible_le": "2026-12-14"
+    },
+    "attendu": "des alignements exclusifs : rejoindre un pôle écarte de l'autre",
+    "contredirait": "une troisième position stable, ou des alignements croisés durables"
+   },
+   "option": {
+    "acteur": "gérants de portefeuille",
+    "avant": "traiter les Sept Magnifiques comme un bloc corrélé",
+    "apres": "arbitrer entre fournisseurs de puces et plateformes IA selon le classement de capitalisation"
+   },
+   "tiers": {
+    "type": "aucun",
+    "qui": "Apple et Microsoft",
+    "fait": "Le 20 novembre 2026, Apple (5,08 T$) et Microsoft (3,72 T$) occupent les deux premiers rangs mondiaux, hors de la dyade Nvidia-Alphabet (Reuters via Zonebourse, 2026-11-20)."
+   },
+   "a6": "POLARITÉ@6 : CONTRAINTE → (aucun plafond ou règle ne borne les positions, c'est un classement de marché) ; SEUIL → (le dépassement de capitalisation est réversible, aucun franchissement irréversible observé)"
+  }
+ ],
+ "liaisons": [
+  "COM@6 appui POL@6"
+ ],
+ "preuves_liaisons": [
+  "Le 14 décembre 2026, le consensus d'analystes (86,3 % de hausse implicite pour Nvidia contre 44,4 % pour Alphabet) et le constat que « the Magnificent 7 no longer moves as one » portent sur le même champ de valorisation et alimentent la séparation des deux pôles (Motley Fool, 2026-12-14 ; Investing."
+ ],
+ "questions": [
+  {
+   "question": "Au 31 décembre 2026, CompaniesMarketCap classe-t-il Nvidia devant Alphabet en capitalisation de clôture ?",
+   "si_oui": "indetermine",
+   "si_non": "POL@6",
+   "resolution": "page CompaniesMarketCap de Nvidia et d'Alphabet, classement et capitalisation au 31 décembre 2026",
+   "justification": {
+    "oui": "un classement Nvidia > Alphabet à la clôture confirmerait l'inversion du 20 novembre et non la polarisation durable décrite par POL@6",
+    "non": "un classement Alphabet > Nvidia à la clôture confirmerait que la séparation des deux pôles s'est maintenue jusqu'à la date de résolution"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Les flux de capitaux institutionnels (13F du T4 2026) confirment-ils le consensus d'analystes en renforçant Nvidia plus qu'Alphabet ?",
+   "si_oui": "COM@6",
+   "si_non": "indetermine",
+   "resolution": "dépôts 13F des grands fonds publiés mi-février 2027, comparés aux positions du T3 2026",
+   "justification": {
+    "oui": "une convergence des flux avec les recommandations établirait le collectif d'analystes comme porteur d'une évaluation commune suivie d'effet",
+    "non": "une divergence persistante laisserait le consensus sans prise sur les positions"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "EME@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "REC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "EME@6": "non_cherchee",
+  "REC@6": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-20 | 12 jours] COMMUNAUTÉ@6[f] + POLARITÉ@6[f]",
+ "disponible_le": "2026-12-20",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "COM@6"
+   ],
+   "requete": "consensus des analystes et positionnement des investisseurs institutionnels sur Nvidia et Alphabet fin 2026",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "COM@6",
+    "EME@6"
+   ],
+   "requete": "convergence des estimations de capitalisation de Nvidia et Alphabet chez les analystes versus émergence d'un consensus de marché sur le classement",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "COM@6"
+   ],
+   "requete": "divergence entre recommandations d'analystes et flux de capitaux sur Nvidia et Alphabet en 2026",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "formation d'un consensus de marché sur la valorisation relative de Nvidia et Alphabet au second semestre 2026",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@6",
+    "POL@6"
+   ],
+   "requete": "corrélation des mouvements de Nvidia et Alphabet avec le secteur IA versus polarisation entre les deux titres",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "signes de désaccord persistant entre analystes sur la valorisation de Nvidia et Alphabet fin 2026",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "écart de performance boursière entre Nvidia et Alphabet depuis janvier 2026 et positionnement des investisseurs",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@6",
+    "REC@6"
+   ],
+   "requete": "polarisation Nvidia/Alphabet liée au cycle IA versus effets de réciprocité des commandes et partenariats entre les deux",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "annonces de Gemini 4 et parts de marché des modèles d'Alphabet fin 2026",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "REC@6"
+   ],
+   "requete": "commandes croisées et relations fournisseurs entre Nvidia et Alphabet (puces, cloud, TPU) en 2026",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "REC@6",
+    "COM@6"
+   ],
+   "requete": "effet des contrats réciproques Nvidia-Alphabet sur leurs valorisations versus effet du consensus d'analystes",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "REC@6"
+   ],
+   "requete": "rupture ou renégociation des accords d'approvisionnement entre Nvidia et Alphabet fin 2026",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "HIÉRARCHIE@6 apparait",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "OUI si CompaniesMarketCap rapporte une capitalisation boursière de clôture supérieure pour Nvidia que pour Alphabet (Google) le 31 décembre 2026.",
+   "source_resolution": {
+    "emetteur": "CompaniesMarketCap",
+    "document": "Page de capitalisation boursière de Nvidia et d'Alphabet (Google) au 31 décembre 2026",
+    "regle_ambiguite": "Comparer les valeurs de capitalisation de clôture affichées pour le 31 décembre 2026 ; en cas d'égalité ou de données manquantes, considérer la question comme non résolue (NO)."
+   },
+   "vue_exterieure": {
+    "frequence": 0.0328767123287671,
+    "classe_de_reference": "inversions de rang en capitalisation boursière entre deux mégacaps technologiques proches, observées en fin de période (clôture de séance ou de mois)",
+    "source": "Morningstar / MarketWatch [R3] et CompaniesMarketCap [R4][R5] : une inversion de rang entre Alphabet et Nvidia observée le 20 novembre 2026, sur une période de 12 mois",
+    "periode": "2025-2026",
+    "disponible_le": "2026-12-20",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune autre classe de référence n'est fournie par les sources ; la classe imposée est la seule base de comptage honnête.",
+    "ecart_critere": "La classe compte les inversions de rang entre deux mégacaps proches (changement de signe de l'écart de capitalisation), alors que le critère de résolution demande si Nvidia a une capitalisation supérieure à Alphabet à la clôture du 31 décembre 2026. Une inversion est un événement de franchissement, pas l'état final ; la classe sous-estime donc la probabilité que Nvidia soit devant à une date donnée si l'écart est déjà en faveur de Nvidia ou si l'ordre reste stable."
+   },
+   "programmation": {
+    "qui": "le calendrier boursier (dernier jour de cotation de l'année 2026)",
+    "engagement": "date de clôture fixée d'avance au 31 décembre 2026, résolution prévue le 1er janvier 2027"
+   }
+  }
+ ],
+ "_reparations": [
+  "rejet ajouté pour EME@6 (candidate sans motif)",
+  "rejet ajouté pour REC@6 (candidate sans motif)"
+ ]
+}
