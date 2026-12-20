@@ -1,5 +1,5 @@
 {
- "calcule_le": "2026-12-19T10:29Z",
+ "calcule_le": "2026-12-20T10:29Z",
  "autopsies": 38,
  "causes": {
   "pas_de_mise_a_jour": {
@@ -11,12 +11,16 @@
    "gain_moyen": -15.6
   },
   "bonne_prevision": {
-   "n": 20,
-   "gain_moyen": 8.6
+   "n": 12,
+   "gain_moyen": 25.2
   },
   "decision_programmee_negligee": {
    "n": 2,
    "gain_moyen": 88.9
+  },
+  "sous_la_reference": {
+   "n": 8,
+   "gain_moyen": -16.2
   },
   "information_manquante": {
    "n": 3,
