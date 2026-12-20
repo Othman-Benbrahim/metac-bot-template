@@ -31,3 +31,8 @@
 - [mourners-say-goodbye-to-chinese-chef-killed-in-new-york-subw](mourners-say-goodbye-to-chinese-chef-killed-in-new-york-subw.md) (telephone/Qwen3-14B-Q4_0)
 - [man-injured-by-drone-in-bryansk-region-dies](man-injured-by-drone-in-bryansk-region-dies.md) (telephone/Qwen3-14B-Q4_0)
 - [deputy-foreign-ministers-of-russia-and-iran-discuss-counteri](deputy-foreign-ministers-of-russia-and-iran-discuss-counteri.md) (telephone/Qwen3-14B-Q4_0)
+- [senator-coons-at-the-transatlantic-forum-cited-in-wall-stree](senator-coons-at-the-transatlantic-forum-cited-in-wall-stree.md) (telephone/Qwen3-14B-Q4_0)
+- [chhangani-interviewed-on-voice-of-america-chinese-on-chinas](chhangani-interviewed-on-voice-of-america-chinese-on-chinas.md) (telephone/Qwen3-14B-Q4_0)
+- [lipsky-interviewed-on-bloomberg-on-g20-expectations-and-the](lipsky-interviewed-on-bloomberg-on-g20-expectations-and-the.md) (telephone/Qwen3-14B-Q4_0)
+- [lipsky-quoted-in-reuters-on-the-us-china-trade-truce-and-if](lipsky-quoted-in-reuters-on-the-us-china-trade-truce-and-if.md) (telephone/Qwen3-14B-Q4_0)
+- [crebri-technologies-erp](crebri-technologies-erp.md) (telephone/Qwen3-14B-Q4_0)
