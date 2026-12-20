@@ -1203,5 +1203,513 @@
    }
   ],
   "relu": "2026-12-13"
+ },
+ "crises-bancaires": {
+  "cibles": [
+   {
+    "id": "crises-bancaires:confiance",
+    "sens": "-"
+   },
+   {
+    "id": "crises-bancaires:depots",
+    "sens": "-"
+   },
+   {
+    "id": "crises-bancaires:marches",
+    "sens": "-"
+   },
+   {
+    "id": "crises-bancaires:regulateurs",
+    "sens": "+"
+   },
+   {
+    "id": "crises-bancaires:seuils_de_prix",
+    "sens": "-"
+   },
+   {
+    "id": "crises-bancaires:cryptomonnaies",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-20",
+  "exemple": "Cryptomonnaies et sociétés exposées",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "crises-bancaires:confiance",
+    "sens": "-"
+   },
+   {
+    "id": "crises-bancaires:depots",
+    "sens": "-"
+   },
+   {
+    "id": "crises-bancaires:marches",
+    "sens": "-"
+   },
+   {
+    "id": "crises-bancaires:regulateurs",
+    "sens": "+"
+   },
+   {
+    "id": "crises-bancaires:seuils_de_prix",
+    "sens": "-"
+   },
+   {
+    "id": "crises-bancaires:cryptomonnaies",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-20"
+ },
+ "corps-humain": {
+  "cibles": [
+   {
+    "id": "corps-humain:chaleur_froid",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:secheresses",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:feux",
+    "sens": "+"
+   },
+   {
+    "id": "eau-moyen-orient:chaleur",
+    "sens": "+"
+   },
+   {
+    "id": "humain:stress_chronique",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-20",
+  "exemple": "Chaleur, froid et corps (régulation thermique, morts de chaleur)",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "corps-humain:chaleur_froid",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:secheresses",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:feux",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:saisons",
+    "sens": "?"
+   },
+   {
+    "id": "eau-moyen-orient:chaleur",
+    "sens": "+"
+   },
+   {
+    "id": "humain:stress_chronique",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-20"
+ },
+ "relief-et-montagnes": {
+  "cibles": [
+   {
+    "id": "relief-et-montagnes:climat",
+    "sens": "+"
+   },
+   {
+    "id": "relief-et-montagnes:pluies_orographiques",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:secheresses",
+    "sens": "+"
+   },
+   {
+    "id": "oceans-et-fleuves:climat",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-20",
+  "exemple": "Côtes et détroits",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "relief-et-montagnes:climat",
+    "sens": "+"
+   },
+   {
+    "id": "relief-et-montagnes:pluies_orographiques",
+    "sens": "+"
+   },
+   {
+    "id": "relief-et-montagnes:seismes_volcans",
+    "sens": "?"
+   },
+   {
+    "id": "climat-extremes:secheresses",
+    "sens": "+"
+   },
+   {
+    "id": "eau-moyen-orient:climat_regime",
+    "sens": "?"
+   },
+   {
+    "id": "oceans-et-fleuves:climat",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-20"
+ },
+ "oceans-et-fleuves": {
+  "cibles": [
+   {
+    "id": "oceans-et-fleuves:climat",
+    "sens": "+"
+   },
+   {
+    "id": "oceans-et-fleuves:cycle",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-20",
+  "exemple": "Cycle de l'eau",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "oceans-et-fleuves:climat",
+    "sens": "+"
+   },
+   {
+    "id": "oceans-et-fleuves:cycle",
+    "sens": "+"
+   },
+   {
+    "id": "oceans-et-fleuves:fleuves",
+    "sens": "+"
+   },
+   {
+    "id": "oceans-et-fleuves:navigation_fluviale",
+    "sens": "+"
+   },
+   {
+    "id": "oceans-et-fleuves:peche",
+    "sens": "?"
+   },
+   {
+    "id": "oceans-et-fleuves:plastiques",
+    "sens": "-"
+   }
+  ],
+  "relu": "2026-12-20"
+ },
+ "securite-europeenne": {
+  "cibles": [
+   {
+    "id": "securite-europeenne:menace",
+    "sens": "+"
+   },
+   {
+    "id": "securite-europeenne:etats_unis",
+    "sens": "+"
+   },
+   {
+    "id": "politique-americaine:sanctions",
+    "sens": "+"
+   },
+   {
+    "id": "russie-ukraine:opinions",
+    "sens": "+"
+   },
+   {
+    "id": "russie-ukraine:sanctions",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-20",
+  "exemple": "Menace perçue (Russie)",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "securite-europeenne:menace",
+    "sens": "+"
+   },
+   {
+    "id": "securite-europeenne:etats_unis",
+    "sens": "+"
+   },
+   {
+    "id": "securite-europeenne:budgets_dette",
+    "sens": "-"
+   },
+   {
+    "id": "politique-americaine:sanctions",
+    "sens": "+"
+   },
+   {
+    "id": "russie-ukraine:opinions",
+    "sens": "+"
+   },
+   {
+    "id": "russie-ukraine:sanctions",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-20"
+ },
+ "calendriers-echeances": {
+  "cibles": [
+   {
+    "id": "calendriers-echeances:banques_centrales",
+    "sens": "+"
+   },
+   {
+    "id": "calendriers-echeances:marches",
+    "sens": "+"
+   },
+   {
+    "id": "calendriers-echeances:saisons",
+    "sens": "+"
+   },
+   {
+    "id": "inflation-mondiale:banques_centrales",
+    "sens": "+"
+   },
+   {
+    "id": "flux-mondiaux:flux_financiers",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-20",
+  "exemple": "Marchés et calendrier",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "calendriers-echeances:banques_centrales",
+    "sens": "+"
+   },
+   {
+    "id": "calendriers-echeances:marches",
+    "sens": "+"
+   },
+   {
+    "id": "calendriers-echeances:saisons",
+    "sens": "+"
+   },
+   {
+    "id": "inflation-mondiale:banques_centrales",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:statistiques",
+    "sens": "?"
+   },
+   {
+    "id": "flux-mondiaux:flux_financiers",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-20"
+ },
+ "afrique-subsaharienne": {
+  "cibles": [
+   {
+    "id": "afrique-subsaharienne:groupes_armes",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-20",
+  "exemple": "Groupes armés djihadistes (JNIM, État islamique)",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "afrique-subsaharienne:groupes_armes",
+    "sens": "+"
+   },
+   {
+    "id": "afrique-subsaharienne:acces_electricite",
+    "sens": "-"
+   },
+   {
+    "id": "afrique:climat_continent",
+    "sens": "?"
+   },
+   {
+    "id": "afrique:conflits_continent",
+    "sens": "+"
+   },
+   {
+    "id": "eau-moyen-orient:etats_riverains",
+    "sens": "?"
+   },
+   {
+    "id": "economie-chinoise:exportations",
+    "sens": "?"
+   }
+  ],
+  "relu": "2026-12-20"
+ },
+ "afrique": {
+  "cibles": [
+   {
+    "id": "afrique:climat_continent",
+    "sens": "+"
+   },
+   {
+    "id": "afrique:conflits_continent",
+    "sens": "+"
+   },
+   {
+    "id": "afrique-subsaharienne:grands_lacs",
+    "sens": "+"
+   },
+   {
+    "id": "afrique-subsaharienne:groupes_armes",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:secheresses",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-20",
+  "exemple": "Climat : Sahel, Corne, sécheresses",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "afrique:climat_continent",
+    "sens": "+"
+   },
+   {
+    "id": "afrique:conflits_continent",
+    "sens": "+"
+   },
+   {
+    "id": "afrique-subsaharienne:grands_lacs",
+    "sens": "+"
+   },
+   {
+    "id": "afrique-subsaharienne:groupes_armes",
+    "sens": "+"
+   },
+   {
+    "id": "eau-moyen-orient:climat_regime",
+    "sens": "?"
+   },
+   {
+    "id": "climat-extremes:secheresses",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-20"
+ },
+ "australie": {
+  "cibles": [
+   {
+    "id": "australie:climat_aus",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:feux",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:secheresses",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-20",
+  "exemple": "Climat extrême (feux, sécheresses, Grande Barrière)",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "australie:climat_aus",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:feux",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:secheresses",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:saisons",
+    "sens": "?"
+   },
+   {
+    "id": "eau-douce-potable:acces",
+    "sens": "?"
+   },
+   {
+    "id": "economie-chinoise:activite",
+    "sens": "?"
+   }
+  ],
+  "relu": "2026-12-20"
+ },
+ "climat-extremes": {
+  "cibles": [
+   {
+    "id": "climat-extremes:secheresses",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:feux",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:saisons",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:oscillations",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:rayonnement",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:tendance",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-20",
+  "exemple": "Oscillations climatiques",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "climat-extremes:secheresses",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:feux",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:saisons",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:oscillations",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:rayonnement",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:tendance",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-20"
  }
 }

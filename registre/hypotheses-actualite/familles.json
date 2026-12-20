@@ -40,5 +40,73 @@
    }
   ],
   "relu": "2026-12-13"
+ },
+ "Banque centrale": {
+  "cibles": [
+   {
+    "id": "calendriers-echeances:banques_centrales",
+    "sens": "?"
+   },
+   {
+    "id": "politique-americaine:reserve_federale",
+    "sens": "?"
+   },
+   {
+    "id": "inflation-mondiale:banques_centrales",
+    "sens": "?"
+   }
+  ],
+  "date": "2026-12-20",
+  "exemple": "réunion de politique monétaire de la Banque du Japon",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "calendriers-echeances:banques_centrales",
+    "sens": "?"
+   },
+   {
+    "id": "politique-americaine:reserve_federale",
+    "sens": "?"
+   },
+   {
+    "id": "inflation-mondiale:banques_centrales",
+    "sens": "?"
+   }
+  ],
+  "relu": "2026-12-20"
+ },
+ "Statistique publiée": {
+  "cibles": [
+   {
+    "id": "calendriers-echeances:banques_centrales",
+    "sens": "?"
+   },
+   {
+    "id": "calendriers-echeances:marches",
+    "sens": "?"
+   },
+   {
+    "id": "calendriers-echeances:saisons",
+    "sens": "?"
+   }
+  ],
+  "date": "2026-12-20",
+  "exemple": "profits_industriels",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "calendriers-echeances:banques_centrales",
+    "sens": "?"
+   },
+   {
+    "id": "calendriers-echeances:marches",
+    "sens": "?"
+   },
+   {
+    "id": "calendriers-echeances:saisons",
+    "sens": "?"
+   }
+  ],
+  "relu": "2026-12-20"
  }
 }

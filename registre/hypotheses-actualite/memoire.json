@@ -274,5 +274,425 @@
    145,
    0
   ]
+ },
+ "corps-humain:chaleur_froid>climat-extremes:secheresses": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "+",
+  "delai": "56 jours",
+  "r_d": 0.082,
+  "r_c": null,
+  "n": [
+   931,
+   0
+  ]
+ },
+ "corps-humain:chaleur_froid>climat-extremes:feux": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "+",
+  "delai": "84 jours",
+  "r_d": 0.058,
+  "r_c": null,
+  "n": [
+   562,
+   0
+  ]
+ },
+ "corps-humain:chaleur_froid>humain:stress_chronique": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "-",
+  "delai": "120 jours",
+  "r_d": -0.249,
+  "r_c": null,
+  "n": [
+   91,
+   0
+  ]
+ },
+ "russie-ukraine:sols_agriculture>russie-ukraine:economie_russe": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "-",
+  "delai": "35 jours",
+  "r_d": -0.442,
+  "r_c": null,
+  "n": [
+   39,
+   0
+  ]
+ },
+ "russie-ukraine:sols_agriculture>russie-ukraine:economie_ukraine": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "+",
+  "delai": "7 jours",
+  "r_d": 0.176,
+  "r_c": null,
+  "n": [
+   312,
+   0
+  ]
+ },
+ "russie-ukraine:sols_agriculture>russie-ukraine:front": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "+",
+  "delai": "63 jours",
+  "r_d": 0.118,
+  "r_c": null,
+  "n": [
+   252,
+   0
+  ]
+ },
+ "russie-ukraine:sols_agriculture>russie-ukraine:mer_noire": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "+",
+  "delai": "21 jours",
+  "r_d": 0.146,
+  "r_c": null,
+  "n": [
+   205,
+   0
+  ]
+ },
+ "russie-ukraine:sols_agriculture>russie-ukraine:sanctions": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "+",
+  "delai": "immédiat",
+  "r_d": 0.736,
+  "r_c": -0.038,
+  "n": [
+   24,
+   42
+  ]
+ },
+ "russie-ukraine:economie_russe>russie-ukraine:economie_ukraine": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "+",
+  "delai": "immédiat",
+  "r_d": 0.421,
+  "r_c": null,
+  "n": [
+   44,
+   0
+  ]
+ },
+ "russie-ukraine:economie_russe>russie-ukraine:front": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "+",
+  "delai": "49 jours",
+  "r_d": 0.323,
+  "r_c": null,
+  "n": [
+   37,
+   0
+  ]
+ },
+ "russie-ukraine:economie_russe>russie-ukraine:mer_noire": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "-",
+  "delai": "immédiat",
+  "r_d": -0.398,
+  "r_c": null,
+  "n": [
+   44,
+   0
+  ]
+ },
+ "russie-ukraine:economie_russe>russie-ukraine:sanctions": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "+",
+  "delai": "180 jours",
+  "r_d": 0.461,
+  "r_c": 0.0,
+  "n": [
+   25,
+   0
+  ]
+ },
+ "energie-mondiale:decisions>energie-mondiale:prix": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "+",
+  "delai": "30 jours",
+  "r_d": 0.406,
+  "r_c": null,
+  "n": [
+   25,
+   0
+  ]
+ },
+ "energie-mondiale:decisions>energie-mondiale:demande": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "-",
+  "delai": "60 jours",
+  "r_d": -0.335,
+  "r_c": null,
+  "n": [
+   24,
+   0
+  ]
+ },
+ "energie-mondiale:decisions>energie-mondiale:transport": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "-",
+  "delai": "240 jours",
+  "r_d": -0.389,
+  "r_c": 0.0,
+  "n": [
+   26,
+   0
+  ]
+ },
+ "securite-europeenne:menace>securite-europeenne:etats_unis": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "+",
+  "delai": "immédiat",
+  "r_d": 0.221,
+  "r_c": null,
+  "n": [
+   26,
+   0
+  ]
+ },
+ "securite-europeenne:menace>russie-ukraine:sanctions": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "+",
+  "delai": "360 jours",
+  "r_d": 0.42,
+  "r_c": 0.0,
+  "n": [
+   24,
+   0
+  ]
+ },
+ "calendriers-echeances:marches>calendriers-echeances:banques_centrales": {
+  "couleur": "vert",
+  "date": "2026-12-20",
+  "sens": "+",
+  "delai": "42 jours",
+  "r_d": 0.478,
+  "r_c": 0.236,
+  "n": [
+   411,
+   200
+  ]
+ },
+ "infrastructures-critiques:chaleur_tempetes>climat-extremes:feux": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "-",
+  "delai": "7 jours",
+  "r_d": -0.067,
+  "r_c": null,
+  "n": [
+   573,
+   0
+  ]
+ },
+ "politique-americaine:climat_risques>politique-americaine:congres": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "-",
+  "delai": "49 jours",
+  "r_d": -0.297,
+  "r_c": 0.0,
+  "n": [
+   50,
+   0
+  ]
+ },
+ "politique-americaine:climat_risques>politique-americaine:elections": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "-",
+  "delai": "60 jours",
+  "r_d": -0.243,
+  "r_c": null,
+  "n": [
+   69,
+   0
+  ]
+ },
+ "politique-americaine:climat_risques>politique-americaine:reserve_federale": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "-",
+  "delai": "70 jours",
+  "r_d": -0.059,
+  "r_c": null,
+  "n": [
+   407,
+   0
+  ]
+ },
+ "politique-americaine:tribunaux>politique-americaine:congres": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "-",
+  "delai": "63 jours",
+  "r_d": -0.229,
+  "r_c": 0.0,
+  "n": [
+   50,
+   0
+  ]
+ },
+ "politique-americaine:tribunaux>politique-americaine:elections": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "+",
+  "delai": "90 jours",
+  "r_d": 0.297,
+  "r_c": null,
+  "n": [
+   40,
+   0
+  ]
+ },
+ "politique-americaine:tribunaux>politique-americaine:reserve_federale": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "-",
+  "delai": "56 jours",
+  "r_d": -0.07,
+  "r_c": null,
+  "n": [
+   180,
+   0
+  ]
+ },
+ "economie-chinoise:activite>economie-chinoise:eau_fleuves": {
+  "couleur": "vert",
+  "date": "2026-12-20",
+  "sens": "+",
+  "delai": "immédiat",
+  "r_d": 0.212,
+  "r_c": 0.154,
+  "n": [
+   574,
+   185
+  ]
+ },
+ "economie-chinoise:activite>economie-chinoise:exportations": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "-",
+  "delai": "35 jours",
+  "r_d": -0.111,
+  "r_c": null,
+  "n": [
+   203,
+   0
+  ]
+ },
+ "economie-chinoise:activite>economie-chinoise:matieres_premieres": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "-",
+  "delai": "28 jours",
+  "r_d": -0.191,
+  "r_c": null,
+  "n": [
+   204,
+   0
+  ]
+ },
+ "afrique:climat_continent>afrique:conflits_continent": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "-",
+  "delai": "330 jours",
+  "r_d": -0.064,
+  "r_c": null,
+  "n": [
+   396,
+   0
+  ]
+ },
+ "afrique:climat_continent>afrique-subsaharienne:grands_lacs": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "+",
+  "delai": "21 jours",
+  "r_d": 0.068,
+  "r_c": null,
+  "n": [
+   1353,
+   0
+  ]
+ },
+ "afrique:climat_continent>afrique-subsaharienne:groupes_armes": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "-",
+  "delai": "77 jours",
+  "r_d": -0.044,
+  "r_c": null,
+  "n": [
+   1295,
+   0
+  ]
+ },
+ "australie:climat_aus>climat-extremes:feux": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "-",
+  "delai": "35 jours",
+  "r_d": -0.089,
+  "r_c": null,
+  "n": [
+   569,
+   0
+  ]
+ },
+ "climat-extremes:oscillations>climat-extremes:feux": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "-",
+  "delai": "35 jours",
+  "r_d": -0.089,
+  "r_c": null,
+  "n": [
+   569,
+   0
+  ]
+ },
+ "climat-extremes:oscillations>climat-extremes:saisons": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "+",
+  "delai": "35 jours",
+  "r_d": 0.066,
+  "r_c": null,
+  "n": [
+   880,
+   0
+  ]
+ },
+ "climat-extremes:oscillations>climat-extremes:tendance": {
+  "couleur": "rouge",
+  "date": "2026-12-20",
+  "sens": "-",
+  "delai": "150 jours",
+  "r_d": -0.383,
+  "r_c": null,
+  "n": [
+   35,
+   0
+  ]
  }
 }

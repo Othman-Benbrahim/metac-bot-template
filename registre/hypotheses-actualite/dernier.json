@@ -1,112 +1,48 @@
 {
  "preenregistrement": "preenregistrements/hypotheses-actualite.md",
- "date": "2026-12-13",
- "calcule": "2026-12-13T05:54Z",
- "sujets": 40,
- "sujets_rattaches": 8,
- "gabarits": 23,
+ "date": "2026-12-20",
+ "calcule": "2026-12-20T06:01Z",
+ "sujets": 66,
+ "sujets_rattaches": 25,
+ "gabarits": 33,
  "gabarits_en_attente": 0,
- "appels_modele": 13,
+ "appels_modele": 12,
  "erreur_modele": null,
- "testees_cette_semaine": 33,
+ "testees_cette_semaine": 45,
  "compte": {
-  "vert": 0,
-  "rouge": 12,
-  "gris": 21
+  "vert": 2,
+  "rouge": 33,
+  "gris": 14
  },
- "nouveaux_verts": 0,
- "fichier_verts": null,
- "familles": 2,
- "gabarits_relus_ce_lot": 25,
- "sujets_hors_carte": 32,
- "sujets_recurrents": 6,
- "propositions": [
-  {
-   "sujet": "Talents et équipes",
-   "sujet_id": "theme:sciences-techniques:talents",
-   "fiche": "",
-   "compartiment": "humain:disponibilite",
-   "serie": "disponibilite_talents_equipes",
-   "source": "World Economic Forum",
-   "identifiant": "",
-   "url": "https://www.weforum.org/reports/global-talent-report",
-   "certitude": "moyenne",
-   "nouvelle_fiche": true,
-   "piste_exploitable": false
+ "compte_par_origine": {
+  "pic": {
+   "vert": 0,
+   "rouge": 12,
+   "gris": 7
   },
-  {
-   "sujet": "Médias et récits",
-   "sujet_id": "theme:competitions-culture:medias",
-   "fiche": "",
-   "compartiment": "information-cyber:recits",
-   "serie": "indice_de_recits_mediatis",
-   "source": "Reuters",
-   "identifiant": "recits_mediatis",
-   "url": "https://www.reuters.com/data/indice-de-recits-mediatis",
-   "certitude": "moyenne",
-   "nouvelle_fiche": true,
-   "piste_exploitable": true
+  "seuil": {
+   "vert": 2,
+   "rouge": 21,
+   "gris": 6
   },
-  {
-   "sujet": "Énergie et pétrole russe",
-   "sujet_id": "theme:inde:energie_petrole_russe",
-   "fiche": "energie-mondiale:prix",
-   "compartiment": "Énergie et pétrole russe",
-   "serie": "prix_pétrole_russe_monde",
-   "source": "OPEC+ et International Energy Agency (IEA)",
-   "identifiant": "prix_pétrole_russe_monde",
-   "url": "https://www.iea.org/data-and-statistics/energy-data",
-   "certitude": "haute",
-   "nouvelle_fiche": false,
-   "piste_exploitable": true
-  },
-  {
-   "sujet": "Argent et marchés",
-   "sujet_id": "theme:competitions-culture:argent",
-   "fiche": "flux-mondiaux:flux_financiers",
-   "compartiment": "Marchés financiers et flux d'argent",
-   "serie": "Indice de volatilité des marchés internationaux",
-   "source": "Bloomberg",
-   "identifiant": "flux_financiers_volatilité",
-   "url": "https://www.bloomberg.com/indices/global-volatility-index",
-   "certitude": "haute",
-   "nouvelle_fiche": false,
-   "piste_exploitable": true
-  },
-  {
-   "sujet": "Énergie et minerais",
-   "sujet_id": "theme:canada:energie_minerais_can",
-   "fiche": "energie-mondiale",
-   "compartiment": "Énergie et minerais",
-   "serie": "prix_energie_et_minerais",
-   "source": "International Energy Agency (IEA)",
-   "identifiant": "IEA_energy_minerals_prices",
-   "url": "https://www.iea.org/data-and-statistics/energy-prices",
-   "certitude": "haute",
-   "nouvelle_fiche": false,
-   "piste_exploitable": true
-  },
-  {
-   "sujet": "Eau de refroidissement et de production",
-   "sujet_id": "theme:infrastructures-critiques:eau_refroidissement",
-   "fiche": "",
-   "compartiment": "eau-moyen-orient:climat_regime",
-   "serie": "eau_refroidissement_production",
-   "source": "World Resources Institute (WRI)",
-   "identifiant": "",
-   "url": "https://www.wri.org/programs/water-data",
-   "certitude": "moyenne",
-   "nouvelle_fiche": true,
-   "piste_exploitable": false
+  "calendrier": {
+   "vert": 0,
+   "rouge": 0,
+   "gris": 1
   }
- ],
- "fichier_propositions": "propositions-2026-12-13.txt",
+ },
+ "nouveaux_verts": 2,
+ "fichier_verts": "verts-2026-12-20.txt",
+ "familles": 4,
+ "gabarits_relus_ce_lot": 12,
+ "sujets_hors_carte": 39,
+ "sujets_recurrents": 0,
+ "propositions": [],
+ "fichier_propositions": null,
  "a_chercher": [
-  "guerre-levant:gaza",
-  "guerre-levant:recits",
-  "humain:nous_eux",
-  "iran-nucleaire:etats_unis",
+  "politique-americaine:entourage",
   "politique-americaine:executif",
-  "rivalite-sino-americaine:alliances"
+  "relief-et-montagnes:cotes_detroits",
+  "russie-ukraine:opinions"
  ]
 }
