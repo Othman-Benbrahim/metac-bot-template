@@ -243,5 +243,39 @@
   "pourquoi": "Jeu de données mensuel public et gratuit (container throughput) publié sur data.ik.sg correspondant au thème 'Ports et terminaux' et couvrant une période historique antérieure à 2023.",
   "statut": "propose",
   "suite": "branché le 13/12 : trafic mensuel de conteneurs de Singapour par l'API officielle data.gov.sg (et non le miroir data.ik.sg)"
+ },
+ "transport-maritime:securite": {
+  "date": "2026-12-20",
+  "page": "bourse",
+  "debloque": 20,
+  "statut": "introuvable",
+  "raison": "aucun résultat retenu par le modèle"
+ },
+ "union-europeenne:influence": {
+  "date": "2026-12-20",
+  "page": "bourse",
+  "debloque": 20,
+  "serie": "Réunions déclarées des députés du Parlement européen avec des représentants d’intérêts",
+  "url": "https://europarl.europa.eu/meps/fr/search-meetings",
+  "domaine": "europarl.europa.eu",
+  "debut": "2009",
+  "pas": "mois",
+  "acces": "libre",
+  "pourquoi": "Le moteur de recherche officiel du Parlement européen (https://europarl.europa.eu/meps/fr/search-meetings) propose un affichage chronologique, filtrable par jour, semaine ou mois, de toutes les réunions déclarées entre députés et lobbyistes depuis l’instauration du registre de transparence.",
+  "statut": "ecarte",
+  "raison": "HTTP 403"
+ },
+ "union-europeenne:relations_exterieures": {
+  "date": "2026-12-20",
+  "page": "bourse",
+  "debloque": 20,
+  "serie": "International trade in goods (EU external trade), monthly series",
+  "url": "https://ec.europa.eu/eurostat/web/international-trade-in-goods/database",
+  "domaine": "ec.europa.eu",
+  "debut": "1995",
+  "pas": "mois",
+  "acces": "libre",
+  "pourquoi": "Eurostat propose une base de données publique et gratuite de statistiques mensuelles du commerce extérieur de l'UE, disponible depuis les années 1990.",
+  "statut": "propose"
  }
 }
