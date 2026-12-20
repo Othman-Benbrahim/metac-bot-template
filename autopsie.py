@@ -35,7 +35,7 @@ BILAN = REGISTRE / "autopsies-bilan.json"
 # dysfonctionnement en plus ; « malchance » n'est admise que si aucune des deux ne s'applique, et le CODE la refuse
 # quand les faits datés la contredisent (voir corriger_cause).
 CAUSES = ("information_manquante", "mauvaise_lecture", "question_mal_comprise", "pas_de_mise_a_jour",
-          "decision_programmee_negligee", "malchance", "bonne_prevision", "inconnu")
+          "decision_programmee_negligee", "malchance", "bonne_prevision", "sous_la_reference", "inconnu")
 DYSFONCTIONNEMENTS = ("information_manquante", "mauvaise_lecture", "question_mal_comprise", "pas_de_mise_a_jour",
                       "decision_programmee_negligee")
 TYPES_PISTE = ("recherche", "lecture", "calibration", "question", "autre")
@@ -43,7 +43,12 @@ MAX_PAR_PASSAGE = 10
 
 REGLES = ("Tu fais l'autopsie d'une prévision de probabilité déjà résolue. Juge le RAISONNEMENT au moment où il a été "
           "fait, pas l'issue : une prévision raisonnable peut perdre par malchance, et c'est une conclusion valable. "
-          "Sépare ce que le bot pouvait savoir à sa date de prévision de ce qui n'est arrivé qu'ensuite. Sois bref et "
+          "Sépare ce que le bot pouvait savoir à sa date de prévision de ce qui n'est arrivé qu'ensuite. "
+          # 2026-12-20 (relevés de la carte, décision de l'auteur) : les questions du tournoi se ferment aux prévisions
+          # peu après leur ouverture ; « revoir la prévision avant l'échéance » n'est pas un remède possible
+          "Les questions du tournoi se ferment aux prévisions peu après leur ouverture : le bot ne peut pas revoir sa "
+          "prévision ensuite. Tes pistes portent donc sur la PREMIÈRE prévision (ce qu'il fallait chercher, lire ou "
+          "anticiper à cette date), jamais sur une mise à jour, une veille ou une surveillance après coup. Sois bref et "
           "concret, en français. Réponds uniquement par un objet JSON.")
 
 
@@ -153,6 +158,35 @@ def corriger_cause(a: dict, x: dict, decisions: list[str]) -> dict:
     return a
 
 
+def cause_coherente(ligne: dict) -> dict:
+    """2026-12-20 (relevés de la carte, décision de l'auteur) : « bonne_prevision » est refusée quand la prévision fait
+    moins bien que la référence (gain négatif) : elle devient « sous_la_reference » (du bon côté, mais le taux de base
+    faisait mieux) ; la cause du modèle est gardée (cause_modele)."""
+    try:
+        g = float(ligne.get("gain_sur_reference"))
+    except (TypeError, ValueError):
+        return ligne
+    if ligne.get("cause") != "bonne_prevision":
+        return ligne
+    try:
+        bon_cote = (float(ligne.get("p_poste")) >= 0.5) == bool(int(ligne.get("issue")))
+    except (TypeError, ValueError):
+        bon_cote = True
+    if not bon_cote:                              # « bonne prévision » du mauvais côté : cause illisible
+        return {**ligne, "cause": "inconnu", "cause_modele": ligne.get("cause_modele") or "bonne_prevision"}
+    if g < 0:
+        return {**ligne, "cause": "sous_la_reference", "cause_modele": ligne.get("cause_modele") or "bonne_prevision"}
+    return ligne
+
+
+def dernieres(lignes: list[dict]) -> list[dict]:
+    """Une seule autopsie par question : la plus récente (une autopsie refaite remplace l'ancienne), cause cohérente."""
+    garde: dict[str, dict] = {}
+    for x in sorted(lignes, key=lambda x: str(x.get("autopsie_le") or "")):
+        garde[str(x.get("question_id"))] = cause_coherente(x)
+    return list(garde.values())
+
+
 def demander_autopsie(x: dict, sc: dict, faits: list[dict], compteur, appel=None, decisions: list[str] | None = None) -> dict:
     import decouverte_ia as dia
     lignes_faits = "\n".join(f"- {f['date']} {f['domaine']} : {f['titre']}" for f in faits) or "- (aucun titre trouvé)"
@@ -172,11 +206,15 @@ def demander_autopsie(x: dict, sc: dict, faits: list[dict], compteur, appel=None
              "information_manquante = le fait décisif était trouvable à la date de prévision mais absent de la "
              "justification ; mauvaise_lecture = il y était mais a été sous-pesé ; question_mal_comprise = critères ou "
              "échéance mal lus ; pas_de_mise_a_jour = le fait décisif est apparu après la prévision mais avant "
-             "l'échéance, et le bot n'a pas revu sa prévision ; decision_programmee_negligee = la question se jouait à "
+             "l'échéance (la question étant fermée aux prévisions, ce n'est pas une faute de mise à jour : la seule piste "
+             "est de mieux anticiper ce fait à la première prévision) ; decision_programmee_negligee = la question se jouait à "
              "une décision datée d'avance (calendrier) et la prévision ne l'a pas prise en compte ; malchance = SEULEMENT "
              "si aucun mécanisme du bot n'a lâché (prévision raisonnable, rien de trouvable ni de programmé, issue "
              "improbable) ; bonne_prevision = le bot avait "
-             "raison (prévision du côté de l'issue) et pour de bonnes raisons ; jamais pour une prévision du mauvais côté. Puis au plus 3 pistes d'amélioration, chacune d'un type parmi "
+             "raison (prévision du côté de l'issue) et pour de bonnes raisons, et a fait mieux que la référence ; jamais "
+             "pour une prévision du mauvais côté ; sous_la_reference = du bon côté, mais moins bien que la référence "
+             "(le taux de base faisait mieux). Puis au plus 3 pistes d'amélioration (sur la première prévision, pas de "
+             "mise à jour possible), chacune d'un type parmi "
              + " | ".join(TYPES_PISTE) + ". "
              'Format : {"cause": "…", "explication": "2 phrases au plus", "fait_decisif": "une phrase ou vide", '
              '"date_fait_decisif": "AAAA-MM-JJ ou vide", '
@@ -198,7 +236,7 @@ def demander_autopsie(x: dict, sc: dict, faits: list[dict], compteur, appel=None
 
 def bilan(lignes: list[dict]) -> dict:
     """Ce qui revient : causes, types de pistes, et le score selon la cause (descriptif, pas un test)."""
-    lignes = list({str(x.get("question_id")): x for x in lignes}.values())   # dernière autopsie de chaque question
+    lignes = dernieres(lignes)                         # dernière autopsie de chaque question, cause cohérente
     causes = Counter(x["cause"] for x in lignes)
     types = Counter(p["type"] for x in lignes for p in x.get("pistes") or [])
     par_cause = {c: {"n": n, "gain_moyen": round(sum(x["gain_sur_reference"] for x in lignes if x["cause"] == c) / n, 1)}
@@ -226,6 +264,8 @@ def principal(maxi: int = MAX_PAR_PASSAGE, registre: Path = REGISTRE, appel=None
         if not a.pop("repondu"):
             continue                                  # aucune IA n'a répondu : on réessaiera au passage suivant
         a = corriger_cause(a, x, decisions)
+        a = cause_coherente({**a, "gain_sur_reference": sc["gain_sur_reference"], "p_poste": x["p_poste"],
+                             "issue": x["issue"]})
         a["decisions_programmees"] = decisions
         ligne = {"question_id": str(x["question_id"]), "titre": (x.get("titre") or "")[:300], "url": x.get("url"),
                  "date_prevision": x.get("date_information"), "echeance": x.get("resolution_prevue"),
@@ -237,6 +277,12 @@ def principal(maxi: int = MAX_PAR_PASSAGE, registre: Path = REGISTRE, appel=None
             f.write(json.dumps(ligne, ensure_ascii=False, sort_keys=True) + "\n")
         faites.append(ligne)
     toutes = _jsonl(registre / "autopsies.jsonl")
+    # 2026-12-20 : causes incohérentes déjà écrites corrigées sur place (cause du modèle gardée) ; idempotent
+    corrigees = [cause_coherente(x) for x in toutes]
+    if corrigees != toutes:
+        (registre / "autopsies.jsonl").write_text("".join(json.dumps(x, ensure_ascii=False, sort_keys=True) + "\n"
+                                                          for x in corrigees), encoding="utf-8")
+        toutes = corrigees
     (registre / "autopsies-bilan.json").write_text(json.dumps(bilan(toutes), ensure_ascii=False, indent=1) + "\n",
                                                    encoding="utf-8")
     return {"nouvelles_autopsies": len(faites), "total": len(toutes), "appels_ia": compteur.appels,

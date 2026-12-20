@@ -13,6 +13,7 @@ sauvegardé avec les notes) ; jamais dans le dépôt public.
 from __future__ import annotations
 
 import json
+import re
 import sys
 from collections import Counter
 from datetime import datetime, timezone
@@ -56,8 +57,34 @@ def rassembler(depuis: str, aujourdhui: str, apports=None, autopsies=None, hypot
     nouveaux = [a for a in apports if (a.get("le") or "") > depuis]
     echus = [a for a in apports if a.get("echeance") and depuis[:10] < a["echeance"] <= aujourdhui]
     statuts = [a for a in nouveaux if a.get("type") == "statut"]
+    import autopsie as au
+    # 2026-12-20 : une seule autopsie par question (la plus récente), cause cohérente avec le gain
     return {"nouveaux": nouveaux, "echus": echus, "statuts": statuts, "H": H,
-            "autopsies": [x for x in autopsies if (x.get("autopsie_le") or "") > depuis]}
+            "autopsies": au.dernieres([x for x in autopsies if (x.get("autopsie_le") or "") > depuis])}
+
+
+# 2026-12-20 (relevés du 14 et du 17/12, décision de l'auteur) : la consigne ne suffit pas, le code écarte et affiche
+# les propositions contraires aux règles (cotes, foule, réseaux sociaux, questions Metaculus) et les statuts qui visent
+# une hypothèse inconnue.
+INTERDITS = re.compile(r"\b(cotes? (des |de |du )?(paris|bookmakers?|marché|matchs?)|betting odds|odds(?!\s*ratio)|"
+                       r"bookmakers?|paris sportifs|point spread|betting spread|signal (de|du) marché|"
+                       r"market signal|marchés? de prédiction|prediction markets?|polymarket|kalshi|"
+                       r"prévisions? (de la )?(foule|communauté)|crowd forecasts?|wisdom of (the )?crowds?|"
+                       r"sagesse des foules|twitter|tweets?|réseaux sociaux|social media|reddit|"
+                       r"metaculus|prix gris|grey market( premium)?)\b", re.I)
+
+
+def filtrer_bilan(b: dict, H: dict) -> dict:
+    tests, ecartes = [], []
+    for t in b.get("tests_proposes") or []:
+        texte = " ".join(str(t.get(k) or "") for k in ("sujet", "test", "donnees", "critere"))
+        m = INTERDITS.search(texte)
+        (ecartes.append({**t, "motif": f"règle du projet (« {m.group(0)} »)"}) if m else tests.append(t))
+    statuts, inconnus = [], []
+    for x in b.get("statuts_a_revoir") or []:
+        (statuts if str(x.get("hypothese") or "") in H else inconnus).append(x)
+    return {**b, "tests_proposes": tests, "tests_ecartes": ecartes, "statuts_a_revoir": statuts,
+            "statuts_inconnus": inconnus}
 
 
 def demander_bilan(r: dict, compteur, appel=None) -> dict:
@@ -119,9 +146,15 @@ def markdown(date: str, depuis: str, r: dict, b: dict, ia: str) -> str:
         L += ["", "## Tests proposés (IA, à préenregistrer si tu valides)", ""]
         L += [f"- **{x.get('sujet')}** — test : {x.get('test')} ; données : {x.get('donnees')} ; critère : {x.get('critere')}"
               for x in b["tests_proposes"]]
+    if b.get("tests_ecartes"):
+        L += ["", "## Tests écartés par le code (contraires aux règles)", ""]
+        L += [f"- {x.get('sujet')} : {x.get('motif')}" for x in b["tests_ecartes"]]
     if b.get("statuts_a_revoir"):
         L += ["", "## Statuts à revoir (IA)", ""] + [f"- `{x.get('hypothese')}` → {x.get('propose')} : {x.get('avis')}"
                                                        for x in b["statuts_a_revoir"]]
+    if b.get("statuts_inconnus"):
+        L += ["", "## Statuts écartés (hypothèse inconnue du registre)", ""]
+        L += [f"- `{x.get('hypothese')}` → {x.get('propose')}" for x in b["statuts_inconnus"]]
     if b.get("questions_pour_l_auteur"):
         L += ["", "## Questions pour toi (IA)", ""] + [f"- {q}" for q in b["questions_pour_l_auteur"]]
     L += ["", f"---", f"Bilan rédigé par : {ia or 'aucune IA (relevé brut)'}."]
@@ -136,7 +169,7 @@ def principal(aujourdhui: datetime | None = None, appel=None) -> dict:
     jusqua = maintenant.strftime("%Y-%m-%dT%H:%M:%SZ")
     r = rassembler(depuis, maintenant.date().isoformat())
     compteur = dia.Compteur()
-    b = demander_bilan(r, compteur, appel) if dia.ordre_modeles() else {}
+    b = filtrer_bilan(demander_bilan(r, compteur, appel) if dia.ordre_modeles() else {}, r["H"])
     ia = ", ".join(m for m in compteur.modeles if " : " not in m)
     date = maintenant.date().isoformat()
     texte = markdown(date, depuis, r, b, ia)

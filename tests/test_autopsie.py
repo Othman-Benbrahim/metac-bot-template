@@ -77,3 +77,20 @@ def test_bilan_garde_la_derniere_autopsie():
         {"question_id": "1", "cause": "malchance", "gain_sur_reference": -10, "pistes": []},
         {"question_id": "1", "cause": "pas_de_mise_a_jour", "gain_sur_reference": -10, "pistes": []}])
     assert "malchance" not in str(b.get("causes", b)) or b["causes"].get("malchance", 0) == 0
+
+
+def test_derniere_autopsie_et_cause_coherente():
+    """2026-12-20 : une autopsie par question (la plus récente) ; « bonne_prevision » refusée sous la référence."""
+    import autopsie as au
+    L = [{"question_id": "1", "autopsie_le": "2026-12-12T10:29Z", "cause": "malchance", "gain_sur_reference": 83.1},
+         {"question_id": "1", "autopsie_le": "2026-12-12T20:27Z", "cause": "decision_programmee_negligee",
+          "gain_sur_reference": 83.1},
+         {"question_id": "2", "autopsie_le": "2026-12-13T10:00Z", "cause": "bonne_prevision", "gain_sur_reference": -26.7}]
+    d = {x["question_id"]: x for x in au.dernieres(L)}
+    assert d["1"]["cause"] == "decision_programmee_negligee"
+    assert d["2"]["cause"] == "sous_la_reference" and d["2"]["cause_modele"] == "bonne_prevision"
+    assert au.cause_coherente({"cause": "bonne_prevision", "gain_sur_reference": 5})["cause"] == "bonne_prevision"
+    assert au.cause_coherente({"cause": "bonne_prevision", "gain_sur_reference": -5, "p_poste": 0.8,
+                               "issue": 0})["cause"] == "inconnu"            # mauvais côté : pas « sous la référence »
+    assert "sous_la_reference" in au.CAUSES
+    assert "première prévision" in au.REGLES.lower() or "PREMIÈRE" in au.REGLES

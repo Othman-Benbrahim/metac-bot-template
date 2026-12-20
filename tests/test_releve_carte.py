@@ -26,3 +26,22 @@ def test_releve(tmp_path, monkeypatch):
     assert "Tests proposés" in md and "fermé 7 jours" in md
     out2 = rc.principal(datetime(2026, 12, 10, 17, 12, tzinfo=timezone.utc), appel)
     assert out2["apports"] == 0 and out2["appels_ia"] == 0                              # rien de neuf : pas d'appel
+
+
+def test_filtrer_bilan_regles_et_statuts_inconnus():
+    """2026-12-20 : tests contraires aux règles et statuts inventés écartés par le code, et affichés."""
+    import releve_carte as rc
+    b = {"tests_proposes": [
+            {"sujet": "Valeur du signal de marché", "test": "ajouter les cotes sportives", "donnees": "", "critere": ""},
+            {"sujet": "Flux temps réel", "test": "API Twitter", "donnees": "", "critere": ""},
+            {"sujet": "Fragilité du dot plot", "test": "simuler 1 à 3 membres", "donnees": "SEP publics", "critere": "70 %"},
+            {"sujet": "Épidémies", "test": "spread of disease, odds ratio", "donnees": "crowd size of protests", "critere": ""}],
+         "statuts_a_revoir": [{"hypothese": "en_test_12", "propose": "rejetee"},
+                              {"hypothese": "abstention", "propose": "en_test"}]}
+    f = rc.filtrer_bilan(b, {"abstention": {}})
+    assert [t["sujet"] for t in f["tests_proposes"]] == ["Fragilité du dot plot", "Épidémies"]   # pas de faux refus
+    assert len(f["tests_ecartes"]) == 2 and "marché" in f["tests_ecartes"][0]["motif"]
+    assert [x["hypothese"] for x in f["statuts_a_revoir"]] == ["abstention"]
+    assert [x["hypothese"] for x in f["statuts_inconnus"]] == ["en_test_12"]
+    md = rc.markdown("2026-12-20", "", {"nouveaux": [], "echus": [], "autopsies": [], "H": {}}, f, "test")
+    assert "Tests écartés par le code" in md and "hypothèse inconnue" in md
