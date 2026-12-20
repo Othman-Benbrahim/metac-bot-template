@@ -16,3 +16,8 @@
 - [execution-prevue-de-trois-condamnes-pour-une-attaque-contre](execution-prevue-de-trois-condamnes-pour-une-attaque-contre.md) (mistral/mistral-small-latest)
 - [cuba-menace-de-represailles-massives-en-cas-d-invasion-ameri](cuba-menace-de-represailles-massives-en-cas-d-invasion-ameri.md) (mistral/mistral-small-latest)
 - [manifestations-anti-gouvernementales-en-israel](manifestations-anti-gouvernementales-en-israel.md) (mistral/mistral-small-latest)
+- [5-die-in-bangladesh-clashes-between-ex-pm-hasina-supporters](5-die-in-bangladesh-clashes-between-ex-pm-hasina-supporters.md) (telephone/Qwen3-14B-Q4_0)
+- [who-boss-again-visits-ebola-hit-drc-as-violence-hinders-resp](who-boss-again-visits-ebola-hit-drc-as-violence-hinders-resp.md) (telephone/Qwen3-14B-Q4_0)
+- [us-soldier-convicted-of-wire-fraud-involving-bets-on-maduros](us-soldier-convicted-of-wire-fraud-involving-bets-on-maduros.md) (telephone/Qwen3-14B-Q4_0)
+- [we-may-have-to-get-water-from-the-river-russian-strikes-are](we-may-have-to-get-water-from-the-river-russian-strikes-are.md) (telephone/Qwen3-14B-Q4_0)
+- [former-german-chancellor-gerhard-schroder-steps-down-from-ru](former-german-chancellor-gerhard-schroder-steps-down-from-ru.md) (telephone/Qwen3-14B-Q4_0)
