@@ -88,7 +88,7 @@ def retenu(score: int) -> bool:
 def _get(url: str, essais: int = 3) -> bytes:
     for i in range(essais):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
                 return r.read()
         except Exception:
             if i == essais - 1:
@@ -161,7 +161,7 @@ def arxiv(mots: dict[str, list[str]], jours: int, attendre=time.sleep, lire=None
     lire = lire or (lambda u: _get_arxiv(u, attendre))
     fin = date.today()
     debut = fin - timedelta(days=jours)
-    vus, out = set(), []
+    vus, out, erreurs, echecs = set(), [], [], 0
     fortes = mots["fort"]
     if not politesse.autorise(None, ARXIV):    # exception documentée : vrai sans lire le robots.txt
         return out, "refusé par robots.txt"
@@ -172,15 +172,28 @@ def arxiv(mots: dict[str, list[str]], jours: int, attendre=time.sleep, lire=None
         url = f"{ARXIV}?{urllib.parse.urlencode({'search_query': q, 'start': 0, 'max_results': MAX_RESULTATS_ARXIV, 'sortBy': 'submittedDate'})}"
         try:
             lot = parser_atom(lire(url))
+            echecs = 0
+        except urllib.error.HTTPError as e:
+            if e.code == 429:                  # refus d'arXiv : arrêt pour la journée (exception documentée)
+                return out, f"429 (lot {n + 1} ; {len(out)} articles gardés)"
+            echecs += 1
+            erreurs.append(f"lot {n + 1} : HTTP {e.code}")
+            lot = []
         except Exception as e:
-            return out, f"{type(e).__name__}: {str(e)[:120]} (lot {n + 1} ; {len(out)} articles gardés)"
+            # 2026-12-20 : délai dépassé la nuit du 19 au 20 (arXiv répondait en moins d'une seconde le matin) : un
+            # lot en panne n'arrête plus tout ; deux pannes de suite arrêtent arXiv pour la journée
+            echecs += 1
+            erreurs.append(f"lot {n + 1} : {type(e).__name__}")
+            lot = []
+        if echecs >= 2:
+            return out, f"{' ; '.join(erreurs)} ({len(out)} articles gardés)"
         if len(lot) >= MAX_RESULTATS_ARXIV:
             print(f"arXiv : lot {n + 1} plein ({len(lot)} résultats) : les plus anciens peuvent manquer", flush=True)
         for a in lot:
             if a["id"] not in vus:
                 vus.add(a["id"])
                 out.append(a)
-    return out, None
+    return out, (f"{' ; '.join(erreurs)} ({len(out)} articles gardés)" if erreurs else None)
 
 
 GITHUB = "https://api.github.com/search/repositories"

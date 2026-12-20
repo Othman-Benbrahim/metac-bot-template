@@ -90,3 +90,24 @@ def test_arxiv_exception_politesse():
     # l'exception ne couvre que /api/ : les flux de export.arxiv.org restent soumis au robots.txt
     assert not any(k.endswith("/") and "https://export.arxiv.org/rss/cs.AI".startswith(k) for k in politesse.API_OFFICIELLES)
     assert "https://export.arxiv.org" not in politesse.API_OFFICIELLES
+
+
+def test_arxiv_lot_en_panne_ne_bloque_pas():
+    """2026-12-20 : un délai dépassé saute le lot ; deux de suite arrêtent arXiv ; un 429 arrête aussitôt."""
+    import veille_articles as v
+    atom = (b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><id>http://arxiv.org/abs/2612.00002v1</id>'
+            b'<title>T</title><summary>S</summary><published>2026-12-18T00:00:00Z</published></entry></feed>')
+    mots = {"fort": [f"terme{i}" for i in range(48)], "faible": []}      # 3 lots
+    appels = []
+
+    def lire(u):
+        appels.append(u)
+        if len(appels) == 1:
+            raise TimeoutError("lent")
+        return atom
+    lus, err = v.arxiv(mots, 2, attendre=lambda s: None, lire=lire)
+    assert len(appels) == 3 and len(lus) == 1 and "lot 1 : TimeoutError" in err
+
+    appels.clear()
+    lus, err = v.arxiv(mots, 2, attendre=lambda s: None, lire=lambda u: (_ for _ in ()).throw(TimeoutError()))
+    assert "lot 2" in err and lus == []
