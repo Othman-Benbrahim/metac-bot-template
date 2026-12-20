@@ -21,3 +21,8 @@
 - [us-soldier-convicted-of-wire-fraud-involving-bets-on-maduros](us-soldier-convicted-of-wire-fraud-involving-bets-on-maduros.md) (telephone/Qwen3-14B-Q4_0)
 - [we-may-have-to-get-water-from-the-river-russian-strikes-are](we-may-have-to-get-water-from-the-river-russian-strikes-are.md) (telephone/Qwen3-14B-Q4_0)
 - [former-german-chancellor-gerhard-schroder-steps-down-from-ru](former-german-chancellor-gerhard-schroder-steps-down-from-ru.md) (telephone/Qwen3-14B-Q4_0)
+- [russian-hacker-sentenced-to-more-than-eight-years-in-u-s-pri](russian-hacker-sentenced-to-more-than-eight-years-in-u-s-pri.md) (telephone/Qwen3-14B-Q4_0)
+- [ukrainian-forces-attack-crimean-bridge-again-train-service-a](ukrainian-forces-attack-crimean-bridge-again-train-service-a.md) (telephone/Qwen3-14B-Q4_0)
+- [bilawal-says-conspiracies-afoot-to-divide-sindh](bilawal-says-conspiracies-afoot-to-divide-sindh.md) (telephone/Qwen3-14B-Q4_0)
+- [sc-decides-to-institutionalise-psychosocial-support-services](sc-decides-to-institutionalise-psychosocial-support-services.md) (telephone/Qwen3-14B-Q4_0)
+- [ji-s-naeem-backs-calls-for-new-provinces-demands-karachi-be](ji-s-naeem-backs-calls-for-new-provinces-demands-karachi-be.md) (telephone/Qwen3-14B-Q4_0)
