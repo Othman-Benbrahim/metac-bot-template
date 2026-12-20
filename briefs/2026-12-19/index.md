@@ -31,3 +31,7 @@
 - [world-cannot-silently-accept-u-s-blockade-against-cuba-cuban](world-cannot-silently-accept-u-s-blockade-against-cuba-cuban.md) (telephone/Qwen3-14B-Q4_0)
 - [japan-warns-of-possible-major-earthquake-after-magnitude-7-2](japan-warns-of-possible-major-earthquake-after-magnitude-7-2.md) (telephone/Qwen3-14B-Q4_0)
 - [ukraine-hits-crimea-bridge-to-russia-with-fresh-strike](ukraine-hits-crimea-bridge-to-russia-with-fresh-strike.md) (telephone/Qwen3-14B-Q4_0)
+- [israel-vows-to-protect-media-after-attacks-in-right-wing-pro](israel-vows-to-protect-media-after-attacks-in-right-wing-pro.md) (telephone/Qwen3-14B-Q4_0)
+- [german-politician-says-zelensky-not-inclined-to-engage-in-pe](german-politician-says-zelensky-not-inclined-to-engage-in-pe.md) (telephone/Qwen3-14B-Q4_0)
+- [one-person-hospitalized-after-drone-attack-on-south-russias](one-person-hospitalized-after-drone-attack-on-south-russias.md) (telephone/Qwen3-14B-Q4_0)
+- [zelensky-not-yet-received-zaluzhnys-resignation-letter](zelensky-not-yet-received-zaluzhnys-resignation-letter.md) (telephone/Qwen3-14B-Q4_0)
