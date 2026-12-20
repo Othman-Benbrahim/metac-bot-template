@@ -1,25 +1,18 @@
 {
- "jour": "2026-12-18",
+ "jour": "2026-12-19",
  "gdelt_lu": true,
  "alertes": [
   {
    "guerre": "russie_ukraine",
-   "jour": "2026-12-18",
+   "jour": "2026-12-19",
    "sources": {
     "puits": {
-     "n": 7
+     "n": 6
     }
    },
    "statut": "a_verifier",
    "modele": "gemini/gemini-flash-latest",
    "titres": [
-    {
-     "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky souhaite qu’un cessez-le-feu durable découle des trêves prévues pour les fêtes",
-     "lien": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-volodymyr-zelensky-souhaite-qu-un-cessez-le-feu-durable-debouche-des-treves-prevues-pour-les-fetes_6821338_3210.html",
-     "source": "lemonde.fr",
-     "jour": "2026-12-16",
-     "classe": "treve_proposee_ou_negociee"
-    },
     {
      "titre": "Reversing Course, Kremlin Says Holiday Ceasefire Includes Black Sea",
      "lien": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550",
@@ -61,6 +54,47 @@
      "source": "france24.com",
      "jour": "2026-12-18",
      "classe": "treve_proposee_ou_negociee"
+    }
+   ]
+  },
+  {
+   "guerre": "israel_hamas",
+   "jour": "2026-12-19",
+   "sources": {
+    "puits": {
+     "n": 4
+    }
+   },
+   "statut": "ecartee_par_le_garde_fou",
+   "modele": "gemini/gemini-flash-latest",
+   "titres": [
+    {
+     "titre": "Hamas accuses new Israeli Prime Minister Eisenkot of 'disregard' for Gaza ceasefire",
+     "lien": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-accuses-new-israeli-prime-minister-eisenkot-disregard-gaza",
+     "source": "middleeasteye.net",
+     "jour": "2026-12-19",
+     "classe": "treve_refusee_ou_rompue"
+    },
+    {
+     "titre": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
+     "lien": "https://www.thehindu.com/news/international/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire/article71835314.ece",
+     "source": "thehindu.com",
+     "jour": "2026-12-19",
+     "classe": "treve_refusee_ou_rompue"
+    },
+    {
+     "titre": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
+     "lien": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
+     "source": "france24.com",
+     "jour": "2026-12-19",
+     "classe": "treve_refusee_ou_rompue"
+    },
+    {
+     "titre": "Gaza : le Hamas accuse Gadi Eisenkot de ne pas tenir ses engagements sur le cessez-le-feu",
+     "lien": "https://www.france24.com/fr/moyen-orient/20261219-bande-de-gaza-le-hamas-accuse-gadi-eisenkot-de-ne-pas-tenir-ses-engagements-de-cessez-le-feu",
+     "source": "france24.com",
+     "jour": "2026-12-19",
+     "classe": "treve_refusee_ou_rompue"
     }
    ]
   }

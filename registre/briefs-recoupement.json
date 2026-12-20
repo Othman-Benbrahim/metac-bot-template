@@ -1426,7 +1426,7 @@
 "valeur": 2.0,
 "age_jours": 0,
 "variation": -1.0,
-"z": -0.08,
+"z": -0.07,
 "anormal": false
 }
 ],
@@ -1718,7 +1718,7 @@
 "valeur": 19.0,
 "age_jours": 0,
 "variation": 6.0,
-"z": 1.01,
+"z": 1.35,
 "anormal": false
 },
 {
@@ -2882,10 +2882,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 0,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -3190,9 +3190,9 @@
 "adaptateur": "tribunaux:scotus",
 "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
 "date": "2026-12-02",
-"valeur": 6.0,
+"valeur": 7.0,
 "age_jours": 0,
-"variation": 3.0
+"variation": 4.0
 },
 {
 "adaptateur": "tribunaux:cadc",
@@ -3300,9 +3300,9 @@
 "adaptateur": "tribunaux:scotus",
 "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
 "date": "2026-12-02",
-"valeur": 6.0,
+"valeur": 7.0,
 "age_jours": 0,
-"variation": 3.0
+"variation": 4.0
 },
 {
 "adaptateur": "tribunaux:cadc",
@@ -3697,9 +3697,9 @@
 "adaptateur": "cyber_kev",
 "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
 "date": "2026-12-04",
-"valeur": 3.0,
+"valeur": 1.0,
 "age_jours": 0,
-"variation": 2.0
+"variation": 0.0
 },
 {
 "adaptateur": "cyber_kev:rancongiciel",
@@ -3888,9 +3888,9 @@
 "adaptateur": "cyber_kev",
 "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
 "date": "2026-12-04",
-"valeur": 3.0,
+"valeur": 1.0,
 "age_jours": 0,
-"variation": 2.0
+"variation": 0.0
 },
 {
 "adaptateur": "cyber_kev:rancongiciel",
@@ -4321,9 +4321,9 @@
 "adaptateur": "cyber_kev",
 "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
 "date": "2026-12-04",
-"valeur": 3.0,
+"valeur": 1.0,
 "age_jours": 0,
-"variation": 2.0
+"variation": 0.0
 },
 {
 "adaptateur": "cyber_kev:rancongiciel",
@@ -4466,7 +4466,7 @@
 "valeur": 0.0,
 "age_jours": 0,
 "variation": -6.0,
-"z": -0.51,
+"z": -0.45,
 "anormal": false
 }
 ],
@@ -4640,7 +4640,7 @@
 "date": "2026-12-05",
 "valeur": 0.0,
 "age_jours": 0,
-"variation": -3.0
+"variation": -1.0
 },
 {
 "adaptateur": "cyber_kev:rancongiciel",
@@ -4765,7 +4765,7 @@
 "date": "2026-12-05",
 "valeur": 0.0,
 "age_jours": 0,
-"variation": -3.0
+"variation": -1.0
 },
 {
 "adaptateur": "cyber_kev:rancongiciel",
@@ -5397,10 +5397,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 6,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -5818,7 +5818,7 @@
 "date": "2026-12-08",
 "valeur": 0.0,
 "age_jours": 0,
-"variation": -4.0
+"variation": -6.0
 },
 {
 "adaptateur": "proces",
@@ -6555,10 +6555,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 9,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -6714,10 +6714,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 9,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -7186,10 +7186,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 9,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -7388,10 +7388,10 @@
 "adaptateur": "paire_mois:CN:US:conflit",
 "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 3693.0,
+"valeur": 3981.0,
 "age_jours": 10,
-"variation": -400.0,
-"z": -0.48,
+"variation": -112.0,
+"z": -0.2,
 "anormal": false
 }
 ],
@@ -8073,10 +8073,10 @@
 "adaptateur": "paire_mois:CN:US:conflit",
 "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 3693.0,
+"valeur": 3981.0,
 "age_jours": 10,
-"variation": -400.0,
-"z": -0.48,
+"variation": -112.0,
+"z": -0.2,
 "anormal": false
 }
 ],
@@ -8133,10 +8133,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 10,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -8171,10 +8171,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 10,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -8621,10 +8621,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 11,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -8712,10 +8712,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 11,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -9084,10 +9084,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 11,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -9243,10 +9243,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 11,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -9327,10 +9327,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 11,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -9747,10 +9747,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 12,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -10116,10 +10116,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 12,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -10154,10 +10154,10 @@
 "adaptateur": "paire_mois:CN:US:conflit",
 "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 3693.0,
+"valeur": 3981.0,
 "age_jours": 12,
-"variation": -400.0,
-"z": -0.48,
+"variation": -112.0,
+"z": -0.2,
 "anormal": false
 }
 ],
@@ -10441,10 +10441,10 @@
 "adaptateur": "paire_mois:CN:US:conflit",
 "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 3693.0,
+"valeur": 3981.0,
 "age_jours": 12,
-"variation": -400.0,
-"z": -0.48,
+"variation": -112.0,
+"z": -0.2,
 "anormal": false
 }
 ],
@@ -11129,10 +11129,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 14,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -11486,10 +11486,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 12,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -11786,10 +11786,10 @@
 "adaptateur": "paire_mois:CN:US:conflit",
 "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 3693.0,
+"valeur": 3981.0,
 "age_jours": 14,
-"variation": -400.0,
-"z": -0.48,
+"variation": -112.0,
+"z": -0.2,
 "anormal": false
 }
 ],
@@ -11880,10 +11880,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 14,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -12053,10 +12053,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 14,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -12128,10 +12128,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 14,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -12440,10 +12440,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 15,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -12518,10 +12518,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 15,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -12860,10 +12860,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 15,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -12970,10 +12970,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 15,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -13008,10 +13008,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 15,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -13985,10 +13985,10 @@
 "adaptateur": "paire_mois:CN:US:conflit",
 "source": "événements conflictuels Chine–États-Unis par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 3693.0,
+"valeur": 3981.0,
 "age_jours": 16,
-"variation": -400.0,
-"z": -0.48,
+"variation": -112.0,
+"z": -0.2,
 "anormal": false
 }
 ],
@@ -14051,10 +14051,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 16,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -14106,10 +14106,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 16,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -14290,7 +14290,7 @@
 "valeur": 15.0,
 "age_jours": 4,
 "variation": 5.0,
-"z": 0.84,
+"z": 1.12,
 "anormal": false
 },
 {
@@ -14344,10 +14344,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 16,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -14567,10 +14567,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 17,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -14664,9 +14664,9 @@
 "adaptateur": "cyber_kev",
 "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
 "date": "2026-12-18",
-"valeur": 0.0,
+"valeur": 10.0,
 "age_jours": 0,
-"variation": -3.0
+"variation": 7.0
 }
 ],
 "attention": []
@@ -14709,9 +14709,9 @@
 {
 "adaptateur": "sanctions_chine:UA",
 "source": "mesures de sanction chinoises visant l'Ukraine (GDELT)",
-"date": "2026-12-17",
+"date": "2026-12-18",
 "valeur": 0.0,
-"age_jours": 1,
+"age_jours": 0,
 "variation": 0.0
 }
 ],
@@ -14755,11 +14755,11 @@
 {
 "adaptateur": "climat:delhi",
 "source": "dérive annuelle de la température à Delhi (ERA5-Land, anomalie glissante sur 365 jours)",
-"date": "2026-12-12",
-"valeur": -0.102,
-"age_jours": 6,
-"variation": -0.0049999999999999906,
-"z": -0.56,
+"date": "2026-12-13",
+"valeur": -0.112,
+"age_jours": 5,
+"variation": -0.010000000000000009,
+"z": -1.12,
 "anormal": false
 }
 ],
@@ -15049,9 +15049,9 @@
 "adaptateur": "certificats",
 "source": "nouveaux certificats des laboratoires d'IA (Cert Spotter)",
 "date": "2026-12-18",
-"valeur": 2.0,
+"valeur": 4.0,
 "age_jours": 0,
-"variation": -5.0
+"variation": -4.0
 }
 ],
 "attention": []
@@ -15134,9 +15134,9 @@
 {
 "adaptateur": "sanctions_chine:UA",
 "source": "mesures de sanction chinoises visant l'Ukraine (GDELT)",
-"date": "2026-12-17",
+"date": "2026-12-18",
 "valeur": 0.0,
-"age_jours": 1,
+"age_jours": 0,
 "variation": 0.0
 }
 ],
@@ -15198,9 +15198,9 @@
 "adaptateur": "cyber_kev",
 "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
 "date": "2026-12-18",
-"valeur": 0.0,
+"valeur": 10.0,
 "age_jours": 0,
-"variation": -3.0
+"variation": 7.0
 }
 ],
 "attention": []
@@ -15248,10 +15248,10 @@
 "adaptateur": "paire_mois:RU:UA:conflit",
 "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
 "date": "2026-12-01",
-"valeur": 4725.0,
+"valeur": 5061.0,
 "age_jours": 17,
-"variation": -4715.0,
-"z": -1.14,
+"variation": -4379.0,
+"z": -1.05,
 "anormal": false
 }
 ],
@@ -15427,10 +15427,10 @@
 {
 "adaptateur": "seismes:m6",
 "source": "séismes de magnitude 6 et plus, par jour (catalogue USGS)",
-"date": "2026-12-17",
-"valeur": 0.0,
-"age_jours": 2,
-"variation": 0.0
+"date": "2026-12-18",
+"valeur": 1.0,
+"age_jours": 1,
+"variation": 1.0
 }
 ],
 "attention": []
@@ -15556,18 +15556,18 @@
 "adaptateur": "avions:US",
 "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
 "date": "2026-12-19",
-"valeur": 40.0,
+"valeur": 22.625,
 "age_jours": 0,
-"variation": -60.625,
-"z": -1.33,
+"variation": -78.0,
+"z": -1.73,
 "anormal": false
 },
 {
 "adaptateur": "tfr:SECURITY",
 "source": "interdictions de survol de sécurité créées par jour (FAA)",
-"date": "2026-12-18",
+"date": "2026-12-19",
 "valeur": 0.0,
-"age_jours": 1,
+"age_jours": 0,
 "variation": 0.0,
 "z": 0.0,
 "anormal": false
@@ -15805,6 +15805,910 @@
 },
 {
 "chiffre": "73 percent",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-19/chinese-researcher-uses-openai-to-crack-encryption-maths-bef.md": {
+"jour": "2026-12-19",
+"url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned",
+"compartiments": [
+{
+"compartiment": "sciences-techniques:ia",
+"series": [
+{
+"adaptateur": "epoch:frontiere",
+"source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY ; série déjà collectée, ajoutée ici le 2026-11-25 d'après les priorités de ",
+"date": "2026-11-01",
+"valeur": 8.0,
+"age_jours": 48,
+"variation": -4.0,
+"z": -2.7,
+"anormal": true
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "10",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-19/indonesias-new-vice-president-chases-trust-in-papua-after-de.md": {
+"jour": "2026-12-19",
+"url": "https://www.scmp.com/week-asia/politics/article/3378631/indonesias-new-vice-president-chases-trust-papua-after-deadly-riots",
+"compartiments": [
+{
+"compartiment": "dirigeants-elus:diplomatie_personnelle",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "62",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "300 milliards",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "790 milliards",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-19/france-deploys-70-000-police-to-prevent-repeat-of-october-ri.md": {
+"jour": "2026-12-19",
+"url": "https://www.scmp.com/news/world/europe/article/3378688/france-deploys-70000-police-prevent-repeat-october-riots",
+"compartiments": [
+{
+"compartiment": "politique-interieure:contestation",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "70 000",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-19/2-years-on-why-a-us-drone-hellscape-for-taiwan-remains-aspir.md": {
+"jour": "2026-12-19",
+"url": "https://www.scmp.com/news/china/military/article/3376748/2-years-why-us-drone-hellscape-taiwan-remains-aspirational",
+"compartiments": [
+{
+"compartiment": "rivalite-sino-americaine:taiwan",
+"series": [
+{
+"adaptateur": "portwatch_long:taiwan:navires",
+"source": "IMF PortWatch, navires dans le détroit de Taïwan",
+"date": "2026-12-13",
+"valeur": 242.0,
+"age_jours": 6,
+"variation": 39.0,
+"z": 1.38,
+"anormal": false
+},
+{
+"adaptateur": "paire:CN:TW:force",
+"source": "démonstrations de force chinoises envers Taïwan par jour (GDELT)",
+"date": "2026-12-18",
+"valeur": 0.0,
+"age_jours": 1,
+"variation": 0.0,
+"z": 0.0,
+"anormal": false
+}
+],
+"attention": []
+},
+{
+"compartiment": "militaire:technologies",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-19/russias-top-general-valery-gerasimov-claims-nato-could-deplo.md": {
+"jour": "2026-12-19",
+"url": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad",
+"compartiments": [
+{
+"compartiment": "militaire:forces",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "securite-europeenne:otan_ue",
+"series": [],
+"attention": [
+{
+"adaptateur": "rss:RU:conseil_ue",
+"source": "communiqués du Conseil de l'UE qui nomment la Russie, par jour (RSS)",
+"date": "2026-12-17",
+"valeur": 1.0,
+"age_jours": 2,
+"variation": 0.0
+}
+]
+}
+],
+"chiffres": [
+{
+"chiffre": "300 000",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "800 000",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-19/valerii-zaluzhnyi-ukraines-former-commander-in-chief-tenders.md": {
+"jour": "2026-12-19",
+"url": "https://meduza.io/en/news/2026/12/18/valerii-zaluzhnyi-ukraine-s-former-commander-in-chief-tenders-his-resignation-as-ukraine-s-ambassador-to-britain-according-to-ukrainska-pravda",
+"compartiments": [
+{
+"compartiment": "dirigeants-elus:departs",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "politique-interieure:procedures",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "21 %, 18 %",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-19/two-senior-officials-from-russias-new-people-party-have-left.md": {
+"jour": "2026-12-19",
+"url": "https://meduza.io/en/news/2026/12/18/two-senior-officials-from-russia-s-new-people-party-have-left-the-country-and-fear-prosecution-over-their-ties-to-jailed-political-scientist-alexander-kynev-novaya-gazeta-europe-reports",
+"compartiments": [
+{
+"compartiment": "partis-politiques:systemes_partisans",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "dirigeants-elus:justice_immunites",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-19/zelensky-calls-for-uninterrupted-ceasefire-from-december-24.md": {
+"jour": "2026-12-19",
+"url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia",
+"compartiments": [
+{
+"compartiment": "russie-ukraine:negociations",
+"series": [
+{
+"adaptateur": "gestes:RUS:UKR",
+"source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+"date": "2026-12-07",
+"valeur": 62.0,
+"age_jours": 12,
+"variation": 31.0,
+"z": 1.61,
+"anormal": false
+},
+{
+"adaptateur": "paire_mois:RU:UA:conflit",
+"source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+"date": "2026-12-01",
+"valeur": 5061.0,
+"age_jours": 18,
+"variation": -4379.0,
+"z": -1.05,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-19/jui-f-demands-leaders-release-in-quetta.md": {
+"jour": "2026-12-19",
+"url": "https://www.dawn.com/news/2052284/jui-f-demands-leaders-release-in-quetta",
+"compartiments": [
+{
+"compartiment": "politique-interieure:contestation",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "politique-interieure:partis",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-19/minister-says-islamabad-will-become-an-independent-administr.md": {
+"jour": "2026-12-19",
+"url": "https://www.dawn.com/news/2052154/minister-says-islamabad-will-become-an-independent-administrative-unit-very-soon",
+"compartiments": [
+{
+"compartiment": "politique-interieure:gouvernement",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "asie-du-sud:pakistan_interieur",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-19/5-arrested-in-nccia-raid-of-karachi-call-centre-allegedly-in.md": {
+"jour": "2026-12-19",
+"url": "https://www.dawn.com/news/2052163/5-arrested-in-nccia-raid-of-karachi-call-centre-allegedly-involved-in-ai-based-international-financial-fraud",
+"compartiments": [
+{
+"compartiment": "corruption:corruption_quotidienne",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "asie-du-sud:pakistan_interieur",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "5",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-19/sc-suggests-setting-up-forward-thinking-cybercrime-courts-to.md": {
+"jour": "2026-12-19",
+"url": "https://www.dawn.com/news/2052148/sc-suggests-setting-up-forward-thinking-cybercrime-courts-to-ensure-timely-redress-in-harassment-cases",
+"compartiments": [
+{
+"compartiment": "information-cyber:cyber",
+"series": [
+{
+"adaptateur": "webamon:scans",
+"source": "analyses d'URL suspectes soumises par jour (Webamon, offre gratuite ; comptes seulement)",
+"date": "2026-12-19",
+"valeur": 1090418.0,
+"age_jours": 0,
+"variation": 39472.0,
+"z": 1.1,
+"anormal": false
+},
+{
+"adaptateur": "webamon:new_domains",
+"source": "nouveaux domaines enregistrés par jour (Webamon ; matière première de l'hameçonnage)",
+"date": "2026-12-19",
+"valeur": 540897.0,
+"age_jours": 0,
+"variation": 197002.0,
+"z": 2.63,
+"anormal": true
+},
+{
+"adaptateur": "cyber_kev",
+"source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+"date": "2026-12-19",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": -10.0
+}
+],
+"attention": []
+},
+{
+"compartiment": "politique-interieure:procedures",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "8",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-19/world-cannot-silently-accept-u-s-blockade-against-cuba-cuban.md": {
+"jour": "2026-12-19",
+"url": "https://www.thehindu.com/news/international/world-cannot-silently-accept-us-blockade-against-cuba-cuban-envoy/article71832665.ece",
+"compartiments": [
+{
+"compartiment": "militaire:forces",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "militaire:bases_projection",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-19/japan-warns-of-possible-major-earthquake-after-magnitude-7-2.md": {
+"jour": "2026-12-19",
+"url": "https://www.thehindu.com/news/international/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido/article71832802.ece",
+"compartiments": [
+{
+"compartiment": "relief-et-montagnes:seismes_volcans",
+"series": [
+{
+"adaptateur": "seismes:m6",
+"source": "séismes de magnitude 6 et plus, par jour (catalogue USGS)",
+"date": "2026-12-18",
+"valeur": 1.0,
+"age_jours": 1,
+"variation": 1.0
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "0,1 % à 1 %",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "7,2",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "182",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-19/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike.md": {
+"jour": "2026-12-19",
+"url": "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece",
+"compartiments": [
+{
+"compartiment": "militaire:forces",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "1 552 700",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "19",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-20/des-milliers-de-manifestants-protestent-contre-le-gouverneme.md": {
+"jour": "2026-12-20",
+"url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+"compartiments": [],
+"chiffres": [
+{
+"chiffre": "7 000 à 8 000",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "29",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-20/heurts-a-tel-aviv-lors-de-manifestations-encouragees-par-ben.md": {
+"jour": "2026-12-20",
+"url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
+"compartiments": [
+{
+"compartiment": "politique-interieure:contestation",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "humain:passage_acte",
+"series": [
+{
+"adaptateur": "manifestations:US",
+"source": "manifestations aux États-Unis (GDELT)",
+"date": "2026-12-18",
+"valeur": 161.0,
+"age_jours": 2,
+"variation": 26.0,
+"z": 0.37,
+"anormal": false
+},
+{
+"adaptateur": "manifestations:IL",
+"source": "manifestations en Israël (GDELT)",
+"date": "2026-12-18",
+"valeur": 149.0,
+"age_jours": 2,
+"variation": 65.0,
+"z": 2.44,
+"anormal": true
+},
+{
+"adaptateur": "hostilites:UA",
+"source": "hostilités en Ukraine (GDELT)",
+"date": "2026-12-18",
+"valeur": 71.0,
+"age_jours": 2,
+"variation": 37.0,
+"z": 1.6,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "29",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-20/un-tribunal-moscovite-annule-la-condamnation-d-une-femme-rus.md": {
+"jour": "2026-12-20",
+"url": "https://meduza.io/en/news/2026/12/18/moscow-court-overturns-jail-sentence-for-russian-israeli-woman-accused-of-hooliganism-while-she-was-already-in-custody",
+"compartiments": [
+{
+"compartiment": "securite-publique:justice",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "7 jours",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "6 jours",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-20/fin-du-programme-pakistanais-de-subventions-aux-carburants.md": {
+"jour": "2026-12-20",
+"url": "https://www.dawn.com/news/2052363/pms-fuel-scheme-to-conclude-on-dec-20-after-providing-rs80bn-in-relief",
+"compartiments": [
+{
+"compartiment": "asie-du-sud:pakistan_interieur",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "energie-mondiale:prix",
+"series": [
+{
+"adaptateur": "fred:DCOILBRENTEU",
+"source": "prix quotidien du Brent (FRED)",
+"date": "2026-12-15",
+"valeur": 83.33,
+"age_jours": 5,
+"variation": -0.9500000000000028,
+"z": -0.78,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "Rs80 billion",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "20 million",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "50pc",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-20/heurts-meurtriers-au-bangladesh-sur-fond-d-un-possible-retou.md": {
+"jour": "2026-12-20",
+"url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece",
+"compartiments": [
+{
+"compartiment": "politique-interieure:contestation",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "politique-interieure:gouvernement",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "7",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "over 80",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-20/mobilisation-sociale-et-interpellations-en-france.md": {
+"jour": "2026-12-20",
+"url": "https://fr.hespress.com/501220-france-mobilisation-sociale-73-000-manifestants-662-interpellations.html",
+"compartiments": [
+{
+"compartiment": "politique-interieure:contestation",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "humain:passage_acte",
+"series": [
+{
+"adaptateur": "manifestations:US",
+"source": "manifestations aux États-Unis (GDELT)",
+"date": "2026-12-18",
+"valeur": 161.0,
+"age_jours": 2,
+"variation": 26.0,
+"z": 0.37,
+"anormal": false
+},
+{
+"adaptateur": "manifestations:IL",
+"source": "manifestations en Israël (GDELT)",
+"date": "2026-12-18",
+"valeur": 149.0,
+"age_jours": 2,
+"variation": 65.0,
+"z": 2.44,
+"anormal": true
+},
+{
+"adaptateur": "hostilites:UA",
+"source": "hostilités en Ukraine (GDELT)",
+"date": "2026-12-18",
+"valeur": 71.0,
+"age_jours": 2,
+"variation": 37.0,
+"z": 1.6,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "73.000",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "5.500",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "662",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-20/suspension-temporaire-du-trafic-maritime-preconisee-dans-le.md": {
+"jour": "2026-12-20",
+"url": "https://tass.com/world/2238365",
+"compartiments": [
+{
+"compartiment": "ormuz:navigation",
+"series": [
+{
+"adaptateur": "portwatch_long:ormuz:navires",
+"source": "IMF PortWatch (navires par jour)",
+"date": "2026-12-13",
+"valeur": 1.0,
+"age_jours": 7,
+"variation": -1.0,
+"z": -0.08,
+"anormal": false
+}
+],
+"attention": []
+},
+{
+"compartiment": "transport-maritime:detroit_ormuz",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "60 km/h",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-20/pekin-retablit-des-controles-a-l-exportation-sur-les-puces-e.md": {
+"jour": "2026-12-20",
+"url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/yin-quoted-in-south-shore-press-on-further-chip-legislation-leading-beijing-to-reinstate-export-controls/",
+"compartiments": [
+{
+"compartiment": "rivalite-sino-americaine:technologie",
+"series": [
+{
+"adaptateur": "certificats",
+"source": "nouveaux certificats des laboratoires d'IA (Cert Spotter)",
+"date": "2026-12-19",
+"valeur": 1.0,
+"age_jours": 1,
+"variation": -3.0
+}
+],
+"attention": []
+},
+{
+"compartiment": "minerais-critiques:controles_export",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-20/sanctions-europeennes-contre-l-industrie-crypto-kirghize.md": {
+"jour": "2026-12-20",
+"url": "https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion",
+"compartiments": [
+{
+"compartiment": "union-europeenne:sanctions_ue",
+"series": [],
+"attention": []
+},
+{
+"compartiment": "crises-bancaires:cryptomonnaies",
+"series": [
+{
+"adaptateur": "fred:CBBTCUSD",
+"source": "cours du bitcoin (Coinbase, via FRED)",
+"date": "2026-12-16",
+"valeur": 44591.69,
+"age_jours": 4,
+"variation": 609.3600000000006,
+"z": 1.98,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-20/12-vulnerabilites-critiques-identifiees-sur-le-netguardian83.md": {
+"jour": "2026-12-20",
+"url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+"compartiments": [
+{
+"compartiment": "information-cyber:cyber",
+"series": [
+{
+"adaptateur": "webamon:scans",
+"source": "analyses d'URL suspectes soumises par jour (Webamon, offre gratuite ; comptes seulement)",
+"date": "2026-12-19",
+"valeur": 1090418.0,
+"age_jours": 1,
+"variation": 39472.0,
+"z": 1.1,
+"anormal": false
+},
+{
+"adaptateur": "webamon:new_domains",
+"source": "nouveaux domaines enregistrés par jour (Webamon ; matière première de l'hameçonnage)",
+"date": "2026-12-19",
+"valeur": 540897.0,
+"age_jours": 1,
+"variation": 197002.0,
+"z": 2.63,
+"anormal": true
+},
+{
+"adaptateur": "cyber_kev",
+"source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+"date": "2026-12-20",
+"valeur": 0.0,
+"age_jours": 0,
+"variation": 0.0
+}
+],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "12",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "9,8",
+"verdict": "cohérent avec la série",
+"adaptateur": "cyber_kev",
+"source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+"date": "2026-12-18",
+"valeur": 10.0
+}
+]
+},
+"2026-12-20/des-soldats-americains-et-britanniques-menent-un-exercice-de.md": {
+"jour": "2026-12-20",
+"url": "https://ukdefencejournal.org.uk/american-troops-call-in-air-strike-on-scottish-island/",
+"compartiments": [
+{
+"compartiment": "militaire:doctrines",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-20/revolte-republicaine-contre-trump-sur-les-affaires-epstein-e.md": {
+"jour": "2026-12-20",
+"url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html",
+"compartiments": [
+{
+"compartiment": "politique-americaine:executif",
+"series": [
+{
+"adaptateur": "avions:US",
+"source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+"date": "2026-12-20",
+"valeur": 17.0,
+"age_jours": 0,
+"variation": -5.625,
+"z": -0.02,
+"anormal": false
+},
+{
+"adaptateur": "tfr:SECURITY",
+"source": "interdictions de survol de sécurité créées par jour (FAA)",
+"date": "2026-12-19",
+"valeur": 0.0,
+"age_jours": 1,
+"variation": 0.0,
+"z": 0.0,
+"anormal": false
+},
+{
+"adaptateur": "federal_register",
+"source": "textes déposés en inspection publique au Federal Register par jour",
+"date": "2026-12-18",
+"valeur": 116.0,
+"age_jours": 2,
+"variation": 9.0,
+"z": 0.28,
+"anormal": false
+}
+],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-20/christian-council-international-une-ong-conservatrice-influe.md": {
+"jour": "2026-12-20",
+"url": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide/",
+"compartiments": [],
+"chiffres": [
+{
+"chiffre": "2013",
+"verdict": "non recoupable"
+},
+{
+"chiffre": "2016",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-20/execution-prevue-de-trois-condamnes-pour-une-attaque-contre.md": {
+"jour": "2026-12-20",
+"url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+"compartiments": [
+{
+"compartiment": "securite-publique:justice",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "9",
+"verdict": "non recoupable"
+}
+]
+},
+"2026-12-20/cuba-menace-de-represailles-massives-en-cas-d-invasion-ameri.md": {
+"jour": "2026-12-20",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+"compartiments": [
+{
+"compartiment": "dirigeants-elus:executifs",
+"series": [],
+"attention": []
+}
+],
+"chiffres": []
+},
+"2026-12-20/manifestations-anti-gouvernementales-en-israel.md": {
+"jour": "2026-12-20",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+"compartiments": [
+{
+"compartiment": "humain:passage_acte",
+"series": [
+{
+"adaptateur": "manifestations:US",
+"source": "manifestations aux États-Unis (GDELT)",
+"date": "2026-12-18",
+"valeur": 161.0,
+"age_jours": 2,
+"variation": 26.0,
+"z": 0.37,
+"anormal": false
+},
+{
+"adaptateur": "manifestations:IL",
+"source": "manifestations en Israël (GDELT)",
+"date": "2026-12-18",
+"valeur": 149.0,
+"age_jours": 2,
+"variation": 65.0,
+"z": 2.44,
+"anormal": true
+},
+{
+"adaptateur": "hostilites:UA",
+"source": "hostilités en Ukraine (GDELT)",
+"date": "2026-12-18",
+"valeur": 71.0,
+"age_jours": 2,
+"variation": 37.0,
+"z": 1.6,
+"anormal": false
+}
+],
+"attention": []
+},
+{
+"compartiment": "politique-interieure:contestation",
+"series": [],
+"attention": []
+}
+],
+"chiffres": [
+{
+"chiffre": "8",
 "verdict": "non recoupable"
 }
 ]

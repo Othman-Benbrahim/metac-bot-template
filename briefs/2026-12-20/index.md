@@ -1,0 +1,18 @@
+# Briefs du 2026-12-20
+
+- [des-milliers-de-manifestants-protestent-contre-le-gouverneme](des-milliers-de-manifestants-protestent-contre-le-gouverneme.md) (mistral/mistral-small-latest)
+- [heurts-a-tel-aviv-lors-de-manifestations-encouragees-par-ben](heurts-a-tel-aviv-lors-de-manifestations-encouragees-par-ben.md) (gemini/gemini-flash-latest)
+- [un-tribunal-moscovite-annule-la-condamnation-d-une-femme-rus](un-tribunal-moscovite-annule-la-condamnation-d-une-femme-rus.md) (mistral/mistral-small-latest)
+- [fin-du-programme-pakistanais-de-subventions-aux-carburants](fin-du-programme-pakistanais-de-subventions-aux-carburants.md) (gemini/gemini-flash-latest)
+- [heurts-meurtriers-au-bangladesh-sur-fond-d-un-possible-retou](heurts-meurtriers-au-bangladesh-sur-fond-d-un-possible-retou.md) (gemini/gemini-flash-latest)
+- [mobilisation-sociale-et-interpellations-en-france](mobilisation-sociale-et-interpellations-en-france.md) (gemini/gemini-flash-latest)
+- [suspension-temporaire-du-trafic-maritime-preconisee-dans-le](suspension-temporaire-du-trafic-maritime-preconisee-dans-le.md) (gemini/gemini-flash-latest)
+- [pekin-retablit-des-controles-a-l-exportation-sur-les-puces-e](pekin-retablit-des-controles-a-l-exportation-sur-les-puces-e.md) (mistral/mistral-small-latest)
+- [sanctions-europeennes-contre-l-industrie-crypto-kirghize](sanctions-europeennes-contre-l-industrie-crypto-kirghize.md) (gemini/gemini-flash-latest)
+- [12-vulnerabilites-critiques-identifiees-sur-le-netguardian83](12-vulnerabilites-critiques-identifiees-sur-le-netguardian83.md) (mistral/mistral-small-latest)
+- [des-soldats-americains-et-britanniques-menent-un-exercice-de](des-soldats-americains-et-britanniques-menent-un-exercice-de.md) (mistral/mistral-small-latest)
+- [revolte-republicaine-contre-trump-sur-les-affaires-epstein-e](revolte-republicaine-contre-trump-sur-les-affaires-epstein-e.md) (mistral/mistral-small-latest)
+- [christian-council-international-une-ong-conservatrice-influe](christian-council-international-une-ong-conservatrice-influe.md) (mistral/mistral-small-latest)
+- [execution-prevue-de-trois-condamnes-pour-une-attaque-contre](execution-prevue-de-trois-condamnes-pour-une-attaque-contre.md) (mistral/mistral-small-latest)
+- [cuba-menace-de-represailles-massives-en-cas-d-invasion-ameri](cuba-menace-de-represailles-massives-en-cas-d-invasion-ameri.md) (mistral/mistral-small-latest)
+- [manifestations-anti-gouvernementales-en-israel](manifestations-anti-gouvernementales-en-israel.md) (mistral/mistral-small-latest)
