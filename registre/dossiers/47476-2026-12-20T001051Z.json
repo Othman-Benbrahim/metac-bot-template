@@ -1,0 +1,189 @@
+{
+ "candidats": [
+  "HIE@8",
+  "INC@8",
+  "POL@13",
+  "PER@13",
+  "TRC@13"
+ ],
+ "contre_candidate": [
+  "INC@8",
+  "POL@13"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "HIE@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "PER@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "HIE@8": "non_cherchee",
+  "INC@8": "non_cherchee",
+  "POL@13": "non_cherchee",
+  "PER@13": "non_cherchee",
+  "TRC@13": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-20",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@8"
+   ],
+   "requete": "Senate Banking chairman sign-off and leadership agreement on chip bills in NDAA Title CIII December 2026",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@8",
+    "INC@8"
+   ],
+   "requete": "House and Senate NDAA texts identical chip language Title CIII December 2026",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@8"
+   ],
+   "requete": "NDAA FY2027 stalled or adjournment without passage December 2026 government shutdown logjam",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@8"
+   ],
+   "requete": "House floor vote on FY2027 NDAA after rules committee action December 15 2026",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@8",
+    "POL@13"
+   ],
+   "requete": "bipartisan support versus partisan split on NDAA rule vote December 2026",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@8"
+   ],
+   "requete": "House rejects NDAA rule vote 197-224 December 10 2026 path forward unclear",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@13"
+   ],
+   "requete": "partisan split on AI chip export controls NDAA House vote December 2026",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@13",
+    "PER@13"
+   ],
+   "requete": "NDAA FY2027 passed in December versus slipping to next Congress January 2027",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@13"
+   ],
+   "requete": "chip provisions stripped from final NDAA conference text December 2026",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@13"
+   ],
+   "requete": "119th Congress adjournment date January 3 2027 NDAA must pass before end of session",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@13",
+    "TRC@13"
+   ],
+   "requete": "new chip restrictions in FY2027 NDAA versus restatement of existing BIS remote access rule November 19 2026",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@13"
+   ],
+   "requete": "continuing resolution or short-term funding bill replacing NDAA December 2026",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@8 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si, après le 15 décembre 2026 et avant le 1er janvier 2027, la Chambre et le Sénat ont adopté un texte identique du NDAA FY2027 contenant au moins une restriction opérante nouvelle ou renforcée de contrôle des exportations affectant les puces IA avancées.",
+   "source_resolution": {
+    "emetteur": "Congress.gov (Congressional Record)",
+    "document": "Historique législatif du NDAA FY2027 (actions de la Chambre et du Sénat)",
+    "regle_ambiguite": "Seul un texte identique adopté par les deux chambres compte ; les versions différentes, votes procéduraux ou actions en commission ne suffisent pas ; la signature présidentielle n'est pas requise."
+   },
+   "vue_exterieure": {
+    "frequence": 0.000767123287671233,
+    "classe_de_reference": "NDAA annuels promulgués (ou adoptés en texte identique par les deux chambres) contenant au moins une disposition législative nouvelle ou renforcée de contrôle des exportations de puces IA avancées",
+    "source": "Historique législatif des NDAA (Congress.gov/CRS 98-756, R2) et chronologie des amendements de contrôle des exportations attachés aux NDAA (SIA, R3 ; Federal Register, R3)",
+    "periode": "1999-2026",
+    "disponible_le": "2026-12-20",
+    "classe_alternative": {
+     "frequence": 0.00274,
+     "classe_de_reference": "NDAA annuels contenant une disposition législative nouvelle de contrôle des exportations de technologies de calcul avancé (satellites, supercalculateurs)",
+     "source": "SIA, chronologie des contrôles à l'exportation (R3) ; Federal Register (R3)",
+     "pourquoi_ecartee": "Classe plus large que le critère de résolution (technologies de calcul en général, pas spécifiquement puces IA avancées) ; elle surestime la fréquence de la classe imposée."
+    },
+    "ecart_critere": "La classe compte les NDAA contenant une restriction nouvelle/renforcée sur les puces IA avancées ; le critère de résolution exige en outre que les deux chambres aient adopté un texte identique entre le 15 décembre 2026 et le 1er janvier 2027, ce qui est plus étroit que la classe annuelle."
+   },
+   "programmation": {
+    "qui": "Les dirigeants du Congrès (leaders de la Chambre et du Sénat) et les présidents des commissions compétentes (Services armés, Banque du Sénat), qui contrôlent l'inscription des dispositions dans le texte de compromis du NDAA et l'agenda des votes.",
+    "engagement": "Le texte de compromis FY2027 NDAA (H.R. 11244) publié le 8 décembre 2026 porte les trois mesures (AI OVERWATCH Act, Chip Security Act, MATCH Act) en Title CIII, avec l'accord de Tim Scott donné le 3 décembre ; la commission des règles de la Chambre a de nouveau avancé le texte le 14 décembre et un vote de règle était programmé le 15 décembre, avant la fin du 119e Congrès le 3 janvier 2027."
+   }
+  }
+ ],
+ "_reparations": [
+  "question « Le Sénat a-t-il adopté, avant le 1er jan » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Le Sénat a-t-il adopté, avant le 1er janvier 2027, un texte ",
+  "question « Les trois mesures sur les puces ont-elle » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Les trois mesures sur les puces ont-elles été adoptées par c",
+  "rejet ajouté pour HIE@8 (candidate sans motif)",
+  "rejet ajouté pour INC@8 (candidate sans motif)",
+  "rejet ajouté pour POL@13 (candidate sans motif)",
+  "rejet ajouté pour PER@13 (candidate sans motif)",
+  "rejet ajouté pour TRC@13 (candidate sans motif)"
+ ]
+}
