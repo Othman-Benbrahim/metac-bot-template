@@ -26,3 +26,8 @@
 - [bilawal-says-conspiracies-afoot-to-divide-sindh](bilawal-says-conspiracies-afoot-to-divide-sindh.md) (telephone/Qwen3-14B-Q4_0)
 - [sc-decides-to-institutionalise-psychosocial-support-services](sc-decides-to-institutionalise-psychosocial-support-services.md) (telephone/Qwen3-14B-Q4_0)
 - [ji-s-naeem-backs-calls-for-new-provinces-demands-karachi-be](ji-s-naeem-backs-calls-for-new-provinces-demands-karachi-be.md) (telephone/Qwen3-14B-Q4_0)
+- [hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefi](hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefi.md) (telephone/Qwen3-14B-Q4_0)
+- [u-s-approves-6-billion-in-arms-sales-to-israel](u-s-approves-6-billion-in-arms-sales-to-israel.md) (telephone/Qwen3-14B-Q4_0)
+- [mourners-say-goodbye-to-chinese-chef-killed-in-new-york-subw](mourners-say-goodbye-to-chinese-chef-killed-in-new-york-subw.md) (telephone/Qwen3-14B-Q4_0)
+- [man-injured-by-drone-in-bryansk-region-dies](man-injured-by-drone-in-bryansk-region-dies.md) (telephone/Qwen3-14B-Q4_0)
+- [deputy-foreign-ministers-of-russia-and-iran-discuss-counteri](deputy-foreign-ministers-of-russia-and-iran-discuss-counteri.md) (telephone/Qwen3-14B-Q4_0)
