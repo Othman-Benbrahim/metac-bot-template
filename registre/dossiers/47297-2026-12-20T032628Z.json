@@ -1,0 +1,299 @@
+{
+ "candidats": [
+  "CTR@6",
+  "CRO@6",
+  "EME@6",
+  "INC@6",
+  "POL@13",
+  "HIE@13",
+  "TRC@13"
+ ],
+ "contre_candidate": [
+  "INC@6",
+  "POL@13"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le NBS publie le PMI manufacturier de novembre 2026 à 49,4, en contraction pour le deuxième mois consécutif, avec un indice des nouvelles commandes bloqué à 49,4 et des achats d'intrants en baisse à 48,5 : la demande globale reste sous le seuil de 50, ce qui borne l'expansion de la production.",
+   "objet": "PMI manufacturier officiel de la Chine, novembre 2026",
+   "source": "National Bureau of Statistics of China via Xinhua/gov.cn (2026-11-30) ; Trading Economics (consulté 2026-12-15)",
+   "source_url": "https://english.www.gov.cn/archive/statistics/202611/30/content_WS6b0d15f0c6d00ca5f9a0ea7c.html",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "La production est repassée en expansion à 50,5 en novembre et les analystes attendent une amélioration en décembre grâce aux projets d'infrastructure financés par l'État.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Le NBS produit la statistique officielle ; Trading Economics la reprend et la commente avec ses propres séries de sous-indices, sans copier le texte du NBS."
+   },
+   "passage": [
+    {
+     "localisation": "[2] gov.cn, §2",
+     "relation": "soutient",
+     "extrait": "The purchasing managers' index (PMI) for China's manufacturing sector came in at 49.4 in November"
+    },
+    {
+     "localisation": "[7] Trading Economics, §1",
+     "relation": "soutient",
+     "extrait": "new orders remained in contraction (49.4 vs 49.4)"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "Un indice de nouvelles commandes sous 50 retire aux entreprises la possibilité de soutenir une expansion durable de la production : la demande agrégée borne l'activité.",
+    "support": {
+     "type": "donnee",
+     "reference": "Série mensuelle du NBS Manufacturing PMI et de ses sous-indices, octobre-novembre 2026",
+     "disponible_le": "2026-11-30"
+    },
+    "attendu": "La production ne peut dépasser durablement le niveau que la demande permet ; un indice de commandes sous 50 plafonne la reprise.",
+    "contredirait": "Une expansion de la production poursuivie alors que les nouvelles commandes restent durablement sous 50."
+   },
+   "option": {
+    "acteur": "Entreprises manufacturières chinoises",
+    "avant": "planifier une hausse de production sur la base de commandes en contraction",
+    "apres": "limiter la hausse de production au niveau que la demande permet"
+   },
+   "a6": "CTR@6 : HIE → (aucun ordre de préséance entre positions n'est observé dans les indices PMI) ; INC → (les prévisions existent mais aucune conduite conditionnée à une issue non tranchée n'est montrée) ; POL → (aucun clivage à deux camps dans les faits PMI) ; TRC → (aucun résidu du passé orientant les conduites n'est établi)"
+  },
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "La production industrielle chinoise a progressé de 4,6 % en glissement annuel en novembre 2026, après 4,8 % en octobre, soit un deuxième mois consécutif de décélération ; la production manufacturière ralentit à 4,8 % contre 5,4 % en octobre.",
+   "objet": "production industrielle et manufacturière de la Chine, novembre 2026",
+   "source": "Trading Economics (2026-12-15) ; ING Think (2026-12-15)",
+   "source_url": "https://tradingeconomics.com/china/industrial-production/news/609619",
+   "date_consultation": "2026-12-15",
+   "classe_source": "contemporain",
+   "contre_observation": "La production manufacturière reste en expansion (4,8 %) et la haute technologie accélère à 18,3 %, ce qui atténue la lecture d'un ralentissement général.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Trading Economics compile les données du NBS ; ING Think produit sa propre analyse macroéconomique des mêmes chiffres."
+   },
+   "passage": [
+    {
+     "localisation": "[4] Trading Economics, §1",
+     "relation": "soutient",
+     "extrait": "China's industrial production expanded 4.6% yoy in November 2026, easing from 4.8% growth in October"
+    },
+    {
+     "localisation": "[4] ING Think, §3",
+     "relation": "soutient",
+     "extrait": "Industrial production slowed further to 4.6% YoY in November, down from 4.8% previously"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "Une grandeur dont le taux de croissance dépend de son niveau ralentit à mesure qu'elle approche une limite de capacité ; la décélération successive des taux signale cette contrainte.",
+    "support": {
+     "type": "donnee",
+     "reference": "Série mensuelle de la production industrielle chinoise, octobre-novembre 2026",
+     "disponible_le": "2026-12-15"
+    },
+    "attendu": "Une série datée dont l'accroissement ralentit à mesure que le niveau atteint augmente.",
+    "contredirait": "Une hausse ponctuelle ou à taux indépendant du niveau atteint."
+   },
+   "option": {
+    "acteur": "Autorités et entreprises chinoises",
+    "avant": "anticiper une accélération de la production industrielle",
+    "apres": "ajuster les prévisions à un ralentissement de la croissance industrielle"
+   },
+   "a6": "CRO@6 : EME → (aucune régularité collective auto-organisée n'est observée dans les séries de production) ; PRO → (il s'agit d'un taux de croissance, non d'un rapport de grandeurs entre parties) ; TRA → (aucune reconversion d'activité à site conservé n'est décrite)"
+  }
+ ],
+ "liaisons": [
+  "CTR@6 appui CRO@6"
+ ],
+ "preuves_liaisons": [
+  "Le PMI manufacturier de novembre 2026 reste à 49,4 avec des nouvelles commandes bloquées à 49,4 et des achats d'intrants à 48,5, tandis que la production industrielle ralentit à 4,6 % après 4,8 % : la demande en contraction borne la croissance de la production."
+ ],
+ "questions": [
+  {
+   "question": "Le PMI manufacturier officiel de décembre 2026, publié le 31 décembre 2026 par le NBS, dépasse-t-il 49,4 ?",
+   "si_oui": "indetermine",
+   "si_non": "CTR@6",
+   "resolution": "Bulletin mensuel du National Bureau of Statistics of China du 31 décembre 2026 (01:30 UTC), valeur initiale du PMI manufacturier de décembre 2026.",
+   "justification": {
+    "oui": "Un PMI supérieur à 49,4 signalerait une sortie de la contraction de la demande et affaiblirait la lecture de la contrainte de demande.",
+    "non": "Un PMI inférieur ou égal à 49,4 confirmerait que la demande reste sous le seuil de 50 et borne l'expansion de la production."
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "La production industrielle chinoise de décembre 2026 ralentit-elle encore par rapport à novembre 2026 (taux inférieur à 4,6 %) ?",
+   "si_oui": "CRO@6",
+   "si_non": "indetermine",
+   "resolution": "Données de production industrielle de décembre 2026 publiées par le NBS en janvier 2027.",
+   "justification": {
+    "oui": "Un troisième mois consécutif de décélération confirmerait la lecture d'une croissance qui ralentit à mesure qu'elle approche sa limite.",
+    "non": "Une réaccélération affaiblirait la lecture de la contrainte de capacité."
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "EME@6": "[marqueur_non_rempli] [marqueur_non_rempli] Aucune régularité collective apparue sans prescripteur n'est observée : les faits décrivent des indices PMI et des mesures de soutien annoncées par le NBS, la NDRC et le CEWC, c'est-à-dire des actes centraux prescriptifs, non une auto-organisation.",
+  "INC@6": "[marqueur_non_rempli] [marqueur_non_rempli] Les acteurs expriment des attentes et des prévisions (consensus 50,9, confiance des entreprises à 52,6), mais aucun fait ne montre une conduite organisée par l'indétermination (décision reportée, couverture, dispositifs provisoires) ; la baisse de confiance est un état d'opinion, pas une conduite conditionnée à une issue non tranchée.",
+  "POL@13": "[marqueur_non_rempli] [marqueur_non_rempli] Le CEWC de décembre 2026 signale une approche de stabilité sans clivage à deux camps : aucun acteur ne se classe dans deux camps opposés, aucune position intermédiaire n'est disqualifiée ; le tiers (arbitre/médiateur) n'est pas identifiable dans les faits fournis.",
+  "HIE@13": "[marqueur_non_rempli] [marqueur_non_rempli] Aucun arbitrage ou chaîne de validation observée entre positions : le CEWC réunit des acteurs et fixe des priorités qualitatives, mais aucun fait ne montre qu'une position prime sur une autre avec un arbitrage effectivement suivi.",
+  "TRC@13": "[marqueur_non_rempli] [marqueur_non_rempli] Aucun élément présent dont l'origine datable continue d'orienter les conduites n'est montré : les faits portent sur des décisions courantes (CEWC 2026, instruments financiers de septembre-octobre 2026) sans résidu du passé agissant indépendamment des forces actuelles."
+ },
+ "_categories_rejet": {
+  "EME@6": "marqueur_non_rempli",
+  "INC@6": "marqueur_non_rempli",
+  "POL@13": "marqueur_non_rempli",
+  "HIE@13": "marqueur_non_rempli",
+  "TRC@13": "marqueur_non_rempli"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-20 | 12 jours] CONTRAINTE@6[f] + CROISSANCE@6[f]",
+ "disponible_le": "2026-12-20",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "China manufacturing PMI December 2026 new export orders and production constraints",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "CRO@6"
+   ],
+   "requete": "China manufacturing PMI November 2026 production index 50.5 new orders 49.4 capacity utilization",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "China manufacturing PMI December 2026 export orders weakness offset by domestic stimulus",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "China industrial production growth November 2026 manufacturing output momentum",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "EME@6"
+   ],
+   "requete": "China manufacturing PMI subindexes November 2026 production vs new orders divergence",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "China manufacturing PMI December 2026 seasonal slowdown year-end",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "China manufacturing PMI December 2026 consensus expectations survey",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@6",
+    "INC@6"
+   ],
+   "requete": "China manufacturing PMI November 2026 employment 48.3 new orders 49.4 subindex details",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "China manufacturing PMI December 2026 policy support stimulus expectations",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "China manufacturing PMI December 2026 uncertainty trade policy tariffs",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@13"
+   ],
+   "requete": "China Politburo Central Economic Work Conference December 2026 stimulus measures",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@13"
+   ],
+   "requete": "China NBS manufacturing PMI December 2026 release schedule official",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "OUI si le PMI manufacturier NBS de décembre 2026, tel que publié initialement le 31/12/2026, est strictement supérieur à 49,4.",
+   "source_resolution": {
+    "emetteur": "National Bureau of Statistics of China (NBS)",
+    "document": "China Manufacturing Purchasing Managers' Index, communiqué mensuel de décembre 2026 (stats.gov.cn/english/PressRelease/)",
+    "regle_ambiguite": "Seule la valeur initialement publiée compte ; les révisions ultérieures sont ignorées ; une valeur égale à 49,4 donne NON (strictement supérieur requis)."
+   },
+   "vue_exterieure": {
+    "frequence": 0.47619047619047616,
+    "classe_de_reference": "Mois de décembre où le PMI manufacturier officiel chinois (NBS) publié pour ce mois est strictement supérieur à 49,4 (seuil = dernière valeur connue, novembre 2026 : 49,4)",
+    "source": "Séries mensuelles NBS Manufacturing PMI (tradingeconomics.com/china/business-confidence, ycharts.com/indicators/china_pmi, trendonify.com/china/nbs-manufacturing-pmi) [R1][R2][R3]",
+    "periode": "2005-2025",
+    "disponible_le": "2026-12-20",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine n'est fournie, et aucune autre classe nommée ne correspond au critère (décembre > 49,4) sans l'élargir.",
+    "ecart_critere": "Identique : un cas = un mois de décembre dont le PMI NBS initial dépasse 49,4, exactement le critère de résolution (décembre 2026 > 49,4, rapport initial)."
+   },
+   "programmation": {
+    "qui": "National Bureau of Statistics of China (publication mensuelle du PMI officiel)",
+    "engagement": "calendrier de publication mensuel du NBS ; le PMI de décembre 2026 est publié le 31 décembre 2026 / 1er janvier 2027, avant la résolution prévue le 2027-01-01"
+   }
+  }
+ ],
+ "_reparations": []
+}
