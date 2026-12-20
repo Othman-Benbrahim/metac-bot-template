@@ -1,0 +1,311 @@
+{
+ "candidats": [
+  "CTR@6",
+  "CRO@6",
+  "INC@6",
+  "EME@5"
+ ],
+ "contre_candidate": [
+  "INC@6",
+  "EME@5"
+ ],
+ "mots": [
+  {
+   "carte": "INC",
+   "strate": 6,
+   "intensite": "F",
+   "fait": "Au 17 décembre 2026, la levée de fonds d'OpenAI n'est pas conclue : environ 11 Md$ engagés début novembre sur un objectif plafonné à 20 Md$, le délai laissé aux investisseurs a été prolongé et des investisseurs réduisent leurs engagements dans l'attente d'une amélioration du sentiment sur les valeurs d'IA.",
+   "objet": "clôture du tour privé OpenAI à 1,25 T$",
+   "source": "TechFlow, citant Fortune (2026-12-17) ; Financial Times via nglobenews (2026-12-01)",
+   "source_url": "https://techflowpost.com/fr-FR/newsletter/150101/openai-1-25-trillion-valuation-funding-stalled-20-billion-target",
+   "date_consultation": "2026-12-20",
+   "classe_source": "contemporain",
+   "contre_observation": "Une première clôture de 11 Md$ a eu lieu le 6 novembre 2026 et Bloomberg indiquait que le solde pourrait être bouclé « dans les semaines suivantes » ; la directrice financière qualifie la levée de non planifiée et opportuniste.",
+   "portee": "marginale",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "Fortune (via TechFlow) et le Financial Times (via nglobenews) : deux enquêtes distinctes auprès d'investisseurs et d'anciens employés, aucun relais de l'autre"
+   },
+   "passage": [
+    {
+     "localisation": "TechFlow, 1er paragraphe",
+     "relation": "soutient",
+     "extrait": "la dernière levée de fonds d'OpenAI n'est pas encore conclue"
+    },
+    {
+     "localisation": "nglobenews, 2e paragraphe",
+     "relation": "soutient",
+     "extrait": "accordé plus de temps aux investisseurs pour participer"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs issues restent possibles (clôture au plafond, clôture partielle, report) et cette indétermination organise les conduites : délai prolongé, allocations réduites, attentisme",
+    "support": {
+     "type": "texte",
+     "reference": "Financial Times, 1er décembre 2026, cité par nglobenews et prismanews",
+     "disponible_le": "2026-12-01"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée : report de décision, couverture, arrangements provisoires",
+    "contredirait": "des conduites identiques quelle que soit l'issue, ou une clôture déjà annoncée"
+   },
+   "option": {
+    "acteur": "investisseurs institutionnels",
+    "avant": "engager leur allocation au calendrier fixé (échéance du 30 octobre 2026)",
+    "apres": "attendre et réduire leur engagement tant que la valorisation et le sentiment ne sont pas tranchés"
+   },
+   "a6": "INCERTITUDE@6 : CONTRAINTE → (le plafond de 20 Md$ est un objectif révisé, pas une limite qui exclut une option nommée) ; ÉMERGENCE → (aucune régularité collective apparue par convergence n'est datée ; les réductions d'allocation sont des décisions individuelles)"
+  },
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "La valorisation d'OpenAI est passée de 852 Md$ (tour clos le 31 mars 2026) à 1,25 T$ lors de la première clôture du 6 novembre 2026, soit un rapport de 1,47 ; le chiffre d'affaires a crû de plus de 70 % d'un trimestre à l'autre au troisième trimestre 2026.",
+   "objet": "valorisation et chiffre d'affaires d'OpenAI en 2026",
+   "source": "fifty.degree (2026-12-13) ; Bloomberg (2026-11-06)",
+   "source_url": "https://fifty.degree/news/2026-12-13-openai-ipo-bar-2026-ipos-priced-1-4x-to-1-9x-over-last-round",
+   "date_consultation": "2026-12-20",
+   "classe_source": "contemporain",
+   "contre_observation": "Le pas de valorisation s'est réduit (1,91x puis 1,47x) et la cible a été abaissée de 1,4 T$ à 1,25 T$, ce qui indique un ralentissement plutôt qu'une accélération.",
+   "portee": "substantielle",
+   "force_initiale": "F",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "fifty.degree (calcul de ratios sur les marques de valorisation) et Bloomberg (clôture du 6 novembre) : deux producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "fifty.degree, 3e paragraphe",
+     "relation": "soutient",
+     "extrait": "OpenAI said it closed $122 billion at $852 billion post-money on 31 March"
+    },
+    {
+     "localisation": "Bloomberg, 1er paragraphe",
+     "relation": "soutient",
+     "extrait": "closed on new funding of roughly $11 billion, the initial part of a round that values the company at $1.25 trillion"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une grandeur augmente à un taux qui dépend de son propre niveau, jusqu'à une limite",
+    "support": {
+     "type": "donnee",
+     "reference": "série des valorisations OpenAI 2024-2026 (StockAnalysis, reprise par fifty.degree)",
+     "disponible_le": "2026-12-13"
+    },
+    "attendu": "une série datée d'une même source dont l'accroissement suit le niveau atteint",
+    "contredirait": "une hausse ponctuelle, ou à taux indépendant du niveau"
+   },
+   "option": {
+    "acteur": "OpenAI",
+    "avant": "viser 30 Md$ à 1,4 T$",
+    "apres": "accepter 20 Md$ au plus à 1,25 T$ et prolonger la collecte"
+   }
+  }
+ ],
+ "liaisons": [
+  "INC@6 appui CRO@6"
+ ],
+ "preuves_liaisons": [
+  "Le 1er décembre 2026, le Financial Times rapporte que la demande plus faible a fait ramener la valorisation cible de 1,4 T$ à 1,25 T$ et le tour de 30 à 20 Md$, et que le délai laissé aux investisseurs a été prolongé : l'indétermination sur la clôture s'appuie sur le ralentissement de la trajectoire"
+ ],
+ "questions": [
+  {
+   "question": "OpenAI a-t-elle annoncé publiquement, entre le 17 décembre 2026 et le 31 décembre 2026, la clôture finale de son tour privé à une valorisation pré-money d'au moins 1,25 T$ ?",
+   "si_oui": "indetermine",
+   "si_non": "INC@6",
+   "resolution": "communiqué ou page news d'OpenAI (openai.com/news) daté entre le 17 et le 31 décembre 2026",
+   "justification": {
+    "oui": "une annonce de clôture finale trancherait l'indétermination et ferait basculer la situation vers le franchissement du seuil",
+    "non": "l'absence d'annonce à la date limite laisse la clôture non tranchée, ce qui est l'attendu de l'incertitude"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Le solde du tour (environ 9 Md$ restants) a-t-il été sécurisé par des engagements fermes d'investisseurs avant le 31 décembre 2026 ?",
+   "si_oui": "CRO@6",
+   "si_non": "INC@6",
+   "resolution": "rapports d'investisseurs ou du Financial Times/Bloomberg entre le 17 et le 31 décembre 2026 sur les engagements fermes",
+   "justification": {
+    "oui": "des engagements fermes complétant le tour confirmeraient la poursuite de la trajectoire de valorisation à 1,25 T$",
+    "non": "l'absence d'engagements fermes maintient les investisseurs dans l'attente et l'indétermination"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "CTR@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "EME@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "CTR@6": "non_cherchee",
+  "EME@5": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-20 | 12 jours] INCERTITUDE@6[F] + CROISSANCE@6[f]",
+ "disponible_le": "2026-12-20",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "OpenAI levée de fonds 2026 contraintes de délai, tranches, plafond de 20 Md$ et échéance du 19 décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "CRO@6"
+   ],
+   "requete": "OpenAI 2026 : la limite de taille du tour (20 Md$) ou la dynamique de croissance de la valorisation explique-t-elle le calendrier de clôture ?",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "OpenAI 2026 : cas où les contraintes de délai ou de plafond ont été levées ou ignorées sans clôture annoncée",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "OpenAI valorisation 2026 croissance et objectifs de valorisation pré-money 1,25 T$ comparés aux tours précédents",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "INC@6"
+   ],
+   "requete": "OpenAI 2026 : la trajectoire de valorisation ou l'incertitude des investisseurs explique-t-elle l'absence de clôture finale ?",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "OpenAI 2026 : cas où la croissance de valorisation s'est poursuivie sans clôture de tour annoncée",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "OpenAI 2026 demande des investisseurs, engagements de capital, SoftBank et autres investisseurs historiques, incertitude sur la clôture",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "CTR@6"
+   ],
+   "requete": "OpenAI 2026 : l'indétermination des engagements d'investisseurs ou les contraintes de calendrier expliquent-elles le report de la clôture ?",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "OpenAI 2026 : cas où l'incertitude sur les engagements s'est résorbée sans annonce de clôture finale",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@5"
+   ],
+   "requete": "OpenAI 2026 : conventions collectives d'investisseurs, normes de gouvernance et attentes partagées autour de la clôture du tour",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@5",
+    "INC@6"
+   ],
+   "requete": "OpenAI 2026 : la coordination émergente des investisseurs ou l'incertitude individuelle explique-t-elle l'état du tour de table ?",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@5"
+   ],
+   "requete": "OpenAI 2026 : cas où une convention collective d'investisseurs s'est formée sans clôture annoncée",
+   "executee": true,
+   "date_execution": "2026-12-20"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si OpenAI annonce publiquement, avant le 1er janvier 2027 (heure du Pacifique), la clôture finale de son tour privé en cours à une valorisation pré-money d'au moins 1,25 billion de dollars.",
+   "source_resolution": {
+    "emetteur": "OpenAI (openai.com/news) et/ou communiqué officiel d'OpenAI relayé par Wikipedia",
+    "document": "page News d'openai.com et article Wikipedia « OpenAI »",
+    "regle_ambiguite": "Seule une annonce publique de clôture finale compte ; les premiers closings, tranches intermédiaires, rumeurs et tours annoncés non clôturés ne comptent pas ; la valorisation retenue est la pré-money annoncée."
+   },
+   "vue_exterieure": {
+    "frequence": 0.0027378507871321013,
+    "classe_de_reference": "annonces publiques de clôture finale d'un tour de financement privé de très grande taille (≥10 Md$) par une société technologique, avec valorisation pré-money ≥1,25 T$",
+    "source": "base Waveup des tours de plateformes IA 2025-2026 [R1], Wikipedia OpenAI révision 2026-12-19 [R4], openai.com/news capture 2026-12-19 [R5]",
+    "periode": "2015-2026",
+    "disponible_le": "2026-12-20",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue d'apparence voisine n'est fournie ; aucune classe alternative honnête n'est disponible dans les sources.",
+    "ecart_critere": "La classe compte les clôtures finales déjà annoncées publiquement, alors que le critère de résolution porte sur une annonce future avant le 2027-01-01 ; de plus, le seul cas proche (OpenAI T1 2026) est sous le seuil de valorisation pré-money ≥1,25 T$, ce qui rend le comptage strictement nul ou au mieux égal à 1."
+   }
+  }
+ ],
+ "_reparations": [
+  "rejet ajouté pour CTR@6 (candidate sans motif)",
+  "rejet ajouté pour EME@5 (candidate sans motif)"
+ ],
+ "programme": [
+  {
+   "instruction": "lien",
+   "de": "INC@6",
+   "vers": "cible",
+   "extrait": "Le reste du tour, qui pourrait atteindre jusqu'à 20 milliards de dollars au total, devrait être bouclé dans les prochaines semaines, selon une personne.",
+   "source": "https://bloomberg.com/news/articles/2026-11-06/openai-completes-11-billion-portion-of-funding-at-1-25-trillion-value"
+  },
+  {
+   "instruction": "bloque",
+   "de": "CRO@6",
+   "extrait": "OpenAI n’est toujours pas parvenu à finaliser un tour de table de 20 milliards de dollars, malgré une réduction de son objectif de valorisation et du montant à lever",
+   "source": "https://fr.investing.com/news/stock-market-news/openai-peine-a-boucler-sa-levee-de-fonds-de-20-mds-93CH-3716892"
+  },
+  {
+   "instruction": "bloque",
+   "de": "CRO@6",
+   "extrait": "la dernière levée de fonds d'OpenAI n'est pas encore conclue",
+   "source": "https://techflowpost.com/fr-FR/newsletter/150101/openai-1-25-trillion-valuation-funding-stalled-20-billion-target"
+  }
+ ]
+}
