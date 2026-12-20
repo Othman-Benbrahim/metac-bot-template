@@ -1,10 +1,10 @@
 {
- "genere_le": "2026-12-19",
- "questions_ouvertes": 143,
+ "genere_le": "2026-12-20",
+ "questions_ouvertes": 144,
  "etats": {
-  "aucune": 114,
+  "aucune": 116,
   "servie": 3,
-  "reconnue depuis la prévision": 26
+  "reconnue depuis la prévision": 25
  },
  "reconnues_sans_servir": [],
  "reconnues_depuis_la_prevision": [
@@ -40,17 +40,6 @@
    "prevue_le": "2026-11-04",
    "version_bot": "0.1.6",
    "url": "https://www.metaculus.com/questions/43321"
-  },
-  {
-   "question_id": "46885",
-   "titre": "How many trillion dollar companies will there be on December 18, 2026?",
-   "type": "choix_multiple",
-   "briques": [
-    "comptage"
-   ],
-   "prevue_le": "2026-11-20",
-   "version_bot": "0.10.395",
-   "url": "https://www.metaculus.com/questions/46625"
   },
   {
    "question_id": "46890",
@@ -297,6 +286,21 @@
  ],
  "non_couvertes": [
   {
+   "type": "numerique",
+   "forme": "prix ou rendement",
+   "questions": 16,
+   "compartiments": {
+    "crises-bancaires:seuils_de_prix": 8,
+    "crises-bancaires:marches": 7,
+    "economie-entreprises:finance_entreprise": 7
+   },
+   "exemples": [
+    "What will Moderna's closing stock price be on December 31, 2026?",
+    "What will be the average air quality index in Delhi on December 20, 2026?",
+    "What will be the Italian 10Y Bond Yield on December 30, 2026?"
+   ]
+  },
+  {
    "type": "binaire",
    "forme": "autre",
    "questions": 15,
@@ -327,24 +331,9 @@
    ]
   },
   {
-   "type": "numerique",
-   "forme": "prix ou rendement",
-   "questions": 15,
-   "compartiments": {
-    "crises-bancaires:seuils_de_prix": 7,
-    "crises-bancaires:marches": 6,
-    "economie-entreprises:finance_entreprise": 6
-   },
-   "exemples": [
-    "What will Moderna's closing stock price be on December 31, 2026?",
-    "What will be the average air quality index in Delhi on December 20, 2026?",
-    "What will be the Italian 10Y Bond Yield on December 30, 2026?"
-   ]
-  },
-  {
    "type": "choix_multiple",
    "forme": "autre",
-   "questions": 11,
+   "questions": 10,
    "compartiments": {
     "environnement-dechets:eaux_usees": 1,
     "epidemies:agent": 1,
@@ -402,6 +391,21 @@
   },
   {
    "type": "binaire",
+   "forme": "prix ou rendement",
+   "questions": 5,
+   "compartiments": {
+    "crises-bancaires:seuils_de_prix": 3,
+    "crises-bancaires:marches": 2,
+    "economie-entreprises:finance_entreprise": 2
+   },
+   "exemples": [
+    "Will the price of regular unleaded gas in the U.S. fall below $3.40 a gallon before Christmas 2026, according to AAA?",
+    "Will the NASDAQ close below 22,000 during December 2026?",
+    "Will Anthropic's share price fall below $65 before December 22, 2026?"
+   ]
+  },
+  {
+   "type": "binaire",
    "forme": "dirigeant, mandat",
    "questions": 4,
    "compartiments": {
@@ -413,21 +417,6 @@
     "Will the sitting U.S. president’s net worth reach ≥4x its value before they became president at any point in the following years? (2025-2026)",
     "Will the sitting U.S. president’s net worth reach ≥4x its value before they became president at any point in the following years? (2027-2028)",
     "Will Russian Foreign Minister Sergey Lavrov visit Florida in December 2026?"
-   ]
-  },
-  {
-   "type": "binaire",
-   "forme": "prix ou rendement",
-   "questions": 4,
-   "compartiments": {
-    "crises-bancaires:marches": 2,
-    "crises-bancaires:seuils_de_prix": 2,
-    "economie-entreprises:finance_entreprise": 2
-   },
-   "exemples": [
-    "Will the price of regular unleaded gas in the U.S. fall below $3.40 a gallon before Christmas 2026, according to AAA?",
-    "Will the NASDAQ close below 22,000 during December 2026?",
-    "Will Anthropic's share price fall below $65 before December 22, 2026?"
    ]
   },
   {
@@ -492,6 +481,20 @@
   },
   {
    "type": "binaire",
+   "forme": "IA, technologie",
+   "questions": 2,
+   "compartiments": {
+    "sciences-techniques:attentes": 1,
+    "sciences-techniques:ia": 1,
+    "politique-americaine:congres": 1
+   },
+   "exemples": [
+    "Will any of these AI companies (Lovable, DeepSeek, or Perplexity) have a funding round in December 2026?",
+    "Will Congress pass an FY2027 NDAA containing new AI-chip export-control restrictions before 2027?"
+   ]
+  },
+  {
+   "type": "binaire",
    "forme": "accord, rencontre, diplomatie",
    "questions": 2,
    "compartiments": {
@@ -552,18 +555,6 @@
    "exemples": [
     "What will be Voyager 1's data-return status as of December 23, 2026?",
     "In which price range will the ICE EUA December 2027 futures settle on 24 December 2026?"
-   ]
-  },
-  {
-   "type": "binaire",
-   "forme": "IA, technologie",
-   "questions": 1,
-   "compartiments": {
-    "sciences-techniques:attentes": 1,
-    "sciences-techniques:ia": 1
-   },
-   "exemples": [
-    "Will any of these AI companies (Lovable, DeepSeek, or Perplexity) have a funding round in December 2026?"
    ]
   },
   {

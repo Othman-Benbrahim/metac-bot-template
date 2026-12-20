@@ -1,8 +1,8 @@
 {
  "w": 0.15,
  "questions_au_journal": 40,
- "resolues": 13,
- "ecart_moyen": -0.0173,
+ "resolues": 14,
+ "ecart_moyen": -0.0161,
  "e_processus": {
   "richesse": 1.0108,
   "seuil": 20.0,
@@ -20,6 +20,7 @@
    1.0106,
    1.0106,
    1.0175,
+   1.0108,
    1.0108
   ]
  },
@@ -141,6 +142,15 @@
    "p_bot_gagnante": 0.4,
    "p_melange_gagnante": 0.365,
    "ecart": 0.0916
+  },
+  {
+   "question_id": "47292",
+   "titre": "What federal sentence will Luigi Mangione receive before January 7, 2027?",
+   "n_options": 5,
+   "constatee_le": "2026-12-20T02:40:17+00:00",
+   "p_bot_gagnante": 0.2,
+   "p_melange_gagnante": 0.2,
+   "ecart": 0.0
   }
  ],
  "note": "écart = perte(mélange) − perte(bot) sur l'option gagnante ; négatif : le mélange aide"

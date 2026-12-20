@@ -1,7 +1,7 @@
 {
  "releve": "2026-11-20 →",
  "liens_suivis": 39,
- "liens_touches": 7,
+ "liens_touches": 8,
  "par_lien": {
   "houthis_bab_el_mandeb": {
    "relation": "peut_bloquer",
@@ -70,6 +70,17 @@
    "franchissent_echeance": 0,
    "exemples": [
     "Will the Constitutional Court of Korea publicly designate a lead justice (주심 재판관) for the impeachmen"
+   ]
+  },
+  "us_loi_depend_du_congres": {
+   "relation": "depend_de",
+   "questions": 1,
+   "resolues": 0,
+   "part_oui": null,
+   "perte_log_bot": null,
+   "franchissent_echeance": 0,
+   "exemples": [
+    "Will Congress pass an FY2027 NDAA containing new AI-chip export-control restrictions before 2027?"
    ]
   },
   "ve_transition_sans_date": {
