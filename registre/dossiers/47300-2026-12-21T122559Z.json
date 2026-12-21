@@ -1,0 +1,197 @@
+{
+ "candidats": [
+  "POL@7",
+  "CTR@7",
+  "INC@7",
+  "HIE@7",
+  "POL@13",
+  "CTR@13",
+  "INC@13",
+  "HIE@13"
+ ],
+ "contre_candidate": [
+  "INC@7",
+  "INC@13"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "POL@7": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@7": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@7": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@7": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "POL@7": "non_cherchee",
+  "CTR@7": "non_cherchee",
+  "INC@7": "non_cherchee",
+  "HIE@7": "non_cherchee",
+  "POL@13": "non_cherchee",
+  "CTR@13": "non_cherchee",
+  "INC@13": "non_cherchee",
+  "HIE@13": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-21",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@7"
+   ],
+   "requete": "PLA military pressure Taiwan cross-strait tension December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@7",
+    "CTR@7"
+   ],
+   "requete": "PLA exercises constrained by weather or operational limits versus political signaling Taiwan December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@7"
+   ],
+   "requete": "cross-strait de-escalation PLA activity reduction Taiwan late 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@7"
+   ],
+   "requete": "PLA operational constraints weather maintenance Taiwan ADIZ December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@7",
+    "INC@7"
+   ],
+   "requete": "PLA sortie capacity limits versus uncertainty in Taiwan MND reporting December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@7"
+   ],
+   "requete": "PLA surge capacity high tempo operations Taiwan December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@7"
+   ],
+   "requete": "uncertainty PLA Taiwan ADIZ activity forecasts December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@7",
+    "HIE@7"
+   ],
+   "requete": "PLA command hierarchy decision versus unpredictable operational tempo Taiwan December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@7"
+   ],
+   "requete": "PLA predictable routine patrol schedule Taiwan ADIZ December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@7"
+   ],
+   "requete": "PLA Eastern Theater Command authority Taiwan operations December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@13",
+    "CTR@13"
+   ],
+   "requete": "Taiwan domestic politics defense posture versus operational constraints December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@13"
+   ],
+   "requete": "Taiwan political calm cross-strait December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@7 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si le total des sorties d'aéronefs de l'APL signalées par le MND de Taïwan dans l'ADIZ pour les rapports datés du 25 au 31 décembre 2026 (heure de Taïwan) est ≥ 50.",
+   "source_resolution": {
+    "emetteur": "Ministère de la Défense nationale de Taïwan (MND)",
+    "document": "Rapports quotidiens 區域動態列表 (https://www.mnd.gov.tw/news/plaactlist)",
+    "regle_ambiguite": "Chaque sortie est attribuée à la date affichée dans le rapport du MND (UTC+8) ; les rapports manquants ou publiés en retard sont comptés à leur date de publication ; le total des 7 jours est la somme des comptages quotidiens."
+   },
+   "vue_exterieure": {
+    "frequence": 0.421455938697318,
+    "classe_de_reference": "semaines de 7 jours consécutifs (périodes de 7 jours) au cours desquelles le nombre cumulé de sorties d'aéronefs de l'APL signalées par le MND de Taïwan dans la zone ADIZ de Taïwan atteint ou dépasse 50",
+    "source": "MND de Taïwan, rapports quotidiens 區域動態列表 (série depuis septembre 2020), agrégés par globalmilitary.net et pla-tracker.skyfaring.net",
+    "periode": "2020-2026",
+    "disponible_le": "2026-12-21",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine n'est fournie ; la classe imposée (semaines de 7 jours ≥ 50 sorties ADIZ) est directement comptable à partir des séries mensuelles/annuelles [R1] et [R2], sans alternative plus fidèle au critère.",
+    "ecart_critere": "Identique : le critère de résolution compte les sorties ADIZ du 25 au 31 décembre 2026 (7 jours) et exige > 49, soit exactement la classe de référence (semaine de 7 jours ≥ 50 sorties ADIZ), avec attribution à la date du rapport MND en heure de Taïwan."
+   },
+   "programmation": {
+    "qui": "Taiwan's Ministry of National Defense (MND) publie quotidiennement les rapports PLA activities ; la fenêtre de 7 jours (25-31 décembre 2026) est fixée par la question et par le calendrier de publication MND.",
+    "engagement": "La question fixe explicitement la période 25-31 décembre 2026 et la source MND ; les rapports quotidiens MND sont publiés selon un calendrier régulier."
+   }
+  }
+ ],
+ "_reparations": [
+  "question « Les rapports quotidiens du MND taïwanais » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Les rapports quotidiens du MND taïwanais pour le 25-31 décem",
+  "question « Le PLA Eastern Theater Command annonce-t » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Le PLA Eastern Theater Command annonce-t-il une exercice nom",
+  "rejet ajouté pour POL@7 (candidate sans motif)",
+  "rejet ajouté pour CTR@7 (candidate sans motif)",
+  "rejet ajouté pour INC@7 (candidate sans motif)",
+  "rejet ajouté pour HIE@7 (candidate sans motif)",
+  "rejet ajouté pour POL@13 (candidate sans motif)",
+  "rejet ajouté pour CTR@13 (candidate sans motif)",
+  "rejet ajouté pour INC@13 (candidate sans motif)",
+  "rejet ajouté pour HIE@13 (candidate sans motif)"
+ ]
+}
