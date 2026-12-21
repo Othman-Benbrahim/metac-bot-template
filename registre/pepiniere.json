@@ -1,9 +1,9 @@
 {
-  "calcule_le": "2026-12-20T02:49:38+00:00",
+  "calcule_le": "2026-12-21T03:47:23+00:00",
   "version_bot": "0.10.411",
   "version_skill": "0.7.77",
-  "lignes_lues": 303,
-  "empreinte_registre": "c52049780e1367015475d468d07419cd7edde51fd204902749788609fa045599",
+  "lignes_lues": 306,
+  "empreinte_registre": "78021ed7aa571dca6b72aa4a93565f59e46e1e52c7c34af8f2a3cf3cd3bf91c2",
   "seuils": {
     "questions": 3,
     "sources_distinctes": 2
@@ -256,13 +256,18 @@
       "instruction": "lien",
       "de": "INC",
       "vers": "SEU",
-      "questions": 1,
-      "sources_distinctes": 1,
+      "questions": 2,
+      "sources_distinctes": 2,
       "exemples": [
         {
           "question_id": "47203",
           "extrait": "Trump said his call with Putin finalized arrangements for a prisoner exchange that was agreed upon during negotiations in Abu Dhabi. The agreement will allow 3,404 prisoners, half from Russia and half from Ukraine",
           "source": "https://usnews.com/news/politics/articles/2026-12-11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange"
+        },
+        {
+          "question_id": "47299",
+          "extrait": "Le reste du tour, qui pourrait atteindre jusqu'à 20 milliards de dollars au total, devrait être bouclé dans les prochaines semaines, selon une personne.",
+          "source": "https://bloomberg.com/news/articles/2026-11-06/openai-completes-11-billion-portion-of-funding-at-1-25-trillion-value"
         }
       ],
       "dans_la_matrice": "f"
@@ -354,6 +359,26 @@
     }
   ],
   "contre_indications": [
+    {
+      "instruction": "bloque",
+      "de": "CRO",
+      "vers": "SEU",
+      "questions": 1,
+      "sources_distinctes": 2,
+      "exemples": [
+        {
+          "question_id": "47299",
+          "extrait": "OpenAI n’est toujours pas parvenu à finaliser un tour de table de 20 milliards de dollars, malgré une réduction de son objectif de valorisation et du montant à lever",
+          "source": "https://fr.investing.com/news/stock-market-news/openai-peine-a-boucler-sa-levee-de-fonds-de-20-mds-93CH-3716892"
+        },
+        {
+          "question_id": "47299",
+          "extrait": "la dernière levée de fonds d'OpenAI n'est pas encore conclue",
+          "source": "https://techflowpost.com/fr-FR/newsletter/150101/openai-1-25-trillion-valuation-funding-stalled-20-billion-target"
+        }
+      ],
+      "dans_la_matrice": "M"
+    },
     {
       "instruction": "bloque",
       "de": "CTR",

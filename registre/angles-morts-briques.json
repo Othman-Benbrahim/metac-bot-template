@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-20",
- "questions_ouvertes": 144,
+ "genere_le": "2026-12-21",
+ "questions_ouvertes": 145,
  "etats": {
-  "aucune": 116,
+  "aucune": 117,
   "servie": 3,
   "reconnue depuis la prévision": 25
  },
@@ -286,24 +286,9 @@
  ],
  "non_couvertes": [
   {
-   "type": "numerique",
-   "forme": "prix ou rendement",
-   "questions": 16,
-   "compartiments": {
-    "crises-bancaires:seuils_de_prix": 8,
-    "crises-bancaires:marches": 7,
-    "economie-entreprises:finance_entreprise": 7
-   },
-   "exemples": [
-    "What will Moderna's closing stock price be on December 31, 2026?",
-    "What will be the average air quality index in Delhi on December 20, 2026?",
-    "What will be the Italian 10Y Bond Yield on December 30, 2026?"
-   ]
-  },
-  {
    "type": "binaire",
    "forme": "autre",
-   "questions": 15,
+   "questions": 16,
    "compartiments": {
     "calendriers-echeances:elections": 1,
     "dirigeants-elus:mandats_succession": 1,
@@ -331,9 +316,24 @@
    ]
   },
   {
+   "type": "numerique",
+   "forme": "prix ou rendement",
+   "questions": 15,
+   "compartiments": {
+    "crises-bancaires:seuils_de_prix": 8,
+    "crises-bancaires:marches": 7,
+    "economie-entreprises:finance_entreprise": 7
+   },
+   "exemples": [
+    "What will Moderna's closing stock price be on December 31, 2026?",
+    "What will be the Italian 10Y Bond Yield on December 30, 2026?",
+    "What first round vote share will Radomir Saičić win in the 2026 Serbian presidential election?"
+   ]
+  },
+  {
    "type": "choix_multiple",
    "forme": "autre",
-   "questions": 10,
+   "questions": 9,
    "compartiments": {
     "environnement-dechets:eaux_usees": 1,
     "epidemies:agent": 1,
@@ -341,8 +341,23 @@
    },
    "exemples": [
     "What will be the nationwide wastewater detection category of rotavirus on January 1, 2027?",
-    "Which epidemiological week will be the onset week for the flu in HHS Region 8 in 2026-27?",
-    "Which epidemiological week will be the onset week for the flu in HHS Region 7 in 2026-27?"
+    "Which epidemiological week will be the onset week for the flu in HHS Region 7 in 2026-27?",
+    "Which epidemiological week will be the onset week for the flu in HHS Region 5 in 2026-27?"
+   ]
+  },
+  {
+   "type": "binaire",
+   "forme": "prix ou rendement",
+   "questions": 7,
+   "compartiments": {
+    "crises-bancaires:marches": 3,
+    "crises-bancaires:seuils_de_prix": 3,
+    "economie-entreprises:finance_entreprise": 3
+   },
+   "exemples": [
+    "Will the price of regular unleaded gas in the U.S. fall below $3.40 a gallon before Christmas 2026, according to AAA?",
+    "Will the NASDAQ close below 22,000 during December 2026?",
+    "Will Anthropic's share price fall below $65 before December 22, 2026?"
    ]
   },
   {
@@ -387,21 +402,6 @@
     "What will be the lowest temperature at Summit, Greenland during December 2026?",
     "What percentage of the contiguous United States will have snow cover on Christmas Day 2026?",
     "What will be the highest temperature reported at Tocumen Airport (MPTO), Panama City, in METAR/SPECI observations from 05:00 to 23:59 UTC on 24 December 2026?"
-   ]
-  },
-  {
-   "type": "binaire",
-   "forme": "prix ou rendement",
-   "questions": 5,
-   "compartiments": {
-    "crises-bancaires:seuils_de_prix": 3,
-    "crises-bancaires:marches": 2,
-    "economie-entreprises:finance_entreprise": 2
-   },
-   "exemples": [
-    "Will the price of regular unleaded gas in the U.S. fall below $3.40 a gallon before Christmas 2026, according to AAA?",
-    "Will the NASDAQ close below 22,000 during December 2026?",
-    "Will Anthropic's share price fall below $65 before December 22, 2026?"
    ]
   },
   {
