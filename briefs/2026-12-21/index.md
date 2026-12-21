@@ -21,3 +21,8 @@
 - [tencent-backed-wedoctor-to-revive-hong-kong-ipo-plan-could-r](tencent-backed-wedoctor-to-revive-hong-kong-ipo-plan-could-r.md) (telephone/Qwen3-14B-Q4_0)
 - [time-to-act-can-singapore-get-asean-trading-with-itself](time-to-act-can-singapore-get-asean-trading-with-itself.md) (telephone/Qwen3-14B-Q4_0)
 - [russian-womens-team-tossed-from-water-polo-world-cup-event-a](russian-womens-team-tossed-from-water-polo-world-cup-event-a.md) (telephone/Qwen3-14B-Q4_0)
+- [wildberries-moves-into-tanzania-hiring-after-ethiopia-rollou](wildberries-moves-into-tanzania-hiring-after-ethiopia-rollou.md) (telephone/Qwen3-14B-Q4_0)
+- [russia-to-tighten-rules-for-online-sim-purchases-kommersant](russia-to-tighten-rules-for-online-sim-purchases-kommersant.md) (telephone/Qwen3-14B-Q4_0)
+- [ex-german-chancellor-schroder-to-exit-board-of-german-chain](ex-german-chancellor-schroder-to-exit-board-of-german-chain.md) (telephone/Qwen3-14B-Q4_0)
+- [us-senate-passes-new-chip-export-controls-in-wake-of-nvidia](us-senate-passes-new-chip-export-controls-in-wake-of-nvidia.md) (telephone/Qwen3-14B-Q4_0)
+- [release-of-new-epstein-files-faces-long-legal-battle-despite](release-of-new-epstein-files-faces-long-legal-battle-despite.md) (telephone/Qwen3-14B-Q4_0)
