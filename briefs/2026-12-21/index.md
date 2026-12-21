@@ -31,3 +31,8 @@
 - [quaid-i-azam-university-disputes-reports-on-campus-clash-bla](quaid-i-azam-university-disputes-reports-on-campus-clash-bla.md) (telephone/Qwen3-14B-Q4_0)
 - [first-markhor-trophy-hunt-in-lower-kohistans-ganga-conservan](first-markhor-trophy-hunt-in-lower-kohistans-ganga-conservan.md) (telephone/Qwen3-14B-Q4_0)
 - [kundi-says-parliament-to-decide-on-governors-rule-extension](kundi-says-parliament-to-decide-on-governors-rule-extension.md) (telephone/Qwen3-14B-Q4_0)
+- [bangladesh-clashes-8-dead-over-100-injured-hasina-alleges-ma](bangladesh-clashes-8-dead-over-100-injured-hasina-alleges-ma.md) (telephone/Qwen3-14B-Q4_0)
+- [hasina-accuses-bangladesh-government-of-massacre-warns-of-re](hasina-accuses-bangladesh-government-of-massacre-warns-of-re.md) (telephone/Qwen3-14B-Q4_0)
+- [jordan-executes-nine-people-convicted-in-church-attack](jordan-executes-nine-people-convicted-in-church-attack.md) (telephone/Qwen3-14B-Q4_0)
+- [two-killed-in-vehicle-explosion-near-iran-s-tehran-probe-on](two-killed-in-vehicle-explosion-near-iran-s-tehran-probe-on.md) (telephone/Qwen3-14B-Q4_0)
+- [lebanese-pm-proposes-referendum-on-disarming-hezbollah](lebanese-pm-proposes-referendum-on-disarming-hezbollah.md) (telephone/Qwen3-14B-Q4_0)
