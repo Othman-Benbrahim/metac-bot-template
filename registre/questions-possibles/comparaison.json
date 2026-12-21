@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "listes_completes": 0,
  "par_mecanisme": {},
  "temoins": {
@@ -133,7 +133,7 @@
    "mecanisme": "attention",
    "nom": "Fleuves et eau (Mississippi, Colorado)",
    "compartiment": null,
-   "questions": 15,
+   "questions": 18,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -158,12 +158,17 @@
    "mecanisme": "attention",
    "nom": "Entourage et coalition de soutien",
    "compartiment": null,
-   "questions": 1,
+   "questions": 2,
    "exemples": [
     {
      "plateforme": "polymarket",
      "titre": "Jensen Huang resigned or removed again & Nvidia above $4T end of 2027?",
      "cree": "2026-12-14"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "A major university president resigns after an AI-assisted investigation by an amateur [eigenrobot 2027]",
+     "cree": "2026-12-21"
     }
    ]
   },
@@ -188,7 +193,7 @@
    "mecanisme": "seuil",
    "nom": "Chaleur et évaporation",
    "compartiment": "eau-moyen-orient:chaleur",
-   "questions": 410,
+   "questions": 485,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -204,6 +209,21 @@
      "plateforme": "kalshi",
      "titre": "Temperature in Coastal Los Angeles on Dec 14, 2026 at 12am EST?",
      "cree": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
+   "id": "seuil:humain:hierarchie",
+   "mecanisme": "seuil",
+   "nom": "Hiérarchie et rang (intensité = contestation du rang ; obéissance, conformité)",
+   "compartiment": "humain:hierarchie",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will Claude rank above ChatGPT on Apple's US top free iPhone apps chart on January 15, 2027?",
+     "cree": "2026-12-21"
     }
    ]
   },
@@ -238,7 +258,7 @@
    "mecanisme": "seuil",
    "nom": "Stablecoins et monnaies numériques",
    "compartiment": "monnaie-pouvoir:monnaies_numeriques",
-   "questions": 6,
+   "questions": 9,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -459,6 +479,21 @@
   },
   {
    "jour": "2026-12-14",
+   "id": "theme:politique-americaine:entourage",
+   "mecanisme": "attention",
+   "nom": "Entourage et coalition de soutien",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "A major university president resigns after an AI-assisted investigation by an amateur [eigenrobot 2027]",
+     "cree": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
    "id": "theme:humain:passage_acte",
    "mecanisme": "attention",
    "nom": "Passage à l'acte collectif (manifestation, émeute, violence, vote sanction)",
@@ -598,7 +633,7 @@
    "mecanisme": "seuil",
    "nom": "Stablecoins et monnaies numériques",
    "compartiment": "monnaie-pouvoir:monnaies_numeriques",
-   "questions": 5,
+   "questions": 8,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -614,6 +649,21 @@
      "plateforme": "manifold",
      "titre": "Will Bitcoin be over $40,000... on Christmas Day?",
      "cree": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
+   "id": "seuil:humain:disponibilite",
+   "mecanisme": "seuil",
+   "nom": "Disponibilité (ce qui vient à l'esprit : récent, saillant, chargé d'émotion)",
+   "compartiment": "humain:disponibilite",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Micron Cloud Memory Business Unit revenue in Q2 2027",
+     "cree": "2026-12-21"
     }
    ]
   },
@@ -818,7 +868,7 @@
    "mecanisme": "attention",
    "nom": "Satya Nadella",
    "compartiment": null,
-   "questions": 6,
+   "questions": 7,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -843,7 +893,7 @@
    "mecanisme": "attention",
    "nom": "Chefs d'État et de gouvernement",
    "compartiment": null,
-   "questions": 3,
+   "questions": 4,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -859,6 +909,21 @@
      "plateforme": "polymarket",
      "titre": "Donald Trump # Truth Social posts December 22 - December 29, 2026?",
      "cree": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
+   "id": "seuil:calendriers-echeances:marches",
+   "mecanisme": "seuil",
+   "nom": "Marchés et calendrier",
+   "compartiment": "calendriers-echeances:marches",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will Brent crude futures settle above $100 a barrel on any trading day between 19 December 2026 and 28 February 2027?",
+     "cree": "2026-12-20"
     }
    ]
   },
@@ -933,7 +998,7 @@
    "mecanisme": "seuil",
    "nom": "Activité économique",
    "compartiment": "economie-chinoise:activite",
-   "questions": 7,
+   "questions": 8,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -978,7 +1043,7 @@
    "mecanisme": "seuil",
    "nom": "Stablecoins et monnaies numériques",
    "compartiment": "monnaie-pouvoir:monnaies_numeriques",
-   "questions": 3,
+   "questions": 6,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -1014,6 +1079,21 @@
      "plateforme": "polymarket",
      "titre": "Reserve Bank of Australia Decision in May?",
      "cree": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-15",
+   "id": "seuil:humain:disponibilite",
+   "mecanisme": "seuil",
+   "nom": "Disponibilité (ce qui vient à l'esprit : récent, saillant, chargé d'émotion)",
+   "compartiment": "humain:disponibilite",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Micron Cloud Memory Business Unit revenue in Q2 2027",
+     "cree": "2026-12-21"
     }
    ]
   },
@@ -1088,101 +1168,6 @@
     {
      "plateforme": "kalshi",
      "titre": "What will the U.S. tariff on Vietnam be on Apr 1, 2027?",
-     "cree": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-16",
-   "id": "theme:organisations-internationales:clubs_puissances",
-   "mecanisme": "attention",
-   "nom": "Clubs de puissances (G7, G20, OCS, BRICS)",
-   "compartiment": null,
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Will the G7 become the G8 (or larger) at some point before the end of 2032?",
-     "cree": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-16",
-   "id": "theme:reseaux-sociaux:proprietaires_ligne",
-   "mecanisme": "attention",
-   "nom": "Propriétaires et ligne des plateformes",
-   "compartiment": null,
-   "questions": 6,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Meta revenue in Q4 2026",
-     "cree": "2026-12-17"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "What will Meta Platforms, Inc. (META) hit Week of December 21 2026?",
-     "cree": "2026-12-18"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "Will Meta (META) finish week of December 21 above___?",
-     "cree": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-16",
-   "id": "theme:union-europeenne:sanctions_ue",
-   "mecanisme": "attention",
-   "nom": "Sanctions de l'Union (instrument)",
-   "compartiment": null,
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "If the Israeli invasion of Lebanon continues into 2027, will the EU impose broad-based sanctions on Israel?",
-     "cree": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-16",
-   "id": "theme:politique-americaine:eau_fleuves",
-   "mecanisme": "attention",
-   "nom": "Fleuves et eau (Mississippi, Colorado)",
-   "compartiment": null,
-   "questions": 8,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Mississippi gas price tomorrow",
-     "cree": "2026-12-17"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "Colorado gas price tomorrow",
-     "cree": "2026-12-17"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "Mississippi gas price tomorrow",
-     "cree": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-16",
-   "id": "theme:transport-maritime:droit",
-   "mecanisme": "attention",
-   "nom": "Droit, sanctions et règles",
-   "compartiment": null,
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "If the Israeli invasion of Lebanon continues into 2027, will the EU impose broad-based sanctions on Israel?",
      "cree": "2026-12-17"
     }
    ]
