@@ -1,0 +1,332 @@
+{
+ "candidats": [
+  "CRO@6",
+  "CTR@6",
+  "PRO@6",
+  "EME@6"
+ ],
+ "contre_candidate": [
+  "CTR@6"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "La capitalisation totale des stablecoins est passée de 277,342 Md$ le 8 décembre 2026 à 282,86 Md$ le 14 décembre (+0,89 % en une semaine), puis à 277,521 Md$ le 20 décembre (-0,52 % sur 7 jours, -1,03 % sur 30 jours) : une hausse mesurée suivie d'un retournement, avec un taux estimable sur des mesures datées de la même grandeur.",
+   "objet": "capitalisation totale du marché des stablecoins",
+   "source": "DefiLlama, page Stablecoins (capture Wayback du 2026-12-08) ; DefiLlama, page Stablecoins (relevé du 2026-12-20)",
+   "source_url": "https://web.archive.org/web/20261208014752/https://defillama.com/stablecoins",
+   "date_consultation": "2026-12-21",
+   "classe_source": "contemporain",
+   "contre_observation": "La série est en contraction sur 30 jours (-1,03 %) et reste 10,6 % sous le sommet de 310,447 Md$ du 17 mai 2026 ; la hausse hebdomadaire de mi-décembre est un rebond partiel (4,2 % du drawdown récupéré), pas une accélération auto-entretenue.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "une capture archivée de la page DefiLlama du 8 décembre et un relevé de la même page le 20 décembre : deux mesures datées distinctes de la même source primaire, séparées par douze jours"
+   },
+   "passage": [
+    {
+     "localisation": "DefiLlama, en-tête « Total Stablecoins Market Cap as of Dec 8, 2026 »",
+     "relation": "soutient",
+     "extrait": "Total Stablecoins Market Cap as of Dec 8, 2026 $277.342b -0.12% over 7d"
+    },
+    {
+     "localisation": "DefiLlama, en-tête « Total Stablecoins Market Cap as of Dec 20, 2026 »",
+     "relation": "soutient",
+     "extrait": "Total Stablecoins Market Cap as of Dec 20, 2026 $277.521b -0.52% over 7d"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une grandeur augmente à un taux qui dépend de son propre niveau, jusqu'à une limite de capacité",
+    "support": {
+     "type": "donnee",
+     "reference": "série hebdomadaire de la capitalisation totale des stablecoins, DefiLlama (relevés de décembre 2026)",
+     "disponible_le": "2026-12-20"
+    },
+    "attendu": "une série datée d'une même source dont l'accroissement suit le niveau atteint, avec une limite ou une saturation visible",
+    "contredirait": "une hausse ponctuelle, ou à taux indépendant du niveau"
+   },
+   "option": {
+    "acteur": "émetteurs de stablecoins (Tether, Circle)",
+    "avant": "émettre au rythme du marché en contraction",
+    "apres": "arbitrer entre nouvelles émissions et rachats selon le niveau de capitalisation atteint"
+   },
+   "a6": "CROISSANCE@6 : EME → (les lancements d'émetteurs et parts de marché ne montrent aucune régularité collective auto-organisée) ; PRO → (les ratios de dominance sont mesurés mais ne portent pas la dynamique de la grandeur totale) ; TRA → (aucune reconversion d'activité à entité conservée n'est observée)"
+  },
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Tether a cessé toute nouvelle émission d'USDT sur Tezos et Kava le 18 décembre 2026, avec rachats ouverts jusqu'au 18 décembre 2027 ; le 31 décembre 2026, DJED et SHEN (COTI) cessent leurs services et les détenteurs doivent racheter avant 23 h 59 UTC. Ces échéances retirent des options nommées aux détenteurs et aux émetteurs.",
+   "objet": "émission et rachat de stablecoins (USDT sur Tezos/Kava ; DJED/SHEN)",
+   "source": "cryptonews.com, « Tether stops USDT issuance on Tezos and Kava » (2026-12-19) ; tradingview.com / U.Today, « Cardano Stablecoin DJED Faces Year End Shutdown » (2026-11-18)",
+   "source_url": "https://cryptonews.com/news/tether-usdt-tezos-kava-discontinued",
+   "date_consultation": "2026-12-21",
+   "classe_source": "contemporain",
+   "contre_observation": "Les rachats restent ouverts douze mois (jusqu'au 18 décembre 2027) et les détenteurs peuvent échanger vers d'autres chaînes : l'option n'est pas supprimée mais différée, ce qui affaiblit le caractère actif de la contrainte.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "une annonce de Tether relayée par cryptonews.com et une annonce de la fondation COTI/DJED relayée par U.Today : deux émetteurs distincts, deux producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "cryptonews.com, 1er paragraphe",
+     "relation": "soutient",
+     "extrait": "Tether stopped issuing its USD₮ stablecoin on the Tezos and Kava blockchains on Friday, December 18"
+    },
+    {
+     "localisation": "tradingview.com / U.Today, citation de DJED",
+     "relation": "soutient",
+     "extrait": "DJED and SHEN services will wind down at the end of December 31, 2026, at 11:59 pm UTC"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une règle ou une limite retire une option nommée de l'espace des possibles",
+    "support": {
+     "type": "texte",
+     "reference": "annonce Tether du 2026-12-18 (arrêt d'émission USDT sur Tezos et Kava) ; annonce DJED du 2026-11-17 (arrêt au 2026-12-31)",
+     "disponible_le": "2026-12-18"
+    },
+    "attendu": "une option nommée devenue inaccessible, avec contournement tenté ou sanction prévue",
+    "contredirait": "une option restée accessible, seulement plus coûteuse"
+   },
+   "option": {
+    "acteur": "détenteurs d'USDT sur Tezos/Kava et de DJED/SHEN",
+    "avant": "conserver ou émettre sur la chaîne d'origine",
+    "apres": "racheter ou échanger avant l'échéance (18 décembre 2027 ; 31 décembre 2026)"
+   },
+   "a6": "CONTRAINTE@6 : HIE → (aucun rang de créanciers ni ordre de remboursement contractuel n'est établi) ; INC → (l'échéance réduit l'éventail des options, elle n'ajoute pas d'aléa) ; POL → (aucun positionnement opposé agrégé n'est montré) ; TRC → (l'arrêt d'émission est une règle nouvelle, pas un précédent maintenu par coûts de changement)"
+  },
+  {
+   "carte": "PRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "La part de l'USDT dans la capitalisation totale des stablecoins est mesurée à 61,92 % le 8 décembre 2026 (DefiLlama) puis à 61,26 % le 20 décembre 2026, tandis que USDT+USDC représentent 85,2 % du marché le 19 décembre (USDT 60,5 %, USDC 24,7 %, tous les autres 14,8 %, HHI 4468) : un rapport entre grandeurs des parties suivi à deux dates.",
+   "objet": "part de l'USDT et concentration USDT+USDC dans la capitalisation totale",
+   "source": "DefiLlama, page Stablecoins (capture Wayback du 2026-12-08) ; stablecoinbeat.com, « USDT vs USDC Dominance Charts » (2026-12-19)",
+   "source_url": "https://web.archive.org/web/20261208014752/https://defillama.com/stablecoins",
+   "date_consultation": "2026-12-21",
+   "classe_source": "contemporain",
+   "contre_observation": "Les sources divergent sur la dominance USDT (61,26 % chez DefiLlama le 20 décembre, 60,52 % chez Stablecoin Beat le même jour) et la part USDT+USDC a légèrement augmenté (+0,9 pp sur 90 jours) : le rapport se conserve plutôt qu'il ne se rompt, ce qui n'invalide pas la mesure mais en limite la portée.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "DefiLlama (capture archivée du 8 décembre) et Stablecoin Beat (relevé du 19 décembre) : deux producteurs de données distincts"
+   },
+   "passage": [
+    {
+     "localisation": "DefiLlama, en-tête du 8 décembre 2026",
+     "relation": "soutient",
+     "extrait": "USDT Dominance 61.92%"
+    },
+    {
+     "localisation": "stablecoinbeat.com, dominance, 19 décembre 2026",
+     "relation": "soutient",
+     "extrait": "USDT and USDC currently represent 85.2% of the market, leaving 14.8% across all remaining stablecoins"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un rapport entre les grandeurs des parties est conservé ou rompu quand l'ensemble change d'échelle",
+    "support": {
+     "type": "donnee",
+     "reference": "séries de dominance USDT et USDC, DefiLlama et Stablecoin Beat, décembre 2026",
+     "disponible_le": "2026-12-20"
+    },
+    "attendu": "deux mesures du même rapport, à deux échelles ou à deux dates",
+    "contredirait": "un rapport non mesuré, ou des grandeurs non comparables"
+   },
+   "option": {
+    "acteur": "émetteurs challengers (USDS, RLUSD, PYUSD, USDGO)",
+    "avant": "croître sans modifier la concentration du marché",
+    "apres": "leur part relative dépend d'un rapport USDT+USDC qui reste à 85 %"
+   },
+   "a6": "PROPORTION@6 : CRO → (la dynamique de la grandeur totale est portée par CRO@6, pas par le ratio) ; HIE → (aucun rang contractuel de créanciers n'est établi)"
+  }
+ ],
+ "liaisons": [
+  "CRO@6 appui PRO@6",
+  "CTR@6 tension CRO@6"
+ ],
+ "preuves_liaisons": [
+  "Le 20 décembre 2026, la capitalisation totale recule de 0,52 % sur 7 jours à 277,521 Md$ (DefiLlama) alors que la part USDT+USDC reste à 85,2 % le 19 décembre (Stablecoin Beat) : la variation de la grandeur totale se lit à travers le rapport de concentration.",
+  "Le 18 décembre 2026, Tether cesse toute nouvelle émission d'USDT sur Tezos et Kava (cryptonews.com) et le 31 décembre 2026 DJED/SHEN s'arrêtent (U.Today), tandis que la capitalisation totale reste en contraction sur 30 jours (-1,03 %, DefiLlama) : la contrainte d'échéance pèse contre la dynamique de"
+ ],
+ "questions": [
+  {
+   "question": "La capitalisation totale des stablecoins dépasse-t-elle 279 Md$ sur le point « December 31, 2026 » du graphique DefiLlama, lu le 1er janvier 2027 ou après ?",
+   "si_oui": "CRO@6",
+   "si_non": "indetermine",
+   "resolution": "page DefiLlama Stablecoins, point daté du 31 décembre 2026, première consultation par Metaculus le 1er janvier 2027 ou après (heure de l'Est)",
+   "justification": {
+    "oui": "un franchissement strict de 279 Md$ à l'échéance confirme la reprise de la hausse mesurée après le rebond de mi-décembre (282,86 Md$ le 14 décembre)",
+    "non": "un maintien sous 279 Md$ signifierait que la contraction sur 30 jours (-1,03 %) l'emporte sur le rebond hebdomadaire"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Les rachats d'USDT dépassent-ils les nouvelles émissions d'USDC et des challengers entre le 21 et le 31 décembre 2026 ?",
+   "si_oui": "CTR@6",
+   "si_non": "CRO@6",
+   "resolution": "relevés DefiLlama des 21 et 31 décembre 2026 (variation de supply USDT vs USDC/USDS/RLUSD/PYUSD)",
+   "justification": {
+    "oui": "la contrainte d'échéance (arrêt d'émission USDT sur Tezos/Kava, rachats DJED) pèserait sur la capitalisation totale",
+    "non": "une émission nette positive des challengers soutiendrait la reprise de la croissance"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "EME@6": "[non_cherchee] [non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-21 | 11 jours] CROISSANCE@6[f] + CONTRAINTE@6[f] + PROPORTION@6[f]",
+ "disponible_le": "2026-12-21",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "weekly change in total stablecoin market cap December 2026 DefiLlama",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "CTR@6"
+   ],
+   "requete": "stablecoin net inflows vs redemptions USDT USDC December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "stablecoin market cap contraction outflows December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "stablecoin issuance redemption limits Tether USDC December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "stablecoin supply expansion new issuance December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "new stablecoin launches and adoption December 2026 market share",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@6",
+    "PRO@6"
+   ],
+   "requete": "stablecoin market share shifts USDT USDC USDe December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "stablecoin delistings or project shutdowns December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "USDT share of total stablecoin market cap December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "PRO@6"
+   ],
+   "requete": "stablecoin market cap growth driven by USDC vs USDT December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "stablecoin concentration decline altcoin stablecoins December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "EME@6"
+   ],
+   "requete": "stablecoin supply change from redemptions vs new issuers December 2026",
+   "executee": true,
+   "date_execution": "2026-12-21"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si la valeur de la capitalisation totale des stablecoins au 31 décembre 2026 sur DefiLlama est strictement supérieure à 279 milliards de dollars.",
+   "source_resolution": {
+    "emetteur": "DefiLlama",
+    "document": "https://defillama.com/stablecoins (point labellisé December 31, 2026, tel qu'affiché lors du premier accès par Metaculus le ou après le 1er janvier 2027, fuseau Eastern USA)",
+    "regle_ambiguite": "En cas d'issue d'accès à la source de résolution, d'autres sources crédibles peuvent être utilisées ; la valeur retenue est celle du point daté du 31 décembre 2026 sur la série quotidienne DefiLlama."
+   },
+   "vue_exterieure": {
+    "frequence": 0.42,
+    "classe_de_reference": "fenêtres de 11 jours consécutives au cours desquelles la capitalisation boursière totale des stablecoins (série quotidienne DefiLlama) progresse d'au moins le rapport seuil / dernière valeur connue, soit 279 / 277,521 ≈ +0,53 % (ou, symétriquement, recule d'au moins ce rapport)",
+    "source": "série quotidienne DefiLlama de capitalisation totale des stablecoins (defillama.com/stablecoins et captures Wayback), valeurs de référence [R1], [R2], [R3], [R4]",
+    "periode": "2019-2026",
+    "disponible_le": "2026-12-21",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine n'est fournie ; aucune classe alternative honnête n'est disponible à partir des données collectées.",
+    "ecart_critere": "La classe compte les fenêtres de 11 jours dont la variation nette atteint +0,53 % (ou -0,53 %), ce qui est directement comparable au critère de résolution : la fenêtre cible de 11 jours (2026-12-21 → 2027-01-01) doit progresser d'au moins +0,53 % pour que la valeur au 31 décembre 2026 dépasse 279 Md$."
+   },
+   "programmation": {
+    "qui": "DefiLlama (source de résolution) fixe la date d'observation au 31 décembre 2026 ; la question elle-même est datée par Metaculus",
+    "engagement": "critère de résolution publié : point « December 31, 2026 » du graphique DefiLlama, lu le 1er janvier 2027 ou après"
+   }
+  }
+ ]
+}
