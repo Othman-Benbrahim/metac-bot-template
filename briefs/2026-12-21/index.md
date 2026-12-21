@@ -26,3 +26,8 @@
 - [ex-german-chancellor-schroder-to-exit-board-of-german-chain](ex-german-chancellor-schroder-to-exit-board-of-german-chain.md) (telephone/Qwen3-14B-Q4_0)
 - [us-senate-passes-new-chip-export-controls-in-wake-of-nvidia](us-senate-passes-new-chip-export-controls-in-wake-of-nvidia.md) (telephone/Qwen3-14B-Q4_0)
 - [release-of-new-epstein-files-faces-long-legal-battle-despite](release-of-new-epstein-files-faces-long-legal-battle-despite.md) (telephone/Qwen3-14B-Q4_0)
+- [ancap-races-against-clock-to-save-uruguay-s-2027-hydrocarbon](ancap-races-against-clock-to-save-uruguay-s-2027-hydrocarbon.md) (telephone/Qwen3-14B-Q4_0)
+- [shehbaz-takes-170-firms-to-oman-for-business-forum](shehbaz-takes-170-firms-to-oman-for-business-forum.md) (telephone/Qwen3-14B-Q4_0)
+- [quaid-i-azam-university-disputes-reports-on-campus-clash-bla](quaid-i-azam-university-disputes-reports-on-campus-clash-bla.md) (telephone/Qwen3-14B-Q4_0)
+- [first-markhor-trophy-hunt-in-lower-kohistans-ganga-conservan](first-markhor-trophy-hunt-in-lower-kohistans-ganga-conservan.md) (telephone/Qwen3-14B-Q4_0)
+- [kundi-says-parliament-to-decide-on-governors-rule-extension](kundi-says-parliament-to-decide-on-governors-rule-extension.md) (telephone/Qwen3-14B-Q4_0)
