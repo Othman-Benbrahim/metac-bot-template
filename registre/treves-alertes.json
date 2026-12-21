@@ -1,31 +1,24 @@
 {
- "jour": "2026-12-19",
+ "jour": "2026-12-20",
  "gdelt_lu": true,
  "alertes": [
   {
    "guerre": "russie_ukraine",
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "sources": {
     "puits": {
-     "n": 6
+     "n": 8
     }
    },
    "statut": "a_verifier",
-   "modele": "gemini/gemini-flash-latest",
+   "modele": "mistral/mistral-small-latest",
    "titres": [
-    {
-     "titre": "Reversing Course, Kremlin Says Holiday Ceasefire Includes Black Sea",
-     "lien": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550",
-     "source": "themoscowtimes.com",
-     "jour": "2026-12-17",
-     "classe": "treve_declaree"
-    },
     {
      "titre": "Ukraine hits Crimea’s Kerch Bridge again as Zelensky urges extended ceasefire",
      "lien": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire",
      "source": "scmp.com",
      "jour": "2026-12-18",
-     "classe": "treve_proposee_ou_negociee"
+     "classe": "sans_rapport"
     },
     {
      "titre": "Zelensky calls for uninterrupted ceasefire from December 24 to January 8, rather than three shorter holiday truces",
@@ -46,7 +39,7 @@
      "lien": "https://www.indiatoday.in/world/story/ukraine-hits-crimean-bridge-days-before-us-brokered-holiday-ceasefire-3064579-2026-12-19?utm_source=rss",
      "source": "indiatoday.in",
      "jour": "2026-12-18",
-     "classe": "treve_declaree"
+     "classe": "treve_proposee_ou_negociee"
     },
     {
      "titre": "Ukraine en direct : les trêves de Noël offrent une \"bonne chance\" pour un cessez-le-feu permanent, selon Zelensky",
@@ -54,31 +47,100 @@
      "source": "france24.com",
      "jour": "2026-12-18",
      "classe": "treve_proposee_ou_negociee"
+    },
+    {
+     "titre": "Pope Leo XIV hails ceasefire between Russia, Ukraine",
+     "lien": "https://tass.com/world/2238497",
+     "source": "tass.com",
+     "jour": "2026-12-20",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "En Ukraine, le maire de Sloviansk exhorte les familles à évacuer la ville pendant la trêve de Noël entre Kiev et Moscou",
+     "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-evacuer-la-ville-pendant-la-treve-de-noel-entre-kiev-et-moscou_8337657.html#xtor=RSS-3-[lestitres]",
+     "source": "franceinfo.fr",
+     "jour": "2026-12-20",
+     "classe": "treve_proposee_ou_negociee"
+    },
+    {
+     "titre": "Ukraine attacks Crimea bridge with over 200 drones, missiles ahead of holiday truce",
+     "lien": "https://www.indiatoday.in/world/story/ukraine-attacks-crimea-bridge-with-over-200-drones-missiles-ahead-of-holiday-truce-with-russia-3065565-2026-12-21?utm_source=rss",
+     "source": "indiatoday.in",
+     "jour": "2026-12-20",
+     "classe": "treve_proposee_ou_negociee"
     }
    ]
   },
   {
    "guerre": "israel_hamas",
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "sources": {
     "puits": {
-     "n": 4
+     "n": 6
     }
    },
    "statut": "ecartee_par_le_garde_fou",
-   "modele": "gemini/gemini-flash-latest",
+   "modele": "mistral/mistral-small-latest",
    "titres": [
     {
      "titre": "Hamas accuses new Israeli Prime Minister Eisenkot of 'disregard' for Gaza ceasefire",
      "lien": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-accuses-new-israeli-prime-minister-eisenkot-disregard-gaza",
      "source": "middleeasteye.net",
      "jour": "2026-12-19",
-     "classe": "treve_refusee_ou_rompue"
+     "classe": "sans_rapport"
     },
     {
      "titre": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
      "lien": "https://www.thehindu.com/news/international/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire/article71835314.ece",
      "source": "thehindu.com",
+     "jour": "2026-12-19",
+     "classe": "sans_rapport"
+    },
+    {
+     "titre": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
+     "lien": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
+     "source": "france24.com",
+     "jour": "2026-12-19",
+     "classe": "sans_rapport"
+    },
+    {
+     "titre": "Gaza : le Hamas accuse Gadi Eisenkot de ne pas tenir ses engagements sur le cessez-le-feu",
+     "lien": "https://www.france24.com/fr/moyen-orient/20261219-bande-de-gaza-le-hamas-accuse-gadi-eisenkot-de-ne-pas-tenir-ses-engagements-de-cessez-le-feu",
+     "source": "france24.com",
+     "jour": "2026-12-19",
+     "classe": "sans_rapport"
+    },
+    {
+     "titre": "Caught between a ceasefire and Israeli fire, a Lebanese village waits to rebuild",
+     "lien": "https://www.latimes.com/world-nation/story/2026-12-20/caught-between-ceasefire-israeli-fire-lebanese-village-waits-to-rebuild",
+     "source": "latimes.com",
+     "jour": "2026-12-20",
+     "classe": "sans_rapport"
+    },
+    {
+     "titre": "Le Hamas dénonce un «mépris flagrant» du cessez-le-feu après les propos d’Eisenkot",
+     "lien": "https://www.ledevoir.com/monde/moyen-orient/1033802/hamas-denonce-mepris-flagrant-cessez-feu-apres-propos-eisenkot",
+     "source": "ledevoir.com",
+     "jour": "2026-12-19",
+     "classe": "sans_rapport"
+    }
+   ]
+  },
+  {
+   "guerre": "israel_iran",
+   "jour": "2026-12-20",
+   "sources": {
+    "puits": {
+     "n": 3
+    }
+   },
+   "statut": "ecartee_par_le_garde_fou",
+   "modele": "mistral/mistral-small-latest",
+   "titres": [
+    {
+     "titre": "Hamas accuses new Israeli Prime Minister Eisenkot of 'disregard' for Gaza ceasefire",
+     "lien": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-accuses-new-israeli-prime-minister-eisenkot-disregard-gaza",
+     "source": "middleeasteye.net",
      "jour": "2026-12-19",
      "classe": "treve_refusee_ou_rompue"
     },
@@ -90,11 +152,11 @@
      "classe": "treve_refusee_ou_rompue"
     },
     {
-     "titre": "Gaza : le Hamas accuse Gadi Eisenkot de ne pas tenir ses engagements sur le cessez-le-feu",
-     "lien": "https://www.france24.com/fr/moyen-orient/20261219-bande-de-gaza-le-hamas-accuse-gadi-eisenkot-de-ne-pas-tenir-ses-engagements-de-cessez-le-feu",
-     "source": "france24.com",
-     "jour": "2026-12-19",
-     "classe": "treve_refusee_ou_rompue"
+     "titre": "Caught between a ceasefire and Israeli fire, a Lebanese village waits to rebuild",
+     "lien": "https://www.latimes.com/world-nation/story/2026-12-20/caught-between-ceasefire-israeli-fire-lebanese-village-waits-to-rebuild",
+     "source": "latimes.com",
+     "jour": "2026-12-20",
+     "classe": "sans_rapport"
     }
    ]
   }

@@ -1,0 +1,18 @@
+# Briefs du 2026-12-21
+
+- [le-senat-americain-adopte-des-controles-a-l-exportation-de-p](le-senat-americain-adopte-des-controles-a-l-exportation-de-p.md) (mistral/mistral-small-latest)
+- [barisan-nasional-quitte-le-gouvernement-d-anwar-ibrahim-en-m](barisan-nasional-quitte-le-gouvernement-d-anwar-ibrahim-en-m.md) (mistral/mistral-small-latest)
+- [incendie-mortel-dans-un-hopital-militaire-russe-a-volgograd](incendie-mortel-dans-un-hopital-militaire-russe-a-volgograd.md) (gemini/gemini-flash-latest)
+- [un-litige-maritime-bloque-le-sommet-energetique-entre-le-chi](un-litige-maritime-bloque-le-sommet-energetique-entre-le-chi.md) (gemini/gemini-flash-latest)
+- [le-gouvernement-du-pendjab-fixe-un-objectif-de-taux-de-crimi](le-gouvernement-du-pendjab-fixe-un-objectif-de-taux-de-crimi.md) (mistral/mistral-small-latest)
+- [echec-du-compte-a-rebours-de-lancement-de-starship-a-cause-d](echec-du-compte-a-rebours-de-lancement-de-starship-a-cause-d.md) (mistral/mistral-small-latest)
+- [tensions-politiques-et-emeutes-a-tel-aviv-selon-hespress](tensions-politiques-et-emeutes-a-tel-aviv-selon-hespress.md) (gemini/gemini-flash-latest)
+- [les-transporteurs-routiers-polonais-ne-pourront-pas-bloquer](les-transporteurs-routiers-polonais-ne-pourront-pas-bloquer.md) (mistral/mistral-small-latest)
+- [lichfield-cite-par-al-jazeera-sur-le-levier-economique-chino](lichfield-cite-par-al-jazeera-sur-le-levier-economique-chino.md) (mistral/mistral-small-latest)
+- [explosions-en-serbie-le-gru-russe-suspecte-par-les-etats-uni](explosions-en-serbie-le-gru-russe-suspecte-par-les-etats-uni.md) (mistral/mistral-small-latest)
+- [en-serbie-l-influence-politique-russe-gagne-en-intensite](en-serbie-l-influence-politique-russe-gagne-en-intensite.md) (mistral/mistral-small-latest)
+- [procureurs-francais-demandent-4-ans-de-prison-avec-sursis-po](procureurs-francais-demandent-4-ans-de-prison-avec-sursis-po.md) (mistral/mistral-small-latest)
+- [leff-publie-un-zine-pour-reprendre-le-controle-des-outils-nu](leff-publie-un-zine-pour-reprendre-le-controle-des-outils-nu.md) (mistral/mistral-small-latest)
+- [les-gouvernements-autoritaires-d-amerique-latine-renforcent](les-gouvernements-autoritaires-d-amerique-latine-renforcent.md) (mistral/mistral-small-latest)
+- [cyberattaque-contre-les-sites-gouvernementaux-libyens](cyberattaque-contre-les-sites-gouvernementaux-libyens.md) (mistral/mistral-small-latest)
+- [l-iran-rejette-les-sanctions-americaines-et-maintient-sa-pos](l-iran-rejette-les-sanctions-americaines-et-maintient-sa-pos.md) (mistral/mistral-small-latest)
