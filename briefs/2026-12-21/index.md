@@ -16,3 +16,8 @@
 - [les-gouvernements-autoritaires-d-amerique-latine-renforcent](les-gouvernements-autoritaires-d-amerique-latine-renforcent.md) (mistral/mistral-small-latest)
 - [cyberattaque-contre-les-sites-gouvernementaux-libyens](cyberattaque-contre-les-sites-gouvernementaux-libyens.md) (mistral/mistral-small-latest)
 - [l-iran-rejette-les-sanctions-americaines-et-maintient-sa-pos](l-iran-rejette-les-sanctions-americaines-et-maintient-sa-pos.md) (mistral/mistral-small-latest)
+- [chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone](chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone.md) (telephone/Qwen3-14B-Q4_0)
+- [hong-kongs-ipo-boom-is-back-can-hkex-make-it-last](hong-kongs-ipo-boom-is-back-can-hkex-make-it-last.md) (telephone/Qwen3-14B-Q4_0)
+- [tencent-backed-wedoctor-to-revive-hong-kong-ipo-plan-could-r](tencent-backed-wedoctor-to-revive-hong-kong-ipo-plan-could-r.md) (telephone/Qwen3-14B-Q4_0)
+- [time-to-act-can-singapore-get-asean-trading-with-itself](time-to-act-can-singapore-get-asean-trading-with-itself.md) (telephone/Qwen3-14B-Q4_0)
+- [russian-womens-team-tossed-from-water-polo-world-cup-event-a](russian-womens-team-tossed-from-water-polo-world-cup-event-a.md) (telephone/Qwen3-14B-Q4_0)
