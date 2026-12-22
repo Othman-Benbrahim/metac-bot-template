@@ -16,3 +16,8 @@
 - [poursuites-judiciaires-contre-openai-apres-le-suicide-d-un-a](poursuites-judiciaires-contre-openai-apres-le-suicide-d-un-a.md) (gemini/gemini-flash-latest)
 - [condamnation-en-irak-apres-une-frappe-de-drone-meurtriere](condamnation-en-irak-apres-une-frappe-de-drone-meurtriere.md) (gemini/gemini-flash-latest)
 - [cyberattaque-contre-l-autorite-espagnole-de-la-circulation-s](cyberattaque-contre-l-autorite-espagnole-de-la-circulation-s.md) (mistral/mistral-small-latest)
+- [iraq-s-kataib-hezbollah-accuses-us-israel-of-killing-four-of](iraq-s-kataib-hezbollah-accuses-us-israel-of-killing-four-of.md) (telephone/Qwen3-14B-Q4_0)
+- [japan-has-a-term-for-losing-your-job-to-ai-and-its-the-new-w](japan-has-a-term-for-losing-your-job-to-ai-and-its-the-new-w.md) (telephone/Qwen3-14B-Q4_0)
+- [pro-independence-parties-should-face-ban-after-taiwan-reunif](pro-independence-parties-should-face-ban-after-taiwan-reunif.md) (telephone/Qwen3-14B-Q4_0)
+- [guilty-verdict-in-2022-hate-crime-killing-at-new-york-superm](guilty-verdict-in-2022-hate-crime-killing-at-new-york-superm.md) (telephone/Qwen3-14B-Q4_0)
+- [byd-prepares-to-roll-out-ti7-suv-in-australia-even-as-disput](byd-prepares-to-roll-out-ti7-suv-in-australia-even-as-disput.md) (telephone/Qwen3-14B-Q4_0)
