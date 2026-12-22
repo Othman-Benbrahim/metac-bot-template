@@ -1,0 +1,164 @@
+{
+ "candidats": [
+  "HIE@8",
+  "POL@8",
+  "INC@8",
+  "HIE@13",
+  "POL@13",
+  "INC@13"
+ ],
+ "contre_candidate": [
+  "INC@8",
+  "INC@13"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "HIE@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "",
+ "disponible_le": "2026-12-22",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@8"
+   ],
+   "requete": "CFTC compétence fédérale marchés de prédiction conflit avec États 2026",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@8",
+    "POL@8"
+   ],
+   "requete": "conflit fédéral-étatique Kalshi Polymarket décembre 2026 recours préemption",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@8"
+   ],
+   "requete": "Kalshi Polymarket obtiennent injonction fédérale contre États 2026",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@8"
+   ],
+   "requete": "opposition États républicains démocrates marchés de prédiction 2026 positions",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@8",
+    "INC@8"
+   ],
+   "requete": "États hésitants attendent décision fédérale avant de poursuivre Kalshi décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@8"
+   ],
+   "requete": "États renoncent à poursuivre Kalshi Polymarket accord réglementaire décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@8"
+   ],
+   "requete": "nouveaux États annoncent procès Kalshi Polymarket décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@8",
+    "HIE@8"
+   ],
+   "requete": "incertitude juridique retarde nouvelles actions étatiques contre Kalshi décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@8"
+   ],
+   "requete": "aucun nouvel État ne poursuit Kalshi Polymarket décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@13"
+   ],
+   "requete": "législatures étatiques projets de loi interdiction marchés de prédiction décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@13",
+    "POL@13"
+   ],
+   "requete": "législatures étatiques vs procureurs généraux actions contre Kalshi 2026",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@13"
+   ],
+   "requete": "calendrier législatif étatique 2026 reporte régulation marchés de prédiction",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@8 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si exactement un État américain (non déjà en litige avant décembre 2026) engage une nouvelle action en justice contre Kalshi ou Polymarket entre le 2026-12-22 et le 2027-01-01, selon des sources crédibles (trackers type predictionmarketlaws.com complétés par les médias).",
+   "source_resolution": {
+    "emetteur": "predictionmarketlaws.com et médias juridiques crédibles",
+    "document": "tracker des litiges Kalshi/Polymarket et dépêches judiciaires",
+    "regle_ambiguite": "Un recours compte qu'il soit déposé par l'État ou par Kalshi/Polymarket ; les États déjà en litige avant décembre 2026 sont exclus ; les lettres communes d'AG, mémoires d'amici curiae et actions de la CFTC ne comptent pas."
+   },
+   "vue_exterieure": {
+    "frequence": 0.5,
+    "classe_de_reference": "États américains qui engagent une nouvelle action en justice contre Kalshi ou Polymarket (hors États déjà en litige avant décembre 2026)",
+    "source": "[R1] décomptes mensuels d'États ayant poursuivi Kalshi/Polymarket en 2026 ; [R2] chronologie des actions étatiques 2024-2026",
+    "periode": "2024-2026",
+    "disponible_le": "2026-12-22",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune classe alternative plus étroite n'est documentée dans les sources fournies ; la classe imposée est la seule base de comptage honnête disponible.",
+    "ecart_critere": "La classe de référence compte les nouveaux entrants en litige sur 2024-2026, tandis que le critère de résolution porte sur les États entrant en litige pendant la seule fenêtre décembre 2026 (10 jours) ; la mise à l'échelle mensuelle est donc nécessaire et introduit une incertitude."
+   }
+  }
+ ]
+}
