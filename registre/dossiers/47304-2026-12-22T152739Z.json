@@ -1,0 +1,185 @@
+{
+ "candidats": [
+  "CTR@6",
+  "CRO@6",
+  "INC@6",
+  "CTR@10",
+  "CRO@10",
+  "INC@10"
+ ],
+ "contre_candidate": [
+  "INC@6",
+  "INC@10"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CRO@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CRO@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "CTR@6": "non_cherchee",
+  "CRO@6": "non_cherchee",
+  "INC@6": "non_cherchee",
+  "CTR@10": "non_cherchee",
+  "CRO@10": "non_cherchee",
+  "INC@10": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-22",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "AMD CES 2027 keynote agenda January 5 2027 Ryzen desktop",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "AMD roadmap Zen 6 desktop Ryzen timing after EPYC Venice November 2026",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "AMD confirms no consumer Ryzen roadmap update Zen 6 December 2026",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@10"
+   ],
+   "requete": "AMD Zen 6 Olympic Ridge documentation codename desktop 2026",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@10"
+   ],
+   "requete": "AMD EPYC Venice Zen 6 general availability November 2026 ramp",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@10"
+   ],
+   "requete": "AMD Zen 6 desktop delayed 2027 TSMC 2nm capacity",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@10"
+   ],
+   "requete": "AMD CES 2027 expectations Zen 6 desktop announcement analysts",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@10"
+   ],
+   "requete": "AMD CES 2027 keynote preview Medusa Zen 6 consumer",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@10"
+   ],
+   "requete": "AMD CES 2027 keynote focus data center AI not Ryzen",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "AMD CES 2027 product launch window consumer CPU market timing",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "AMD desktop CPU segment revenue share 2026 launch cadence",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "AMD CES 2027 no consumer Ryzen announcement expectations",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "ÉMERGENCE@10 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si AMD annonce publiquement, avant le 6 janvier 2027 (PST), au moins un modèle ou une famille de processeur Ryzen desktop basé sur Zen 6 et identifié par son nom commercial.",
+   "source_resolution": {
+    "emetteur": "AMD",
+    "document": "communiqué de presse officiel ou keynote CES/Computex d'AMD",
+    "regle_ambiguite": "Une annonce de feuille de route sans nom commercial, une rumeur, ou une annonce de processeur mobile/serveur Zen 6 ne compte pas."
+   },
+   "vue_exterieure": {
+    "frequence": 0.21428571428571427,
+    "classe_de_reference": "annonces publiques par AMD d'un processeur ou d'une famille de processeurs Ryzen pour ordinateur de bureau, basé sur l'architecture Zen 6, identifié par son nom commercial",
+    "source": "historique des annonces de générations Ryzen desktop par AMD (Zen 3, Zen 4, Zen 5) et calendrier CES 2020-2026, d'après [R1], [R2], [R3], [R4]",
+    "periode": "2020-2026",
+    "disponible_le": "2026-12-22",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune classe alternative honnête n'est disponible : les questions résolues voisines sont absentes et aucun registre historique distinct ne permet un comptage comparable.",
+    "ecart_critere": "Identique : la classe compte les annonces publiques par AMD d'un processeur ou d'une famille Ryzen desktop Zen 6 nommé commercialement, ce qui correspond exactement au critère de résolution."
+   },
+   "programmation": {
+    "qui": "AMD, via son keynote CES du 5 janvier 2027 (10 h, heure de Las Vegas), dernière fenêtre avant l'échéance du 6 janvier 2027",
+    "engagement": "calendrier CES publié par AMD (présentation du 5 janvier 2027) et feuille de route Zen 6 confirmant le passage aux Ryzen desktop après EPYC Venice ; aucun nom commercial Ryzen Zen 6 n'est encore annoncé au 22 décembre 2026"
+   }
+  }
+ ],
+ "_reparations": [
+  "question « AMD a-t-il publié, avant le 6 janvier 20 » : branche non → indetermine (décorative)",
+  "question irréparable retirée : AMD a-t-il publié, avant le 6 janvier 2027, un communiqué ou",
+  "question « Le keynote AMD du 5 janvier 2027 au CES  » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Le keynote AMD du 5 janvier 2027 au CES a-t-il porté sur des",
+  "rejet ajouté pour CTR@6 (candidate sans motif)",
+  "rejet ajouté pour CRO@6 (candidate sans motif)",
+  "rejet ajouté pour INC@6 (candidate sans motif)",
+  "rejet ajouté pour CTR@10 (candidate sans motif)",
+  "rejet ajouté pour CRO@10 (candidate sans motif)",
+  "rejet ajouté pour INC@10 (candidate sans motif)"
+ ]
+}
