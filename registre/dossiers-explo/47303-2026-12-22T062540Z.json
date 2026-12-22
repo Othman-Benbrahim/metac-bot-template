@@ -1,0 +1,207 @@
+{
+ "candidats": [
+  "CTR@10",
+  "EME@10",
+  "INC@10",
+  "POL@6",
+  "HIE@6",
+  "HIE@10"
+ ],
+ "contre_candidate": [
+  "INC@10",
+  "POL@6"
+ ],
+ "mots": [
+  {
+   "carte": "HIE",
+   "strate": 10,
+   "intensite": "F",
+   "fait": "Au 21 décembre 2026, le classement LMArena Text → Overall → Models place GPT-6.3 Astra (Max) d'OpenAI au rang 1 (1 552 Elo), devant Gemini 4 Carbon (High) de Google au rang 2 (1 528 Elo) et Gemini 4 Argon (High) au rang 3 (1 523 Elo) ; la hiérarchie est publiée en continu et datée.",
+   "objet": "classement LMArena Text Overall (rangs 1-3)",
+   "source": "LMArena, page leaderboard chat/text (2026-12-21) ; benchmarkalmanac.com, LMArena (Elo) leaderboard and scores (décembre 2026)",
+   "source_url": "https://lmarena.ai/leaderboard/chat/text?filter=open",
+   "date_consultation": "2026-12-22",
+   "classe_source": "contemporain",
+   "contre_observation": "L'écart entre le rang 1 et le rang 2 est de 24 points d'Elo (1 552 contre 1 528) et l'intervalle de confiance du n°1 (1 534-1 556) recouvre celui du n°2 (1 531-1 544) : l'ordre est établi mais la marge est étroite, et le rang 1 a changé 6 fois en 2026.",
+   "portee": "marginale",
+   "test": "double",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "la plateforme LMArena publie le classement officiel ; benchmarkalmanac.com est un agrégateur tiers qui reprend les scores Elo avec ses propres libellés de rangs"
+   },
+   "passage": [
+    {
+     "localisation": "LMArena, leaderboard chat/text, lignes 1-3",
+     "relation": "soutient",
+     "extrait": "1. GPT-6.3 Astra (Max) 1,552 ; 2. Gemini 4 Carbon (High) 1,528 ; 3. Gemini 4 Argon (High) 1,523"
+    },
+    {
+     "localisation": "benchmarkalmanac.com, tableau des rangs",
+     "relation": "soutient",
+     "extrait": "1 GPT-6.3 Astra max 1,550 ; 2 Gemini 4 Carbon high 1,527 ; 3 Gemini 4 Argon high 1,523"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un classement par votes appariés attribue à chaque modèle un rang ordonné, au moins partiellement transitif, publié et daté",
+    "support": {
+     "type": "donnee",
+     "reference": "dataset lmarena-ai/leaderboard-dataset, colonnes rating/rank/overall, date 2026-12-18",
+     "disponible_le": "2026-12-18"
+    },
+    "attendu": "le rang 1 reste occupé par un modèle du même lab tant qu'aucun modèle concurrent ne dépasse son score",
+    "contredirait": "un classement sans rang, ou un ordre circulaire où aucun modèle ne prime"
+   },
+   "option": {
+    "acteur": "Google",
+    "avant": "être crédité du rang 1 du classement Text Overall",
+    "apres": "être crédité du rang 2, derrière OpenAI, tant que GPT-6.3 Astra n'est pas dépassé"
+   },
+   "a6": "HIÉRARCHIE@10 : CTR → (le classement est un ordre de rangs, non une règle qui retire des options) ; PRO → (le rang est un ordre, pas un rapport de grandeurs) ; REC → (aucune réciprocité entre rangs) ; RES → (aucune résonance entre classements)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Le classement LMArena Text → Overall → Models daté du 5 janvier 2027 (ou le plus récent avant le 6 janvier 2027) place-t-il un modèle Google au rang 1 ?",
+   "si_oui": "HIE@10",
+   "si_non": "indetermine",
+   "resolution": "page https://arena.ai/leaderboard/chat/text, vue par défaut Text → Overall → Models, datée avant le 6 janvier 2027",
+   "justification": {
+    "oui": "un modèle Google en tête au 5 janvier 2027 établit la persistance de la hiérarchie qui crédite Google du rang 1",
+    "non": "si un modèle non-Google (OpenAI, Anthropic, Meta, xAI ou autre) occupe le rang 1, la question résout à NO et aucune carte de l'état ne décrit cette issue"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "CTR@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "EME@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-22 | 14 jours] HIÉRARCHIE@10[F]",
+ "disponible_le": "2026-12-22",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "LMArena Elo gap top model vs second December 2026",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@10",
+    "EME@10"
+   ],
+   "requete": "LMArena top model change after new release Elo margin 2025 2026",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "LMArena leaderboard upset small Elo lead overturned new model release",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@10"
+   ],
+   "requete": "LMArena ranking consensus after Gemini GPT Grok releases December 2026",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@10"
+   ],
+   "requete": "LMArena leaderboard top spot stability versus rapid model release cadence",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@10"
+   ],
+   "requete": "LMArena leaderboard disputed ranking methodology change 2026",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@10"
+   ],
+   "requete": "model release announcements versus actual LMArena appearance timing",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@10"
+   ],
+   "requete": "expected December 2026 model releases Gemini 4.1 GPT-6 Grok 4.8 Muse Spark",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@10",
+    "CTR@10"
+   ],
+   "requete": "LMArena top rank uncertainty small Elo gap versus release schedule",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "Google versus OpenAI xAI Meta AI model competition December 2026",
+   "executee": true,
+   "date_execution": "2026-12-22"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "HIÉRARCHIE@10 persiste",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "OUI si le dernier classement LMArena Text → Overall → Models daté avant le 2027-01-06 crédite Google du premier modèle listé ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "LMArena (arena.ai)",
+    "document": "classement Text → Overall → Models, vue par défaut, dernier relevé daté avant le 2027-01-06",
+    "regle_ambiguite": "Le laboratoire crédité est celui du premier modèle listé ; un laboratoire hors Google, OpenAI, Anthropic, Meta et xAI résout en Other (donc NON)."
+   },
+   "vue_exterieure": {
+    "frequence": 0.39039504260263364,
+    "classe_de_reference": "changements de laboratoire occupant la première place du classement LMArena Text → Overall → Models (le laboratoire crédité du premier modèle listé)",
+    "source": "LMArena Text → Overall → Models, relevés successifs 2023-05-08 → 2026-11-18 (36 changements de #1 sur 1291 jours, [R3])",
+    "periode": "2023-2026",
+    "disponible_le": "2026-12-22",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine n'est fournie ; la classe imposée est directement comptable dans [R3] et [R1].",
+    "ecart_critere": "identique : le critère de résolution est précisément un changement de laboratoire au #1 entre le relevé du 2026-12-18 (OpenAI, GPT-6.3 Astra) et celui du 2027-01-05 ; la fréquence mesure la probabilité qu'un tel changement survienne dans une fenêtre de 14 jours."
+   },
+   "programmation": {
+    "qui": "LMArena (arena.ai) publie le classement Text → Overall → Models en continu ; la date de résolution du 5 janvier 2027 est fixée d'avance par la question, et les labs (Google, OpenAI, xAI, Meta) annoncent des fenêtres de sortie en décembre 2026.",
+    "engagement": "Calendrier de sorties annoncé (Gemini 4.1 vers le 16 décembre 2026, GPT-6.x, Grok 4.8, Muse Spark 1.5) et page leaderboard datée avant le 6 janvier 2027."
+   }
+  }
+ ]
+}
