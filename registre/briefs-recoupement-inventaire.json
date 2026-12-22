@@ -1,44 +1,44 @@
 {
- "genere_le": "2026-12-21",
+ "genere_le": "2026-12-22",
  "compartiments_sans_serie": [
   [
    "dirigeants-elus:executifs",
-   62
+   64
   ],
   [
    "politique-interieure:gouvernement",
-   43
+   45
+  ],
+  [
+   "asie-du-sud:pakistan_interieur",
+   34
   ],
   [
    "militaire:forces",
    33
   ],
   [
-   "asie-du-sud:pakistan_interieur",
-   31
-  ],
-  [
    "politique-interieure:contestation",
-   27
+   28
   ],
   [
    "securite-publique:justice",
-   22
+   24
   ],
   [
    "militaire:technologies",
-   19
+   20
   ],
   [
    "politique-interieure:procedures",
+   20
+  ],
+  [
+   "politique-interieure:elections",
    18
   ],
   [
    "politique-interieure:partis",
-   17
-  ],
-  [
-   "politique-interieure:elections",
    17
   ],
   [
@@ -51,15 +51,15 @@
   ],
   [
    "dirigeants-elus:diplomatie_personnelle",
-   14
-  ],
-  [
-   "securite-publique:alertes",
-   11
+   15
   ],
   [
    "union-europeenne:sanctions_ue",
-   11
+   13
+  ],
+  [
+   "securite-publique:alertes",
+   12
   ],
   [
    "dirigeants-elus:justice_immunites",
@@ -74,11 +74,11 @@
    9
   ],
   [
-   "medias-diffusion:plateformes_sociales",
-   7
+   "partis-politiques:systemes_partisans",
+   8
   ],
   [
-   "partis-politiques:systemes_partisans",
+   "medias-diffusion:plateformes_sociales",
    7
   ],
   [
@@ -94,6 +94,10 @@
    6
   ],
   [
+   "sciences-techniques:regulation",
+   6
+  ],
+  [
    "militaire:bases_projection",
    6
   ],
@@ -106,7 +110,7 @@
    5
   ],
   [
-   "sciences-techniques:regulation",
+   "epidemies:agent",
    5
   ],
   [
@@ -114,7 +118,27 @@
    5
   ],
   [
+   "politique-interieure:dirigeants",
+   5
+  ],
+  [
+   "economie-entreprises:finance_entreprise",
+   5
+  ],
+  [
+   "union-europeenne:institutions",
+   5
+  ],
+  [
    "minerais-critiques:controles_export",
+   5
+  ],
+  [
+   "economie-entreprises:conjoncture",
+   5
+  ],
+  [
+   "organisations-internationales:conseil_securite",
    5
   ],
   [
@@ -126,7 +150,7 @@
    4
   ],
   [
-   "epidemies:agent",
+   "epidemies:autorites",
    4
   ],
   [
@@ -138,11 +162,7 @@
    4
   ],
   [
-   "politique-interieure:dirigeants",
-   4
-  ],
-  [
-   "union-europeenne:institutions",
+   "organisations-internationales:onu",
    4
   ],
   [
@@ -158,7 +178,7 @@
    4
   ],
   [
-   "economie-entreprises:conjoncture",
+   "societe-droits:droits_humains",
    4
   ],
   [
@@ -166,12 +186,8 @@
    4
   ],
   [
-   "organisations-internationales:conseil_securite",
+   "organisations-internationales:commerce_mondial",
    4
-  ],
-  [
-   "epidemies:autorites",
-   3
   ],
   [
    "militaire:alliances",
@@ -186,19 +202,7 @@
    3
   ],
   [
-   "economie-entreprises:finance_entreprise",
-   3
-  ],
-  [
-   "organisations-internationales:onu",
-   3
-  ],
-  [
    "frontieres:etats",
-   3
-  ],
-  [
-   "societe-droits:droits_humains",
    3
   ],
   [
@@ -207,10 +211,6 @@
   ],
   [
    "climat-extremes:tempetes",
-   3
-  ],
-  [
-   "organisations-internationales:commerce_mondial",
    3
   ],
   [
@@ -395,6 +395,22 @@
   ],
   [
    "organisations-internationales:clubs_puissances",
+   1
+  ],
+  [
+   "sciences-techniques:gouvernance_labos",
+   1
+  ],
+  [
+   "competitions-culture:calendrier",
+   1
+  ],
+  [
+   "biodiversite-sols:aires_protegees",
+   1
+  ],
+  [
+   "corps-humain:sante_mentale",
    1
   ]
  ]

@@ -1,0 +1,18 @@
+# Briefs du 2026-12-22
+
+- [le-conseil-de-securite-recommande-catherine-pollard-pour-dir](le-conseil-de-securite-recommande-catherine-pollard-pour-dir.md) (gemini/gemini-flash-latest)
+- [un-automobiliste-meurt-apres-un-accident-mortel-a-hong-kong](un-automobiliste-meurt-apres-un-accident-mortel-a-hong-kong.md) (mistral/mistral-small-latest)
+- [baisse-des-actions-russes-apres-un-signal-de-hausse-des-taux](baisse-des-actions-russes-apres-un-signal-de-hausse-des-taux.md) (mistral/mistral-small-latest)
+- [pakistan-et-oman-renforcent-leur-cooperation-economique-lors](pakistan-et-oman-renforcent-leur-cooperation-economique-lors.md) (mistral/mistral-small-latest)
+- [nouveau-vol-d-essai-pour-le-starship-de-spacex](nouveau-vol-d-essai-pour-le-starship-de-spacex.md) (gemini/gemini-flash-latest)
+- [detection-de-trois-cas-de-mers-cov-en-chine-dont-un-deces](detection-de-trois-cas-de-mers-cov-en-chine-dont-un-deces.md) (mistral/mistral-small-latest)
+- [la-russie-affirme-detenir-des-motifs-de-contre-reclamations](la-russie-affirme-detenir-des-motifs-de-contre-reclamations.md) (gemini/gemini-flash-latest)
+- [inculpation-en-bulgarie-pour-incitation-au-meurtre-d-un-jour](inculpation-en-bulgarie-pour-incitation-au-meurtre-d-un-jour.md) (gemini/gemini-flash-latest)
+- [veto-de-la-gouverneure-de-new-york-contre-la-regulation-des](veto-de-la-gouverneure-de-new-york-contre-la-regulation-des.md) (gemini/gemini-flash-latest)
+- [cyberattaque-russe-contre-le-secteur-energetique-britannique](cyberattaque-russe-contre-le-secteur-energetique-britannique.md) (gemini/gemini-flash-latest)
+- [baisse-continue-des-probabilites-de-victoire-estimees-pour-m](baisse-continue-des-probabilites-de-victoire-estimees-pour-m.md) (gemini/gemini-flash-latest)
+- [l-uruguay-instaure-des-controles-policiers-aux-acces-de-mont](l-uruguay-instaure-des-controles-policiers-aux-acces-de-mont.md) (gemini/gemini-flash-latest)
+- [les-defis-de-l-union-europeenne-pour-abandonner-le-gaz-russe](les-defis-de-l-union-europeenne-pour-abandonner-le-gaz-russe.md) (gemini/gemini-flash-latest)
+- [poursuites-judiciaires-contre-openai-apres-le-suicide-d-un-a](poursuites-judiciaires-contre-openai-apres-le-suicide-d-un-a.md) (gemini/gemini-flash-latest)
+- [condamnation-en-irak-apres-une-frappe-de-drone-meurtriere](condamnation-en-irak-apres-une-frappe-de-drone-meurtriere.md) (gemini/gemini-flash-latest)
+- [cyberattaque-contre-l-autorite-espagnole-de-la-circulation-s](cyberattaque-contre-l-autorite-espagnole-de-la-circulation-s.md) (mistral/mistral-small-latest)

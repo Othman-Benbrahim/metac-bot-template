@@ -1,53 +1,18 @@
 {
- "jour": "2026-12-20",
+ "jour": "2026-12-21",
  "gdelt_lu": true,
  "alertes": [
   {
    "guerre": "russie_ukraine",
-   "jour": "2026-12-20",
+   "jour": "2026-12-21",
    "sources": {
     "puits": {
-     "n": 8
+     "n": 7
     }
    },
    "statut": "a_verifier",
-   "modele": "mistral/mistral-small-latest",
+   "modele": "gemini/gemini-flash-latest",
    "titres": [
-    {
-     "titre": "Ukraine hits Crimea’s Kerch Bridge again as Zelensky urges extended ceasefire",
-     "lien": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire",
-     "source": "scmp.com",
-     "jour": "2026-12-18",
-     "classe": "sans_rapport"
-    },
-    {
-     "titre": "Zelensky calls for uninterrupted ceasefire from December 24 to January 8, rather than three shorter holiday truces",
-     "lien": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia",
-     "source": "meduza.io",
-     "jour": "2026-12-18",
-     "classe": "treve_proposee_ou_negociee"
-    },
-    {
-     "titre": "Europe's ceasefire demands on Russia meant to buy time for Kiev again — diplomat",
-     "lien": "https://tass.com/politics/2237849",
-     "source": "tass.com",
-     "jour": "2026-12-18",
-     "classe": "treve_proposee_ou_negociee"
-    },
-    {
-     "titre": "Ukraine strikes Putin's flagship Crimean Bridge ahead of US-brokered holiday truce",
-     "lien": "https://www.indiatoday.in/world/story/ukraine-hits-crimean-bridge-days-before-us-brokered-holiday-ceasefire-3064579-2026-12-19?utm_source=rss",
-     "source": "indiatoday.in",
-     "jour": "2026-12-18",
-     "classe": "treve_proposee_ou_negociee"
-    },
-    {
-     "titre": "Ukraine en direct : les trêves de Noël offrent une \"bonne chance\" pour un cessez-le-feu permanent, selon Zelensky",
-     "lien": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie",
-     "source": "france24.com",
-     "jour": "2026-12-18",
-     "classe": "treve_proposee_ou_negociee"
-    },
     {
      "titre": "Pope Leo XIV hails ceasefire between Russia, Ukraine",
      "lien": "https://tass.com/world/2238497",
@@ -60,23 +25,51 @@
      "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-maire-de-sloviansk-exhorte-les-familles-a-evacuer-la-ville-pendant-la-treve-de-noel-entre-kiev-et-moscou_8337657.html#xtor=RSS-3-[lestitres]",
      "source": "franceinfo.fr",
      "jour": "2026-12-20",
-     "classe": "treve_proposee_ou_negociee"
+     "classe": "treve_declaree"
     },
     {
      "titre": "Ukraine attacks Crimea bridge with over 200 drones, missiles ahead of holiday truce",
      "lien": "https://www.indiatoday.in/world/story/ukraine-attacks-crimea-bridge-with-over-200-drones-missiles-ahead-of-holiday-truce-with-russia-3065565-2026-12-21?utm_source=rss",
      "source": "indiatoday.in",
      "jour": "2026-12-20",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "Ukraine Hits Crimea Bridge as Russia Pounds Power Grid Ahead of Holiday Truce",
+     "lien": "https://oilprice.com/Geopolitics/Europe/Ukraine-Hits-Crimea-Bridge-as-Russia-Pounds-Power-Grid-Ahead-of-Holiday-Truce.html",
+     "source": "oilprice.com",
+     "jour": "2026-12-21",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "Christmas Day truce set for Ukraine war but will both sides play ball?",
+     "lien": "https://www.scmp.com/opinion/world-opinion/article/3378674/christmas-day-truce-set-ukraine-war-will-both-sides-play-ball",
+     "source": "scmp.com",
+     "jour": "2026-12-21",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "Kremlin spokesman comments on possibility of ceasefire extension, EU sanctions",
+     "lien": "https://tass.com/politics/2238867",
+     "source": "tass.com",
+     "jour": "2026-12-21",
+     "classe": "treve_proposee_ou_negociee"
+    },
+    {
+     "titre": "Kremlin unaware of Ukraine’s request to extend holiday ceasefire",
+     "lien": "https://tass.com/politics/2238855",
+     "source": "tass.com",
+     "jour": "2026-12-21",
      "classe": "treve_proposee_ou_negociee"
     }
    ]
   },
   {
    "guerre": "israel_hamas",
-   "jour": "2026-12-20",
+   "jour": "2026-12-21",
    "sources": {
     "puits": {
-     "n": 6
+     "n": 9
     }
    },
    "statut": "ecartee_par_le_garde_fou",
@@ -123,15 +116,36 @@
      "source": "ledevoir.com",
      "jour": "2026-12-19",
      "classe": "sans_rapport"
+    },
+    {
+     "titre": "Five Palestinians are killed in Israeli shelling on areas of the Gaza Strip, in a violation of the ceasefire agreement signed in October 2025.",
+     "lien": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+     "source": "aljazeera.com",
+     "jour": "2026-12-20",
+     "classe": "treve_refusee_ou_rompue"
+    },
+    {
+     "titre": "Hamas calls on mediators to act as ceasefire violations increase under Eisenkot",
+     "lien": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-calls-mediators-act-ceasefire-violations-increase-under-eisenkot",
+     "source": "middleeasteye.net",
+     "jour": "2026-12-21",
+     "classe": "sans_rapport"
+    },
+    {
+     "titre": "Gaza's hollow truce",
+     "lien": "https://tribune.com.pk/story/2646562/gazas-hollow-truce",
+     "source": "tribune.com.pk",
+     "jour": "2026-12-20",
+     "classe": "sans_rapport"
     }
    ]
   },
   {
    "guerre": "israel_iran",
-   "jour": "2026-12-20",
+   "jour": "2026-12-21",
    "sources": {
     "puits": {
-     "n": 3
+     "n": 4
     }
    },
    "statut": "ecartee_par_le_garde_fou",
@@ -157,6 +171,13 @@
      "source": "latimes.com",
      "jour": "2026-12-20",
      "classe": "sans_rapport"
+    },
+    {
+     "titre": "Five Palestinians are killed in Israeli shelling on areas of the Gaza Strip, in a violation of the ceasefire agreement signed in October 2025.",
+     "lien": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+     "source": "aljazeera.com",
+     "jour": "2026-12-20",
+     "classe": "treve_refusee_ou_rompue"
     }
    ]
   }
