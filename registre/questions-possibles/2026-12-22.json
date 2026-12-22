@@ -1,0 +1,5847 @@
+{
+ "date": "2026-12-22",
+ "calcule_le": "2026-12-22T04:34:05Z",
+ "preenregistrement": "preenregistrements/questions-possibles.md",
+ "comptes": {
+  "calendrier": 23,
+  "attention": 37,
+  "seuil": 19,
+  "induction": 1,
+  "frequence": 80,
+  "nouveaux_episodes": 13,
+  "series_suivies": 250,
+  "series_recentes": 201,
+  "liens_verifies": 9,
+  "questions_externes_connues": 3428
+ },
+ "possibles": [
+  {
+   "id": "moment:2027-01-01:2027 Manchester City Council election",
+   "mecanisme": "calendrier",
+   "nom": "2027 Manchester City Council election",
+   "mots": [
+    "Manchester"
+   ],
+   "pourquoi": "moment le 2027-01-01 ; en hausse ×2.42",
+   "jusquau": "2027-01-01",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Un événement marquant sur « 2027 Manchester City Council election » d'ici le 2027-01-01 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     2
+    ]
+   ],
+   "articles_17j": 258
+  },
+  {
+   "id": "moment:2027-01-01:2027 Taiwanese legislative by-elections",
+   "mecanisme": "calendrier",
+   "nom": "2027 Taiwanese legislative by-elections",
+   "mots": [
+    "Taiwanese"
+   ],
+   "pourquoi": "moment le 2027-01-01 ; en hausse ×2.41",
+   "jusquau": "2027-01-01",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Qui arrivera en tête le 2027-01-01 ?",
+    "Le sortant (ou son parti) gardera-t-il le pouvoir ?",
+    "La participation dépassera-t-elle un seuil ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 10
+  },
+  {
+   "id": "moment:2027-01-01:2027 Kyrgyz presidential election",
+   "mecanisme": "calendrier",
+   "nom": "2027 Kyrgyz presidential election",
+   "mots": [
+    "Kyrgyz"
+   ],
+   "pourquoi": "moment le 2027-01-01 ; en hausse ×2.14",
+   "jusquau": "2027-01-01",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Qui arrivera en tête le 2027-01-01 ?",
+    "Le sortant (ou son parti) gardera-t-il le pouvoir ?",
+    "La participation dépassera-t-elle un seuil ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 13
+  },
+  {
+   "id": "theme:arctique:groenland",
+   "mecanisme": "attention",
+   "nom": "Groenland",
+   "mots": [
+    "Groenland"
+   ],
+   "pourquoi": "en hausse ×43.38",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Groenland » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 10
+  },
+  {
+   "id": "entite:7427",
+   "mecanisme": "attention",
+   "nom": "Joaquin Duato",
+   "mots": [
+    "Joaquin Duato",
+    "Johnson & Johnson"
+   ],
+   "pourquoi": "en hausse ×7.23",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Joaquin Duato quittera-t-il (elle) son poste d'ici 30 jours ?",
+    "Joaquin Duato rencontrera-t-il (elle) tel dirigeant ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 5
+  },
+  {
+   "id": "theme:minerais-critiques:controles_export",
+   "mecanisme": "attention",
+   "nom": "Contrôles à l'exportation (terres rares, graphite, matériaux de batteries)",
+   "mots": [
+    "contrôles à l'exportation",
+    "export controls",
+    "Exportkontrollen",
+    "gallium",
+    "germanium"
+   ],
+   "pourquoi": "en hausse ×6.96",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Contrôles à l'exportation (terres rares, graphite, matériaux de batteries) » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "decision",
+     1
+    ],
+    [
+     "evenement",
+     1
+    ]
+   ],
+   "articles_17j": 46
+  },
+  {
+   "id": "theme:minerais-critiques:terres_rares_uranium",
+   "mecanisme": "attention",
+   "nom": "Terres rares et uranium",
+   "mots": [
+    "terres rares",
+    "Seltene Erden",
+    "Kazatomprom",
+    "MP Materials",
+    "Lynas",
+    "Greenland",
+    "Rare Earth",
+    "REE"
+   ],
+   "pourquoi": "en hausse ×5.75",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Terres rares et uranium » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     1
+    ]
+   ],
+   "articles_17j": 58
+  },
+  {
+   "id": "theme:non-proliferation:conseil_securite",
+   "mecanisme": "attention",
+   "nom": "Conseil de sécurité",
+   "mots": [
+    "Security Council resolution",
+    "résolution du Conseil de sécurité",
+    "Sicherheitsrat"
+   ],
+   "pourquoi": "en hausse ×4.82",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Conseil de sécurité » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 6
+  },
+  {
+   "id": "theme:crime-organise:traite",
+   "mecanisme": "attention",
+   "nom": "Traite des êtres humains",
+   "mots": [
+    "traite des êtres humains",
+    "human trafficking",
+    "Menschenhandel",
+    "passeurs",
+    "people smugglers",
+    "Schleuser",
+    "kidnapping"
+   ],
+   "pourquoi": "en hausse ×4.18",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Traite des êtres humains » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 30
+  },
+  {
+   "id": "theme:humain:reciprocite",
+   "mecanisme": "attention",
+   "nom": "Parentèle et réciprocité (proximité de sang, donnant-donnant, réputation)",
+   "mots": [
+    "Parentèle",
+    "réciprocité",
+    "proximité de sang",
+    "donnant-donnant",
+    "réputation"
+   ],
+   "pourquoi": "en hausse ×4.13",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Parentèle et réciprocité (proximité de sang, donnant-donnant, réputation) » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 14
+  },
+  {
+   "id": "theme:sciences-techniques:sorties_modeles",
+   "mecanisme": "attention",
+   "nom": "Sorties des modèles de pointe (quand un modèle annoncé devient public)",
+   "mots": [
+    "OpenAI",
+    "openai.com",
+    "Anthropic Public Benefit Corporation",
+    "DeepMind",
+    "DeepMind Technologies",
+    "DeepMind Technologies Limited",
+    "DeepMind Technologies Limited (London)",
+    "deepmind.com"
+   ],
+   "pourquoi": "en hausse ×4.11",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Sorties des modèles de pointe (quand un modèle annoncé devient public) » d'ici le 2027-01-21 ?",
+    "Quand, où ou qui, pour « Sorties des modèles de pointe (quand un modèle annoncé devient public) », d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     19
+    ],
+    [
+     "lieu_date",
+     3
+    ],
+    [
+     "seuil",
+     2
+    ]
+   ],
+   "articles_17j": 314
+  },
+  {
+   "id": "theme:corps-humain:vieillissement",
+   "mecanisme": "attention",
+   "nom": "Vieillissement et espérance de vie",
+   "mots": [
+    "vieillissement",
+    "ageing population",
+    "Pflegenotstand",
+    "dépendance des personnes âgées",
+    "Falls, Older Adults",
+    "Long-term Care",
+    "Memory Loss",
+    "Nursing Homes & Assisted Living Facilities"
+   ],
+   "pourquoi": "en hausse ×3.86",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Vieillissement et espérance de vie » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 9
+  },
+  {
+   "id": "theme:securite-europeenne:menace",
+   "mecanisme": "attention",
+   "nom": "Menace perçue (Russie)",
+   "mots": [
+    "Hybride Kriegsführung",
+    "Hybrider Krieg",
+    "Geheimdienst",
+    "Spionage"
+   ],
+   "pourquoi": "en hausse ×3.62",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Menace perçue (Russie) » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 8
+  },
+  {
+   "id": "theme:russie-ukraine:atomique",
+   "mecanisme": "attention",
+   "nom": "Centrales nucléaires et sûreté (niveau institutionnel)",
+   "mots": [
+    "A.I.E.A",
+    "AEIA",
+    "Agence internationale de l'energie atomique",
+    "Agence internationale de l'énergie atomique",
+    "Agence internationale pour l'Énergie atomique",
+    "Agence internationale à l'énergie atomique",
+    "AIEA",
+    "IAEA"
+   ],
+   "pourquoi": "en hausse ×3.48",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Centrales nucléaires et sûreté (niveau institutionnel) » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 52
+  },
+  {
+   "id": "theme:nucleaire-radiologique:surete",
+   "mecanisme": "attention",
+   "nom": "Sûreté et sécurité (régulateurs, AIEA)",
+   "mots": [
+    "A.I.E.A",
+    "AEIA",
+    "Agence internationale de l'energie atomique",
+    "Agence internationale de l'énergie atomique",
+    "Agence internationale pour l'Énergie atomique",
+    "Agence internationale à l'énergie atomique",
+    "AIEA",
+    "IAEA"
+   ],
+   "pourquoi": "en hausse ×3.48",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Sûreté et sécurité (régulateurs, AIEA) » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 52
+  },
+  {
+   "id": "theme:iran-nucleaire:verification",
+   "mecanisme": "attention",
+   "nom": "Vérification et inspections",
+   "mots": [
+    "A.I.E.A",
+    "AEIA",
+    "Agence internationale de l'energie atomique",
+    "Agence internationale de l'énergie atomique",
+    "Agence internationale pour l'Énergie atomique",
+    "Agence internationale à l'énergie atomique",
+    "AIEA",
+    "IAEA"
+   ],
+   "pourquoi": "en hausse ×3.48",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Vérification et inspections » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 52
+  },
+  {
+   "id": "entite:7370",
+   "mecanisme": "attention",
+   "nom": "Lisa Su",
+   "mots": [
+    "Lisa Su",
+    "AMD"
+   ],
+   "pourquoi": "en hausse ×3.37",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Lisa Su » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     3
+    ]
+   ],
+   "articles_17j": 34
+  },
+  {
+   "id": "theme:guerre-levant:liban",
+   "mecanisme": "attention",
+   "nom": "Liban",
+   "mots": [
+    "Hesbollah",
+    "Hezbollah",
+    "Hizballah",
+    "Hizbollah",
+    "Hizbullah",
+    "Lebanese Hezbollah",
+    "Lebanese Hizbullah",
+    "Parti de Dieu"
+   ],
+   "pourquoi": "en hausse ×3.33",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Liban » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     1
+    ]
+   ],
+   "articles_17j": 203
+  },
+  {
+   "id": "theme:competitions-culture:classements_force",
+   "mecanisme": "attention",
+   "nom": "Classements de force et têtes de série",
+   "mots": [
+    "EPL"
+   ],
+   "pourquoi": "en hausse ×3.21",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Classements de force et têtes de série » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     9
+    ]
+   ],
+   "articles_17j": 26
+  },
+  {
+   "id": "theme:liban-institutions:gouvernement",
+   "mecanisme": "attention",
+   "nom": "Conseil des ministres",
+   "mots": [
+    "Liban"
+   ],
+   "pourquoi": "en hausse ×3.21",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Conseil des ministres » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 102
+  },
+  {
+   "id": "theme:soleil-espace:meteorites",
+   "mecanisme": "attention",
+   "nom": "Météorites et objets géocroiseurs (rare)",
+   "mots": [
+    "fireball",
+    "bolide",
+    "meteor",
+    "météore",
+    "meteorite"
+   ],
+   "pourquoi": "en hausse ×3.13",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Météorites et objets géocroiseurs (rare) » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 33
+  },
+  {
+   "id": "theme:relief-et-montagnes:cotes_detroits",
+   "mecanisme": "attention",
+   "nom": "Côtes et détroits",
+   "mots": [
+    "Côtes",
+    "détroits"
+   ],
+   "pourquoi": "en hausse ×3.01",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Côtes et détroits » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "election",
+     1
+    ]
+   ],
+   "articles_17j": 13
+  },
+  {
+   "id": "theme:reseaux-humains:cascades",
+   "mecanisme": "attention",
+   "nom": "Cascades d'influence",
+   "mots": [
+    "devenu viral",
+    "went viral",
+    "effet boule de neige"
+   ],
+   "pourquoi": "en hausse ×2.89",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Cascades d'influence » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 8
+  },
+  {
+   "id": "theme:ormuz:riverains",
+   "mecanisme": "attention",
+   "nom": "États riverains",
+   "mots": [
+    "le Sultanat d’Oman",
+    "OMA",
+    "Oman",
+    "Sultanat d’Oman",
+    "Sultanate of Oman"
+   ],
+   "pourquoi": "en hausse ×2.89",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « États riverains » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 34
+  },
+  {
+   "id": "theme:non-proliferation:aiea",
+   "mecanisme": "attention",
+   "nom": "AIEA, garanties et inspections",
+   "mots": [
+    "AIEA",
+    "garanties",
+    "inspections"
+   ],
+   "pourquoi": "en hausse ×2.81",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « AIEA, garanties et inspections » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 38
+  },
+  {
+   "id": "theme:politique-interieure:gouvernement",
+   "mecanisme": "attention",
+   "nom": "Gouvernement et administration",
+   "mots": [
+    "Behörden",
+    "Brosius-Gersdorf",
+    "Bundesinnenministerium",
+    "Bundeskanzler",
+    "Bundesregierung",
+    "Bundeswirtschaftministerium",
+    "Föderalismus",
+    "department of finance"
+   ],
+   "pourquoi": "en hausse ×2.81",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Gouvernement et administration » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "lieu_date",
+     1
+    ]
+   ],
+   "articles_17j": 19
+  },
+  {
+   "id": "theme:croyances-religions:bouddhisme",
+   "mecanisme": "attention",
+   "nom": "Bouddhisme",
+   "mots": [
+    "bouddhisme",
+    "Buddhism",
+    "Buddhismus",
+    "dalaï-lama",
+    "Dalai Lama",
+    "moines bouddhistes",
+    "South Asian Buddhism",
+    "South-East Asian Buddhism"
+   ],
+   "pourquoi": "en hausse ×2.75",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Bouddhisme » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 44
+  },
+  {
+   "id": "theme:medias-diffusion:createurs",
+   "mecanisme": "attention",
+   "nom": "Créateurs et influenceurs",
+   "mots": [
+    "influenceur",
+    "influencer",
+    "Influencer",
+    "youtubeur",
+    "YouTuber"
+   ],
+   "pourquoi": "en hausse ×2.73",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Créateurs et influenceurs » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 83
+  },
+  {
+   "id": "theme:alimentation-mondiale:cultures",
+   "mecanisme": "attention",
+   "nom": "Cultures et récoltes",
+   "mots": [
+    "Food and farming",
+    "bauernproteste",
+    "heat stress",
+    "crop yields",
+    "soybeans",
+    "cotton"
+   ],
+   "pourquoi": "en hausse ×2.6",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Cultures et récoltes » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     1
+    ]
+   ],
+   "articles_17j": 21
+  },
+  {
+   "id": "theme:politique-americaine:poursuites_personnalites",
+   "mecanisme": "attention",
+   "nom": "Poursuites, arrestations et inculpations de personnalités",
+   "mots": [
+    "Poursuites",
+    "arrestations",
+    "inculpations de personnalités"
+   ],
+   "pourquoi": "en hausse ×2.6",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Poursuites, arrestations et inculpations de personnalités » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 20
+  },
+  {
+   "id": "theme:minerais-critiques:batteries",
+   "mecanisme": "attention",
+   "nom": "Métaux des batteries (lithium, cobalt, nickel, graphite)",
+   "mots": [
+    "batteries lithium-ion",
+    "lithium-ion batteries",
+    "CATL",
+    "gigafactory",
+    "Batteriefabrik",
+    "Cornish Lithium",
+    "MAGNESIUM & LITHIUM",
+    "manganese"
+   ],
+   "pourquoi": "en hausse ×2.41",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Métaux des batteries (lithium, cobalt, nickel, graphite) » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 9
+  },
+  {
+   "id": "theme:soleil-espace:gps",
+   "mecanisme": "attention",
+   "nom": "Navigation par satellite (GPS)",
+   "mots": [
+    "Navigation par satellite",
+    "GPS"
+   ],
+   "pourquoi": "en hausse ×2.41",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Navigation par satellite (GPS) » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 15
+  },
+  {
+   "id": "theme:psyche:solitude_lien",
+   "mecanisme": "attention",
+   "nom": "Solitude et lien social",
+   "mots": [
+    "solitude",
+    "loneliness",
+    "Einsamkeit",
+    "isolement social",
+    "social isolation"
+   ],
+   "pourquoi": "en hausse ×2.41",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Solitude et lien social » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 15
+  },
+  {
+   "id": "entite:7674",
+   "mecanisme": "attention",
+   "nom": "Michelle Johnston Holthaus",
+   "mots": [
+    "Michelle Johnston Holthaus",
+    "Johnston Holthaus",
+    "Holthaus",
+    "Intel"
+   ],
+   "pourquoi": "en hausse ×2.33",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Michelle Johnston Holthaus » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     2
+    ]
+   ],
+   "articles_17j": 46
+  },
+  {
+   "id": "theme:corps-humain:maladies_chroniques",
+   "mecanisme": "attention",
+   "nom": "Maladies non transmissibles (cœur et vaisseaux, cancers, diabète, poumons)",
+   "mots": [
+    "Krebs",
+    "Mammografie",
+    "HIV-Aids and STDs",
+    "Alcohol",
+    "Alcohol Dependence",
+    "Alcohol Screening and Brief Intervention",
+    "Alzheimer's Disease",
+    "Arthritis"
+   ],
+   "pourquoi": "en hausse ×2.3",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Maladies non transmissibles (cœur et vaisseaux, cancers, diabète, poumons) » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 66
+  },
+  {
+   "id": "theme:eau-moyen-orient:etats_riverains",
+   "mecanisme": "attention",
+   "nom": "États d'amont et d'aval",
+   "mots": [
+    "al-‘Irāq",
+    "Irak",
+    "Iraq",
+    "Republic of Iraq",
+    "République d’Irak",
+    "la République de Turquie",
+    "Republic of Turkey",
+    "Republic of Türkiye"
+   ],
+   "pourquoi": "en hausse ×2.27",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « États d'amont et d'aval » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 105
+  },
+  {
+   "id": "theme:eau-douce-potable:stress",
+   "mecanisme": "attention",
+   "nom": "Stress hydrique (eau prélevée rapportée à l'eau disponible)",
+   "mots": [
+    "stress hydrique",
+    "water stress",
+    "Wasserknappheit",
+    "pénurie d'eau",
+    "water shortage",
+    "water crisis",
+    "water restrictions"
+   ],
+   "pourquoi": "en hausse ×2.25",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Stress hydrique (eau prélevée rapportée à l'eau disponible) » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 22
+  },
+  {
+   "id": "theme:cycles-biogeochimiques:soufre",
+   "mecanisme": "attention",
+   "nom": "Soufre (volcans, combustion, pluies acides)",
+   "mots": [
+    "Soufre",
+    "volcans",
+    "combustion",
+    "pluies acides"
+   ],
+   "pourquoi": "en hausse ×2.14",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Soufre (volcans, combustion, pluies acides) » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 13
+  },
+  {
+   "id": "theme:frontieres:blocs",
+   "mecanisme": "attention",
+   "nom": "Blocs idéologiques et alliances",
+   "mots": [
+    "BRICS",
+    "Sud global",
+    "Global South",
+    "Globaler Süden"
+   ],
+   "pourquoi": "en hausse ×2.07",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Blocs idéologiques et alliances » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 20
+  },
+  {
+   "id": "theme:humain:controle_percu",
+   "mecanisme": "attention",
+   "nom": "Contrôle perçu (pouvoir le faire : ressources, obstacles, risque encouru)",
+   "mots": [
+    "Contrôle perçu",
+    "obstacles",
+    "risque encouru"
+   ],
+   "pourquoi": "en hausse ×2.07",
+   "jusquau": "",
+   "compartiment": null,
+   "famille": "",
+   "source_resolution": "à trouver",
+   "tournures": [
+    "Un événement marquant sur « Contrôle perçu (pouvoir le faire : ressources, obstacles, risque encouru) » d'ici 30 jours ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 11
+  },
+  {
+   "id": "moment:2026-12-27:2026 Serbian presidential election",
+   "mecanisme": "calendrier",
+   "nom": "2026 Serbian presidential election",
+   "mots": [
+    "Serbian"
+   ],
+   "pourquoi": "moment le 2026-12-27",
+   "jusquau": "2026-12-27",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Un événement marquant sur « 2026 Serbian presidential election » d'ici le 2026-12-27 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     1
+    ],
+    [
+     "election",
+     1
+    ]
+   ],
+   "articles_17j": 91
+  },
+  {
+   "id": "moment:2026-12-27:profits_industriels",
+   "mecanisme": "calendrier",
+   "nom": "profits_industriels",
+   "mots": [
+    "China"
+   ],
+   "pourquoi": "moment le 2026-12-27",
+   "jusquau": "2026-12-27",
+   "compartiment": null,
+   "famille": "Statistique publiée",
+   "source_resolution": "publication de l'organisme statistique, série FRED quand elle existe (https://fred.stlouisfed.org ; https://www.stats.gov.cn/english/ ; https://www.bls.gov/schedule/ ; https://ec.europa.eu/eurostat/news/release-calendar)",
+   "tournures": [
+    "Un événement marquant sur « profits_industriels » d'ici le 2026-12-27 ?",
+    "La décision attendue sur « profits_industriels » ira-t-elle dans le sens d'un durcissement d'ici le 2026-12-27 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     7
+    ],
+    [
+     "decision",
+     3
+    ],
+    [
+     "accord",
+     1
+    ]
+   ],
+   "articles_17j": 1128
+  },
+  {
+   "id": "moment:2026-12-31:Next Fijian general election",
+   "mecanisme": "calendrier",
+   "nom": "Next Fijian general election",
+   "mots": [
+    "Fijian"
+   ],
+   "pourquoi": "moment le 2026-12-31",
+   "jusquau": "2026-12-31",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Qui arrivera en tête le 2026-12-31 ?",
+    "Le sortant (ou son parti) gardera-t-il le pouvoir ?",
+    "La participation dépassera-t-elle un seuil ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 1
+  },
+  {
+   "id": "moment:2026-12-31:pmi",
+   "mecanisme": "calendrier",
+   "nom": "pmi",
+   "mots": [
+    "China"
+   ],
+   "pourquoi": "moment le 2026-12-31",
+   "jusquau": "2026-12-31",
+   "compartiment": null,
+   "famille": "Statistique publiée",
+   "source_resolution": "publication de l'organisme statistique, série FRED quand elle existe (https://fred.stlouisfed.org ; https://www.stats.gov.cn/english/ ; https://www.bls.gov/schedule/ ; https://ec.europa.eu/eurostat/news/release-calendar)",
+   "tournures": [
+    "Un événement marquant sur « pmi » d'ici le 2026-12-31 ?",
+    "La décision attendue sur « pmi » ira-t-elle dans le sens d'un durcissement d'ici le 2026-12-31 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     7
+    ],
+    [
+     "decision",
+     3
+    ],
+    [
+     "accord",
+     1
+    ]
+   ],
+   "articles_17j": 1128
+  },
+  {
+   "id": "moment:2027-01-01:2027 Albanian presidential election",
+   "mecanisme": "calendrier",
+   "nom": "2027 Albanian presidential election",
+   "mots": [
+    "Albanian"
+   ],
+   "pourquoi": "moment le 2027-01-01",
+   "jusquau": "2027-01-01",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Un événement marquant sur « 2027 Albanian presidential election » d'ici le 2027-01-01 ?"
+   ],
+   "formes_apprises": [
+    [
+     "election",
+     1
+    ]
+   ],
+   "articles_17j": 4
+  },
+  {
+   "id": "moment:2027-01-01:2027 Angolan general election",
+   "mecanisme": "calendrier",
+   "nom": "2027 Angolan general election",
+   "mots": [
+    "Angolan"
+   ],
+   "pourquoi": "moment le 2027-01-01",
+   "jusquau": "2027-01-01",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Qui arrivera en tête le 2027-01-01 ?",
+    "Le sortant (ou son parti) gardera-t-il le pouvoir ?",
+    "La participation dépassera-t-elle un seuil ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 0
+  },
+  {
+   "id": "moment:2027-01-01:2027 Angolan parliamentary election",
+   "mecanisme": "calendrier",
+   "nom": "2027 Angolan parliamentary election",
+   "mots": [
+    "Angolan"
+   ],
+   "pourquoi": "moment le 2027-01-01",
+   "jusquau": "2027-01-01",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Qui arrivera en tête le 2027-01-01 ?",
+    "Le sortant (ou son parti) gardera-t-il le pouvoir ?",
+    "La participation dépassera-t-elle un seuil ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 0
+  },
+  {
+   "id": "moment:2027-01-01:2027 Angolan presidential election",
+   "mecanisme": "calendrier",
+   "nom": "2027 Angolan presidential election",
+   "mots": [
+    "Angolan"
+   ],
+   "pourquoi": "moment le 2027-01-01",
+   "jusquau": "2027-01-01",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Qui arrivera en tête le 2027-01-01 ?",
+    "Le sortant (ou son parti) gardera-t-il le pouvoir ?",
+    "La participation dépassera-t-elle un seuil ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 0
+  },
+  {
+   "id": "moment:2027-01-01:2027 Barbadian parliamentary election",
+   "mecanisme": "calendrier",
+   "nom": "2027 Barbadian parliamentary election",
+   "mots": [
+    "Barbadian"
+   ],
+   "pourquoi": "moment le 2027-01-01",
+   "jusquau": "2027-01-01",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Qui arrivera en tête le 2027-01-01 ?",
+    "Le sortant (ou son parti) gardera-t-il le pouvoir ?",
+    "La participation dépassera-t-elle un seuil ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 0
+  },
+  {
+   "id": "moment:2027-01-01:2027 Colombian regional and municipal elections",
+   "mecanisme": "calendrier",
+   "nom": "2027 Colombian regional and municipal elections",
+   "mots": [
+    "Colombian"
+   ],
+   "pourquoi": "moment le 2027-01-01",
+   "jusquau": "2027-01-01",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Qui arrivera en tête le 2027-01-01 ?",
+    "Le sortant (ou son parti) gardera-t-il le pouvoir ?",
+    "La participation dépassera-t-elle un seuil ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 18
+  },
+  {
+   "id": "moment:2027-01-01:2027 East Timorese presidential election",
+   "mecanisme": "calendrier",
+   "nom": "2027 East Timorese presidential election",
+   "mots": [
+    "Timorese"
+   ],
+   "pourquoi": "moment le 2027-01-01",
+   "jusquau": "2027-01-01",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Qui arrivera en tête le 2027-01-01 ?",
+    "Le sortant (ou son parti) gardera-t-il le pouvoir ?",
+    "La participation dépassera-t-elle un seuil ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 0
+  },
+  {
+   "id": "moment:2027-01-01:2027 Gambian parliamentary election",
+   "mecanisme": "calendrier",
+   "nom": "2027 Gambian parliamentary election",
+   "mots": [
+    "Gambian"
+   ],
+   "pourquoi": "moment le 2027-01-01",
+   "jusquau": "2027-01-01",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Qui arrivera en tête le 2027-01-01 ?",
+    "Le sortant (ou son parti) gardera-t-il le pouvoir ?",
+    "La participation dépassera-t-elle un seuil ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 3
+  },
+  {
+   "id": "moment:2027-01-01:2027 Guatemalan legislative election",
+   "mecanisme": "calendrier",
+   "nom": "2027 Guatemalan legislative election",
+   "mots": [
+    "Guatemalan"
+   ],
+   "pourquoi": "moment le 2027-01-01",
+   "jusquau": "2027-01-01",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Qui arrivera en tête le 2027-01-01 ?",
+    "Le sortant (ou son parti) gardera-t-il le pouvoir ?",
+    "La participation dépassera-t-elle un seuil ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 0
+  },
+  {
+   "id": "moment:2027-01-01:2027 Kenyan presidential election",
+   "mecanisme": "calendrier",
+   "nom": "2027 Kenyan presidential election",
+   "mots": [
+    "Kenyan"
+   ],
+   "pourquoi": "moment le 2027-01-01",
+   "jusquau": "2027-01-01",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Qui arrivera en tête le 2027-01-01 ?",
+    "Le sortant (ou son parti) gardera-t-il le pouvoir ?",
+    "La participation dépassera-t-elle un seuil ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 15
+  },
+  {
+   "id": "moment:2027-01-01:2027 Maltese general election",
+   "mecanisme": "calendrier",
+   "nom": "2027 Maltese general election",
+   "mots": [
+    "Maltese"
+   ],
+   "pourquoi": "moment le 2027-01-01",
+   "jusquau": "2027-01-01",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Qui arrivera en tête le 2027-01-01 ?",
+    "Le sortant (ou son parti) gardera-t-il le pouvoir ?",
+    "La participation dépassera-t-elle un seuil ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 1
+  },
+  {
+   "id": "moment:2027-01-01:2027 Nicaraguan presidential election",
+   "mecanisme": "calendrier",
+   "nom": "2027 Nicaraguan presidential election",
+   "mots": [
+    "Nicaraguan"
+   ],
+   "pourquoi": "moment le 2027-01-01",
+   "jusquau": "2027-01-01",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Qui arrivera en tête le 2027-01-01 ?",
+    "Le sortant (ou son parti) gardera-t-il le pouvoir ?",
+    "La participation dépassera-t-elle un seuil ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 0
+  },
+  {
+   "id": "moment:2027-01-01:2027 Papua New Guinean general election",
+   "mecanisme": "calendrier",
+   "nom": "2027 Papua New Guinean general election",
+   "mots": [
+    "Papua",
+    "Guinean"
+   ],
+   "pourquoi": "moment le 2027-01-01",
+   "jusquau": "2027-01-01",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Qui arrivera en tête le 2027-01-01 ?",
+    "Le sortant (ou son parti) gardera-t-il le pouvoir ?",
+    "La participation dépassera-t-elle un seuil ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 30
+  },
+  {
+   "id": "moment:2027-01-01:2027 Salvadoran presidential election",
+   "mecanisme": "calendrier",
+   "nom": "2027 Salvadoran presidential election",
+   "mots": [
+    "Salvadoran"
+   ],
+   "pourquoi": "moment le 2027-01-01",
+   "jusquau": "2027-01-01",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Un événement marquant sur « 2027 Salvadoran presidential election » d'ici le 2027-01-01 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     1
+    ]
+   ],
+   "articles_17j": 1
+  },
+  {
+   "id": "moment:2027-01-01:2027 Serbian presidential election",
+   "mecanisme": "calendrier",
+   "nom": "2027 Serbian presidential election",
+   "mots": [
+    "Serbian"
+   ],
+   "pourquoi": "moment le 2027-01-01",
+   "jusquau": "2027-01-01",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Un événement marquant sur « 2027 Serbian presidential election » d'ici le 2027-01-01 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     1
+    ],
+    [
+     "election",
+     1
+    ]
+   ],
+   "articles_17j": 91
+  },
+  {
+   "id": "moment:2027-01-01:2027 Slovenian presidential election",
+   "mecanisme": "calendrier",
+   "nom": "2027 Slovenian presidential election",
+   "mots": [
+    "Slovenian"
+   ],
+   "pourquoi": "moment le 2027-01-01",
+   "jusquau": "2027-01-01",
+   "compartiment": null,
+   "famille": "Élection",
+   "source_resolution": "résultats officiels de la commission électorale ; à défaut la page Wikipédia de l'élection (https://www.wikidata.org)",
+   "tournures": [
+    "Qui arrivera en tête le 2027-01-01 ?",
+    "Le sortant (ou son parti) gardera-t-il le pouvoir ?",
+    "La participation dépassera-t-elle un seuil ?"
+   ],
+   "formes_apprises": [],
+   "articles_17j": 3
+  },
+  {
+   "id": "seuil:calendriers-echeances:marches",
+   "mecanisme": "seuil",
+   "nom": "Marchés et calendrier",
+   "mots": [
+    "futures",
+    "maturity",
+    "expiration",
+    "settlement",
+    "contract"
+   ],
+   "pourquoi": "fred:DFF : saut z +2.76",
+   "jusquau": "2027-01-21",
+   "compartiment": "calendriers-echeances:marches",
+   "serie": {
+    "adaptateur": "fred:DFF",
+    "pas": "semaine",
+    "dernier": "2026-12-18",
+    "valeur": 4.14,
+    "z": 2.76,
+    "extreme": null
+   },
+   "episode": "calendriers-echeances:marches@2026-12-18",
+   "nouveau": true,
+   "pas": "semaine",
+   "tournures": [
+    "« Marchés et calendrier » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     1
+    ],
+    [
+     "seuil",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "taux directeur effectif de la Réserve fédérale (FRED)",
+      "adaptateur": "fred:DFF"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 333
+  },
+  {
+   "id": "seuil:crises-bancaires:regulateurs",
+   "mecanisme": "seuil",
+   "nom": "Régulateurs et prêteurs en dernier ressort",
+   "mots": [
+    "Federal Reserve",
+    "ECB",
+    "bailout",
+    "receivership",
+    "stress test"
+   ],
+   "pourquoi": "fred:DFF : saut z +2.76",
+   "jusquau": "2027-01-21",
+   "compartiment": "crises-bancaires:regulateurs",
+   "serie": {
+    "adaptateur": "fred:DFF",
+    "pas": "semaine",
+    "dernier": "2026-12-18",
+    "valeur": 4.14,
+    "z": 2.76,
+    "extreme": null
+   },
+   "episode": "crises-bancaires:regulateurs@2026-12-18",
+   "nouveau": true,
+   "pas": "semaine",
+   "tournures": [
+    "« Régulateurs et prêteurs en dernier ressort » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [],
+   "puits": {
+    "series": [
+     {
+      "source": "taux effectif de la Réserve fédérale (FRED)",
+      "adaptateur": "fred:DFF"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 95
+  },
+  {
+   "id": "seuil:inflation-mondiale:banques_centrales",
+   "mecanisme": "seuil",
+   "nom": "Banques centrales",
+   "mots": [
+    "Federal-Reserve",
+    "ECB",
+    "interest-rates",
+    "rate-cut",
+    "quantitative-tightening"
+   ],
+   "pourquoi": "fred:DFF : saut z +2.76",
+   "jusquau": "2027-01-21",
+   "compartiment": "inflation-mondiale:banques_centrales",
+   "serie": {
+    "adaptateur": "fred:DFF",
+    "pas": "semaine",
+    "dernier": "2026-12-18",
+    "valeur": 4.14,
+    "z": 2.76,
+    "extreme": null
+   },
+   "episode": "inflation-mondiale:banques_centrales@2026-12-18",
+   "nouveau": true,
+   "pas": "semaine",
+   "tournures": [
+    "« Banques centrales » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [],
+   "puits": {
+    "series": [
+     {
+      "source": "taux effectif de la Réserve fédérale (FRED)",
+      "adaptateur": "fred:DFF"
+     },
+     {
+      "source": "taux de dépôt de la BCE (FRED)",
+      "adaptateur": "fred:ECBDFR"
+     },
+     {
+      "source": "borne haute de la fourchette cible de la Fed (FRED DFEDTARU)",
+      "adaptateur": "fred:DFEDTARU"
+     }
+    ],
+    "catalogue": [
+     "cours_officiel"
+    ]
+   },
+   "articles_17j": 139
+  },
+  {
+   "id": "seuil:monnaie-pouvoir:banques_centrales_puissance",
+   "mecanisme": "seuil",
+   "nom": "Banques centrales comme acteurs de puissance",
+   "mots": [
+    "FED",
+    "ECB",
+    "PBOC",
+    "SWIFT",
+    "Sanctions"
+   ],
+   "pourquoi": "fred:DFF : saut z +2.76",
+   "jusquau": "2027-01-21",
+   "compartiment": "monnaie-pouvoir:banques_centrales_puissance",
+   "serie": {
+    "adaptateur": "fred:DFF",
+    "pas": "semaine",
+    "dernier": "2026-12-18",
+    "valeur": 4.14,
+    "z": 2.76,
+    "extreme": null
+   },
+   "episode": "monnaie-pouvoir:banques_centrales_puissance@2026-12-18",
+   "nouveau": true,
+   "pas": "semaine",
+   "tournures": [
+    "Un événement marquant sur « Banques centrales comme acteurs de puissance » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     5
+    ],
+    [
+     "seuil",
+     1
+    ],
+    [
+     "compte",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "taux directeur effectif de la Réserve fédérale (FRED DFF) ; complété le 2026-11-24 (carte blanche de l’auteur, 20 h 48)",
+      "adaptateur": "fred:DFF"
+     }
+    ],
+    "catalogue": [
+     "cours_officiel"
+    ]
+   },
+   "articles_17j": 617
+  },
+  {
+   "id": "seuil:politique-americaine:reserve_federale",
+   "mecanisme": "seuil",
+   "nom": "Réserve fédérale (institution)",
+   "mots": [
+    "Federal",
+    "Reserve",
+    "interest",
+    "monetary",
+    "policy",
+    "USA"
+   ],
+   "pourquoi": "fred:DFF : saut z +2.76",
+   "jusquau": "2027-01-21",
+   "compartiment": "politique-americaine:reserve_federale",
+   "serie": {
+    "adaptateur": "fred:DFF",
+    "pas": "semaine",
+    "dernier": "2026-12-18",
+    "valeur": 4.14,
+    "z": 2.76,
+    "extreme": null
+   },
+   "episode": "politique-americaine:reserve_federale@2026-12-18",
+   "nouveau": true,
+   "pas": "semaine",
+   "tournures": [
+    "Un événement marquant sur « Réserve fédérale (institution) » d'ici le 2027-01-21 ?",
+    "La décision attendue sur « Réserve fédérale (institution) » ira-t-elle dans le sens d'un durcissement d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     5
+    ],
+    [
+     "decision",
+     4
+    ],
+    [
+     "lieu_date",
+     3
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "taux effectif de la Réserve fédérale (FRED)",
+      "adaptateur": "fred:DFF"
+     },
+     {
+      "source": "pages vues de l'article Fed (relevées pour les bancs)",
+      "adaptateur": "wikipedia:Fed"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 1237
+  },
+  {
+   "id": "seuil:transport-maritime:securite",
+   "mecanisme": "seuil",
+   "nom": "Sécurité des routes",
+   "mots": [
+    "piracy",
+    "Houthi",
+    "hijacking",
+    "insurance",
+    "convoy"
+   ],
+   "pourquoi": "brouillage_gps:zone_golfe_ormuz : saut z -2.08",
+   "jusquau": "2027-01-21",
+   "compartiment": "transport-maritime:securite",
+   "serie": {
+    "adaptateur": "brouillage_gps:zone_golfe_ormuz",
+    "pas": "semaine",
+    "dernier": "2026-12-20",
+    "valeur": 4.0671,
+    "z": -2.08,
+    "extreme": null
+   },
+   "episode": "transport-maritime:securite@2026-12-20",
+   "nouveau": true,
+   "pas": "semaine",
+   "tournures": [
+    "« Sécurité des routes » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "part quotidienne des zones à navigation par satellite dégradée, golfe Persique et Ormuz (gpsjam.org, avions ADS-B, depui",
+      "adaptateur": "brouillage_gps:zone_golfe_ormuz"
+     },
+     {
+      "source": "part quotidienne des zones à navigation par satellite dégradée, mer Rouge (gpsjam.org, avions ADS-B, depuis 2022)",
+      "adaptateur": "brouillage_gps:zone_mer_rouge"
+     },
+     {
+      "source": "avions militaires visibles au-dessus des mers (adsb.fi)",
+      "adaptateur": "avions:mer"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 189
+  },
+  {
+   "id": "seuil:crises-bancaires:cryptomonnaies",
+   "mecanisme": "seuil",
+   "nom": "Cryptomonnaies et sociétés exposées",
+   "mots": [
+    "stablecoin",
+    "depeg",
+    "exchange",
+    "custody",
+    "liquidation"
+   ],
+   "pourquoi": "fred:CBBTCUSD : extrême de deux ans (bas)",
+   "jusquau": "2027-01-21",
+   "compartiment": "crises-bancaires:cryptomonnaies",
+   "serie": {
+    "adaptateur": "fred:CBBTCUSD",
+    "pas": "semaine",
+    "dernier": "2026-12-20",
+    "valeur": 45416.9329,
+    "z": -0.38,
+    "extreme": "bas"
+   },
+   "episode": "crises-bancaires:cryptomonnaies@2026-12-20",
+   "nouveau": true,
+   "pas": "semaine",
+   "tournures": [
+    "Un événement marquant sur « Cryptomonnaies et sociétés exposées » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     3
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "cours du bitcoin (Coinbase, via FRED)",
+      "adaptateur": "fred:CBBTCUSD"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 211
+  },
+  {
+   "id": "seuil:crises-bancaires:seuils_de_prix",
+   "mecanisme": "seuil",
+   "nom": "Seuils de prix (actions, indices, cryptomonnaies, taux, pétrole)",
+   "mots": [
+    "threshold",
+    "index",
+    "liquidation price",
+    "support level",
+    "circuit breaker"
+   ],
+   "pourquoi": "fred:CBBTCUSD : extrême de deux ans (bas)",
+   "jusquau": "2027-01-21",
+   "compartiment": "crises-bancaires:seuils_de_prix",
+   "serie": {
+    "adaptateur": "fred:CBBTCUSD",
+    "pas": "semaine",
+    "dernier": "2026-12-20",
+    "valeur": 45416.9329,
+    "z": -0.38,
+    "extreme": "bas"
+   },
+   "episode": "crises-bancaires:seuils_de_prix@2026-12-20",
+   "nouveau": true,
+   "pas": "semaine",
+   "tournures": [
+    "« Seuils de prix (actions, indices, cryptomonnaies, taux, pétrole) » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [],
+   "puits": {
+    "series": [
+     {
+      "source": "FRED (bitcoin, éther, Brent, S&P 500, Nasdaq, Dow Jones)",
+      "adaptateur": "fred:CBBTCUSD"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 95
+  },
+  {
+   "id": "seuil:monnaie-pouvoir:monnaies_numeriques",
+   "mecanisme": "seuil",
+   "nom": "Stablecoins et monnaies numériques",
+   "mots": [
+    "Stablecoin",
+    "CBDC",
+    "Tether",
+    "Bitcoin",
+    "FATF"
+   ],
+   "pourquoi": "fred:CBBTCUSD : extrême de deux ans (bas)",
+   "jusquau": "2027-01-21",
+   "compartiment": "monnaie-pouvoir:monnaies_numeriques",
+   "serie": {
+    "adaptateur": "fred:CBBTCUSD",
+    "pas": "semaine",
+    "dernier": "2026-12-20",
+    "valeur": 45416.9329,
+    "z": -0.38,
+    "extreme": "bas"
+   },
+   "episode": "monnaie-pouvoir:monnaies_numeriques@2026-12-20",
+   "nouveau": true,
+   "pas": "semaine",
+   "tournures": [
+    "« Stablecoins et monnaies numériques » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?",
+    "Un événement marquant sur « Stablecoins et monnaies numériques » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "seuil",
+     16
+    ],
+    [
+     "evenement",
+     4
+    ],
+    [
+     "depart",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "cours du bitcoin (Coinbase, FRED CBBTCUSD) ; complété le 2026-11-24 (carte blanche de l’auteur, 20 h 48)",
+      "adaptateur": "fred:CBBTCUSD"
+     },
+     {
+      "source": "cours de l’ether (Coinbase, FRED CBETHUSD) ; complété le 2026-11-24 (carte blanche de l’auteur, 20 h 48)",
+      "adaptateur": "fred:CBETHUSD"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 136
+  },
+  {
+   "id": "seuil:humain:risque_percu",
+   "mecanisme": "seuil",
+   "nom": "Risque perçu (poids donné aux probabilités, aux pertes et au cadre)",
+   "mots": [
+    "risk-perception",
+    "dread",
+    "probability",
+    "framing",
+    "hazard"
+   ],
+   "pourquoi": "fred:T10YIE : extrême de deux ans (bas)",
+   "jusquau": "2027-01-21",
+   "compartiment": "humain:risque_percu",
+   "serie": {
+    "adaptateur": "fred:T10YIE",
+    "pas": "semaine",
+    "dernier": "2026-12-18",
+    "valeur": 2.102,
+    "z": -0.37,
+    "extreme": "bas"
+   },
+   "episode": "humain:risque_percu@2026-12-18",
+   "nouveau": true,
+   "pas": "semaine",
+   "tournures": [
+    "« Risque perçu (poids donné aux probabilités, aux pertes et au cadre) » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [],
+   "puits": {
+    "series": [
+     {
+      "source": "anticipations d'inflation des ménages (Michigan) et des marchés (T10YIE) : la part du risque perçu qui se lit",
+      "adaptateur": "fred:T10YIE"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 27
+  },
+  {
+   "id": "seuil:inflation-mondiale:anticipations",
+   "mecanisme": "seuil",
+   "nom": "Anticipations d'inflation",
+   "mots": [
+    "inflation-expectation",
+    "CPI",
+    "central-bank",
+    "index",
+    "wage"
+   ],
+   "pourquoi": "fred:T10YIE : extrême de deux ans (bas)",
+   "jusquau": "2027-01-21",
+   "compartiment": "inflation-mondiale:anticipations",
+   "serie": {
+    "adaptateur": "fred:T10YIE",
+    "pas": "semaine",
+    "dernier": "2026-12-18",
+    "valeur": 2.102,
+    "z": -0.37,
+    "extreme": "bas"
+   },
+   "episode": "inflation-mondiale:anticipations@2026-12-18",
+   "nouveau": true,
+   "pas": "semaine",
+   "tournures": [
+    "Un événement marquant sur « Anticipations d'inflation » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     2
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "inflation anticipée à 10 ans (FRED)",
+      "adaptateur": "fred:T10YIE"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 169
+  },
+  {
+   "id": "seuil:humain:disponibilite",
+   "mecanisme": "seuil",
+   "nom": "Disponibilité (ce qui vient à l'esprit : récent, saillant, chargé d'émotion)",
+   "mots": [
+    "salience",
+    "vividness",
+    "heuristic",
+    "memory",
+    "recent"
+   ],
+   "pourquoi": "ouvert:attention_crise : extrême de deux ans (bas)",
+   "jusquau": "2027-01-21",
+   "compartiment": "humain:disponibilite",
+   "serie": {
+    "adaptateur": "ouvert:attention_crise",
+    "pas": "semaine",
+    "dernier": "2026-12-20",
+    "valeur": 3981.0,
+    "z": -0.06,
+    "extreme": "bas"
+   },
+   "episode": "humain:disponibilite@2026-12-20",
+   "nouveau": true,
+   "pas": "semaine",
+   "tournures": [
+    "« Disponibilité (ce qui vient à l'esprit : récent, saillant, chargé d'émotion) » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "pages vues Wikipédia d'une liste fixe de concepts de crise (guerre, manifestation, émeute, terrorisme, coup d'État, réce",
+      "adaptateur": "ouvert:attention_crise"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 307
+  },
+  {
+   "id": "seuil:information-cyber:cyber",
+   "mecanisme": "seuil",
+   "nom": "Cyberattaques (effets publics)",
+   "mots": [
+    "ransomware",
+    "DDoS",
+    "malware",
+    "APT",
+    "data-breach"
+   ],
+   "pourquoi": "cyber_kev : saut z +5.55 ; extrême de deux ans (haut)",
+   "jusquau": "2027-01-21",
+   "compartiment": "information-cyber:cyber",
+   "serie": {
+    "adaptateur": "cyber_kev",
+    "pas": "semaine",
+    "dernier": "2026-12-20",
+    "valeur": 5.2857,
+    "z": 5.55,
+    "extreme": "haut"
+   },
+   "episode": "information-cyber:cyber@2026-12-20",
+   "nouveau": false,
+   "pas": "semaine",
+   "tournures": [
+    "« Cyberattaques (effets publics) » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [],
+   "puits": {
+    "series": [
+     {
+      "source": "analyses d'URL suspectes soumises par jour (Webamon, offre gratuite ; comptes seulement)",
+      "adaptateur": "webamon:scans"
+     },
+     {
+      "source": "nouveaux domaines enregistrés par jour (Webamon ; matière première de l'hameçonnage)",
+      "adaptateur": "webamon:new_domains"
+     },
+     {
+      "source": "failles réellement exploitées ajoutées par jour (catalogue KEV de la CISA)",
+      "adaptateur": "cyber_kev"
+     },
+     {
+      "source": "failles exploitées par des rançongiciels ajoutées par jour (catalogue KEV de la CISA)",
+      "adaptateur": "cyber_kev:rancongiciel"
+     },
+     {
+      "source": "failles publiées par mois (NVD du NIST, API 2.0)",
+      "adaptateur": "cyber_nvd"
+     },
+     {
+      "source": "failles critiques publiées par mois (NVD du NIST ; note CVSS attribuée avec retard, derniers mois sous-comptés)",
+      "adaptateur": "cyber_nvd:critiques"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 100
+  },
+  {
+   "id": "seuil:energie-mondiale:decisions",
+   "mecanisme": "seuil",
+   "nom": "Décisions et conventions",
+   "mots": [
+    "OPEC",
+    "IEA",
+    "COP28",
+    "sanctions",
+    "embargo",
+    "Paris Agreement"
+   ],
+   "pourquoi": "sanctions:RU : saut z -5.37",
+   "jusquau": "2027-01-21",
+   "compartiment": "energie-mondiale:decisions",
+   "serie": {
+    "adaptateur": "sanctions:RU",
+    "pas": "mois",
+    "dernier": "2026-11-12",
+    "valeur": 11.0,
+    "z": -5.37,
+    "extreme": null
+   },
+   "episode": "energie-mondiale:decisions@2026-11-12",
+   "nouveau": false,
+   "pas": "mois",
+   "tournures": [
+    "« Décisions et conventions » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "decision",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "listes de sanctions visant la Russie",
+      "adaptateur": "sanctions:RU"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 307
+  },
+  {
+   "id": "seuil:securite-europeenne:menace",
+   "mecanisme": "seuil",
+   "nom": "Menace perçue (Russie)",
+   "mots": [
+    "Kremlin",
+    "NATO",
+    "Baltics",
+    "hybrid warfare",
+    "Kaliningrad"
+   ],
+   "pourquoi": "sanctions:RU : saut z -5.37",
+   "jusquau": "2027-01-21",
+   "compartiment": "securite-europeenne:menace",
+   "serie": {
+    "adaptateur": "sanctions:RU",
+    "pas": "mois",
+    "dernier": "2026-11-12",
+    "valeur": 11.0,
+    "z": -5.37,
+    "extreme": null
+   },
+   "episode": "securite-europeenne:menace@2026-11-12",
+   "nouveau": false,
+   "pas": "mois",
+   "tournures": [
+    "« Menace perçue (Russie) » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "sanctions visant la Russie",
+      "adaptateur": "sanctions:RU"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 411
+  },
+  {
+   "id": "seuil:alimentation-mondiale:importateurs",
+   "mecanisme": "seuil",
+   "nom": "Pays importateurs et ménages",
+   "mots": [
+    "food security",
+    "grain import",
+    "food deficit",
+    "household vulnerability"
+   ],
+   "pourquoi": "pam:pression : saut z +2.98",
+   "jusquau": "2027-01-21",
+   "compartiment": "alimentation-mondiale:importateurs",
+   "serie": {
+    "adaptateur": "pam:pression",
+    "pas": "mois",
+    "dernier": "2026-10-15",
+    "valeur": 5.5556,
+    "z": 2.98,
+    "extreme": null
+   },
+   "episode": "alimentation-mondiale:importateurs@2026-10-15",
+   "nouveau": false,
+   "pas": "mois",
+   "tournures": [
+    "« Pays importateurs et ménages » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [],
+   "puits": {
+    "series": [
+     {
+      "source": "prix alimentaires locaux de marché, médiane mondiale de l'inflation sur 12 mois (PAM, Humanitarian Data Exchange ; branc",
+      "adaptateur": "pam:pression"
+     },
+     {
+      "source": "incidents recensés au Soudan (ViolationsWatch)",
+      "adaptateur": "violations:Sudan"
+     },
+     {
+      "source": "sévérité de la crise humanitaire au Soudan (ACAPS, INFORM)",
+      "adaptateur": "acaps:SD"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 0
+  },
+  {
+   "id": "seuil:afrique-subsaharienne:groupes_armes",
+   "mecanisme": "seuil",
+   "nom": "Groupes armés djihadistes (JNIM, État islamique)",
+   "mots": [
+    "JNIM",
+    "Islamic State",
+    "Sahel",
+    "Mali",
+    "Burkina Faso",
+    "jihadist"
+   ],
+   "pourquoi": "acled:Mali+Burkina_Faso+Niger+Nigeria:violence : saut z -2.44 ; extrême de deux ans (bas)",
+   "jusquau": "2027-01-21",
+   "compartiment": "afrique-subsaharienne:groupes_armes",
+   "serie": {
+    "adaptateur": "acled:Mali+Burkina_Faso+Niger+Nigeria:violence",
+    "pas": "semaine",
+    "dernier": "2026-12-05",
+    "valeur": 142.0,
+    "z": -2.44,
+    "extreme": "bas"
+   },
+   "episode": "afrique-subsaharienne:groupes_armes@2026-12-05",
+   "nouveau": false,
+   "pas": "semaine",
+   "tournures": [
+    "« Groupes armés djihadistes (JNIM, État islamique) » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [],
+   "puits": {
+    "series": [
+     {
+      "source": "ACLED (événements de violence politique ; usage selon conditions, clé personnelle)",
+      "adaptateur": "acled:Mali+Burkina_Faso+Niger+Nigeria:violence"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 104
+  },
+  {
+   "id": "seuil:competitions-culture:classements_force",
+   "mecanisme": "seuil",
+   "nom": "Classements de force et têtes de série",
+   "mots": [
+    "ranking",
+    "seed",
+    "Elo",
+    "standings",
+    "poll"
+   ],
+   "pourquoi": "elo:selections:dispersion : saut z -2.26",
+   "jusquau": "2027-01-21",
+   "compartiment": "competitions-culture:classements_force",
+   "serie": {
+    "adaptateur": "elo:selections:dispersion",
+    "pas": "mois",
+    "dernier": "2026-11-01",
+    "valeur": 105.25,
+    "z": -2.26,
+    "extreme": null
+   },
+   "episode": "competitions-culture:classements_force@2026-11-01",
+   "nouveau": false,
+   "pas": "mois",
+   "tournures": [
+    "« Classements de force et têtes de série » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "Elo des sélections nationales, calculé sur les résultats internationaux depuis 1872 (martj42/international_results, CC0)",
+      "adaptateur": "elo:selections:dispersion"
+     },
+     {
+      "source": "Elo des clubs de football (Club Elo, api.clubelo.com) ; dispersion des 20 meilleurs",
+      "adaptateur": "elo:clubs:dispersion"
+     },
+     {
+      "source": "Elo des joueurs du circuit ATP et WTA, calculé sur les matchs (Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0)",
+      "adaptateur": "elo:tennis_atp:dispersion"
+     },
+     {
+      "source": "Elo des équipes de la NFL, calculé sur les résultats (nflverse, CC BY 4.0)",
+      "adaptateur": "elo:nfl:dispersion"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 97
+  },
+  {
+   "id": "seuil:inflation-mondiale:salaires",
+   "mecanisme": "seuil",
+   "nom": "Salaires et emploi",
+   "mots": [
+    "unemployment",
+    "wage-growth",
+    "labor-shortage",
+    "nonfarm-payrolls",
+    "union"
+   ],
+   "pourquoi": "fred:CES0500000003:var12 : extrême de deux ans (bas)",
+   "jusquau": "2027-01-21",
+   "compartiment": "inflation-mondiale:salaires",
+   "serie": {
+    "adaptateur": "fred:CES0500000003:var12",
+    "pas": "mois",
+    "dernier": "2026-11-01",
+    "valeur": 2.973,
+    "z": -1.1,
+    "extreme": "bas"
+   },
+   "episode": "inflation-mondiale:salaires@2026-11-01",
+   "nouveau": false,
+   "pas": "mois",
+   "tournures": [
+    "Un événement marquant sur « Salaires et emploi » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     10
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "salaire horaire moyen américain (FRED)",
+      "adaptateur": "fred:CES0500000003:var12"
+     },
+     {
+      "source": "taux de chômage américain (FRED)",
+      "adaptateur": "fred:UNRATE"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 380
+  },
+  {
+   "id": "induction:inflation-mondiale:anticipations>inflation-mondiale:prix_conso",
+   "mecanisme": "induction",
+   "nom": "Prix à la consommation",
+   "mots": [
+    "CPI",
+    "core-inflation",
+    "PCE",
+    "headline-inflation",
+    "basket-of-goods"
+   ],
+   "pourquoi": "lien vérifié depuis « Anticipations d'inflation » (retard 0 semaine(s)), qui vient de bouger (fred:T10YIE, z -0.37)",
+   "jusquau": "2026-12-29",
+   "compartiment": "inflation-mondiale:prix_conso",
+   "declencheur": "inflation-mondiale:anticipations",
+   "episode": "inflation-mondiale:prix_conso<inflation-mondiale:anticipations@2026-12-18",
+   "nouveau": true,
+   "pas": "semaine",
+   "tournures": [
+    "Un événement marquant sur « Prix à la consommation » d'ici le 2026-12-29 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     2
+    ],
+    [
+     "seuil",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "indice des prix américain (FRED)",
+      "adaptateur": "fred:CPIAUCSL:var12"
+     },
+     {
+      "source": "prévision immédiate de l'inflation (Réserve fédérale de Cleveland)",
+      "adaptateur": "nowcast:variation_mensuelle:CPI"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 33
+  },
+  {
+   "id": "frequence:climat-extremes:tendance",
+   "mecanisme": "frequence",
+   "nom": "Réchauffement de fond",
+   "mots": [
+    "Celsius",
+    "IPCC",
+    "baseline",
+    "heat",
+    "record high",
+    "temperature",
+    "temperature anomaly",
+    "warmest",
+    "warming"
+   ],
+   "pourquoi": "546 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "climat-extremes:tendance",
+   "tournures": [
+    "Un événement marquant sur « Réchauffement de fond » d'ici le 2027-01-21 ?",
+    "« Réchauffement de fond » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     540
+    ],
+    [
+     "seuil",
+     6
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "émissions mondiales de CO2 fossile, tonnes par an (Global Carbon Budget, via Our World in Data)",
+      "adaptateur": "owid:annual-co2-emissions-per-country:World"
+     },
+     {
+      "source": "émissions de CO2 fossile de la Chine (Global Carbon Budget, via Our World in Data)",
+      "adaptateur": "owid:annual-co2-emissions-per-country:CHN"
+     },
+     {
+      "source": "dérive annuelle de la température à Delhi (ERA5-Land, anomalie glissante sur 365 jours)",
+      "adaptateur": "climat:delhi"
+     },
+     {
+      "source": "dérive annuelle de la température à Berlin (ERA5-Land, anomalie glissante sur 365 jours)",
+      "adaptateur": "climat:berlin"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 95
+  },
+  {
+   "id": "frequence:climat-extremes:atmosphere",
+   "mecanisme": "frequence",
+   "nom": "Circulation atmosphérique",
+   "mots": [
+    "heat",
+    "record high",
+    "temperature"
+   ],
+   "pourquoi": "545 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "climat-extremes:atmosphere",
+   "tournures": [
+    "Un événement marquant sur « Circulation atmosphérique » d'ici le 2027-01-21 ?",
+    "« Circulation atmosphérique » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     540
+    ],
+    [
+     "seuil",
+     5
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 53
+  },
+  {
+   "id": "frequence:politique-interieure:elections",
+   "mecanisme": "frequence",
+   "nom": "Élections et alternances",
+   "mots": [
+    "ELECTION",
+    "Mayor",
+    "ballot",
+    "election",
+    "elections",
+    "general election",
+    "majority",
+    "most seats",
+    "parliamentary election",
+    "presidential",
+    "presidential election",
+    "seats",
+    "vote",
+    "votes"
+   ],
+   "pourquoi": "245 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "politique-interieure:elections",
+   "tournures": [
+    "Qui l'emportera, ou le sortant gardera-t-il la main, sur « Élections et alternances » ?",
+    "Un événement marquant sur « Élections et alternances » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "election",
+     204
+    ],
+    [
+     "evenement",
+     28
+    ],
+    [
+     "lieu_date",
+     6
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 766
+  },
+  {
+   "id": "frequence:calendriers-echeances:elections",
+   "mecanisme": "frequence",
+   "nom": "Échéances électorales",
+   "mots": [
+    "ballot",
+    "election",
+    "elections",
+    "federal election",
+    "general election",
+    "parliamentary election",
+    "poll",
+    "presidential",
+    "presidential election",
+    "seats",
+    "second round",
+    "vote",
+    "votes"
+   ],
+   "pourquoi": "242 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "calendriers-echeances:elections",
+   "tournures": [
+    "Qui l'emportera, ou le sortant gardera-t-il la main, sur « Échéances électorales » ?",
+    "Un événement marquant sur « Échéances électorales » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "election",
+     204
+    ],
+    [
+     "evenement",
+     25
+    ],
+    [
+     "lieu_date",
+     6
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "jours avant la prochaine élection connue aux États-Unis (Wikidata)",
+      "adaptateur": "elections:US"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 594
+  },
+  {
+   "id": "frequence:dirigeants-elus:mandats_succession",
+   "mecanisme": "frequence",
+   "nom": "Mandats, limites et successions",
+   "mots": [
+    "chancellor",
+    "constitution",
+    "coup",
+    "impeachment",
+    "presidential",
+    "presidential election",
+    "prime minister",
+    "second round",
+    "succession",
+    "term"
+   ],
+   "pourquoi": "191 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "dirigeants-elus:mandats_succession",
+   "tournures": [
+    "Qui l'emportera, ou le sortant gardera-t-il la main, sur « Mandats, limites et successions » ?",
+    "Un événement marquant sur « Mandats, limites et successions » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "election",
+     155
+    ],
+    [
+     "evenement",
+     27
+    ],
+    [
+     "lieu_date",
+     7
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "nouveaux chefs d'État ou de gouvernement par mois, monde, depuis 2012 (Wikidata ; reconductions exclues)",
+      "adaptateur": "successions:monde:changements"
+     },
+     {
+      "source": "ancienneté médiane des chefs de gouvernement en poste, années, depuis 2012 (Wikidata)",
+      "adaptateur": "successions:monde:anciennete:gouvernement"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 577
+  },
+  {
+   "id": "frequence:sciences-techniques:ia",
+   "mecanisme": "frequence",
+   "nom": "Intelligence artificielle (modèles, laboratoires, produits)",
+   "mots": [
+    "AI",
+    "AI model",
+    "Anthropic",
+    "Artificial intelligence",
+    "ChatGPT",
+    "Claude",
+    "Databricks",
+    "GPT",
+    "Gemini",
+    "Grok",
+    "LLM",
+    "OpenAI",
+    "ai ethics",
+    "ai models",
+    "artificial intelligence",
+    "computer vision",
+    "deep learning",
+    "machine learning",
+    "natural language processing",
+    "xAI"
+   ],
+   "pourquoi": "162 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "sciences-techniques:ia",
+   "tournures": [
+    "Un événement marquant sur « Intelligence artificielle (modèles, laboratoires, produits) » d'ici le 2027-01-21 ?",
+    "« Intelligence artificielle (modèles, laboratoires, produits) » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     115
+    ],
+    [
+     "seuil",
+     22
+    ],
+    [
+     "depart",
+     15
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY ; série déjà collectée, ajoutée ici",
+      "adaptateur": "epoch:frontiere"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 3532
+  },
+  {
+   "id": "frequence:sciences-techniques:attentes",
+   "mecanisme": "frequence",
+   "nom": "Attentes et engouement",
+   "mots": [
+    "AI",
+    "AI model",
+    "Anthropic",
+    "ChatGPT",
+    "Claude",
+    "GPT",
+    "Gemini",
+    "Grok",
+    "LLM",
+    "OpenAI",
+    "artificial intelligence",
+    "xAI"
+   ],
+   "pourquoi": "159 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "sciences-techniques:attentes",
+   "tournures": [
+    "Un événement marquant sur « Attentes et engouement » d'ici le 2027-01-21 ?",
+    "« Attentes et engouement » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     114
+    ],
+    [
+     "seuil",
+     20
+    ],
+    [
+     "depart",
+     15
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 4067
+  },
+  {
+   "id": "frequence:crises-bancaires:seuils_de_prix",
+   "mecanisme": "frequence",
+   "nom": "Seuils de prix (actions, indices, cryptomonnaies, taux, pétrole)",
+   "mots": [
+    "Bitcoin",
+    "Brent",
+    "S&P 500",
+    "S&P500",
+    "WTI",
+    "circuit breaker",
+    "close above",
+    "close below",
+    "closes above",
+    "crude oil",
+    "gas prices",
+    "index",
+    "liquidation price",
+    "market cap",
+    "record high",
+    "support level",
+    "threshold",
+    "treasury",
+    "yield"
+   ],
+   "pourquoi": "138 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "crises-bancaires:seuils_de_prix",
+   "tournures": [
+    "Un événement marquant sur « Seuils de prix (actions, indices, cryptomonnaies, taux, pétrole) » d'ici le 2027-01-21 ?",
+    "« Seuils de prix (actions, indices, cryptomonnaies, taux, pétrole) » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     68
+    ],
+    [
+     "seuil",
+     56
+    ],
+    [
+     "lieu_date",
+     12
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "FRED (bitcoin, éther, Brent, S&P 500, Nasdaq, Dow Jones)",
+      "adaptateur": "fred:CBBTCUSD"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 209
+  },
+  {
+   "id": "frequence:politique-interieure:dirigeants",
+   "mecanisme": "frequence",
+   "nom": "Dirigeants et élus (rôle public)",
+   "mots": [
+    "Marine Le Pen",
+    "Siegmund",
+    "Ulrich Siegmund",
+    "le pen",
+    "presidential election",
+    "second round"
+   ],
+   "pourquoi": "134 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "politique-interieure:dirigeants",
+   "tournures": [
+    "Qui l'emportera, ou le sortant gardera-t-il la main, sur « Dirigeants et élus (rôle public) » ?",
+    "Un événement marquant sur « Dirigeants et élus (rôle public) » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "election",
+     131
+    ],
+    [
+     "evenement",
+     3
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 335
+  },
+  {
+   "id": "frequence:politique-americaine:congres",
+   "mecanisme": "frequence",
+   "nom": "Congrès",
+   "mots": [
+    "Chuck Schumer",
+    "Congress",
+    "Democratic",
+    "Democrats",
+    "GOP",
+    "Republican",
+    "Republicans",
+    "Senate",
+    "Senate vote",
+    "USA",
+    "bill",
+    "censure",
+    "congress",
+    "filibuster",
+    "government shutdown",
+    "governor",
+    "law",
+    "legislation",
+    "legislative",
+    "nominee",
+    "session",
+    "shutdown",
+    "signed into law",
+    "votes"
+   ],
+   "pourquoi": "118 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "politique-americaine:congres",
+   "tournures": [
+    "Qui l'emportera, ou le sortant gardera-t-il la main, sur « Congrès » ?",
+    "Un événement marquant sur « Congrès » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "election",
+     71
+    ],
+    [
+     "evenement",
+     26
+    ],
+    [
+     "decision",
+     9
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "réunions de commission du Congrès par date prévue",
+      "adaptateur": "congres"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 2112
+  },
+  {
+   "id": "frequence:economie-entreprises:entreprises",
+   "mecanisme": "frequence",
+   "nom": "Entreprises nommées",
+   "mots": [
+    "Alphabet",
+    "Amazon",
+    "Apple",
+    "Boeing",
+    "Google",
+    "Meta",
+    "Microsoft",
+    "Nvidia",
+    "Tesla",
+    "palantir"
+   ],
+   "pourquoi": "113 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "economie-entreprises:entreprises",
+   "tournures": [
+    "« Entreprises nommées » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?",
+    "Un événement marquant sur « Entreprises nommées » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "seuil",
+     51
+    ],
+    [
+     "evenement",
+     50
+    ],
+    [
+     "depart",
+     5
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 2014
+  },
+  {
+   "id": "frequence:sciences-techniques:sorties_modeles",
+   "mecanisme": "frequence",
+   "nom": "Sorties des modèles de pointe (quand un modèle annoncé devient public)",
+   "mots": [
+    "AI model",
+    "API",
+    "Anthropic",
+    "ChatGPT",
+    "Claude",
+    "DeepSeek",
+    "Gemini",
+    "Grok",
+    "Hugging Face",
+    "OpenAI",
+    "huggingface",
+    "open-source",
+    "release",
+    "released"
+   ],
+   "pourquoi": "112 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "sciences-techniques:sorties_modeles",
+   "tournures": [
+    "Un événement marquant sur « Sorties des modèles de pointe (quand un modèle annoncé devient public) » d'ici le 2027-01-21 ?",
+    "Quand, où ou qui, pour « Sorties des modèles de pointe (quand un modèle annoncé devient public) », d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     73
+    ],
+    [
+     "lieu_date",
+     27
+    ],
+    [
+     "seuil",
+     17
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "modèles publiés par mois par OpenAI, Anthropic, Google, xAI et Meta (Epoch AI, CC BY) ; complété le 2026-11-24 (carte bl",
+      "adaptateur": "epoch:frontiere"
+     }
+    ],
+    "catalogue": [
+     "epoch_benchmarks",
+     "epoch_modeles"
+    ]
+   },
+   "articles_17j": 940
+  },
+  {
+   "id": "frequence:economie-entreprises:investissement_ia",
+   "mecanisme": "frequence",
+   "nom": "Investissement dans l'IA et les centres de données",
+   "mots": [
+    "Alphabet",
+    "Amazon",
+    "Apple",
+    "Google",
+    "Meta",
+    "Microsoft",
+    "Nvidia",
+    "Tesla",
+    "data centers"
+   ],
+   "pourquoi": "104 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "economie-entreprises:investissement_ia",
+   "tournures": [
+    "« Investissement dans l'IA et les centres de données » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?",
+    "Un événement marquant sur « Investissement dans l'IA et les centres de données » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "seuil",
+     47
+    ],
+    [
+     "evenement",
+     45
+    ],
+    [
+     "depart",
+     5
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 2026
+  },
+  {
+   "id": "frequence:politique-americaine:executif",
+   "mecanisme": "frequence",
+   "nom": "Exécutif",
+   "mots": [
+    "Commerce Secretary",
+    "Donald Trump",
+    "Trump",
+    "USA",
+    "administration",
+    "executive",
+    "executive order",
+    "nominee",
+    "pardon",
+    "policy",
+    "president",
+    "resigned",
+    "resigns"
+   ],
+   "pourquoi": "91 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "politique-americaine:executif",
+   "tournures": [
+    "Un événement marquant sur « Exécutif » d'ici le 2027-01-21 ?",
+    "Qui l'emportera, ou le sortant gardera-t-il la main, sur « Exécutif » ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     55
+    ],
+    [
+     "election",
+     12
+    ],
+    [
+     "depart",
+     11
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "avions militaires américains visibles (adsb.fi), moyenne quotidienne",
+      "adaptateur": "avions:US"
+     },
+     {
+      "source": "interdictions de survol de sécurité créées par jour (FAA)",
+      "adaptateur": "tfr:SECURITY"
+     },
+     {
+      "source": "textes déposés en inspection publique au Federal Register par jour",
+      "adaptateur": "federal_register"
+     },
+     {
+      "source": "documents présidentiels déposés au Federal Register",
+      "adaptateur": "federal_register:Presidential Document"
+     },
+     {
+      "source": "publications quotidiennes du site de la Maison-Blanche",
+      "adaptateur": "routines:maison_blanche"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 5950
+  },
+  {
+   "id": "frequence:energie-mondiale:prix",
+   "mecanisme": "frequence",
+   "nom": "Prix et marchés",
+   "mots": [
+    "Brent",
+    "Henry Hub",
+    "NATURAL GAS",
+    "TTF gas",
+    "WTI",
+    "brent crude",
+    "crude oil",
+    "diesel",
+    "gas prices",
+    "oil",
+    "oil price",
+    "refining margins",
+    "uranium spot"
+   ],
+   "pourquoi": "82 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "energie-mondiale:prix",
+   "tournures": [
+    "Un événement marquant sur « Prix et marchés » d'ici le 2027-01-21 ?",
+    "« Prix et marchés » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     53
+    ],
+    [
+     "seuil",
+     24
+    ],
+    [
+     "lieu_date",
+     10
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "prix quotidien du Brent (FRED)",
+      "adaptateur": "fred:DCOILBRENTEU"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 148
+  },
+  {
+   "id": "frequence:politique-interieure:partis",
+   "mecanisme": "frequence",
+   "nom": "Partis et mouvements",
+   "mots": [
+    "caucus",
+    "coalition",
+    "federal election",
+    "general election",
+    "leadership race",
+    "nomination",
+    "nominee",
+    "parliamentary election",
+    "parties",
+    "party",
+    "primary",
+    "seats"
+   ],
+   "pourquoi": "74 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "politique-interieure:partis",
+   "tournures": [
+    "Qui l'emportera, ou le sortant gardera-t-il la main, sur « Partis et mouvements » ?",
+    "Un événement marquant sur « Partis et mouvements » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "election",
+     61
+    ],
+    [
+     "evenement",
+     8
+    ],
+    [
+     "depart",
+     2
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 669
+  },
+  {
+   "id": "frequence:energie-mondiale:decisions",
+   "mecanisme": "frequence",
+   "nom": "Décisions et conventions",
+   "mots": [
+    "Brent",
+    "COP28",
+    "IEA",
+    "OPEC",
+    "Paris Agreement",
+    "WTI",
+    "crude oil",
+    "embargo",
+    "gas prices",
+    "oil",
+    "oil price",
+    "sanctions"
+   ],
+   "pourquoi": "62 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "energie-mondiale:decisions",
+   "tournures": [
+    "Un événement marquant sur « Décisions et conventions » d'ici le 2027-01-21 ?",
+    "« Décisions et conventions » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     35
+    ],
+    [
+     "seuil",
+     17
+    ],
+    [
+     "lieu_date",
+     10
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "listes de sanctions visant la Russie",
+      "adaptateur": "sanctions:RU"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 117
+  },
+  {
+   "id": "frequence:politique-americaine:elections",
+   "mecanisme": "frequence",
+   "nom": "Élections et opinion",
+   "mots": [
+    "Democratic",
+    "Democrats",
+    "GOP",
+    "Republican",
+    "Republicans",
+    "USA",
+    "elections",
+    "governor",
+    "opinion",
+    "poll",
+    "polls",
+    "public",
+    "re-election",
+    "voting"
+   ],
+   "pourquoi": "58 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "politique-americaine:elections",
+   "tournures": [
+    "Qui l'emportera, ou le sortant gardera-t-il la main, sur « Élections et opinion » ?",
+    "Un événement marquant sur « Élections et opinion » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "election",
+     49
+    ],
+    [
+     "evenement",
+     25
+    ],
+    [
+     "seuil",
+     5
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "jours avant la prochaine élection connue aux États-Unis (Wikidata)",
+      "adaptateur": "elections:US"
+     },
+     {
+      "source": "manifestations par jour aux États-Unis (GDELT)",
+      "adaptateur": "manifestations:US"
+     },
+     {
+      "source": "manifestations par mois aux États-Unis, relevé du Crowd Counting Consortium (CC0, repéré dans osint-catalog, 2026-12-12)",
+      "adaptateur": "ccc"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 1617
+  },
+  {
+   "id": "frequence:partis-politiques:adhesion_militantisme",
+   "mecanisme": "frequence",
+   "nom": "Adhésion, militantisme, financement",
+   "mots": [
+    "caucus",
+    "nomination",
+    "nominee",
+    "primary"
+   ],
+   "pourquoi": "54 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "partis-politiques:adhesion_militantisme",
+   "tournures": [
+    "Qui l'emportera, ou le sortant gardera-t-il la main, sur « Adhésion, militantisme, financement » ?",
+    "Un événement marquant sur « Adhésion, militantisme, financement » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "election",
+     46
+    ],
+    [
+     "evenement",
+     7
+    ],
+    [
+     "seuil",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 150
+  },
+  {
+   "id": "frequence:inflation-mondiale:prix_conso",
+   "mecanisme": "frequence",
+   "nom": "Prix à la consommation",
+   "mots": [
+    "CPI",
+    "PCE",
+    "basket-of-goods",
+    "core CPI",
+    "core-inflation",
+    "headline-inflation",
+    "inflation",
+    "prices"
+   ],
+   "pourquoi": "53 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "inflation-mondiale:prix_conso",
+   "tournures": [
+    "Un événement marquant sur « Prix à la consommation » d'ici le 2027-01-21 ?",
+    "« Prix à la consommation » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     14
+    ],
+    [
+     "seuil",
+     3
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "indice des prix américain (FRED)",
+      "adaptateur": "fred:CPIAUCSL:var12"
+     },
+     {
+      "source": "prévision immédiate de l'inflation (Réserve fédérale de Cleveland)",
+      "adaptateur": "nowcast:variation_mensuelle:CPI"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 579
+  },
+  {
+   "id": "frequence:inflation-mondiale:statistiques",
+   "mecanisme": "frequence",
+   "nom": "Statistiques officielles (convention)",
+   "mots": [
+    "CPI",
+    "PCE",
+    "core CPI",
+    "inflation",
+    "prices"
+   ],
+   "pourquoi": "53 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "inflation-mondiale:statistiques",
+   "tournures": [
+    "Un événement marquant sur « Statistiques officielles (convention) » d'ici le 2027-01-21 ?",
+    "« Statistiques officielles (convention) » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     14
+    ],
+    [
+     "seuil",
+     3
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "jours avant la prochaine publication prévue de l'inflation chinoise",
+      "adaptateur": "calendrier_nbs:ipc"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 579
+  },
+  {
+   "id": "frequence:politique-interieure:procedures",
+   "mecanisme": "frequence",
+   "nom": "Procédures et affaires publiques",
+   "mots": [
+    "Congress",
+    "bill",
+    "law",
+    "legislation",
+    "out as",
+    "resign",
+    "shutdown"
+   ],
+   "pourquoi": "43 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "politique-interieure:procedures",
+   "tournures": [
+    "Un responsable lié à « Procédures et affaires publiques » quittera-t-il son poste d'ici le 2027-01-21 ?",
+    "Un événement marquant sur « Procédures et affaires publiques » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "depart",
+     17
+    ],
+    [
+     "evenement",
+     12
+    ],
+    [
+     "decision",
+     7
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 729
+  },
+  {
+   "id": "frequence:sciences-techniques:recherche",
+   "mecanisme": "frequence",
+   "nom": "Recherche scientifique",
+   "mots": [
+    "Lean proof",
+    "Millennium Prize",
+    "SpaceX",
+    "Starship",
+    "conjecture",
+    "deepest hole",
+    "launch",
+    "quantum computer",
+    "quantum gravity",
+    "rocket"
+   ],
+   "pourquoi": "42 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "sciences-techniques:recherche",
+   "tournures": [
+    "Un événement marquant sur « Recherche scientifique » d'ici le 2027-01-21 ?",
+    "« Recherche scientifique » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     22
+    ],
+    [
+     "seuil",
+     9
+    ],
+    [
+     "lieu_date",
+     5
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 374
+  },
+  {
+   "id": "frequence:medias-diffusion:geants_mango",
+   "mecanisme": "frequence",
+   "nom": "Géants de la technologie et de l'IA (« MANGO »)",
+   "mots": [
+    "Google",
+    "Meta Platforms",
+    "Microsoft",
+    "Netflix"
+   ],
+   "pourquoi": "39 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "medias-diffusion:geants_mango",
+   "tournures": [
+    "Un événement marquant sur « Géants de la technologie et de l'IA (« MANGO ») » d'ici le 2027-01-21 ?",
+    "« Géants de la technologie et de l'IA (« MANGO ») » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     19
+    ],
+    [
+     "seuil",
+     15
+    ],
+    [
+     "depart",
+     2
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 732
+  },
+  {
+   "id": "frequence:dirigeants-elus:executifs",
+   "mecanisme": "frequence",
+   "nom": "Chefs d'État et de gouvernement",
+   "mots": [
+    "Andy Burnham",
+    "Donald Trump",
+    "Putin",
+    "chancellor",
+    "president",
+    "prime minister"
+   ],
+   "pourquoi": "33 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "dirigeants-elus:executifs",
+   "tournures": [
+    "Un événement marquant sur « Chefs d'État et de gouvernement » d'ici le 2027-01-21 ?",
+    "Un responsable lié à « Chefs d'État et de gouvernement » quittera-t-il son poste d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     11
+    ],
+    [
+     "depart",
+     9
+    ],
+    [
+     "election",
+     5
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 2360
+  },
+  {
+   "id": "frequence:economie-entreprises:finance_entreprise",
+   "mecanisme": "frequence",
+   "nom": "Finance d'entreprise",
+   "mots": [
+    "10-Q",
+    "IPO",
+    "S&P 500",
+    "market cap",
+    "stock"
+   ],
+   "pourquoi": "30 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "economie-entreprises:finance_entreprise",
+   "tournures": [
+    "Un événement marquant sur « Finance d'entreprise » d'ici le 2027-01-21 ?",
+    "« Finance d'entreprise » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     21
+    ],
+    [
+     "seuil",
+     7
+    ],
+    [
+     "lieu_date",
+     2
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 440
+  },
+  {
+   "id": "frequence:competitions-culture:forme",
+   "mecanisme": "frequence",
+   "nom": "Forme et blessures",
+   "mots": [
+    "AEW",
+    "Continental Classic",
+    "EPL",
+    "FIFA",
+    "NCAA",
+    "champion",
+    "championship",
+    "field goals",
+    "fitness",
+    "injury",
+    "medal",
+    "roster",
+    "sidelined",
+    "suspension",
+    "tournament"
+   ],
+   "pourquoi": "29 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "competitions-culture:forme",
+   "tournures": [
+    "Un événement marquant sur « Forme et blessures » d'ici le 2027-01-21 ?",
+    "Qui l'emportera, ou le sortant gardera-t-il la main, sur « Forme et blessures » ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     16
+    ],
+    [
+     "election",
+     9
+    ],
+    [
+     "seuil",
+     3
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "variation mensuelle moyenne de l’Elo des 30 meilleures sélections nationales (forme), calculée sur les résultats interna",
+      "adaptateur": "elo:selections:forme"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 1282
+  },
+  {
+   "id": "frequence:dette-emergents:gisements",
+   "mecanisme": "frequence",
+   "nom": "Gisements et ressources du sous-sol",
+   "mots": [
+    "COPPER",
+    "Silver"
+   ],
+   "pourquoi": "29 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "dette-emergents:gisements",
+   "tournures": [
+    "« Gisements et ressources du sous-sol » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?",
+    "Un événement marquant sur « Gisements et ressources du sous-sol » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "seuil",
+     13
+    ],
+    [
+     "evenement",
+     10
+    ],
+    [
+     "lieu_date",
+     6
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 153
+  },
+  {
+   "id": "frequence:crises-bancaires:cryptomonnaies",
+   "mecanisme": "frequence",
+   "nom": "Cryptomonnaies et sociétés exposées",
+   "mots": [
+    "Bitcoin",
+    "Cardano",
+    "crypto",
+    "custody",
+    "depeg",
+    "exchange",
+    "liquidation",
+    "stablecoin",
+    "token"
+   ],
+   "pourquoi": "27 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "crises-bancaires:cryptomonnaies",
+   "tournures": [
+    "« Cryptomonnaies et sociétés exposées » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?",
+    "Un événement marquant sur « Cryptomonnaies et sociétés exposées » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "seuil",
+     17
+    ],
+    [
+     "evenement",
+     10
+    ],
+    [
+     "depart",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "cours du bitcoin (Coinbase, via FRED)",
+      "adaptateur": "fred:CBBTCUSD"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 493
+  },
+  {
+   "id": "frequence:monnaie-pouvoir:monnaies_numeriques",
+   "mecanisme": "frequence",
+   "nom": "Stablecoins et monnaies numériques",
+   "mots": [
+    "Bitcoin",
+    "CBDC",
+    "FATF",
+    "Stablecoin",
+    "Tether",
+    "crypto",
+    "stablecoin",
+    "token"
+   ],
+   "pourquoi": "26 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "monnaie-pouvoir:monnaies_numeriques",
+   "tournures": [
+    "« Stablecoins et monnaies numériques » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?",
+    "Un événement marquant sur « Stablecoins et monnaies numériques » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "seuil",
+     16
+    ],
+    [
+     "evenement",
+     8
+    ],
+    [
+     "depart",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "cours du bitcoin (Coinbase, FRED CBBTCUSD) ; complété le 2026-11-24 (carte blanche de l’auteur, 20 h 48)",
+      "adaptateur": "fred:CBBTCUSD"
+     },
+     {
+      "source": "cours de l’ether (Coinbase, FRED CBETHUSD) ; complété le 2026-11-24 (carte blanche de l’auteur, 20 h 48)",
+      "adaptateur": "fred:CBETHUSD"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 287
+  },
+  {
+   "id": "frequence:politique-americaine:budget",
+   "mecanisme": "frequence",
+   "nom": "Budget et dette fédérale",
+   "mots": [
+    "30-year",
+    "USA",
+    "budget",
+    "debt",
+    "federal",
+    "finance",
+    "government shutdown",
+    "shutdown",
+    "spending",
+    "treasury",
+    "yield"
+   ],
+   "pourquoi": "26 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "politique-americaine:budget",
+   "tournures": [
+    "Un événement marquant sur « Budget et dette fédérale » d'ici le 2027-01-21 ?",
+    "« Budget et dette fédérale » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     30
+    ],
+    [
+     "seuil",
+     3
+    ],
+    [
+     "depart",
+     2
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "taux américain à 10 ans (FRED)",
+      "adaptateur": "fred:DGS10"
+     },
+     {
+      "source": "textes de la SEC déposés au Federal Register",
+      "adaptateur": "federal_register:tous:Securities and Exchange"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 1509
+  },
+  {
+   "id": "frequence:sciences-techniques:calcul",
+   "mecanisme": "frequence",
+   "nom": "Puces et calcul",
+   "mots": [
+    "Nvidia",
+    "data center",
+    "data centers",
+    "license"
+   ],
+   "pourquoi": "26 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "sciences-techniques:calcul",
+   "tournures": [
+    "« Puces et calcul » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?",
+    "Un événement marquant sur « Puces et calcul » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "seuil",
+     12
+    ],
+    [
+     "evenement",
+     10
+    ],
+    [
+     "depart",
+     3
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "IMF PortWatch (détroit de Taïwan, porte-conteneurs)",
+      "adaptateur": "portwatch:taiwan:porte_conteneurs"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 903
+  },
+  {
+   "id": "frequence:calendriers-echeances:banques_centrales",
+   "mecanisme": "frequence",
+   "nom": "Réunions des banques centrales et des producteurs",
+   "mots": [
+    "Bank of England",
+    "Bank of Japan",
+    "ECB",
+    "FOMC",
+    "Fed",
+    "Federal Reserve",
+    "OPEC",
+    "central bank",
+    "interest rate",
+    "interest rates",
+    "rate decision",
+    "rate hike"
+   ],
+   "pourquoi": "24 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "calendriers-echeances:banques_centrales",
+   "tournures": [
+    "Un événement marquant sur « Réunions des banques centrales et des producteurs » d'ici le 2027-01-21 ?",
+    "La décision attendue sur « Réunions des banques centrales et des producteurs » ira-t-elle dans le sens d'un durcissement d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     12
+    ],
+    [
+     "decision",
+     8
+    ],
+    [
+     "lieu_date",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "taux directeur de la BCE, zone euro, quotidien (BIS, central bank policy rates ; source citée)",
+      "adaptateur": "bis_taux:XM"
+     },
+     {
+      "source": "taux directeur de la Banque d'Angleterre, quotidien (BIS)",
+      "adaptateur": "bis_taux:GB"
+     },
+     {
+      "source": "taux directeur de la Banque du Japon, quotidien (BIS)",
+      "adaptateur": "bis_taux:JP"
+     },
+     {
+      "source": "taux directeur de la Banque centrale de Turquie, quotidien (BIS)",
+      "adaptateur": "bis_taux:TR"
+     }
+    ],
+    "catalogue": [
+     "cours_officiel"
+    ]
+   },
+   "articles_17j": 497
+  },
+  {
+   "id": "frequence:inflation-mondiale:budget",
+   "mecanisme": "frequence",
+   "nom": "Politique budgétaire",
+   "mots": [
+    "30-year",
+    "Treasury",
+    "austerity",
+    "debt-to-GDP",
+    "fiscal-deficit",
+    "spending",
+    "stimulus",
+    "treasury",
+    "yield"
+   ],
+   "pourquoi": "24 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "inflation-mondiale:budget",
+   "tournures": [
+    "Un événement marquant sur « Politique budgétaire » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     25
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "taux américain à 10 ans (FRED)",
+      "adaptateur": "fred:DGS10"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 228
+  },
+  {
+   "id": "frequence:politique-americaine:reserve_federale",
+   "mecanisme": "frequence",
+   "nom": "Réserve fédérale (institution)",
+   "mots": [
+    "Fed",
+    "Federal",
+    "Reserve",
+    "USA",
+    "interest",
+    "interest rates",
+    "monetary",
+    "policy",
+    "rate decision",
+    "rate hike"
+   ],
+   "pourquoi": "23 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "politique-americaine:reserve_federale",
+   "tournures": [
+    "Un événement marquant sur « Réserve fédérale (institution) » d'ici le 2027-01-21 ?",
+    "La décision attendue sur « Réserve fédérale (institution) » ira-t-elle dans le sens d'un durcissement d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     16
+    ],
+    [
+     "decision",
+     11
+    ],
+    [
+     "lieu_date",
+     3
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "taux effectif de la Réserve fédérale (FRED)",
+      "adaptateur": "fred:DFF"
+     },
+     {
+      "source": "pages vues de l'article Fed (relevées pour les bancs)",
+      "adaptateur": "wikipedia:Fed"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 1460
+  },
+  {
+   "id": "frequence:economie-entreprises:conjoncture",
+   "mecanisme": "frequence",
+   "nom": "Conjoncture générale",
+   "mots": [
+    "GDP",
+    "employment",
+    "growth",
+    "jobless",
+    "unemployment"
+   ],
+   "pourquoi": "21 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "economie-entreprises:conjoncture",
+   "tournures": [
+    "Un événement marquant sur « Conjoncture générale » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     22
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 355
+  },
+  {
+   "id": "frequence:medias-diffusion:cinema_series",
+   "mecanisme": "frequence",
+   "nom": "Cinéma et séries (Hollywood, Bollywood, Nollywood…)",
+   "mots": [
+    "Popcornmeter",
+    "Rotten Tomatoes",
+    "film",
+    "movie",
+    "opening weekend",
+    "reboot",
+    "remake"
+   ],
+   "pourquoi": "21 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "medias-diffusion:cinema_series",
+   "tournures": [
+    "Un événement marquant sur « Cinéma et séries (Hollywood, Bollywood, Nollywood…) » d'ici le 2027-01-21 ?",
+    "« Cinéma et séries (Hollywood, Bollywood, Nollywood…) » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     13
+    ],
+    [
+     "seuil",
+     6
+    ],
+    [
+     "depart",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 183
+  },
+  {
+   "id": "frequence:politique-interieure:gouvernement",
+   "mecanisme": "frequence",
+   "nom": "Gouvernement et administration",
+   "mots": [
+    "Bundeskanzler",
+    "government"
+   ],
+   "pourquoi": "21 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "politique-interieure:gouvernement",
+   "tournures": [
+    "Un événement marquant sur « Gouvernement et administration » d'ici le 2027-01-21 ?",
+    "Quand, où ou qui, pour « Gouvernement et administration », d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     11
+    ],
+    [
+     "lieu_date",
+     4
+    ],
+    [
+     "depart",
+     3
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 696
+  },
+  {
+   "id": "frequence:crises-bancaires:marches",
+   "mecanisme": "frequence",
+   "nom": "Marchés financiers",
+   "mots": [
+    "S&P 500",
+    "equity",
+    "interbank",
+    "liquidity crunch",
+    "market cap",
+    "repo",
+    "stock",
+    "yield curve"
+   ],
+   "pourquoi": "20 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "crises-bancaires:marches",
+   "tournures": [
+    "Un événement marquant sur « Marchés financiers » d'ici le 2027-01-21 ?",
+    "« Marchés financiers » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     11
+    ],
+    [
+     "seuil",
+     9
+    ],
+    [
+     "lieu_date",
+     2
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "indice large du dollar (FRED)",
+      "adaptateur": "fred:DTWEXBGS"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 405
+  },
+  {
+   "id": "frequence:partis-politiques:systemes_partisans",
+   "mecanisme": "frequence",
+   "nom": "Systèmes partisans",
+   "mots": [
+    "coalition",
+    "general election",
+    "majority",
+    "most seats",
+    "parliamentary election",
+    "parties",
+    "party",
+    "seats"
+   ],
+   "pourquoi": "19 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "partis-politiques:systemes_partisans",
+   "tournures": [
+    "Qui l'emportera, ou le sortant gardera-t-il la main, sur « Systèmes partisans » ?",
+    "Un événement marquant sur « Systèmes partisans » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "election",
+     14
+    ],
+    [
+     "evenement",
+     2
+    ],
+    [
+     "lieu_date",
+     2
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 649
+  },
+  {
+   "id": "frequence:soleil-espace:satellites",
+   "mecanisme": "frequence",
+   "nom": "Satellites et constellations",
+   "mots": [
+    "LEO",
+    "SpaceX",
+    "Starlink",
+    "Starship",
+    "constellation",
+    "debris",
+    "launch",
+    "rocket"
+   ],
+   "pourquoi": "19 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "soleil-espace:satellites",
+   "tournures": [
+    "« Satellites et constellations » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?",
+    "Un événement marquant sur « Satellites et constellations » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "seuil",
+     9
+    ],
+    [
+     "evenement",
+     8
+    ],
+    [
+     "lieu_date",
+     2
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "interdictions de survol pour opérations spatiales (FAA)",
+      "adaptateur": "tfr:SPACE OPERATIONS"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 495
+  },
+  {
+   "id": "frequence:dirigeants-elus:departs",
+   "mecanisme": "frequence",
+   "nom": "Départs du pouvoir et ce qui suit",
+   "mots": [
+    "out as",
+    "resign"
+   ],
+   "pourquoi": "17 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "dirigeants-elus:departs",
+   "tournures": [
+    "Un responsable lié à « Départs du pouvoir et ce qui suit » quittera-t-il son poste d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "depart",
+     16
+    ],
+    [
+     "election",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 47
+  },
+  {
+   "id": "frequence:competitions-culture:classements_force",
+   "mecanisme": "frequence",
+   "nom": "Classements de force et têtes de série",
+   "mots": [
+    "Elo",
+    "FIFA",
+    "champion",
+    "championship",
+    "poll",
+    "ranking",
+    "seed",
+    "speedrun",
+    "standings",
+    "tournament",
+    "world record"
+   ],
+   "pourquoi": "16 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "competitions-culture:classements_force",
+   "tournures": [
+    "Qui l'emportera, ou le sortant gardera-t-il la main, sur « Classements de force et têtes de série » ?",
+    "« Classements de force et têtes de série » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "election",
+     7
+    ],
+    [
+     "seuil",
+     5
+    ],
+    [
+     "evenement",
+     4
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "Elo des sélections nationales, calculé sur les résultats internationaux depuis 1872 (martj42/international_results, CC0)",
+      "adaptateur": "elo:selections:dispersion"
+     },
+     {
+      "source": "Elo des clubs de football (Club Elo, api.clubelo.com) ; dispersion des 20 meilleurs",
+      "adaptateur": "elo:clubs:dispersion"
+     },
+     {
+      "source": "Elo des joueurs du circuit ATP et WTA, calculé sur les matchs (Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0)",
+      "adaptateur": "elo:tennis_atp:dispersion"
+     },
+     {
+      "source": "Elo des équipes de la NFL, calculé sur les résultats (nflverse, CC BY 4.0)",
+      "adaptateur": "elo:nfl:dispersion"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 654
+  },
+  {
+   "id": "frequence:militaire:forces",
+   "mecanisme": "frequence",
+   "nom": "Forces armées et effectifs (active, réserve, conscription)",
+   "mots": [
+    "US military",
+    "annex",
+    "attack",
+    "attacks",
+    "bomb",
+    "invasion",
+    "military action",
+    "strikes",
+    "troops"
+   ],
+   "pourquoi": "16 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "militaire:forces",
+   "tournures": [
+    "Un événement marquant sur « Forces armées et effectifs (active, réserve, conscription) » d'ici le 2027-01-21 ?",
+    "La décision attendue sur « Forces armées et effectifs (active, réserve, conscription) » ira-t-elle dans le sens d'un durcissement d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     11
+    ],
+    [
+     "decision",
+     3
+    ],
+    [
+     "seuil",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 1966
+  },
+  {
+   "id": "frequence:inflation-mondiale:banques_centrales",
+   "mecanisme": "frequence",
+   "nom": "Banques centrales",
+   "mots": [
+    "Bank of England",
+    "Bank of Japan",
+    "ECB",
+    "European Central Bank",
+    "Fed",
+    "Federal-Reserve",
+    "Reserve Bank of Australia",
+    "central bank",
+    "interest rates",
+    "interest-rates",
+    "quantitative-tightening",
+    "rate hike",
+    "rate-cut",
+    "reserve bank"
+   ],
+   "pourquoi": "15 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "inflation-mondiale:banques_centrales",
+   "tournures": [
+    "La décision attendue sur « Banques centrales » ira-t-elle dans le sens d'un durcissement d'ici le 2027-01-21 ?",
+    "Un événement marquant sur « Banques centrales » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "decision",
+     6
+    ],
+    [
+     "evenement",
+     5
+    ],
+    [
+     "lieu_date",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "taux effectif de la Réserve fédérale (FRED)",
+      "adaptateur": "fred:DFF"
+     },
+     {
+      "source": "taux de dépôt de la BCE (FRED)",
+      "adaptateur": "fred:ECBDFR"
+     },
+     {
+      "source": "borne haute de la fourchette cible de la Fed (FRED DFEDTARU)",
+      "adaptateur": "fred:DFEDTARU"
+     }
+    ],
+    "catalogue": [
+     "cours_officiel"
+    ]
+   },
+   "articles_17j": 433
+  },
+  {
+   "id": "frequence:minerais-critiques:demande",
+   "mecanisme": "frequence",
+   "nom": "Demande (électrification, numérique et IA, défense)",
+   "mots": [
+    "COPPER",
+    "PLATINUM"
+   ],
+   "pourquoi": "14 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "minerais-critiques:demande",
+   "tournures": [
+    "« Demande (électrification, numérique et IA, défense) » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?",
+    "Un événement marquant sur « Demande (électrification, numérique et IA, défense) » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "seuil",
+     8
+    ],
+    [
+     "evenement",
+     5
+    ],
+    [
+     "lieu_date",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 101
+  },
+  {
+   "id": "frequence:inflation-mondiale:salaires",
+   "mecanisme": "frequence",
+   "nom": "Salaires et emploi",
+   "mots": [
+    "employment",
+    "jobless",
+    "labor-shortage",
+    "nonfarm-payrolls",
+    "unemployment",
+    "union",
+    "wage-growth"
+   ],
+   "pourquoi": "13 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "inflation-mondiale:salaires",
+   "tournures": [
+    "Un événement marquant sur « Salaires et emploi » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     13
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "salaire horaire moyen américain (FRED)",
+      "adaptateur": "fred:CES0500000003:var12"
+     },
+     {
+      "source": "taux de chômage américain (FRED)",
+      "adaptateur": "fred:UNRATE"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 418
+  },
+  {
+   "id": "frequence:competitions-culture:precurseurs_recompenses",
+   "mecanisme": "frequence",
+   "nom": "Précurseurs des récompenses (saison des prix)",
+   "mots": [
+    "CinemaScore",
+    "Eurovision",
+    "Person of the Year"
+   ],
+   "pourquoi": "12 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "competitions-culture:precurseurs_recompenses",
+   "tournures": [
+    "Un événement marquant sur « Précurseurs des récompenses (saison des prix) » d'ici le 2027-01-21 ?",
+    "Quand, où ou qui, pour « Précurseurs des récompenses (saison des prix) », d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     6
+    ],
+    [
+     "lieu_date",
+     2
+    ],
+    [
+     "compte",
+     2
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 24
+  },
+  {
+   "id": "frequence:ormuz:force",
+   "mecanisme": "frequence",
+   "nom": "Force armée",
+   "mots": [
+    "Hormuz",
+    "Strait of Hormuz",
+    "armed",
+    "defence",
+    "forces",
+    "iranian",
+    "military",
+    "security"
+   ],
+   "pourquoi": "12 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "ormuz:force",
+   "tournures": [
+    "Un événement marquant sur « Force armée » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     18
+    ],
+    [
+     "seuil",
+     1
+    ],
+    [
+     "decision",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "ACLED, événements de violence politique par semaine (compte Open, données agrégées gardées sur le serveur ; 2026-12-13)",
+      "adaptateur": "acled:Iran+United_Arab_Emirates+Oman:violence"
+     },
+     {
+      "source": "avions militaires visibles au-dessus des Émirats (adsb.fi)",
+      "adaptateur": "avions:AE"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 2257
+  },
+  {
+   "id": "frequence:ormuz:navigation",
+   "mecanisme": "frequence",
+   "nom": "Navigation commerciale",
+   "mots": [
+    "Hormuz",
+    "Strait of Hormuz",
+    "commercial",
+    "naval",
+    "ports",
+    "routes",
+    "shipping",
+    "trade"
+   ],
+   "pourquoi": "12 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "ormuz:navigation",
+   "tournures": [
+    "Un événement marquant sur « Navigation commerciale » d'ici le 2027-01-21 ?",
+    "« Navigation commerciale » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     14
+    ],
+    [
+     "seuil",
+     2
+    ],
+    [
+     "lieu_date",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "IMF PortWatch (navires par jour)",
+      "adaptateur": "portwatch_long:ormuz:navires"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 1232
+  },
+  {
+   "id": "frequence:politique-interieure:regime",
+   "mecanisme": "frequence",
+   "nom": "Régime et démocratie",
+   "mots": [
+    "dictatorship",
+    "totalitarian"
+   ],
+   "pourquoi": "12 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "politique-interieure:regime",
+   "tournures": [
+    "Un événement marquant sur « Régime et démocratie » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     12
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 3
+  },
+  {
+   "id": "frequence:reseaux-sociaux:personnalites",
+   "mecanisme": "frequence",
+   "nom": "Personnalités publiques qui communiquent par les plateformes",
+   "mots": [
+    "Elon Musk",
+    "Musk",
+    "tweet",
+    "tweets"
+   ],
+   "pourquoi": "12 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "reseaux-sociaux:personnalites",
+   "tournures": [
+    "Un événement marquant sur « Personnalités publiques qui communiquent par les plateformes » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     10
+    ],
+    [
+     "election",
+     1
+    ],
+    [
+     "seuil",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 179
+  },
+  {
+   "id": "frequence:transport-maritime:detroit_ormuz",
+   "mecanisme": "frequence",
+   "nom": "Détroit d'Ormuz",
+   "mots": [
+    "Hormuz",
+    "Strait of Hormuz"
+   ],
+   "pourquoi": "12 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "transport-maritime:detroit_ormuz",
+   "tournures": [
+    "Un événement marquant sur « Détroit d'Ormuz » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     11
+    ],
+    [
+     "seuil",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 213
+  },
+  {
+   "id": "frequence:economie-entreprises:defaillances",
+   "mecanisme": "frequence",
+   "nom": "Défaillances d'entreprises",
+   "mots": [
+    "10-Q",
+    "IPO"
+   ],
+   "pourquoi": "11 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "economie-entreprises:defaillances",
+   "tournures": [
+    "Un événement marquant sur « Défaillances d'entreprises » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     11
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 61
+  },
+  {
+   "id": "frequence:reseaux-sociaux:proprietaires_ligne",
+   "mecanisme": "frequence",
+   "nom": "Propriétaires et ligne des plateformes",
+   "mots": [
+    "Meta"
+   ],
+   "pourquoi": "11 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "reseaux-sociaux:proprietaires_ligne",
+   "tournures": [
+    "« Propriétaires et ligne des plateformes » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?",
+    "Un événement marquant sur « Propriétaires et ligne des plateformes » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "seuil",
+     6
+    ],
+    [
+     "evenement",
+     4
+    ],
+    [
+     "lieu_date",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 217
+  },
+  {
+   "id": "frequence:calendriers-echeances:dates_limites",
+   "mecanisme": "frequence",
+   "nom": "Dates limites des questions (convention)",
+   "mots": [
+    "Supreme Court",
+    "deadline",
+    "delayed",
+    "government shutdown",
+    "justices",
+    "shutdown"
+   ],
+   "pourquoi": "10 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "calendriers-echeances:dates_limites",
+   "tournures": [
+    "Un événement marquant sur « Dates limites des questions (convention) » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     9
+    ],
+    [
+     "compte",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 554
+  },
+  {
+   "id": "frequence:dirigeants-elus:justice_immunites",
+   "mecanisme": "frequence",
+   "nom": "Justice, immunités et poursuites",
+   "mots": [
+    "arrested",
+    "charged",
+    "impeached",
+    "imprisoned"
+   ],
+   "pourquoi": "10 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "dirigeants-elus:justice_immunites",
+   "tournures": [
+    "Un responsable lié à « Justice, immunités et poursuites » quittera-t-il son poste d'ici le 2027-01-21 ?",
+    "« Justice, immunités et poursuites » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "depart",
+     5
+    ],
+    [
+     "seuil",
+     2
+    ],
+    [
+     "evenement",
+     2
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 616
+  },
+  {
+   "id": "frequence:iran-nucleaire:conseil_securite",
+   "mecanisme": "frequence",
+   "nom": "Conseil de sécurité et droit international",
+   "mots": [
+    "veto"
+   ],
+   "pourquoi": "10 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "iran-nucleaire:conseil_securite",
+   "tournures": [
+    "La décision attendue sur « Conseil de sécurité et droit international » ira-t-elle dans le sens d'un durcissement d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "decision",
+     9
+    ],
+    [
+     "depart",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 0
+  },
+  {
+   "id": "frequence:non-proliferation:conseil_securite",
+   "mecanisme": "frequence",
+   "nom": "Conseil de sécurité",
+   "mots": [
+    "veto"
+   ],
+   "pourquoi": "10 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "non-proliferation:conseil_securite",
+   "tournures": [
+    "La décision attendue sur « Conseil de sécurité » ira-t-elle dans le sens d'un durcissement d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "decision",
+     9
+    ],
+    [
+     "depart",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 0
+  },
+  {
+   "id": "frequence:organisations-internationales:conseil_securite",
+   "mecanisme": "frequence",
+   "nom": "Conseil de sécurité (veto des cinq membres permanents)",
+   "mots": [
+    "veto"
+   ],
+   "pourquoi": "10 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "organisations-internationales:conseil_securite",
+   "tournures": [
+    "La décision attendue sur « Conseil de sécurité (veto des cinq membres permanents) » ira-t-elle dans le sens d'un durcissement d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "decision",
+     9
+    ],
+    [
+     "depart",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 0
+  },
+  {
+   "id": "frequence:sciences-techniques:gouvernance_labos",
+   "mecanisme": "frequence",
+   "nom": "Statut et gouvernance des laboratoires (structure, introduction en bourse)",
+   "mots": [
+    "IPO"
+   ],
+   "pourquoi": "10 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "sciences-techniques:gouvernance_labos",
+   "tournures": [
+    "Un événement marquant sur « Statut et gouvernance des laboratoires (structure, introduction en bourse) » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     10
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 57
+  },
+  {
+   "id": "frequence:calendriers-echeances:parlements",
+   "mecanisme": "frequence",
+   "nom": "Sessions parlementaires",
+   "mots": [
+    "general election",
+    "majority",
+    "most seats",
+    "parliamentary election",
+    "seats"
+   ],
+   "pourquoi": "9 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "calendriers-echeances:parlements",
+   "tournures": [
+    "Qui l'emportera, ou le sortant gardera-t-il la main, sur « Sessions parlementaires » ?"
+   ],
+   "formes_apprises": [
+    [
+     "election",
+     8
+    ],
+    [
+     "evenement",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 111
+  },
+  {
+   "id": "frequence:dirigeants-elus:popularite",
+   "mecanisme": "frequence",
+   "nom": "Popularité et légitimité",
+   "mots": [
+    "approval rating",
+    "poll"
+   ],
+   "pourquoi": "9 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "dirigeants-elus:popularite",
+   "tournures": [
+    "Un événement marquant sur « Popularité et légitimité » d'ici le 2027-01-21 ?",
+    "« Popularité et légitimité » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     7
+    ],
+    [
+     "seuil",
+     2
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 22
+  },
+  {
+   "id": "frequence:militaire:doctrines",
+   "mecanisme": "frequence",
+   "nom": "Doctrines, postures et exercices",
+   "mots": [
+    "attack",
+    "attacks",
+    "bomb",
+    "military action",
+    "strikes"
+   ],
+   "pourquoi": "9 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "militaire:doctrines",
+   "tournures": [
+    "Un événement marquant sur « Doctrines, postures et exercices » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     6
+    ],
+    [
+     "decision",
+     1
+    ],
+    [
+     "seuil",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 1630
+  },
+  {
+   "id": "frequence:relief-et-montagnes:seismes_volcans",
+   "mecanisme": "frequence",
+   "nom": "Séismes et volcans",
+   "mots": [
+    "earthquake"
+   ],
+   "pourquoi": "9 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "relief-et-montagnes:seismes_volcans",
+   "tournures": [
+    "Un événement marquant sur « Séismes et volcans » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     9
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "séismes de magnitude 6 et plus, par jour (catalogue USGS)",
+      "adaptateur": "seismes:m6"
+     }
+    ],
+    "catalogue": [
+     "gdacs"
+    ]
+   },
+   "articles_17j": 109
+  },
+  {
+   "id": "frequence:transport-maritime:detroits",
+   "mecanisme": "frequence",
+   "nom": "Détroits et canaux (le système des goulets)",
+   "mots": [
+    "Bab el-Mandeb",
+    "Bosporus",
+    "Malacca",
+    "Panama",
+    "Suez",
+    "shipping"
+   ],
+   "pourquoi": "9 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "transport-maritime:detroits",
+   "tournures": [
+    "Un événement marquant sur « Détroits et canaux (le système des goulets) » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     16
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "IMF PortWatch, porte-conteneurs à Suez",
+      "adaptateur": "portwatch_long:suez:porte_conteneurs"
+     },
+     {
+      "source": "IMF PortWatch, navires à Bab-el-Mandeb",
+      "adaptateur": "portwatch_long:bab_el_mandeb:navires"
+     },
+     {
+      "source": "IMF PortWatch, navires à Panama",
+      "adaptateur": "portwatch_long:panama:navires"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 94
+  },
+  {
+   "id": "frequence:transport-maritime:fret",
+   "mecanisme": "frequence",
+   "nom": "Prix du fret",
+   "mots": [
+    "Bab el-Mandeb",
+    "Suez",
+    "shipping"
+   ],
+   "pourquoi": "9 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "transport-maritime:fret",
+   "tournures": [
+    "Un événement marquant sur « Prix du fret » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     9
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 80
+  },
+  {
+   "id": "frequence:dirigeants-elus:diplomatie_personnelle",
+   "mecanisme": "frequence",
+   "nom": "Diplomatie personnelle (sommets, rencontres, appels)",
+   "mots": [
+    "bilateral meeting",
+    "diplomatic meeting",
+    "summit",
+    "visit"
+   ],
+   "pourquoi": "8 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "dirigeants-elus:diplomatie_personnelle",
+   "tournures": [
+    "Une rencontre de haut niveau aura-t-elle lieu sur « Diplomatie personnelle (sommets, rencontres, appels) » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "rencontre",
+     8
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 586
+  },
+  {
+   "id": "frequence:corruption:lutte",
+   "mecanisme": "frequence",
+   "nom": "Lutte contre la corruption (lois, agences, parquets)",
+   "mots": [
+    "Justice Department",
+    "hawks"
+   ],
+   "pourquoi": "7 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "corruption:lutte",
+   "tournures": [
+    "Un événement marquant sur « Lutte contre la corruption (lois, agences, parquets) » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     7
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 88
+  },
+  {
+   "id": "frequence:elections-amerique-latine:partis_gouverneurs",
+   "mecanisme": "frequence",
+   "nom": "Partis, coalitions et gouverneurs",
+   "mots": [
+    "governor"
+   ],
+   "pourquoi": "7 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "elections-amerique-latine:partis_gouverneurs",
+   "tournures": [
+    "Qui l'emportera, ou le sortant gardera-t-il la main, sur « Partis, coalitions et gouverneurs » ?"
+   ],
+   "formes_apprises": [
+    [
+     "election",
+     5
+    ],
+    [
+     "depart",
+     1
+    ],
+    [
+     "evenement",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 136
+  },
+  {
+   "id": "frequence:elections-amerique-latine:scrutins",
+   "mecanisme": "frequence",
+   "nom": "Scrutins et primaires",
+   "mots": [
+    "governor"
+   ],
+   "pourquoi": "7 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "elections-amerique-latine:scrutins",
+   "tournures": [
+    "Qui l'emportera, ou le sortant gardera-t-il la main, sur « Scrutins et primaires » ?"
+   ],
+   "formes_apprises": [
+    [
+     "election",
+     5
+    ],
+    [
+     "depart",
+     1
+    ],
+    [
+     "evenement",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 136
+  },
+  {
+   "id": "frequence:securite-publique:justice",
+   "mecanisme": "frequence",
+   "nom": "Justice",
+   "mots": [
+    "DOJ",
+    "arrested",
+    "charged",
+    "imprisoned"
+   ],
+   "pourquoi": "7 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "securite-publique:justice",
+   "tournures": [
+    "Un événement marquant sur « Justice » d'ici le 2027-01-21 ?",
+    "« Justice » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     3
+    ],
+    [
+     "seuil",
+     2
+    ],
+    [
+     "lieu_date",
+     2
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 748
+  },
+  {
+   "id": "frequence:dirigeants-elus:parlementaires",
+   "mecanisme": "frequence",
+   "nom": "Parlementaires et élus",
+   "mots": [
+    "Marine Le Pen",
+    "Siegmund",
+    "Ulrich Siegmund",
+    "le pen"
+   ],
+   "pourquoi": "6 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "dirigeants-elus:parlementaires",
+   "tournures": [
+    "Un événement marquant sur « Parlementaires et élus » d'ici le 2027-01-21 ?",
+    "Qui l'emportera, ou le sortant gardera-t-il la main, sur « Parlementaires et élus » ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     3
+    ],
+    [
+     "election",
+     3
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 310
+  },
+  {
+   "id": "frequence:guerre-levant:israel",
+   "mecanisme": "frequence",
+   "nom": "Israël",
+   "mots": [
+    "Benjamin Netanyahu",
+    "Gadi Eisenkot",
+    "IDF",
+    "Iron Dome",
+    "Knesset",
+    "Netanyahu",
+    "Tel Aviv"
+   ],
+   "pourquoi": "6 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "guerre-levant:israel",
+   "tournures": [
+    "Un responsable lié à « Israël » quittera-t-il son poste d'ici le 2027-01-21 ?",
+    "Un événement marquant sur « Israël » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "depart",
+     4
+    ],
+    [
+     "evenement",
+     3
+    ],
+    [
+     "decision",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "nombre de gestes d'Israël envers l'Iran (GDELT)",
+      "adaptateur": "gestes:ISR:IRN"
+     },
+     {
+      "source": "nombre de gestes d'Israël envers le Liban (GDELT)",
+      "adaptateur": "gestes:ISR:LBN"
+     },
+     {
+      "source": "manifestations par jour en Israël (GDELT)",
+      "adaptateur": "manifestations:IL"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 581
+  },
+  {
+   "id": "frequence:militaire:bases_projection",
+   "mecanisme": "frequence",
+   "nom": "Bases à l'étranger et projection de puissance",
+   "mots": [
+    "annex",
+    "invasion",
+    "troops"
+   ],
+   "pourquoi": "6 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "militaire:bases_projection",
+   "tournures": [
+    "Un événement marquant sur « Bases à l'étranger et projection de puissance » d'ici le 2027-01-21 ?",
+    "La décision attendue sur « Bases à l'étranger et projection de puissance » ira-t-elle dans le sens d'un durcissement d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     4
+    ],
+    [
+     "decision",
+     2
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 280
+  },
+  {
+   "id": "frequence:organisations-internationales:clubs_puissances",
+   "mecanisme": "frequence",
+   "nom": "Clubs de puissances (G7, G20, OCS, BRICS)",
+   "mots": [
+    "G20",
+    "G7",
+    "G8"
+   ],
+   "pourquoi": "6 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "organisations-internationales:clubs_puissances",
+   "tournures": [
+    "Un événement marquant sur « Clubs de puissances (G7, G20, OCS, BRICS) » d'ici le 2027-01-21 ?",
+    "Une rencontre de haut niveau aura-t-elle lieu sur « Clubs de puissances (G7, G20, OCS, BRICS) » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     4
+    ],
+    [
+     "rencontre",
+     2
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 1601
+  },
+  {
+   "id": "frequence:politique-americaine:tribunaux",
+   "mecanisme": "frequence",
+   "nom": "Tribunaux",
+   "mots": [
+    "Supreme Court",
+    "USA",
+    "courts",
+    "judicial",
+    "judiciary",
+    "justices",
+    "legal",
+    "ruling",
+    "rulings"
+   ],
+   "pourquoi": "6 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "politique-americaine:tribunaux",
+   "tournures": [
+    "Un événement marquant sur « Tribunaux » d'ici le 2027-01-21 ?",
+    "« Tribunaux » dépassera-t-il un seuil donné d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     5
+    ],
+    [
+     "seuil",
+     2
+    ],
+    [
+     "compte",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "dossiers déposés à la Cour suprême par jour (CourtListener, comptes)",
+      "adaptateur": "tribunaux:scotus"
+     },
+     {
+      "source": "dossiers déposés à la cour d'appel du district de Columbia (CourtListener, comptes)",
+      "adaptateur": "tribunaux:cadc"
+     },
+     {
+      "source": "procès contre l'administration déposés par mois (tracker de Just Security ; comptes, aucune partie nommée)",
+      "adaptateur": "proces"
+     },
+     {
+      "source": "procès où l'action du gouvernement est bloquée, par mois de dépôt (Just Security)",
+      "adaptateur": "proces:bloque"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 934
+  },
+  {
+   "id": "frequence:russie-ukraine:negociations",
+   "mecanisme": "frequence",
+   "nom": "Négociations et diplomatie",
+   "mots": [
+    "Putin",
+    "Vladimir Putin",
+    "ceasefire",
+    "peace agreement",
+    "summit"
+   ],
+   "pourquoi": "6 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "russie-ukraine:negociations",
+   "tournures": [
+    "Une rencontre de haut niveau aura-t-elle lieu sur « Négociations et diplomatie » d'ici le 2027-01-21 ?",
+    "Un accord (ou un cessez-le-feu) sera-t-il signé sur « Négociations et diplomatie » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "rencontre",
+     3
+    ],
+    [
+     "accord",
+     2
+    ],
+    [
+     "evenement",
+     1
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "GDELT, nombre de gestes de la Russie envers l'Ukraine",
+      "adaptateur": "gestes:RUS:UKR"
+     },
+     {
+      "source": "événements conflictuels Russie–Ukraine par mois (GDELT)",
+      "adaptateur": "paire_mois:RU:UA:conflit"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 1182
+  },
+  {
+   "id": "frequence:climat-extremes:exposes",
+   "mecanisme": "frequence",
+   "nom": "Sociétés et infrastructures exposées",
+   "mots": [
+    "Hurricanes",
+    "evacuation",
+    "floodwall",
+    "grid",
+    "infrastructure",
+    "vulnerability"
+   ],
+   "pourquoi": "5 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "climat-extremes:exposes",
+   "tournures": [
+    "Un événement marquant sur « Sociétés et infrastructures exposées » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     6
+    ]
+   ],
+   "puits": {
+    "series": [
+     {
+      "source": "coupures d'internet par pays (OONI, signe indirect de coupures de courant)",
+      "adaptateur": "ooni:IN"
+     },
+     {
+      "source": "interdictions de survol pour danger (feux, catastrophes ; FAA)",
+      "adaptateur": "tfr:HAZARDS"
+     },
+     {
+      "source": "jours par an de chaleur ressentie UTCI > 32 °C dans les centres urbains du monde, moyenne par décennie 1970-2020, pondér",
+      "adaptateur": "ucdb:WLD:jours_utci32"
+     },
+     {
+      "source": "part de la population des centres urbains exposée à une crue fluviale centennale, monde (GHS-UCDB R2024A, JRC)",
+      "adaptateur": "ucdb:WLD:part_crue_fluviale_100"
+     }
+    ],
+    "catalogue": []
+   },
+   "articles_17j": 201
+  },
+  {
+   "id": "frequence:croyances-religions:christianisme",
+   "mecanisme": "frequence",
+   "nom": "Christianisme",
+   "mots": [
+    "Christians",
+    "Jesus",
+    "Shakers"
+   ],
+   "pourquoi": "5 questions des plateformes en 14 jours",
+   "jusquau": "2027-01-21",
+   "compartiment": "croyances-religions:christianisme",
+   "tournures": [
+    "Un événement marquant sur « Christianisme » d'ici le 2027-01-21 ?"
+   ],
+   "formes_apprises": [
+    [
+     "evenement",
+     5
+    ]
+   ],
+   "puits": {
+    "series": [],
+    "catalogue": []
+   },
+   "articles_17j": 79
+  }
+ ],
+ "temoins": [
+  {
+   "compartiment": "afrique:climat_continent",
+   "mots": [
+    "Sahel",
+    "Horn of Africa",
+    "drought",
+    "climate change",
+    "precipitation"
+   ],
+   "pas": "semaine"
+  },
+  {
+   "compartiment": "crises-bancaires:depots",
+   "mots": [
+    "deposit outflow",
+    "FDIC",
+    "liquidity",
+    "uninsured deposits",
+    "reserve ratio"
+   ],
+   "pas": "semaine"
+  },
+  {
+   "compartiment": "infrastructures-critiques:reseaux",
+   "mots": [
+    "interdependence",
+    "SCADA",
+    "pipeline",
+    "substation",
+    "telecom"
+   ],
+   "pas": "semaine"
+  },
+  {
+   "compartiment": "flux-mondiaux:flux_energie",
+   "mots": [
+    "grid interconnection",
+    "power export",
+    "hydrocarbon transit",
+    "pipeline flow",
+    "LNG shipping"
+   ],
+   "pas": "semaine"
+  },
+  {
+   "compartiment": "inde:mousson",
+   "mots": [
+    "monsoon",
+    "rainfall",
+    "precipitation",
+    "La-Nina",
+    "El-Nino"
+   ],
+   "pas": "semaine"
+  },
+  {
+   "compartiment": "observateur-mesure:biais",
+   "mots": [
+    "Censor",
+    "Propaganda",
+    "Reuter",
+    "TASS",
+    "AP"
+   ],
+   "pas": "semaine"
+  },
+  {
+   "compartiment": "transport-maritime:flottes",
+   "mots": [
+    "Maersk",
+    "MSC",
+    "shadow fleet",
+    "tanker",
+    "carrier"
+   ],
+   "pas": "semaine"
+  },
+  {
+   "compartiment": "ormuz:flux_energie",
+   "mots": [
+    "energy",
+    "flow",
+    "transmission",
+    "pipeline",
+    "supply",
+    "infrastructure"
+   ],
+   "pas": "semaine"
+  },
+  {
+   "compartiment": "crises-bancaires:bilans",
+   "mots": [
+    "balance sheet",
+    "insolvency",
+    "write-down",
+    "non-performing loans",
+    "impairment"
+   ],
+   "pas": "semaine"
+  },
+  {
+   "compartiment": "climat-extremes:exposes",
+   "mots": [
+    "infrastructure",
+    "vulnerability",
+    "grid",
+    "evacuation",
+    "floodwall"
+   ],
+   "pas": "semaine"
+  },
+  {
+   "compartiment": "humain:nous_eux",
+   "mots": [
+    "polarization",
+    "outgroup",
+    "dehumanization",
+    "tribalism",
+    "boundary"
+   ],
+   "pas": "semaine"
+  },
+  {
+   "compartiment": "economie-chinoise:exterieur",
+   "mots": [
+    "Belt",
+    "Road",
+    "FDI",
+    "tariff",
+    "sanctions"
+   ],
+   "pas": "semaine"
+  },
+  {
+   "compartiment": "humain:croyance_complot",
+   "mots": [
+    "conspiracy",
+    "misinformation",
+    "disinformation",
+    "secret",
+    "cabal"
+   ],
+   "pas": "semaine"
+  }
+ ]
+}
