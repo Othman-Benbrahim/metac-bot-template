@@ -36,3 +36,5 @@
 - [jordan-executes-nine-people-convicted-in-church-attack](jordan-executes-nine-people-convicted-in-church-attack.md) (telephone/Qwen3-14B-Q4_0)
 - [two-killed-in-vehicle-explosion-near-iran-s-tehran-probe-on](two-killed-in-vehicle-explosion-near-iran-s-tehran-probe-on.md) (telephone/Qwen3-14B-Q4_0)
 - [lebanese-pm-proposes-referendum-on-disarming-hezbollah](lebanese-pm-proposes-referendum-on-disarming-hezbollah.md) (telephone/Qwen3-14B-Q4_0)
+- [spacex-postpones-starship-launch-for-one-day-due-to-weather](spacex-postpones-starship-launch-for-one-day-due-to-weather.md) (telephone/Qwen3-14B-Q4_0)
+- [le-pen-says-will-not-provide-kiev-with-additional-financing](le-pen-says-will-not-provide-kiev-with-additional-financing.md) (telephone/Qwen3-14B-Q4_0)
