@@ -1,12 +1,25 @@
 {
- "genere_le": "2026-12-21",
- "questions_ouvertes": 145,
+ "genere_le": "2026-12-22",
+ "questions_ouvertes": 142,
  "etats": {
-  "aucune": 117,
+  "aucune": 113,
   "servie": 3,
-  "reconnue depuis la prévision": 25
+  "reconnue depuis la prévision": 25,
+  "reconnue sans servir": 1
  },
- "reconnues_sans_servir": [],
+ "reconnues_sans_servir": [
+  {
+   "question_id": "47302",
+   "titre": "How many additional US states will enter litigation against Kalshi or Polymarket during December 2026?",
+   "type": "choix_multiple",
+   "briques": [
+    "comptage"
+   ],
+   "prevue_le": "2026-12-22",
+   "version_bot": "0.10.411",
+   "url": "https://www.metaculus.com/questions/47051"
+  }
+ ],
  "reconnues_depuis_la_prevision": [
   {
    "question_id": "47022",
@@ -288,7 +301,7 @@
   {
    "type": "binaire",
    "forme": "autre",
-   "questions": 16,
+   "questions": 15,
    "compartiments": {
     "calendriers-echeances:elections": 1,
     "dirigeants-elus:mandats_succession": 1,
@@ -303,11 +316,11 @@
   {
    "type": "numerique",
    "forme": "autre",
-   "questions": 15,
+   "questions": 14,
    "compartiments": {
     "dirigeants-elus:executifs": 2,
     "politique-americaine:executif": 2,
-    "politique-interieure:gouvernement": 1
+    "crises-bancaires:marches": 2
    },
    "exemples": [
     "What will net outlays by the US government be in millions of dollars in FY 2028?",
@@ -318,7 +331,7 @@
   {
    "type": "numerique",
    "forme": "prix ou rendement",
-   "questions": 15,
+   "questions": 14,
    "compartiments": {
     "crises-bancaires:seuils_de_prix": 8,
     "crises-bancaires:marches": 7,
@@ -581,17 +594,6 @@
    },
    "exemples": [
     "Who will be ranked first in the Men's FIS Alpine Ski World Cup standings at the end of 2026?"
-   ]
-  },
-  {
-   "type": "choix_multiple",
-   "forme": "loi, justice, régulation",
-   "questions": 1,
-   "compartiments": {
-    "sciences-techniques:developpement": 1
-   },
-   "exemples": [
-    "Which will occur next in the FDA’s review of Camurus’s CAM2029 for acromegaly before January 1, 2027?"
    ]
   },
   {

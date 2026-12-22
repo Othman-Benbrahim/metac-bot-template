@@ -1,8 +1,8 @@
 {
- "calcule_le": "2026-12-21",
+ "calcule_le": "2026-12-22",
  "procedure": "preenregistrements/alarme-nuisance.md",
  "seuil_e": 20.0,
- "traces": 78,
+ "traces": 79,
  "suivis": {
   "contradicteur_garde_fou": {
    "questions": 2,
@@ -11,9 +11,9 @@
    "alarme": false
   },
   "pipeline": {
-   "questions": 24,
-   "perte_cumulee_points": -474.9,
-   "e": 0.908,
+   "questions": 26,
+   "perte_cumulee_points": -504.9,
+   "e": 0.86,
    "alarme": false
   }
  },
