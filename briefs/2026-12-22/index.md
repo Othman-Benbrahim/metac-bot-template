@@ -26,3 +26,4 @@
 - [senate-sounds-alarm-over-brain-drain-as-1-87m-professionals](senate-sounds-alarm-over-brain-drain-as-1-87m-professionals.md) (telephone/Qwen3-14B-Q4_0)
 - [govt-extends-austerity-measures-until-march-2027](govt-extends-austerity-measures-until-march-2027.md) (telephone/Qwen3-14B-Q4_0)
 - [serbia-s-former-pm-vucevic-arrested-in-corruption-investigat](serbia-s-former-pm-vucevic-arrested-in-corruption-investigat.md) (telephone/Qwen3-14B-Q4_0)
+- [earthquake-of-magnitude-3-9-strikes-afghanistan](earthquake-of-magnitude-3-9-strikes-afghanistan.md) (telephone/Qwen3-14B-Q4_0)
