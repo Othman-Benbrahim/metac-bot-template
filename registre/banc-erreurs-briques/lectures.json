@@ -1,12 +1,33 @@
 {
  "lectures": [],
- "etat": {},
+ "etat": {
+  "prix": {
+   "type": "numerique",
+   "issues_admises": 0,
+   "jugees": 1,
+   "hors_domaine": 1,
+   "verdicts": {
+    "hors_domaine": 1
+   },
+   "integrite": {}
+  },
+  "taux": {
+   "type": "numerique",
+   "issues_admises": 3,
+   "jugees": 3,
+   "hors_domaine": 0,
+   "verdicts": {
+    "conforme": 3
+   },
+   "integrite": {}
+  }
+ },
  "echecs": {
   "briques_en_echec_au_scellement": 0,
   "compteurs": {}
  },
- "questions_vues": 1184,
- "questions_declenchees": 20,
+ "questions_vues": 1556,
+ "questions_declenchees": 29,
  "issues_non_admissibles": 0,
- "mis_a_jour": "2026-12-21"
+ "mis_a_jour": "2026-12-22"
 }
