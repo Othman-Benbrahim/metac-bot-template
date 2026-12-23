@@ -16,3 +16,8 @@
 - [attaques-russes-sur-kyiv-et-zaporizhzhia-avant-une-treve-de](attaques-russes-sur-kyiv-et-zaporizhzhia-avant-une-treve-de.md) (mistral/mistral-small-latest)
 - [deces-d-un-mexicain-en-detention-ice-aux-etats-unis-reaction](deces-d-un-mexicain-en-detention-ice-aux-etats-unis-reaction.md) (mistral/mistral-small-latest)
 - [quarantaine-de-plus-de-70-personnes-a-bale-apres-une-epidemi](quarantaine-de-plus-de-70-personnes-a-bale-apres-une-epidemi.md) (mistral/mistral-small-latest)
+- [hollywood-titan-clint-eastwood-dead-at-96-leaving-a-towering](hollywood-titan-clint-eastwood-dead-at-96-leaving-a-towering.md) (telephone/Qwen3-14B-Q4_0)
+- [no-immediate-plan-for-new-iran-action-trump-says-after-talks](no-immediate-plan-for-new-iran-action-trump-says-after-talks.md) (telephone/Qwen3-14B-Q4_0)
+- [treasure-hunters-flock-to-chinese-riverbed-after-historic-co](treasure-hunters-flock-to-chinese-riverbed-after-historic-co.md) (telephone/Qwen3-14B-Q4_0)
+- [us-congress-passes-bill-to-ban-prediction-market-bets-on-war](us-congress-passes-bill-to-ban-prediction-market-bets-on-war.md) (telephone/Qwen3-14B-Q4_0)
+- [russian-court-sentences-person-to-15-years-in-prison-for-tre](russian-court-sentences-person-to-15-years-in-prison-for-tre.md) (telephone/Qwen3-14B-Q4_0)
