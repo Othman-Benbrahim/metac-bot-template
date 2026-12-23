@@ -1,0 +1,298 @@
+{
+ "candidats": [
+  "INC@4",
+  "CTR@4",
+  "REC@4",
+  "HIE@5",
+  "COM@5",
+  "CTR@5"
+ ],
+ "contre_candidate": [
+  "REC@4",
+  "COM@5"
+ ],
+ "mots": [
+  {
+   "carte": "INC",
+   "strate": 4,
+   "intensite": "F",
+   "fait": "Le 7 décembre 2026, Alpöge annonce 41 énoncés Lean obtenus avec « an anonymous-for-now colleague » et Claude ; le 18 décembre il ne nomme toujours pas le collaborateur et ne donne aucune date de publication de « The Definition », tandis que les identifiants du Lean sont obfusqués (codes `w911996`, `P.M00010`) et qu'Anthropic n'a fait aucune déclaration publique.",
+   "objet": "identité du collaborateur anonyme d'Alpöge",
+   "source": "MLQ.ai, « Alpöge apologizes for scrambled Claude proofs, cites crypto safeguards » (2026-12-19) ; Scientific American, « Anthropic researcher claims to have toppled several of math's most famous problems » (2026-12-08) ; dépôt GitHub AndrewVSutherland/alpoge-anon-claude",
+   "source_url": "https://mlq.ai/news/alpoge-apologizes-for-scrambled-claude-proofs-cites-crypto-safeguards",
+   "date_consultation": "2026-12-23",
+   "classe_source": "contemporain",
+   "contre_observation": "Le 18 décembre, Alpöge nomme publiquement un autre collègue, Luke Sernau, qui a « produced much higher-quality Lean for all of the results » ; cela montre que la nomination est possible et pourrait précéder la fenêtre, mais ne lève pas l'indétermination sur le collaborateur anonyme.",
+   "portee": "marginale",
+   "test": "double",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un média spécialisé (MLQ.ai) et un magazine scientifique (Scientific American) rapportant chacun directement le post d'Alpöge et l'état de l'anonymat, sans se recopier"
+   },
+   "passage": [
+    {
+     "localisation": "MLQ.ai, 3e paragraphe",
+     "relation": "soutient",
+     "extrait": "The post does not name Alpöge's still-anonymous collaborator or give a date for publishing The Definition"
+    },
+    {
+     "localisation": "Scientific American, 3e paragraphe",
+     "relation": "soutient",
+     "extrait": "alongside an “anonymous-for-now colleague” and the heavy use of his internal access to Claude"
+    },
+    {
+     "localisation": "GitHub AndrewVSutherland/alpoge-anon-claude, README",
+     "relation": "soutient",
+     "extrait": "every identifier and module name of the development is a code such as `w911996` or `P.M00010`"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs états cachés (identité du collaborateur) restent possibles pour les acteurs et cette indétermination organise leurs conduites : anonymat délibéré, identifiants obfusqués, silence d'Anthropic, vérification par Sutherland sans nom",
+    "support": {
+     "type": "texte",
+     "reference": "post d'Alpöge du 7 décembre 2026 (x.com/__alpoge__/status/2130080183470411888) et dépôt de vérification Sutherland",
+     "disponible_le": "2026-12-16"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée : attente d'une divulgation, dispositifs provisoires (anonymat, obfuscation), recherche d'information",
+    "contredirait": "une identité déjà connue des acteurs ou des conduites identiques quelle que soit l'issue"
+   },
+   "option": {
+    "acteur": "Alpöge",
+    "avant": "publier les énoncés en attribuant à un collègue anonyme",
+    "apres": "toute divulgation ultérieure change le régime d'attribution et de crédit des 41 résultats"
+   },
+   "a6": "INCERTITUDE@4 : CONTRAINTE → (aucune règle ou sanction retirant une option nommée n'est documentée ; le silence d'Anthropic n'est pas une contrainte active) ; ÉMERGENCE → (aucune norme implicite de groupe n'est observée comme organisant l'anonymat)"
+  },
+  {
+   "carte": "CTR",
+   "strate": 4,
+   "intensite": "f",
+   "fait": "Le 16 décembre 2026, la communauté mathématique appelle à condamner Alpöge et Anthropic et à ne pas collaborer avec Alpöge, et le Lean communautaire à ne pas traiter du code « maliciously obfuscated » ; le 14 décembre, Sutherland vérifie les 41 énoncés mais Elliot Glazer note que le code « appears systematically obfuscated ».",
+   "objet": "accès lisible aux preuves Lean d'Alpöge",
+   "source": "Proofs and Prompts, « Condemn Alpöge and Anthropic's anti-scientific behavior » (2026-12-16) ; Postcutoff, « Alpöge's 41 Lean proofs verified » (2026-12-15)",
+   "source_url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
+   "date_consultation": "2026-12-23",
+   "classe_source": "contemporain",
+   "contre_observation": "Sutherland a produit une édition lisible du dépôt (identifiants remplacés, 12 édits) et les 41 énoncés passent les vérifications : l'option de lire les preuves n'est donc pas totalement exclue, seulement rendue coûteuse.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un billet d'appel au boycott (Proofs and Prompts) et un compte rendu de vérification (Postcutoff) : deux producteurs distincts rapportant l'obfuscation et la réaction"
+   },
+   "passage": [
+    {
+     "localisation": "Proofs and Prompts, TL;DR",
+     "relation": "soutient",
+     "extrait": "The Lean community should not cooperate and process Lean code that has been maliciously obfuscated."
+    },
+    {
+     "localisation": "Postcutoff, 2e paragraphe",
+     "relation": "soutient",
+     "extrait": "Elliot Glazer says the released code ‘appears systematically obfuscated’"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une règle ou sanction sociale (appel au boycott, refus de traiter le code obfusqué) retire l'option de collaborer ou de lire directement les preuves",
+    "support": {
+     "type": "texte",
+     "reference": "lettre ouverte d'Alvaro Lozano-Robledo relayée par Proofs and Prompts (2026-12-16)",
+     "disponible_le": "2026-12-16"
+    },
+    "attendu": "une option nommée (collaborer avec Alpöge, traiter le Lean obfusqué) devient inaccessible ou sanctionnée",
+    "contredirait": "une option restée pleinement accessible, seulement plus coûteuse"
+   },
+   "option": {
+    "acteur": "mathématiciens du Lean",
+    "avant": "traiter et lire le code Lean d'Alpöge",
+    "apres": "refuser de coopérer avec Alpöge sous peine de sanction communautaire"
+   }
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Entre le 24 décembre 2026 et le 7 janvier 2027, Alpöge, le collaborateur ou Anthropic nomme-t-il explicitement le collaborateur anonyme (ou un média crédible confirmé par l'une de ces parties) ?",
+   "si_oui": "INC@4",
+   "si_non": "indetermine",
+   "resolution": "post d'Alpöge sur X, déclaration d'Anthropic ou article de média crédible confirmé par une des parties, daté dans la fenêtre",
+   "justification": {
+    "oui": "une divulgation qualifiante lève l'indétermination publique sur l'identité et fait disparaître INC@4",
+    "non": "l'absence de divulgation qualifiante maintient l'indétermination jusqu'à la fin de la fenêtre"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Le dépôt de vérification de Sutherland ou un preprint créditant le collaborateur par un nom (byline, remerciements) établit-il un lien non ambigu avec le collaborateur anonyme avant le 24 décembre 2026 ?",
+   "si_oui": "INC@4",
+   "si_non": "indetermine",
+   "resolution": "mise à jour du dépôt github.com/AndrewVSutherland/alpoge-anon-claude ou d'un arXiv avec byline nommant le collaborateur, datée",
+   "justification": {
+    "oui": "un crédit de byline établissant le lien nommerait le collaborateur et annulerait la question (divulgation antérieure à la fenêtre)",
+    "non": "l'absence d'un tel crédit laisse l'indétermination intacte à l'ouverture de la fenêtre"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "REC@4": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "COM@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "REC@4": "non_cherchee",
+  "HIE@5": "non_cherchee",
+  "COM@5": "non_cherchee",
+  "CTR@5": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-23 | 16 jours] INCERTITUDE@4[F] + CONTRAINTE@4[f]",
+ "disponible_le": "2026-12-23",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@4"
+   ],
+   "requete": "Alpöge anonymous collaborator identity disclosure December 2026 January 2027",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@4",
+    "CTR@4"
+   ],
+   "requete": "Alpöge collaborator named vs still anonymous news coverage January 2027",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@4"
+   ],
+   "requete": "Anthropic statement collaborator identity abc conjecture proofs",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@4"
+   ],
+   "requete": "Alpöge obfuscated Lean identifiers anti-scientific criticism release policy",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@4",
+    "REC@4"
+   ],
+   "requete": "Alpöge collaborator credit byline repository arXiv paper",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@4"
+   ],
+   "requete": "Alpöge holiday delay no paper released January 2027",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "REC@4"
+   ],
+   "requete": "Alpöge collaborator acknowledgement credit December 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "REC@4",
+    "INC@4"
+   ],
+   "requete": "confirmed identity vs unconfirmed guess Alpöge colleague",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "REC@4"
+   ],
+   "requete": "Alpöge declines to name collaborator interview",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "Anthropic public comment employee abc conjecture proofs identity",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@5",
+    "COM@5"
+   ],
+   "requete": "Anthropic official statement vs media report collaborator name",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "COM@5"
+   ],
+   "requete": "Sutherland verification page Anonymous collaborator update",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "INCERTITUDE@4 disparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si le collaborateur « anonymous-for-now » est nommé publiquement entre le 24 décembre 2026 et le 7 janvier 2027 inclus (UTC) par Alpöge, le collaborateur lui-même, Anthropic, ou une source crédible confirmant explicitement l'identité avec l'une de ces parties.",
+   "source_resolution": {
+    "emetteur": "Levent Alpöge, le collaborateur anonyme, Anthropic, ou une source crédible (ex. Andrew Sutherland, MIT) confirmant explicitement l'identité",
+    "document": "Post X d'Alpöge du 7 décembre 2026 (https://x.com/__alpoge__/status/2130080183470411888) et toute divulgation publique ultérieure dans la fenêtre",
+    "regle_ambiguite": "La divulgation doit lier sans ambiguïté le nom au collaborateur ; une signature ou un crédit de dépôt ne qualifie que s'il établit ce lien ; les spéculations et indices non confirmés ne qualifient pas ; un collaborateur non humain doit être spécifiquement identifié ; on retient la première divulgation qualifiante, même documentée plus tard ; si elle précède le 24 décembre, la question est annulée."
+   },
+   "vue_exterieure": {
+    "frequence": 0.004383561643835615,
+    "classe_de_reference": "dé-anonymisations publiques d'un collaborateur ou auteur anonyme d'un travail mathématique, par l'auteur principal, le collaborateur lui-même, l'institution commanditaire ou une source crédible confirmant l'identité",
+    "source": "Recherche [R1], [R2], [R3] : aucun cas qualifiant dans la période 2020-2026 ; seul cas voisin non qualifiant (Vitalik Buterin, juillet 2026, contribution anonyme à une proposition Ethereum, pas un travail mathématique)",
+    "periode": "2020-2026",
+    "disponible_le": "2026-12-23",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine n'est fournie ; le registre historique disponible ne contient qu'un cas non qualifiant (Buterin), insuffisant pour une classe alternative honnête.",
+    "ecart_critere": "La classe imposée exige une divulgation nominative par l'auteur principal, le collaborateur, l'institution ou une source crédible ; le cas voisin (Buterin) est une auto-révélation d'une contribution anonyme à une proposition technique, non un travail mathématique, et la divulgation est venue d'un tiers (Wang) confirmée par l'intéressé — proche mais pas identique."
+   }
+  }
+ ],
+ "_reparations": [
+  "question « Entre le 24 décembre 2026 et le 7 janvie » : branche non → indetermine (décorative)",
+  "rejet ajouté pour REC@4 (candidate sans motif)",
+  "rejet ajouté pour HIE@5 (candidate sans motif)",
+  "rejet ajouté pour COM@5 (candidate sans motif)",
+  "rejet ajouté pour CTR@5 (candidate sans motif)"
+ ]
+}
