@@ -1,0 +1,313 @@
+{
+ "candidats": [
+  "CRO@6",
+  "CTR@6",
+  "INC@6",
+  "CTR@10",
+  "RES@10",
+  "TRC@10"
+ ],
+ "contre_candidate": [
+  "INC@6",
+  "RES@10"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "F",
+   "fait": "La pénurie de mémoire GDDR7 et la priorité donnée aux puces AI retirent à Nvidia l'option de lancer la gamme RTX 50 Super : The Information rapporte que la direction a décidé en décembre de ne pas sortir les cartes comme prévu, et les modules 3 Go GDDR7 coûtent trois fois plus cher que les 2 Go, ce qui rend le lancement économiquement bloqué.",
+   "objet": "lancement de la gamme GeForce RTX 50 Super",
+   "source": "The Verge (2026-02-05) ; TweakTown (2026-07-18)",
+   "source_url": "https://theverge.com/tech/874439/nvidia-rtx-50-super-60-series-delay",
+   "date_consultation": "2026-12-23",
+   "classe_source": "contemporain",
+   "contre_observation": "Les cartes RTX 50 Super ont déjà été livrées à au moins un partenaire et sont stockées en entrepôt ; la contrainte est un report (« on hold ») et non une exclusion définitive, et un lancement en janvier 2027 a été un temps envisagé puis annulé.",
+   "portee": "marginale",
+   "test": "double",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "The Verge relaie The Information (décision interne de Nvidia) ; TweakTown relaie VideoCardz et des sources partenaires (prix des modules 3 Go GDDR7) : deux origines distinctes, aucune ne reprend l'autre."
+   },
+   "passage": [
+    {
+     "localisation": "The Verge, §1",
+     "relation": "soutient",
+     "extrait": "in December, Nvidia managers decided not to release the new cards as scheduled, choosing to prioritize AI chips instead due to the limited supply of RAM"
+    },
+    {
+     "localisation": "TweakTown, §1",
+     "relation": "soutient",
+     "extrait": "The 3GB GDDR7 chips the Super series depends on cost three times more than standard modules, adding hundreds of dollars to each card's bill of materials."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une limite matérielle (capacité mémoire GDDR7 et allocation wafer) retire une option nommée — le lancement de la gamme Super — de l'espace des possibles de Nvidia",
+    "support": {
+     "type": "donnee",
+     "reference": "prix des modules GDDR7 3 Go (~60-70 $) contre 2 Go (~20 $) et disponibilité mémoire 2026 (TweakTown, TrendForce)",
+     "disponible_le": "2026-07-18"
+    },
+    "attendu": "l'option de lancement devient inaccessible ou reportée, avec un contournement tenté (report, changement de nommage) ou une sanction prévue",
+    "contredirait": "un lancement resté accessible, seulement plus coûteux"
+   },
+   "option": {
+    "acteur": "Nvidia",
+    "avant": "lancer la gamme RTX 50 Super au CES 2026 comme prévu",
+    "apres": "reporter ou annuler le lancement et réallouer la mémoire aux puces AI"
+   },
+   "a6": "CTR@6 : HIE → (aucun rang ou ordre de priorité formel n'est établi, seulement une allocation de capacité) ; INC → (la contrainte réduit l'éventail des options, elle n'ajoute pas d'aléa) ; POL → (aucune opposition agrégée entre camps n'est montrée) ; SEU → (aucun franchissement irréversible daté n'est observé) ; TRC → (la limite est actuelle, pas un résidu hérité du passé)"
+  },
+  {
+   "carte": "INC",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le calendrier de la RTX 5080 24 Go bascule en deux semaines : un rapport Board Channels du 30 octobre 2026 annonce un lancement avancé à décembre 2026 ou janvier 2027, BenchLife le 2 novembre le place au premier trimestre 2027, puis Board Channels le 11 novembre rapporte l'annulation du plan de janvier ; les partenaires n'ont reçu aucun kit de conception fin octobre.",
+   "objet": "calendrier de lancement de la RTX 5080 24 Go / RTX 50 Super",
+   "source": "TechPowerUp (2026-11-11) ; vlsi.kr (2026-12-16)",
+   "source_url": "https://techpowerup.com/354686/nvidia-geforce-rtx-5080-24-gb-reportedly-cancelled-16-gb-model-remains",
+   "date_consultation": "2026-12-23",
+   "classe_source": "contemporain",
+   "contre_observation": "Nvidia n'a confirmé ni le produit, ni le calendrier, ni l'annulation ; les scénarios concurrents proviennent de fuites et de rapports, pas de conduites d'acteurs observées, et l'incertitude est surtout celle des analystes.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "TechPowerUp relaie Board Channels (canal des partenaires AIC) ; vlsi.kr compile BenchLife et Board Channels : deux canaux de transmission distincts, aucun ne reprend l'autre."
+   },
+   "passage": [
+    {
+     "localisation": "TechPowerUp, §1",
+     "relation": "soutient",
+     "extrait": "NVIDIA has already informed its add-in card (AIC) partners to officially cancel the January 2027 launch plan for the 24 GB model"
+    },
+    {
+     "localisation": "vlsi.kr, §2",
+     "relation": "soutient",
+     "extrait": "The timing reports flipped to the opposite direction within two weeks."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs états futurs restent possibles (lancement décembre 2026, T1 2027, annulation, CES 2027) et cette indétermination organise les conduites : partenaires en attente de kits, acheteurs en arbitrage acheter/attendre",
+    "support": {
+     "type": "texte",
+     "reference": "rapports Board Channels (30 octobre, 11 novembre 2026) et BenchLife (2 novembre 2026) sur le calendrier RTX 5080 24 Go",
+     "disponible_le": "2026-11-11"
+    },
+    "attendu": "des décisions reportées dans l'attente d'une information nommée (annonce officielle Nvidia) et des scénarios concurrents explicitement tenus",
+    "contredirait": "des conduites identiques quelle que soit l'issue, ou une issue déjà connue des acteurs"
+   },
+   "option": {
+    "acteur": "partenaires AIC et acheteurs",
+    "avant": "planifier un lancement en janvier 2027",
+    "apres": "suspendre les kits et arbitrer acheter ou attendre selon une annonce non tranchée"
+   }
+  }
+ ],
+ "liaisons": [
+  "CTR@6 appui INC@6"
+ ],
+ "preuves_liaisons": [
+  "Le 11 novembre 2026, Board Channels rapporte que Nvidia a informé ses partenaires de l'annulation du plan de janvier 2027 pour la RTX 5080 24 Go, décision attribuée aux difficultés économiques liées aux modules 3 Go GDDR7 : la contrainte de mémoire produit directement l'indétermination du calendrier"
+ ],
+ "questions": [
+  {
+   "question": "Nvidia a-t-il publié, avant le 7 janvier 2027, une page produit ou un communiqué officiel portant le nom « GeForce RTX 50 SUPER » (ou « RTX 5080 SUPER ») ?",
+   "si_oui": "CTR@6",
+   "si_non": "indetermine",
+   "resolution": "page officielle nvidia.com/geforce/graphics-cards ou communiqué Nvidia daté avant le 2027-01-07 ; la capture Wayback du 2026-12-21 ne liste que RTX 5090, 5080, 5070, 5060, 5050, sans mention SUPER",
+   "justification": {
+    "oui": "une dénomination officielle SUPER publiée établirait que la contrainte mémoire n'a pas retiré l'option de lancement",
+    "non": "l'absence de publication officielle ne désigne aucune carte de l'état et laisse l'issue indéterminée"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Les partenaires AIC ont-ils reçu des kits de conception ou des cartes RTX 50 Super finalisées après le 11 novembre 2026 ?",
+   "si_oui": "INC@6",
+   "si_non": "indetermine",
+   "resolution": "rapports Board Channels ou déclarations de partenaires (ASUS, MSI, Gigabyte) entre le 2026-11-11 et le 2027-01-07",
+   "justification": {
+    "oui": "la reprise de livraisons de kits montrerait que le calendrier reste ouvert et que les acteurs agissent sous indétermination",
+    "non": "l'absence de kits ne tranche pas entre annulation définitive et report"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "CRO@6": "[marqueur_non_rempli] Les résultats donnent des niveaux de revenus (Data Center 193,7 Md$ vs Gaming 16,0 Md$, +68,2 % vs +41,3 % en FY2026) mais aucune série datée d'une même grandeur montrant une hausse qui s'accélère, ni limite/saturation identifiée sur une grandeur qui croît ; la part du Gaming baisse (8,7 % → 7,4 %), ce qui n'est pas une croissance auto-entretenue.",
+  "CTR@10": "[marqueur_non_rempli] Les faits montrent une contrainte de mémoire et de capacité (GDDR7 3 Go à ~60-70 $ contre ~20 $, priorité AI, Micron EOL 2 Go GDDR7) mais aucun fait ne montre une option nommée retirée à un acteur par une règle ou une limite active : la production est « on hold », les cartes sont livrées aux partenaires et attendent, ce qui est un report, pas une exclusion ; le marqueur local « performance plafonnée par bande passante, dissipation » n'est pas rempli.",
+  "RES@10": "[marqueur_non_rempli] Les résultats décrivent des liens d'approvisionnement (Nvidia, partenaires AIC, Samsung/SK hynix/Micron, TSMC) mais aucun nœud central nommé dont la défaillance arrêterait plusieurs acteurs n'est établi : Micron n'était pas fournisseur principal, Samsung et SK hynix fournissent le gros, et aucun pont dont la disparition couperait le graphe n'est identifié.",
+  "TRC@10": "[marqueur_non_rempli] Aucun élément présent dont l'origine datable oriente les conduites et ne serait pas choisi aujourd'hui n'est montré : les faits portent sur des décisions courantes (priorité AI, prix mémoire, calendrier CES) et non sur un résidu hérité (dette technique, format ou standard maintenu par coûts de changement)."
+ },
+ "_categories_rejet": {
+  "CRO@6": "marqueur_non_rempli",
+  "CTR@10": "marqueur_non_rempli",
+  "RES@10": "marqueur_non_rempli",
+  "TRC@10": "marqueur_non_rempli"
+ },
+ "_details_rejet": {
+  "CRO@6": {
+   "fait_attendu": "Une série datée de revenus ou de volumes d'une même grandeur dont le taux d'accroissement augmente avec le niveau atteint, ou une capacité limite nommée (wafer, mémoire) qui plafonne la hausse.",
+   "extrait_proche": "[1] « the Data Center segment grew 68.2% year over year, from $115.2bn to $193.7bn »"
+  },
+  "CTR@10": {
+   "fait_attendu": "Un fait daté où une limite (capacité mémoire, allocation wafer, plafond contractuel) exclut une option nommée — par exemple Nvidia annonce l'abandon définitif d'un modèle ou un plafond de production qui lie la décision — et où sa levée changerait ce que font les acteurs.",
+   "extrait_proche": "[10] « NVIDIA has reportedly told its partners to hold off on the launch »"
+  },
+  "RES@10": {
+   "fait_attendu": "Un fait daté nommant un fournisseur ou un maillon unique dont l'indisponibilité bloque plusieurs acteurs (par exemple l'arrêt d'un seul fournisseur de GDDR7 3 Go arrêtant toute la gamme Super chez tous les partenaires).",
+   "extrait_proche": "[6] « Micron only began supplying GDDR7 to NVIDIA in meaningful volumes earlier this year and has never been the primary supplier for the RTX 50 series, with Samsung and SK hynix still providing the bulk of supply »"
+  },
+  "TRC@10": {
+   "fait_attendu": "Un fait daté montrant qu'un choix passé (architecture, format, contrat, outil) continue de contraindre les décisions présentes alors qu'il ne serait pas retenu si l'on repartait de zéro.",
+   "extrait_proche": "[2] « NVIDIA had postponed its planned RTX 50 refresh to prioritize memory supply for AI chips »"
+  }
+ },
+ "etat": "[2026-12-23 | 15 jours] CONTRAINTE@6[F] + INCERTITUDE@6[f]",
+ "disponible_le": "2026-12-23",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Nvidia data center revenue growth versus gaming segment 2025 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "CTR@6"
+   ],
+   "requete": "Nvidia gaming GPU supply constraints GDDR7 memory cost 2026 versus demand growth",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Nvidia prioritization of AI data center allocation over consumer GPU launches 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "GDDR7 memory supply shortage DRAM price increase GPU launch delay 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "INC@6"
+   ],
+   "requete": "Nvidia RTX 50 Super delay confirmed versus rumored 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "memory supply easing GDDR7 availability improvement late 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "RTX 5080 24GB reports conflicting November 2026 early 2027",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "CRO@6"
+   ],
+   "requete": "Nvidia official statements RTX 50 Super versus analyst speculation 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Nvidia confirmed roadmap RTX 50 Super official announcement 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "RTX 50 Super board partner listings manufacturing supply chain 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@10",
+    "RES@10"
+   ],
+   "requete": "RTX 5080 24GB naming SUPER versus non-SUPER reports 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "RES@10"
+   ],
+   "requete": "Nvidia CES 2027 keynote schedule GeForce announcement expectations",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "ÉMERGENCE@10 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si Nvidia annonce publiquement, avant le 7 janvier 2027 (heure de Las Vegas), au moins un modèle de carte graphique de bureau GeForce RTX 50 dont le nom officiel contient « SUPER » (vente ultérieure autorisée).",
+   "source_resolution": {
+    "emetteur": "Nvidia Corporation (communiqué de presse officiel, keynote CES ou page produit nvidia.com)",
+    "document": "Communiqué de presse Nvidia / page produit GeForce officielle annonçant le modèle",
+    "regle_ambiguite": "Seule une annonce officielle Nvidia compte ; rumeurs, fuites, emballages, prototypes annulés, modèles mobiles, baisses de prix ou mises à jour logicielles ne comptent pas ; la date retenue est celle de l'annonce publique, pas de la mise en vente."
+   },
+   "vue_exterieure": {
+    "frequence": 0.6666666666666666,
+    "classe_de_reference": "annonces publiques par le fabricant d'une carte graphique de bureau de la génération en cours portant le suffixe de rafraîchissement de milieu de cycle dans son nom officiel de modèle",
+    "source": "Nvidia (communiqués et keynotes CES) ; générations RTX 20 (2019), RTX 30 (2021), RTX 40 (2024), RTX 50 (2026)",
+    "periode": "2019-2026",
+    "disponible_le": "2026-12-23",
+    "classe_alternative": null,
+    "motif_sans_alternative": "La classe imposée est déjà la plus étroite et la plus honnête disponible ; aucune question résolue voisine n'est fournie et un registre historique plus large (toutes annonces GPU) compterait des événements hors critère.",
+    "ecart_critere": "Identique : la classe compte exactement les annonces publiques officielles de modèles de bureau de la génération en cours portant le suffixe SUPER, ce qui correspond au critère de résolution (annonce publique avant le 2027-01-07 d'une carte RTX 50 de bureau avec « SUPER » dans le nom officiel)."
+   },
+   "programmation": {
+    "qui": "Nvidia (annonce officielle, typiquement lors de son keynote CES)",
+    "engagement": "aucun engagement public ferme : la fenetre CES 2027 est une attente de calendrier sectoriel et des rapports non confirmes, pas un calendrier publie par Nvidia"
+   }
+  }
+ ],
+ "_reparations": []
+}
