@@ -1,0 +1,376 @@
+{
+ "candidats": [
+  "CTR@13",
+  "HIE@13",
+  "POL@13",
+  "INC@13",
+  "COM@5",
+  "REC@5"
+ ],
+ "contre_candidate": [
+  "INC@13",
+  "REC@5"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 13,
+   "intensite": "f",
+   "fait": "Le 2026-12-15, les sept membres du « Bloc » annoncent qu'ils voteront pour Jeffries le 3 janvier après des engagements de la direction (Medicare for All dès la première année, hausse du salaire minimum, récupération de 75 milliards de dollars de crédits ICE, amendement constitutionnel contre Citizens United) ; un opérateur proche du groupe résume : « It's not worth getting pummeled by leadership for two years. »",
+   "objet": "discipline de vote du groupe démocrate à la Chambre",
+   "source": "POLITICO, « The Bloc lines up behind Jeffries for speaker » (2026-12-15) ; Axios, « House Democrats' tea party is off to a rough start » (2026-12-17)",
+   "source_url": "https://politico.com/live-updates/2026/12/15/congress/house-progressives-jeffries-speaker-01211413",
+   "date_consultation": "2026-12-23",
+   "classe_source": "contemporain",
+   "contre_observation": "Don Leonard (D-Ohio) déclare le 2026-12-17 « Still in discussions with Jeffries. No commitments yet » et Angela Gonzales-Torres n'a pas répondu aux sollicitations : l'option de voter autrement que Jeffries reste ouverte pour au moins deux membres.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "POLITICO et Axios sont deux rédactions distinctes rapportant le même communiqué du Bloc et des entretiens séparés avec des opérateurs proches du groupe."
+   },
+   "passage": [
+    {
+     "localisation": "POLITICO, déclaration conjointe du Bloc",
+     "relation": "soutient",
+     "extrait": "We are encouraged by commitments to implement Medicare for All year-one… Therefore, we will support Leader Jeffries for Speaker on January 3rd."
+    },
+    {
+     "localisation": "POLITICO, citation d'un opérateur progressiste",
+     "relation": "soutient",
+     "extrait": "It's not worth getting pummeled by leadership for two years."
+    },
+    {
+     "localisation": "Axios, 2026-12-17, section « The intrigue »",
+     "relation": "contredit",
+     "extrait": "Still in discussions with Jeffries. No commitments yet."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "la direction du groupe et la règle de vote du Speaker exercent une pression qui retire aux dissidents l'option de voter contre sans coût durable",
+    "support": {
+     "type": "cas",
+     "reference": "précédent de 2018 cité par Jeffries : vote enregistré du caucus lors du passage minorité-majorité, suivi d'un vote de chambre sur la ligne du parti",
+     "disponible_le": "2026-11-18"
+    },
+    "attendu": "les dissidents du caucus se rallient à la ligne du parti au vote de chambre, le nombre de voix hors ligne restant faible",
+    "contredirait": "un vote de chambre où les dissidents du caucus maintiennent leur opposition en nombre"
+   },
+   "option": {
+    "acteur": "les sept membres du Bloc",
+    "avant": "voter contre Jeffries au vote de caucus et annoncer une opposition de principe",
+    "apres": "voter pour Jeffries le 3 janvier en échange d'engagements de politique publique"
+   },
+   "a6": "CTR@13 : HIE@13 + (la discipline partisane est l'arbitrage de la direction sur les membres, l'ordre de préséance qui la porte) ; INC@13 + (l'option de voter autrement reste ouverte pour Leonard et Gonzales-Torres, ce qui borne la contrainte sans la nier) ; POL@13 → (le clivage modérés/progressistes existe mais n'est pas ce qui retire l'option de vote) ; SEU@13 → (aucune bascule institutionnelle irréversible : le vote du 3 janvier est un scrutin de continuité) ; TRC@13 → (le précédent de 2018 est cité comme méthode, pas comme règle héritée qui exclut une option)"
+  },
+  {
+   "carte": "HIE",
+   "strate": 13,
+   "intensite": "f",
+   "fait": "Le 2026-11-18, Jeffries remporte la nomination du caucus par 251 voix contre 11 ; le 2026-12-15, les sept membres du Bloc qui avaient voté contre lui annoncent qu'ils voteront pour lui le 3 janvier, après des conversations directes avec Jeffries et des engagements de la direction.",
+   "objet": "préséance de Jeffries sur les membres entrants du groupe démocrate",
+   "source": "NPR, « Democrats formally nominate Hakeem Jeffries for speaker of the House » (2026-11-18) ; POLITICO, « The Bloc lines up behind Jeffries for speaker » (2026-12-15)",
+   "source_url": "https://npr.org/2026/11/18/nx-s1-6043183/hakeem-jeffries-house-democrats-leadership-votes",
+   "date_consultation": "2026-12-23",
+   "classe_source": "contemporain",
+   "contre_observation": "Onze membres ont voté contre la nomination et deux nouveaux membres (Leonard, Gonzales-Torres) n'ont pas encore rallié la ligne : l'arbitrage de Jeffries n'est pas universellement suivi.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "NPR rapporte le décompte du vote de caucus, POLITICO la déclaration ultérieure du Bloc : deux rédactions distinctes, deux moments distincts."
+   },
+   "passage": [
+    {
+     "localisation": "NPR, 2026-11-18",
+     "relation": "soutient",
+     "extrait": "The New York Democrat ran uncontested, winning a closed-door vote by a tally of 251 to 11."
+    },
+    {
+     "localisation": "POLITICO, 2026-12-15",
+     "relation": "soutient",
+     "extrait": "Bloc members have been in direct talks with Jeffries since the caucus vote"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une position prime sur une autre selon un ordre partiellement transitif : la direction du groupe valide la nomination et les membres s'y rangent",
+    "support": {
+     "type": "texte",
+     "reference": "règlement de la Chambre et pratique du caucus démocrate pour la nomination du Speaker",
+     "disponible_le": "2026-11-18"
+    },
+    "attendu": "un arbitrage de la direction effectivement suivi par les membres, les dissidents se ralliant avant le vote de chambre",
+    "contredirait": "un arbitrage ignoré sans conséquence, ou un ordre circulaire où les membres imposent leur choix à la direction"
+   },
+   "option": {
+    "acteur": "Jeffries",
+    "avant": "obtenir la nomination avec onze voix contre et des membres non engagés",
+    "apres": "obtenir le ralliement public des sept dissidents avant le 3 janvier"
+   },
+   "a6": "HIE@13 : CTR@13 + (la discipline partisane est l'arbitrage de la direction sur les membres) ; PRO@13 → (le rapport 251-11 est un rapport de forces, pas un rang) ; REC@13 → (aucun échange de faveurs avec tenue de compte n'est établi) ; RES@13 → (aucune synchronisation de rythmes entre mobilisations)"
+  },
+  {
+   "carte": "POL",
+   "strate": 13,
+   "intensite": "f",
+   "fait": "Le champ démocrate s'organise entre un pôle de la direction (Jeffries, Clark, Aguilar) et un pôle progressiste nommé « The Bloc » (sept membres entrants, dont cinq DSA), qui s'était opposé à la nomination avant de se rallier ; un centriste, Hillary Scholten, dénonce « infighting over leadership positions ».",
+   "objet": "clivage direction / progressistes au sein du groupe démocrate",
+   "source": "CNN, « Hakeem Jeffries overwhelmingly wins House speaker nomination despite threats from ultra-progressives » (2026-11-18) ; Axios, « House Democrats' tea party is off to a rough start » (2026-12-17)",
+   "source_url": "https://cnn.com/2026/11/18/politics/hakeem-jeffries-house-democrats-leadership-elections",
+   "date_consultation": "2026-12-23",
+   "classe_source": "contemporain",
+   "contre_observation": "Le ralliement du 2026-12-15 dissout l'opposition en vote : les sept membres votent avec la direction, ce qui affaiblit l'exclusivité des alignements.",
+   "portee": "substantielle",
+   "force_initiale": "F",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "CNN et Axios rapportent séparément les déclarations du Bloc et les critiques centristes, sans se citer."
+   },
+   "passage": [
+    {
+     "localisation": "CNN, 2026-11-18",
+     "relation": "soutient",
+     "extrait": "A small bloc of newly elected Democratic socialists had refused to publicly commit to Jeffries ahead of the leadership election"
+    },
+    {
+     "localisation": "CNN, citation de Hillary Scholten",
+     "relation": "soutient",
+     "extrait": "infighting over leadership positions"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "deux pôles se définissent l'un par l'autre et organisent le champ : la direction face aux progressistes entrants",
+    "support": {
+     "type": "cas",
+     "reference": "vote de caucus du 2026-11-18 (251-11) et déclaration conjointe du Bloc du 2026-12-15",
+     "disponible_le": "2026-12-15"
+    },
+    "attendu": "des alignements exclusifs : rejoindre un pôle écarte de l'autre",
+    "contredirait": "une troisième position stable, ou des alignements croisés durables"
+   },
+   "option": {
+    "acteur": "les membres entrants progressistes",
+    "avant": "se définir par l'opposition à la direction",
+    "apres": "se rallier à la direction en échange d'engagements, l'opposition cessant d'être un pôle de vote"
+   },
+   "tiers": {
+    "type": "aucun",
+    "qui": "Hillary Scholten (centriste) et le New Democrat Coalition / Blue Dog Caucus",
+    "fait": "Scholten dénonce l'« infighting over leadership positions » (2026-11-18) et Jeffries consulte centristes, New Democrat Coalition, Blue Dogs et Congressional Progressive Caucus : positions intermédiaires consultées mais non constituées en pôle stable."
+   },
+   "a6": "POL@13 : CTR@13 + (la pression de la direction retire l'option de vote, elle ne crée pas le clivage) ; SEU@13 → (aucune bascule institutionnelle irréversible : le vote du 3 janvier est un scrutin de continuité)"
+  },
+  {
+   "carte": "INC",
+   "strate": 13,
+   "intensite": "f",
+   "fait": "Le 2026-12-17, Axios rapporte que Don Leonard déclare « Still in discussions with Jeffries. No commitments yet », qu'Angela Gonzales-Torres n'a pas répondu aux sollicitations et que trois membres ayant voté contre Jeffries n'ont pas divulgué leur identité : le nombre de voix hors ligne au 3 janvier reste indéterminé et les acteurs s'y préparent.",
+   "objet": "nombre de démocrates votant hors ligne Jeffries au premier tour du 3 janvier 2027",
+   "source": "Axios, « House Democrats' tea party is off to a rough start » (2026-12-17) ; The Hill, « The Speaker's whip list » (2026-12-04)",
+   "source_url": "https://axios.com/2026/12/17/house-democrats-left-dsa-bloc-jeffries-speaker",
+   "date_consultation": "2026-12-23",
+   "classe_source": "contemporain",
+   "contre_observation": "Le ralliement des sept membres du Bloc le 2026-12-15 réduit fortement l'indétermination : la plupart des dissidents se sont engagés publiquement à voter pour Jeffries.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Axios et The Hill sont deux rédactions distinctes rapportant des entretiens séparés avec les membres entrants."
+   },
+   "passage": [
+    {
+     "localisation": "Axios, 2026-12-17, section « The intrigue »",
+     "relation": "soutient",
+     "extrait": "Still in discussions with Jeffries. No commitments yet."
+    },
+    {
+     "localisation": "The Hill, 2026-12-04",
+     "relation": "soutient",
+     "extrait": "Jeffries is racing to alleviate the critics’ concerns and convince them to flip their votes in his favor"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs états futurs restent possibles et cette indétermination règle les conduites : négociations, refus de s'engager, silence",
+    "support": {
+     "type": "donnee",
+     "reference": "décompte du vote de caucus du 2026-11-18 (251-11, deux abstentions) et déclarations publiques des membres entrants",
+     "disponible_le": "2026-12-17"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée : attente, report, négociation en cours",
+    "contredirait": "des conduites identiques quelle que soit l'issue, ou une issue déjà connue des acteurs"
+   },
+   "option": {
+    "acteur": "Don Leonard et Angela Gonzales-Torres",
+    "avant": "opposition annoncée à la nomination",
+    "apres": "négociation en cours sans engagement public sur le vote du 3 janvier"
+   },
+   "a6": "INC@13 : CTR@13 + (l'option de voter autrement reste ouverte pour deux membres, ce qui borne la contrainte) ; EME@13 → (aucune mobilisation auto-organisée sans organisateur déclaré)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Don Leonard et Angela Gonzales-Torres ont-ils publiquement confirmé, avant le 3 janvier 2027, qu'ils voteraient pour Jeffries au premier tour ?",
+   "si_oui": "CTR@13",
+   "si_non": "INC@13",
+   "resolution": "déclarations publiques ou communiqués de Leonard et Gonzales-Torres rapportés par une source nommée entre le 2026-12-23 et le 2027-01-03",
+   "justification": {
+    "oui": "un ralliement public des deux derniers dissidents identifiés établit que la contrainte de discipline partisane a retiré l'option de vote hors ligne",
+    "non": "l'absence de ralliement public maintient l'issue ouverte pour au moins deux membres, ce qui est le marqueur de l'incertitude"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "COM@5": "[non_cherchee] [non_cherchee] candidate non examinée par le lecteur : aucun motif de rejet fourni",
+  "REC@5": "[non_cherchee] [non_cherchee] candidate non examinée par le lecteur : aucun motif de rejet fourni"
+ },
+ "etat": "[2026-12-23 | 16 jours] CONTRAINTE@13[f] + HIÉRARCHIE@13[f] + POLARITÉ@13[f] + INCERTITUDE@13[f]",
+ "disponible_le": "2026-12-23",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@13"
+   ],
+   "requete": "Democratic caucus vote on Jeffries Speaker nomination November 2026 concessions offered to dissenters",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@13",
+    "HIE@13"
+   ],
+   "requete": "House Democratic leadership whipping Speaker vote January 2027 versus rank-and-file dissent statements",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@13"
+   ],
+   "requete": "freshmen Democrats Gonzales-Torres Leonard say they will oppose Jeffries on House floor Speaker ballot",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@13"
+   ],
+   "requete": "Jeffries Speaker nomination Democratic caucus November 2026 vote tally eleven opposed",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@13",
+    "POL@13"
+   ],
+   "requete": "Democratic leadership pressure versus progressive faction protest on Speaker floor vote 2027",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@13"
+   ],
+   "requete": "Democratic members publicly break with Jeffries leadership ahead of January 2027 Speaker election",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@13"
+   ],
+   "requete": "progressive and moderate Democratic factions positions on Jeffries Speaker vote December 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@13",
+    "INC@13"
+   ],
+   "requete": "Democratic faction statements on Speaker protest vote versus uncertainty about floor count",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@13"
+   ],
+   "requete": "Democratic unity rally behind Jeffries after caucus vote November 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@13"
+   ],
+   "requete": "House Democrats unclear how many will oppose Jeffries on first Speaker ballot January 2027",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@13",
+    "CTR@13"
+   ],
+   "requete": "Democratic members refusing to commit on Speaker vote versus leadership expecting party-line vote",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@13"
+   ],
+   "requete": "Democratic members-elect confirm they will vote for Jeffries on Speaker first ballot December 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@13 persiste",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "OUI si le décompte final du premier tour du 120e Congrès (greffier de la Chambre) enregistre 1 ou 2 membres démocrates élus votant pour quelqu'un d'autre que Jeffries ou répondant « Present » (hors « Not Voting ») ; 0 si aucun vote n'a lieu avant le 7 janvier 2027.",
+   "source_resolution": {
+    "emetteur": "Greffier de la Chambre des représentants des États-Unis (House Clerk)",
+    "document": "Journal officiel / tally final du premier tour de l'élection du Speaker du 120e Congrès",
+    "regle_ambiguite": "Les « Not Voting » sont exclus ; un vote « Present » compte comme défection ; si aucun scrutin n'a lieu avant le 7 janvier 2027, le résultat est 0."
+   },
+   "vue_exterieure": {
+    "frequence": 0.875,
+    "classe_de_reference": "membres démocrates élus (members-elect) du groupe démocrate de la Chambre qui, lors du premier scrutin d'élection du Speaker, votent pour une personne autre que le candidat démocrate officiel (Hakeem Jeffries) ou répondent « Present » ; les « Not Voting » sont exclus",
+    "source": "CRS RL30857, « Speakers of the House: Elections, 1913-2025 », tableaux des votes d'élection du Speaker ; Roll Call du 3 janvier 2019 (15 défections démocrates au 116e Congrès)",
+    "periode": "1997-2025",
+    "disponible_le": "2026-04-15",
+    "classe_alternative": null,
+    "motif_sans_alternative": "La classe imposée est déjà la plus proche du critère de résolution ; aucune autre classe honnête et distincte n'est documentée dans les sources fournies.",
+    "ecart_critere": "La classe de référence compte les défections démocrates au premier tour pour chaque Congrès (événement binaire : au moins une défection ou non), tandis que le critère de résolution porte sur le nombre exact de défections au 120e Congrès et sur la tranche « 1–2 » ; la fréquence mesure donc la probabilité qu'il y ait au moins une défection, pas que le total tombe dans 1–2."
+   },
+   "programmation": {
+    "qui": "La Constitution et le règlement de la Chambre fixent la date du 3 janvier 2027 pour l'élection du Speaker ; le caucus démocrate et la direction du groupe peuvent fixer en amont la ligne de vote.",
+    "engagement": "Calendrier constitutionnel (20e amendement, convocation du 120e Congrès le 3 janvier 2027) et compte rendu du vote de caucus du 18 novembre 2026."
+   }
+  }
+ ]
+}
