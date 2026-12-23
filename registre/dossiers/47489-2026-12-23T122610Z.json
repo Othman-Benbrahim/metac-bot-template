@@ -1,0 +1,363 @@
+{
+ "candidats": [
+  "INC@13",
+  "POL@13",
+  "CRO@13",
+  "EME@13",
+  "COM@5",
+  "RES@5"
+ ],
+ "contre_candidate": [
+  "POL@13",
+  "COM@5"
+ ],
+ "mots": [
+  {
+   "carte": "INC",
+   "strate": 13,
+   "intensite": "f",
+   "fait": "Au 3 décembre 2026, aucun démocrate n'a déposé de candidature pour le poste d'Attorney General du Kentucky ; la liste officielle du secrétaire d'État ne comporte que le républicain Russell Coleman (déposé le 30 novembre 2026), et Ballotpedia indique « no declared candidates » dans la primaire démocrate.",
+   "objet": "dépôt démocrate pour l'Attorney General 2027",
+   "source": "Kentucky Secretary of State, Election: 2027 Primary Election (page CandidateFilings, id=7) ; Ballotpedia, Kentucky Attorney General election, 2027 (May 18 Democratic primary)",
+   "source_url": "https://web.sos.ky.gov/CandidateFilings/Default.aspx?id=7",
+   "date_consultation": "2026-12-23",
+   "classe_source": "contemporain",
+   "contre_observation": "Des démocrates se sont déclarés pour d'autres postes (Moore pour secrétaire d'État, Petrey pour trésorier) et des appels à recruter existent, mais aucun dépôt pour l'Attorney General n'est observé.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "la page officielle du secrétaire d'État et l'agrégateur Ballotpedia sont deux producteurs distincts rapportant l'absence de candidat démocrate."
+   },
+   "passage": [
+    {
+     "localisation": "tableau Candidates for Attorney General, ligne unique",
+     "relation": "soutient",
+     "extrait": "Russell Coleman | Attorney General | Republican Party | 11/30/2026"
+    },
+    {
+     "localisation": "section Candidate profiles",
+     "relation": "soutient",
+     "extrait": "There are currently no declared candidates in this race."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "l'absence de dépôt officiel laisse ouverte la possibilité d'une candidature démocrate avant l'échéance, ce qui organise les conduites (recrutement, attente).",
+    "support": {
+     "type": "loi",
+     "reference": "Calendrier de dépôt du secrétaire d'État du Kentucky : ouverture le 4 novembre 2026, clôture le 8 janvier 2027 à 16h00",
+     "disponible_le": "2026-10-22"
+    },
+    "attendu": "des conduites conditionnées à l'issue non tranchée : recrutement, annonces, reports de décision",
+    "contredirait": "un dépôt démocrate déjà effectué ou une issue connue des acteurs"
+   },
+   "option": {
+    "acteur": "Parti démocrate du Kentucky",
+    "avant": "aucun candidat déposé, champ ouvert",
+    "apres": "si un dépôt survient, l'option « candidature démocrate » devient admissible"
+   }
+  },
+  {
+   "carte": "POL",
+   "strate": 13,
+   "intensite": "f",
+   "fait": "Le champ de l'Attorney General 2027 s'organise autour de deux pôles partisans : le républicain sortant Russell Coleman (déposé le 30 novembre 2026, plus d'un million de dollars levés) et l'opposition démocrate, dont la KDP critique publiquement l'action de Coleman (15 décembre 2026) ; les acteurs se classent eux-mêmes par parti.",
+   "objet": "clivage républicain/démocrate pour l'Attorney General 2027",
+   "source": "Kentucky Secretary of State, CandidateFilings id=7 ; Kentucky Democratic Party, communiqué du 15 décembre 2026 ; Kentucky Lantern, 15 janvier 2026",
+   "source_url": "https://web.sos.ky.gov/CandidateFilings/Default.aspx?id=7",
+   "date_consultation": "2026-12-23",
+   "classe_source": "contemporain",
+   "contre_observation": "Aucun troisième pôle stable n'apparaît ; les candidats démocrates à d'autres postes (Moore, Petrey) restent dans le camp démocrate.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "la page officielle du secrétaire d'État (classement par parti) et le communiqué du parti démocrate sont deux producteurs distincts."
+   },
+   "passage": [
+    {
+     "localisation": "tableau Candidates for Attorney General",
+     "relation": "soutient",
+     "extrait": "Party: Republican Party"
+    },
+    {
+     "localisation": "communiqué KDP du 15 décembre 2026",
+     "relation": "soutient",
+     "extrait": "questioning why Attorney General Russell Coleman has repeatedly refused"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "deux pôles partisans se définissent l'un par l'autre et organisent le champ électoral ; rejoindre un pôle écarte de l'autre.",
+    "support": {
+     "type": "texte",
+     "reference": "structure partisane des élections statewide du Kentucky (primaires fermées par parti)",
+     "disponible_le": "2026-11-01"
+    },
+    "attendu": "des alignements exclusifs par parti, les positions intermédiaires rares",
+    "contredirait": "une troisième position stable ou des alignements croisés durables"
+   },
+   "option": {
+    "acteur": "électeurs et candidats démocrates",
+    "avant": "champ sans opposition démocrate déclarée",
+    "apres": "toute candidature démocrate s'inscrit dans le pôle opposé à Coleman"
+   },
+   "tiers": {
+    "type": "aucun",
+    "qui": "",
+    "fait": "Aucun médiateur, arbitre ou abstention structurante n'est identifié dans les faits fournis."
+   }
+  },
+  {
+   "carte": "CRO",
+   "strate": 13,
+   "intensite": "f",
+   "fait": "La collecte de fonds de Russell Coleman pour l'Attorney General 2027 atteint 1 042 555,63 $ (solde 278 061,65 $) selon le registre KREF, contre aucun comité démocrate enregistré pour ce poste ; la levée républicaine s'accroît depuis 2024.",
+   "objet": "collecte de fonds pour l'Attorney General 2027",
+   "source": "Kentucky Registry of Election Finance, Candidate Search (élection du 18 mai 2027) ; Kentucky Lantern, 15 janvier 2026",
+   "source_url": "https://secure.kentucky.gov/kref/publicsearch/CandidateSearch?ElectionDate=5/18/2027&ExemptionStatus=All&pageSize=100",
+   "date_consultation": "2026-12-23",
+   "classe_source": "contemporain",
+   "contre_observation": "Aucune série démocrate n'existe pour ce poste ; la croissance observée est celle du camp républicain uniquement.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "le registre officiel KREF et l'article du Kentucky Lantern sont deux producteurs distincts."
+   },
+   "passage": [
+    {
+     "localisation": "ligne Russell Coleman, colonnes montants",
+     "relation": "soutient",
+     "extrait": "$1,042,555.63 | $278,061.65"
+    },
+    {
+     "localisation": "Kentucky Lantern, 15 janvier 2026",
+     "relation": "soutient",
+     "extrait": "has raised $479,379 and currently holds a balance of $350,283"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une grandeur (fonds levés) augmente à un taux qui dépend de son niveau, jusqu'à une limite de capacité.",
+    "support": {
+     "type": "donnee",
+     "reference": "rapports de campagne KREF pour l'élection du 18 mai 2027",
+     "disponible_le": "2026-12-23"
+    },
+    "attendu": "une série datée dont l'accroissement suit le niveau atteint",
+    "contredirait": "une hausse ponctuelle ou à taux indépendant du niveau"
+   },
+   "option": {
+    "acteur": "candidats démocrates potentiels",
+    "avant": "affronter un sortant sans avantage financier écrasant",
+    "apres": "affronter un sortant disposant de plus d'un million de dollars"
+   }
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Un démocrate a-t-il déposé un Statement-of-Candidacy (Form SBE 66) auprès du secrétaire d'État du Kentucky pour l'Attorney General entre le 23 décembre 2026 et le 8 janvier 2027 à 16h00 ?",
+   "si_oui": "INC@13",
+   "si_non": "indetermine",
+   "resolution": "colonne « Date Filed » de la page https://web.sos.ky.gov/CandidateFilings/Default.aspx?id=7 pour l'Attorney General, ou snapshot archivé",
+   "justification": {
+    "oui": "un dépôt démocrate daté avant l'échéance réalise l'événement et confirme que le champ restait ouvert",
+    "non": "l'absence de dépôt à l'échéance ne désigne aucune carte de l'état"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Un comité de campagne démocrate pour l'Attorney General 2027 est-il enregistré au KREF avant le 8 janvier 2027 ?",
+   "type": "documentation",
+   "carte": "INC@13",
+   "manque": "aucun enregistrement démocrate pour ce poste au KREF à la date d'information",
+   "resolution": "Candidate Search KREF, élection du 18 mai 2027, filtre Office Sought = Attorney General"
+  }
+ ],
+ "rejets": {
+  "EME@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "COM@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "RES@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "EME@13": "non_cherchee",
+  "COM@5": "non_cherchee",
+  "RES@5": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-23 | 16 jours] INCERTITUDE@13[f] + POLARITÉ@13[f] + CROISSANCE@13[f]",
+ "disponible_le": "2026-12-23",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@13"
+   ],
+   "requete": "Kentucky Democratic Attorney General 2027 potential candidates rumors KREF registry December 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@13",
+    "POL@13"
+   ],
+   "requete": "Kentucky Democratic Attorney General candidate announced vs filed Secretary of State 2026 2027",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@13"
+   ],
+   "requete": "Kentucky Democrats no candidate Attorney General 2027 down-ballot bench weakened",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@13"
+   ],
+   "requete": "Kentucky 2027 Attorney General race Republican incumbent Coleman Democratic challenger partisan context",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@13",
+    "CRO@13"
+   ],
+   "requete": "Kentucky Republican incumbent Attorney General Coleman fundraising advantage 2027 Democratic challenger",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@13"
+   ],
+   "requete": "Kentucky Democratic Party 2027 statewide ticket governor Coleman Adkins Attorney General vacancy",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@13"
+   ],
+   "requete": "Kentucky Democratic statewide candidate fundraising KREF 2027 cycle Attorney General",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@13",
+    "EME@13"
+   ],
+   "requete": "Kentucky Democratic candidate recruitment pipeline statewide offices 2027 emerging candidates",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@13"
+   ],
+   "requete": "Kentucky Democrats no Attorney General candidate recruitment failure 2027",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@13"
+   ],
+   "requete": "Kentucky Democratic county chairs activists recruiting Attorney General candidate 2027",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@13",
+    "COM@5"
+   ],
+   "requete": "Kentucky Democratic Party organization candidate recruitment 2027 Attorney General statewide offices",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "COM@5"
+   ],
+   "requete": "Kentucky Democratic Party 2027 statewide candidates announced list Secretary of State Treasurer governor",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@5"
+   ],
+   "requete": "Kentucky Democratic Attorney General 2027 endorsement coalition county chairs labor unions support candidate recruitment",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@5"
+   ],
+   "requete": "Kentucky Democratic Attorney General 2027 county party chairs network recruiting candidate statewide office December 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@13 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si au moins un candidat démocrate a déposé des documents de candidature auprès du secrétaire d'État du Kentucky pour l'Attorney General avant 16 h le 8 janvier 2027, selon la colonne « Date Filed » de la page des dépôts.",
+   "source_resolution": {
+    "emetteur": "Secrétaire d'État du Kentucky (Kentucky Secretary of State)",
+    "document": "Page des dépôts de candidature pour l'Attorney General (https://web.sos.ky.gov/CandidateFilings/Default.aspx?id=7), colonne « Date Filed »",
+    "regle_ambiguite": "Un dépôt compte même si le candidat se retire, est disqualifié ou retiré du bulletin ; l'inscription au KREF ou une annonce publique ne compte pas ; si la page est indisponible, les instantanés archivés ou des sources crédibles font foi."
+   },
+   "vue_exterieure": {
+    "frequence": 0.99,
+    "classe_de_reference": "candidats affiliés au Parti démocrate déposant leur candidature auprès du secrétaire d'État du Kentucky pour l'élection au poste de procureur général (Attorney General), c'est-à-dire tout dépôt de candidature démocrate pour ce poste, qu'il soit unique ou en primaire contestée",
+    "source": "Ballotpedia : élections Attorney General du Kentucky 2015, 2019, 2023 [R1] ; revue de l'échéance de dépôt 2019 [R2] ; page des dépôts du secrétaire d'État [R4]",
+    "periode": "2015-2023",
+    "disponible_le": "2026-12-23",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine n'est fournie et aucune classe alternative plus étroite n'est documentée dans les sources.",
+    "ecart_critere": "identique : la classe compte tout dépôt de candidature démocrate pour l'Attorney General lors d'un cycle, ce qui correspond exactement au critère de résolution (au moins un dépôt démocrate avant l'échéance)."
+   },
+   "programmation": {
+    "qui": "Le secrétaire d'État du Kentucky fixe la fenêtre de dépôt légale (ouverte le 4 novembre 2026, clôture le 8 janvier 2027 à 16h00 heure locale) ; le Parti démocrate du Kentucky et les candidats décident de déposer ou non dans cette fenêtre.",
+    "engagement": "Calendrier électoral publié par le secrétaire d'État : fenêtre de dépôt du 4 novembre 2026 au 8 janvier 2027, primaires le 18 mai 2027, élection générale le 2 novembre 2027."
+   }
+  }
+ ],
+ "_liaisons_hors_liste": [
+  "INC@13 POL@13 independance",
+  "POL@13 CRO@13 appui"
+ ],
+ "_reparations": [
+  "liaison illisible retirée : INC@13 POL@13 independance",
+  "liaison illisible retirée : POL@13 CRO@13 appui",
+  "rejet ajouté pour EME@13 (candidate sans motif)",
+  "rejet ajouté pour COM@5 (candidate sans motif)",
+  "rejet ajouté pour RES@5 (candidate sans motif)"
+ ]
+}
