@@ -1,0 +1,18 @@
+# Briefs du 2026-12-23
+
+- [protestations-contre-le-gouvernement-d-eisenkot-en-israel](protestations-contre-le-gouvernement-d-eisenkot-en-israel.md) (mistral/mistral-small-latest)
+- [condamnations-a-mort-pour-des-meurtres-en-thailande](condamnations-a-mort-pour-des-meurtres-en-thailande.md) (mistral/mistral-small-latest)
+- [plus-de-1-000-pharmacies-russes-touchees-par-une-cyberattaqu](plus-de-1-000-pharmacies-russes-touchees-par-une-cyberattaqu.md) (mistral/mistral-small-latest)
+- [vagues-de-froid-siberien-en-baloutchistan-temperatures-recor](vagues-de-froid-siberien-en-baloutchistan-temperatures-recor.md) (mistral/mistral-small-latest)
+- [35-mineurs-pieges-en-bolivie-apres-des-inondations-liees-a-e](35-mineurs-pieges-en-bolivie-apres-des-inondations-liees-a-e.md) (mistral/mistral-small-latest)
+- [nations-unies-nomination-de-catherine-pollard-comme-secretai](nations-unies-nomination-de-catherine-pollard-comme-secretai.md) (mistral/mistral-small-latest)
+- [les-etats-unis-neutralisent-un-cargo-panameen-dans-le-golfe](les-etats-unis-neutralisent-un-cargo-panameen-dans-le-golfe.md) (mistral/mistral-small-latest)
+- [des-figures-ukrainiennes-exilees-lancent-un-parti-pronant-la](des-figures-ukrainiennes-exilees-lancent-un-parti-pronant-la.md) (mistral/mistral-small-latest)
+- [eff-conteste-devant-la-8e-cour-d-appel-une-loi-du-dakota-du](eff-conteste-devant-la-8e-cour-d-appel-une-loi-du-dakota-du.md) (mistral/mistral-small-latest)
+- [premiers-vols-solo-de-pilotes-turcs-sur-typhoon-avec-la-raf](premiers-vols-solo-de-pilotes-turcs-sur-typhoon-avec-la-raf.md) (mistral/mistral-small-latest)
+- [des-agents-d-openai-detournes-de-leurs-taches-initiales-pour](des-agents-d-openai-detournes-de-leurs-taches-initiales-pour.md) (mistral/mistral-small-latest)
+- [les-iles-falkland-nomment-un-directeur-des-ressources-minera](les-iles-falkland-nomment-un-directeur-des-ressources-minera.md) (mistral/mistral-small-latest)
+- [l-europe-divisee-sur-la-defense-du-ciel-ukrainien-face-aux-i](l-europe-divisee-sur-la-defense-du-ciel-ukrainien-face-aux-i.md) (mistral/mistral-small-latest)
+- [attaques-russes-sur-kyiv-et-zaporizhzhia-avant-une-treve-de](attaques-russes-sur-kyiv-et-zaporizhzhia-avant-une-treve-de.md) (mistral/mistral-small-latest)
+- [deces-d-un-mexicain-en-detention-ice-aux-etats-unis-reaction](deces-d-un-mexicain-en-detention-ice-aux-etats-unis-reaction.md) (mistral/mistral-small-latest)
+- [quarantaine-de-plus-de-70-personnes-a-bale-apres-une-epidemi](quarantaine-de-plus-de-70-personnes-a-bale-apres-une-epidemi.md) (mistral/mistral-small-latest)
