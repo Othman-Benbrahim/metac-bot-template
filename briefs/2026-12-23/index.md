@@ -26,3 +26,8 @@
 - [arctic-town-in-krasnoyarsk-region-declares-emergency-over-he](arctic-town-in-krasnoyarsk-region-declares-emergency-over-he.md) (telephone/Qwen3-14B-Q4_0)
 - [pti-floats-nationalising-sugar-mills-if-crisis-unsolvable](pti-floats-nationalising-sugar-mills-if-crisis-unsolvable.md) (telephone/Qwen3-14B-Q4_0)
 - [pakistan-oman-reaffirm-commitment-to-continuing-mediation-ef](pakistan-oman-reaffirm-commitment-to-continuing-mediation-ef.md) (telephone/Qwen3-14B-Q4_0)
+- [constitution-lays-down-procedure-for-creating-new-provinces](constitution-lays-down-procedure-for-creating-new-provinces.md) (telephone/Qwen3-14B-Q4_0)
+- [all-those-involved-in-reko-diq-attack-will-be-fully-accounte](all-those-involved-in-reko-diq-attack-will-be-fully-accounte.md) (telephone/Qwen3-14B-Q4_0)
+- [zelenskyy-claims-first-successful-strike-on-a-russian-target](zelenskyy-claims-first-successful-strike-on-a-russian-target.md) (telephone/Qwen3-14B-Q4_0)
+- [u-s-lawmakers-pass-chip-export-restrictions-aimed-at-china](u-s-lawmakers-pass-chip-export-restrictions-aimed-at-china.md) (telephone/Qwen3-14B-Q4_0)
+- [who-is-catherine-pollard-the-uns-interim-chief](who-is-catherine-pollard-the-uns-interim-chief.md) (telephone/Qwen3-14B-Q4_0)
