@@ -1,0 +1,411 @@
+{
+ "candidats": [
+  "COM@5",
+  "EME@5",
+  "POL@5",
+  "REC@5",
+  "CTR@10",
+  "RES@10",
+  "EME@10",
+  "INC@10"
+ ],
+ "contre_candidate": [
+  "COM@5",
+  "RES@10"
+ ],
+ "mots": [
+  {
+   "carte": "COM",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Le 21 novembre 2026, la communauté Lean et Mathlib a certifié la preuve RH d'Alpöge après que des dizaines de personnes ont compilé la bibliothèque et reproduit le même export de preuve ; le 12 décembre, Sutherland et Rubinstein ont indépendamment vérifié la famille 384 d'OpenAI, mais aucune déclaration communautaire ERH n'existe au 23 décembre.",
+   "objet": "vérification communautaire des preuves Lean (RH Alpöge, ERH OpenAI)",
+   "source": "Lean community blog (2026-11-21) ; page de vérification d'Andrew Sutherland (MIT, 2026-12-14)",
+   "source_url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+   "date_consultation": "2026-12-23",
+   "classe_source": "contemporain",
+   "contre_observation": "La vérification ERH d'OpenAI reste individuelle (Sutherland, Rubinstein) et n'a produit aucune déclaration collective de la communauté Lean/Mathlib.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "le blog communautaire Lean/Mathlib et la page de vérification personnelle de Sutherland : deux producteurs distincts, l'un collectif, l'autre individuel"
+   },
+   "passage": [
+    {
+     "localisation": "blog, §2",
+     "relation": "soutient",
+     "extrait": "Over the past day, the Lean and Mathlib communities have rallied to verify the proof's correctness."
+    },
+    {
+     "localisation": "page Sutherland, en-tête",
+     "relation": "soutient",
+     "extrait": "All 1083 modules compile with no errors … the comparator accepted both challenge files"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plus de deux membres coopèrent autour d'un bien commun (la validité formelle) avec règles de contribution (compilation, checkers) et contrôle des passagers clandestins (vérifications indépendantes)",
+    "support": {
+     "type": "texte",
+     "reference": "déclaration conjointe Lean FRO / Mathlib Initiative du 2026-11-21",
+     "disponible_le": "2026-11-21"
+    },
+    "attendu": "des contributions et règles d'appartenance observables, et un écart de contribution reproché",
+    "contredirait": "une coopération sans règle, ou à deux parties seulement"
+   },
+   "option": {
+    "acteur": "Lean FRO / Mathlib Initiative",
+    "avant": "aucune position publique sur la famille 384",
+    "apres": "précédent de certification conjointe disponible pour l'ERH"
+   }
+  },
+  {
+   "carte": "EME",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Le 21 novembre 2026, Lean FRO et Mathlib Initiative ont publié une déclaration conjointe certifiant la RH d'Alpöge selon quatre critères (énoncé Mathlib, compilation, comparaison par comparator et con-leche, checkers indépendants) ; ce format de certification conjointe s'est imposé comme pratique de fait, sans texte normatif préalable.",
+   "objet": "norme de certification conjointe Lean FRO / Mathlib",
+   "source": "Lean community blog (2026-11-21) ; math.observer (2026-11-22)",
+   "source_url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+   "date_consultation": "2026-12-23",
+   "classe_source": "contemporain",
+   "contre_observation": "La déclaration du 21 novembre est un acte délibéré des deux organisations, non une régularité apparue sans prescripteur ; elle ne couvre pas l'ERH.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "le blog officiel Lean/Mathlib et le compte rendu indépendant math.observer : deux producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "blog, titre",
+     "relation": "soutient",
+     "extrait": "Joint statement by the Lean FRO and the Mathlib Initiative."
+    },
+    {
+     "localisation": "math.observer, §1",
+     "relation": "soutient",
+     "extrait": "the Lean FRO and the Mathlib Initiative issued a joint statement … full confidence"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une régularité collective (format de certification à quatre critères) naît d'interactions locales de vérification et se diffuse par imitation",
+    "support": {
+     "type": "texte",
+     "reference": "déclaration conjointe du 2026-11-21 et page de vérification Sutherland",
+     "disponible_le": "2026-11-21"
+    },
+    "attendu": "une diffusion de la régularité par imitation ou ajustement local, sans acte d'un centre",
+    "contredirait": "un acte central (décision, consigne) qui précède et prescrit la régularité"
+   },
+   "option": {
+    "acteur": "Lean FRO / Mathlib Initiative",
+    "avant": "certifications dispersées",
+    "apres": "format conjoint réutilisable pour la famille 384"
+   }
+  },
+  {
+   "carte": "POL",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Le champ se partage entre validation formelle (build, kernel replay, checkers : Sutherland, Rubinstein) et fidélité sémantique (les énoncés disent-ils ce que prétendent les articles ?) ; Sutherland écrit que c'est « a separate question, not settled by these checks », et la déclaration du 21 novembre ne couvre que la RH classique, pas l'ERH.",
+   "objet": "validation formelle vs fidélité sémantique de l'ERH",
+   "source": "page de vérification d'Andrew Sutherland (MIT, 2026-12-14) ; Lean community blog (2026-11-21)",
+   "source_url": "https://math.mit.edu/~drew/erh",
+   "date_consultation": "2026-12-23",
+   "classe_source": "contemporain",
+   "contre_observation": "Aucun troisième pôle stable n'est observé ; le tiers est l'arbitre potentiel (Lean FRO / Mathlib) qui n'a pas encore tranché pour l'ERH.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "la page de Sutherland (MIT) et le blog Lean/Mathlib : deux producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "page Sutherland, note",
+     "relation": "soutient",
+     "extrait": "whether they say what the papers claim is a separate question, not settled by these checks"
+    },
+    {
+     "localisation": "blog, §1",
+     "relation": "soutient",
+     "extrait": "We hereby certify that both the statement and the proof of the Riemann Hypothesis are correct."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "deux pôles se définissent l'un par l'autre (preuve vérifiée / énoncé fidèle) et organisent le champ de la certification",
+    "support": {
+     "type": "texte",
+     "reference": "page de vérification Sutherland et déclaration conjointe du 2026-11-21",
+     "disponible_le": "2026-12-14"
+    },
+    "attendu": "des alignements exclusifs : rejoindre un pôle écarte de l'autre",
+    "contredirait": "une troisième position stable, ou des alignements croisés durables"
+   },
+   "option": {
+    "acteur": "Lean FRO / Mathlib Initiative",
+    "avant": "certifier sur la seule compilation",
+    "apres": "devoir trancher entre validation formelle et fidélité sémantique pour l'ERH"
+   },
+   "tiers": {
+    "type": "arbitre",
+    "qui": "Lean FRO et Mathlib Initiative",
+    "fait": "Le 21 novembre 2026, ils ont arbitré la RH classique en certifiant énoncé et preuve ; pour l'ERH, ils n'ont pas encore arbitré."
+   }
+  },
+  {
+   "carte": "REC",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "La déclaration conjointe du 21 novembre 2026 remercie explicitement « everyone in the community » pour les ressources de vérification, et la page de Sutherland renvoie aux bridges vers Formal Conjectures et aux horodatages RFC 3161 : la vérification indépendante a créé une attente de reconnaissance en retour de la part des instances de certification.",
+   "objet": "échange vérification indépendante / reconnaissance institutionnelle",
+   "source": "Lean community blog (2026-11-21) ; page de vérification Sutherland (MIT, 2026-12-14)",
+   "source_url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+   "date_consultation": "2026-12-23",
+   "classe_source": "contemporain",
+   "contre_observation": "Aucun refroidissement ni rétorsion observé ; la boucle don/retour reste ouverte pour l'ERH.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "le blog Lean/Mathlib et la page de Sutherland : deux producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "blog, remerciements",
+     "relation": "soutient",
+     "extrait": "Thanks are owed to everyone in the community who provided resources for the verification."
+    },
+    {
+     "localisation": "page Sutherland, liens",
+     "relation": "soutient",
+     "extrait": "bridges from the published abc and ERH statements to the corresponding statements of Formal Conjectures"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un transfert (vérification indépendante) crée l'attente d'un contre-transfert (reconnaissance institutionnelle) entre les mêmes parties",
+    "support": {
+     "type": "texte",
+     "reference": "déclaration conjointe du 2026-11-21 et page de vérification Sutherland",
+     "disponible_le": "2026-12-14"
+    },
+    "attendu": "un contre-transfert, ou une échéance d'usage, entre les mêmes parties",
+    "contredirait": "un transfert explicitement sans attente de retour, ou un retour qui passe par un tiers"
+   },
+   "option": {
+    "acteur": "Lean FRO / Mathlib Initiative",
+    "avant": "aucune dette de reconnaissance envers les vérificateurs ERH",
+    "apres": "reconnaissance attendue après les vérifications Sutherland/Rubinstein"
+   }
+  }
+ ],
+ "liaisons": [
+  "COM@5 appui EME@5",
+  "EME@5 appui REC@5",
+  "POL@5 tension EME@5"
+ ],
+ "preuves_liaisons": [
+  "Le 21 novembre 2026, la communauté Lean/Mathlib (dizaines de compilations, checkers indépendants) a fourni la base sur laquelle Lean FRO et Mathlib Initiative ont émis leur déclaration conjointe de certification.",
+  "La déclaration conjointe du 21 novembre 2026 remercie « everyone in the community » pour les ressources de vérification, établissant la boucle reconnaissance/contribution.",
+  "La déclaration conjointe certifie énoncé et preuve de la RH classique, tandis que Sutherland note que la fidélité des énoncés ERH est « a separate question » : les deux pôles restent en tension pour l'ERH."
+ ],
+ "questions": [
+  {
+   "question": "Lean FRO ou Mathlib Initiative publie-t-il, entre le 24 décembre 2026 et le 7 janvier 2027, une déclaration officielle affirmant que la famille 384 d'OpenAI établit l'ERH pour les fonctions zêta de Dedekind de tous les corps de nombres ?",
+   "si_oui": "EME@5",
+   "si_non": "indetermine",
+   "resolution": "Lean community blog, lean-lang.org/fro, mathlib-initiative.org ou source crédible documentant une déclaration officielle dans la fenêtre",
+   "justification": {
+    "oui": "une déclaration conjointe officielle reproduirait le format de certification du 21 novembre (EME@5) et trancherait la tension POL@5 en faveur de la validation formelle",
+    "non": "l'absence de déclaration laisserait la tension POL@5 ouverte et la boucle REC@5 non refermée"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Une déclaration officielle de Lean FRO ou Mathlib Initiative sur la famille 384 laisse-t-elle ouverte la question de savoir si le théorème formel exprime l'ERH visée ?",
+   "si_oui": "POL@5",
+   "si_non": "EME@5",
+   "resolution": "texte de la déclaration officielle publiée dans la fenêtre, comparé aux critères de résolution (une déclaration laissant ouverte la fidélité sémantique ne qualifie pas)",
+   "justification": {
+    "oui": "une déclaration conditionnelle maintiendrait les deux pôles (validation formelle / fidélité sémantique) en tension",
+    "non": "une déclaration sans réserve sur la fidélité sémantique réaliserait le format de certification conjointe"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "CTR@10": "[aucun_fait] Aucun fait des résultats ne montre une règle ou limite retirant une option nommée à un acteur dans la fenêtre ; la période des fêtes n'est évoquée nulle part comme contrainte active.",
+  "RES@10": "[marqueur_non_rempli] Les liens entre vérificateurs (Sutherland, Rubinstein, Lean FRO, Mathlib) sont décrits, mais aucun fait ne montre qu'un flux passe ou se bloque selon un pont nommé dans la fenêtre visée ; la topologie n'est pas le mécanisme actif.",
+  "EME@10": "[marqueur_non_rempli] La convergence technique (plusieurs checkers, lean4lean, comparator) est une régularité de vérification, mais aucun fait ne montre une norme de certification conjointe apparue sans prescripteur pour l'ERH ; la déclaration conjointe existante (21 nov.) porte sur la RH classique et est un acte délibéré.",
+  "INC@10": "[marqueur_non_rempli] L'incertitude sur la fidélité des définitions ERH est celle de l'analyste et des vérificateurs (Sutherland : « a separate question »), mais aucun fait ne montre des acteurs organisant leur conduite par report ou scénarios concurrents dans la fenêtre."
+ },
+ "_categories_rejet": {
+  "CTR@10": "aucun_fait",
+  "RES@10": "marqueur_non_rempli",
+  "EME@10": "marqueur_non_rempli",
+  "INC@10": "marqueur_non_rempli"
+ },
+ "_details_rejet": {
+  "CTR@10": {
+   "fait_attendu": "Un fait daté montrant qu'une règle, un calendrier ou une capacité retire une option nommée (par ex. publication impossible avant le 8 janvier).",
+   "extrait_proche": null
+  },
+  "RES@10": {
+   "fait_attendu": "Un fait daté montrant qu'une déclaration passe par un lien ou pont nommé (par ex. un canal unique entre vérificateurs et Lean FRO) et que sa disparition couperait la transmission.",
+   "extrait_proche": "[10] « the comparator accepted both challenge files » — vérification technique, pas flux institutionnel."
+  },
+  "EME@10": {
+   "fait_attendu": "Un fait daté montrant l'adoption par imitation d'un format de certification ERH sans décision centrale.",
+   "extrait_proche": "[2] « Both con-leche … and its Rust port con-ron … verified all 1,468,418 solution declarations »"
+  },
+  "INC@10": {
+   "fait_attendu": "Un fait daté montrant Lean FRO ou Mathlib reportant une décision dans l'attente d'une information nommée sur les définitions ERH.",
+   "extrait_proche": "[3] « whether they say what the papers claim is a separate question, not settled by these checks »"
+  }
+ },
+ "etat": "[2026-12-23 | 16 jours] COMMUNAUTÉ@5[f] + ÉMERGENCE@5[f] + POLARITÉ@5[f] + RÉCIPROCITÉ@5[f]",
+ "disponible_le": "2026-12-23",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "COM@5"
+   ],
+   "requete": "Lean community blog post December 2026 January 2027 OpenAI ERH statement",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "COM@5",
+    "EME@5"
+   ],
+   "requete": "Lean FRO Mathlib joint certification statement versus independent checker reports ERH 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "COM@5"
+   ],
+   "requete": "Lean community blog no statement OpenAI ERH holiday 2026 2027",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@5"
+   ],
+   "requete": "Lean FRO Mathlib joint statement certification norm December 2026 January 2027",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@5",
+    "POL@5"
+   ],
+   "requete": "Lean FRO statement affirming establishes ERH versus leaving open intended ERH 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@5"
+   ],
+   "requete": "Lean FRO Mathlib declined or silent on OpenAI ERH proof statement 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@5"
+   ],
+   "requete": "ERH challenge definitions faithfulness review Lean FRO Mathlib December 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@5",
+    "REC@5"
+   ],
+   "requete": "Lean FRO endorsement conditional on definition review versus reciprocal verification acknowledgment 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@5"
+   ],
+   "requete": "Lean FRO Mathlib statement excludes ERH endorsement due to definition ambiguity 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "REC@5"
+   ],
+   "requete": "Lean FRO Mathlib response to Sutherland Rubinstein independent checks OpenAI ERH 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "REC@5",
+    "COM@5"
+   ],
+   "requete": "Lean FRO reciprocal acknowledgment of independent verification versus community blog post ERH 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "REC@5"
+   ],
+   "requete": "Lean FRO Mathlib no acknowledgment of independent ERH checks December 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "HIÉRARCHIE@5 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si, du 24 décembre 2026 au 7 janvier 2027 inclus (UTC), la Lean FRO ou la Mathlib Initiative, seule ou conjointement, publie une déclaration officielle affirmant que la preuve Lean d'OpenAI (famille 384) établit l'ERH pour les fonctions zêta de Dedekind de tous les corps de nombres ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "Lean FRO et/ou Mathlib Initiative (déclaration officielle publiée sur lean-lang.org/fro, mathlib-initiative.org, le blog de la communauté Lean ou X @leanprover)",
+    "document": "déclaration officielle conjointe ou individuelle certifiant la preuve Lean d'OpenAI comme établissant l'ERH",
+    "regle_ambiguite": "Exclure les vues personnelles, reposts inchangés, vérifications tierces seules, rapports de compilation ou d'acceptation par le noyau seuls, et les endossements limités à la RH classique ou à la GRH de Dirichlet ; une déclaration laissant ouverte l'adéquation du théorème formel à l'ERH ne qualifie pas ; un avertissement limité à l'article informel ne disqualifie pas un endossement."
+   },
+   "vue_exterieure": {
+    "frequence": 0.043835616438356165,
+    "classe_de_reference": "déclarations officielles conjointes ou individuelles de la Lean FRO ou de la Mathlib Initiative certifiant qu'une preuve Lean formelle établit un résultat mathématique majeur (ici l'ERH pour les fonctions zêta de Dedekind de tous les corps de nombres)",
+    "source": "Lean community blog, Lean FRO (lean-lang.org/fro), Mathlib Initiative (mathlib-initiative.org), X @leanprover — relevés [R1], [R2], [R4], [R5], [R6]",
+    "periode": "2026-2026",
+    "disponible_le": "2026-12-23",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue d'apparence voisine n'est fournie, et aucun registre historique notoire ne recense les déclarations officielles de la Lean FRO / Mathlib Initiative ; la seule base honnête est le relevé 2026 des sources visées.",
+    "ecart_critere": "La classe compte les déclarations officielles certifiant une preuve Lean d'un résultat majeur (ici la RH d'Alpöge) ; le critère de résolution exige en plus que le résultat certifié soit précisément l'ERH pour les fonctions zêta de Dedekind de tous les corps de nombres, et que la déclaration ne laisse pas ouverte l'adéquation du théorème formel à l'ERH visée. La classe est donc légèrement plus large que le critère."
+   }
+  }
+ ],
+ "_reparations": []
+}
