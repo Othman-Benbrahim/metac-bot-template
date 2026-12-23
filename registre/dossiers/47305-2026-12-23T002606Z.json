@@ -1,0 +1,320 @@
+{
+ "candidats": [
+  "CTR@5",
+  "INC@5",
+  "HIE@5",
+  "CTR@10",
+  "INC@10",
+  "EME@10"
+ ],
+ "contre_candidate": [
+  "INC@5",
+  "INC@10"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 5,
+   "intensite": "F",
+   "fait": "Le 30 novembre 2026, Anthropic a annoncé la pause de la sortie générale de nouveaux modèles frontière jusqu'à ce que ses classificateurs d'usage abusif atteignent le standard requis ; le 21 décembre 2026, elle a lancé Opus 5.6 et Sonnet 5.6, en indiquant avoir retenu Opus 5.6 jusqu'à ce que ses garde-fous biologiques atteignent un seuil plus élevé, et que le délai de six semaines sur le pré-entraînement est une décision distincte.",
+   "objet": "sortie générale des modèles frontière d'Anthropic (Opus 5.6 / Sonnet 5.6)",
+   "source": "ZDNET (2026-12-21) ; VentureBeat (2026-12-21) ; SiliconANGLE (2026-12-21)",
+   "source_url": "https://zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown",
+   "date_consultation": "2026-12-23",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "ZDNET, §3",
+     "relation": "soutient",
+     "extrait": "Anthropic told ZDNET it had paused releasing new frontier models “because our misuse classifiers weren’t yet at the standard that more capable models require,”"
+    },
+    {
+     "localisation": "ZDNET, §3",
+     "relation": "soutient",
+     "extrait": "the company “held Opus 5.6 back until its biology safeguards met a higher bar. The delay of at least six weeks is a separate decision, about our next major pretraining run.”"
+    },
+    {
+     "localisation": "VentureBeat, §1",
+     "relation": "soutient",
+     "extrait": "Anthropic just launched updated versions of its flagship model and mid-tier AI language models: Claude Opus 5.6 and Claude Sonnet 5.6."
+    }
+   ],
+   "test": "double",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "ZDNET et VentureBeat sont deux rédactions distinctes rapportant chacune la déclaration d'Anthropic et le lancement ; aucune ne reprend l'autre."
+   },
+   "source_urls": [
+    "https://zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown",
+    "https://venturebeat.com/ai/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution"
+   ],
+   "contre_observation": "Le pré-entraînement du prochain modèle majeur reste repoussé à janvier 2027 au plus tôt, avec extension possible si les progrès de sécurité ne satisfont pas Anthropic ; un successeur de génération suivante n'est donc pas attendu avant bien après le 7 janvier 2027.",
+   "portee": "marginale",
+   "garantie": {
+    "mecanisme": "une règle interne de sortie (seuils de classificateurs et de garde-fous) retire l'option de lancer un modèle frontière tant que le seuil n'est pas atteint ; sa levée rétablit l'option",
+    "support": {
+     "type": "texte",
+     "reference": "Dario Amodei, « We Must Pace the Frontier, Part 2 » (2026-11-30), cité par ZDNET et VentureBeat",
+     "disponible_le": "2026-11-30"
+    },
+    "attendu": "un modèle frontière nommé devient disponible via Claude.ai ou l'API une fois le seuil franchi",
+    "contredirait": "un modèle frontière lancé sans que le seuil soit atteint, ou une option restée ouverte sans condition"
+   },
+   "option": {
+    "acteur": "Anthropic",
+    "avant": "lancer Opus 5.6 dès qu'il est prêt",
+    "apres": "retenir Opus 5.6 jusqu'à ce que les garde-fous biologiques atteignent un seuil plus élevé"
+   },
+   "a6": "CTR@5 : HIE → (la pause est une règle interne, pas un ordre de préséance entre positions) ; INC → (la pause retire l'option de lancer, elle n'organise pas une attente indéterminée) ; POL → (aucun tiers ni deux camps nommés) ; SEU → (le seuil de garde-fous est le contenu de la règle, pas un franchissement irréversible observé) ; TRC → (la règle est actuelle, pas un passé hérité)"
+  },
+  {
+   "carte": "CTR",
+   "strate": 10,
+   "intensite": "f",
+   "fait": "Le 21 décembre 2026, Claude Opus 5.6 (claude-opus-5-6) et Claude Sonnet 5.6 (claude-sonnet-5-6) sont disponibles sur l'API Claude, Amazon Bedrock, Claude Platform on AWS, Google Cloud et Microsoft Foundry, et deviennent le modèle Opus/Sonnet par défaut sur la plupart des plans ; les sélections Opus 5.5 et Sonnet 5.5 enregistrées sont déplacées vers 5.6.",
+   "objet": "liste des modèles disponibles sur l'API Claude et Claude Code",
+   "source": "Claude Platform release notes (2026-12-21) ; Claude Code changelog (2026-12-21)",
+   "source_url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "date_consultation": "2026-12-23",
+   "classe_source": "contemporain",
+   "passage": [
+    {
+     "localisation": "release notes, 21 décembre 2026",
+     "relation": "soutient",
+     "extrait": "We’ve launched Claude Opus 5.6 (claude-opus-5-6) … The model is available on the Claude API, Amazon Bedrock (bedrock-runtime), Claude Platform on AWS"
+    },
+    {
+     "localisation": "Claude Code changelog, 21 décembre 2026",
+     "relation": "soutient",
+     "extrait": "Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers"
+    }
+   ],
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "les notes de version de la plateforme et le journal de Claude Code sont deux documents distincts d'Anthropic portant sur deux surfaces différentes (API et outil CLI)."
+   },
+   "source_urls": [
+    "https://platform.claude.com/docs/en/release-notes/overview",
+    "https://code.claude.com/docs/en/changelog?v=2.1.354"
+   ],
+   "contre_observation": "Le changement de modèle par défaut est réversible (/model claude-opus-5-5) et les identifiants de modèle restent ; la disponibilité n'est donc pas un verrouillage définitif.",
+   "portee": "marginale",
+   "garantie": {
+    "mecanisme": "une limite de disponibilité (liste de modèles servis par l'API) retire l'option d'appeler un modèle donné ; son ajout la rétablit",
+    "support": {
+     "type": "donnee",
+     "reference": "Claude Platform release notes, entrée du 2026-12-21",
+     "disponible_le": "2026-12-21"
+    },
+    "attendu": "un identifiant de modèle nommé apparaît dans la liste servie et devient sélectionnable",
+    "contredirait": "un modèle annoncé mais absent de la liste servie, ou une option restée ouverte sans condition"
+   },
+   "option": {
+    "acteur": "développeurs utilisant l'API Claude",
+    "avant": "appeler claude-opus-5-5",
+    "apres": "appeler claude-opus-5-6, désormais modèle Opus par défaut"
+   }
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Anthropic a-t-elle lancé, entre le 22 décembre 2026 et le 7 janvier 2027 (heure du Pacifique), un modèle frontière nommé successeur d'Opus 5.5 ou de Fable 5.2, disponible via Claude.ai ou l'API ?",
+   "si_oui": "CTR@5",
+   "si_non": "indetermine",
+   "resolution": "notes de version de la plateforme Claude et changelog Claude.ai entre le 2026-12-22 et le 2027-01-07",
+   "justification": {
+    "oui": "un lancement daté dans cette fenêtre réalise la levée de la contrainte de pause de sortie générale",
+    "non": "l'absence de lancement dans la fenêtre ne désigne aucune carte de l'état"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Le pré-entraînement du prochain modèle majeur d'Anthropic a-t-il effectivement commencé en janvier 2027, comme annoncé, ou le délai a-t-il été étendu ?",
+   "si_oui": "CTR@5",
+   "si_non": "indetermine",
+   "resolution": "déclaration datée d'Anthropic ou de Dario Amodei en janvier 2027 sur le début du pré-entraînement",
+   "justification": {
+    "oui": "un pré-entraînement commencé en janvier rend un successeur de génération suivante possible avant le 7 janvier 2027",
+    "non": "une extension du délai ne désigne aucune carte de l'état"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "INC@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "EME@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "INC@5": "non_cherchee",
+  "HIE@5": "non_cherchee",
+  "INC@10": "non_cherchee",
+  "EME@10": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-23 | 15 jours] CONTRAINTE@5[F] + CONTRAINTE@10[f]",
+ "disponible_le": "2026-12-23",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "Anthropic pause general release frontier models November 2026 status update",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@5",
+    "INC@5"
+   ],
+   "requete": "Anthropic misuse classifier improvement timeline December 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "Anthropic resumes model release before January 2027 announcement",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@5"
+   ],
+   "requete": "Anthropic Opus 5.6 release rumors December 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@5",
+    "HIE@5"
+   ],
+   "requete": "Anthropic leadership statements on release pause end date December 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@5"
+   ],
+   "requete": "Anthropic confirms no new frontier model release through January 2027",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "Dario Amodei safety pause announcement November 30 2026 conditions",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@5",
+    "CTR@5"
+   ],
+   "requete": "Anthropic board or leadership decision lifting release pause December 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "Anthropic executives signal extended pause beyond January 2027",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "Anthropic API model list new model December 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@10",
+    "INC@10"
+   ],
+   "requete": "Claude.ai model selector new model availability December 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@10"
+   ],
+   "requete": "Claude Opus 5.6 general availability changelog December 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@5 disparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si, entre le 23 décembre 2026 et le 7 janvier 2027 (heure du Pacifique), Anthropic rend généralement disponible via Claude.ai ou son API un modèle successeur d'Opus 5.5 ou de Fable 5.2.",
+   "source_resolution": {
+    "emetteur": "Anthropic",
+    "document": "Notes de version Anthropic (platform.claude.com/docs/en/release-notes/overview) et page « Covered Models » de support.claude.com",
+    "regle_ambiguite": "Un modèle est considéré comme successeur s'il est explicitement présenté par Anthropic comme une nouvelle génération d'Opus ou de Fable ; les versions limitées (Mythos, accès partenaires) et les mises à jour de prix ou de fonctionnalités ne comptent pas."
+   },
+   "vue_exterieure": {
+    "frequence": 0.18350341907227397,
+    "classe_de_reference": "mises à disposition générale (general availability) d'un modèle successeur d'un modèle de la famille Opus ou Fable, c'est-à-dire un nouveau modèle de génération supérieure dans l'une de ces deux familles, publié via Claude.ai ou l'API",
+    "source": "Anthropic release notes / Claude Release Timeline (claudemarketplace.net) et Fast Company, cadence des sorties de modèles frontière Anthropic 2025-2026",
+    "periode": "2025-2026",
+    "disponible_le": "2026-12-23",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune autre classe indépendante n'est disponible : les questions résolues voisines sont absentes et le registre Epoch AI [R4] est déjà utilisé par d'autres estimations ; la seule base honnête restante est la cadence de sorties documentée par [R1] et [R3].",
+    "ecart_critere": "Identique : la classe compte exactement les mises à disposition générale de successeurs Opus/Fable via Claude.ai ou l'API, ce qui correspond au critère de résolution ; les versions limitées (Mythos) et les autres familles (Sonnet, Haiku) sont exclues comme dans le critère."
+   }
+  }
+ ],
+ "_reparations": [
+  "liaison retirée, type incompatible avec ses strates : CTR@5 independance CTR@10",
+  "rejet ajouté pour INC@5 (candidate sans motif)",
+  "rejet ajouté pour HIE@5 (candidate sans motif)",
+  "rejet ajouté pour INC@10 (candidate sans motif)",
+  "rejet ajouté pour EME@10 (candidate sans motif)"
+ ],
+ "programme": [
+  {
+   "instruction": "bloque",
+   "de": "CTR@5",
+   "extrait": "The company paused the general release of new frontier models until it improves the classifiers that block misuse, moved pre-training of its next model from November to January at the earliest to strengthen model weight security and alignment",
+   "source": "https://roo3.co/en/articles/anthropic-pauses-launches-delays-next-model"
+  },
+  {
+   "instruction": "bloque",
+   "de": "CTR@10",
+   "extrait": "The company paused the general release of new frontier models until it improves the classifiers that block misuse, moved pre-training of its next model from November to January at the earliest to strengthen model weight security and alignment",
+   "source": "https://roo3.co/en/articles/anthropic-pauses-launches-delays-next-model"
+  }
+ ]
+}
