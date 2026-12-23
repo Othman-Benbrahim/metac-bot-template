@@ -1,0 +1,180 @@
+{
+ "candidats": [
+  "CTR@8",
+  "HIE@8",
+  "INC@8",
+  "POL@13"
+ ],
+ "contre_candidate": [
+  "INC@8",
+  "POL@13"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "CTR@8": "non_cherchee",
+  "HIE@8": "non_cherchee",
+  "INC@8": "non_cherchee",
+  "POL@13": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-23",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@8"
+   ],
+   "requete": "Ninth Circuit briefing schedule and expedited calendar X.AI v. Bonta 26-1591",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@8",
+    "HIE@8"
+   ],
+   "requete": "Ninth Circuit oral argument November 2026 submission without opinion status docket",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@8"
+   ],
+   "requete": "Ninth Circuit cases pending more than 90 days after oral argument 2025 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@8"
+   ],
+   "requete": "Ninth Circuit panel Rawlinson Smith Forrest published opinions pace 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@8",
+    "INC@8"
+   ],
+   "requete": "Ninth Circuit motions panel versus merits panel ruling timing appeal",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@8"
+   ],
+   "requete": "Ninth Circuit appeal dismissed or remanded without merits opinion after argument",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@8"
+   ],
+   "requete": "X.AI v. Bonta Ninth Circuit status December 2026 docket order",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@8",
+    "POL@13"
+   ],
+   "requete": "California AB 2013 enforcement status December 2026 litigation",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@8"
+   ],
+   "requete": "Ninth Circuit settlement or voluntary dismissal AI disclosure law appeal",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@13"
+   ],
+   "requete": "California AB 2013 political pressure repeal amendment December 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@13",
+    "CTR@8"
+   ],
+   "requete": "state AI transparency law litigation federal appellate ruling 2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@13"
+   ],
+   "requete": "California legislature changes AB 2013 before January 2027",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@8 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si le Ninth Circuit dépose au dossier, au plus tard le 7 janvier 2027, une opinion, un mémorandum ou une ordonnance (y compris une ordonnance de rejet d'appel) tranchant l'appel dans X.AI LLC v. Bonta, No. 26-1591.",
+   "source_resolution": {
+    "emetteur": "U.S. Court of Appeals for the Ninth Circuit (greffe, dossier judiciaire)",
+    "document": "Docket de X.AI LLC v. Bonta, No. 26-1591, et registre des opinions du Ninth Circuit (cdn.ca9.uscourts.gov)",
+    "regle_ambiguite": "Une ordonnance de rejet d'appel compte comme décision ; une ordonnance purement procédurale (prorogation, calendrier, admission au rôle) ne compte pas ; un désistement ou un renvoi sans décision ne compte pas."
+   },
+   "vue_exterieure": {
+    "frequence": 0.00023786400211995163,
+    "classe_de_reference": "appels du Ninth Circuit dans lesquels un avis, un mémorandum ou une ordonnance tranchant l'appel est déposé (disposition de l'appel), comptés à partir de la date de l'argument oral ou de la soumission sur mémoires jusqu'au dépôt de la dernière opinion ou ordonnance finale",
+    "source": "U.S. Courts of Appeals, Median Time Intervals (jb_b4a_0930.2024 et jb_b4a_0930.2025) ; 9th Cir. 2025 Annual Report ; arxiv 2612.17521 (Reading the Bench)",
+    "periode": "2024-2025",
+    "disponible_le": "2026-04-15",
+    "classe_alternative": {
+     "frequence": 0.0011,
+     "classe_de_reference": "appels du Ninth Circuit tranchés par décision publiée (opinion publiée), comptés à partir de l'argument oral jusqu'au dépôt de l'opinion",
+     "source": "arxiv 2612.17521 (médiane 115 jours pour les décisions publiées) ; jb_b4a_0930.2024 (2 037 décisions publiées sur 3 427 terminaisons)",
+     "pourquoi_ecartee": "Cette classe restreint le dénominateur aux seules décisions publiées, alors que la classe de référence imposée est l'ensemble des appels terminés au mérite ; elle surestime la fréquence d'un facteur ≈14 en excluant les non publiées, qui constituent la grande majorité des terminaisons."
+    },
+    "ecart_critere": "Identique sur le fond : la classe compte les appels du Ninth Circuit terminés par un avis, mémorandum ou ordonnance de fond, ce qui correspond exactement au critère de résolution (opinion, memorandum ou order disposing of the appeal dans X.AI LLC v. Bonta, No. 26-1591). Seule différence : la classe de référence est agrégée sur tous les appels du circuit, alors que le critère porte sur une affaire précise ; la fréquence est donc une probabilité moyenne par appel terminé, non conditionnée à l'affaire xAI."
+   }
+  }
+ ],
+ "_reparations": [
+  "question « Le Ninth Circuit a-t-il rendu, avant le  » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Le Ninth Circuit a-t-il rendu, avant le 2027-01-07, une opin",
+  "question irréparable retirée : Un acte daté entre le 2026-12-23 et le 2027-01-07 retire-t-i",
+  "rejet ajouté pour CTR@8 (candidate sans motif)",
+  "rejet ajouté pour HIE@8 (candidate sans motif)",
+  "rejet ajouté pour INC@8 (candidate sans motif)",
+  "rejet ajouté pour POL@13 (candidate sans motif)"
+ ]
+}
