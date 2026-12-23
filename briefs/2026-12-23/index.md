@@ -21,3 +21,8 @@
 - [treasure-hunters-flock-to-chinese-riverbed-after-historic-co](treasure-hunters-flock-to-chinese-riverbed-after-historic-co.md) (telephone/Qwen3-14B-Q4_0)
 - [us-congress-passes-bill-to-ban-prediction-market-bets-on-war](us-congress-passes-bill-to-ban-prediction-market-bets-on-war.md) (telephone/Qwen3-14B-Q4_0)
 - [russian-court-sentences-person-to-15-years-in-prison-for-tre](russian-court-sentences-person-to-15-years-in-prison-for-tre.md) (telephone/Qwen3-14B-Q4_0)
+- [armenia-faces-point-of-no-return-after-2027-eu-vote-kremlin](armenia-faces-point-of-no-return-after-2027-eu-vote-kremlin.md) (telephone/Qwen3-14B-Q4_0)
+- [central-bank-deputy-to-exit-ahead-of-nabiullina-term-debate](central-bank-deputy-to-exit-ahead-of-nabiullina-term-debate.md) (telephone/Qwen3-14B-Q4_0)
+- [arctic-town-in-krasnoyarsk-region-declares-emergency-over-he](arctic-town-in-krasnoyarsk-region-declares-emergency-over-he.md) (telephone/Qwen3-14B-Q4_0)
+- [pti-floats-nationalising-sugar-mills-if-crisis-unsolvable](pti-floats-nationalising-sugar-mills-if-crisis-unsolvable.md) (telephone/Qwen3-14B-Q4_0)
+- [pakistan-oman-reaffirm-commitment-to-continuing-mediation-ef](pakistan-oman-reaffirm-commitment-to-continuing-mediation-ef.md) (telephone/Qwen3-14B-Q4_0)
