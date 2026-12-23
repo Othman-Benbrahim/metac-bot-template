@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-22",
- "questions_ouvertes": 142,
+ "genere_le": "2026-12-23",
+ "questions_ouvertes": 143,
  "etats": {
-  "aucune": 113,
+  "aucune": 114,
   "servie": 3,
   "reconnue depuis la prévision": 25,
   "reconnue sans servir": 1
@@ -360,23 +360,8 @@
   },
   {
    "type": "binaire",
-   "forme": "prix ou rendement",
-   "questions": 7,
-   "compartiments": {
-    "crises-bancaires:marches": 3,
-    "crises-bancaires:seuils_de_prix": 3,
-    "economie-entreprises:finance_entreprise": 3
-   },
-   "exemples": [
-    "Will the price of regular unleaded gas in the U.S. fall below $3.40 a gallon before Christmas 2026, according to AAA?",
-    "Will the NASDAQ close below 22,000 during December 2026?",
-    "Will Anthropic's share price fall below $65 before December 22, 2026?"
-   ]
-  },
-  {
-   "type": "binaire",
    "forme": "publication ou annonce",
-   "questions": 7,
+   "questions": 8,
    "compartiments": {
     "sciences-techniques:sorties_modeles": 5,
     "sciences-techniques:attentes": 2,
@@ -415,6 +400,21 @@
     "What will be the lowest temperature at Summit, Greenland during December 2026?",
     "What percentage of the contiguous United States will have snow cover on Christmas Day 2026?",
     "What will be the highest temperature reported at Tocumen Airport (MPTO), Panama City, in METAR/SPECI observations from 05:00 to 23:59 UTC on 24 December 2026?"
+   ]
+  },
+  {
+   "type": "binaire",
+   "forme": "prix ou rendement",
+   "questions": 5,
+   "compartiments": {
+    "crises-bancaires:marches": 3,
+    "crises-bancaires:seuils_de_prix": 3,
+    "economie-entreprises:finance_entreprise": 3
+   },
+   "exemples": [
+    "Will the NASDAQ close below 22,000 during December 2026?",
+    "Will the S&P 500 close above 7,000 on 24 December 2026 (NYSE/Nasdaq early-close session)?",
+    "Will the US High Yield Option-Adjusted Spread rise during December 2026?"
    ]
   },
   {
@@ -463,6 +463,36 @@
    ]
   },
   {
+   "type": "choix_multiple",
+   "forme": "IA, technologie",
+   "questions": 4,
+   "compartiments": {
+    "sciences-techniques:bancs_ia": 4,
+    "sciences-techniques:ia": 4,
+    "sciences-techniques:attentes": 2
+   },
+   "exemples": [
+    "Who will have the #1 lab rank on Arena AI's overall Text Arena leaderboard on December 27, 2026?",
+    "Which AI lab will have the top-scoring model on the Arena \"Creative Writing\" leaderboard on January 1, 2027?",
+    "Which model will be ranked #1 in the Overall category of LMArena's Text Arena leaderboard as of December 26, 2026?"
+   ]
+  },
+  {
+   "type": "binaire",
+   "forme": "IA, technologie",
+   "questions": 3,
+   "compartiments": {
+    "sciences-techniques:attentes": 2,
+    "sciences-techniques:ia": 2,
+    "politique-americaine:congres": 1
+   },
+   "exemples": [
+    "Will any of these AI companies (Lovable, DeepSeek, or Perplexity) have a funding round in December 2026?",
+    "Will Congress pass an FY2027 NDAA containing new AI-chip export-control restrictions before 2027?",
+    "Will Anthropic make a successor to Claude Opus 5.5 or Claude Fable 5.2 generally available before January 7, 2027?"
+   ]
+  },
+  {
    "type": "binaire",
    "forme": "élection, vote, sondage",
    "questions": 3,
@@ -475,35 +505,6 @@
     "Will the median of AfD's most recent 5 national polls in the INSA Sonntagsfrage be at least 29% on December 29, 2026?",
     "Will the French Parliament pass the 2027 national budget by vote before 2027?",
     "Will the Kuomintang's nominee for Speaker of the Taipei City Council receive at least 32 votes in the first round of voting on December 25, 2026?"
-   ]
-  },
-  {
-   "type": "choix_multiple",
-   "forme": "IA, technologie",
-   "questions": 3,
-   "compartiments": {
-    "sciences-techniques:bancs_ia": 3,
-    "sciences-techniques:ia": 3,
-    "sciences-techniques:attentes": 2
-   },
-   "exemples": [
-    "Who will have the #1 lab rank on Arena AI's overall Text Arena leaderboard on December 27, 2026?",
-    "Which AI lab will have the top-scoring model on the Arena \"Creative Writing\" leaderboard on January 1, 2027?",
-    "Which model will be ranked #1 in the Overall category of LMArena's Text Arena leaderboard as of December 26, 2026?"
-   ]
-  },
-  {
-   "type": "binaire",
-   "forme": "IA, technologie",
-   "questions": 2,
-   "compartiments": {
-    "sciences-techniques:attentes": 1,
-    "sciences-techniques:ia": 1,
-    "politique-americaine:congres": 1
-   },
-   "exemples": [
-    "Will any of these AI companies (Lovable, DeepSeek, or Perplexity) have a funding round in December 2026?",
-    "Will Congress pass an FY2027 NDAA containing new AI-chip export-control restrictions before 2027?"
    ]
   },
   {

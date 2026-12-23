@@ -1,10 +1,10 @@
 {
  "w": 0.15,
- "questions_au_journal": 41,
- "resolues": 16,
- "ecart_moyen": -0.0394,
+ "questions_au_journal": 42,
+ "resolues": 17,
+ "ecart_moyen": -0.0547,
  "e_processus": {
-  "richesse": 1.0405,
+  "richesse": 1.0631,
   "seuil": 20.0,
   "atteint_a": null,
   "trajet": [
@@ -23,7 +23,8 @@
    1.0108,
    1.0108,
    1.0392,
-   1.0405
+   1.0405,
+   1.0631
   ]
  },
  "verdict": "en cours",
@@ -171,6 +172,15 @@
    "p_bot_gagnante": 0.3,
    "p_melange_gagnante": 0.305,
    "ecart": -0.0165
+  },
+  {
+   "question_id": "47076",
+   "titre": "What will the first reported earnings per share after November 2026 be for Micron?",
+   "n_options": 5,
+   "constatee_le": "2026-12-23T03:38:20+00:00",
+   "p_bot_gagnante": 0.06,
+   "p_melange_gagnante": 0.081,
+   "ecart": -0.3001
   }
  ],
  "note": "écart = perte(mélange) − perte(bot) sur l'option gagnante ; négatif : le mélange aide"
