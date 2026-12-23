@@ -1,0 +1,189 @@
+{
+ "candidats": [
+  "CTR@13",
+  "SEU@13",
+  "TRC@13",
+  "CTR@5",
+  "SEU@5",
+  "TRC@5"
+ ],
+ "contre_candidate": [
+  "TRC@13",
+  "TRC@5"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "SEU@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "SEU@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "CTR@13": "non_cherchee",
+  "SEU@13": "non_cherchee",
+  "TRC@13": "non_cherchee",
+  "CTR@5": "non_cherchee",
+  "SEU@5": "non_cherchee",
+  "TRC@5": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-23",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@13"
+   ],
+   "requete": "ordre du jour publié des sessions de la SPA nord-coréenne incluant ou non des questions organisationnelles et des élections, 2015-2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@13",
+    "SEU@13"
+   ],
+   "requete": "sessions de la SPA nord-coréenne où une élection de dirigeant a été ajoutée à l'ordre du jour malgré son absence de l'annonce initiale, 2015-2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@13"
+   ],
+   "requete": "sessions de la SPA nord-coréenne sans élection de président du Comité permanent malgré une vacance, 2015-2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "SEU@13"
+   ],
+   "requete": "élections de présidents du Comité permanent de la SPA nord-coréenne et dates de vacance du poste, 2010-2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "SEU@13",
+    "TRC@13"
+   ],
+   "requete": "précédents de vacance prolongée du poste de président du Comité permanent de la SPA nord-coréenne et délai avant comblement, 2010-2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "SEU@13"
+   ],
+   "requete": "cas où le poste de président du Comité permanent de la SPA nord-coréenne est resté vacant après une session annuelle, 2010-2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@13"
+   ],
+   "requete": "sessions de la SPA nord-coréenne annoncées pour fin décembre mais tenues en janvier, 2010-2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@13",
+    "CTR@13"
+   ],
+   "requete": "écart entre date annoncée et date réelle des sessions de la SPA nord-coréenne en fin d'année, 2010-2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@13"
+   ],
+   "requete": "sessions de la SPA nord-coréenne de fin décembre tenues à la date annoncée sans report, 2010-2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "calendrier des plénums du Parti du travail de Corée et des sessions de la SPA en fin d'année, 2015-2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@5",
+    "SEU@5"
+   ],
+   "requete": "séquençage plénum du Parti puis session de la SPA en décembre-janvier en Corée du Nord, 2015-2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@5"
+   ],
+   "requete": "sessions de la SPA nord-coréenne convoquées puis reportées ou tenues hors du calendrier annoncé, 2015-2026",
+   "executee": true,
+   "date_execution": "2026-12-23"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "PÉRIODICITÉ@13 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si la SPA, réunie en session plénière entre le 24 décembre 2026 et le 7 janvier 2027 inclus (heure de Pyongyang), élit une personne à la présidence du Comité permanent, selon KCNA ou une source crédible citant les médias d'État nord-coréens.",
+   "source_resolution": {
+    "emetteur": "Korean Central News Agency (KCNA), relayée par des sources crédibles",
+    "document": "communiqués de la SPA / KCNA sur la session et l'élection du président du Comité permanent",
+    "regle_ambiguite": "La date de l'élection fait foi même si elle est rapportée plus tard ; si seule une session multi-jours est mentionnée sans jour précis, retenir le dernier jour de la session ; un intitulé renommé dirigeant le même comité qualifie ; exclure les décisions du Parti seul, les désignations par intérim et l'élection au seul poste de président de la SPA."
+   },
+   "vue_exterieure": {
+    "frequence": 0.008767123287671232,
+    "classe_de_reference": "sessions de l'Assemblée populaire suprême (SPA) tenues en session plénière au cours desquelles un président du Comité permanent est élu (ou réélu) — événement de type « élection d'un titulaire à la tête du Comité permanent lors d'une session »",
+    "source": "PIIE « The Supreme People's Assembly Meeting » [R1] (tableau des sessions par législature) ; KCNA/Reuters [R2] ; Wikipedia « Chairman of the Standing Committee of the SPA » [R3] et « Supreme People's Assembly » [R4] ; Wikidata Q30944956 [R5]",
+    "periode": "1948-2026",
+    "disponible_le": "2026-12-23",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine n'est fournie ; la classe de référence imposée est la seule base honnête et elle est utilisée directement.",
+    "ecart_critere": "Identique : la classe compte exactement les sessions plénières de la SPA à l'issue desquelles un président du Comité permanent est élu, ce que le critère de résolution exige (élection entre le 24 décembre 2026 et le 7 janvier 2027 inclus, heure de Pyongyang)."
+   },
+   "programmation": {
+    "qui": "Le Comité permanent de l'Assemblée populaire suprême (SPA) et le Parti du travail de Corée, qui fixent la convocation et l'ordre du jour des sessions",
+    "engagement": "Décision du Comité permanent de la SPA du 29 novembre 2026 convoquant la 2e session de la 15e SPA à Pyongyang « fin décembre 2026 » (KCNA, Yonhap), avec un ordre du jour publié (lois sectorielles, budget, Cabinet, Parquet) ; la nomination de Ju Chang-il comme candidat à la présidence du Comité permanent est rapportée le 22 décembre 2026"
+   }
+  }
+ ],
+ "_reparations": [
+  "question « La deuxième session de la 15e SPA s'est- » : branche non → indetermine (décorative)",
+  "question irréparable retirée : La deuxième session de la 15e SPA s'est-elle tenue entre le ",
+  "question « La session convoquée « fin décembre 2026 » : branche non → indetermine (décorative)",
+  "question irréparable retirée : La session convoquée « fin décembre 2026 » a-t-elle été repo",
+  "rejet ajouté pour CTR@13 (candidate sans motif)",
+  "rejet ajouté pour SEU@13 (candidate sans motif)",
+  "rejet ajouté pour TRC@13 (candidate sans motif)",
+  "rejet ajouté pour CTR@5 (candidate sans motif)",
+  "rejet ajouté pour SEU@5 (candidate sans motif)",
+  "rejet ajouté pour TRC@5 (candidate sans motif)"
+ ]
+}
