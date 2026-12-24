@@ -31,3 +31,8 @@
 - [russian-attacks-kill-17-in-ukraine-hours-before-christmas-tr](russian-attacks-kill-17-in-ukraine-hours-before-christmas-tr.md) (telephone/Qwen3-14B-Q4_0)
 - [china-says-foreign-forces-exploiting-hospitalised-jimmy-lai](china-says-foreign-forces-exploiting-hospitalised-jimmy-lai.md) (telephone/Qwen3-14B-Q4_0)
 - [ceasefire-announced-by-putin-for-christmas-takes-effect](ceasefire-announced-by-putin-for-christmas-takes-effect.md) (telephone/Qwen3-14B-Q4_0)
+- [press-freedom-group-calls-for-investigation-after-journalist](press-freedom-group-calls-for-investigation-after-journalist.md) (telephone/Qwen3-14B-Q4_0)
+- [fidelity-becomes-latest-uk-investment-platform-to-report-dat](fidelity-becomes-latest-uk-investment-platform-to-report-dat.md) (telephone/Qwen3-14B-Q4_0)
+- [hackers-test-bank-accounts-after-cyberattack-on-french-accou](hackers-test-bank-accounts-after-cyberattack-on-french-accou.md) (telephone/Qwen3-14B-Q4_0)
+- [ukrainian-drones-score-a-rare-prize-the-target-had-been-shel](ukrainian-drones-score-a-rare-prize-the-target-had-been-shel.md) (telephone/Qwen3-14B-Q4_0)
+- [a-massive-attack-on-kyiv-just-before-the-christmas-truce-the](a-massive-attack-on-kyiv-just-before-the-christmas-truce-the.md) (telephone/Qwen3-14B-Q4_0)
