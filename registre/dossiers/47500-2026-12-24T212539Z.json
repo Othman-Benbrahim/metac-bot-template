@@ -1,0 +1,340 @@
+{
+ "candidats": [
+  "CTR@6",
+  "CRO@6",
+  "EME@6",
+  "INC@10",
+  "CTR@10"
+ ],
+ "contre_candidate": [
+  "INC@10",
+  "EME@6"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Lenovo a annoncé le 2026-10-07 que Tech World @ CES 2027 se tiendra le 6 janvier 2027 à 17h00 PT à Las Vegas, avec keynote et diffusion mondiale ; la fenêtre de résolution (21 déc. 2026 – 7 janv. 2027) est donc bornée par un calendrier d'annonce fixé, et aucun produit CES 2027 n'est nommé au 24 décembre 2026.",
+   "objet": "calendrier de l'annonce Lenovo/Motorola (Tech World @ CES 2027)",
+   "source": "Lenovo StoryHub, communiqué « Lenovo Announces Tech World @ CES 2027 » (2026-10-07) ; page événementielle Lenovo Tech World @ CES",
+   "source_url": "https://news.lenovo.com/pressroom/press-releases/tech-world-ces-2027-defining-the-next-era-of-hybrid-ai",
+   "date_consultation": "2026-12-24",
+   "classe_source": "contemporain",
+   "contre_observation": "Lenovo publie habituellement ses communiqués CES la veille ou le jour même (5–6 janvier), ce qui laisse la fenêtre ouverte jusqu'au 7 janvier inclus ; la contrainte de calendrier ne bloque donc pas l'annonce, elle la concentre.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un communiqué de presse daté et une page événementielle distincte du même émetteur, l'un fixant la date, l'autre le format (keynote, diffusion) — deux pièces séparées de la communication officielle"
+   },
+   "passage": [
+    {
+     "localisation": "communiqué, §2",
+     "relation": "soutient",
+     "extrait": "Lenovo Tech World will take place on Wednesday, January 6 at 17.00 Pacific Time."
+    },
+    {
+     "localisation": "page événementielle, §1",
+     "relation": "soutient",
+     "extrait": "Lenovo Tech World returns to Sphere in Las Vegas during CES® 2027."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un calendrier d'annonce fixé retire aux acteurs la possibilité de publier hors fenêtre et concentre toute annonce produit sur une date unique",
+    "support": {
+     "type": "texte",
+     "reference": "communiqué Lenovo StoryHub du 2026-10-07 fixant la date de Tech World @ CES 2027",
+     "disponible_le": "2026-10-07"
+    },
+    "attendu": "les annonces produit de Lenovo/Motorola pour le CES 2027 sont datées du 5–6 janvier 2027, dans la fenêtre de résolution",
+    "contredirait": "une annonce produit hors de cette date, ou l'absence de tout événement Lenovo dans la fenêtre"
+   },
+   "option": {
+    "acteur": "Lenovo / Motorola",
+    "avant": "publier une annonce produit à toute date de décembre 2026",
+    "apres": "concentrer l'annonce sur le 6 janvier 2027, dans la fenêtre"
+   },
+   "a6": "CTR@6 : HIE → (aucune règle de rang ou de délégation n'est en jeu, seule une date borne l'action) ; INC → (le calendrier réduit l'éventail des dates, il n'ajoute pas d'indétermination) ; POL → (aucune opposition de camps n'est créée par une date d'événement) ; SEU → (le calendrier ne franchit aucun seuil de statut commercial) ; TRC → (une date d'événement n'est pas un précédent contraignant hérité)"
+  },
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Les expéditions mondiales de lunettes AR/AI atteignent 1,31 million d'unités estimées en 2026, dont 1,02 million pour les marques chinoises (+85 % en glissement annuel, 78 % du total), et les expéditions mondiales de lunettes IA bondissent de 263 % en glissement annuel au S1 2026.",
+   "objet": "marché mondial des lunettes IA/AR (volumes d'expédition)",
+   "source": "TrendForce, « Chinese AR Glasses Brands Set to Surpass One Million Units in Shipments in 2026 » (2026-12-18) ; Counterpoint Research, « Global AI Glasses Shipments Surge 263% YoY in H1 2026 » (2026-09-21)",
+   "source_url": "https://trendforce.com/presscenter/news/20261218-13362.html",
+   "date_consultation": "2026-12-24",
+   "classe_source": "contemporain",
+   "contre_observation": "La croissance est portée à 96 % par des lunettes IA sans affichage et par des marques chinoises (Rokid, RayNeo, XREAL) ; Lenovo n'apparaît pas dans le classement des expéditeurs, et son V1 reste Chine-only — la croissance du marché ne se traduit pas encore par une part Lenovo hors Chine.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "TrendForce et Counterpoint Research sont deux cabinets d'analyse distincts, chacun produisant ses propres estimations d'expéditions"
+   },
+   "passage": [
+    {
+     "localisation": "TrendForce, §2",
+     "relation": "soutient",
+     "extrait": "driving global AR glasses shipments to an estimated 1.31 million units in 2026"
+    },
+    {
+     "localisation": "Counterpoint, titre",
+     "relation": "soutient",
+     "extrait": "Global AI Glasses Shipments Surge 263% YoY in H1 2026"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une grandeur (expéditions) croît à un taux qui dépend de son niveau, jusqu'à une limite de capacité",
+    "support": {
+     "type": "donnee",
+     "reference": "estimations d'expéditions TrendForce 2026 et Counterpoint S1 2026",
+     "disponible_le": "2026-12-18"
+    },
+    "attendu": "une série datée d'expéditions dont l'accroissement suit le niveau atteint, avec une limite de capacité identifiée",
+    "contredirait": "une hausse ponctuelle sans lien avec le niveau, ou un marché en recul"
+   },
+   "option": {
+    "acteur": "Lenovo / Motorola",
+    "avant": "un marché de niche où une entrée hors Chine est marginale",
+    "apres": "un marché en forte croissance où l'absence d'offre hors Chine devient un manque à gagner"
+   },
+   "a6": "CRO@6 : EME → (la croissance des volumes n'est pas l'apparition d'une régularité sans prescripteur ; l'écosystème Qira est prescrit par Lenovo) ; PRO → (aucun ratio ni concentration mesurée n'est avancé ici, seulement des volumes et un taux) ; TRA → (le marché croît, il ne se reconvertit pas d'une activité à une autre)"
+  },
+  {
+   "carte": "INC",
+   "strate": 10,
+   "intensite": "f",
+   "fait": "Les documents CES 2027 de Lenovo listent le Moto AI Pin (caméra 4K portable pour Qira) comme « Coming Soon », sans prix ni date de sortie ; les fuites de décembre 2026 ne nomment aucun produit de lunettes IA pour CES 2027, et les seuls produits CES 2027 évoqués sont des PC (Legion 7n, ThinkBook 14 VertiFlex).",
+   "objet": "line-up CES 2027 de Lenovo/Motorola (produits nommés et dates)",
+   "source": "Android Authority, « Motorola's Moto AI Pin surfaces in two colors » (2026-12-22) ; PhoneArena, « Motorola's Moto AI Pin packs a clever privacy trick » (2026-12-23)",
+   "source_url": "https://androidauthority.com/moto-ai-pin-leak-3749394",
+   "date_consultation": "2026-12-24",
+   "classe_source": "contemporain",
+   "contre_observation": "Le Moto AI Pin est un wearable à caméra, pas des lunettes ; son statut « Coming Soon » sans prix ni date est précisément le cas que la résolution exclut, ce qui laisse l'issue de la fenêtre ouverte plutôt que tranchée.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "transmission",
+    "motif": "deux médias distincts (Android Authority, PhoneArena) relayant séparément les mêmes documents CES 2027 obtenus par MIXED — même origine documentaire, transmissions séparées"
+   },
+   "passage": [
+    {
+     "localisation": "Android Authority, puces",
+     "relation": "soutient",
+     "extrait": "Lenovo's CES 2027 materials reportedly list it as \"Coming Soon\", with no price or release date yet."
+    },
+    {
+     "localisation": "PhoneArena, §3",
+     "relation": "soutient",
+     "extrait": "There's no price or release date in these alleged leaked documents"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs états futurs restent possibles et cette indétermination organise les conduites (attente, report, couverture)",
+    "support": {
+     "type": "texte",
+     "reference": "documents CES 2027 de Lenovo listant le Moto AI Pin « Coming Soon » sans prix ni date",
+     "disponible_le": "2026-12-22"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée : mention « Coming Soon », absence de prix, report de l'annonce au keynote",
+    "contredirait": "un prix ou une date déjà publiés, ou des conduites identiques quelle que soit l'issue"
+   },
+   "option": {
+    "acteur": "Lenovo / Motorola",
+    "avant": "pouvoir annoncer un prix ou une date hors Chine dès décembre 2026",
+    "apres": "réserver l'annonce au keynote du 6 janvier 2027, sans engagement public avant"
+   },
+   "a6": "INC@10 : CTR → (le calendrier du 6 janvier borne la date d'annonce ; il ne crée pas l'indétermination sur le produit) ; EME → (aucune régularité collective n'émerge : le line-up est décidé par l'entreprise, pas par convergence locale)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Lenovo ou Motorola publie-t-il, entre le 21 décembre 2026 et le 7 janvier 2027, un communiqué ou une page produit nommant des lunettes IA (Lenovo, Legion, ThinkPad, ThinkReality, Yoga, IdeaPad, Motorola ou moto) avec un prix ou une date de disponibilité pour un marché hors Chine continentale ?",
+   "si_oui": "CTR@6",
+   "si_non": "INC@10",
+   "resolution": "Lenovo StoryHub (news.lenovo.com), la newsroom officielle de Motorola et les pages boutique Lenovo/Motorola hors Chine continentale, du 21 décembre 2026 au 7 janvier 2027 inclus",
+   "justification": {
+    "oui": "une annonce datée dans la fenêtre avec prix ou date hors Chine réalise l'attendu de la contrainte de calendrier : l'annonce est concentrée sur la date fixée par Tech World @ CES 2027",
+    "non": "l'absence de toute annonce qualifiante dans la fenêtre laisse l'indétermination sur le line-up non tranchée à la date de résolution"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Le Moto AI Pin, listé « Coming Soon » dans les documents CES 2027, est-il annoncé le 6 janvier 2027 avec un prix ou une date de sortie hors Chine continentale ?",
+   "si_oui": "INC@10",
+   "si_non": "indetermine",
+   "resolution": "communiqué Lenovo/Motorola du 6 janvier 2027 et matériel CES 2027 publié sur news.lenovo.com",
+   "justification": {
+    "oui": "un prix ou une date publiés lèveraient l'indétermination qui organise aujourd'hui la conduite de Lenovo (mention « Coming Soon », report au keynote)",
+    "non": "le maintien de « Coming Soon » sans prix ni date ne tranche pas l'issue de la question sur les lunettes IA"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "CTR@10": "[non_cherchee] voisine de la carte ancrée, non examinée (ajoutée par le bot)",
+  "EME@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "CTR@10": "non_cherchee",
+  "EME@6": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-24 | 15 jours] CONTRAINTE@6[f] + CROISSANCE@6[f] + INCERTITUDE@10[f]",
+ "disponible_le": "2026-12-24",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Lenovo CES 2027 press release schedule product lineup December 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "CRO@6"
+   ],
+   "requete": "Lenovo AI glasses CES 2027 leak price availability outside China",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Lenovo CES 2027 no AI glasses announced, only Moto AI Pin and PCs",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "AI smart glasses market shipments growth 2026 Meta Xiaomi Rokid Xreal",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "EME@6"
+   ],
+   "requete": "Lenovo Qira AI agent expansion Motorola devices 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Lenovo pulls back from XR wearables 2026 refocus PCs",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "Lenovo Qira ecosystem devices 2026 Motorola phones watch tablets",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@6",
+    "INC@10"
+   ],
+   "requete": "Lenovo AI Glasses Concept CES 2026 commercial version timeline 18-24 months",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "Lenovo AI glasses China-only no global launch December 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@10"
+   ],
+   "requete": "Lenovo CES 2027 previews unnamed products December 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@10",
+    "CTR@6"
+   ],
+   "requete": "Motorola Moto AI Pin CES 2027 coming soon no price",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@10"
+   ],
+   "requete": "Lenovo AI glasses V1 global availability announcement December 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si, entre le 21 décembre 2026 et le 7 janvier 2027 (heure du Pacifique), Lenovo ou Motorola annonce officiellement des lunettes intelligentes IA avec un prix ou une date de disponibilité précise pour au moins un marché hors Chine continentale.",
+   "source_resolution": {
+    "emetteur": "Lenovo Group / Motorola (StoryHub, newsroom Motorola, keynotes officiels, fiches boutique officielles hors Chine continentale)",
+    "document": "communiqué de presse officiel Lenovo StoryHub ou Motorola newsroom, keynote Tech World @ CES 2027 (6 janvier 2027), ou fiche de boutique en ligne officielle",
+    "regle_ambiguite": "Les concepts/prototypes sans prix ni date ne comptent pas ; les lunettes d'affichage vendues uniquement comme moniteurs externes filaires (Legion Glasses) sans fonction IA ne comptent pas ; les casques VR/MR ne comptent pas ; les marques sous licence (Lecoo, thinkplus) ne comptent pas ; un produit déjà commercialisé hors Chine avant le 12 décembre 2026 ne compte pas ; un produit Chine uniquement compte si une annonce hors Chine avec prix/date intervient dans la fenêtre."
+   },
+   "vue_exterieure": {
+    "frequence": 0.010273972602739725,
+    "classe_de_reference": "annonces officielles Lenovo/Motorola d'un produit de lunettes intelligentes IA sous une marque Lenovo, Legion, ThinkPad, ThinkReality, Yoga, IdeaPad, Motorola ou moto, accompagnées soit d'un prix, soit d'une date de disponibilité précise (date, mois ou trimestre calendaire ou plus précis), pour au moins un marché hors Chine continentale",
+    "source": "Lenovo StoryHub (news.lenovo.com) et newsroom Motorola, archives 2019-2026 ; [R1], [R3], [R4], [R5]",
+    "periode": "2019-2026",
+    "disponible_le": "2026-12-24",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine n'est fournie ; la classe de référence imposée est la seule base honnête, et elle donne 0 cas observé, d'où une fréquence très faible estimée par borne supérieure.",
+    "ecart_critere": "identique : la classe de référence reprend exactement les critères de résolution (marques, lunettes intelligentes IA, prix ou date précise, marché hors Chine continentale), à la différence près que la fenêtre de résolution est de 15 jours (21 déc. 2026 – 7 janv. 2027) alors que la classe couvre 2019-2026."
+   },
+   "programmation": {
+    "qui": "Lenovo / Motorola (communication produit et keynote Tech World @ CES 2027)",
+    "engagement": "Tech World @ CES 2027 annoncé pour le 6 janvier 2027 à Las Vegas ; Lenovo publie habituellement ses communiqués CES les 5–6 janvier, mais aucun produit CES 2027 n'est nommé ni leaké au 24 décembre 2026"
+   }
+  }
+ ],
+ "_reparations": [
+  "liaison retirée, type incompatible avec ses strates : CTR@6 appui INC@10",
+  "liaison retirée, type incompatible avec ses strates : CRO@6 appui INC@10",
+  "candidate ajoutée : CTR@10 (voisine de INC@10)",
+  "contre-candidate ajoutée : EME@6",
+  "rejet ajouté pour EME@6 (candidate sans motif)"
+ ]
+}
