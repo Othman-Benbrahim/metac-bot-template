@@ -1,0 +1,180 @@
+{
+ "candidats": [
+  "CTR@11",
+  "SEU@11",
+  "INC@11",
+  "TRC@11"
+ ],
+ "contre_candidate": [
+  "INC@11"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "SEU@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "CTR@11": "non_cherchee",
+  "SEU@11": "non_cherchee",
+  "INC@11": "non_cherchee",
+  "TRC@11": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-24",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "Met Office warning criteria snow ice thresholds UK",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@11",
+    "SEU@11"
+   ],
+   "requete": "Met Office yellow vs amber snow warning criteria UK",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "Met Office no warning issued despite snow forecast UK",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "SEU@11"
+   ],
+   "requete": "Met Office amber snow warning threshold UK",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "SEU@11",
+    "INC@11"
+   ],
+   "requete": "Met Office snow warning threshold vs forecast uncertainty UK",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "SEU@11"
+   ],
+   "requete": "Met Office snow warning cancelled before taking effect UK",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@11"
+   ],
+   "requete": "Met Office 7-day forecast uncertainty snow UK winter",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@11",
+    "TRC@11"
+   ],
+   "requete": "Met Office warning issuance vs historical snow climatology UK January",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@11"
+   ],
+   "requete": "Met Office confident no snow warning UK January",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@11"
+   ],
+   "requete": "Met Office snow warning frequency early January 2010-2026 UK",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@11",
+    "CTR@11"
+   ],
+   "requete": "Met Office historical snow warnings vs warning criteria UK January",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@11"
+   ],
+   "requete": "Met Office January mild no snow warning years UK",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "PÉRIODICITÉ@11 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si une alerte Met Office jaune, orange ou rouge mentionnant neige ou verglas est en vigueur quelque part au Royaume-Uni à un moment du 1er janvier 2027, y compris une alerte émise avant et toujours active ce jour-là, hors alertes annulées n'ayant jamais pris effet.",
+   "source_resolution": {
+    "emetteur": "Met Office",
+    "document": "UK weather warnings (weather.metoffice.gov.uk/warnings-and-advice/uk-warnings) et archive NSWWS",
+    "regle_ambiguite": "une alerte combinée (ex. neige et verglas) compte ; une alerte annulée avant le 1er janvier ou n'ayant jamais pris effet ne compte pas ; une alerte active seulement le 31 décembre ou le 2 janvier ne compte pas"
+   },
+   "vue_exterieure": {
+    "frequence": 0.4,
+    "classe_de_reference": "journées de janvier (1er janvier) pour lesquelles au moins une alerte Met Office jaune, orange ou rouge mentionnant neige ou verglas est en vigueur quelque part au Royaume-Uni à un moment de la journée",
+    "source": "archive NSWWS du Met Office (dossiers par date d'émission) et communiqués Met Office",
+    "periode": "2012-2026",
+    "disponible_le": "2026-12-24",
+    "classe_alternative": null,
+    "motif_sans_alternative": "aucune classe alternative honnête n'est documentée dans les résultats fournis",
+    "ecart_critere": "identique : même phénomène (neige/verglas), même seuil (jaune ou plus), même jour (1er janvier), même zone (Royaume-Uni)"
+   },
+   "programmation": {
+    "qui": "Le calendrier fixe le 1er janvier 2027 ; le Met Office décide de publier ou non un avertissement neige/verglas pour cette date.",
+    "engagement": "La date est fixée par le calendrier ; le Met Office publie ses avertissements sur une fenêtre glissante de 7 jours (page UK warnings), donc l'engagement opérationnel n'apparaît qu'à partir du 25 décembre 2026 environ."
+   }
+  }
+ ],
+ "_reparations": [
+  "question « Le Met Office publie-t-il, entre le 25 d » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Le Met Office publie-t-il, entre le 25 décembre 2026 et le 1",
+  "question « La prévision longue échéance du Met Offi » : branche non → indetermine (décorative)",
+  "question irréparable retirée : La prévision longue échéance du Met Office (28 décembre 2026",
+  "rejet ajouté pour CTR@11 (candidate sans motif)",
+  "rejet ajouté pour SEU@11 (candidate sans motif)",
+  "rejet ajouté pour INC@11 (candidate sans motif)",
+  "rejet ajouté pour TRC@11 (candidate sans motif)"
+ ]
+}
