@@ -31,3 +31,7 @@
 - [zelenskyy-claims-first-successful-strike-on-a-russian-target](zelenskyy-claims-first-successful-strike-on-a-russian-target.md) (telephone/Qwen3-14B-Q4_0)
 - [u-s-lawmakers-pass-chip-export-restrictions-aimed-at-china](u-s-lawmakers-pass-chip-export-restrictions-aimed-at-china.md) (telephone/Qwen3-14B-Q4_0)
 - [who-is-catherine-pollard-the-uns-interim-chief](who-is-catherine-pollard-the-uns-interim-chief.md) (telephone/Qwen3-14B-Q4_0)
+- [eaeu-leaders-support-armenia-s-wish-to-hold-referendum-on-ea](eaeu-leaders-support-armenia-s-wish-to-hold-referendum-on-ea.md) (telephone/Qwen3-14B-Q4_0)
+- [launch-of-establishing-free-trade-zone-with-pakistan-to-be-g](launch-of-establishing-free-trade-zone-with-pakistan-to-be-g.md) (telephone/Qwen3-14B-Q4_0)
+- [renewed-strikes-on-iran-could-prompt-tehran-to-withdraw-from](renewed-strikes-on-iran-could-prompt-tehran-to-withdraw-from.md) (telephone/Qwen3-14B-Q4_0)
+- [maritime-security-firm-says-us-military-operation-against-cu](maritime-security-firm-says-us-military-operation-against-cu.md) (telephone/Qwen3-14B-Q4_0)
