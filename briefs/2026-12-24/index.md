@@ -1,0 +1,18 @@
+# Briefs du 2026-12-24
+
+- [les-etats-unis-et-la-chine-prolongent-leur-treve-commerciale](les-etats-unis-et-la-chine-prolongent-leur-treve-commerciale.md) (mistral/mistral-small-latest)
+- [explosion-meurtriere-dans-une-usine-chimique-en-chine](explosion-meurtriere-dans-une-usine-chimique-en-chine.md) (gemini/gemini-flash-latest)
+- [attaques-russes-massives-sur-l-ukraine-avant-une-treve-de-no](attaques-russes-massives-sur-l-ukraine-avant-une-treve-de-no.md) (mistral/mistral-small-latest)
+- [disparition-de-sohail-afridi-la-police-de-peshawar-nie-conna](disparition-de-sohail-afridi-la-police-de-peshawar-nie-conna.md) (mistral/mistral-small-latest)
+- [prestation-de-serment-de-catherine-pollard-a-l-onu-sur-fond](prestation-de-serment-de-catherine-pollard-a-l-onu-sur-fond.md) (gemini/gemini-flash-latest)
+- [fin-de-la-premiere-epidemie-d-ebola-au-kenya-apres-neuf-cas](fin-de-la-premiere-epidemie-d-ebola-au-kenya-apres-neuf-cas.md) (mistral/mistral-small-latest)
+- [l-offensive-ukrainienne-serait-paralysee-selon-un-depute-rus](l-offensive-ukrainienne-serait-paralysee-selon-un-depute-rus.md) (mistral/mistral-small-latest)
+- [succession-de-maduro-reformes-politiques-et-economiques-au-v](succession-de-maduro-reformes-politiques-et-economiques-au-v.md) (mistral/mistral-small-latest)
+- [arrestation-d-un-journaliste-anti-corruption-en-iran](arrestation-d-un-journaliste-anti-corruption-en-iran.md) (gemini/gemini-flash-latest)
+- [omaha-visee-par-un-rancongiciel-touchant-pres-de-500-000-hab](omaha-visee-par-un-rancongiciel-touchant-pres-de-500-000-hab.md) (gemini/gemini-flash-latest)
+- [interception-et-destruction-d-un-drone-non-identifie-par-la](interception-et-destruction-d-un-drone-non-identifie-par-la.md) (gemini/gemini-flash-latest)
+- [condamnation-des-medecins-de-maradona-a-des-peines-de-prison](condamnation-des-medecins-de-maradona-a-des-peines-de-prison.md) (mistral/mistral-small-latest)
+- [pour-gagner-la-guerre-de-demain-il-faut-tout-changer](pour-gagner-la-guerre-de-demain-il-faut-tout-changer.md) (mistral/mistral-small-latest)
+- [des-travailleurs-organises-developpent-des-ia-alternatives-e](des-travailleurs-organises-developpent-des-ia-alternatives-e.md) (mistral/mistral-small-latest)
+- [deces-de-raoni-metuktire-figure-majeure-de-la-defense-des-dr](deces-de-raoni-metuktire-figure-majeure-de-la-defense-des-dr.md) (mistral/mistral-small-latest)
+- [catherine-pollard-nommee-cheffe-interimaire-de-l-onu-jusqu-a](catherine-pollard-nommee-cheffe-interimaire-de-l-onu-jusqu-a.md) (mistral/mistral-small-latest)
