@@ -505,6 +505,14 @@
    "etat": "a_decider",
    "fait": "Verdict selon le critère : l'idée ne tient pas. 3 questions anticipées sur 271 mesurées (1,1 %), 3 sur 202 quand une liste existait (1,5 %), pour un seuil de 50 %. Questions = ForecastBench (Polymarket, Manifold ; jamais Metaculus, décisions des 05 et 06/12). Causes des manques : listes presque vides sur la période mesurée (0,1 à 8 entités par jour en moyenne pour un plafond de 40 : comptes d'avant le 26/11 très maigres) ; aucune question postérieure au 08/11 (registre/jugement-questions.jsonl non mis à jour depuis le 01/12), donc le dispositif en régime plein n'a jamais été mesuré ; questions nées d'un calendrier (élections locales de Taïwan, circonscriptions de la Chambre des États-Unis, Brésil, Knesset) dont les noms ne montent pas dans les titres ; noms extraits bruités (« popular », « blue », « if trump ») ; les 3 réussites sont faibles (« federal », « trump » deux fois). Les 78 rapprochements par calendrier ne font pas partie du critère et sont surtout faux (élection de la commission de l'Alabama rapprochée de toutes les circonscriptions républicaines, vote du Premier ministre suédois rapproché de questions sur l'Iran).",
    "reste": "Décision de l'auteur : clore l'idée, ou nouveau préenregistrement mesuré sur des questions postérieures au 26/11 (suppose de relancer l'alimentation de jugement-questions.jsonl). À corriger dans tous les cas : le rapprochement par calendrier (calendrier_echeances.au_calendrier) ; deux dates futures dans entites.csv (2026-12-25, 2027-02-09)."
+  },
+  {
+   "date": "2026-12-24",
+   "sujet": "Veille : partie arXiv déplacée en fin de matinée (429 à 4 h 37 UTC)",
+   "source": "tri de la veille du 24/12 ; sonde du 24/12 (200 en 0,45 s à 9 h 41 UTC) ; décision de l'auteur : « Oui » (10 h 43)",
+   "etat": "en_cours",
+   "fait": "veille_articles.py : --arxiv-seul (relevé arXiv seul, articles déjà retenus par la note et pas encore signalés mis dans veille/arxiv-attente.json, relevés et erreurs gardés) et --arxiv-differe (le ticket prend l'attente au lieu d'interroger arXiv ; fichier vidé seulement après l'écriture de la liste et de vus.json) ; tâche serveur veille_arxiv à 10 h 07 UTC, --jours 4 (l'API ne rend un article qu'une fois annoncé) ; veille_articles passe en --arxiv-differe ; workflow GitHub de secours inchangé (interroge arXiv directement) ; tests ; relecture indépendante (vidage tardif, fenêtre élargie, fichier allégé appliqués) ; suite complète.",
+   "reste": "Vérifier le premier relevé de 10 h 07 et le ticket qui le prend ; si arXiv refuse aussi à 10 h 07, revoir l'heure ou le volume (sans contourner)."
   }
  ]
 }

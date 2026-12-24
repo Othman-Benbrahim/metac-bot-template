@@ -111,3 +111,27 @@ def test_arxiv_lot_en_panne_ne_bloque_pas():
     appels.clear()
     lus, err = v.arxiv(mots, 2, attendre=lambda s: None, lire=lambda u: (_ for _ in ()).throw(TimeoutError()))
     assert "lot 2" in err and lus == []
+
+
+def test_attente_arxiv_cumule_puis_se_vide(tmp_path):
+    import veille_articles as va
+    f = tmp_path / "attente.json"
+    assert va.prendre_attente(f) == ([], ["arXiv (aucun relevé différé)"])
+    va.mettre_en_attente([{"id": "a1", "titre": "x"}], None, f)
+    d = va.mettre_en_attente([{"id": "a1", "titre": "x"}, {"id": "a2", "titre": "y"}], "429 (lot 2 ; 1 articles gardés)", f)
+    assert [a["id"] for a in d["articles"]] == ["a1", "a2"] and len(d["releves"]) == 2
+    arts, errs = va.prendre_attente(f)
+    assert [a["id"] for a in arts] == ["a1", "a2"]
+    assert len(errs) == 1 and "429" in errs[0] and errs[0].startswith("arXiv (relevé du ")
+    assert [a["id"] for a in va.prendre_attente(f)[0]] == ["a1", "a2"]      # rien n'est vidé avant le ticket
+    va.vider_attente(2, f)
+    assert va.prendre_attente(f) == ([], ["arXiv (aucun relevé différé)"])
+
+
+def test_attente_arxiv_fichier_illisible(tmp_path):
+    import veille_articles as va
+    f = tmp_path / "attente.json"
+    f.write_text("pas du json", encoding="utf-8")
+    assert va.lire_attente(f) == {}
+    d = va.mettre_en_attente([{"id": "b"}], None, f)
+    assert [a["id"] for a in d["articles"]] == ["b"]

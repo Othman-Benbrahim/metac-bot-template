@@ -18,7 +18,11 @@ est capricieux »), lancée par le serveur Oracle (serveur/taches/veille_article
 (e-mail) comme avant ; avec --avis, une notification sur le téléphone serveur (ntfy). Le workflow GitHub reste en secours (manuel).
 Rien n'entre dans le bot : c'est une liste de lecture, le tri reste humain.
 
-    python veille_articles.py [--jours 8] [--max 20] [--sans-arxiv] [--sans-dair]
+Depuis le 2026-12-24 (accord de l'auteur, 10 h 43) : arXiv refusait (429) à 4 h 37 UTC dès la première requête les 23 et
+24/12, alors qu'une requête à 9 h 41 passait en 0,45 s. La partie arXiv tourne donc à part en fin de matinée
+(--arxiv-seul : veille/arxiv-attente.json) et entre dans le ticket du lendemain (--arxiv-differe), avec un jour de retard.
+
+    python veille_articles.py [--jours 8] [--max 20] [--sans-arxiv] [--sans-dair] [--arxiv-seul | --arxiv-differe]
 """
 from __future__ import annotations
 
@@ -358,6 +362,51 @@ def rediger(retenus: list[dict], semaine_dair: str, erreurs: list[str], jours: i
     return "\n".join(l)
 
 
+F_ATTENTE = ICI / "arxiv-attente.json"
+
+
+def lire_attente(f: Path | None = None) -> dict:
+    f = f or F_ATTENTE
+    try:
+        d = json.loads(f.read_text(encoding="utf-8"))
+        return d if isinstance(d, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def mettre_en_attente(lus: list[dict], err: str | None, f: Path | None = None) -> dict:
+    """Relevé arXiv différé : s'ajoute aux articles pas encore passés dans un ticket (dédoublonnés par id). L'appelant
+    ne passe que les articles déjà retenus par la note et pas encore signalés (fichier léger)."""
+    f = f or F_ATTENTE
+    d = lire_attente(f)
+    garde = {a["id"]: a for a in d.get("articles", []) if isinstance(a, dict) and a.get("id")}
+    for a in lus:
+        garde.setdefault(a["id"], a)
+    releves = (d.get("releves") or [])[-9:] + [{"le": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+                                               "lus": len(lus), "erreur": err}]
+    d = {"articles": list(garde.values()), "releves": releves}
+    f.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return d
+
+
+def prendre_attente(f: Path | None = None) -> tuple[list[dict], list[str]]:
+    """(articles en attente, erreurs à signaler). Ne vide pas le fichier : vider_attente, une fois le ticket écrit."""
+    f = f or F_ATTENTE
+    d = lire_attente(f)
+    rel = d.get("releves") or []
+    if not rel:
+        return [], ["arXiv (aucun relevé différé)"]
+    arts = [a for a in d.get("articles", []) if isinstance(a, dict) and a.get("id")]
+    erreurs = [f"arXiv (relevé du {r.get('le', '?')[:16]} : {r['erreur']})" for r in rel if r.get("erreur")]
+    return arts, erreurs
+
+
+def vider_attente(n: int, f: Path | None = None) -> None:
+    f = f or F_ATTENTE
+    f.write_text(json.dumps({"articles": [], "releves": [], "pris_le": datetime.now(timezone.utc).isoformat(
+        timespec="minutes"), "pris": n}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
 def main() -> int:
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--jours", type=int, default=2)
@@ -366,6 +415,8 @@ def main() -> int:
     p.add_argument("--sans-dair", action="store_true")
     p.add_argument("--sans-github", action="store_true")
     p.add_argument("--sans-zenodo", action="store_true")
+    p.add_argument("--arxiv-seul", action="store_true", help="relevé arXiv seul, mis en attente (veille/arxiv-attente.json)")
+    p.add_argument("--arxiv-differe", action="store_true", help="arXiv pris dans l'attente au lieu d'être interrogé")
     p.add_argument("--avis", action="store_true", help="notification ntfy (NTFY_SUJET) une fois le fichier écrit")
     p.add_argument("--ticket", action="store_true",
                    help="ouvre le ticket GitHub assigné à l'auteur (jeton VEILLE_JETON_GITHUB : tickets de ce dépôt seulement)")
@@ -374,7 +425,19 @@ def main() -> int:
     f_vus = ICI / "vus.json"
     deja = set(json.loads(f_vus.read_text(encoding="utf-8"))) if f_vus.is_file() else set()
     articles, erreurs, semaine = [], [], ""
-    if not a.sans_arxiv:
+    if a.arxiv_seul:
+        lus, err = arxiv(mots, a.jours)
+        n_lus = len(lus)
+        lus = [x for x in lus if x["id"] not in deja and retenu(noter(x.get("resume", ""), mots, x.get("titre", ""))[0])]
+        d = mettre_en_attente(lus, err)
+        print(f"arXiv : {n_lus} articles lus, {len(lus)} retenus{f' ({err})' if err else ''} ; {len(d['articles'])} en attente")
+        return 0
+    differe = a.arxiv_differe and not a.sans_arxiv
+    if differe:
+        lus, errs = prendre_attente()
+        articles += lus
+        erreurs += errs
+    elif not a.sans_arxiv:
         lus, err = arxiv(mots, a.jours)
         articles += lus
         if err:
@@ -397,6 +460,8 @@ def main() -> int:
     (ICI / f"semaine-{jour}.md").write_text(texte + "\n", encoding="utf-8")
     f_vus.write_text(json.dumps(sorted(deja | {x["id"] for x in retenus}), ensure_ascii=False, indent=0) + "\n",
                      encoding="utf-8")
+    if differe:                     # vidée seulement une fois la liste et vus.json écrits (relecture du 24/12)
+        vider_attente(len(lus))
     print(f"{len(articles)} articles lus, {len(retenus)} retenus → veille/semaine-{jour}.md")
     if a.ticket:
         print(ouvrir_ticket(texte, jour, len(retenus)))
