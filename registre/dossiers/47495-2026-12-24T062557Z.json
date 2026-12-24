@@ -1,0 +1,179 @@
+{
+ "candidats": [
+  "CTR@6",
+  "EME@6",
+  "INC@6",
+  "CRO@6"
+ ],
+ "contre_candidate": [
+  "CRO@6"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "EME@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CRO@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "CTR@6": "non_cherchee",
+  "EME@6": "non_cherchee",
+  "INC@6": "non_cherchee",
+  "CRO@6": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-24",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Phoenix Case-Shiller monthly change October 2026 seasonality and inventory constraints",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "EME@6"
+   ],
+   "requete": "Phoenix repeat-sales index October 2026 versus median sale price divergence",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Phoenix home prices stabilizing late 2026 contrary to year-over-year decline",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "Phoenix metro home price consensus measures October 2026 Zillow Redfin ARMLS",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@6",
+    "INC@6"
+   ],
+   "requete": "Phoenix housing market uncertainty October 2026 forecast dispersion",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "Phoenix home prices rising month over month late 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Phoenix housing market uncertainty December 2026 pending sales rates",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "CRO@6"
+   ],
+   "requete": "Phoenix home price trend versus volatility October 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Phoenix housing market certainty stable prices late 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Phoenix home price growth rate 2025-2026 monthly Case-Shiller",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "CTR@6"
+   ],
+   "requete": "Phoenix price momentum versus supply constraints October 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Phoenix home price acceleration late 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si la variation annuelle (%) affichée pour Phoenix dans le tableau métropolitain du premier communiqué S&P Cotality Case-Shiller rapportant octobre 2026 est strictement inférieure à zéro (0,00 % et −0,00 % comptent comme NON).",
+   "source_resolution": {
+    "emetteur": "S&P Cotality (S&P Dow Jones Indices)",
+    "document": "S&P Cotality Case-Shiller Home Price Indices — communiqué mensuel et tableau métropolitain (série AZ-Phoenix, NSA)",
+    "regle_ambiguite": "Utiliser le pourcentage affiché sans recalcul depuis les niveaux d'indice ; ignorer les révisions ultérieures ; si la valeur est manquante, attendre la première publication."
+   },
+   "vue_exterieure": {
+    "frequence": 0.27973568281938327,
+    "classe_de_reference": "mois où la variation annuelle (Year-over-Year) de l'indice Case-Shiller de Phoenix est négative",
+    "source": "S&P Cotality Case-Shiller AZ-Phoenix (série mensuelle NSA, FRED PHXRNSA) — décompte historique des mois à variation annuelle négative",
+    "periode": "1989-2026",
+    "disponible_le": "2026-11-24",
+    "classe_alternative": null,
+    "motif_sans_alternative": "La seule autre base honnête serait la série YoY de Phoenix elle-même, déjà utilisée par d'autres estimations ([R1]) ; aucune source indépendante ne fournit un décompte mensuel équivalent sur 1989-2026.",
+    "ecart_critere": "Identique : le critère de résolution porte sur le signe (< 0 %) de la variation annuelle affichée pour Phoenix en octobre 2026, exactement la classe comptée."
+   },
+   "programmation": {
+    "qui": "S&P Cotality (publication mensuelle de l'indice Case-Shiller)",
+    "engagement": "calendrier de publication mensuel ; la première parution du changement annuel d'octobre 2026 est attendue le 2026-12-29"
+   }
+  }
+ ],
+ "_reparations": [
+  "question « La première publication S&P Cotality du  » : branche non → indetermine (décorative)",
+  "question irréparable retirée : La première publication S&P Cotality du changement annuel d'",
+  "question irréparable retirée : Les acteurs du marché Phoenix (acheteurs, vendeurs, agents) ",
+  "rejet ajouté pour CTR@6 (candidate sans motif)",
+  "rejet ajouté pour EME@6 (candidate sans motif)",
+  "rejet ajouté pour INC@6 (candidate sans motif)",
+  "rejet ajouté pour CRO@6 (candidate sans motif)"
+ ]
+}
