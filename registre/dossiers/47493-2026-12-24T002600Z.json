@@ -1,0 +1,235 @@
+{
+ "candidats": [
+  "CTR@6",
+  "EME@6",
+  "INC@6",
+  "TRC@6"
+ ],
+ "contre_candidate": [
+  "TRC@6"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le calendrier de publication de S&P Cotality fixe la première publication du changement annuel d'octobre 2026 pour Tampa au 29 décembre 2026, et la résolution se fait sur cette première publication sans révision : la date de l'information (24 décembre) précède la seule mesure qui tranche.",
+   "objet": "publication du changement annuel Case-Shiller de Tampa pour octobre 2026",
+   "source": "Econoday Economic Report, Case-Shiller Home Price Index (2026-12-29) ; movewithmomentum.com, Case-Shiller septembre 2026 (2026-11-24)",
+   "source_url": "https://tradeweb.econoday.com/byevent?cust=tradeweb&fid=682187&lid=0&year=2026",
+   "date_consultation": "2026-12-24",
+   "classe_source": "contemporain",
+   "contre_observation": "La valeur de septembre 2026 est déjà publiée (−0,16 %) et la tendance mensuelle est connue ; seule la mesure d'octobre manque.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un calendrier de publication (Econoday) et un compte rendu de la publication précédente (movewithmomentum) : deux producteurs distincts, aucun ne reprend l'autre"
+   },
+   "passage": [
+    {
+     "localisation": "Econoday, en-tête",
+     "relation": "soutient",
+     "extrait": "Released On 12/29/2026 9:00:00 AM For Oct, 2026"
+    },
+    {
+     "localisation": "movewithmomentum, section « When is the next Case-Shiller release? »",
+     "relation": "soutient",
+     "extrait": "October 2026 data is due December 29, 2026."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une limite de calendrier retire l'option de connaître l'issue avant le 29 décembre 2026 ; la résolution sur première publication sans révision exclut toute autre voie",
+    "support": {
+     "type": "texte",
+     "reference": "calendrier de publication mensuel S&P Cotality Case-Shiller (dernier mardi du mois)",
+     "disponible_le": "2026-11-24"
+    },
+    "attendu": "aucune mesure du changement annuel d'octobre 2026 pour Tampa n'est disponible avant le 29 décembre 2026",
+    "contredirait": "une publication anticipée ou une mesure d'octobre 2026 disponible avant le 24 décembre 2026"
+   },
+   "option": {
+    "acteur": "S&P Cotality",
+    "avant": "publier la mesure d'octobre 2026 à la date du calendrier",
+    "apres": "la mesure n'existe publiquement qu'au 29 décembre 2026"
+   },
+   "a6": "CTR@6 : HIE → (aucun rang contractuel ou légal n'est établi par le calendrier) ; INC → (le calendrier borne la date, il n'organise pas de conduite d'attente chez les acteurs) ; POL → (aucune opposition agrégée haussiers/baissiers n'est montrée) ; SEU → (aucun franchissement de seuil n'est observé, seulement une date de publication) ; TRC → (le calendrier est une règle présente, pas un résidu passé qui oriente les conduites)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Un fait suffisant établit-il CTR@6 dans la fenêtre ? (question inscrite par le bot)",
+   "si_oui": "CTR@6",
+   "si_non": "indetermine",
+   "resolution": "une source primaire datée qui remplit un marqueur de la carte",
+   "justification": {
+    "oui": "non fournie par le lecteur (inscrite par le bot, 0.10.48) : un fait suffisant établit CTR@6",
+    "non": "non fournie par le lecteur (inscrite par le bot, 0.10.48) : sans ce fait, le codage reste ouvert"
+   }
+  }
+ ],
+ "rejets": {
+  "EME@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "EME@6": "non_cherchee",
+  "INC@6": "non_cherchee",
+  "TRC@6": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-24 | 5 jours] CONTRAINTE@6[f]",
+ "disponible_le": "2026-12-24",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Tampa Case-Shiller annual change October 2026 release date S&P Cotality",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "EME@6"
+   ],
+   "requete": "Tampa Case-Shiller September 2026 -0.16% October 2026 annual change",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Tampa home prices October 2026 Redfin 0.9% vs Case-Shiller negative",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "Tampa housing market October 2026 sales prices trend",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@6",
+    "INC@6"
+   ],
+   "requete": "Tampa Case-Shiller October 2026 forecast uncertainty revision",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "Tampa home prices decline October 2026 Case-Shiller",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "S&P Case-Shiller Tampa October 2026 publication schedule revision",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "TRC@6"
+   ],
+   "requete": "Tampa Case-Shiller prior values revised October 2025 index level",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Tampa Case-Shiller October 2026 missing figure delayed publication",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "Tampa Case-Shiller 12 consecutive months annual declines 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@6",
+    "CTR@6"
+   ],
+   "requete": "Tampa Case-Shiller October 2025 index 368.20 October 2026 level",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "Tampa Case-Shiller annual gain positive after declines 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "OUI si la variation annuelle (1-Year Change, %) affichée pour Tampa dans le tableau métropolitain du premier communiqué S&P Cotality Case-Shiller publiant octobre 2026 est strictement supérieure à 0 % ; sinon NON (0,00 % et −0,00 % comptent NON).",
+   "source_resolution": {
+    "emetteur": "S&P Cotality (S&P Dow Jones Indices)",
+    "document": "Communiqué mensuel S&P Cotality Case-Shiller Home Price Indices, tableau des 20 métropoles, colonne 1-Year Change pour Tampa",
+    "regle_ambiguite": "Utiliser la valeur affichée sans désaisonnalisation ; ne pas recalculer depuis les niveaux d'indice ; ignorer les révisions ultérieures ; 0,00 % et −0,00 % résolvent NON."
+   },
+   "vue_exterieure": {
+    "frequence": 0.007575757575757576,
+    "classe_de_reference": "mois où le Case-Shiller Tampa affiche une variation annuelle (1-Year Change) positive, c'est-à-dire une transition d'une variation annuelle négative ou nulle vers une variation annuelle positive",
+    "source": "S&P Cotality Case-Shiller Tampa (série mensuelle non désaisonnalisée), historique FRED/YCharts/MacroFinance et communiqués S&P Cotality",
+    "periode": "2015-2026",
+    "disponible_le": "2026-12-24",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine n'est fournie ; la classe de référence imposée est déjà la plus directe et aucune autre classe honnête n'est disponible dans les résultats.",
+    "ecart_critere": "Identique : le critère de résolution demande une variation annuelle > 0 % pour Tampa en octobre 2026, exactement la classe comptée (transition vers une variation annuelle positive)."
+   },
+   "programmation": {
+    "qui": "S&P Cotality (publication mensuelle de l'indice Case-Shiller)",
+    "engagement": "Calendrier de publication mensuel de S&P Cotality ; la première publication du changement annuel d'octobre 2026 pour Tampa est attendue le 2026-12-29, avant la date d'information du 2026-12-24."
+   }
+  }
+ ],
+ "_reparations": [
+  "question « La publication S&P Cotality du 29 décemb » : branche non → indetermine (décorative)",
+  "question irréparable retirée : La publication S&P Cotality du 29 décembre 2026 affiche-t-el",
+  "question de discrimination inscrite par le bot sur CTR@6",
+  "rejet ajouté pour EME@6 (candidate sans motif)",
+  "rejet ajouté pour INC@6 (candidate sans motif)",
+  "rejet ajouté pour TRC@6 (candidate sans motif)"
+ ]
+}
