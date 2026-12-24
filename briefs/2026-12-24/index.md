@@ -16,3 +16,8 @@
 - [des-travailleurs-organises-developpent-des-ia-alternatives-e](des-travailleurs-organises-developpent-des-ia-alternatives-e.md) (mistral/mistral-small-latest)
 - [deces-de-raoni-metuktire-figure-majeure-de-la-defense-des-dr](deces-de-raoni-metuktire-figure-majeure-de-la-defense-des-dr.md) (mistral/mistral-small-latest)
 - [catherine-pollard-nommee-cheffe-interimaire-de-l-onu-jusqu-a](catherine-pollard-nommee-cheffe-interimaire-de-l-onu-jusqu-a.md) (mistral/mistral-small-latest)
+- [airport-authority-sacks-contractor-who-used-travellers-email](airport-authority-sacks-contractor-who-used-travellers-email.md) (telephone/Qwen3-14B-Q4_0)
+- [us-china-extend-busan-trade-truce-for-6-months-days-after-tr](us-china-extend-busan-trade-truce-for-6-months-days-after-tr.md) (telephone/Qwen3-14B-Q4_0)
+- [russian-barrage-kills-at-least-20-in-ukraine-before-christma](russian-barrage-kills-at-least-20-in-ukraine-before-christma.md) (telephone/Qwen3-14B-Q4_0)
+- [finnish-fighter-jet-shoots-down-unmanned-object-that-crossed](finnish-fighter-jet-shoots-down-unmanned-object-that-crossed.md) (telephone/Qwen3-14B-Q4_0)
+- [russian-missile-strike-kills-two-in-kyiv-a-day-before-christ](russian-missile-strike-kills-two-in-kyiv-a-day-before-christ.md) (telephone/Qwen3-14B-Q4_0)
