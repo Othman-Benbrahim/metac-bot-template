@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-23",
- "questions_ouvertes": 143,
+ "genere_le": "2026-12-24",
+ "questions_ouvertes": 151,
  "etats": {
-  "aucune": 114,
+  "aucune": 122,
   "servie": 3,
   "reconnue depuis la prévision": 25,
   "reconnue sans servir": 1
@@ -301,7 +301,7 @@
   {
    "type": "binaire",
    "forme": "autre",
-   "questions": 15,
+   "questions": 18,
    "compartiments": {
     "calendriers-echeances:elections": 1,
     "dirigeants-elus:mandats_succession": 1,
@@ -344,6 +344,21 @@
    ]
   },
   {
+   "type": "binaire",
+   "forme": "publication ou annonce",
+   "questions": 10,
+   "compartiments": {
+    "sciences-techniques:sorties_modeles": 5,
+    "sciences-techniques:attentes": 3,
+    "sciences-techniques:ia": 3
+   },
+   "exemples": [
+    "Will UKMTO report Bab el-Mandeb transits at least 16% below pre-22 July 2026 levels in its late-December 2026 weekly overview?",
+    "Will currency in circulation exceed $2,535 billion in the H.4.1 released December 24, 2026?",
+    "Will SpaceXAI release Grok 4.8 to its public API before December 26, 2026?"
+   ]
+  },
+  {
    "type": "choix_multiple",
    "forme": "autre",
    "questions": 9,
@@ -360,17 +375,17 @@
   },
   {
    "type": "binaire",
-   "forme": "publication ou annonce",
-   "questions": 8,
+   "forme": "prix ou rendement",
+   "questions": 6,
    "compartiments": {
-    "sciences-techniques:sorties_modeles": 5,
-    "sciences-techniques:attentes": 2,
-    "sciences-techniques:ia": 2
+    "crises-bancaires:marches": 3,
+    "crises-bancaires:seuils_de_prix": 3,
+    "economie-entreprises:finance_entreprise": 3
    },
    "exemples": [
-    "Will UKMTO report Bab el-Mandeb transits at least 16% below pre-22 July 2026 levels in its late-December 2026 weekly overview?",
-    "Will currency in circulation exceed $2,535 billion in the H.4.1 released December 24, 2026?",
-    "Will SpaceXAI release Grok 4.8 to its public API before December 26, 2026?"
+    "Will the NASDAQ close below 22,000 during December 2026?",
+    "Will the S&P 500 close above 7,000 on 24 December 2026 (NYSE/Nasdaq early-close session)?",
+    "Will the US High Yield Option-Adjusted Spread rise during December 2026?"
    ]
   },
   {
@@ -404,21 +419,6 @@
   },
   {
    "type": "binaire",
-   "forme": "prix ou rendement",
-   "questions": 5,
-   "compartiments": {
-    "crises-bancaires:marches": 3,
-    "crises-bancaires:seuils_de_prix": 3,
-    "economie-entreprises:finance_entreprise": 3
-   },
-   "exemples": [
-    "Will the NASDAQ close below 22,000 during December 2026?",
-    "Will the S&P 500 close above 7,000 on 24 December 2026 (NYSE/Nasdaq early-close session)?",
-    "Will the US High Yield Option-Adjusted Spread rise during December 2026?"
-   ]
-  },
-  {
-   "type": "binaire",
    "forme": "dirigeant, mandat",
    "questions": 4,
    "compartiments": {
@@ -434,6 +434,21 @@
   },
   {
    "type": "binaire",
+   "forme": "loi, justice, régulation",
+   "questions": 4,
+   "compartiments": {
+    "sciences-techniques:developpement": 1,
+    "politique-americaine:congres": 1,
+    "politique-interieure:procedures": 1
+   },
+   "exemples": [
+    "Will Moderna and Merck's FDA application for intismeran autogene for melanoma be submitted before 2027?",
+    "Will the SEC publicly consider requiring filers to use the term \"super intelligence\" before January 7, 2027?",
+    "Will the Ninth Circuit issue its decision in xAI's appeal challenging California's AB 2013 (generative-AI training-data transparency law) before January 8, 2027?"
+   ]
+  },
+  {
+   "type": "binaire",
    "forme": "sport",
    "questions": 4,
    "compartiments": {
@@ -445,21 +460,6 @@
     "Will Giannis Antetokounmpo score 30 or more points in the Heat–Celtics Christmas Day game on December 25, 2026?",
     "Will the Denver Broncos beat the Buffalo Bills in their Week 16 game on December 25, 2026?",
     "Will Liverpool be in the top three of the Premier League table at the end of 26 December 2026?"
-   ]
-  },
-  {
-   "type": "numerique",
-   "forme": "économie, indicateur",
-   "questions": 4,
-   "compartiments": {
-    "calendriers-echeances:banques_centrales": 1,
-    "inflation-mondiale:banques_centrales": 1,
-    "politique-americaine:reserve_federale": 1
-   },
-   "exemples": [
-    "What will the average interest rate on the US federal government's total debt be at the end of these fiscal years? (FY 2028 (ending Sep 30, 2028))",
-    "What will be the average US 30-year Fixed-Rate Mortgage on December 31, 2026?",
-    "What will be Russia's official US Dollar/Russian Ruble exchange rate on December 22, 2026?"
    ]
   },
   {
@@ -508,6 +508,21 @@
    ]
   },
   {
+   "type": "numerique",
+   "forme": "économie, indicateur",
+   "questions": 3,
+   "compartiments": {
+    "calendriers-echeances:banques_centrales": 1,
+    "inflation-mondiale:banques_centrales": 1,
+    "politique-americaine:reserve_federale": 1
+   },
+   "exemples": [
+    "What will the average interest rate on the US federal government's total debt be at the end of these fiscal years? (FY 2028 (ending Sep 30, 2028))",
+    "What will be the average US 30-year Fixed-Rate Mortgage on December 31, 2026?",
+    "What will be the weekly overall influenza hospital admission rate in England for week commencing December 21, 2026?"
+   ]
+  },
+  {
    "type": "binaire",
    "forme": "accord, rencontre, diplomatie",
    "questions": 2,
@@ -519,18 +534,6 @@
    "exemples": [
     "Will the European Council reach a political agreement on the overall 2028-2034 Multiannual Financial Framework before January 1, 2027?",
     "Will the US and China extend their trade truce before 2027?"
-   ]
-  },
-  {
-   "type": "binaire",
-   "forme": "loi, justice, régulation",
-   "questions": 2,
-   "compartiments": {
-    "sciences-techniques:developpement": 1
-   },
-   "exemples": [
-    "Will Moderna and Merck's FDA application for intismeran autogene for melanoma be submitted before 2027?",
-    "Will the SEC publicly consider requiring filers to use the term \"super intelligence\" before January 7, 2027?"
    ]
   },
   {
@@ -632,6 +635,19 @@
    },
    "exemples": [
     "What percentage of AI Gateway requests will DeepSeek have on December 30, 2026 according to Vercel?"
+   ]
+  },
+  {
+   "type": "choix_multiple",
+   "forme": "comptage",
+   "questions": 1,
+   "compartiments": {
+    "calendriers-echeances:elections": 1,
+    "politique-americaine:congres": 1,
+    "politique-americaine:elections": 1
+   },
+   "exemples": [
+    "How many Democratic members-elect will vote for someone other than Hakeem Jeffries or answer “Present” on the first Speaker ballot of the 120th Congress?"
    ]
   }
  ],
