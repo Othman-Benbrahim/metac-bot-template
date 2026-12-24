@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "listes_completes": 0,
  "par_mecanisme": {},
  "temoins": {
@@ -148,7 +148,7 @@
    "mecanisme": "attention",
    "nom": "Fleuves et eau (Mississippi, Colorado)",
    "compartiment": null,
-   "questions": 22,
+   "questions": 25,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -173,7 +173,7 @@
    "mecanisme": "attention",
    "nom": "Entourage et coalition de soutien",
    "compartiment": null,
-   "questions": 3,
+   "questions": 4,
    "exemples": [
     {
      "plateforme": "polymarket",
@@ -213,7 +213,7 @@
    "mecanisme": "seuil",
    "nom": "Chaleur et évaporation",
    "compartiment": "eau-moyen-orient:chaleur",
-   "questions": 635,
+   "questions": 709,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -253,12 +253,17 @@
    "mecanisme": "seuil",
    "nom": "Classements de force et têtes de série",
    "compartiment": "competitions-culture:classements_force",
-   "questions": 1,
+   "questions": 2,
    "exemples": [
     {
      "plateforme": "manifold",
      "titre": "Will Jim's free mana 2 poll get more votes than the previous one (free mana)?",
      "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Magnus Carlsen to lose and regain official fide standard open chess #1 ranking during 2027",
+     "cree": "2026-12-23"
     }
    ]
   },
@@ -328,7 +333,7 @@
    "mecanisme": "seuil",
    "nom": "Stablecoins et monnaies numériques",
    "compartiment": "monnaie-pouvoir:monnaies_numeriques",
-   "questions": 27,
+   "questions": 29,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -353,7 +358,7 @@
    "mecanisme": "seuil",
    "nom": "Salaires et emploi",
    "compartiment": "inflation-mondiale:salaires",
-   "questions": 8,
+   "questions": 9,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -418,12 +423,22 @@
    "mecanisme": "seuil",
    "nom": "Climat : Sahel, Corne, sécheresses",
    "compartiment": "afrique:climat_continent",
-   "questions": 1,
+   "questions": 8,
    "exemples": [
     {
      "plateforme": "manifold",
      "titre": "Will climate change cause mass human extinction before 2100?",
      "cree": "2026-12-22"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Precipitation in Sydney in January?",
+     "cree": "2026-12-23"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Precipitation in Tokyo in January?",
+     "cree": "2026-12-23"
     }
    ]
   },
@@ -444,6 +459,31 @@
      "plateforme": "polymarket",
      "titre": "Reserve Bank of Australia Decision in May?",
      "cree": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
+   "id": "seuil:inde:mousson",
+   "mecanisme": "seuil",
+   "nom": "Mousson du sud-ouest (facteur structurel)",
+   "compartiment": "inde:mousson",
+   "questions": 7,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "Precipitation in Sydney in January?",
+     "cree": "2026-12-23"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Precipitation in Tokyo in January?",
+     "cree": "2026-12-23"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Precipitation in Hong Kong in January?",
+     "cree": "2026-12-23"
     }
    ]
   },
@@ -588,7 +628,7 @@
    "mecanisme": "attention",
    "nom": "Entourage et coalition de soutien",
    "compartiment": null,
-   "questions": 2,
+   "questions": 3,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -599,6 +639,11 @@
      "plateforme": "manifold",
      "titre": "If Trump is impeached and then removed/resigns from office, which party will win the 2028 presidential election?",
      "cree": "2026-12-22"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will Jensen Huang be fired as Nvidia CEO in 2027?",
+     "cree": "2026-12-23"
     }
    ]
   },
@@ -638,7 +683,7 @@
    "mecanisme": "calendrier",
    "nom": "economie_nationale",
    "compartiment": null,
-   "questions": 13,
+   "questions": 14,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -663,7 +708,7 @@
    "mecanisme": "calendrier",
    "nom": "immobilier",
    "compartiment": null,
-   "questions": 13,
+   "questions": 14,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -688,7 +733,7 @@
    "mecanisme": "seuil",
    "nom": "Tribunaux",
    "compartiment": "politique-americaine:tribunaux",
-   "questions": 6,
+   "questions": 7,
    "exemples": [
     {
      "plateforme": "polymarket",
@@ -713,12 +758,17 @@
    "mecanisme": "seuil",
    "nom": "Gaza et territoires palestiniens",
    "compartiment": "guerre-levant:gaza",
-   "questions": 1,
+   "questions": 2,
    "exemples": [
     {
      "plateforme": "manifold",
      "titre": "Will the Haitian conflict be over by EOY 2027?",
      "cree": "2026-12-17"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will at least 100 Britons be killed in armed conflict with Russia before 2030?",
+     "cree": "2026-12-23"
     }
    ]
   },
@@ -813,7 +863,7 @@
    "mecanisme": "seuil",
    "nom": "Stablecoins et monnaies numériques",
    "compartiment": "monnaie-pouvoir:monnaies_numeriques",
-   "questions": 26,
+   "questions": 28,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -853,12 +903,17 @@
    "mecanisme": "seuil",
    "nom": "Classements de force et têtes de série",
    "compartiment": "competitions-culture:classements_force",
-   "questions": 1,
+   "questions": 2,
    "exemples": [
     {
      "plateforme": "manifold",
      "titre": "Will Jim's free mana 2 poll get more votes than the previous one (free mana)?",
      "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Magnus Carlsen to lose and regain official fide standard open chess #1 ranking during 2027",
+     "cree": "2026-12-23"
     }
    ]
   },
@@ -868,7 +923,7 @@
    "mecanisme": "seuil",
    "nom": "Salaires et emploi",
    "compartiment": "inflation-mondiale:salaires",
-   "questions": 8,
+   "questions": 9,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -933,12 +988,22 @@
    "mecanisme": "seuil",
    "nom": "Climat : Sahel, Corne, sécheresses",
    "compartiment": "afrique:climat_continent",
-   "questions": 1,
+   "questions": 8,
    "exemples": [
     {
      "plateforme": "manifold",
      "titre": "Will climate change cause mass human extinction before 2100?",
      "cree": "2026-12-22"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Precipitation in Sydney in January?",
+     "cree": "2026-12-23"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Precipitation in Tokyo in January?",
+     "cree": "2026-12-23"
     }
    ]
   },
@@ -964,16 +1029,51 @@
   },
   {
    "jour": "2026-12-14",
+   "id": "seuil:inde:mousson",
+   "mecanisme": "seuil",
+   "nom": "Mousson du sud-ouest (facteur structurel)",
+   "compartiment": "inde:mousson",
+   "questions": 7,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "Precipitation in Sydney in January?",
+     "cree": "2026-12-23"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Precipitation in Tokyo in January?",
+     "cree": "2026-12-23"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Precipitation in Hong Kong in January?",
+     "cree": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
    "id": "induction:inflation-mondiale:anticipations>inflation-mondiale:prix_conso",
    "mecanisme": "induction",
    "nom": "Prix à la consommation",
    "compartiment": "inflation-mondiale:prix_conso",
-   "questions": 1,
+   "questions": 3,
    "exemples": [
     {
      "plateforme": "kalshi",
      "titre": "US headline PCE inflation YoY in December 2027",
      "cree": "2026-12-22"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Headline PCE inflation in December",
+     "cree": "2026-12-24"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "How much will core PCE increase in Dec 2026?",
+     "cree": "2026-12-24"
     }
    ]
   },
@@ -1073,7 +1173,7 @@
    "mecanisme": "attention",
    "nom": "Propriétaires et ligne des plateformes",
    "compartiment": null,
-   "questions": 6,
+   "questions": 8,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -1097,36 +1197,6 @@
    "id": "theme:guerre-levant:recits",
    "mecanisme": "attention",
    "nom": "Récits et opinion",
-   "compartiment": null,
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Released private correspondence reveals a huge gap between elite public and private opinion [eigenrobot 2027]",
-     "cree": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "theme:union-europeenne:sanctions_ue",
-   "mecanisme": "attention",
-   "nom": "Sanctions de l'Union (instrument)",
-   "compartiment": null,
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "If the Israeli invasion of Lebanon continues into 2027, will the EU impose broad-based sanctions on Israel?",
-     "cree": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "theme:liban-institutions:opinion_colere",
-   "mecanisme": "attention",
-   "nom": "Opinion, colère et attente de justice",
    "compartiment": null,
    "questions": 1,
    "exemples": [
