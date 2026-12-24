@@ -21,3 +21,8 @@
 - [russian-barrage-kills-at-least-20-in-ukraine-before-christma](russian-barrage-kills-at-least-20-in-ukraine-before-christma.md) (telephone/Qwen3-14B-Q4_0)
 - [finnish-fighter-jet-shoots-down-unmanned-object-that-crossed](finnish-fighter-jet-shoots-down-unmanned-object-that-crossed.md) (telephone/Qwen3-14B-Q4_0)
 - [russian-missile-strike-kills-two-in-kyiv-a-day-before-christ](russian-missile-strike-kills-two-in-kyiv-a-day-before-christ.md) (telephone/Qwen3-14B-Q4_0)
+- [drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-t](drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-t.md) (telephone/Qwen3-14B-Q4_0)
+- [defence-production-bill-sails-through-national-assembly](defence-production-bill-sails-through-national-assembly.md) (telephone/Qwen3-14B-Q4_0)
+- [pakistan-strikes-terrorist-camps-hideouts-in-afghanistan-s-p](pakistan-strikes-terrorist-camps-hideouts-in-afghanistan-s-p.md) (telephone/Qwen3-14B-Q4_0)
+- [in-meeting-with-sri-lanka-minister-pm-calls-for-intensified](in-meeting-with-sri-lanka-minister-pm-calls-for-intensified.md) (telephone/Qwen3-14B-Q4_0)
+- [security-forces-kill-20-terrorists-in-intelligence-based-ope](security-forces-kill-20-terrorists-in-intelligence-based-ope.md) (telephone/Qwen3-14B-Q4_0)
