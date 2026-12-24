@@ -36,3 +36,5 @@
 - [hackers-test-bank-accounts-after-cyberattack-on-french-accou](hackers-test-bank-accounts-after-cyberattack-on-french-accou.md) (telephone/Qwen3-14B-Q4_0)
 - [ukrainian-drones-score-a-rare-prize-the-target-had-been-shel](ukrainian-drones-score-a-rare-prize-the-target-had-been-shel.md) (telephone/Qwen3-14B-Q4_0)
 - [a-massive-attack-on-kyiv-just-before-the-christmas-truce-the](a-massive-attack-on-kyiv-just-before-the-christmas-truce-the.md) (telephone/Qwen3-14B-Q4_0)
+- [indias-diplomatic-offensive-in-the-west-and-the-euindia-fta](indias-diplomatic-offensive-in-the-west-and-the-euindia-fta.md) (telephone/Qwen3-14B-Q4_0)
+- [kushner-issues-europe-with-an-ultimatum-over-reaching-an-agr](kushner-issues-europe-with-an-ultimatum-over-reaching-an-agr.md) (telephone/Qwen3-14B-Q4_0)
