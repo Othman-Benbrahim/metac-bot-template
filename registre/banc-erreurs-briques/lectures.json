@@ -4,10 +4,11 @@
   "prix": {
    "type": "numerique",
    "issues_admises": 0,
-   "jugees": 1,
+   "jugees": 2,
    "hors_domaine": 1,
    "verdicts": {
-    "hors_domaine": 1
+    "hors_domaine": 1,
+    "conforme": 1
    },
    "integrite": {}
   },
@@ -26,8 +27,8 @@
   "briques_en_echec_au_scellement": 0,
   "compteurs": {}
  },
- "questions_vues": 1875,
- "questions_declenchees": 32,
+ "questions_vues": 2149,
+ "questions_declenchees": 33,
  "issues_non_admissibles": 0,
- "mis_a_jour": "2026-12-23"
+ "mis_a_jour": "2026-12-24"
 }
