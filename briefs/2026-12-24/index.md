@@ -26,3 +26,8 @@
 - [pakistan-strikes-terrorist-camps-hideouts-in-afghanistan-s-p](pakistan-strikes-terrorist-camps-hideouts-in-afghanistan-s-p.md) (telephone/Qwen3-14B-Q4_0)
 - [in-meeting-with-sri-lanka-minister-pm-calls-for-intensified](in-meeting-with-sri-lanka-minister-pm-calls-for-intensified.md) (telephone/Qwen3-14B-Q4_0)
 - [security-forces-kill-20-terrorists-in-intelligence-based-ope](security-forces-kill-20-terrorists-in-intelligence-based-ope.md) (telephone/Qwen3-14B-Q4_0)
+- [trump-administration-says-the-u-s-and-china-have-agreed-to-e](trump-administration-says-the-u-s-and-china-have-agreed-to-e.md) (telephone/Qwen3-14B-Q4_0)
+- [ukraine-truce-starts-after-day-of-massive-russian-attacks](ukraine-truce-starts-after-day-of-massive-russian-attacks.md) (telephone/Qwen3-14B-Q4_0)
+- [russian-attacks-kill-17-in-ukraine-hours-before-christmas-tr](russian-attacks-kill-17-in-ukraine-hours-before-christmas-tr.md) (telephone/Qwen3-14B-Q4_0)
+- [china-says-foreign-forces-exploiting-hospitalised-jimmy-lai](china-says-foreign-forces-exploiting-hospitalised-jimmy-lai.md) (telephone/Qwen3-14B-Q4_0)
+- [ceasefire-announced-by-putin-for-christmas-takes-effect](ceasefire-announced-by-putin-for-christmas-takes-effect.md) (telephone/Qwen3-14B-Q4_0)
