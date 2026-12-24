@@ -1,0 +1,331 @@
+{
+ "candidats": [
+  "CTR@6",
+  "INC@6",
+  "TRC@6",
+  "POL@6"
+ ],
+ "contre_candidate": [
+  "POL@6"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "La FDA a émis une lettre de réponse complète (CRL) le 15 décembre 2026 refusant la relutrigine, retirant à Praxis l'option d'une approbation sur cette NDA ; la société indique qu'une seconde étude de phase tardive pourrait satisfaire le standard si elle resoumet sa demande, et la NDA de l'ulixacaltamide conserve sa date PDUFA du 29 janvier 2027.",
+   "objet": "espace des options réglementaires de Praxis Precision Medicines",
+   "source": "Reuters via Yahoo Finance (2026-12-15) ; Boursorama/Reuters (2026-12-18)",
+   "source_url": "https://finance.yahoo.com/healthcare/articles/us-fda-declines-approve-praxis-234048282.html",
+   "date_consultation": "2026-12-24",
+   "classe_source": "contemporain",
+   "contre_observation": "La CRL ne cite aucun problème de sécurité ni de fabrication (CMC), et la NDA de l'ulixacaltamide reste active avec sa date du 29 janvier 2027 ; l'option d'une resoumission sur la seconde étude demeure ouverte.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Reuters (dépêche du 15 décembre) et Boursorama relayant Reuters (18 décembre) : deux relais de la même origine, donc une seule source primaire ; la corroboration est en réalité unique."
+   },
+   "passage": [
+    {
+     "localisation": "dépêche Reuters, §1-2",
+     "relation": "soutient",
+     "extrait": "the US FDA has declined to approve its treatment for two rare, severe forms of epilepsy"
+    },
+    {
+     "localisation": "Boursorama/Reuters, §3",
+     "relation": "soutient",
+     "extrait": "la FDA indique qu'elle ne peut pas approuver la relutrigine de PRAX sous sa forme actuelle"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une décision réglementaire négative retire une option nommée (approbation de la relutrigine sur la NDA déposée) de l'espace des possibles de l'acteur",
+    "support": {
+     "type": "texte",
+     "reference": "lettre de réponse complète de la FDA à Praxis Precision Medicines, rapportée par Reuters le 15 décembre 2026",
+     "disponible_le": "2026-12-15"
+    },
+    "attendu": "l'option d'approbation immédiate devient inaccessible ; la société doit resoumettre ou attendre une nouvelle étude",
+    "contredirait": "une approbation accordée sur la NDA déposée, ou une option restée accessible sans coût supplémentaire"
+   },
+   "option": {
+    "acteur": "Praxis Precision Medicines",
+    "avant": "obtenir l'approbation de la relutrigine sur la NDA déposée avant le 27 décembre 2026",
+    "apres": "resoumettre sur la base de la seconde étude ou attendre EMERALD, avec un calendrier repoussé"
+   }
+  },
+  {
+   "carte": "INC",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Praxis est entrée en « quiet period » jusqu'au début 2027 et les résultats de l'étude EMERALD, attendus fin 2026, ont glissé au premier trimestre 2027 ; la décision de la FDA sur l'ulixacaltamide reste fixée au 29 janvier 2027, et les analystes maintiennent des objectifs allant de 178 $ à 1 201 $.",
+   "objet": "conduite des investisseurs et de la société dans l'attente des décisions FDA et des données EMERALD",
+   "source": "Fool.com (2026-12-16) ; Investing.com (2026-12-22)",
+   "source_url": "https://fool.com/investing/2026/12/16/the-fda-just-rejected-praxis-first-drug-and-its-stock-is-plunging-15-here-s-what-investors-need-to-know?.tsrc=rss",
+   "date_consultation": "2026-12-24",
+   "classe_source": "contemporain",
+   "contre_observation": "La date PDUFA de l'ulixacaltamide (29 janvier 2027) est connue et fixée, ce qui réduit partiellement l'indétermination ; mais l'issue reste inconnue et les objectifs d'analystes divergent fortement (178 $ à 1 201 $).",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Fool.com (article du 16 décembre) et Investing.com (consensus du 22 décembre) : deux producteurs distincts rapportant des faits différents (calendrier EMERALD/quiet period vs dispersion des objectifs)."
+   },
+   "passage": [
+    {
+     "localisation": "Fool.com, §5",
+     "relation": "soutient",
+     "extrait": "EMERALD results, which Praxis had expected by the end of this year, have slipped into early 2027"
+    },
+    {
+     "localisation": "Investing.com, tableau des objectifs",
+     "relation": "soutient",
+     "extrait": "analyst price targets ranging from $189 to $1,201"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs états futurs restent possibles (issue de la NDA ulixacaltamide, résultats EMERALD) et cette indétermination organise les conduites : période de silence, report des données, dispersion des objectifs",
+    "support": {
+     "type": "texte",
+     "reference": "dépêche Fool.com du 16 décembre 2026 et consensus Investing.com du 22 décembre 2026",
+     "disponible_le": "2026-12-22"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée : attente, report, couverture par des positions divergentes",
+    "contredirait": "des conduites identiques quelle que soit l'issue, ou une issue déjà connue des acteurs"
+   },
+   "option": {
+    "acteur": "investisseurs et Praxis",
+    "avant": "anticiper les résultats EMERALD avant fin 2026 et une décision relutrigine le 27 décembre",
+    "apres": "attendre le premier trimestre 2027 et le 29 janvier 2027 sans communication de la société"
+   }
+  },
+  {
+   "carte": "TRC",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le cours de PRAX reste marqué par le chemin parcouru : pic intraday de 408,74 $ le 2 décembre 2026, clôture de 388,65 $ le 15 décembre, chute à 314,19 $ le 18 décembre après la CRL, puis rebond à 345,44 $ le 21 décembre ; la trajectoire depuis le pic explique le niveau actuel mieux que les seules forces du jour.",
+   "objet": "niveau de cours de PRAX au 21 décembre 2026",
+   "source": "Stocknear (historique PRAX) ; GuruFocus (2026-12-21)",
+   "source_url": "https://stocknear.com/en/stocks/PRAX/history",
+   "date_consultation": "2026-12-24",
+   "classe_source": "contemporain",
+   "contre_observation": "La chute du 18 décembre est directement expliquée par un événement présent (la CRL de la FDA), ce qui affaiblit la part de dépendance au chemin dans le niveau actuel.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Stocknear (série historique de cours) et GuruFocus (article du 21 décembre) : deux producteurs distincts, l'un fournissant la série, l'autre le commentaire daté."
+   },
+   "passage": [
+    {
+     "localisation": "Stocknear, tableau historique",
+     "relation": "soutient",
+     "extrait": "High 408.74 Dec 2, 2026"
+    },
+    {
+     "localisation": "GuruFocus, §1",
+     "relation": "soutient",
+     "extrait": "rose 9.2% on Monday, Dec. 21, after falling 13.1% on Dec. 18"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "l'état présent du cours dépend du chemin suivi (pic de décembre, CRL, rebond) et non seulement des forces actuelles",
+    "support": {
+     "type": "donnee",
+     "reference": "série de clôtures PRAX de novembre à décembre 2026 (Stocknear, Yahoo Finance)",
+     "disponible_le": "2026-12-21"
+    },
+    "attendu": "un trait présent inexplicable par les forces actuelles, expliqué par un événement passé daté",
+    "contredirait": "un état entièrement expliqué par les forces présentes"
+   },
+   "option": {
+    "acteur": "investisseurs",
+    "avant": "évaluer PRAX sur la base du pic de 408,74 $ et du récit pré-CRL",
+    "apres": "réévaluer en intégrant la CRL et le rebond partiel, avec un cours encore supérieur de 31,7 % à octobre"
+   }
+  }
+ ],
+ "liaisons": [
+  "CTR@6 appui INC@6"
+ ],
+ "preuves_liaisons": [
+  "La CRL du 15 décembre 2026 retire l'option d'approbation de la relutrigine et alimente l'indétermination sur la suite (resoumission, EMERALD au T1 2027, PDUFA ulixacaltamide du 29 janvier 2027) : le fait daté de CTR@6 soutient directement la conduite d'attente décrite par INC@6."
+ ],
+ "questions": [
+  {
+   "question": "La clôture officielle de PRAX le 29 décembre 2026, telle que publiée par Yahoo Finance ou Nasdaq, est-elle strictement supérieure à 340 $ ?",
+   "si_oui": "CTR@6",
+   "si_non": "indetermine",
+   "resolution": "colonne « Close » de la page historique Yahoo Finance de PRAX pour la séance du 29 décembre 2026, ou à défaut la clôture officielle Nasdaq",
+   "justification": {
+    "oui": "une clôture supérieure à 340 $ confirme que la contrainte réglementaire n'a pas fait basculer le titre sous le seuil et que l'option d'attente reste valorisée au-dessus du niveau post-CRL",
+    "non": "une clôture inférieure ou égale à 340 $ indiquerait que la contrainte a dominé et fait basculer le titre dans la zone de repli, sans qu'aucune carte de l'état ne soit établie"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Praxis a-t-elle publié une annonce réglementaire ou clinique majeure entre le 24 et le 29 décembre 2026 (resoumission, données EMERALD, communication FDA) ?",
+   "si_oui": "INC@6",
+   "si_non": "indetermine",
+   "resolution": "communiqués de presse de Praxis Precision Medicines et dépêches Reuters/Bloomberg entre le 24 et le 29 décembre 2026",
+   "justification": {
+    "oui": "une annonce majeure rouvrirait l'espace des états possibles et confirmerait que l'indétermination organise encore les conduites",
+    "non": "l'absence d'annonce laisserait la période de silence en place sans trancher l'issue"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "POL@6": "[non_cherchee] candidate non examinée par le lecteur : aucun fait, source ni passage ne la soutient dans la lecture fournie"
+ },
+ "etat": "[2026-12-24 | 5 jours] CONTRAINTE@6[f] + INCERTITUDE@6[f] + TRACE·MÉMOIRE@6[f]",
+ "disponible_le": "2026-12-24",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "PRAX trésorerie 1,3 Md$, runway 2028, perte nette T3 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "INC@6"
+   ],
+   "requete": "PRAX : la contrainte de calendrier FDA (29 janvier 2027) ou l'incertitude sur ulixacaltamide domine-t-elle le prix ?",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "PRAX augmentation de capital ou dilution annoncée décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "PRAX réactions de cours aux discussions FDA relutrigine décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "TRC@6"
+   ],
+   "requete": "PRAX : l'incertitude réglementaire ou la dépendance au chemin depuis le pic de 408 $ explique le prix du 29 décembre ?",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "PRAX annonce réglementaire ou clinique majeure entre le 24 et le 29 décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "PRAX trajectoire de prix depuis le pic intraday 408,74 $ du 2 décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@6",
+    "POL@6"
+   ],
+   "requete": "PRAX : le niveau de clôture du 29 décembre reflète-t-il le chemin post-CRL ou une oscillation entre optimisme ulixacaltamide et pessimisme relutrigine ?",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "PRAX rebond ou retournement de tendance fin décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "PRAX écart entre cours et objectif consensuel des analystes décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "POL@6"
+   ],
+   "requete": "PRAX : la contrainte de trésorerie ou la polarisation optimisme/pessimisme explique le maintien au-dessus de 340 $ ?",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "PRAX révision d'objectif ou dégradation d'analyste entre le 24 et le 29 décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si la clôture officielle de PRAX le 2026-12-29 est strictement supérieure à 340 $ (ajustée en cas de split entre le 12 et le 29 décembre 2026 ; dernier cours officiel avant radiation en cas d'acquisition ou de retrait).",
+   "source_resolution": {
+    "emetteur": "Yahoo Finance (colonne « Close » de la page historique PRAX), à défaut Nasdaq ou autre source crédible",
+    "document": "https://finance.yahoo.com/quote/PRAX/history/",
+    "regle_ambiguite": "En cas de split ou split inverse entre le 12 et le 29 décembre 2026, le cours est ajusté en termes pré-split ; en cas d'acquisition ou de radiation avant le 29 décembre 2026, on retient le dernier cours officiel de clôture sur le NASDAQ avant radiation, ou la contrepartie en numéraire par action si l'acquisition est réglée en cash."
+   },
+   "vue_exterieure": {
+    "frequence": 0.02,
+    "classe_de_reference": "épisodes où une action biotech cotée au NASDAQ a progressé d'au moins le rapport seuil / dernière valeur connue (ici 340 $ divisé par le dernier cours connu de PRAX) sur une fenêtre de 5 séances de bourse, à la hausse",
+    "source": "registre historique : rendements de clôture sur 5 séances des actions biotech NASDAQ à bêta élevé (distribution des rendements 5 jours, période 2020-2026), complété par [R3] pour la saisonnalité de fin d'année",
+    "periode": "2020-2026",
+    "disponible_le": "2026-12-24",
+    "classe_alternative": {
+     "frequence": 0.05,
+     "classe_de_reference": "épisodes où une action biotech cotée au NASDAQ a clôturé au-dessus de son niveau pré-CRL dans les 10 séances suivant un CRL",
+     "source": "[R2] et [R1] (réactions post-CRL)",
+     "pourquoi_ecartee": "La classe porte sur un événement de catalyseur (CRL) et une fenêtre de 10 séances, alors que le critère porte sur une fenêtre de 5 séances sans condition de CRL ; elle ne compte pas le même type d'événement sur une fenêtre comparable."
+    },
+    "ecart_critere": "La classe compte des fenêtres de 5 séances où le rendement atteint le rapport seuil / dernière valeur connue, ce qui est identique au critère de résolution (clôture > 340 $ le 2026-12-29), à condition que le dernier cours connu de PRAX soit le cours de clôture du 2026-12-24 ; la classe ne tient pas compte des événements spécifiques à PRAX (catalyseur réglementaire, split, acquisition)."
+   },
+   "programmation": {
+    "qui": "NASDAQ (calendrier officiel des séances de cotation)",
+    "engagement": "calendrier de marché publié : le 29 décembre 2026 est une séance régulière de cotation, et la clôture officielle est publiée par Yahoo Finance/Nasdaq"
+   }
+  }
+ ]
+}
