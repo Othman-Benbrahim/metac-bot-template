@@ -1,0 +1,301 @@
+{
+ "candidats": [
+  "INC@6",
+  "POL@6",
+  "SEU@6",
+  "CRO@6",
+  "INC@8",
+  "POL@8",
+  "SEU@8",
+  "HIE@8"
+ ],
+ "contre_candidate": [
+  "POL@6",
+  "POL@8"
+ ],
+ "mots": [
+  {
+   "carte": "INC",
+   "strate": 6,
+   "intensite": "F",
+   "fait": "Le conseil d'Arbor a suspendu le dividende commun le 30 octobre 2026 mais n'a pas discuté du dividende préférentiel à cette séance ; la direction déclare que celui-ci reste « un outil » à évaluer « au cours des prochains trimestres », et les analystes relèvent que l'avenir des préférentielles n'est pas clarifié.",
+   "objet": "dividende préférentiel des séries D, E et F",
+   "source": "Arbor Realty Trust, transcript de la conférence de résultats Q3 2026 (2026-10-30) ; Seeking Alpha, « Arbor Realty Trust Needs To Be Clear On Saving Its Preferreds » (2026-12-07)",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/arbor-realty-trust-abr-q3-220407533.html?fr=sycsrp_catchall",
+   "date_consultation": "2026-12-24",
+   "classe_source": "contemporain",
+   "contre_observation": "Les dividendes préférentiels ont été déclarés et payés le 30 octobre 2026 pour le trimestre écoulé, ce qui montre que la décision n'était pas encore tranchée à cette date mais restait ouverte.",
+   "portee": "marginale",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un transcript de la société elle-même et une note d'analyste indépendante : deux producteurs distincts, aucun ne reprend l'autre"
+   },
+   "passage": [
+    {
+     "localisation": "transcript Q3 2026, réponse d'Ivan Kaufman à Crispin Love",
+     "relation": "soutient",
+     "extrait": "It's not something we discussed at this Board meeting. But clearly, that's always a tool that's out there that management will have the opportunity to evaluate as we go deeper into the next couple of quarters."
+    },
+    {
+     "localisation": "Seeking Alpha, résumé",
+     "relation": "soutient",
+     "extrait": "ABR's preferred dividends remain current, but management has not clarified their future"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs états futurs du dividende préférentiel restent possibles et cette indétermination organise les conduites : le conseil reporte la décision, la direction la garde comme option de liquidité, les analystes suspendent leur jugement",
+    "support": {
+     "type": "texte",
+     "reference": "transcript de la conférence de résultats Q3 2026 d'Arbor Realty Trust (2026-10-30)",
+     "disponible_le": "2026-10-30"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée (report de décision, évaluation différée, couverture)",
+    "contredirait": "une issue déjà connue des acteurs, ou des conduites identiques quelle que soit l'issue"
+   },
+   "option": {
+    "acteur": "conseil d'administration d'Arbor",
+    "avant": "décider du dividende préférentiel à la séance du 30 octobre 2026",
+    "apres": "reporter la décision et l'évaluer « au cours des prochains trimestres »"
+   },
+   "a6": "INCERTITUDE@6 : CTR → (la suspension du dividende commun retire une option mais ne tranche pas l'issue des préférentielles) ; EME → (aucune formation spontanée d'un prix ou d'un moyen d'échange observée)"
+  },
+  {
+   "carte": "INC",
+   "strate": 8,
+   "intensite": "f",
+   "fait": "Les statuts des séries D, E et F prévoient que les dividendes sont payables « when, as and if authorized by the Board and declared by the Corporation » : la déclaration reste discrétionnaire, et les arriérés cumulés ne sont exigibles qu'à la déclaration.",
+   "objet": "droit aux dividendes des séries D, E et F",
+   "source": "Arbor Realty Trust, articles de désignation de la série D (SEC, formulaire 8-K, 2021)",
+   "source_url": "https://sec.gov/Archives/edgar/data/1253986/000110465921075711/tm2117390d5_ex3-7.htm",
+   "date_consultation": "2026-12-24",
+   "classe_source": "contemporain",
+   "contre_observation": "Le caractère cumulatif garantit l'accumulation des arriérés et interdit les distributions sur le commun tant qu'ils ne sont pas payés, ce qui borne l'indétermination sans la supprimer.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "unique",
+   "passage": [
+    {
+     "localisation": "Section 2(a), articles de désignation de la série D",
+     "relation": "soutient",
+     "extrait": "entitled to receive, when, as and if authorized by the Board and declared by the Corporation, out of funds of the Corporation legally available for the payment of dividends, cumulative cash dividends"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "la clause « when, as and if declared » laisse l'issue du paiement indéterminée au regard du droit, tout en rendant les arriérés cumulatifs",
+    "support": {
+     "type": "loi",
+     "reference": "articles de désignation de la série D cumulative redeemable preferred stock d'Arbor Realty Trust (SEC)",
+     "disponible_le": "2021-01-01"
+    },
+    "attendu": "le paiement dépend d'une déclaration discrétionnaire du conseil, les arriérés s'accumulant en attendant",
+    "contredirait": "une obligation inconditionnelle de paiement à date fixe indépendante de toute déclaration"
+   },
+   "option": {
+    "acteur": "conseil d'administration d'Arbor",
+    "avant": "déclarer ou non le dividende préférentiel du trimestre",
+    "apres": "conserver la faculté de déclarer, différer ou suspendre, les arriérés s'accumulant"
+   },
+   "a6": "INCERTITUDE@8 : CTR → (la clause statutaire est une règle qui borne, elle ne crée pas l'indétermination par elle-même) ; POL → (aucune dyade juridique opposée observée) ; SEU → (aucune décision définitive ni délai expiré) ; HIE → (le rang des créanciers est un ordre, pas une indétermination)"
+  }
+ ],
+ "liaisons": [
+  "INC@6 echo INC@8"
+ ],
+ "preuves_liaisons": [
+  "Les statuts (INC@8) posent la clause « when, as and if declared » qui rend la déclaration discrétionnaire ; le transcript du 30 octobre 2026 (INC@6) montre que le conseil exerce effectivement ce report en ne discutant pas du dividende préférentiel."
+ ],
+ "questions": [
+  {
+   "question": "Arbor Realty Trust a-t-elle publié, entre le 20 décembre 2026 et le 7 janvier 2027, un communiqué déclarant des dividendes sur les trois séries D, E et F pour la période se terminant le 29 janvier 2027 ?",
+   "si_oui": "indetermine",
+   "si_non": "INC@6",
+   "resolution": "page « Preferred Dividends » d'Arbor (ir.arbor.com), communiqués de presse et dépôts SEC entre le 20 décembre 2026 et le 7 janvier 2027",
+   "justification": {
+    "oui": "une déclaration couvrant les trois séries trancherait l'indétermination dans le sens du paiement, sans établir à elle seule une carte de l'état",
+    "non": "l'absence de déclaration dans la fenêtre confirmerait que l'issue restait indéterminée et que le conseil a effectivement différé ou suspendu"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Le conseil d'Arbor a-t-il annoncé, avant le 8 janvier 2027, une suspension ou un report explicite des dividendes préférentiels des séries D, E et F ?",
+   "si_oui": "INC@6",
+   "si_non": "indetermine",
+   "resolution": "communiqués de presse et formulaires 8-K d'Arbor Realty Trust, décembre 2026 – janvier 2027",
+   "justification": {
+    "oui": "une suspension explicite montrerait que l'indétermination s'est résolue par le report, confirmant la conduite organisée par l'incertitude",
+    "non": "l'absence d'annonce laisserait l'issue ouverte et ne permettrait pas de conclure"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "POL@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "SEU@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CRO@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "SEU@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "POL@6": "non_cherchee",
+  "SEU@6": "non_cherchee",
+  "CRO@6": "non_cherchee",
+  "POL@8": "non_cherchee",
+  "SEU@8": "non_cherchee",
+  "HIE@8": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-24 | 15 jours] INCERTITUDE@6[F] + INCERTITUDE@8[f]",
+ "disponible_le": "2026-12-24",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Arbor Realty Trust management commentary preferred dividends future December 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "Arbor Realty Trust common dividend suspension preferred dividend trade-off capital preservation 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "SEU@6"
+   ],
+   "requete": "Arbor Realty Trust debt maturity wall 2027 refinancing threshold liquidity 1.1x",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Arbor Realty Trust non-performing loans REO growth cash burn Q3 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "POL@6"
+   ],
+   "requete": "REIT with debt maturities and suspended common dividend: did it still declare preferred dividends",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "SEU@6"
+   ],
+   "requete": "commercial mortgage REIT preferred dividend cut or deferral near debt maturity date",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@6",
+    "SEU@6"
+   ],
+   "requete": "REIT preferred dividend declaration vs suspension under Fitch downgrade 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "CRO@6"
+   ],
+   "requete": "REIT preferred dividend suspension preceded by rising non-performing loans and REO",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Arbor Realty Trust preferred dividends remain current despite common dividend suspension",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "Arbor Realty Trust late preferred dividend declaration October 2026 record date",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@8"
+   ],
+   "requete": "Arbor Realty Trust preferred stock dividend legal obligation cumulative terms Series D E F",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "SEU@8"
+   ],
+   "requete": "REIT preferred dividend arrears cumulative obligation breach consequences",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si, entre le 20 décembre 2026 et le 7 janvier 2027 inclus (heure de l'Est), Arbor Realty Trust annonce publiquement que son conseil d'administration a déclaré des dividendes sur chacune des séries D, E et F pour la période se terminant le 29 janvier 2027 ; NON sinon (déclaration partielle, suspension, ou aucune annonce avant le 8 janvier 2027).",
+   "source_resolution": {
+    "emetteur": "Arbor Realty Trust, Inc. (NYSE: ABR)",
+    "document": "Page Preferred Dividends (ir.arbor.com/investor-relations/dividends/preferred-dividends), communiqués de presse et dépôts SEC",
+    "regle_ambiguite": "Une déclaration couvrant les trois séries dans la fenêtre vaut OUI ; une déclaration partielle ou portant sur des périodes antérieures ne compte pas ; une déclaration antérieure au 20 décembre 2026 annule la question."
+   },
+   "vue_exterieure": {
+    "frequence": 0.8571428571428571,
+    "classe_de_reference": "déclarations par le conseil d'administration d'Arbor Realty Trust de dividendes sur chacune des séries D, E et F de preferred stock cumulatif remboursable, pour un trimestre donné",
+    "source": "Arbor Realty Trust — page Preferred Dividends (ir.arbor.com), communiqués de presse et dépôts SEC, 2020-2026",
+    "periode": "2020-2026",
+    "disponible_le": "2026-12-18",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine n'est fournie ; la classe imposée est directement comptable à partir de l'historique des dates de déclaration [R1].",
+    "ecart_critere": "Identique : la classe compte exactement les déclarations simultanées des trois séries D, E et F pour un trimestre, et la fenêtre de 15 jours correspond à celle du critère de résolution (déclaration du dividende du trimestre se terminant le 29 janvier 2027)."
+   },
+   "programmation": {
+    "qui": "le conseil d'administration d'Arbor Realty Trust, qui déclare les dividendes préférentiels trimestriels",
+    "engagement": "calendrier de paiement trimestriel publié (paiement vers le 30 janvier, enregistrement vers le 15 janvier) et historique de déclarations fin décembre (30 déc. 2024, 29 déc. 2025) ; la déclaration doit intervenir avant le 8 janvier 2027 pour que le paiement du 29-30 janvier 2027 ait lieu"
+   }
+  }
+ ],
+ "_reparations": [
+  "rejet ajouté pour POL@6 (candidate sans motif)",
+  "rejet ajouté pour SEU@6 (candidate sans motif)",
+  "rejet ajouté pour CRO@6 (candidate sans motif)",
+  "rejet ajouté pour POL@8 (candidate sans motif)",
+  "rejet ajouté pour SEU@8 (candidate sans motif)",
+  "rejet ajouté pour HIE@8 (candidate sans motif)"
+ ]
+}
