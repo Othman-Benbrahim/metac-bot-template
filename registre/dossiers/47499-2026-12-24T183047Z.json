@@ -1,0 +1,184 @@
+{
+ "candidats": [
+  "CTR@13",
+  "TRC@13",
+  "INC@13",
+  "CTR@5",
+  "TRC@5",
+  "INC@5"
+ ],
+ "contre_candidate": [
+  "INC@13",
+  "INC@5"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "CTR@13": "non_cherchee",
+  "TRC@13": "non_cherchee",
+  "INC@13": "non_cherchee",
+  "CTR@5": "non_cherchee",
+  "TRC@5": "non_cherchee",
+  "INC@5": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-24",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@13"
+   ],
+   "requete": "Maariv Lazar poll only approval voting intention no seat projection December 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@13",
+    "TRC@13"
+   ],
+   "requete": "Lazar Research Maariv poll format seat projection versus approval survey 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@13"
+   ],
+   "requete": "Maariv Lazar poll resumed full seat projection after Eisenkot government December 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@13"
+   ],
+   "requete": "Lazar Research Maariv polling history Likud seat estimates 2023-2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@13",
+    "INC@13"
+   ],
+   "requete": "Maariv poll publication gap since election versus historical weekly cadence",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@13"
+   ],
+   "requete": "Maariv Lazar poll first seat projection after election date December 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@13"
+   ],
+   "requete": "Maariv Lazar poll schedule uncertainty after Israeli election 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@13",
+    "INC@13"
+   ],
+   "requete": "Maariv poll absence due to editorial constraint versus undecided schedule 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@13"
+   ],
+   "requete": "Maariv confirmed weekly Lazar seat poll calendar December 2026 January 2027",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "Maariv newspaper polling contract Lazar Research weekly publication 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@5",
+    "TRC@5"
+   ],
+   "requete": "Maariv editorial calendar poll slot Friday versus contract constraints 2026",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@5"
+   ],
+   "requete": "Maariv Lazar contract suspended seat polls after 2026 election",
+   "executee": true,
+   "date_execution": "2026-12-24"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "PÉRIODICITÉ@13 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si Maariv publie sur maariv.co.il, entre le 26 décembre 2026 et le 6 janvier 2027 inclus (heure israélienne), un nouveau sondage Lazar Research commandé par Maariv projetant les sièges de la Knesset pour la configuration actuelle des partis avec un total de sièges pour le Likoud.",
+   "source_resolution": {
+    "emetteur": "Maariv (maariv.co.il), rubrique politique",
+    "document": "article de publication du sondage Lazar Research sur maariv.co.il, avec date et heure de publication en ligne",
+    "regle_ambiguite": "Exclure les reprises, citations ou mises à jour de sondages publiés avant le 26 décembre 2026, les sondages d'autres instituts, les sondages Lazar non commandés par Maariv, et les sondages limités à l'approbation, aux pourcentages de vote ou à des configurations hypothétiques de partis ; en cas d'article inaccessible, accepter une source crédible identifiant le sondage, sa date de publication originale et une projection de sièges qualifiante."
+   },
+   "vue_exterieure": {
+    "frequence": 0.5025641025641026,
+    "classe_de_reference": "publication d'un nouveau sondage Lazar Research réalisé pour Maariv sur maariv.co.il, projetant les sièges de la Knesset pour la configuration actuelle des partis et incluant un total de sièges pour le Likoud",
+    "source": "Middle East Forum, All Polls (israelvote.meforum.org/polls), liste des projections de sièges Lazar/Maariv 2026 [R2] ; Wikipedia, Opinion polling for the 2026 Israeli legislative election [R1]",
+    "periode": "2026-2026",
+    "disponible_le": "2026-10-18",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue comparable n'est disponible, et aucune autre classe de référence ne correspond au critère imposé sans l'élargir.",
+    "ecart_critere": "Identique : même institut (Lazar Research), même commanditaire (Maariv), même type de publication (projection de sièges de la Knesset avec total Likoud) sur maariv.co.il ; seule la fenêtre diffère (14 jours fin décembre-début janvier, avec saisonnalité des fêtes)."
+   }
+  }
+ ],
+ "_reparations": [
+  "question « Maariv a-t-il publié, entre le 26 décemb » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Maariv a-t-il publié, entre le 26 décembre 2026 et le 6 janv",
+  "question irréparable retirée : Maariv ou Lazar Research a-t-il déclaré publiquement, avant ",
+  "rejet ajouté pour CTR@13 (candidate sans motif)",
+  "rejet ajouté pour TRC@13 (candidate sans motif)",
+  "rejet ajouté pour INC@13 (candidate sans motif)",
+  "rejet ajouté pour CTR@5 (candidate sans motif)",
+  "rejet ajouté pour TRC@5 (candidate sans motif)",
+  "rejet ajouté pour INC@5 (candidate sans motif)"
+ ]
+}
