@@ -1,0 +1,431 @@
+{
+ "candidats": [
+  "PER@13",
+  "CTR@13",
+  "POL@13",
+  "INC@13",
+  "HIE@5",
+  "COM@5"
+ ],
+ "contre_candidate": [
+  "INC@13",
+  "COM@5"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 13,
+   "intensite": "f",
+   "fait": "Le PPP lance un filibuster de tous ses 109 députés contre les huit sunset bills ; la règle du règlement impose 24 heures avant un vote de clôture, ce qui limite à un projet de loi par jour et rend impossible le passage de plus de deux textes avant le 31 décembre sans coopération du PPP.",
+   "objet": "adoption des projets de loi en plénière fin décembre 2026",
+   "source": "Seoul Economic Daily (2026-12-23) ; Maeil Business (2026-12-25) ; Yonhap (2026-12-24)",
+   "source_url": "https://en.sedaily.com/politics/2026/12/23/all-109-ppp-lawmakers-to-join-marathon-filibuster",
+   "date_consultation": "2026-12-25",
+   "classe_source": "contemporain",
+   "contre_observation": "Le PPP a laissé passer le Corporate Restructuring Promotion Act le 23 décembre (172 voix pour) et n'a pas l'intention de bloquer les motions de déploiement de troupes à l'étranger ; un accord interpartis reste possible si le PPP réduit le nombre de textes visés.",
+   "portee": "marginale",
+   "test": "double",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Seoul Economic Daily, Maeil Business et Yonhap sont trois rédactions distinctes rapportant les mêmes faits parlementaires à partir de sources propres"
+   },
+   "passage": [
+    {
+     "localisation": "Seoul Economic Daily, §2",
+     "relation": "soutient",
+     "extrait": "the party plans to have all 109 of its lawmakers speak in relay ... With the PPP expected to continue the filibuster through the night of Dec. 31"
+    },
+    {
+     "localisation": "Maeil Business, §2",
+     "relation": "soutient",
+     "extrait": "A filibuster can be ended by a vote only after 24 hours have passed since a motion to end it was filed. If debate begins on the 29th, at most one bill can be handled on each of the 30th and 31st."
+    },
+    {
+     "localisation": "Yonhap, §3",
+     "relation": "soutient",
+     "extrait": "By law, a filibuster can be ended by a National Assembly vote after 24 hours, meaning only one bill can pass the Assembly a day."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une règle de procédure (délai de 24 heures avant clôture du filibuster) retire l'option d'adopter plusieurs textes par jour ; le filibuster de l'opposition active cette contrainte",
+    "support": {
+     "type": "loi",
+     "reference": "Règlement de l'Assemblée nationale de Corée du Sud, disposition sur la clôture du filibuster après 24 heures et vote à la majorité des trois cinquièmes",
+     "disponible_le": "2026-12-23"
+    },
+    "attendu": "au plus un projet de loi adopté par jour tant que le filibuster dure, soit un maximum de deux textes avant le 31 décembre",
+    "contredirait": "un vote de clôture obtenu en moins de 24 heures ou un accord du PPP permettant de traiter plusieurs textes le même jour"
+   },
+   "option": {
+    "acteur": "Parti démocrate (chef de file parlementaire Han Byeong-do)",
+    "avant": "faire adopter les huit sunset bills en une seule séance plénière le 29 décembre",
+    "apres": "choisir au plus un ou deux textes à sauver avant l'expiration, les autres étant reportés à janvier 2027"
+   },
+   "a6": "CTR@13 : HIE@5 → (la majorité démocrate ne crée pas la règle des 24 heures, elle est bornée par elle) ; INC@13 → (la contrainte réduit l'éventail des textes adoptables, elle n'ajoute pas d'aléa) ; POL@13 → (l'opposition des camps est portée par POL@13, pas par la règle de procédure) ; SEU@13 → (aucun franchissement de seuil observé à ce stade) ; TRC@13 → (le règlement est une règle active, pas un précédent hérité)"
+  },
+  {
+   "carte": "POL",
+   "strate": 13,
+   "intensite": "f",
+   "fait": "Le champ parlementaire s'organise autour de deux camps exclusifs : le Parti démocrate majoritaire pousse l'impeachment du président de la Cour suprême Cho Hee-dae et les sunset bills, tandis que le PPP boycotte les travaux et lance un filibuster général ; les positions intermédiaires sont absentes et chaque camp se définit contre l'autre.",
+   "objet": "clivage parlementaire coréen fin décembre 2026",
+   "source": "KBS World (2026-12-22) ; SBS News (2026-12-13) ; Korea Herald (2026-12-13)",
+   "source_url": "https://world.kbs.co.kr/service/news_view.htm?Seq_Code=97552&lang=f",
+   "date_consultation": "2026-12-25",
+   "classe_source": "contemporain",
+   "contre_observation": "Le PPP a laissé passer le Corporate Restructuring Promotion Act le 23 décembre et ne bloque pas les motions de déploiement de troupes ; le Premier ministre Han Seong-sook appelle à la coopération, ce qui suggère des canaux de négociation résiduels.",
+   "portee": "marginale",
+   "test": "double",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "KBS World, SBS News et Korea Herald sont trois médias distincts rapportant les positions des deux partis"
+   },
+   "passage": [
+    {
+     "localisation": "KBS World, §3",
+     "relation": "soutient",
+     "extrait": "Dans le cadre de son boycott général des travaux parlementaires depuis la mise en accusation de Cho Hee-dae, le Parti du pouvoir du peuple (PPP) a annoncé son intention de recourir au filibuster"
+    },
+    {
+     "localisation": "SBS News, §2",
+     "relation": "soutient",
+     "extrait": "the ruling Democratic Party is seeking to pivot the political landscape by expediting public livelihood legislation, but the main opposition People Power Party (PPP) is effectively boycotting parliamentary proceedings in protest against the unilateral passage of the impeachment bill"
+    },
+    {
+     "localisation": "Korea Herald, §1",
+     "relation": "soutient",
+     "extrait": "The National Assembly is facing gridlock following the impeachment of the Supreme Court's chief justice."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "deux camps se définissent l'un par l'autre autour de l'impeachment et des textes de fin d'année ; rejoindre une position de compromis est disqualifié",
+    "support": {
+     "type": "texte",
+     "reference": "couverture parlementaire coréenne de décembre 2026 (KBS, SBS, Korea Herald)",
+     "disponible_le": "2026-12-22"
+    },
+    "attendu": "des alignements exclusifs : le vote ou le boycott de chaque camp s'oppose terme à terme, sans position intermédiaire stable",
+    "contredirait": "une troisième position stable ou des alignements croisés durables entre les deux partis"
+   },
+   "option": {
+    "acteur": "PPP",
+    "avant": "négocier les sunset bills au cas par cas",
+    "apres": "tout vote est un ralliement à l'impeachment, d'où le filibuster général"
+   },
+   "tiers": {
+    "type": "aucun",
+    "qui": "aucun tiers parlementaire stable identifié",
+    "fait": "Le Premier ministre Han Seong-sook appelle à la coopération le 24 décembre, mais aucun acteur tiers ne se tient hors des deux camps dans les résultats."
+   },
+   "a6": "POL@13 : CTR@13 → (la règle des 24 heures borne le clivage, elle ne le crée pas) ; SEU@13 → (aucun franchissement irréversible observé à ce stade)"
+  },
+  {
+   "carte": "INC",
+   "strate": 13,
+   "intensite": "f",
+   "fait": "Le PPP doit décider le 28 décembre de sa réponse à la séance plénière du 29 ; selon qu'il réduit ou maintient le nombre de textes visés par le filibuster, les huit sunset bills passeront en bloc ou seront reportés en janvier 2027, et le Parti démocrate conditionne sa stratégie à cette issue non tranchée.",
+   "objet": "issue de la séance plénière du 29 décembre 2026",
+   "source": "Maeil Business (2026-12-25) ; Seoul Economic Daily (2026-12-24)",
+   "source_url": "https://mk.co.kr/en/politics/12243045",
+   "date_consultation": "2026-12-25",
+   "classe_source": "contemporain",
+   "contre_observation": "Le calendrier de la session extraordinaire court jusqu'au 8 janvier 2027, ce qui offre une porte de sortie connue ; l'incertitude porte sur le calendrier, pas sur la possibilité d'adopter les textes.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Maeil Business et Seoul Economic Daily sont deux rédactions distinctes rapportant les déclarations des chefs de file"
+   },
+   "passage": [
+    {
+     "localisation": "Maeil Business, §3",
+     "relation": "soutient",
+     "extrait": "The People Power Party will decide its response to the plenary session on the 29th at a meeting of its lawmakers on the 28th. If it reduces the number of bills targeted for filibusters, a path opens to passing them all at once; if it maintains its position, most will be pushed into the new year."
+    },
+    {
+     "localisation": "Seoul Economic Daily, §1",
+     "relation": "soutient",
+     "extrait": "The Democratic Party of Korea will make another attempt to pass eight sunset bills at a plenary session on Dec. 29, likely the last"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs issues futures restent possibles (passage en bloc ou report) et cette indétermination règle les conduites : réunion du PPP le 28, pression du Parti démocrate, préparation de la session de janvier",
+    "support": {
+     "type": "texte",
+     "reference": "dépêches Maeil Business et Seoul Economic Daily du 24-25 décembre 2026",
+     "disponible_le": "2026-12-25"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée : décision reportée au 28 décembre, scénarios concurrents explicitement tenus",
+    "contredirait": "des conduites identiques quelle que soit l'issue, ou une issue déjà connue des acteurs"
+   },
+   "option": {
+    "acteur": "PPP",
+    "avant": "maintenir le filibuster sur les huit textes",
+    "apres": "réduire le nombre de textes visés pour permettre un passage en bloc le 29"
+   },
+   "a6": "INC@13 : CTR@13 → (la règle des 24 heures est une contrainte active, pas une indétermination) ; EME@13 → (aucune mobilisation auto-organisée observée)"
+  },
+  {
+   "carte": "HIE",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Le Parti démocrate, majoritaire, fixe l'ordre du jour des séances plénières (22 et 29 décembre) et a fait adopter le Corporate Restructuring Promotion Act le 23 décembre avec 172 voix contre 2 abstentions, le PPP ne participant pas au vote ; le chef de file Han Byeong-do conduit la stratégie de passage.",
+   "objet": "préséance du Parti démocrate dans l'ordre du jour parlementaire",
+   "source": "The Asia Business Daily (2026-12-23) ; Korea Herald (2026-12-13)",
+   "source_url": "https://asiae.co.kr/en/article/2026122315531286798",
+   "date_consultation": "2026-12-25",
+   "classe_source": "contemporain",
+   "contre_observation": "Le PPP conserve un pouvoir de blocage effectif par le filibuster, ce qui limite la préséance démocrate à l'ordre du jour sans garantir l'adoption.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "The Asia Business Daily et Korea Herald sont deux rédactions distinctes"
+   },
+   "passage": [
+    {
+     "localisation": "The Asia Business Daily, §2",
+     "relation": "soutient",
+     "extrait": "An amendment to the Corporate Restructuring Promotion Act ... passed the National Assembly plenary session on the 23rd, led by the Democratic Party of Korea. The National Assembly approved the amendment in a plenary session that day, with 172 votes in favor and two abstentions."
+    },
+    {
+     "localisation": "Korea Herald, §2",
+     "relation": "soutient",
+     "extrait": "The ruling party is seeking to convene plenary sessions on Dec. 22 and Dec. 29 to advance pending legislation."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "le parti majoritaire fixe l'ordre du jour et fait adopter par vote de majorité simple ; l'opposition peut retarder mais pas fixer la date",
+    "support": {
+     "type": "loi",
+     "reference": "Règlement de l'Assemblée nationale de Corée du Sud, fixation de l'ordre du jour par la Conférence des présidents et vote à la majorité simple",
+     "disponible_le": "2026-12-23"
+    },
+    "attendu": "un arbitrage du parti majoritaire effectivement suivi : ordre du jour imposé, texte adopté malgré l'opposition",
+    "contredirait": "un arbitrage ignoré sans conséquence, ou un ordre circulaire où l'opposition fixe l'ordre du jour"
+   },
+   "option": {
+    "acteur": "Parti démocrate",
+    "avant": "négocier l'ordre du jour avec le PPP",
+    "apres": "inscrire unilatéralement les sunset bills à la séance du 29 décembre"
+   },
+   "a6": "HIE@5 : CTR@5 → (le budget et la capacité bornent l'action, ils ne créent pas de rang) ; PRO@5 → (le rapport de forces électoral est une grandeur, pas une préséance) ; REC@5 → (aucune règle de réciprocité observée) ; RES@5 → (aucun alignement de rythmes observé) ; RSN@5 → (aucune règle d'appartenance collective observée)"
+  }
+ ],
+ "liaisons": [
+  "CTR@13 appui POL@13",
+  "POL@13 renforcement CTR@13",
+  "INC@13 tension CTR@13"
+ ],
+ "preuves_liaisons": [
+  "Le filibuster du PPP (POL@13) active la règle des 24 heures (CTR@13) qui limite à un texte par jour : [2] « A filibuster can be ended by a vote only after 24 hours have passed ».",
+  "Le clivage des deux camps (POL@13) rend la contrainte procédurale (CTR@13) d'autant plus bloquante : [3] « le PPP a annoncé son intention de recourir au filibuster, indépendamment de sa position sur les mesures proposées ».",
+  "L'issue non tranchée de la réunion du PPP du 28 décembre (INC@13) conditionne l'effet de la contrainte des 24 heures (CTR@13) : [4] « If it reduces the number of bills targeted for filibusters, a path opens to passing them all at once; if it maintains its position, most will be pushed into the new y"
+ ],
+ "questions": [
+  {
+   "question": "Le PPP réduit-il, lors de sa réunion du 28 décembre 2026, le nombre de textes visés par le filibuster, permettant un vote en bloc le 29 décembre ?",
+   "si_oui": "CTR@13",
+   "si_non": "INC@13",
+   "resolution": "compte rendu de la réunion des députés du PPP du 28 décembre 2026 et ordre du jour de la séance plénière du 29 décembre, rapportés par Yonhap ou Korea Herald",
+   "justification": {
+    "oui": "un accord du PPP lève la contrainte des 24 heures et ouvre la voie au passage simultané des huit textes",
+    "non": "le maintien du filibuster confirme que l'issue reste indéterminée et que les textes seront reportés en janvier"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "La séance plénière du 29 décembre 2026 est-elle effectivement tenue et un vote de clôture du filibuster est-il obtenu avant le 31 décembre ?",
+   "si_oui": "CTR@13",
+   "si_non": "indetermine",
+   "resolution": "registre des séances plénières de l'Assemblée nationale (likms.assembly.go.kr) et dépêches du 29-31 décembre 2026",
+   "justification": {
+    "oui": "un vote de clôture obtenu confirme que la contrainte des 24 heures a été activée puis levée, avec le nombre de textes adoptés",
+    "non": "l'absence de vote de clôture ne désigne aucune carte de l'état et laisse l'issue indéterminée"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "PER@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "COM@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "PER@13": "non_cherchee",
+  "COM@5": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-25 | 7 jours] CONTRAINTE@13[f] + POLARITÉ@13[f] + INCERTITUDE@13[f] + HIÉRARCHIE@5[f]",
+ "disponible_le": "2026-12-25",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@13"
+   ],
+   "requete": "séances plénières du National Assembly fin décembre 2026 ordre du jour 29 décembre",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@13"
+   ],
+   "requete": "filibuster PPP décembre 2026 projets de loi en attente durée",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@13"
+   ],
+   "requete": "boycott PPP impeachment président Cour suprême décembre 2026 séances plénières",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@13"
+   ],
+   "requete": "incertitude calendrier législatif coréen fin décembre 2026 séance annulée ou reportée",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "Parti démocrate majorité sièges National Assembly 2026 capacité faire adopter lois seul",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "COM@5"
+   ],
+   "requete": "accord interpartis projets de loi décembre 2026 PPP démocrate coopération",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@13",
+    "CTR@13"
+   ],
+   "requete": "séance plénière 29 décembre 2026 tenue ou bloquée par filibuster nombre de lois adoptées",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@13",
+    "INC@13"
+   ],
+   "requete": "polarisation PPP démocrate décembre 2026 effet sur adoption projets de loi plénière",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@5",
+    "COM@5"
+   ],
+   "requete": "adoption lois par vote de majorité simple sans accord PPP Corée 2026",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PER@13"
+   ],
+   "requete": "séance plénière 29 décembre 2026 annulée reportée ou ajournée faute de quorum",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@13"
+   ],
+   "requete": "filibuster prolongé au-delà du 31 décembre 2026 empêchant vote projets de loi",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@13"
+   ],
+   "requete": "moins de 20 projets de loi adoptés plénière décembre 2026 Corée",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@13 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si au moins 20 projets de loi distincts (법률안) sont adoptés en séance plénière entre le 26 et le 31 décembre 2026 inclus (heure coréenne), selon les registres officiels de l'Assemblée nationale.",
+   "source_resolution": {
+    "emetteur": "Assemblée nationale de Corée du Sud (의안정보시스템, likms.assembly.go.kr)",
+    "document": "Registre des projets de loi avec date de décision plénière et résultat (원안가결/수정가결)",
+    "regle_ambiguite": "Compter un texte de substitution une seule fois ; exclure les propositions abandonnées en sa faveur, budgets, motions et résolutions ; en cas d'indisponibilité, recourir aux comptes rendus officiels de plénière ou à des sources crédibles."
+   },
+   "vue_exterieure": {
+    "frequence": 0.05,
+    "classe_de_reference": "projets de loi (법률안) distincts adoptés en séance plénière (본회의 가결) par l'Assemblée nationale de Corée du Sud",
+    "source": "의안정보시스템 (système d'information sur les projets de loi de l'Assemblée nationale) et poliwiki.kr/votes ; données de presse [R1], [R2]",
+    "periode": "2019-2026",
+    "disponible_le": "2026-12-24",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Les questions résolues [M1]-[M5] portent sur des événements législatifs distincts (première lecture, session argentine, etc.) et ne constituent pas une base comparable ; moins de 5 questions pertinentes.",
+    "ecart_critere": "Identique : la classe compte les projets de loi distincts adoptés en plénière, exactement le critère de résolution (원안가결 ou 수정가결, hors budgets, motions et résolutions)."
+   },
+   "programmation": {
+    "qui": "Le Parti démocrate (chef de file parlementaire Han Byeong-do), majoritaire, qui fixe l'ordre du jour des séances plénières ; le PPP peut retarder par filibuster mais pas fixer la date.",
+    "engagement": "Déclaration publique du 17 décembre 2026 annonçant des séances plénières les 22 et 29 décembre pour traiter les sunset bills et mesures urgentes ; la séance du 29 décembre tombe dans la fenêtre du 26-31 décembre."
+   }
+  }
+ ],
+ "_reparations": [
+  "CTR@13 : F → f (CTR@13 : voisines non passées dans la ligne A6 ['HIÉRARCHIE', 'INCERTITUDE', 'POLARITÉ', 'SEUIL', 'TRACE·MÉMOIRE'])",
+  "POL@13 : F → f (POL@13 : voisines non passées dans la ligne A6 ['CONTRAINTE', 'SEUIL'])",
+  "liaison retirée, type incompatible avec ses strates : HIE@5 appui CTR@13",
+  "rejet ajouté pour PER@13 (candidate sans motif)",
+  "rejet ajouté pour COM@5 (candidate sans motif)"
+ ],
+ "programme": [
+  {
+   "instruction": "bloque",
+   "de": "CTR@13",
+   "extrait": "With the PPP expected to continue the filibuster through the night of Dec. 31, the final day of the year, bills on people's livelihoods and the economy other than sunset extension measures are likely to be pushed into next year one after another.",
+   "source": "https://en.sedaily.com/politics/2026/12/23/all-109-ppp-lawmakers-to-join-marathon-filibuster"
+  },
+  {
+   "instruction": "bloque",
+   "de": "POL@13",
+   "extrait": "The People Power Party is launching an \"all-member filibuster\" against bills tabled at the National Assembly's plenary session, with every one of its lawmakers taking part.",
+   "source": "https://en.sedaily.com/politics/2026/12/23/all-109-ppp-lawmakers-to-join-marathon-filibuster"
+  },
+  {
+   "instruction": "bloque",
+   "de": "INC@13",
+   "extrait": "The PPP's filibuster plan makes disruptions to year-end legislation unavoidable.",
+   "source": "https://en.sedaily.com/politics/2026/12/23/all-109-ppp-lawmakers-to-join-marathon-filibuster"
+  }
+ ]
+}
