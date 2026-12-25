@@ -1,0 +1,164 @@
+{
+ "candidats": [
+  "POL@13",
+  "CTR@13",
+  "INC@13",
+  "COM@5"
+ ],
+ "contre_candidate": [
+  "INC@13",
+  "COM@5"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "POL@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "COM@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "",
+ "disponible_le": "2026-12-25",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@13"
+   ],
+   "requete": "Serbia presidential election 2026 boycott SNS turnout mobilization",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@13",
+    "CTR@13"
+   ],
+   "requete": "Serbia 2026 presidential election boycott effect on turnout versus legal constraints",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@13"
+   ],
+   "requete": "Serbia presidential election 2026 opposition participation versus boycott turnout",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@13"
+   ],
+   "requete": "Serbia electoral law voter register 6,448,062 polling stations 2026",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@13",
+    "INC@13"
+   ],
+   "requete": "Serbia 2026 election legal constraints versus uncertainty turnout",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@13"
+   ],
+   "requete": "Serbia election law constraints limiting turnout 2026",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@13"
+   ],
+   "requete": "Serbia 2026 presidential election uncertainty turnout polls",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@13",
+    "POL@13"
+   ],
+   "requete": "Serbia 2026 election uncertainty versus polarization turnout",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@13"
+   ],
+   "requete": "Serbia 2026 election uncertainty resolved turnout",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "COM@5"
+   ],
+   "requete": "Serbia 2026 presidential election civil society mobilization turnout",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "COM@5",
+    "POL@13"
+   ],
+   "requete": "Serbia 2026 election community mobilization versus polarization turnout",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "COM@5"
+   ],
+   "requete": "Serbia 2026 election community mobilization failure turnout",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@13 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si le taux de participation publié par la RIK dans sa première décision de résultats préliminaires du premier tour du 27 décembre 2026 est strictement supérieur à 55 %",
+   "source_resolution": {
+    "emetteur": "République de Serbie — Commission électorale de la République (RIK)",
+    "document": "première décision formelle de résultats préliminaires du premier tour de l'élection présidentielle du 27 décembre 2026 (à défaut, résultats définitifs du premier tour)",
+    "regle_ambiguite": "utiliser le nombre de votants de la même décision même si la RIK donne un autre chiffre de suffrages exprimés ; si seul le pourcentage est publié, l'utiliser ; ignorer décomptes en direct, estimations de la soirée électorale, révisions ultérieures et second tour"
+   },
+   "vue_exterieure": {
+    "frequence": 0.6666666666666666,
+    "classe_de_reference": "élections présidentielles serbes au premier tour dont le taux de participation officiel (RIK) est strictement supérieur à 55 %",
+    "source": "IFES Election Guide (R1) : premier tour des présidentielles serbes 2012 (57,91 %), 2017 (54,39 %), 2022 (58,4 %)",
+    "periode": "2012-2022",
+    "disponible_le": "2026-12-25",
+    "classe_alternative": null,
+    "motif_sans_alternative": "aucune question résolue comparable n'est fournie ; le registre historique disponible est le même que la classe imposée, qui ne permet qu'un comptage de 3 cas",
+    "ecart_critere": "identique : la classe compte exactement les premiers tours de présidentielles serbes dont la participation officielle dépasse 55 %, ce qui est le critère de résolution"
+   },
+   "programmation": {
+    "qui": "Commission électorale de la République (REC) de Serbie",
+    "engagement": "Calendrier électoral adopté à la 84e session du 26 novembre 2026, fixant le scrutin au 27 décembre 2026 et la décision préliminaire de résultats attendue début janvier 2027"
+   }
+  }
+ ]
+}
