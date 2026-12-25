@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "listes_completes": 0,
  "par_mecanisme": {},
  "temoins": {
@@ -89,6 +89,21 @@
   },
   {
    "jour": "2026-12-13",
+   "id": "theme:competitions-culture:forme",
+   "mecanisme": "attention",
+   "nom": "Forme et blessures",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "If the Israeli invasion of Lebanon continues into 2027, will FIFA suspend Israel from competitions?",
+     "cree": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
    "id": "theme:guerre-levant:recits",
    "mecanisme": "attention",
    "nom": "Récits et opinion",
@@ -99,6 +114,21 @@
      "plateforme": "manifold",
      "titre": "Released private correspondence reveals a huge gap between elite public and private opinion [eigenrobot 2027]",
      "cree": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
+   "id": "theme:competitions-culture:public",
+   "mecanisme": "attention",
+   "nom": "Public et jurys",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "If the Israeli invasion of Lebanon continues into 2027, will FIFA suspend Israel from competitions?",
+     "cree": "2026-12-24"
     }
    ]
   },
@@ -148,7 +178,7 @@
    "mecanisme": "attention",
    "nom": "Fleuves et eau (Mississippi, Colorado)",
    "compartiment": null,
-   "questions": 25,
+   "questions": 28,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -213,7 +243,7 @@
    "mecanisme": "seuil",
    "nom": "Chaleur et évaporation",
    "compartiment": "eau-moyen-orient:chaleur",
-   "questions": 709,
+   "questions": 784,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -333,7 +363,7 @@
    "mecanisme": "seuil",
    "nom": "Stablecoins et monnaies numériques",
    "compartiment": "monnaie-pouvoir:monnaies_numeriques",
-   "questions": 29,
+   "questions": 30,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -358,7 +388,7 @@
    "mecanisme": "seuil",
    "nom": "Salaires et emploi",
    "compartiment": "inflation-mondiale:salaires",
-   "questions": 9,
+   "questions": 13,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -683,7 +713,7 @@
    "mecanisme": "calendrier",
    "nom": "economie_nationale",
    "compartiment": null,
-   "questions": 14,
+   "questions": 17,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -708,7 +738,7 @@
    "mecanisme": "calendrier",
    "nom": "immobilier",
    "compartiment": null,
-   "questions": 14,
+   "questions": 17,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -863,7 +893,7 @@
    "mecanisme": "seuil",
    "nom": "Stablecoins et monnaies numériques",
    "compartiment": "monnaie-pouvoir:monnaies_numeriques",
-   "questions": 28,
+   "questions": 29,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -923,7 +953,7 @@
    "mecanisme": "seuil",
    "nom": "Salaires et emploi",
    "compartiment": "inflation-mondiale:salaires",
-   "questions": 9,
+   "questions": 13,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -1058,7 +1088,7 @@
    "mecanisme": "induction",
    "nom": "Prix à la consommation",
    "compartiment": "inflation-mondiale:prix_conso",
-   "questions": 3,
+   "questions": 5,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -1148,7 +1178,7 @@
    "mecanisme": "attention",
    "nom": "Sociétés et infrastructures exposées",
    "compartiment": null,
-   "questions": 3,
+   "questions": 4,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -1164,46 +1194,6 @@
      "plateforme": "manifold",
      "titre": "Carolina Hurricanes at Pittsburgh Penguins, Dec 29",
      "cree": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "theme:reseaux-sociaux:proprietaires_ligne",
-   "mecanisme": "attention",
-   "nom": "Propriétaires et ligne des plateformes",
-   "compartiment": null,
-   "questions": 8,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Meta revenue in Q4 2026",
-     "cree": "2026-12-17"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "What will Meta Platforms, Inc. (META) hit Week of December 21 2026?",
-     "cree": "2026-12-18"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "Will Meta (META) finish week of December 21 above___?",
-     "cree": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "theme:guerre-levant:recits",
-   "mecanisme": "attention",
-   "nom": "Récits et opinion",
-   "compartiment": null,
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Released private correspondence reveals a huge gap between elite public and private opinion [eigenrobot 2027]",
-     "cree": "2026-12-21"
     }
    ]
   }
