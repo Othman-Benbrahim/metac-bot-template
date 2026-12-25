@@ -21,3 +21,8 @@
 - [wretched-weather-in-us-prompts-holiday-travel-chaos](wretched-weather-in-us-prompts-holiday-travel-chaos.md) (telephone/Qwen3-14B-Q4_0)
 - [hydraulic-system-warning-forces-hong-kong-airlines-sapporo-f](hydraulic-system-warning-forces-hong-kong-airlines-sapporo-f.md) (telephone/Qwen3-14B-Q4_0)
 - [russia-struck-critical-infrastructure-in-ukraines-kramatorsk](russia-struck-critical-infrastructure-in-ukraines-kramatorsk.md) (telephone/Qwen3-14B-Q4_0)
+- [putin-says-christmas-ceasefire-with-ukraine-is-generally-hol](putin-says-christmas-ceasefire-with-ukraine-is-generally-hol.md) (telephone/Qwen3-14B-Q4_0)
+- [russianirish-dual-citizen-sentenced-to-6-years-over-anti-rus](russianirish-dual-citizen-sentenced-to-6-years-over-anti-rus.md) (telephone/Qwen3-14B-Q4_0)
+- [russias-2026-in-photos](russias-2026-in-photos.md) (telephone/Qwen3-14B-Q4_0)
+- [quaids-pakistan-is-shining-pm-shehbaz-pays-tribute-to-countr](quaids-pakistan-is-shining-pm-shehbaz-pays-tribute-to-countr.md) (telephone/Qwen3-14B-Q4_0)
+- [na-senate-opposition-leaders-write-to-adiala-jail-superinten](na-senate-opposition-leaders-write-to-adiala-jail-superinten.md) (telephone/Qwen3-14B-Q4_0)
