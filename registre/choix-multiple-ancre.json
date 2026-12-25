@@ -1,10 +1,10 @@
 {
  "w": 0.15,
  "questions_au_journal": 43,
- "resolues": 17,
- "ecart_moyen": -0.0547,
+ "resolues": 18,
+ "ecart_moyen": -0.0544,
  "e_processus": {
-  "richesse": 1.0631,
+  "richesse": 1.0668,
   "seuil": 20.0,
   "atteint_a": null,
   "trajet": [
@@ -24,7 +24,8 @@
    1.0108,
    1.0392,
    1.0405,
-   1.0631
+   1.0631,
+   1.0668
   ]
  },
  "verdict": "en cours",
@@ -181,6 +182,15 @@
    "p_bot_gagnante": 0.06,
    "p_melange_gagnante": 0.081,
    "ecart": -0.3001
+  },
+  {
+   "question_id": "47198",
+   "titre": "What will be Voyager 1's data-return status as of December 23, 2026?",
+   "n_options": 3,
+   "constatee_le": "2026-12-25T03:41:11+00:00",
+   "p_bot_gagnante": 0.25,
+   "p_melange_gagnante": 0.2625,
+   "ecart": -0.0488
   }
  ],
  "note": "écart = perte(mélange) − perte(bot) sur l'option gagnante ; négatif : le mélange aide"

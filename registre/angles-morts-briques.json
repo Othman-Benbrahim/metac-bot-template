@@ -1,11 +1,11 @@
 {
- "genere_le": "2026-12-24",
- "questions_ouvertes": 151,
+ "genere_le": "2026-12-25",
+ "questions_ouvertes": 147,
  "etats": {
-  "aucune": 122,
+  "aucune": 119,
   "servie": 3,
-  "reconnue depuis la prévision": 25,
-  "reconnue sans servir": 1
+  "reconnue depuis la prévision": 23,
+  "reconnue sans servir": 2
  },
  "reconnues_sans_servir": [
   {
@@ -18,6 +18,17 @@
    "prevue_le": "2026-12-22",
    "version_bot": "0.10.411",
    "url": "https://www.metaculus.com/questions/47051"
+  },
+  {
+   "question_id": "47501",
+   "titre": "How many entries into Romania by Ukrainian citizens will the Romanian Border Police record on December 29, 2026?",
+   "type": "numerique",
+   "briques": [
+    "comptage"
+   ],
+   "prevue_le": "2026-12-25",
+   "version_bot": "0.10.411",
+   "url": "https://www.metaculus.com/questions/47255"
   }
  ],
  "reconnues_depuis_la_prevision": [
@@ -154,28 +165,6 @@
    "url": "https://www.metaculus.com/questions/47069"
   },
   {
-   "question_id": "47324",
-   "titre": "How many HPAI cases in poultry and other captive birds will England have confirmed in the 2026-27 season by 24 December 2026?",
-   "type": "numerique",
-   "briques": [
-    "comptage"
-   ],
-   "prevue_le": "2026-12-14",
-   "version_bot": "0.10.411",
-   "url": "https://www.metaculus.com/questions/47073"
-  },
-  {
-   "question_id": "47331",
-   "titre": "What will be the December 2026 year-on-year change in the Tokyo 23-ward CPI excluding fresh food (\"core\"), as first published on 25 December 2026?",
-   "type": "numerique",
-   "briques": [
-    "indicateur"
-   ],
-   "prevue_le": "2026-12-14",
-   "version_bot": "0.10.411",
-   "url": "https://www.metaculus.com/questions/47080"
-  },
-  {
    "question_id": "47333",
    "titre": "What will the ICE Brent February 2027 futures settlement price be on 24 December 2026?",
    "type": "numerique",
@@ -301,7 +290,7 @@
   {
    "type": "binaire",
    "forme": "autre",
-   "questions": 18,
+   "questions": 17,
    "compartiments": {
     "calendriers-echeances:elections": 1,
     "dirigeants-elus:mandats_succession": 1,
@@ -315,8 +304,23 @@
   },
   {
    "type": "numerique",
-   "forme": "autre",
+   "forme": "prix ou rendement",
    "questions": 14,
+   "compartiments": {
+    "crises-bancaires:marches": 8,
+    "economie-entreprises:finance_entreprise": 8,
+    "crises-bancaires:seuils_de_prix": 8
+   },
+   "exemples": [
+    "What will Moderna's closing stock price be on December 31, 2026?",
+    "What will be the Italian 10Y Bond Yield on December 30, 2026?",
+    "What first round vote share will Radomir Saičić win in the 2026 Serbian presidential election?"
+   ]
+  },
+  {
+   "type": "numerique",
+   "forme": "autre",
+   "questions": 13,
    "compartiments": {
     "dirigeants-elus:executifs": 2,
     "politique-americaine:executif": 2,
@@ -329,33 +333,18 @@
    ]
   },
   {
-   "type": "numerique",
-   "forme": "prix ou rendement",
-   "questions": 14,
-   "compartiments": {
-    "crises-bancaires:seuils_de_prix": 8,
-    "crises-bancaires:marches": 7,
-    "economie-entreprises:finance_entreprise": 7
-   },
-   "exemples": [
-    "What will Moderna's closing stock price be on December 31, 2026?",
-    "What will be the Italian 10Y Bond Yield on December 30, 2026?",
-    "What first round vote share will Radomir Saičić win in the 2026 Serbian presidential election?"
-   ]
-  },
-  {
    "type": "binaire",
    "forme": "publication ou annonce",
-   "questions": 10,
+   "questions": 9,
    "compartiments": {
-    "sciences-techniques:sorties_modeles": 5,
+    "sciences-techniques:sorties_modeles": 4,
     "sciences-techniques:attentes": 3,
     "sciences-techniques:ia": 3
    },
    "exemples": [
     "Will UKMTO report Bab el-Mandeb transits at least 16% below pre-22 July 2026 levels in its late-December 2026 weekly overview?",
-    "Will currency in circulation exceed $2,535 billion in the H.4.1 released December 24, 2026?",
-    "Will SpaceXAI release Grok 4.8 to its public API before December 26, 2026?"
+    "Will SpaceXAI release Grok 4.8 to its public API before December 26, 2026?",
+    "Will Linux Mint 27 \"Adrien\" be released on or before December 25, 2026?"
    ]
   },
   {
@@ -376,22 +365,22 @@
   {
    "type": "binaire",
    "forme": "prix ou rendement",
-   "questions": 6,
+   "questions": 8,
    "compartiments": {
     "crises-bancaires:marches": 3,
-    "crises-bancaires:seuils_de_prix": 3,
-    "economie-entreprises:finance_entreprise": 3
+    "economie-entreprises:finance_entreprise": 3,
+    "crises-bancaires:seuils_de_prix": 2
    },
    "exemples": [
     "Will the NASDAQ close below 22,000 during December 2026?",
-    "Will the S&P 500 close above 7,000 on 24 December 2026 (NYSE/Nasdaq early-close session)?",
-    "Will the US High Yield Option-Adjusted Spread rise during December 2026?"
+    "Will the US High Yield Option-Adjusted Spread rise during December 2026?",
+    "Will Nvidia's market capitalization be higher than Alphabet's at the close of trading on December 31, 2026?"
    ]
   },
   {
    "type": "binaire",
    "forme": "météo",
-   "questions": 6,
+   "questions": 7,
    "compartiments": {
     "climat-extremes:atmosphere": 1,
     "climat-extremes:tendance": 1
@@ -405,16 +394,16 @@
   {
    "type": "numerique",
    "forme": "météo",
-   "questions": 6,
+   "questions": 5,
    "compartiments": {
-    "climat-extremes:atmosphere": 3,
-    "climat-extremes:tendance": 3,
+    "climat-extremes:atmosphere": 2,
+    "climat-extremes:tendance": 2,
     "dirigeants-elus:diplomatie_personnelle": 1
    },
    "exemples": [
     "What will be the lowest temperature at Summit, Greenland during December 2026?",
     "What percentage of the contiguous United States will have snow cover on Christmas Day 2026?",
-    "What will be the highest temperature reported at Tocumen Airport (MPTO), Panama City, in METAR/SPECI observations from 05:00 to 23:59 UTC on 24 December 2026?"
+    "What percent of the 1991–2020 median will Upper Colorado River Basin snowpack be on December 25, 2026?"
    ]
   },
   {
@@ -445,6 +434,21 @@
     "Will Moderna and Merck's FDA application for intismeran autogene for melanoma be submitted before 2027?",
     "Will the SEC publicly consider requiring filers to use the term \"super intelligence\" before January 7, 2027?",
     "Will the Ninth Circuit issue its decision in xAI's appeal challenging California's AB 2013 (generative-AI training-data transparency law) before January 8, 2027?"
+   ]
+  },
+  {
+   "type": "binaire",
+   "forme": "élection, vote, sondage",
+   "questions": 4,
+   "compartiments": {
+    "calendriers-echeances:elections": 3,
+    "dirigeants-elus:popularite": 1,
+    "humain:opinion_publique": 1
+   },
+   "exemples": [
+    "Will the median of AfD's most recent 5 national polls in the INSA Sonntagsfrage be at least 29% on December 29, 2026?",
+    "Will the French Parliament pass the 2027 national budget by vote before 2027?",
+    "Will the Kuomintang's nominee for Speaker of the Taipei City Council receive at least 32 votes in the first round of voting on December 25, 2026?"
    ]
   },
   {
@@ -493,21 +497,6 @@
    ]
   },
   {
-   "type": "binaire",
-   "forme": "élection, vote, sondage",
-   "questions": 3,
-   "compartiments": {
-    "calendriers-echeances:elections": 3,
-    "dirigeants-elus:popularite": 1,
-    "humain:opinion_publique": 1
-   },
-   "exemples": [
-    "Will the median of AfD's most recent 5 national polls in the INSA Sonntagsfrage be at least 29% on December 29, 2026?",
-    "Will the French Parliament pass the 2027 national budget by vote before 2027?",
-    "Will the Kuomintang's nominee for Speaker of the Taipei City Council receive at least 32 votes in the first round of voting on December 25, 2026?"
-   ]
-  },
-  {
    "type": "numerique",
    "forme": "économie, indicateur",
    "questions": 3,
@@ -520,20 +509,6 @@
     "What will the average interest rate on the US federal government's total debt be at the end of these fiscal years? (FY 2028 (ending Sep 30, 2028))",
     "What will be the average US 30-year Fixed-Rate Mortgage on December 31, 2026?",
     "What will be the weekly overall influenza hospital admission rate in England for week commencing December 21, 2026?"
-   ]
-  },
-  {
-   "type": "binaire",
-   "forme": "accord, rencontre, diplomatie",
-   "questions": 2,
-   "compartiments": {
-    "union-europeenne:budget": 1,
-    "union-europeenne:institutions": 1,
-    "iran-nucleaire:negociations": 1
-   },
-   "exemples": [
-    "Will the European Council reach a political agreement on the overall 2028-2034 Multiannual Financial Framework before January 1, 2027?",
-    "Will the US and China extend their trade truce before 2027?"
    ]
   },
   {
@@ -565,13 +540,15 @@
    ]
   },
   {
-   "type": "choix_multiple",
-   "forme": "prix ou rendement",
-   "questions": 2,
-   "compartiments": {},
+   "type": "binaire",
+   "forme": "accord, rencontre, diplomatie",
+   "questions": 1,
+   "compartiments": {
+    "union-europeenne:budget": 1,
+    "union-europeenne:institutions": 1
+   },
    "exemples": [
-    "What will be Voyager 1's data-return status as of December 23, 2026?",
-    "In which price range will the ICE EUA December 2027 futures settle on 24 December 2026?"
+    "Will the European Council reach a political agreement on the overall 2028-2034 Multiannual Financial Framework before January 1, 2027?"
    ]
   },
   {
