@@ -1,0 +1,18 @@
+# Briefs du 2026-12-25
+
+- [le-president-iranien-rejette-les-accusations-de-cyberattaque](le-president-iranien-rejette-les-accusations-de-cyberattaque.md) (mistral/mistral-small-latest)
+- [cessez-le-feu-de-noel-en-ukraine-treve-fragile-maintenue-mal](cessez-le-feu-de-noel-en-ukraine-treve-fragile-maintenue-mal.md) (mistral/mistral-small-latest)
+- [un-calendrier-viral-moque-les-treves-ponctuelles-entre-russi](un-calendrier-viral-moque-les-treves-ponctuelles-entre-russi.md) (mistral/mistral-small-latest)
+- [le-gilgit-baltistan-lance-un-programme-d-assurance-sante-pou](le-gilgit-baltistan-lance-un-programme-d-assurance-sante-pou.md) (mistral/mistral-small-latest)
+- [cinq-morts-dans-un-incident-impliquant-une-milice-en-irak-l](cinq-morts-dans-un-incident-impliquant-une-milice-en-irak-l.md) (mistral/mistral-small-latest)
+- [intemperies-meurtrieres-attribuees-a-el-nino-en-amerique-lat](intemperies-meurtrieres-attribuees-a-el-nino-en-amerique-lat.md) (gemini/gemini-flash-latest)
+- [trump-espere-le-respect-dun-cessez-le-feu-entre-la-russie-et](trump-espere-le-respect-dun-cessez-le-feu-entre-la-russie-et.md) (mistral/mistral-small-latest)
+- [indictement-de-plus-de-50-anciens-hauts-responsables-libanai](indictement-de-plus-de-50-anciens-hauts-responsables-libanai.md) (mistral/mistral-small-latest)
+- [le-pentagone-fait-appel-au-secteur-prive-pour-renforcer-ses](le-pentagone-fait-appel-au-secteur-prive-pour-renforcer-ses.md) (mistral/mistral-small-latest)
+- [royaume-uni-ne-commente-pas-les-projets-estoniens-d-utilisat](royaume-uni-ne-commente-pas-les-projets-estoniens-d-utilisat.md) (mistral/mistral-small-latest)
+- [election-presidentielle-2027-un-guide-pratique-pour-les-repa](election-presidentielle-2027-un-guide-pratique-pour-les-repa.md) (mistral/mistral-small-latest)
+- [kicillof-et-milei-a-egalite-statistique-pour-2027-selon-un-s](kicillof-et-milei-a-egalite-statistique-pour-2027-selon-un-s.md) (mistral/mistral-small-latest)
+- [l-atlantic-council-met-en-avant-ses-realisations-majeures-de](l-atlantic-council-met-en-avant-ses-realisations-majeures-de.md) (mistral/mistral-small-latest)
+- [commandement-militaire-en-libye-orientale-transfere-au-fils](commandement-militaire-en-libye-orientale-transfere-au-fils.md) (mistral/mistral-small-latest)
+- [hezbollah-suspend-ses-manifestations-pour-noel-le-premier-mi](hezbollah-suspend-ses-manifestations-pour-noel-le-premier-mi.md) (mistral/mistral-small-latest)
+- [des-senateurs-americains-demandent-a-gadi-eisenkot-douvrir-d](des-senateurs-americains-demandent-a-gadi-eisenkot-douvrir-d.md) (mistral/mistral-small-latest)
