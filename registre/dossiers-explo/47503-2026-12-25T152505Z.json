@@ -1,0 +1,261 @@
+{
+ "candidats": [
+  "CTR@6",
+  "CRO@6",
+  "EME@6",
+  "INC@6"
+ ],
+ "contre_candidate": [
+  "INC@6"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "La CBRT maintient son taux directeur à 36 % avec un corridor asymétrique 34,5–39 % et suspend le financement au taux directeur depuis le 27 novembre, portant effectivement le coût du financement à 39 % ; le gouverneur indique que les ajustements annoncés des prix administrés sont intégrés aux prévisions.",
+   "objet": "conditions de financement et prix administrés en Turquie",
+   "source": "BBVA Research, Policy Pulse Monetary Policy Dec26 (2026-12-10) ; TCMB, discours du gouverneur au briefing Inflation Report 2026-IV (2026-11-12)",
+   "source_url": "https://bbvaresearch.com/wp-content/uploads/2026/12/Policy_Pulse_MonetaryPolicy_Dec26-2.pdf",
+   "date_consultation": "2026-12-25",
+   "classe_source": "contemporain",
+   "contre_observation": "La CBRT annonce que la composition de son financement pourrait se normaliser avant la reprise des baisses de taux, ce qui desserrerait le plafond effectif de 39 %.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "une note de recherche privée (BBVA) et un discours officiel de la banque centrale : deux producteurs distincts, aucun ne reprenant l'autre"
+   },
+   "passage": [
+    {
+     "localisation": "Policy Pulse, §1",
+     "relation": "soutient",
+     "extrait": "the CBRT suspended funding at the policy rate as of November 27, effectively raising the cost of funding to 39%"
+    },
+    {
+     "localisation": "discours du gouverneur, §prévisions",
+     "relation": "soutient",
+     "extrait": "the announced adjustments regarding administered prices have been reflected in the forecasts"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un plafond de taux et des prix administrés retirent des options de financement et de tarification aux acteurs",
+    "support": {
+     "type": "donnee",
+     "reference": "décision du comité de politique monétaire de la CBRT du 10 décembre 2026 (taux 36 %, corridor 34,5–39 %)",
+     "disponible_le": "2026-12-10"
+    },
+    "attendu": "les acteurs réorientent leurs financements et leurs prix vers les marges encore accessibles",
+    "contredirait": "un plafond non contraignant, sans effet sur le coût effectif du financement"
+   },
+   "option": {
+    "acteur": "banques et entreprises turques",
+    "avant": "se financer au taux directeur de 36 %",
+    "apres": "se financer au plus près de 39 % ou réduire leurs positions"
+   },
+   "a6": "CTR@6 : HIE → (le corridor de taux borne le coût, il ne crée pas de rang entre créanciers) ; INC → (le plafond réduit l'éventail des financements, il n'ajoute pas d'aléa) ; POL → (aucun positionnement opposé agrégé n'est établi) ; SEU → (aucun franchissement irréversible observé) ; TRC → (la décision est une règle active, pas un précédent hérité)"
+  },
+  {
+   "carte": "INC",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "La CBRT maintient une stance prudente en pointant des risques haussiers liés aux prix élevés de l'énergie et à l'incertitude des marchés financiers mondiaux, tandis que BBVA maintient un scénario de base « contrôlé » avec des prévisions de fin 2027 dans le haut de la fourchette 25–30 % et des risques orientés à la hausse.",
+   "objet": "perspectives d'inflation turque fin 2026–2027",
+   "source": "BBVA Research, Policy Pulse Monetary Policy Dec26 (2026-12-10) ; BBVA Research, Türkiye Economic Outlook December 2026 (2026-12-02)",
+   "source_url": "https://bbvaresearch.com/wp-content/uploads/2026/12/Policy_Pulse_MonetaryPolicy_Dec26-2.pdf",
+   "date_consultation": "2026-12-25",
+   "classe_source": "contemporain",
+   "contre_observation": "La CBRT affirme que la tendance sous-jacente de l'inflation continue de décélérer et que la faiblesse de la demande intérieure limite l'inflation sous-jacente, ce qui réduit l'éventail des issues.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "unique",
+   "passage": [
+    {
+     "localisation": "Policy Pulse, §2",
+     "relation": "soutient",
+     "extrait": "elevated energy prices, uncertainty surrounding early-year price and wage adjustments, potential volatility in food inflation and unanchored inflation expectations keep risks tilted to the upside"
+    },
+    {
+     "localisation": "Economic Outlook, §1",
+     "relation": "soutient",
+     "extrait": "We keep our baseline of a controlled scenario with high real interest rates"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs trajectoires d'inflation restent possibles et cette indétermination organise les conduites (prudence, couverture, scénarios concurrents)",
+    "support": {
+     "type": "texte",
+     "reference": "BBVA Research, Türkiye Economic Outlook December 2026, scénario de base contrôlé et risques haussiers",
+     "disponible_le": "2026-12-02"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée : prudence, couverture, scénarios concurrents tenus",
+    "contredirait": "des conduites identiques quelle que soit l'issue, ou une issue déjà connue des acteurs"
+   },
+   "option": {
+    "acteur": "CBRT et analystes de marché",
+    "avant": "calibrer la politique sur une trajectoire unique",
+    "apres": "maintenir une stance prudente et des scénarios concurrents"
+   },
+   "a6": "INC@6 : CTR → (le plafond de taux borne les options, il ne crée pas l'indétermination) ; EME → (aucune régularité collective apparue sans prescription n'est observée)"
+  }
+ ],
+ "liaisons": [
+  "CTR@6 appui INC@6"
+ ],
+ "preuves_liaisons": [
+  "Le 10 décembre 2026, la CBRT suspend le financement au taux directeur (coût effectif 39 %) tout en maintenant une stance prudente face aux risques haussiers liés à l'énergie et à l'incertitude mondiale : le plafond de taux est l'instrument par lequel l'indétermination organise la conduite."
+ ],
+ "questions": [
+  {
+   "question": "La CBRT a-t-elle normalisé la composition de son financement (retour au financement au taux directeur de 36 %) avant la publication des données de décembre 2026 le 4 janvier 2027 ?",
+   "si_oui": "CTR@6",
+   "si_non": "indetermine",
+   "resolution": "communiqués de la CBRT et notes de politique monétaire (BBVA Policy Pulse) entre le 10 décembre 2026 et le 4 janvier 2027",
+   "justification": {
+    "oui": "un retour au financement au taux directeur lèverait le plafond effectif de 39 %, montrant que la contrainte était active et levée",
+    "non": "le maintien du plafond ne tranche pas à lui seul la lecture"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Les prévisions de décembre 2026 des participants de marché pour l'inflation de fin 2026 se sont-elles révisées à la baisse sous 29,5 % (prévision CBRT) ?",
+   "si_oui": "INC@6",
+   "si_non": "indetermine",
+   "resolution": "enquête de la CBRT auprès des participants de marché, décembre 2026",
+   "justification": {
+    "oui": "une révision à la baisse des attentes montrerait que l'éventail des issues se resserre autour d'une trajectoire unique",
+    "non": "le maintien d'attentes dispersées ne tranche pas"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "CRO@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "EME@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-25 | 10 jours] CONTRAINTE@6[f] + INCERTITUDE@6[f]",
+ "disponible_le": "2026-12-25",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Turkey December 2026 core CPI monthly change seasonal clothing discounts rent services lira depreciation",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Turkey core inflation monthly momentum seasonally adjusted November 2026 CBRT trend indicators",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "Turkey December 2026 year-end price adjustments administered prices wage indexation inflation",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Turkey December 2026 inflation uncertainty lira exchange rate volatility energy prices",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "CRO@6"
+   ],
+   "requete": "Turkey core CPI December monthly change versus seasonally adjusted trend 2026",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "EME@6"
+   ],
+   "requete": "Turkey December inflation seasonal clothing discount versus year-end administered price hikes 2026",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "EME@6"
+   ],
+   "requete": "Turkey core inflation momentum versus one-off year-end adjustments December 2026",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Turkey December 2026 core CPI monthly change above 0.65 percent base effect annual rise",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Turkey core inflation reacceleration December 2026 CBRT demand weakness slowing trend",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Turkey December 2026 inflation surprise upside risk energy war prices expectations",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "OUI si le taux annuel de l'indicateur C de décembre 2026, tel que publié pour la première fois par TURKSTAT le 4 janvier 2027, est strictement supérieur à 27,95 %.",
+   "source_resolution": {
+    "emetteur": "TURKSTAT (Turkish Statistical Institute)",
+    "document": "Bulletin de l'IPC de décembre 2026, tableau des agrégats spéciaux C, publié le 4 janvier 2027 (repris par TRBase et le rapport TCMB « December Price Developments »)",
+    "regle_ambiguite": "En cas de divergence, la valeur du communiqué de TURKSTAT prévaut ; les révisions ultérieures sont ignorées ; si la publication est retardée, la question se résout à la publication du chiffre."
+   },
+   "vue_exterieure": {
+    "frequence": 0.2727272727272727,
+    "classe_de_reference": "Mois de décembre (publications TURKSTAT de décembre) où l'inflation annuelle de l'indicateur C (IPC hors énergie, alimentation et boissons non alcoolisées, boissons alcoolisées, tabac et or) est strictement supérieure à 27,95 %",
+    "source": "Série TURKSTAT de l'indicateur C (agrégat spécial C, base 2025=100 à partir de 2026, historique recalculé COICOP 2018), reprise par TRBase [R1] et les rapports TCMB « Price Developments » de décembre [R2]",
+    "periode": "2005-2026",
+    "disponible_le": "2026-12-25",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine n'est fournie ; la classe imposée est directement comptable sur la série historique de l'indicateur C.",
+    "ecart_critere": "Identique : la classe compte exactement les mois de décembre où l'indicateur C dépasse 27,95 %, ce qui est le critère de résolution ; seule la fenêtre de 10 jours est réduite à la publication unique du 4 janvier 2027."
+   },
+   "programmation": {
+    "qui": "TURKSTAT (calendrier de publication officiel)",
+    "engagement": "communiqué de novembre 2026 annonçant la publication des données de décembre 2026 le 4 janvier 2027"
+   }
+  }
+ ]
+}
