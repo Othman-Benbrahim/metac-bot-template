@@ -16,3 +16,8 @@
 - [commandement-militaire-en-libye-orientale-transfere-au-fils](commandement-militaire-en-libye-orientale-transfere-au-fils.md) (mistral/mistral-small-latest)
 - [hezbollah-suspend-ses-manifestations-pour-noel-le-premier-mi](hezbollah-suspend-ses-manifestations-pour-noel-le-premier-mi.md) (mistral/mistral-small-latest)
 - [des-senateurs-americains-demandent-a-gadi-eisenkot-douvrir-d](des-senateurs-americains-demandent-a-gadi-eisenkot-douvrir-d.md) (mistral/mistral-small-latest)
+- [report-says-strikes-target-kataeb-hezbollah-stronghold-in-ir](report-says-strikes-target-kataeb-hezbollah-stronghold-in-ir.md) (telephone/Qwen3-14B-Q4_0)
+- [trump-says-hell-sign-sweeping-chip-bills-as-china-vows-resol](trump-says-hell-sign-sweeping-chip-bills-as-china-vows-resol.md) (telephone/Qwen3-14B-Q4_0)
+- [wretched-weather-in-us-prompts-holiday-travel-chaos](wretched-weather-in-us-prompts-holiday-travel-chaos.md) (telephone/Qwen3-14B-Q4_0)
+- [hydraulic-system-warning-forces-hong-kong-airlines-sapporo-f](hydraulic-system-warning-forces-hong-kong-airlines-sapporo-f.md) (telephone/Qwen3-14B-Q4_0)
+- [russia-struck-critical-infrastructure-in-ukraines-kramatorsk](russia-struck-critical-infrastructure-in-ukraines-kramatorsk.md) (telephone/Qwen3-14B-Q4_0)
