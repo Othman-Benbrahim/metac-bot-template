@@ -31,3 +31,8 @@
 - [lebanon-on-the-brink-on-the-protests-by-hezbollah](lebanon-on-the-brink-on-the-protests-by-hezbollah.md) (telephone/Qwen3-14B-Q4_0)
 - [russia-ukraine-accuse-each-other-of-violating-christmas-ceas](russia-ukraine-accuse-each-other-of-violating-christmas-ceas.md) (telephone/Qwen3-14B-Q4_0)
 - [russia-ukraine-christmas-truce-begins-after-deadly-missile-a](russia-ukraine-christmas-truce-begins-after-deadly-missile-a.md) (telephone/Qwen3-14B-Q4_0)
+- [death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino](death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino.md) (telephone/Qwen3-14B-Q4_0)
+- [two-attacks-by-ukrainian-army-recorded-in-dpr-during-christm](two-attacks-by-ukrainian-army-recorded-in-dpr-during-christm.md) (telephone/Qwen3-14B-Q4_0)
+- [if-territorial-issues-in-ukraine-are-to-be-resolved-referend](if-territorial-issues-in-ukraine-are-to-be-resolved-referend.md) (telephone/Qwen3-14B-Q4_0)
+- [at-least-three-people-killed-in-airstrike-on-central-iraq-ne](at-least-three-people-killed-in-airstrike-on-central-iraq-ne.md) (telephone/Qwen3-14B-Q4_0)
+- [tehran-to-break-through-naval-blockade-in-coming-days-or-wee](tehran-to-break-through-naval-blockade-in-coming-days-or-wee.md) (telephone/Qwen3-14B-Q4_0)
