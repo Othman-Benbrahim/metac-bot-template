@@ -1,0 +1,228 @@
+{
+ "candidats": [
+  "PER@5",
+  "CTR@5",
+  "TRC@5",
+  "INC@7"
+ ],
+ "contre_candidate": [
+  "INC@7",
+  "CTR@5"
+ ],
+ "mots": [
+  {
+   "carte": "PER",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Le calendrier de fin d'année structure les mouvements transfrontaliers et la publication quotidienne des bulletins : le 29.12.2024, 168 800 personnes ont franchi la frontière ; le 25.12.2026, 68 000 personnes, « significantly less than in previous days » ; les pics sont annoncés les 22 et 27 décembre et le 3 janvier, les creux les 24, 25 et 26 décembre.",
+   "objet": "trafic transfrontalier roumain en fin d'année",
+   "source": "Poliția de Frontieră Română, « Rezultate înregistrate la frontieră în ultimele 24 de ore » (2024-12-30) ; UNN, « Passenger traffic at the border decreased significantly on Christmas » (2026-12-14) ; nakordoni.eu, « Christmas & New Year 2026-2027: border guide » (2026-12-15)",
+   "source_url": "https://politiadefrontiera.ro/ro/main/i-rezultate-inregistrate-la-frontiera-in-ultimele-24-de-ore-38958.html",
+   "date_consultation": "2026-12-25",
+   "classe_source": "contemporain",
+   "contre_observation": "Le 23.12.2026, le trafic total n'est que de 72 800 personnes, contre 168 800 le 29.12.2024 : l'amplitude du cycle varie fortement d'une année à l'autre.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un bulletin officiel de la Police de frontière, un média ukrainien et un guide de files d'attente : trois producteurs distincts, aucun ne reprenant l'autre."
+   },
+   "passage": [
+    {
+     "localisation": "bulletin 2024-12-30, §1",
+     "relation": "soutient",
+     "extrait": "În data de 29.12.2024, polițiștii de frontieră ... peste 168.800 de persoane"
+    },
+    {
+     "localisation": "UNN 2026-12-14",
+     "relation": "soutient",
+     "extrait": "On Christmas Day, 68,000 people crossed the border on December 25, which is significantly less than in previous days"
+    },
+    {
+     "localisation": "nakordoni.eu 2026-12-15, tableau UA-RO",
+     "relation": "soutient",
+     "extrait": "busiest: 22 December, 27 December, 3 January; calmest: 24 December, 25 December, 26 December"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un forçage calendaire (Noël, Nouvel An, jours ouvrés) impose un cycle annuel de pics et de creux du trafic transfrontalier et de la publication des bulletins",
+    "support": {
+     "type": "donnee",
+     "reference": "série des bulletins quotidiens de la Poliția de Frontieră Română, décembre 2024 et décembre 2026",
+     "disponible_le": "2026-12-24"
+    },
+    "attendu": "au moins deux retours datés du même état (pic avant Noël, creux les 24-26, reprise après) à intervalle comparable",
+    "contredirait": "un épisode unique, ou des retours sans régularité calendaire"
+   },
+   "option": {
+    "acteur": "Poliția de Frontieră Română",
+    "avant": "planifier le personnel selon un trafic de semaine ordinaire",
+    "apres": "renforcer les points de passage avant Noël et le Nouvel An (personnel supplémentaire, PTF Foeni non-stop)"
+   },
+   "a6": "PER@5 : RCS → (aucune récursivité : l'indicateur publié ne réoriente pas l'activité vers lui-même) ; RSN → (aucune synchronisation par couplage de rythmes propres n'est observée) ; TRC → (le cycle est un forçage calendaire, non un résidu du passé qui orienterait les conduites)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Le bulletin de la Poliția de Frontieră couvrant le 29.12.2026 (publié le 30.12.2026) rapporte-t-il un cumul des entrées de citoyens ukrainiens supérieur d'au moins 7 801 au cumul du 28.12.2026 ?",
+   "si_oui": "PER@5",
+   "si_non": "indetermine",
+   "resolution": "différence entre les cumuls « Ukrainian citizens entered Romania until 28.12.2026 » et « until 29.12.2026 » dans les bulletins quotidiens de politiadefrontiera.ro couvrant ces deux dates",
+   "justification": {
+    "oui": "un incrément supérieur à 7 800 le 29 décembre confirme la phase de reprise post-Noël du cycle de fin d'année déjà observé en 2024 et 2025",
+    "non": "un incrément inférieur ou égal à 7 800 indiquerait que la phase de creux se prolonge au-delà du 26 décembre, ce qui ne désigne aucune carte de l'état"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "CTR@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@7": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-25 | 5 jours] PÉRIODICITÉ@5[f]",
+ "disponible_le": "2026-12-25",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@5"
+   ],
+   "requete": "Romanian Border Police daily Ukrainian entries 28-31 December 2023 2024 2025 cumulative increase",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@5",
+    "CTR@5"
+   ],
+   "requete": "Romania Ukrainian entries late December spike versus weekday baseline border police bulletins",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PER@5"
+   ],
+   "requete": "Romania Ukrainian border entries drop after Christmas December 26-29 daily figures",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "Romanian Border Police bulletin publication schedule holidays December 2026 coverage date",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@5",
+    "TRC@5"
+   ],
+   "requete": "Romania Ukrainian cumulative count reporting gap multi-day bulletin December 2026",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "Romanian Border Police delayed or missing daily bulletin December 2026 Ukrainian entries",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@5"
+   ],
+   "requete": "Romania Ukrainian entries December 2026 cumulative total trend 16.6 million",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@5",
+    "PER@5"
+   ],
+   "requete": "Romania Ukrainian entries December 2026 below 2025 level seasonal pattern",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@5"
+   ],
+   "requete": "Romania Ukrainian entries December 2026 decline versus November 2026 daily increase",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@7"
+   ],
+   "requete": "Ukraine war Romania border crossings December 2026 refugee flows forecast",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@7"
+   ],
+   "requete": "Romania temporary protection beneficiaries Ukraine September 2026 increase Eurostat",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@7",
+    "PER@5"
+   ],
+   "requete": "Romania Ukrainian entries December 2026 seasonal versus geopolitical drivers",
+   "executee": true,
+   "date_execution": "2026-12-25"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "PÉRIODICITÉ@5 persiste",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "OUI si cumul(29.12.2026) − cumul(28.12.2026) > 7.800 entrées, d'après le premier bulletin roumain couvrant chaque date.",
+   "source_resolution": {
+    "emetteur": "Poliția de Frontieră Română",
+    "document": "Rezultate înregistrate la frontieră în ultimele 24 de ore (bulletin quotidien, politiadefrontiera.ro)",
+    "regle_ambiguite": "La date de couverture prime en cas de publication différée ; les republications exactes du texte roumain comptent ; si un trou de publication empêche d'isoler le 29.12.2026, la question est annulée ; ne pas répartir un accroissement multi-jours."
+   },
+   "vue_exterieure": {
+    "frequence": 0.5,
+    "classe_de_reference": "entrées en Roumanie de citoyens ukrainiens enregistrées par la Police de Frontière roumaine, comptées comme accroissement du cumul national entre deux dates calendaires roumaines consécutives",
+    "source": "communiqués « Rezultate înregistrate la frontieră în ultimele 24 de ore » de politiadefrontiera.ro (série décembre 2025 et décembre 2026)",
+    "periode": "2025-2026",
+    "disponible_le": "2026-12-25",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune autre classe de référence ne compte le même événement (entrées journalières de citoyens ukrainiens) sur une fenêtre comparable ; les questions résolues voisines sont absentes.",
+    "ecart_critere": "Identique : la classe compte exactement l'accroissement du cumul national entre deux dates calendaires roumaines consécutives, ce qui est le critère de résolution."
+   },
+   "programmation": {
+    "qui": "Le calendrier des fêtes de fin d'année (Noël le 25 décembre, Nouvel An) et les jours ouvrés de la semaine, qui structurent les déplacements transfrontaliers et la publication quotidienne des bulletins de la Police de frontière roumaine.",
+    "engagement": "Le calendrier grégorien fixe le 29 décembre 2026 comme un mardi ordinaire entre Noël et le Nouvel An ; la Police de frontière publie chaque matin un bulletin couvrant la veille, engagement de publication quotidienne observable dans la série."
+   }
+  }
+ ]
+}
