@@ -26,3 +26,8 @@
 - [russias-2026-in-photos](russias-2026-in-photos.md) (telephone/Qwen3-14B-Q4_0)
 - [quaids-pakistan-is-shining-pm-shehbaz-pays-tribute-to-countr](quaids-pakistan-is-shining-pm-shehbaz-pays-tribute-to-countr.md) (telephone/Qwen3-14B-Q4_0)
 - [na-senate-opposition-leaders-write-to-adiala-jail-superinten](na-senate-opposition-leaders-write-to-adiala-jail-superinten.md) (telephone/Qwen3-14B-Q4_0)
+- [ppp-has-no-issues-with-devolution-of-power-will-extend-coope](ppp-has-no-issues-with-devolution-of-power-will-extend-coope.md) (telephone/Qwen3-14B-Q4_0)
+- [rs857-8m-agreement-signed-to-bolster-disaster-resilience-in](rs857-8m-agreement-signed-to-bolster-disaster-resilience-in.md) (telephone/Qwen3-14B-Q4_0)
+- [lebanon-on-the-brink-on-the-protests-by-hezbollah](lebanon-on-the-brink-on-the-protests-by-hezbollah.md) (telephone/Qwen3-14B-Q4_0)
+- [russia-ukraine-accuse-each-other-of-violating-christmas-ceas](russia-ukraine-accuse-each-other-of-violating-christmas-ceas.md) (telephone/Qwen3-14B-Q4_0)
+- [russia-ukraine-christmas-truce-begins-after-deadly-missile-a](russia-ukraine-christmas-truce-begins-after-deadly-missile-a.md) (telephone/Qwen3-14B-Q4_0)
