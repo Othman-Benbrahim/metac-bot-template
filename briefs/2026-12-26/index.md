@@ -1,0 +1,18 @@
+# Briefs du 2026-12-26
+
+- [attaque-de-missiles-sur-kiev-apres-la-fin-de-la-treve-de-noe](attaque-de-missiles-sur-kiev-apres-la-fin-de-la-treve-de-noe.md) (mistral/mistral-small-latest)
+- [kyiv-frappee-par-des-missiles-apres-la-fin-de-la-treve-de-no](kyiv-frappee-par-des-missiles-apres-la-fin-de-la-treve-de-no.md) (mistral/mistral-small-latest)
+- [cessez-le-feu-de-noel-entre-la-russie-et-l-ukraine-bilan-apr](cessez-le-feu-de-noel-entre-la-russie-et-l-ukraine-bilan-apr.md) (mistral/mistral-small-latest)
+- [milei-reconnait-la-recession-et-adoucit-son-discours-avant-2](milei-reconnait-la-recession-et-adoucit-son-discours-avant-2.md) (mistral/mistral-small-latest)
+- [reforme-du-nikahnama-au-pakistan-finalisation-des-amendement](reforme-du-nikahnama-au-pakistan-finalisation-des-amendement.md) (mistral/mistral-small-latest)
+- [bresil-demantelement-d-un-complot-inspire-des-protestations](bresil-demantelement-d-un-complot-inspire-des-protestations.md) (mistral/mistral-small-latest)
+- [chine-appel-a-washington-pour-cesser-menaces-militaires-et-s](chine-appel-a-washington-pour-cesser-menaces-militaires-et-s.md) (mistral/mistral-small-latest)
+- [positionnement-de-dejan-soskic-sur-l-adhesion-de-la-serbie-a](positionnement-de-dejan-soskic-sur-l-adhesion-de-la-serbie-a.md) (gemini/gemini-flash-latest)
+- [le-combat-mondial-de-l-eff-pour-preserver-les-libertes-numer](le-combat-mondial-de-l-eff-pour-preserver-les-libertes-numer.md) (gemini/gemini-flash-latest)
+- [poursuites-de-soldats-ukrainiens-en-afrique-par-la-russie](poursuites-de-soldats-ukrainiens-en-afrique-par-la-russie.md) (mistral/mistral-small-latest)
+- [les-ukrainiens-privilegient-l-europe-pour-negocier-avec-pout](les-ukrainiens-privilegient-l-europe-pour-negocier-avec-pout.md) (mistral/mistral-small-latest)
+- [resilience-des-monnaies-du-golfe-face-a-un-choc-economique-p](resilience-des-monnaies-du-golfe-face-a-un-choc-economique-p.md) (mistral/mistral-small-latest)
+- [extradition-vers-les-etats-unis-d-un-accuse-de-fraude-aux-cr](extradition-vers-les-etats-unis-d-un-accuse-de-fraude-aux-cr.md) (mistral/mistral-small-latest)
+- [attaque-de-missiles-russes-sur-kiev-apres-la-fin-de-la-treve](attaque-de-missiles-russes-sur-kiev-apres-la-fin-de-la-treve.md) (mistral/mistral-small-latest)
+- [frappe-aerienne-contre-un-navire-au-port-yemenite-de-ras-isa](frappe-aerienne-contre-un-navire-au-port-yemenite-de-ras-isa.md) (gemini/gemini-flash-latest)
+- [fin-de-la-treve-de-noel-en-ukraine-craintes-de-reprise-des-c](fin-de-la-treve-de-noel-en-ukraine-craintes-de-reprise-des-c.md) (mistral/mistral-small-latest)
