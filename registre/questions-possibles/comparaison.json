@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "listes_completes": 0,
  "par_mecanisme": {},
  "temoins": {
@@ -69,6 +69,26 @@
      "plateforme": "kalshi",
      "titre": "Will the G20 issue a joint declaration for the Miami summit?",
      "cree": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-13",
+   "id": "theme:plancher-social:inegalites",
+   "mecanisme": "attention",
+   "nom": "Inégalités de revenu et de patrimoine",
+   "compartiment": null,
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Wo wil win 2027 nations league",
+     "cree": "2026-12-25"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Wo wil win the mens champions leageua 26/27",
+     "cree": "2026-12-25"
     }
    ]
   },
@@ -178,7 +198,7 @@
    "mecanisme": "attention",
    "nom": "Fleuves et eau (Mississippi, Colorado)",
    "compartiment": null,
-   "questions": 28,
+   "questions": 30,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -243,7 +263,7 @@
    "mecanisme": "seuil",
    "nom": "Chaleur et évaporation",
    "compartiment": "eau-moyen-orient:chaleur",
-   "questions": 784,
+   "questions": 858,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -654,6 +674,26 @@
   },
   {
    "jour": "2026-12-14",
+   "id": "theme:plancher-social:inegalites",
+   "mecanisme": "attention",
+   "nom": "Inégalités de revenu et de patrimoine",
+   "compartiment": null,
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Wo wil win 2027 nations league",
+     "cree": "2026-12-25"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Wo wil win the mens champions leageua 26/27",
+     "cree": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-14",
    "id": "theme:politique-americaine:entourage",
    "mecanisme": "attention",
    "nom": "Entourage et coalition de soutien",
@@ -763,7 +803,7 @@
    "mecanisme": "seuil",
    "nom": "Tribunaux",
    "compartiment": "politique-americaine:tribunaux",
-   "questions": 7,
+   "questions": 9,
    "exemples": [
     {
      "plateforme": "polymarket",
@@ -1154,46 +1194,6 @@
      "plateforme": "manifold",
      "titre": "Brazil 2027: Which major international organizations or blocs will Brazil join or leave? (Brics, OPEC, Mercosur, OECD)",
      "cree": "2026-12-22"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "theme:medias-diffusion:jeux_video",
-   "mecanisme": "attention",
-   "nom": "Jeux vidéo",
-   "compartiment": null,
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Will the Nintendo Switch 2 outsell the Nintendo Switch?",
-     "cree": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "theme:climat-extremes:exposes",
-   "mecanisme": "attention",
-   "nom": "Sociétés et infrastructures exposées",
-   "compartiment": null,
-   "questions": 4,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Pittsburgh Penguins at Carolina Hurricanes, Dec 26",
-     "cree": "2026-12-20"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "Tampa Bay Lightning at Carolina Hurricanes, Dec 28",
-     "cree": "2026-12-22"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "Carolina Hurricanes at Pittsburgh Penguins, Dec 29",
-     "cree": "2026-12-23"
     }
    ]
   }
