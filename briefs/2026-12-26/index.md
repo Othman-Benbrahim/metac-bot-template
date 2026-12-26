@@ -21,3 +21,8 @@
 - [bangladesh-ex-pm-hasina-plans-to-return-on-monday-from-india](bangladesh-ex-pm-hasina-plans-to-return-on-monday-from-india.md) (telephone/Qwen3-14B-Q4_0)
 - [hong-kongs-catering-sector-set-to-earn-hk-670m-over-christma](hong-kongs-catering-sector-set-to-earn-hk-670m-over-christma.md) (telephone/Qwen3-14B-Q4_0)
 - [550-no-shows-at-po-pin-chau-as-hong-kongs-booking-ban-begins](550-no-shows-at-po-pin-chau-as-hong-kongs-booking-ban-begins.md) (telephone/Qwen3-14B-Q4_0)
+- [russia-accuses-ukraine-of-3-210-ceasefire-violations](russia-accuses-ukraine-of-3-210-ceasefire-violations.md) (telephone/Qwen3-14B-Q4_0)
+- [as-christmas-truce-begins-russia-and-ukraine-trade-blame-ove](as-christmas-truce-begins-russia-and-ukraine-trade-blame-ove.md) (telephone/Qwen3-14B-Q4_0)
+- [brazil-sends-humanitarian-mission-to-paraguay-as-floods-kill](brazil-sends-humanitarian-mission-to-paraguay-as-floods-kill.md) (telephone/Qwen3-14B-Q4_0)
+- [ihc-allows-eobi-recoveries-on-notified-wages](ihc-allows-eobi-recoveries-on-notified-wages.md) (telephone/Qwen3-14B-Q4_0)
+- [world-rallies-behind-pakistan-after-deadly-kp-bombing](world-rallies-behind-pakistan-after-deadly-kp-bombing.md) (telephone/Qwen3-14B-Q4_0)
