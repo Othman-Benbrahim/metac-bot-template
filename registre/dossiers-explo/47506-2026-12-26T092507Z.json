@@ -1,0 +1,498 @@
+{
+ "candidats": [
+  "CTR@6",
+  "CRO@6",
+  "PRO@6",
+  "EME@6",
+  "CTR@5",
+  "EME@5",
+  "HIE@5"
+ ],
+ "contre_candidate": [
+  "PRO@6",
+  "HIE@5"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le taux de participation des Saoudiens est passé de 49,0 % au T1 2026 à 48,7 % au T2 2026 (baisse de 0,3 point), la baisse étant portée par les femmes (33,9 % puis 33,7 %) et les hommes (64,2 % puis 63,9 %) ; la série est donc contrainte à la baisse sous le seuil de 48,55 %.",
+   "objet": "taux de participation de la population active saoudienne (total, deux sexes)",
+   "source": "GASTAT, Labor Market Statistics – Q1 2026 (2026-06-30) ; GASTAT, Labor Market Statistics – Q2 2026 (2026-09-29)",
+   "source_url": "https://stats.gov.sa/documents/20117/2435273/Labor%2BMarket%2BStatistics-%2BQ1%2B2026-EN%2B1.pdf/30ff8f67-d121-d9f8-4740-c68d394c38f9?t=1782815866165",
+   "date_consultation": "2026-12-26",
+   "classe_source": "contemporain",
+   "contre_observation": "Le taux global (Saoudiens et non-Saoudiens) reste stable à 67,2 % au T2 2026 et le taux de chômage des Saoudiens baisse à 6,5 %, ce qui ne contredit pas la baisse du taux de participation saoudien mais en limite la portée.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "deux publications trimestrielles distinctes de GASTAT (T1 2026 et T2 2026), chacune avec sa propre table d'indicateurs clés"
+   },
+   "passage": [
+    {
+     "localisation": "Q1 2026, texte principal",
+     "relation": "soutient",
+     "extrait": "The labor force participation rate among Saudis recorded 49.0%, decreasing by 0.5 percentage points compared to the previous quarter"
+    },
+    {
+     "localisation": "Q2 2026, Table 1, ligne « Labor force participation rate », Saudi Total",
+     "relation": "soutient",
+     "extrait": "Saudi 64.0 34.5 49.2 | 64.2 33.9 49.0 | 63.9 33.7 48.7"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une limite (seuil de 48,55 %) retire l'option « rester au-dessus du seuil » dès que la série trimestrielle franchit la borne à la baisse",
+    "support": {
+     "type": "donnee",
+     "reference": "série trimestrielle GASTAT du taux de participation des Saoudiens, T2 2025 à T2 2026 (49,2 ; 49,0 ; 48,7)",
+     "disponible_le": "2026-09-29"
+    },
+    "attendu": "le taux de participation saoudien reste sous 48,55 % au T3 2026, la baisse de 0,3 point par trimestre suffisant à franchir le seuil",
+    "contredirait": "un rebond du taux de participation saoudien au-dessus de 48,55 % au T3 2026"
+   },
+   "option": {
+    "acteur": "GASTAT",
+    "avant": "publier un taux de participation saoudien au-dessus du seuil",
+    "apres": "publier un taux sous le seuil, la baisse étant déjà engagée sur deux trimestres"
+   },
+   "a6": "CTR@6 : HIE → (la hiérarchie de production statistique n'est pas un ordre de préséance observé) ; INC → (aucune pluralité de possibles non tranchés n'est documentée) ; POL → (aucun tiers ni opposition de camps dans les faits) ; SEU → (le franchissement est l'événement visé, pas une carte ancrée séparément) ; TRC → (aucun précédent contraignant n'est invoqué)"
+  },
+  {
+   "carte": "PRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le rapport entre le taux de participation des Saoudiens et le ratio emploi/population en âge de travailler se conserve : 49,0 % / 45,8 % au T1 2026 puis 48,7 % / 45,5 % au T2 2026, soit un écart stable de 3,2 points.",
+   "objet": "rapport participation / emploi-population des Saoudiens",
+   "source": "GASTAT, Labor Market Statistics – Q2 2026, Table 1 (2026-09-29)",
+   "source_url": "https://stats.gov.sa/documents/d/guest/labor-market-statistics-q2-2026-en-pdf",
+   "date_consultation": "2026-12-26",
+   "classe_source": "contemporain",
+   "contre_observation": "Le ratio emploi/population des Saoudiens baisse aussi (45,8 % puis 45,5 %), de sorte que la conservation du rapport peut refléter une baisse commune plutôt qu'une proportion stable ; portée marginale.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "unique",
+   "passage": [
+    {
+     "localisation": "Table 1, lignes « Employment-to-working-age population ratio » et « Labor force participation rate », Saudi Total",
+     "relation": "soutient",
+     "extrait": "Saudi 61 30.8 45.8 | 60.8 30.5 45.5 ; Saudi 64.2 33.9 49.0 | 63.9 33.7 48.7"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un rapport entre deux grandeurs mesurables est suivi à deux dates pour voir s'il se conserve ou se rompt",
+    "support": {
+     "type": "donnee",
+     "reference": "table d'indicateurs clés GASTAT, T1 et T2 2026, lignes participation et emploi/population, total Saoudiens",
+     "disponible_le": "2026-09-29"
+    },
+    "attendu": "le rapport participation / emploi-population reste proche de 1,07 au T3 2026",
+    "contredirait": "une rupture du rapport, par exemple une participation qui baisse alors que le ratio emploi/population monte"
+   },
+   "option": {
+    "acteur": "GASTAT",
+    "avant": "publier deux indicateurs dont le rapport est suivi",
+    "apres": "publier un rapport inchangé malgré la baisse des deux grandeurs"
+   }
+  },
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le taux de participation des Saoudiens décroît de façon mesurée et régulière : 49,2 % (T2 2025), 49,0 % (T1 2026), 48,7 % (T2 2026), soit environ −0,25 point par trimestre, avec une baisse simultanée du ratio emploi/population (45,9 % ; 45,8 % ; 45,5 %).",
+   "objet": "série trimestrielle du taux de participation des Saoudiens",
+   "source": "GASTAT, Labor Market Statistics – Q2 2026, Table 1 (2026-09-29)",
+   "source_url": "https://stats.gov.sa/documents/d/guest/labor-market-statistics-q2-2026-en-pdf",
+   "date_consultation": "2026-12-26",
+   "classe_source": "contemporain",
+   "contre_observation": "La baisse est lente et le taux global reste stable à 67,2 % ; aucune limite de capacité ni saturation n'est identifiée, ce qui affaiblit la lecture en régime de déclin borné.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "unique",
+   "passage": [
+    {
+     "localisation": "Table 1, ligne « Labor force participation rate », Saudi Total, trois colonnes trimestrielles",
+     "relation": "soutient",
+     "extrait": "Saudi 64.0 34.5 49.2 | 64.2 33.9 49.0 | 63.9 33.7 48.7"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une grandeur décroît à un taux estimable à partir de mesures datées d'une même source",
+    "support": {
+     "type": "donnee",
+     "reference": "série GASTAT T2 2025 – T2 2026 du taux de participation des Saoudiens",
+     "disponible_le": "2026-09-29"
+    },
+    "attendu": "poursuite de la décroissance d'environ 0,2 à 0,3 point au T3 2026, sous 48,55 %",
+    "contredirait": "une hausse ponctuelle ou un retournement à la hausse au T3 2026"
+   },
+   "option": {
+    "acteur": "GASTAT",
+    "avant": "publier une série en baisse régulière",
+    "apres": "publier un T3 2026 prolongeant la pente"
+   }
+  },
+  {
+   "carte": "EME",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le taux de participation des femmes saoudiennes, régularité collective suivie trimestriellement, est passé de 34,5 % (T2 2025) à 33,9 % (T1 2026) puis 33,7 % (T2 2026), et une couverture de presse du T3 2026 le situe à 33,7 %, sans qu'aucune décision ne l'ait instauré.",
+   "objet": "participation des femmes saoudiennes au marché du travail",
+   "source": "GASTAT, Labor Market Statistics – Q2 2026 (2026-09-29) ; ksa.com, « Saudi HR System Reports Major Q3 2026 Gains » (2026-11-25)",
+   "source_url": "https://stats.gov.sa/documents/d/guest/labor-market-statistics-q2-2026-en-pdf",
+   "date_consultation": "2026-12-26",
+   "classe_source": "contemporain",
+   "contre_observation": "La participation féminine est explicitement portée par des réformes et politiques publiques (« reforms that have expanded opportunities for women »), ce qui suggère une prescription centrale plutôt qu'une émergence spontanée ; portée marginale.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "GASTAT (producteur statistique) et ksa.com (relais de presse reprenant la SPA) : deux producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "Q2 2026, texte principal",
+     "relation": "soutient",
+     "extrait": "The labor force participation rate among Saudi females also declined by 0.2 percentage points, reaching 33.7%"
+    },
+    {
+     "localisation": "ksa.com, Q7",
+     "relation": "soutient",
+     "extrait": "Saudi women’s labor force participation rate reached 33.7%"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une régularité collective se stabilise par convergence locale des comportements d'activité, sans consigne qui l'instaure",
+    "support": {
+     "type": "donnee",
+     "reference": "série GASTAT de la participation des femmes saoudiennes, T2 2025 – T2 2026",
+     "disponible_le": "2026-09-29"
+    },
+    "attendu": "la participation féminine reste autour de 33,7 % au T3 2026, maintenant le total saoudien sous 48,55 %",
+    "contredirait": "un acte central prescrivant la régularité avant son apparition, ou un décrochage net de la série"
+   },
+   "option": {
+    "acteur": "GASTAT",
+    "avant": "suivre une participation féminine en baisse lente",
+    "apres": "publier un T3 2026 où la régularité se maintient"
+   }
+  },
+  {
+   "carte": "CTR",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "GASTAT s'engage à publier la statistique du marché du travail selon les dates de son calendrier statistique, avec un délai maximal de 90 jours après la période de référence (norme SDDS du FMI) ; la prochaine publication est fixée au jeudi 31 décembre 2026 à 09:00 heure de Riyad.",
+   "objet": "calendrier de publication de GASTAT",
+   "source": "GASTAT, Methodology and Quality Report for Labor Market Statistics 4.0 (mise à jour 2026-04-15) ; TraderInput, calendrier macro Arabie saoudite (2026-12-08)",
+   "source_url": "https://stats.gov.sa/en/w/methodology-and-quality-report-for-labor-market-statistics-4.0?p_l_back_url=/en/search?q%3DLabor%2520Market&p_l_back_url_title=Search",
+   "date_consultation": "2026-12-26",
+   "classe_source": "contemporain",
+   "contre_observation": "Le rapport méthodologique prévoit qu'en cas de retard, des raisons soient fournies, ce qui laisse une option de report ; portée marginale.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "GASTAT (document méthodologique primaire) et TraderInput (calendrier macro tiers reprenant le calendrier SDDS du FMI)"
+   },
+   "passage": [
+    {
+     "localisation": "Methodology and Quality Report, section Punctuality",
+     "relation": "soutient",
+     "extrait": "Publication is carried out in accordance with the release dates specified in the statistical calendar published on the General Authority for Statistics website"
+    },
+    {
+     "localisation": "TraderInput, tableau des publications",
+     "relation": "soutient",
+     "extrait": "Next release Thu 31 Dec 2026, 09:00 Riyadh time (06:00 UTC)"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une règle de calendrier et un délai plafond retirent l'option de publier hors échéance",
+    "support": {
+     "type": "texte",
+     "reference": "GASTAT, Methodology and Quality Report for Labor Market Statistics 4.0, sections Timeliness et Punctuality",
+     "disponible_le": "2026-04-15"
+    },
+    "attendu": "la publication du T3 2026 intervient le 31 décembre 2026, dans la fenêtre de résolution jusqu'au 2 janvier 2027",
+    "contredirait": "une publication reportée au-delà du 2 janvier 2027 sans justification"
+   },
+   "option": {
+    "acteur": "GASTAT",
+    "avant": "publier à date fixée par le calendrier",
+    "apres": "ne plus pouvoir publier hors échéance sans motif"
+   }
+  },
+  {
+   "carte": "EME",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "La production statistique de GASTAT repose sur une enquête ménages par échantillonnage d'environ 96 000 logements par trimestre, sur le cadre de logements du recensement 2022, avec collecte continue par téléphone et terrain — une régularité de méthode apparue par ajustements successifs (hebdomadaire depuis T1 2023, questionnaire refondu en T1 2025) sans qu'un acte unique ne l'instaure.",
+   "objet": "méthode de l'enquête sur la population active",
+   "source": "GASTAT, Labor Market Statistics – Q1 2026 (2026-06-29) ; GASTAT, Methodology and Quality Report for Labor Market Statistics 4.0 (2026-04-15)",
+   "source_url": "https://stats.gov.sa/documents/20117/2435267/Foreign%2BDirect%2BInvestment%2C%2BQuarter%2B1%2B2026%2B-EN.pdf/73377e2d-c562-a3dc-436d-48cca5d4e076?t=1782799045489",
+   "date_consultation": "2026-12-26",
+   "classe_source": "contemporain",
+   "contre_observation": "Les évolutions de méthode sont explicitement décidées et documentées par GASTAT (alignement sur les recommandations de l'OIT), ce qui relève d'une prescription centrale ; portée marginale.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "deux documents GASTAT distincts : note trimestrielle T1 2026 et rapport méthodologique 4.0"
+   },
+   "passage": [
+    {
+     "localisation": "Q1 2026, note méthodologique",
+     "relation": "soutient",
+     "extrait": "The Labor Force Survey is a sample household survey with a sample size of about 96,000 dwellings per quarter."
+    },
+    {
+     "localisation": "Methodology and Quality Report, section méthodologie",
+     "relation": "soutient",
+     "extrait": "The survey shifted to using a weekly sampling method, with continuous data collection covering all weeks within the quarter"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une régularité de méthode se stabilise par ajustements locaux successifs (périodicité, questionnaire, rotation d'échantillon) sans acte unique fondateur",
+    "support": {
+     "type": "texte",
+     "reference": "GASTAT, Methodology and Quality Report for Labor Market Statistics 4.0",
+     "disponible_le": "2026-04-15"
+    },
+    "attendu": "la méthode reste inchangée pour le T3 2026, rendant la série comparable",
+    "contredirait": "une refonte méthodologique non documentée appliquée au T3 2026"
+   },
+   "option": {
+    "acteur": "GASTAT",
+    "avant": "collecter selon un protocole trimestriel stabilisé",
+    "apres": "publier une série comparable d'un trimestre à l'autre"
+   }
+  },
+  {
+   "carte": "HIE",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "La table d'indicateurs clés de GASTAT organise les indicateurs par trimestre et par sexe (hommes, femmes, total) pour Saoudiens et non-Saoudiens, avec la ligne « Labor force participation rate » où le total saoudien est la valeur de référence (48,7 % au T2 2026) ; la règle de résolution retient cette table en cas d'écart avec le texte principal.",
+   "objet": "table d'indicateurs clés du marché du travail",
+   "source": "GASTAT, Labor Market Statistics – Q2 2026, Table 1 (2026-09-29)",
+   "source_url": "https://stats.gov.sa/documents/d/guest/labor-market-statistics-q2-2026-en-pdf",
+   "date_consultation": "2026-12-26",
+   "classe_source": "contemporain",
+   "contre_observation": "La table est un format de présentation, non un ordre de préséance entre acteurs ; aucune validation hiérarchique n'est observée. Portée marginale.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "unique",
+   "passage": [
+    {
+     "localisation": "Table 1, en-têtes et ligne « Labor force participation rate »",
+     "relation": "soutient",
+     "extrait": "Table 1: Key Indicators of Saudi Labor Market by Quarter ... Labor force participation rate ... Saudi 64.0 34.5 49.2 | 64.2 33.9 49.0 | 63.9 33.7 48.7"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un ordre de préséance entre valeurs (table d'indicateurs clés prime sur le texte principal) est effectivement suivi",
+    "support": {
+     "type": "texte",
+     "reference": "critères de résolution de la question : la valeur de la table d'indicateurs clés est utilisée en cas d'écart",
+     "disponible_le": "2026-12-26"
+    },
+    "attendu": "la valeur retenue pour le T3 2026 est celle de la ligne « Saudi Total » de la table d'indicateurs clés",
+    "contredirait": "une valeur de table ignorée au profit du texte principal, ou une table sans ligne de total saoudien"
+   },
+   "option": {
+    "acteur": "GASTAT",
+    "avant": "publier un texte principal et une table",
+    "apres": "la table fixe la valeur de référence en cas d'écart"
+   }
+  }
+ ],
+ "liaisons": [
+  "CTR@6 appui PRO@6",
+  "CTR@6 appui CRO@6",
+  "CTR@6 appui EME@6",
+  "CTR@5 transfert CTR@6",
+  "EME@5 transfert EME@6",
+  "HIE@5 transfert CTR@6"
+ ],
+ "preuves_liaisons": [
+  "Table 1 du T2 2026 : participation saoudienne 48,7 % et ratio emploi/population 45,5 %, soit un écart de 3,2 points stable depuis le T1 2026 (49,0 % / 45,8 %).",
+  "Série GASTAT : 49,2 % (T2 2025), 49,0 % (T1 2026), 48,7 % (T2 2026) — la baisse régulière est le mécanisme qui porte le taux sous le seuil.",
+  "La participation féminine (34,5 % ; 33,9 % ; 33,7 %) est la composante qui tire le total saoudien vers le bas.",
+  "Le rapport méthodologique (délai ≤ 90 jours, calendrier publié) et le calendrier TraderInput (31 décembre 2026) établissent que la date de publication contraint la fenêtre de résolution.",
+  "La méthode d'enquête (96 000 logements, collecte continue) est le support qui produit la série de participation féminine publiée par GASTAT.",
+  "La table d'indicateurs clés du T2 2026 fixe la valeur de référence du taux de participation saoudien utilisée pour le franchissement du seuil."
+ ],
+ "questions": [
+  {
+   "question": "La publication GASTAT « Labor Market Statistics – Q3 2026 » paraît-elle au plus tard le 2 janvier 2027 avec, dans sa table d'indicateurs clés, un taux de participation des Saoudiens (total) inférieur ou égal à 48,55 % ?",
+   "si_oui": "CTR@6",
+   "si_non": "indetermine",
+   "resolution": "page Labor Market Statistics de GASTAT (stats.gov.sa) et PDF de la publication T3 2026, table d'indicateurs clés, ligne « Labor force participation rate », colonne Saudi Total",
+   "justification": {
+    "oui": "une valeur de table ≤ 48,55 % confirme le franchissement à la baisse du seuil par la série en baisse de 0,3 point par trimestre",
+    "non": "une valeur > 48,55 % ou une publication hors fenêtre ne permet pas de conclure au franchissement"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "La table d'indicateurs clés du T3 2026 et le texte principal de la publication donnent-ils des valeurs différentes pour le taux de participation des Saoudiens (total) ?",
+   "si_oui": "HIE@5",
+   "si_non": "indetermine",
+   "resolution": "comparaison du texte principal et de la table d'indicateurs clés du PDF GASTAT « Labor Market Statistics – Q3 2026 »",
+   "justification": {
+    "oui": "un écart active la règle de préséance de la table d'indicateurs clés, qui fixe alors la valeur de résolution",
+    "non": "sans écart, la règle de préséance n'est pas mobilisée"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {},
+ "etat": "[2026-12-26 | 7 jours] CONTRAINTE@6[f] + PROPORTION@6[f] + CROISSANCE@6[f] + ÉMERGENCE@6[f] + CONTRAINTE@5[f] + ÉMERGENCE@5[f] + HIÉRARCHIE@5[f]",
+ "disponible_le": "2026-12-26",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Saudi Arabia labour force participation rate Saudi nationals Q3 2026 GASTAT release December 2026",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Saudi female labour force participation rate trend 2025 2026 quarterly GASTAT",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "Saudi employment-to-population ratio and unemployment rate Q2 2026 GASTAT",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "Saudi labour market statistics Q3 2026 press coverage participation rate",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "GASTAT statistical calendar Q3 2026 labor market statistics release date",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@5"
+   ],
+   "requete": "GASTAT labour force survey sample 96000 dwellings methodology quarterly",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "GASTAT labor market statistics key indicators table Saudi total participation rate",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "CRO@6"
+   ],
+   "requete": "Saudi participation rate decline driven by female participation drop versus overall labour market contraction 2025-2026",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "PRO@6"
+   ],
+   "requete": "Saudi participation rate versus employment-to-population ratio divergence Q1-Q2 2026",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@5",
+    "EME@5"
+   ],
+   "requete": "GASTAT release schedule adherence versus survey methodology changes 2025-2026",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6",
+    "PRO@6"
+   ],
+   "requete": "Saudi labour force participation rate increase Q3 2026 contrary to downward trend",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@5",
+    "HIE@5"
+   ],
+   "requete": "GASTAT Q3 2026 labor market statistics delayed or headline table discrepancy",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si la valeur du taux de participation des Saoudiens (total, deux sexes) publiée par GASTAT pour Q3 2026 dans le tableau des indicateurs clés de « Labor Market Statistics – Q3 2026 » est strictement supérieure à 48,55 %.",
+   "source_resolution": {
+    "emetteur": "General Authority for Statistics (GASTAT), Arabie saoudite",
+    "document": "Labor Market Statistics – Q3 2026 (communiqué et tableau des indicateurs clés), page Labor Market Statistics de stats.gov.sa",
+    "regle_ambiguite": "En cas de divergence entre le texte principal et le tableau des indicateurs clés, la valeur du tableau pour le taux de participation des Saoudiens (total) fait foi ; les révisions ultérieures sont ignorées."
+   },
+   "vue_exterieure": {
+    "frequence": 0.5,
+    "classe_de_reference": "publications trimestrielles de GASTAT (Labor Market Statistics) où le taux de participation à la force de travail des Saoudiens (total, deux sexes) est strictement supérieur à 48,55 %",
+    "source": "GASTAT Labor Market Statistics, séries trimestrielles du taux de participation des Saoudiens (total, deux sexes), 2019-2026",
+    "periode": "2019-2026",
+    "disponible_le": "2026-09-30",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine n'est fournie ; la classe de référence imposée est la seule base de comptage honnête.",
+    "ecart_critere": "identique : la classe compte exactement les publications trimestrielles GASTAT où le taux de participation des Saoudiens (total, deux sexes) dépasse 48,55 %, ce qui correspond au critère de résolution (valeur > 48,55 % pour Q3 2026)."
+   },
+   "programmation": {
+    "qui": "GASTAT (General Authority for Statistics), via son calendrier statistique publié",
+    "engagement": "La publication « Labor Market Statistics – Q3 2026 » est inscrite au calendrier statistique de GASTAT et de DataSaudi pour le 31 décembre 2026 ; la question fixe la résolution au 2 janvier 2027."
+   }
+  }
+ ]
+}
