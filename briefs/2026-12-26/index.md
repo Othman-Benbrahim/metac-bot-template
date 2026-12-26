@@ -16,3 +16,8 @@
 - [attaque-de-missiles-russes-sur-kiev-apres-la-fin-de-la-treve](attaque-de-missiles-russes-sur-kiev-apres-la-fin-de-la-treve.md) (mistral/mistral-small-latest)
 - [frappe-aerienne-contre-un-navire-au-port-yemenite-de-ras-isa](frappe-aerienne-contre-un-navire-au-port-yemenite-de-ras-isa.md) (gemini/gemini-flash-latest)
 - [fin-de-la-treve-de-noel-en-ukraine-craintes-de-reprise-des-c](fin-de-la-treve-de-noel-en-ukraine-craintes-de-reprise-des-c.md) (mistral/mistral-small-latest)
+- [pope-calls-for-end-to-darkness-of-humanity-prays-for-gaza-su](pope-calls-for-end-to-darkness-of-humanity-prays-for-gaza-su.md) (telephone/Qwen3-14B-Q4_0)
+- [north-koreas-kim-opens-ski-resort-hails-it-as-mark-of-civili](north-koreas-kim-opens-ski-resort-hails-it-as-mark-of-civili.md) (telephone/Qwen3-14B-Q4_0)
+- [bangladesh-ex-pm-hasina-plans-to-return-on-monday-from-india](bangladesh-ex-pm-hasina-plans-to-return-on-monday-from-india.md) (telephone/Qwen3-14B-Q4_0)
+- [hong-kongs-catering-sector-set-to-earn-hk-670m-over-christma](hong-kongs-catering-sector-set-to-earn-hk-670m-over-christma.md) (telephone/Qwen3-14B-Q4_0)
+- [550-no-shows-at-po-pin-chau-as-hong-kongs-booking-ban-begins](550-no-shows-at-po-pin-chau-as-hong-kongs-booking-ban-begins.md) (telephone/Qwen3-14B-Q4_0)
