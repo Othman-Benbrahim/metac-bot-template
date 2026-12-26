@@ -1,10 +1,10 @@
 {
- "genere_le": "2026-12-25",
- "questions_ouvertes": 147,
+ "genere_le": "2026-12-26",
+ "questions_ouvertes": 125,
  "etats": {
-  "aucune": 119,
-  "servie": 3,
-  "reconnue depuis la prévision": 23,
+  "aucune": 104,
+  "servie": 2,
+  "reconnue depuis la prévision": 17,
   "reconnue sans servir": 2
  },
  "reconnues_sans_servir": [
@@ -42,17 +42,6 @@
    "prevue_le": "2026-11-30",
    "version_bot": "0.10.410",
    "url": "https://www.metaculus.com/questions/46765"
-  },
-  {
-   "question_id": "47369",
-   "titre": "Will the last JINSA Iran War Update published on or before 25 December 2026 report at least 800 Iranian missiles and drones launched since 7 July 2026?",
-   "type": "binaire",
-   "briques": [
-    "escalade"
-   ],
-   "prevue_le": "2026-12-15",
-   "version_bot": "0.10.411",
-   "url": "https://www.metaculus.com/questions/47118"
   },
   {
    "question_id": "43322",
@@ -154,28 +143,6 @@
    "url": "https://www.metaculus.com/questions/46930"
   },
   {
-   "question_id": "47320",
-   "titre": "How many combined total yards will the Packers and Bears gain in their Christmas Day game on December 25, 2026?",
-   "type": "numerique",
-   "briques": [
-    "comptage"
-   ],
-   "prevue_le": "2026-12-14",
-   "version_bot": "0.10.411",
-   "url": "https://www.metaculus.com/questions/47069"
-  },
-  {
-   "question_id": "47333",
-   "titre": "What will the ICE Brent February 2027 futures settlement price be on 24 December 2026?",
-   "type": "numerique",
-   "briques": [
-    "prix"
-   ],
-   "prevue_le": "2026-12-14",
-   "version_bot": "0.10.411",
-   "url": "https://www.metaculus.com/questions/47082"
-  },
-  {
    "question_id": "47202",
    "titre": "How many days will Colorado City experience rain during the last 10 days of 2026?",
    "type": "numerique",
@@ -185,39 +152,6 @@
    "prevue_le": "2026-12-14",
    "version_bot": "0.10.411",
    "url": "https://www.metaculus.com/questions/46948"
-  },
-  {
-   "question_id": "47347",
-   "titre": "How many poultry-farm HPAI cases will Japan have reported in the 2026–27 season by 25 December 2026?",
-   "type": "numerique",
-   "briques": [
-    "comptage"
-   ],
-   "prevue_le": "2026-12-14",
-   "version_bot": "0.10.411",
-   "url": "https://www.metaculus.com/questions/47096"
-  },
-  {
-   "question_id": "47353",
-   "titre": "How many cumulative confirmed Bundibugyo Ebola cases will the DRC's INSP bulletin for 23 December 2026 report?",
-   "type": "numerique",
-   "briques": [
-    "comptage"
-   ],
-   "prevue_le": "2026-12-15",
-   "version_bot": "0.10.411",
-   "url": "https://www.metaculus.com/questions/47102"
-  },
-  {
-   "question_id": "47357",
-   "titre": "What will the Deribit BTC_USD index settlement price be at the 25DEC26 expiry (08:00 UTC on 25 December 2026)?",
-   "type": "numerique",
-   "briques": [
-    "prix"
-   ],
-   "prevue_le": "2026-12-15",
-   "version_bot": "0.10.411",
-   "url": "https://www.metaculus.com/questions/47106"
   },
   {
    "question_id": "47359",
@@ -290,7 +224,7 @@
   {
    "type": "binaire",
    "forme": "autre",
-   "questions": 17,
+   "questions": 15,
    "compartiments": {
     "calendriers-echeances:elections": 1,
     "dirigeants-elus:mandats_succession": 1,
@@ -305,7 +239,7 @@
   {
    "type": "numerique",
    "forme": "prix ou rendement",
-   "questions": 14,
+   "questions": 12,
    "compartiments": {
     "crises-bancaires:marches": 8,
     "economie-entreprises:finance_entreprise": 8,
@@ -320,7 +254,7 @@
   {
    "type": "numerique",
    "forme": "autre",
-   "questions": 13,
+   "questions": 9,
    "compartiments": {
     "dirigeants-elus:executifs": 2,
     "politique-americaine:executif": 2,
@@ -330,36 +264,6 @@
     "What will net outlays by the US government be in millions of dollars in FY 2028?",
     "What will be Donald Trump's net approval on December 31, 2026?",
     "What will the average new forecasters per day be on this question before this question closes?"
-   ]
-  },
-  {
-   "type": "binaire",
-   "forme": "publication ou annonce",
-   "questions": 9,
-   "compartiments": {
-    "sciences-techniques:sorties_modeles": 4,
-    "sciences-techniques:attentes": 3,
-    "sciences-techniques:ia": 3
-   },
-   "exemples": [
-    "Will UKMTO report Bab el-Mandeb transits at least 16% below pre-22 July 2026 levels in its late-December 2026 weekly overview?",
-    "Will SpaceXAI release Grok 4.8 to its public API before December 26, 2026?",
-    "Will Linux Mint 27 \"Adrien\" be released on or before December 25, 2026?"
-   ]
-  },
-  {
-   "type": "choix_multiple",
-   "forme": "autre",
-   "questions": 9,
-   "compartiments": {
-    "environnement-dechets:eaux_usees": 1,
-    "epidemies:agent": 1,
-    "crises-bancaires:marches": 1
-   },
-   "exemples": [
-    "What will be the nationwide wastewater detection category of rotavirus on January 1, 2027?",
-    "Which epidemiological week will be the onset week for the flu in HHS Region 7 in 2026-27?",
-    "Which epidemiological week will be the onset week for the flu in HHS Region 5 in 2026-27?"
    ]
   },
   {
@@ -379,31 +283,43 @@
   },
   {
    "type": "binaire",
-   "forme": "météo",
-   "questions": 7,
+   "forme": "publication ou annonce",
+   "questions": 8,
    "compartiments": {
-    "climat-extremes:atmosphere": 1,
-    "climat-extremes:tendance": 1
+    "sciences-techniques:sorties_modeles": 3,
+    "sciences-techniques:attentes": 2,
+    "sciences-techniques:ia": 2
    },
    "exemples": [
-    "Will Minneapolis–St. Paul International Airport report at least 1 inch of snow depth on December 25, 2026 (a 'white Christmas')?",
-    "Will at least 1 inch of snow be on the ground at Missoula Montana Airport on the morning of December 25, 2026?",
-    "Will Binghamton, NY, report at least 1 inch of snow on the ground on December 25, 2026?"
+    "Will UKMTO report Bab el-Mandeb transits at least 16% below pre-22 July 2026 levels in its late-December 2026 weekly overview?",
+    "Will Linux Mint 27 \"Adrien\" be released on or before December 25, 2026?",
+    "Will the Ukraine President official website report in December 2026 the release of at least 1,000 Ukrainian captives from Russia?"
    ]
   },
   {
-   "type": "numerique",
-   "forme": "météo",
-   "questions": 5,
+   "type": "choix_multiple",
+   "forme": "autre",
+   "questions": 8,
    "compartiments": {
-    "climat-extremes:atmosphere": 2,
-    "climat-extremes:tendance": 2,
-    "dirigeants-elus:diplomatie_personnelle": 1
+    "environnement-dechets:eaux_usees": 1,
+    "epidemies:agent": 1,
+    "crises-bancaires:marches": 1
    },
    "exemples": [
-    "What will be the lowest temperature at Summit, Greenland during December 2026?",
-    "What percentage of the contiguous United States will have snow cover on Christmas Day 2026?",
-    "What percent of the 1991–2020 median will Upper Colorado River Basin snowpack be on December 25, 2026?"
+    "What will be the nationwide wastewater detection category of rotavirus on January 1, 2027?",
+    "Which epidemiological week will be the onset week for the flu in HHS Region 7 in 2026-27?",
+    "Which epidemiological week will be the onset week for the flu in HHS Region 5 in 2026-27?"
+   ]
+  },
+  {
+   "type": "binaire",
+   "forme": "météo",
+   "questions": 5,
+   "compartiments": {},
+   "exemples": [
+    "Will Minneapolis–St. Paul International Airport report at least 1 inch of snow depth on December 25, 2026 (a 'white Christmas')?",
+    "Will at least 1 inch of snow be on the ground at Missoula Montana Airport on the morning of December 25, 2026?",
+    "Will any of the five major Prairie airports record at least 2 cm of snowfall on December 25, 2026?"
    ]
   },
   {
@@ -434,21 +350,6 @@
     "Will Moderna and Merck's FDA application for intismeran autogene for melanoma be submitted before 2027?",
     "Will the SEC publicly consider requiring filers to use the term \"super intelligence\" before January 7, 2027?",
     "Will the Ninth Circuit issue its decision in xAI's appeal challenging California's AB 2013 (generative-AI training-data transparency law) before January 8, 2027?"
-   ]
-  },
-  {
-   "type": "binaire",
-   "forme": "élection, vote, sondage",
-   "questions": 4,
-   "compartiments": {
-    "calendriers-echeances:elections": 3,
-    "dirigeants-elus:popularite": 1,
-    "humain:opinion_publique": 1
-   },
-   "exemples": [
-    "Will the median of AfD's most recent 5 national polls in the INSA Sonntagsfrage be at least 29% on December 29, 2026?",
-    "Will the French Parliament pass the 2027 national budget by vote before 2027?",
-    "Will the Kuomintang's nominee for Speaker of the Taipei City Council receive at least 32 votes in the first round of voting on December 25, 2026?"
    ]
   },
   {
@@ -497,6 +398,21 @@
    ]
   },
   {
+   "type": "binaire",
+   "forme": "élection, vote, sondage",
+   "questions": 3,
+   "compartiments": {
+    "calendriers-echeances:elections": 2,
+    "dirigeants-elus:popularite": 1,
+    "humain:opinion_publique": 1
+   },
+   "exemples": [
+    "Will the median of AfD's most recent 5 national polls in the INSA Sonntagsfrage be at least 29% on December 29, 2026?",
+    "Will the French Parliament pass the 2027 national budget by vote before 2027?",
+    "Will Maariv publish a Lazar Research Knesset seat projection from December 26, 2026 through January 6, 2027?"
+   ]
+  },
+  {
    "type": "numerique",
    "forme": "économie, indicateur",
    "questions": 3,
@@ -509,6 +425,21 @@
     "What will the average interest rate on the US federal government's total debt be at the end of these fiscal years? (FY 2028 (ending Sep 30, 2028))",
     "What will be the average US 30-year Fixed-Rate Mortgage on December 31, 2026?",
     "What will be the weekly overall influenza hospital admission rate in England for week commencing December 21, 2026?"
+   ]
+  },
+  {
+   "type": "numerique",
+   "forme": "météo",
+   "questions": 3,
+   "compartiments": {
+    "climat-extremes:atmosphere": 1,
+    "climat-extremes:tendance": 1,
+    "dirigeants-elus:diplomatie_personnelle": 1
+   },
+   "exemples": [
+    "What will be the lowest temperature at Summit, Greenland during December 2026?",
+    "What percent of the 1991–2020 median will Upper Colorado River Basin snowpack be on December 25, 2026?",
+    "What will be the total precipitation recorded at Brest-Guipavas on 25 December 2026 (mm)?"
    ]
   },
   {
@@ -526,17 +457,17 @@
    ]
   },
   {
-   "type": "choix_multiple",
-   "forme": "élection, vote, sondage",
+   "type": "numerique",
+   "forme": "publication ou annonce",
    "questions": 2,
    "compartiments": {
-    "calendriers-echeances:elections": 2,
-    "dirigeants-elus:mandats_succession": 1,
-    "partis-politiques:adhesion_militantisme": 1
+    "inflation-mondiale:prix_conso": 1,
+    "inflation-mondiale:statistiques": 1,
+    "economie-entreprises:industrie_manufacturiere": 1
    },
    "exemples": [
-    "Which party's nominee will win the 2028 US presidential election?",
-    "Which parties will hold the speaker and deputy speaker posts of the New Taipei City Council after the 25 December 2026 election?"
+    "What will Turkey's annual core CPI inflation (special CPI aggregate indicator C) be for December 2026, as published by TURKSTAT?",
+    "What will South Korea's Manufacturing Average Capacity Utilization Rate be for November 2026, as first published by the Ministry of Data and Statistics?"
    ]
   },
   {
@@ -549,6 +480,19 @@
    },
    "exemples": [
     "Will the European Council reach a political agreement on the overall 2028-2034 Multiannual Financial Framework before January 1, 2027?"
+   ]
+  },
+  {
+   "type": "choix_multiple",
+   "forme": "élection, vote, sondage",
+   "questions": 1,
+   "compartiments": {
+    "calendriers-echeances:elections": 1,
+    "dirigeants-elus:mandats_succession": 1,
+    "partis-politiques:adhesion_militantisme": 1
+   },
+   "exemples": [
+    "Which party's nominee will win the 2028 US presidential election?"
    ]
   },
   {
@@ -579,31 +523,6 @@
   },
   {
    "type": "numerique",
-   "forme": "publication ou annonce",
-   "questions": 1,
-   "compartiments": {
-    "information-cyber:cyber": 1,
-    "infrastructures-critiques:attaques": 1
-   },
-   "exemples": [
-    "What will be the highest number of outage queues (черги) in Ukrenergo's announced hourly outage schedules for 25 December 2026?"
-   ]
-  },
-  {
-   "type": "choix_multiple",
-   "forme": "publication ou annonce",
-   "questions": 1,
-   "compartiments": {
-    "epidemies:agent": 1,
-    "epidemies:autorites": 1,
-    "epidemies:malades": 1
-   },
-   "exemples": [
-    "Which of the following will WHO's Western Pacific avian influenza weekly update Number 1076 (expected 25 December 2026) report?"
-   ]
-  },
-  {
-   "type": "numerique",
    "forme": "IA, technologie",
    "questions": 1,
    "compartiments": {
@@ -625,6 +544,19 @@
    },
    "exemples": [
     "How many Democratic members-elect will vote for someone other than Hakeem Jeffries or answer “Present” on the first Speaker ballot of the 120th Congress?"
+   ]
+  },
+  {
+   "type": "numerique",
+   "forme": "élection, vote, sondage",
+   "questions": 1,
+   "compartiments": {
+    "calendriers-echeances:elections": 1,
+    "dirigeants-elus:mandats_succession": 1,
+    "politique-interieure:dirigeants": 1
+   },
+   "exemples": [
+    "What will voter turnout be in the first round of Serbia’s December 2026 presidential election?"
    ]
   }
  ],

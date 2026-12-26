@@ -1,9 +1,9 @@
 {
-  "calcule_le": "2026-12-25T03:50:31+00:00",
+  "calcule_le": "2026-12-26T03:52:12+00:00",
   "version_bot": "0.10.411",
   "version_skill": "0.7.77",
-  "lignes_lues": 328,
-  "empreinte_registre": "862baa3092dd19c99046e6adca7b0be6185366ad19b0f2250818605835802cc6",
+  "lignes_lues": 332,
+  "empreinte_registre": "17fa9a7a18f39c342eb9cec16c1a295862c602a133893fb9dc1262584cc28722",
   "seuils": {
     "questions": 3,
     "sources_distinctes": 2
@@ -396,6 +396,21 @@
     },
     {
       "instruction": "bloque",
+      "de": "CTR",
+      "vers": "SEU",
+      "questions": 1,
+      "sources_distinctes": 1,
+      "exemples": [
+        {
+          "question_id": "47504",
+          "extrait": "With the PPP expected to continue the filibuster through the night of Dec. 31, the final day of the year, bills on people's livelihoods and the economy other than sunset extension measures are likely to be pushed into next year one after another.",
+          "source": "https://en.sedaily.com/politics/2026/12/23/all-109-ppp-lawmakers-to-join-marathon-filibuster"
+        }
+      ],
+      "dans_la_matrice": "M"
+    },
+    {
+      "instruction": "bloque",
       "de": "INC",
       "vers": "CTR",
       "questions": 1,
@@ -415,6 +430,36 @@
           "question_id": "47159",
           "extrait": "It also did not officially confirm or deny the news reports that Jeong has been designated as the chief justice, adhering to its principle of confidentiality.",
           "source": "https://koreaherald.com/article/10019125"
+        }
+      ],
+      "dans_la_matrice": "M"
+    },
+    {
+      "instruction": "bloque",
+      "de": "INC",
+      "vers": "SEU",
+      "questions": 1,
+      "sources_distinctes": 1,
+      "exemples": [
+        {
+          "question_id": "47504",
+          "extrait": "The PPP's filibuster plan makes disruptions to year-end legislation unavoidable.",
+          "source": "https://en.sedaily.com/politics/2026/12/23/all-109-ppp-lawmakers-to-join-marathon-filibuster"
+        }
+      ],
+      "dans_la_matrice": "f"
+    },
+    {
+      "instruction": "bloque",
+      "de": "POL",
+      "vers": "SEU",
+      "questions": 1,
+      "sources_distinctes": 1,
+      "exemples": [
+        {
+          "question_id": "47504",
+          "extrait": "The People Power Party is launching an \"all-member filibuster\" against bills tabled at the National Assembly's plenary session, with every one of its lawmakers taking part.",
+          "source": "https://en.sedaily.com/politics/2026/12/23/all-109-ppp-lawmakers-to-join-marathon-filibuster"
         }
       ],
       "dans_la_matrice": "M"

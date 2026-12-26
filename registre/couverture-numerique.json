@@ -1,37 +1,37 @@
 {
-  "questions_resolues": 41,
+  "questions_resolues": 42,
   "note": "première distribution postée ; attendu : 10 % sous p10, 80 % entre p10 et p90, 10 % au-dessus de p90",
   "sous_p10": 3,
   "au_dessus_p90": 1,
-  "dans_p10_p90": 37,
+  "dans_p10_p90": 38,
   "cases": {
     "0.0-0.1": {
       "n": 3,
-      "attendu": 4.1
+      "attendu": 4.2
     },
     "0.1-0.2": {
       "n": 4,
-      "attendu": 4.1
+      "attendu": 4.2
     },
     "0.2-0.4": {
       "n": 9,
-      "attendu": 8.2
+      "attendu": 8.4
     },
     "0.4-0.6": {
-      "n": 14,
-      "attendu": 8.2
+      "n": 15,
+      "attendu": 8.4
     },
     "0.6-0.8": {
       "n": 10,
-      "attendu": 8.2
+      "attendu": 8.4
     },
     "0.8-0.9": {
       "n": 0,
-      "attendu": 4.1
+      "attendu": 4.2
     },
     "0.9-1.0": {
       "n": 1,
-      "attendu": 4.1
+      "attendu": 4.2
     }
   },
   "detail": [
@@ -239,10 +239,15 @@
       "question_id": "47195",
       "type": "numerique",
       "rang": 0.4711
+    },
+    {
+      "question_id": "47197",
+      "type": "numerique",
+      "rang": 0.464
     }
   ],
-  "part_hors_fourchette": 0.098,
-  "p_valeur_trop_etroit": 0.9756,
+  "part_hors_fourchette": 0.095,
+  "p_valeur_trop_etroit": 0.9792,
   "verdict": "pas de signal de fourchettes trop étroites",
-  "calcule_le": "2026-12-25T03:48:30+00:00"
+  "calcule_le": "2026-12-26T03:50:17+00:00"
 }
