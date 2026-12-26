@@ -1,0 +1,223 @@
+{
+ "candidats": [
+  "CRO@6",
+  "EME@6",
+  "INC@6",
+  "CTR@6"
+ ],
+ "contre_candidate": [
+  "CTR@6"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "La production industrielle sud-coréenne rebondit de 3,4 % en novembre 2026 après une contraction de 1,7 % en octobre, et le taux d'utilisation des capacités manufacturières remonte de 3,0 points à 73,5 % (74,7 % en octobre, 76,8 % en septembre, 71,2 % en août).",
+   "objet": "production industrielle et taux d'utilisation des capacités manufacturières, Corée du Sud",
+   "source": "RTTNews, « South Korea Industrial Production Spikes 3.4% In November » (Statistics Korea) ; Ministry of Data and Statistics, Monthly Industrial Statistics, October 2026",
+   "source_url": "https://rttnews.com/2728692/south-korea-industrial-production-spikes-3-4-in-november.aspx",
+   "date_consultation": "2026-12-26",
+   "classe_source": "contemporain",
+   "contre_observation": "La production avait chuté de 3,7 % en octobre (semiconducteurs -7,4 %, automobiles -5,3 %) et le taux d'utilisation était retombé à 74,7 % après 76,8 % en septembre : la série alterne hausses et baisses marquées plutôt qu'une accélération continue.",
+   "portee": "substantielle",
+   "force_initiale": "F",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "RTTNews relayant Statistics Korea et le communiqué primaire du Ministry of Data and Statistics : deux producteurs distincts, l'un média, l'autre autorité statistique."
+   },
+   "passage": [
+    {
+     "localisation": "RTTNews, §1-2",
+     "relation": "soutient",
+     "extrait": "Industrial output in South Korea climbed 3.4 percent on month in November, Statistics Korea said on Thursday. That followed the 1.7 percent contraction in October."
+    },
+    {
+     "localisation": "Monthly Industrial Statistics, October 2026, section Capacity Utilization",
+     "relation": "soutient",
+     "extrait": "The Manufacturing Average Capacity Utilization Rate in October marked 74.7 percent, which decreased by 2.1 percentage points from the previous month."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une grandeur (production, taux d'utilisation) augmente à un taux qui dépend de son niveau, jusqu'à une limite de capacité",
+    "support": {
+     "type": "donnee",
+     "reference": "série mensuelle du taux d'utilisation des capacités manufacturières, Ministry of Data and Statistics (Monthly Industrial Statistics), 2026",
+     "disponible_le": "2026-11-30"
+    },
+    "attendu": "une série datée d'une même source dont l'accroissement suit le niveau atteint, avec une capacité limite identifiable",
+    "contredirait": "une hausse ponctuelle, ou à taux indépendant du niveau"
+   },
+   "option": {
+    "acteur": "Ministry of Data and Statistics / entreprises manufacturières",
+    "avant": "production en contraction en octobre (-3,7 %), utilisation à 74,7 %",
+    "apres": "production en hausse de 3,4 % en novembre, utilisation à 73,5 %"
+   },
+   "a6": "CROISSANCE@6 : EME → (aucune régularité collective apparue sans prescripteur ; les chiffres sont publiés par l'autorité statistique) ; PRO → (aucun ratio de concentration ou de proportion mesuré dans les faits) ; TRA → (la production change de niveau, non de forme ; aucune reconversion documentée)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Le taux d'utilisation des capacités manufacturières de novembre 2026, tel que publié le 30 décembre 2026 par le Ministry of Data and Statistics, est-il strictement supérieur à 73,15 % ?",
+   "si_oui": "CRO@6",
+   "si_non": "indetermine",
+   "resolution": "Monthly Industrial Statistics, November 2026 (Ministry of Data and Statistics, publication prévue le 2026-12-30), rubrique Manufacturing Average Capacity Utilization Rate",
+   "justification": {
+    "oui": "un taux supérieur à 73,15 % confirme la reprise mesurée de la production et de l'utilisation des capacités en novembre, marqueur de la croissance observée",
+    "non": "un taux inférieur ou égal à 73,15 % infirmerait la reprise et ne désignerait aucune autre carte ancrée"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "EME@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-26 | 5 jours] CROISSANCE@6[f]",
+ "disponible_le": "2026-12-26",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "South Korea manufacturing production and capacity utilization trend October-November 2026 semiconductor autos",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "EME@6"
+   ],
+   "requete": "Korea manufacturing capacity utilization November 2026 inventory build-up versus production rebound",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "South Korea manufacturing inventories inventory-to-shipment ratio October 2026 capacity utilization decline",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "Korea Monthly Industrial Statistics November 2026 release schedule Ministry of Data and Statistics",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@6",
+    "INC@6"
+   ],
+   "requete": "Korea manufacturing capacity utilization November 2026 preliminary estimate uncertainty versus consensus",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "South Korea industrial activity November 2026 export orders semiconductor demand outlook",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Korea manufacturing capacity utilization forecast November 2026 analyst expectations",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "CTR@6"
+   ],
+   "requete": "Korea manufacturing capacity constraints November 2026 production capacity limits",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "South Korea manufacturing capacity utilization volatility 2026 month-to-month swings",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Korea manufacturing capacity utilization seasonal pattern November historical 2015-2025",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "CRO@6"
+   ],
+   "requete": "Korea manufacturing capacity utilization November 2026 capacity constraints versus demand growth",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "South Korea manufacturing capacity utilization below 73 percent November historical cases",
+   "executee": true,
+   "date_execution": "2026-12-26"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si la valeur du taux moyen d'utilisation des capacités manufacturières de novembre 2026, telle que publiée pour la première fois dans « Monthly Industrial Statistics, November 2026 » / « 2026년 11월 산업활동동향 », est strictement supérieure à 73,15 % ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "Ministère des Données et Statistiques (Ministry of Data and Statistics, ex-Statistics Korea)",
+    "document": "Communiqué « Monthly Industrial Statistics, November 2026 » / « 2026년 11월 산업활동동향 », attendu vers le 30 décembre 2026, publié sur mods.go.kr (bid=11721)",
+    "regle_ambiguite": "Seule la valeur de première publication du mois de novembre 2026 compte ; les révisions ultérieures (publication de décembre 2026), les valeurs trimestrielles et l'indice de taux d'utilisation ne comptent pas ; en cas de retard, la résolution attend la publication ; si la version anglaise manque, la version coréenne ou une source crédible reprenant le chiffre du communiqué fait foi."
+   },
+   "vue_exterieure": {
+    "frequence": 0.6,
+    "classe_de_reference": "Mois où le taux moyen d'utilisation des capacités manufacturières, tel que publié pour la première fois, dépasse 73,15 %",
+    "source": "Ministère des Données et Statistiques (ex-Statistics Korea), série mensuelle « Monthly Industrial Statistics » / « 산업활동동향 », valeurs de première publication 2026 (janvier–octobre) [R1][R2]",
+    "periode": "2026-2026",
+    "disponible_le": "2026-11-27",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune autre classe honnête n'est disponible : la question résolue voisine [M1] porte sur une cote d'approbation présidentielle, événement sans rapport ; le registre historique de la série ne fournit pas de décompte mensuel vérifiable au-delà des valeurs 2026 citées dans [R1][R2].",
+    "ecart_critere": "Identique : la classe compte exactement les mois de publication officielle dont la valeur de première publication du taux moyen d'utilisation des capacités manufacturières dépasse strictement 73,15 %, ce qui est le critère de résolution lui-même, appliqué au mois de novembre 2026."
+   },
+   "programmation": {
+    "qui": "Ministère des Données et Statistiques (국가데이터처), via le calendrier de publication mensuel des Statistiques industrielles",
+    "engagement": "Calendrier de diffusion publié annonçant la sortie « Monthly Industrial Statistics, November 2026 » vers le 30 décembre 2026 à 08:00 KST"
+   }
+  }
+ ]
+}
