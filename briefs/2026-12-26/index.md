@@ -26,3 +26,8 @@
 - [brazil-sends-humanitarian-mission-to-paraguay-as-floods-kill](brazil-sends-humanitarian-mission-to-paraguay-as-floods-kill.md) (telephone/Qwen3-14B-Q4_0)
 - [ihc-allows-eobi-recoveries-on-notified-wages](ihc-allows-eobi-recoveries-on-notified-wages.md) (telephone/Qwen3-14B-Q4_0)
 - [world-rallies-behind-pakistan-after-deadly-kp-bombing](world-rallies-behind-pakistan-after-deadly-kp-bombing.md) (telephone/Qwen3-14B-Q4_0)
+- [lhc-says-disqualification-binding-in-plea-bargain-cases](lhc-says-disqualification-binding-in-plea-bargain-cases.md) (telephone/Qwen3-14B-Q4_0)
+- [12-suspects-arrested-case-registered-in-connection-with-suic](12-suspects-arrested-case-registered-in-connection-with-suic.md) (telephone/Qwen3-14B-Q4_0)
+- [russian-missiles-target-kyiv-after-christmas-truce-ends](russian-missiles-target-kyiv-after-christmas-truce-ends.md) (telephone/Qwen3-14B-Q4_0)
+- [iraq-s-kataeb-hezbollah-claims-it-targeted-u-s-base-in-kuwai](iraq-s-kataeb-hezbollah-claims-it-targeted-u-s-base-in-kuwai.md) (telephone/Qwen3-14B-Q4_0)
+- [twelve-suspects-arrested-in-connection-with-suicide-attack-i](twelve-suspects-arrested-in-connection-with-suicide-attack-i.md) (telephone/Qwen3-14B-Q4_0)
