@@ -2,13 +2,13 @@
  "lectures": [],
  "etat": {
   "prix": {
-   "type": "numerique",
-   "issues_admises": 0,
-   "jugees": 3,
+   "type": "binaire",
+   "issues_admises": 1,
+   "jugees": 4,
    "hors_domaine": 2,
    "verdicts": {
-    "hors_domaine": 2,
-    "conforme": 1
+    "conforme": 2,
+    "hors_domaine": 2
    },
    "integrite": {}
   },
@@ -27,8 +27,8 @@
   "briques_en_echec_au_scellement": 0,
   "compteurs": {}
  },
- "questions_vues": 2367,
- "questions_declenchees": 36,
+ "questions_vues": 2650,
+ "questions_declenchees": 44,
  "issues_non_admissibles": 0,
- "mis_a_jour": "2026-12-25"
+ "mis_a_jour": "2026-12-26"
 }
