@@ -1711,5 +1711,495 @@
    }
   ],
   "relu": "2026-12-20"
+ },
+ "asie-du-sud": {
+  "cibles": [
+   {
+    "id": "asie-du-sud:inde_pakistan",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:matieres_premieres",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:secheresses",
+    "sens": "+"
+   },
+   {
+    "id": "dette-emergents:inflation_locale",
+    "sens": "+"
+   },
+   {
+    "id": "crises-bancaires:confiance",
+    "sens": "-"
+   }
+  ],
+  "date": "2026-12-27",
+  "exemple": "Inde et Pakistan (Cachemire, crises militaires)",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "asie-du-sud:inde_pakistan",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:matieres_premieres",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:secheresses",
+    "sens": "+"
+   },
+   {
+    "id": "eau-moyen-orient:climat_regime",
+    "sens": "?"
+   },
+   {
+    "id": "dette-emergents:inflation_locale",
+    "sens": "+"
+   },
+   {
+    "id": "crises-bancaires:confiance",
+    "sens": "-"
+   }
+  ],
+  "relu": "2026-12-27"
+ },
+ "inde": {
+  "cibles": [
+   {
+    "id": "inde:chaleur",
+    "sens": "+"
+   },
+   {
+    "id": "inde:mousson",
+    "sens": "?"
+   },
+   {
+    "id": "inde:population_jeunesse",
+    "sens": "?"
+   },
+   {
+    "id": "inde:manipur",
+    "sens": "?"
+   },
+   {
+    "id": "inde:maoisme",
+    "sens": "?"
+   }
+  ],
+  "date": "2026-12-27",
+  "exemple": "Chaleur et vagues de chaleur",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "inde:chaleur",
+    "sens": "+"
+   },
+   {
+    "id": "inde:mousson",
+    "sens": "?"
+   },
+   {
+    "id": "inde:population_jeunesse",
+    "sens": "?"
+   },
+   {
+    "id": "inde:manipur",
+    "sens": "?"
+   },
+   {
+    "id": "inde:maoisme",
+    "sens": "?"
+   },
+   {
+    "id": "eau-moyen-orient:climat_regime",
+    "sens": "?"
+   }
+  ],
+  "relu": "2026-12-27"
+ },
+ "eau-moyen-orient": {
+  "cibles": [
+   {
+    "id": "eau-moyen-orient:chaleur",
+    "sens": "+"
+   },
+   {
+    "id": "eau-moyen-orient:climat_regime",
+    "sens": "+"
+   },
+   {
+    "id": "eau-moyen-orient:villes",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:secheresses",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:rayonnement",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-27",
+  "exemple": "Chaleur et évaporation",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "eau-moyen-orient:chaleur",
+    "sens": "+"
+   },
+   {
+    "id": "eau-moyen-orient:climat_regime",
+    "sens": "+"
+   },
+   {
+    "id": "eau-moyen-orient:etats_riverains",
+    "sens": "?"
+   },
+   {
+    "id": "eau-moyen-orient:villes",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:secheresses",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:rayonnement",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-27"
+ },
+ "soleil-espace": {
+  "cibles": [
+   {
+    "id": "soleil-espace:gps",
+    "sens": "+"
+   },
+   {
+    "id": "soleil-espace:satellites",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:rayonnement",
+    "sens": "+"
+   },
+   {
+    "id": "infrastructures-critiques:chaleur_tempetes",
+    "sens": "+"
+   },
+   {
+    "id": "transport-maritime:securite",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-27",
+  "exemple": "Navigation par satellite (GPS)",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "soleil-espace:gps",
+    "sens": "+"
+   },
+   {
+    "id": "soleil-espace:satellites",
+    "sens": "+"
+   },
+   {
+    "id": "climat-extremes:rayonnement",
+    "sens": "+"
+   },
+   {
+    "id": "infrastructures-critiques:chaleur_tempetes",
+    "sens": "+"
+   },
+   {
+    "id": "transport-maritime:securite",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:activite",
+    "sens": "?"
+   }
+  ],
+  "relu": "2026-12-27"
+ },
+ "amerique-latine": {
+  "cibles": [
+   {
+    "id": "amerique-latine:violences_criminelles",
+    "sens": "+"
+   },
+   {
+    "id": "amerique-latine:haiti",
+    "sens": "?"
+   },
+   {
+    "id": "elections-amerique-latine:economie",
+    "sens": "?"
+   },
+   {
+    "id": "elections-amerique-latine:recoltes_exports",
+    "sens": "?"
+   },
+   {
+    "id": "inflation-mondiale:monnaies",
+    "sens": "?"
+   },
+   {
+    "id": "crises-bancaires:marches",
+    "sens": "?"
+   }
+  ],
+  "date": "2026-12-27",
+  "exemple": "Violences criminelles (Mexique, Colombie, Équateur, Brésil)",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "amerique-latine:violences_criminelles",
+    "sens": "+"
+   },
+   {
+    "id": "amerique-latine:haiti",
+    "sens": "?"
+   },
+   {
+    "id": "elections-amerique-latine:economie",
+    "sens": "?"
+   },
+   {
+    "id": "elections-amerique-latine:recoltes_exports",
+    "sens": "?"
+   },
+   {
+    "id": "inflation-mondiale:monnaies",
+    "sens": "?"
+   },
+   {
+    "id": "crises-bancaires:marches",
+    "sens": "?"
+   }
+  ],
+  "relu": "2026-12-27"
+ },
+ "transport-maritime": {
+  "cibles": [
+   {
+    "id": "transport-maritime:flottes",
+    "sens": "+"
+   },
+   {
+    "id": "transport-maritime:ports",
+    "sens": "+"
+   },
+   {
+    "id": "transport-maritime:securite",
+    "sens": "+"
+   },
+   {
+    "id": "transport-maritime:contournement",
+    "sens": "+"
+   },
+   {
+    "id": "transport-maritime:detroits",
+    "sens": "+"
+   },
+   {
+    "id": "flux-mondiaux:noeuds_passages",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-27",
+  "exemple": "Flottes et armateurs",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "transport-maritime:flottes",
+    "sens": "+"
+   },
+   {
+    "id": "transport-maritime:ports",
+    "sens": "+"
+   },
+   {
+    "id": "transport-maritime:securite",
+    "sens": "+"
+   },
+   {
+    "id": "transport-maritime:contournement",
+    "sens": "+"
+   },
+   {
+    "id": "transport-maritime:detroits",
+    "sens": "+"
+   },
+   {
+    "id": "flux-mondiaux:noeuds_passages",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-27"
+ },
+ "information-cyber": {
+  "cibles": [
+   {
+    "id": "information-cyber:cyber",
+    "sens": "+"
+   },
+   {
+    "id": "information-cyber:coupures",
+    "sens": "+"
+   },
+   {
+    "id": "information-cyber:infrastructure",
+    "sens": "+"
+   },
+   {
+    "id": "information-cyber:recits",
+    "sens": "+"
+   },
+   {
+    "id": "infrastructures-critiques:attaques",
+    "sens": "+"
+   },
+   {
+    "id": "humain:risque_percu",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-27",
+  "exemple": "Cyberattaques (effets publics)",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "information-cyber:cyber",
+    "sens": "+"
+   },
+   {
+    "id": "information-cyber:coupures",
+    "sens": "+"
+   },
+   {
+    "id": "information-cyber:infrastructure",
+    "sens": "+"
+   },
+   {
+    "id": "information-cyber:recits",
+    "sens": "+"
+   },
+   {
+    "id": "infrastructures-critiques:attaques",
+    "sens": "+"
+   },
+   {
+    "id": "humain:risque_percu",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-27"
+ },
+ "economie-entreprises": {
+  "cibles": [
+   {
+    "id": "economie-entreprises:marches_actions",
+    "sens": "+"
+   },
+   {
+    "id": "energie-mondiale:decisions",
+    "sens": "+"
+   },
+   {
+    "id": "flux-mondiaux:flux_financiers",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-27",
+  "exemple": "Marchés d'actions (indices et amplitude des mouvements)",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "economie-entreprises:marches_actions",
+    "sens": "+"
+   },
+   {
+    "id": "energie-mondiale:decisions",
+    "sens": "+"
+   },
+   {
+    "id": "inflation-mondiale:monnaies",
+    "sens": "?"
+   },
+   {
+    "id": "dette-emergents:monnaies",
+    "sens": "?"
+   },
+   {
+    "id": "flux-mondiaux:flux_financiers",
+    "sens": "+"
+   },
+   {
+    "id": "politique-americaine:congres",
+    "sens": "?"
+   }
+  ],
+  "relu": "2026-12-27"
+ },
+ "calendriers-echeances|Statistique publiée": {
+  "cibles": [
+   {
+    "id": "calendriers-echeances:banques_centrales",
+    "sens": "+"
+   },
+   {
+    "id": "calendriers-echeances:marches",
+    "sens": "+"
+   },
+   {
+    "id": "inflation-mondiale:anticipations",
+    "sens": "+"
+   },
+   {
+    "id": "economie-chinoise:statistiques",
+    "sens": "+"
+   },
+   {
+    "id": "dette-emergents:monnaies",
+    "sens": "+"
+   }
+  ],
+  "date": "2026-12-27",
+  "exemple": "pmi",
+  "modele": "Qwen3-4B-Instruct-2507-Q4_0.gguf",
+  "propose": [
+   {
+    "id": "calendriers-echeances:banques_centrales",
+    "sens": "+"
+   },
+   {
+    "id": "calendriers-echeances:marches",
+    "sens": "+"
+   },
+   {
+    "id": "inflation-mondiale:anticipations",
+    "sens": "+"
+   },
+   {
+    "id": "inflation-mondiale:prix_conso",
+    "sens": "?"
+   },
+   {
+    "id": "economie-chinoise:statistiques",
+    "sens": "+"
+   },
+   {
+    "id": "dette-emergents:monnaies",
+    "sens": "+"
+   }
+  ],
+  "relu": "2026-12-27"
  }
 }

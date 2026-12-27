@@ -694,5 +694,605 @@
    35,
    0
   ]
+ },
+ "relief-et-montagnes:pluies_orographiques>climat-extremes:secheresses": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "84 jours",
+  "r_d": 0.056,
+  "r_c": null,
+  "n": [
+   873,
+   0
+  ]
+ },
+ "asie-du-sud:inde_pakistan>economie-chinoise:matieres_premieres": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "84 jours",
+  "r_d": -0.115,
+  "r_c": null,
+  "n": [
+   196,
+   0
+  ]
+ },
+ "asie-du-sud:inde_pakistan>climat-extremes:secheresses": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "immédiat",
+  "r_d": -0.054,
+  "r_c": null,
+  "n": [
+   679,
+   0
+  ]
+ },
+ "asie-du-sud:inde_pakistan>dette-emergents:inflation_locale": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "180 jours",
+  "r_d": -0.195,
+  "r_c": null,
+  "n": [
+   77,
+   0
+  ]
+ },
+ "asie-du-sud:inde_pakistan>crises-bancaires:confiance": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "70 jours",
+  "r_d": 0.089,
+  "r_c": null,
+  "n": [
+   407,
+   0
+  ]
+ },
+ "inde:chaleur>inde:mousson": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "35 jours",
+  "r_d": -0.075,
+  "r_c": null,
+  "n": [
+   880,
+   0
+  ]
+ },
+ "inde:chaleur>inde:population_jeunesse": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "63 jours",
+  "r_d": 0.208,
+  "r_c": 0.0,
+  "n": [
+   63,
+   0
+  ]
+ },
+ "inde:chaleur>inde:manipur": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "240 jours",
+  "r_d": 0.124,
+  "r_c": null,
+  "n": [
+   195,
+   0
+  ]
+ },
+ "inde:chaleur>inde:maoisme": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "240 jours",
+  "r_d": 0.124,
+  "r_c": null,
+  "n": [
+   195,
+   0
+  ]
+ },
+ "eau-moyen-orient:chaleur>eau-moyen-orient:villes": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "70 jours",
+  "r_d": 0.117,
+  "r_c": null,
+  "n": [
+   303,
+   0
+  ]
+ },
+ "eau-moyen-orient:chaleur>climat-extremes:secheresses": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "84 jours",
+  "r_d": 0.056,
+  "r_c": null,
+  "n": [
+   873,
+   0
+  ]
+ },
+ "eau-moyen-orient:chaleur>climat-extremes:rayonnement": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "70 jours",
+  "r_d": -0.071,
+  "r_c": null,
+  "n": [
+   875,
+   0
+  ]
+ },
+ "epidemies:milieu>epidemies:economie": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "70 jours",
+  "r_d": -0.154,
+  "r_c": null,
+  "n": [
+   198,
+   0
+  ]
+ },
+ "epidemies:milieu>climat-extremes:secheresses": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "21 jours",
+  "r_d": 0.076,
+  "r_c": null,
+  "n": [
+   882,
+   0
+  ]
+ },
+ "oceans-et-fleuves:fleuves>oceans-et-fleuves:climat": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "immédiat",
+  "r_d": -0.096,
+  "r_c": null,
+  "n": [
+   365,
+   0
+  ]
+ },
+ "oceans-et-fleuves:fleuves>oceans-et-fleuves:cycle": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "21 jours",
+  "r_d": -0.093,
+  "r_c": null,
+  "n": [
+   362,
+   0
+  ]
+ },
+ "guerre-levant:liban>guerre-levant:gaza": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "42 jours",
+  "r_d": 0.072,
+  "r_c": null,
+  "n": [
+   360,
+   0
+  ]
+ },
+ "guerre-levant:liban>guerre-levant:humanitaire": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "120 jours",
+  "r_d": -0.268,
+  "r_c": 0.0,
+  "n": [
+   27,
+   0
+  ]
+ },
+ "guerre-levant:liban>guerre-levant:iran": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "49 jours",
+  "r_d": 0.088,
+  "r_c": null,
+  "n": [
+   403,
+   0
+  ]
+ },
+ "guerre-levant:liban>guerre-levant:israel": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "14 jours",
+  "r_d": -0.063,
+  "r_c": null,
+  "n": [
+   408,
+   0
+  ]
+ },
+ "rivalite-sino-americaine:recits>rivalite-sino-americaine:commerce": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "7 jours",
+  "r_d": -0.143,
+  "r_c": null,
+  "n": [
+   207,
+   0
+  ]
+ },
+ "rivalite-sino-americaine:recits>rivalite-sino-americaine:technologie": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "28 jours",
+  "r_d": 0.446,
+  "r_c": 0.0,
+  "n": [
+   30,
+   0
+  ]
+ },
+ "rivalite-sino-americaine:recits>rivalite-sino-americaine:detroit_relief": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "56 jours",
+  "r_d": 0.157,
+  "r_c": null,
+  "n": [
+   200,
+   0
+  ]
+ },
+ "rivalite-sino-americaine:recits>rivalite-sino-americaine:diplomatie": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "21 jours",
+  "r_d": -0.154,
+  "r_c": null,
+  "n": [
+   311,
+   0
+  ]
+ },
+ "eau-moyen-orient:etats_riverains>eau-moyen-orient:chaleur": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "49 jours",
+  "r_d": -0.08,
+  "r_c": null,
+  "n": [
+   402,
+   0
+  ]
+ },
+ "eau-moyen-orient:etats_riverains>eau-moyen-orient:climat_regime": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "56 jours",
+  "r_d": -0.069,
+  "r_c": null,
+  "n": [
+   401,
+   0
+  ]
+ },
+ "eau-moyen-orient:etats_riverains>eau-moyen-orient:villes": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "42 jours",
+  "r_d": -0.153,
+  "r_c": null,
+  "n": [
+   307,
+   0
+  ]
+ },
+ "eau-moyen-orient:etats_riverains>climat-extremes:secheresses": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "21 jours",
+  "r_d": 0.062,
+  "r_c": null,
+  "n": [
+   406,
+   0
+  ]
+ },
+ "eau-moyen-orient:etats_riverains>climat-extremes:rayonnement": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "21 jours",
+  "r_d": 0.058,
+  "r_c": null,
+  "n": [
+   406,
+   0
+  ]
+ },
+ "amerique-latine:violences_criminelles>elections-amerique-latine:recoltes_exports": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "60 jours",
+  "r_d": 0.113,
+  "r_c": null,
+  "n": [
+   81,
+   0
+  ]
+ },
+ "transport-maritime:flottes>transport-maritime:ports": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "120 jours",
+  "r_d": 0.258,
+  "r_c": null,
+  "n": [
+   43,
+   0
+  ]
+ },
+ "guerre-levant:humanitaire>guerre-levant:gaza": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "210 jours",
+  "r_d": 0.555,
+  "r_c": 0.0,
+  "n": [
+   26,
+   0
+  ]
+ },
+ "guerre-levant:humanitaire>guerre-levant:iran": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "120 jours",
+  "r_d": 0.298,
+  "r_c": 0.0,
+  "n": [
+   27,
+   0
+  ]
+ },
+ "guerre-levant:humanitaire>guerre-levant:israel": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "120 jours",
+  "r_d": 0.258,
+  "r_c": 0.0,
+  "n": [
+   27,
+   0
+  ]
+ },
+ "guerre-levant:humanitaire>guerre-levant:liban": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "180 jours",
+  "r_d": 0.438,
+  "r_c": 0.0,
+  "n": [
+   24,
+   0
+  ]
+ },
+ "humain:risque_percu>humain:nous_eux": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "7 jours",
+  "r_d": 0.247,
+  "r_c": 0.0,
+  "n": [
+   26,
+   0
+  ]
+ },
+ "humain:disponibilite>humain:indices": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "84 jours",
+  "r_d": -0.13,
+  "r_c": null,
+  "n": [
+   353,
+   0
+  ]
+ },
+ "humain:disponibilite>humain:stress_chronique": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "30 jours",
+  "r_d": 0.812,
+  "r_c": -0.347,
+  "n": [
+   82,
+   45
+  ]
+ },
+ "humain:disponibilite>humain:risque_percu": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "7 jours",
+  "r_d": -0.3,
+  "r_c": 0.021,
+  "n": [
+   364,
+   207
+  ]
+ },
+ "humain:disponibilite>humain:nous_eux": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "35 jours",
+  "r_d": -0.556,
+  "r_c": 0.0,
+  "n": [
+   26,
+   0
+  ]
+ },
+ "humain:disponibilite>humain:contagion_complexe": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "immédiat",
+  "r_d": -0.291,
+  "r_c": 0.0,
+  "n": [
+   63,
+   0
+  ]
+ },
+ "information-cyber:cyber>information-cyber:coupures": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "70 jours",
+  "r_d": 0.368,
+  "r_c": null,
+  "n": [
+   38,
+   0
+  ]
+ },
+ "information-cyber:cyber>information-cyber:infrastructure": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "42 jours",
+  "r_d": -0.462,
+  "r_c": 0.0,
+  "n": [
+   30,
+   0
+  ]
+ },
+ "information-cyber:cyber>humain:risque_percu": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "immédiat",
+  "r_d": -0.227,
+  "r_c": null,
+  "n": [
+   60,
+   0
+  ]
+ },
+ "calendriers-echeances:banques_centrales>calendriers-echeances:marches": {
+  "couleur": "vert",
+  "date": "2026-12-27",
+  "sens": "+",
+  "delai": "immédiat",
+  "r_d": 0.392,
+  "r_c": 0.566,
+  "n": [
+   417,
+   207
+  ]
+ },
+ "calendriers-echeances:banques_centrales>inflation-mondiale:anticipations": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "63 jours",
+  "r_d": -0.147,
+  "r_c": null,
+  "n": [
+   408,
+   0
+  ]
+ },
+ "calendriers-echeances:banques_centrales>economie-chinoise:statistiques": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": null,
+  "delai": null,
+  "r_d": 0.0,
+  "r_c": 0.0,
+  "n": [
+   32,
+   0
+  ]
+ },
+ "calendriers-echeances:banques_centrales>dette-emergents:monnaies": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "56 jours",
+  "r_d": -0.081,
+  "r_c": null,
+  "n": [
+   409,
+   0
+  ]
+ },
+ "calendriers-echeances:saisons>calendriers-echeances:banques_centrales": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "70 jours",
+  "r_d": -0.062,
+  "r_c": null,
+  "n": [
+   875,
+   0
+  ]
+ },
+ "calendriers-echeances:saisons>economie-chinoise:statistiques": {
+  "couleur": "rouge",
+  "date": "2026-12-27",
+  "sens": "-",
+  "delai": "28 jours",
+  "r_d": -0.421,
+  "r_c": 0.0,
+  "n": [
+   32,
+   0
+  ]
  }
 }
