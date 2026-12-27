@@ -31,3 +31,7 @@
 - [russian-missiles-target-kyiv-after-christmas-truce-ends](russian-missiles-target-kyiv-after-christmas-truce-ends.md) (telephone/Qwen3-14B-Q4_0)
 - [iraq-s-kataeb-hezbollah-claims-it-targeted-u-s-base-in-kuwai](iraq-s-kataeb-hezbollah-claims-it-targeted-u-s-base-in-kuwai.md) (telephone/Qwen3-14B-Q4_0)
 - [twelve-suspects-arrested-in-connection-with-suicide-attack-i](twelve-suspects-arrested-in-connection-with-suicide-attack-i.md) (telephone/Qwen3-14B-Q4_0)
+- [russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations](russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations.md) (telephone/Qwen3-14B-Q4_0)
+- [no-serious-us-iran-ceasefire-talks-currently-under-way-top-i](no-serious-us-iran-ceasefire-talks-currently-under-way-top-i.md) (telephone/Qwen3-14B-Q4_0)
+- [christmas-truce-announced-by-russian-president-ends](christmas-truce-announced-by-russian-president-ends.md) (telephone/Qwen3-14B-Q4_0)
+- [high-time-for-us-to-stop-supporting-zelensky-former-trump-ai](high-time-for-us-to-stop-supporting-zelensky-former-trump-ai.md) (telephone/Qwen3-14B-Q4_0)
