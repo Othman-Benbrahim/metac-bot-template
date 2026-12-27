@@ -1,9 +1,15 @@
 {
- "calcule_le": "2026-12-26",
+ "calcule_le": "2026-12-27",
  "procedure": "preenregistrements/alarme-nuisance.md",
  "seuil_e": 20.0,
  "traces": 95,
  "suivis": {
+  "brique:escalade": {
+   "questions": 1,
+   "perte_cumulee_points": -96.3,
+   "e": 0.978,
+   "alarme": false
+  },
   "contradicteur_garde_fou": {
    "questions": 2,
    "perte_cumulee_points": -18.9,
@@ -11,9 +17,9 @@
    "alarme": false
   },
   "pipeline": {
-   "questions": 29,
-   "perte_cumulee_points": -488.5,
-   "e": 0.863,
+   "questions": 40,
+   "perte_cumulee_points": -247.3,
+   "e": 0.899,
    "alarme": false
   }
  },

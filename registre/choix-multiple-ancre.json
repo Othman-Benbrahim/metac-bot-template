@@ -1,10 +1,10 @@
 {
  "w": 0.15,
  "questions_au_journal": 43,
- "resolues": 18,
- "ecart_moyen": -0.0544,
+ "resolues": 23,
+ "ecart_moyen": -0.0855,
  "e_processus": {
-  "richesse": 1.0668,
+  "richesse": 1.1428,
   "seuil": 20.0,
   "atteint_a": null,
   "trajet": [
@@ -25,7 +25,12 @@
    1.0392,
    1.0405,
    1.0631,
-   1.0668
+   1.0668,
+   1.0697,
+   1.1473,
+   1.1399,
+   1.1523,
+   1.1428
   ]
  },
  "verdict": "en cours",
@@ -191,6 +196,51 @@
    "p_bot_gagnante": 0.25,
    "p_melange_gagnante": 0.2625,
    "ecart": -0.0488
+  },
+  {
+   "question_id": "47325",
+   "titre": "What volcano alert level will USGS HVO list for Kīlauea in the daily update issued on Dece",
+   "n_options": 4,
+   "constatee_le": "2026-12-27T03:46:42+00:00",
+   "p_bot_gagnante": 0.2,
+   "p_melange_gagnante": 0.2075,
+   "ecart": -0.0368
+  },
+  {
+   "question_id": "47326",
+   "titre": "Which model will be ranked #1 in the Overall category of LMArena's Text Arena leaderboard ",
+   "n_options": 8,
+   "constatee_le": "2026-12-27T03:46:42+00:00",
+   "p_bot_gagnante": 0.01,
+   "p_melange_gagnante": 0.0272,
+   "ecart": -1.0025
+  },
+  {
+   "question_id": "47332",
+   "titre": "Which parties will hold the speaker and deputy speaker posts of the New Taipei City Counci",
+   "n_options": 4,
+   "constatee_le": "2026-12-27T03:46:42+00:00",
+   "p_bot_gagnante": 0.58,
+   "p_melange_gagnante": 0.5305,
+   "ecart": 0.0892
+  },
+  {
+   "question_id": "47338",
+   "titre": "In which price range will the ICE EUA December 2027 futures settle on 24 December 2026?",
+   "n_options": 8,
+   "constatee_le": "2026-12-27T03:46:42+00:00",
+   "p_bot_gagnante": 0.06,
+   "p_melange_gagnante": 0.0697,
+   "ecart": -0.1506
+  },
+  {
+   "question_id": "47340",
+   "titre": "Who will be sworn in as Yunlin County magistrate on December 25, 2026?",
+   "n_options": 4,
+   "constatee_le": "2026-12-27T03:46:42+00:00",
+   "p_bot_gagnante": 0.88,
+   "p_melange_gagnante": 0.7855,
+   "ecart": 0.1136
   }
  ],
  "note": "écart = perte(mélange) − perte(bot) sur l'option gagnante ; négatif : le mélange aide"
