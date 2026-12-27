@@ -26,3 +26,8 @@
 - [pti-accuses-india-of-fomenting-terrorism-in-pakistan-calls-o](pti-accuses-india-of-fomenting-terrorism-in-pakistan-calls-o.md) (telephone/Qwen3-14B-Q4_0)
 - [israels-latest-anti-government-protest-turns-violent-as-new](israels-latest-anti-government-protest-turns-violent-as-new.md) (telephone/Qwen3-14B-Q4_0)
 - [hezbollah-supporters-block-beirut-airport-as-anti-government](hezbollah-supporters-block-beirut-airport-as-anti-government.md) (telephone/Qwen3-14B-Q4_0)
+- [iraqi-delegation-in-iran-for-talks-on-tanker-attacks-faction](iraqi-delegation-in-iran-for-talks-on-tanker-attacks-faction.md) (telephone/Qwen3-14B-Q4_0)
+- [former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-govern](former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-govern.md) (telephone/Qwen3-14B-Q4_0)
+- [latest-ceasefire-between-russia-ukraine-broadly-held-russian](latest-ceasefire-between-russia-ukraine-broadly-held-russian.md) (telephone/Qwen3-14B-Q4_0)
+- [russian-forces-strictly-observed-ceasefire-regime-on-decembe](russian-forces-strictly-observed-ceasefire-regime-on-decembe.md) (telephone/Qwen3-14B-Q4_0)
+- [russia-strikes-ukrainian-military-targets-with-high-precisio](russia-strikes-ukrainian-military-targets-with-high-precisio.md) (telephone/Qwen3-14B-Q4_0)
