@@ -451,6 +451,31 @@
    "meme_fiche": false,
    "source": "micro-hypothèses 2026-12-20 (registre/micro-hypotheses)",
    "texte": "angle mort mesuré : Ports et terminaux → Activité économique (sens opposé)"
+  },
+  {
+   "de": "politique-americaine:tribunaux",
+   "vers": "information-cyber:cyber",
+   "sorte": "angle_mort",
+   "effet": "+",
+   "delai": "70 jours",
+   "date": "2026-12-27",
+   "series": [
+    "tribunaux:scotus",
+    "cyber_kev"
+   ],
+   "r_decouverte": 0.55,
+   "r_confirmation": 0.182,
+   "n": [
+    50,
+    198
+   ],
+   "relecteur": {
+    "avis": "cause_commune",
+    "explication": "Les deux séries réagissent probablement à des facteurs externes partagés (ex. tensions géopolitiques ou cycles législatifs) plutôt qu'à une influence directe du nombre de décisions judiciaires sur les cyberattaques."
+   },
+   "meme_fiche": false,
+   "source": "micro-hypothèses 2026-12-27 (registre/micro-hypotheses)",
+   "texte": "angle mort mesuré : Tribunaux → Cyberattaques (effets publics) (même sens)"
   }
  ]
 }

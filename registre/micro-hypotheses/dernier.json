@@ -1,36 +1,36 @@
 {
  "preenregistrement": "preenregistrements/micro-hypotheses.md",
- "date": "2026-12-20",
- "calcule": "2026-12-20T03:40Z",
- "compartiments_avec_serie": 250,
+ "date": "2026-12-27",
+ "calcule": "2026-12-27T04:33Z",
+ "compartiments_avec_serie": 252,
  "compartiments": 886,
  "lot1": {
   "relation": {
-   "testees": 214,
+   "testees": 217,
    "decouverte": 15,
-   "tiennent": 4
+   "tiennent": 7
   },
   "pont": {
-   "testees": 170,
+   "testees": 172,
    "decouverte": 6,
    "tiennent": 3
   },
   "angle_mort": {
-   "testees": 23758,
+   "testees": 24430,
    "decouverte": 183,
-   "tiennent": 12
+   "tiennent": 14
   }
  },
  "lot2_chaines": {
-  "testees": 0,
-  "decouverte": 0,
-  "tiennent": 0
+  "testees": 1,
+  "decouverte": 1,
+  "tiennent": 1
  },
  "verifiees": 0,
  "contestees": 0,
- "co_mouvements": 1,
- "angles_morts_nouveaux": 6,
+ "co_mouvements": 0,
+ "angles_morts_nouveaux": 1,
  "mesures_manquantes_cherchees": 20,
- "mesures_rejetees": 15,
+ "mesures_rejetees": 14,
  "appels_agents": 40
 }
