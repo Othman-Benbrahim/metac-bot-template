@@ -1,8 +1,8 @@
 {
  "preenregistrement": "preenregistrements/micro-hypotheses-boursieres.md",
- "date": "2026-12-20",
- "calcule": "2026-12-20T07:30Z",
- "sources": 163,
+ "date": "2026-12-27",
+ "calcule": "2026-12-27T07:51Z",
+ "sources": 165,
  "cibles": [
   "CBBTCUSD",
   "CBETHUSD",
@@ -15,11 +15,11 @@
   "OR",
   "SP500"
  ],
- "testees": 980,
+ "testees": 800,
  "compte": {
   "vert": 0,
-  "rouge": 220,
-  "gris": 760
+  "rouge": 0,
+  "gris": 800
  },
  "deja_mesurees": 0,
  "niveau2_pertinentes": 0,
