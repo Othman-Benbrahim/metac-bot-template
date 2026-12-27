@@ -16,3 +16,8 @@
 - [manifestations-massives-a-tel-aviv-contre-le-nouveau-gouvern](manifestations-massives-a-tel-aviv-contre-le-nouveau-gouvern.md) (mistral/mistral-small-latest)
 - [paraguay-evacue-une-ville-avant-des-inondations-liees-a-el-n](paraguay-evacue-une-ville-avant-des-inondations-liees-a-el-n.md) (mistral/mistral-small-latest)
 - [israel-affirme-avoir-tue-le-chef-d-etat-major-du-hezbollah-a](israel-affirme-avoir-tue-le-chef-d-etat-major-du-hezbollah-a.md) (mistral/mistral-small-latest)
+- [israels-new-pm-warns-against-incitement-as-anti-government-p](israels-new-pm-warns-against-incitement-as-anti-government-p.md) (telephone/Qwen3-14B-Q4_0)
+- [20-women-killed-in-second-nigeria-stampede-during-christmas](20-women-killed-in-second-nigeria-stampede-during-christmas.md) (telephone/Qwen3-14B-Q4_0)
+- [hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-d](hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-d.md) (telephone/Qwen3-14B-Q4_0)
+- [putin-slams-regional-officials-over-heat-water-outage-in-fre](putin-slams-regional-officials-over-heat-water-outage-in-fre.md) (telephone/Qwen3-14B-Q4_0)
+- [nccia-arrests-40-in-raid-on-illegal-call-centre-in-lahore](nccia-arrests-40-in-raid-on-illegal-call-centre-in-lahore.md) (telephone/Qwen3-14B-Q4_0)
