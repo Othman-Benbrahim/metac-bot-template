@@ -1,39 +1,39 @@
 {
  "preenregistrement": "preenregistrements/puits-grises.md",
- "date": "2026-12-20",
- "calcule": "2026-12-20T08:01Z",
+ "date": "2026-12-27",
+ "calcule": "2026-12-27T08:22Z",
  "pages": {
   "actualite": {
-   "lot": "2026-12-20",
-   "grises": 14,
+   "lot": "2026-12-27",
+   "grises": 21,
    "causes": {
-    "gabarit": 4,
-    "recente": 10
+    "recente": 21
    }
   },
   "bourse": {
-   "lot": "2026-12-20",
-   "grises": 760,
+   "lot": "2026-12-27",
+   "grises": 800,
    "causes": {
     "annuelle": 260,
-    "recente": 480,
+    "recente": 520,
     "a_retester": 20
    }
   }
  },
- "ressources_manquantes": 24,
- "deja_traitees": 21,
+ "ressources_manquantes": 27,
+ "deja_traitees": 24,
  "cherchees": 3,
  "proposees": {
+  "actualite": 1,
   "bourse": 1
  },
  "statuts": {
-  "introuvable": 1,
-  "ecarte": 1,
-  "propose": 1
+  "propose": 2,
+  "introuvable": 1
  },
  "fichiers": {
-  "bourse": "registre/micro-boursieres/ressources-2026-12-20.txt"
+  "actualite": "registre/hypotheses-actualite/ressources-2026-12-27.txt",
+  "bourse": "registre/micro-boursieres/ressources-2026-12-27.txt"
  },
  "appels_modele": 6
 }
