@@ -1,29 +1,29 @@
 {
- "genere_le": "2026-12-26",
+ "genere_le": "2026-12-27",
  "compartiments_sans_serie": [
   [
    "dirigeants-elus:executifs",
-   80
-  ],
-  [
-   "politique-interieure:gouvernement",
-   50
+   81
   ],
   [
    "militaire:forces",
-   49
+   53
+  ],
+  [
+   "politique-interieure:gouvernement",
+   51
   ],
   [
    "asie-du-sud:pakistan_interieur",
-   43
+   46
   ],
   [
    "politique-interieure:contestation",
-   31
+   34
   ],
   [
    "securite-publique:justice",
-   31
+   33
   ],
   [
    "militaire:technologies",
@@ -31,15 +31,23 @@
   ],
   [
    "politique-interieure:procedures",
-   23
+   25
+  ],
+  [
+   "politique-interieure:partis",
+   21
   ],
   [
    "politique-interieure:elections",
    21
   ],
   [
-   "politique-interieure:partis",
-   20
+   "securite-publique:alertes",
+   18
+  ],
+  [
+   "dirigeants-elus:justice_immunites",
+   17
   ],
   [
    "monnaie-pouvoir:sanctions_financieres",
@@ -47,14 +55,6 @@
   ],
   [
    "dirigeants-elus:diplomatie_personnelle",
-   16
-  ],
-  [
-   "securite-publique:alertes",
-   16
-  ],
-  [
-   "dirigeants-elus:justice_immunites",
    16
   ],
   [
@@ -66,11 +66,11 @@
    13
   ],
   [
-   "economie-entreprises:entreprises",
-   9
+   "dirigeants-elus:departs",
+   10
   ],
   [
-   "dirigeants-elus:departs",
+   "economie-entreprises:entreprises",
    9
   ],
   [
@@ -106,6 +106,10 @@
    7
   ],
   [
+   "societe-droits:droits_humains",
+   7
+  ],
+  [
    "climat-extremes:tempetes",
    7
   ],
@@ -122,11 +126,11 @@
    6
   ],
   [
-   "militaire:doctrines",
+   "information-cyber:plateformes",
    6
   ],
   [
-   "societe-droits:droits_humains",
+   "militaire:doctrines",
    6
   ],
   [
@@ -142,7 +146,7 @@
    5
   ],
   [
-   "information-cyber:plateformes",
+   "militaire:alliances",
    5
   ],
   [
@@ -170,15 +174,15 @@
    5
   ],
   [
+   "politique-interieure:regime",
+   5
+  ],
+  [
    "information-cyber:recits",
    4
   ],
   [
    "economie-entreprises:regles_sectorielles",
-   4
-  ],
-  [
-   "militaire:alliances",
    4
   ],
   [
@@ -210,6 +214,10 @@
    4
   ],
   [
+   "economie-entreprises:agriculture",
+   4
+  ],
+  [
    "organisations-internationales:commerce_mondial",
    4
   ],
@@ -218,19 +226,11 @@
    4
   ],
   [
-   "politique-interieure:regime",
-   4
-  ],
-  [
    "organisations-internationales:sante_mondiale",
    3
   ],
   [
    "plancher-social:pauvrete",
-   3
-  ],
-  [
-   "economie-entreprises:agriculture",
    3
   ],
   [
@@ -299,6 +299,10 @@
   ],
   [
    "culture-memoire:usages_memoire",
+   2
+  ],
+  [
+   "asie-du-nord-est:coree_du_nord",
    2
   ],
   [
@@ -378,10 +382,6 @@
    1
   ],
   [
-   "asie-du-nord-est:coree_du_nord",
-   1
-  ],
-  [
    "corruption:lutte",
    1
   ],
@@ -439,6 +439,18 @@
   ],
   [
    "reseaux-transport:aerien",
+   1
+  ],
+  [
+   "croyances-religions:christianisme",
+   1
+  ],
+  [
+   "biodiversite-sols:surexploitation",
+   1
+  ],
+  [
+   "culture-memoire:patrimoine",
    1
   ]
  ]

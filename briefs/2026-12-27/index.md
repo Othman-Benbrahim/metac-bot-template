@@ -1,0 +1,18 @@
+# Briefs du 2026-12-27
+
+- [une-frappe-israelienne-contre-un-commandant-du-hezbollah-men](une-frappe-israelienne-contre-un-commandant-du-hezbollah-men.md) (mistral/mistral-small-latest)
+- [singapour-en-2026-remaniements-politiques-debat-sur-les-dial](singapour-en-2026-remaniements-politiques-debat-sur-les-dial.md) (mistral/mistral-small-latest)
+- [attaques-russes-sur-kyiv-des-la-fin-de-la-treve-de-noel-2026](attaques-russes-sur-kyiv-des-la-fin-de-la-treve-de-noel-2026.md) (mistral/mistral-small-latest)
+- [paysans-pakistanais-menacent-de-protester-et-de-faire-la-gre](paysans-pakistanais-menacent-de-protester-et-de-faire-la-gre.md) (mistral/mistral-small-latest)
+- [israel-affirme-avoir-vise-le-chef-d-etat-major-du-hezbollah](israel-affirme-avoir-vise-le-chef-d-etat-major-du-hezbollah.md) (mistral/mistral-small-latest)
+- [soixante-sept-blesses-lors-de-violences-a-tel-aviv-apres-une](soixante-sept-blesses-lors-de-violences-a-tel-aviv-apres-une.md) (mistral/mistral-small-latest)
+- [eff-plaide-pour-un-meilleur-controle-des-donnees-personnelle](eff-plaide-pour-un-meilleur-controle-des-donnees-personnelle.md) (mistral/mistral-small-latest)
+- [premieres-images-du-satellite-espion-gen-3-de-blacksky](premieres-images-du-satellite-espion-gen-3-de-blacksky.md) (mistral/mistral-small-latest)
+- [blocages-d-axes-strategiques-a-tindouf-la-contestation-s-int](blocages-d-axes-strategiques-a-tindouf-la-contestation-s-int.md) (mistral/mistral-small-latest)
+- [pourquoi-la-finlande-ninvoque-pas-larticle-5-apres-lintrusio](pourquoi-la-finlande-ninvoque-pas-larticle-5-apres-lintrusio.md) (mistral/mistral-small-latest)
+- [attaque-d-un-poste-frontalier-peruvien-par-un-groupe-arme-et](attaque-d-un-poste-frontalier-peruvien-par-un-groupe-arme-et.md) (mistral/mistral-small-latest)
+- [violences-lors-de-manifestations-anti-gouvernement-en-israel](violences-lors-de-manifestations-anti-gouvernement-en-israel.md) (mistral/mistral-small-latest)
+- [israel-revendique-une-frappe-pres-de-beyrouth-ciblant-un-com](israel-revendique-une-frappe-pres-de-beyrouth-ciblant-un-com.md) (mistral/mistral-small-latest)
+- [manifestations-massives-a-tel-aviv-contre-le-nouveau-gouvern](manifestations-massives-a-tel-aviv-contre-le-nouveau-gouvern.md) (mistral/mistral-small-latest)
+- [paraguay-evacue-une-ville-avant-des-inondations-liees-a-el-n](paraguay-evacue-une-ville-avant-des-inondations-liees-a-el-n.md) (mistral/mistral-small-latest)
+- [israel-affirme-avoir-tue-le-chef-d-etat-major-du-hezbollah-a](israel-affirme-avoir-tue-le-chef-d-etat-major-du-hezbollah-a.md) (mistral/mistral-small-latest)
