@@ -21,3 +21,8 @@
 - [hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-d](hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-d.md) (telephone/Qwen3-14B-Q4_0)
 - [putin-slams-regional-officials-over-heat-water-outage-in-fre](putin-slams-regional-officials-over-heat-water-outage-in-fre.md) (telephone/Qwen3-14B-Q4_0)
 - [nccia-arrests-40-in-raid-on-illegal-call-centre-in-lahore](nccia-arrests-40-in-raid-on-illegal-call-centre-in-lahore.md) (telephone/Qwen3-14B-Q4_0)
+- [heavy-snow-paralyses-gilgit-baltistan-as-balochistan-freezes](heavy-snow-paralyses-gilgit-baltistan-as-balochistan-freezes.md) (telephone/Qwen3-14B-Q4_0)
+- [president-signs-4-bills-into-law-including-one-creating-auth](president-signs-4-bills-into-law-including-one-creating-auth.md) (telephone/Qwen3-14B-Q4_0)
+- [pti-accuses-india-of-fomenting-terrorism-in-pakistan-calls-o](pti-accuses-india-of-fomenting-terrorism-in-pakistan-calls-o.md) (telephone/Qwen3-14B-Q4_0)
+- [israels-latest-anti-government-protest-turns-violent-as-new](israels-latest-anti-government-protest-turns-violent-as-new.md) (telephone/Qwen3-14B-Q4_0)
+- [hezbollah-supporters-block-beirut-airport-as-anti-government](hezbollah-supporters-block-beirut-airport-as-anti-government.md) (telephone/Qwen3-14B-Q4_0)
