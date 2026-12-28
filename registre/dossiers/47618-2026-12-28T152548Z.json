@@ -1,0 +1,310 @@
+{
+ "candidats": [
+  "CTR@8",
+  "HIE@8",
+  "INC@8",
+  "POL@8",
+  "EME@5",
+  "HIE@5"
+ ],
+ "contre_candidate": [
+  "INC@8",
+  "EME@5"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 8,
+   "intensite": "f",
+   "fait": "Dans United States v. Garay-Sierra (1st Cir., 2018-03-16), le juge a accepté l'accord de plaidoyer mais rejeté la recommandation conjointe de 60 mois et imposé 84 mois, la Rule 11(c)(1)(B) précisant que la recommandation « does not bind » le juge : la recommandation conjointe ne lie pas le tribunal.",
+   "objet": "pouvoir de sentencing du juge fédéral face à la recommandation conjointe des parties",
+   "source": "United States v. Garay-Sierra, 1st Cir. (2018-03-16), via law.justia.com",
+   "source_url": "https://law.justia.com/cases/federal/appellate-courts/ca1/16-2394/16-2394-2018-03-16.html",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Dans l'affaire Arbery (2022), le juge Wood a rejeté l'accord (c)(1)(C) lui-même, ce qui montre que le juge peut aussi refuser l'accord, pas seulement la recommandation.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "unique",
+   "passage": [
+    {
+     "localisation": "opinion, section sur la Rule 11(c)(1)(B)",
+     "relation": "soutient",
+     "extrait": "the judge did accept the plea agreement — the judge simply rejected the parties' joint sentencing recommendation, as he had every right to do"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une règle de procédure (Rule 11(c)(1)(B)) retire au juge l'obligation de suivre la recommandation conjointe, laissant la peine dans son espace d'action",
+    "support": {
+     "type": "loi",
+     "reference": "Fed. R. Crim. P. 11(c)(1)(B) : « such a recommendation or request does not bind » le juge",
+     "disponible_le": "2018-03-16"
+    },
+    "attendu": "le juge peut imposer une peine différente de la recommandation conjointe sans que le défendeur puisse retirer son plaidoyer",
+    "contredirait": "une recommandation conjointe qui lierait le juge ou dont l'écart serait sanctionné"
+   },
+   "option": {
+    "acteur": "juge Kane",
+    "avant": "suivre la recommandation conjointe vie + 50 ans",
+    "apres": "imposer toute peine dans les maxima statutaires"
+   },
+   "a6": "CTR@8 : HIE → (le pouvoir du juge sur la peine est un ordre de positions, mais le fait ancré est la règle qui retire l'obligation de suivre la recommandation, pas une validation hiérarchique) ; INC → (la règle borne l'espace de la peine, elle ne crée pas d'attente organisée) ; POL → (aucun champ à deux pôles dans le fait) ; SEU → (aucune décision définitive ni chose jugée observée) ; TRC → (la Rule 11 est une règle active, pas un précédent hérité)"
+  },
+  {
+   "carte": "HIE",
+   "strate": 8,
+   "intensite": "f",
+   "fait": "Dans United States v. Garay-Sierra (1st Cir., 2018-03-16), le juge a accepté l'accord de plaidoyer mais rejeté la recommandation conjointe de 60 mois et imposé 84 mois, la Rule 11(c)(1)(B) précisant que la recommandation « does not bind » le juge : le juge prime sur la recommandation des parties.",
+   "objet": "préséance du juge fédéral sur la recommandation conjointe des parties",
+   "source": "United States v. Garay-Sierra, 1st Cir. (2018-03-16), via law.justia.com",
+   "source_url": "https://law.justia.com/cases/federal/appellate-courts/ca1/16-2394/16-2394-2018-03-16.html",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Dans l'affaire Arbery (2022), le juge Wood a rejeté l'accord (c)(1)(C) lui-même, ce qui montre que le juge peut aussi refuser l'accord, pas seulement la recommandation.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "unique",
+   "passage": [
+    {
+     "localisation": "opinion, section sur la Rule 11(c)(1)(B)",
+     "relation": "soutient",
+     "extrait": "the judge did accept the plea agreement — the judge simply rejected the parties' joint sentencing recommendation, as he had every right to do"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "la Rule 11(c)(1)(B) établit que la recommandation des parties ne lie pas le juge, qui prime sur elle",
+    "support": {
+     "type": "loi",
+     "reference": "Fed. R. Crim. P. 11(c)(1)(B)",
+     "disponible_le": "2018-03-16"
+    },
+    "attendu": "le juge peut imposer une peine différente de la recommandation conjointe sans que le défendeur puisse retirer son plaidoyer",
+    "contredirait": "une recommandation conjointe qui lierait le juge ou dont l'écart serait sanctionné"
+   },
+   "option": {
+    "acteur": "juge Kane",
+    "avant": "suivre la recommandation conjointe vie + 50 ans",
+    "apres": "imposer toute peine dans les maxima statutaires"
+   },
+   "a6": "HIE@8 : CTR → (le fait ancré est la règle qui retire l'obligation de suivre la recommandation, pas une validation hiérarchique) ; PRO → (aucun rapport de grandeurs dans le fait) ; REC → (aucun échange de faveurs entre unités) ; RES → (aucun alignement de rythmes)"
+  },
+  {
+   "carte": "INC",
+   "strate": 8,
+   "intensite": "f",
+   "fait": "Dans United States v. Garay-Sierra (1st Cir., 2018-03-16), le juge a accepté l'accord de plaidoyer mais rejeté la recommandation conjointe de 60 mois et imposé 84 mois, la Rule 11(c)(1)(B) précisant que la recommandation « does not bind » le juge : la peine reste indéterminée jusqu'à la prononciation.",
+   "objet": "indétermination de la peine fédérale avant le prononcé",
+   "source": "United States v. Garay-Sierra, 1st Cir. (2018-03-16), via law.justia.com",
+   "source_url": "https://law.justia.com/cases/federal/appellate-courts/ca1/16-2394/16-2394-2018-03-16.html",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Dans l'affaire Arbery (2022), le juge Wood a rejeté l'accord (c)(1)(C) lui-même, ce qui montre que le juge peut aussi refuser l'accord, pas seulement la recommandation.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "unique",
+   "passage": [
+    {
+     "localisation": "opinion, section sur la Rule 11(c)(1)(B)",
+     "relation": "soutient",
+     "extrait": "the judge did accept the plea agreement — the judge simply rejected the parties' joint sentencing recommendation, as he had every right to do"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "la Rule 11(c)(1)(B) laisse la peine indéterminée jusqu'au prononcé, la recommandation conjointe n'étant qu'indicative",
+    "support": {
+     "type": "loi",
+     "reference": "Fed. R. Crim. P. 11(c)(1)(B)",
+     "disponible_le": "2018-03-16"
+    },
+    "attendu": "le juge peut imposer une peine différente de la recommandation conjointe sans que le défendeur puisse retirer son plaidoyer",
+    "contredirait": "une recommandation conjointe qui lierait le juge ou dont l'écart serait sanctionné"
+   },
+   "option": {
+    "acteur": "juge Kane",
+    "avant": "suivre la recommandation conjointe vie + 50 ans",
+    "apres": "imposer toute peine dans les maxima statutaires"
+   },
+   "a6": "INC@8 : CTR → (la règle borne l'espace de la peine, elle ne crée pas d'attente organisée) ; EME → (aucune régularité collective apparue sans prescription)"
+  }
+ ],
+ "liaisons": [
+  "CTR@8 appui HIE@8",
+  "CTR@8 appui INC@8"
+ ],
+ "preuves_liaisons": [
+  "United States v. Garay-Sierra (1st Cir., 2018-03-16) : le juge accepte l'accord mais rejette la recommandation conjointe (60 → 84 mois), la Rule 11(c)(1)(B) disant que la recommandation « does not bind » le juge — la règle qui retire l'obligation de suivre la recommandation soutient la préséance du ",
+  "United States v. Garay-Sierra (1st Cir., 2018-03-16) : la même règle laisse la peine indéterminée jusqu'au prononcé, le juge pouvant imposer 84 mois au lieu des 60 recommandés — la contrainte soutient l'indétermination de la peine."
+ ],
+ "questions": [
+  {
+   "question": "Le juge Kane a-t-il, lors de l'audience du 7 janvier 2027, prononcé une peine agrégée différente de la vie plus 50 ans recommandée conjointement ?",
+   "si_oui": "CTR@8",
+   "si_non": "indetermine",
+   "resolution": "communiqué du DOJ (justice.gov) ou compte rendu d'audience du 7-8 janvier 2027 dans l'affaire No. 1:25-cr-00194-JLK (D. Colo.)",
+   "justification": {
+    "oui": "un écart au prononcé confirme que la recommandation conjointe ne liait pas le juge (Rule 11(c)(1)(B)) et que la contrainte statutaire seule bornait la peine",
+    "non": "l'absence d'écart ne départage pas la lecture : la recommandation aurait été suivie sans que la règle soit testée"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "POL@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "EME@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "POL@8": "non_cherchee",
+  "EME@5": "non_cherchee",
+  "HIE@5": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-28 | 11 jours] CONTRAINTE@8[f] + HIÉRARCHIE@8[f] + INCERTITUDE@8[f]",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@8"
+   ],
+   "requete": "federal sentencing hearings where statutory mandatory consecutive terms fixed the aggregate sentence 2015-2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@8",
+    "HIE@8"
+   ],
+   "requete": "judge discretion versus statutory mandatory minimum in federal hate crime sentencing",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@8"
+   ],
+   "requete": "federal judges departing below joint plea recommendation in hate crime cases",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@8"
+   ],
+   "requete": "senior federal judge sentencing independently of plea bargain advisory guidelines",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@8",
+    "INC@8"
+   ],
+   "requete": "judge publicly undecided before sentencing versus announced sentence outcomes",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@8"
+   ],
+   "requete": "judge rejects plea agreement sentence recommendation and imposes different term",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@8"
+   ],
+   "requete": "sentencing hearing postponed or rescheduled federal court 2026-2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@8",
+    "POL@8"
+   ],
+   "requete": "victim statements and political pressure influencing federal sentencing outcome",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@8"
+   ],
+   "requete": "sentencing date fixed and sentence pronounced as scheduled federal court",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@5"
+   ],
+   "requete": "joint prosecution defense sentencing recommendation in high-profile hate crime cases",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@5",
+    "HIE@5"
+   ],
+   "requete": "prosecutorial and judicial norms shaping federal hate crime sentences",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@5"
+   ],
+   "requete": "defense and prosecution disagree on sentencing recommendation federal hate crime",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@8 persiste",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "OUI si la peine agrégée prononcée le 7 ou 8 janvier 2027 dans United States v. Soliman est une perpétuité plus 50 ans (600 mois), telle que rapportée par le DOJ ou une source crédible.",
+   "source_resolution": {
+    "emetteur": "U.S. Department of Justice (justice.gov) / U.S. Attorney's Office, District of Colorado",
+    "document": "communiqué de presse du DOJ sur la condamnation dans United States v. Soliman, No. 1:25-cr-00194-JLK (D. Colo.)",
+    "regle_ambiguite": "Une déclaration du seul agrégat « life plus 50 years » suffit ; la répartition entre chefs et le caractère consécutif ou concurrent de la peine étatique sont sans effet ; annulation si aucune peine n'est prononcée avant le 8 janvier 2027 à 23h59 MT."
+   },
+   "vue_exterieure": {
+    "frequence": 0.00037359900373599,
+    "classe_de_reference": "condamnations fédérales pour crimes de haine (hate crimes) prononcées à la suite d'un accord de plaidoyer, dans lesquelles le tribunal suit la recommandation conjointe des parties et prononce une peine d'emprisonnement à perpétuité assortie d'une peine additionnelle consécutive en années",
+    "source": "communiqués de presse du DOJ / U.S. Attorney's Office (justice.gov) et dossiers judiciaires fédéraux (PACER) ; taux de suivi des recommandations conjointes : USSC Sourcebook of Federal Sentencing Statistics",
+    "periode": "2015-2026",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue comparable ; la classe imposée est déjà la plus étroite disponible et aucun registre historique distinct ne permet un comptage honnête.",
+    "ecart_critere": "La classe compte les condamnations où la peine additionnelle est une durée quelconque (30 ans, 190 ans), alors que le critère exige exactement 50 ans ; elle ne distingue pas non plus la répartition entre les chefs. L'écart est mineur car la recommandation conjointe connue (perpétuité + 50 ans) conditionne fortement l'issue."
+   },
+   "programmation": {
+    "qui": "Le tribunal fédéral (juge Kane) a fixé la date d'audience de détermination de la peine au 7 janvier 2027 à 10h30, après acceptation du plaidoyer le 29 octobre 2026.",
+    "engagement": "Ordonnance du 29 octobre 2026 (Doc. 158) fixant la sentencing au 7 janvier 2027 ; docket CourtListener No. 1:25-cr-00194-JLK."
+   }
+  }
+ ],
+ "_reparations": [
+  "rejet ajouté pour POL@8 (candidate sans motif)",
+  "rejet ajouté pour EME@5 (candidate sans motif)",
+  "rejet ajouté pour HIE@5 (candidate sans motif)"
+ ]
+}
