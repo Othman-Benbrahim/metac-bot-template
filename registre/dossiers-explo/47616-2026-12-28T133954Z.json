@@ -1,0 +1,219 @@
+{
+ "candidats": [
+  "CTR@10",
+  "INC@10",
+  "TRC@10",
+  "HIE@5"
+ ],
+ "contre_candidate": [
+  "CTR@10",
+  "HIE@5"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 10,
+   "intensite": "F",
+   "fait": "Le 22 décembre 2026, un événement technique affectant les moyens sol de mise en œuvre du lanceur a interrompu la chronologie de VA272 avant le retrait du portique mobile ; Arianespace a décidé de reprogrammer le lancement début janvier 2027 et indique qu'une nouvelle date sera communiquée prochainement, sans date calendaire.",
+   "objet": "calendrier de lancement de VA272 (Ariane 6 / Metop-SGB1)",
+   "source": "Arianespace, « Flight VA272: Launch update » (2026-12-22) ; ArianeGroup, « Launch VA272 rescheduled early January 2027 » (2026-12-22)",
+   "source_url": "https://newsroom.arianespace.com/flight-va272-launch-update-543452",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Arianespace annonce une reprogrammation « début janvier 2027 » et une nouvelle date « prochainement » : la limite est temporaire et une date pourrait être publiée avant le 8 janvier 2027.",
+   "portee": "marginale",
+   "test": "double",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Arianespace (communiqué newsroom) et ArianeGroup (communiqué groupe) : deux producteurs distincts publiant le même jour leur propre annonce de reprogrammation"
+   },
+   "passage": [
+    {
+     "localisation": "communiqué Arianespace, §1-2",
+     "relation": "soutient",
+     "extrait": "the launch chronology for VA272 […] was interrupted following a technical event affecting the launcher's ground support means"
+    },
+    {
+     "localisation": "communiqué ArianeGroup, §1",
+     "relation": "soutient",
+     "extrait": "decision has been taken to reschedule VA272 launch earlyJanuary 2027. The new launch date will be announced soon."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une limite matérielle (panne des moyens de soutien au sol) et la règle de communication associée retirent du champ des possibles toute date calendaire publiée : ni tir, ni date cible en vigueur",
+    "support": {
+     "type": "texte",
+     "reference": "communiqués Arianespace et ArianeGroup du 22 décembre 2026 sur VA272",
+     "disponible_le": "2026-12-22"
+    },
+    "attendu": "aucune date calendaire de lancement n'est en vigueur pour VA272 tant que la contrainte n'est pas levée",
+    "contredirait": "une date calendaire ferme annoncée par Arianespace pour VA272 et maintenue"
+   },
+   "option": {
+    "acteur": "Arianespace",
+    "avant": "publier une date cible calendaire pour VA272",
+    "apres": "ne plus pouvoir annoncer que « début janvier 2027 », sans date"
+   },
+   "a6": "CTR@10 : HIE → (aucun ordre de préséance observé : Arianespace décide seule, l'ESA confirme sans arbitrage) ; INC → (l'indétermination du calendrier n'organise aucune conduite nommée au-delà de l'attente passive) ; POL → (aucun tiers ni opposition de camps dans les faits) ; SEU → (aucun franchissement irréversible observé) ; TRC → (la panne est une force actuelle, non un résidu de chemin daté)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Arianespace a-t-elle publié, entre le 22 décembre 2026 et le 8 janvier 2027 à 23:59 UTC, une date calendaire ferme (ou la date d'ouverture d'une fenêtre) pour VA272 ?",
+   "si_oui": "indetermine",
+   "si_non": "CTR@10",
+   "resolution": "page newsroom d'Arianespace (https://newsroom.arianespace.com) et page updates (https://www.arianespace.com/updates-en) au 8 janvier 2027",
+   "justification": {
+    "oui": "une date calendaire publiée et en vigueur lèverait la contrainte de communication et ferait basculer la résolution hors du cas « aucune date cible »",
+    "non": "l'absence de date calendaire publiée au 8 janvier 2027 confirme le maintien de la contrainte active : ni tir, ni date cible en vigueur"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "INC@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-28 | 11 jours] CONTRAINTE@10[F]",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "Arianespace VA272 moyens de soutien au sol panne diagnostic durée réparation décembre 2026 janvier 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@10",
+    "INC@10"
+   ],
+   "requete": "Arianespace VA272 annonce date cible calendaire versus maintien « début janvier 2027 » sans date",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "Arianespace VA272 nouvelle date de lancement annoncée avant le 8 janvier 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@10"
+   ],
+   "requete": "Arianespace VA272 incertitude sur la date de lancement déclarations décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@10",
+    "TRC@10"
+   ],
+   "requete": "VA272 historique des reports successifs décembre 2026 et effet sur la date cible",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@10"
+   ],
+   "requete": "Arianespace VA272 date de lancement confirmée et maintenue début janvier 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@10"
+   ],
+   "requete": "VA272 quatre reports en une semaine décembre 2026 chronologie Arianespace",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@10",
+    "CTR@10"
+   ],
+   "requete": "VA272 dépendance au chemin des reports versus contrainte technique des moyens sol",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@10"
+   ],
+   "requete": "VA272 lancement effectué avant le 8 janvier 2027 malgré les reports",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "Arianespace calendrier 2027 Galileo PLATO après VA272 contrainte de planification",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@5",
+    "CTR@10"
+   ],
+   "requete": "VA272 arbitrage calendrier Arianespace versus contrainte technique moyens sol",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "Arianespace annonce VA272 avant Galileo et PLATO avec date ferme janvier 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@10 persiste",
+   "semantique": "continue",
+   "temporalite": "generique",
+   "resolution": "OUI si, à 23:59 UTC le 8 janvier 2027, Arianespace n'a annoncé ni lift-off de VA272 ni date cible en vigueur (une date précise ou l'ouverture d'une fenêtre datée), la mention « début janvier 2027 » ou « no earlier than » ne comptant pas comme date cible.",
+   "source_resolution": {
+    "emetteur": "Arianespace",
+    "document": "page Updates (arianespace.com/updates-en), archive presse (newsroom.arianespace.com) et comptes officiels Arianespace",
+    "regle_ambiguite": "seules les annonces officielles Arianespace comptent ; les trackers, médias et NOTAM n'affectent pas la résolution ; une date cible reste en vigueur jusqu'à ce qu'Arianespace en annonce une autre ou un report avec nouvelle date à venir"
+   },
+   "vue_exterieure": {
+    "frequence": 0.030136986301369864,
+    "classe_de_reference": "annonces publiques d'Arianespace indiquant qu'un lancement Ariane 6 est reporté avec une nouvelle date de lancement à communiquer ultérieurement, sans date cible en vigueur",
+    "source": "newsroom.arianespace.com et comptes officiels Arianespace ([R3]), complétés par [R1] et [R2]",
+    "periode": "2024-2026",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": null,
+    "motif_sans_alternative": "aucune question résolue voisine fournie ; le registre historique des reports Arianespace sans date cible n'est pas publié de façon exhaustive et vérifiable, seul le cas VA272 du 22 décembre 2026 est documenté dans les sources",
+    "ecart_critere": "identique : la classe compte exactement les annonces officielles Arianespace de report d'un vol Ariane 6 sans date cible en vigueur, ce qui correspond au critère de résolution « No lift-off, and no specific target launch date announced »"
+   }
+  }
+ ]
+}
