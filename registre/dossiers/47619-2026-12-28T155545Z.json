@@ -1,0 +1,437 @@
+{
+ "candidats": [
+  "CRO@6",
+  "PRO@6",
+  "CTR@6",
+  "INC@6",
+  "RES@10",
+  "EME@10"
+ ],
+ "contre_candidate": [
+  "PRO@6",
+  "EME@10"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Les facturations brutes non-GAAP de Hyve Solutions passent de 3,8 Md$ au T1 FY2026 à 5,5 Md$ au T2 puis 7,0 Md$ au T3 (+117 % en glissement annuel), et le chiffre d'affaires consolidé enchaîne 17,2 / 19,6 / 21,6 Md$ sur les trois premiers trimestres FY2026, avec une guidance T4 de 21,8–22,6 Md$.",
+   "objet": "facturations Hyve et chiffre d'affaires consolidé TD SYNNEX, FY2026",
+   "source": "FQ3'26 SNX Supplemental Financial (2026-09-22) ; TD SYNNEX Reports Record Fiscal 2026 Third Quarter Results (2026-09-24)",
+   "source_url": "https://s21.q4cdn.com/109490932/files/content_files/FQ326-SNX-Supplemental-Financial-vFinal.pdf",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "La marge brute GAAP consolidée recule de 7,22 % à 6,61 % sur la même période : la croissance du volume s'accompagne d'une dégradation du taux, et la guidance T4 (+31 % de facturations) est un objectif, non une mesure.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un supplément financier trimestriel et un communiqué de résultats distincts, publiés à deux dates, rendant compte des mêmes séries"
+   },
+   "passage": [
+    {
+     "localisation": "FQ3'26 Supplemental, tableau Non-GAAP gross billings, ligne Hyve Solutions",
+     "relation": "soutient",
+     "extrait": "Hyve Solutions $ 2.0 $ 2.5 $ 3.2 $ 3.7 $ 3.8 $ 5.5 $ 7.0 — Year-over-year growth 95 % 117 % 117 %"
+    },
+    {
+     "localisation": "communiqué T3 FY2026, tableau Q4 2026 Outlook",
+     "relation": "soutient",
+     "extrait": "Revenue $21.8 - $22.6 billion ; Non-GAAP gross billings $31.4 - $32.4 billion"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une grandeur augmente à un taux qui dépend de son propre niveau, jusqu'à une limite de capacité",
+    "support": {
+     "type": "donnee",
+     "reference": "séries trimestrielles de facturations et de chiffre d'affaires TD SYNNEX, T1 FY2025–T3 FY2026 (suppléments financiers)",
+     "disponible_le": "2026-09-24"
+    },
+    "attendu": "une série datée d'une même source dont l'accroissement suit le niveau atteint, avec une limite identifiée",
+    "contredirait": "une hausse ponctuelle, ou à taux indépendant du niveau"
+   },
+   "option": {
+    "acteur": "TD SYNNEX (direction)",
+    "avant": "capacité Hyve dimensionnée pour des programmes en montée",
+    "apres": "engagements de capacité et de fonds de roulement à financer sur des programmes multi-clients"
+   },
+   "a6": "CROISSANCE@6 : ÉMERGENCE → (la montée de Hyve est pilotée par des programmes clients annoncés, non par une régularité auto-organisée) ; PROPORTION → (le rapport marge/chiffre d'affaires est suivi par PRO@6, la croissance porte sur le niveau) ; TRANSFORMATION → (aucune activité remplacée : Hyve s'ajoute à la distribution)"
+  },
+  {
+   "carte": "PRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "La marge brute GAAP consolidée de TD SYNNEX se contracte de 7,22 % (T3 FY2025) à 6,61 % (T3 FY2026), soit -61 pb, alors que le chiffre d'affaires passe de 15,7 à 21,6 Md$ ; la part de Hyve dans le chiffre d'affaires monte à 3,8 Md$ sur 21,6 Md$ et sa marge brute tombe à 3,93 % (base nette) contre 5,82 % un an plus tôt.",
+   "objet": "rapport marge brute / chiffre d'affaires consolidé et par segment",
+   "source": "FQ3'26 SNX Supplemental Financial (2026-09-22) ; communiqué T3 FY2026 (2026-09-24)",
+   "source_url": "https://s21.q4cdn.com/109490932/files/content_files/FQ326-SNX-Supplemental-Financial-vFinal.pdf",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "La direction attribue la baisse au mix (gros programmes d'infrastructure et de racks IA à marge inférieure) et qualifie les marges sous-jacentes de « relatively stable » ; la marge opérationnelle, elle, progresse de 2,45 % à 2,98 %.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "supplément financier et communiqué de résultats : deux documents distincts publiés à deux dates"
+   },
+   "passage": [
+    {
+     "localisation": "FQ3'26 Supplemental, tableau Gross profit, ligne Consolidated",
+     "relation": "soutient",
+     "extrait": "Consolidated … Gross margin 6.87 % 7.00 % 7.22 % 6.87 % 7.30 % 6.84 % 6.61 %"
+    },
+    {
+     "localisation": "communiqué T3 FY2026, tableau des marges",
+     "relation": "soutient",
+     "extrait": "Gross margin 6.61 % 7.22 % (61) bps"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un rapport entre grandeurs de parties est conservé ou rompu quand l'ensemble change d'échelle",
+    "support": {
+     "type": "donnee",
+     "reference": "séries trimestrielles de marge brute consolidée et par segment, T1 FY2025–T3 FY2026",
+     "disponible_le": "2026-09-24"
+    },
+    "attendu": "deux mesures du même rapport à deux dates, montrant conservation ou rupture",
+    "contredirait": "un rapport non mesuré, ou des grandeurs non comparables"
+   },
+   "option": {
+    "acteur": "TD SYNNEX (direction)",
+    "avant": "marge consolidée portée par la distribution à ~4,8–4,9 % de marge brute",
+    "apres": "marge consolidée tirée vers le bas par la part croissante de Hyve et des programmes IA à faible marge"
+   },
+   "a6": "PROPORTION@6 : CROISSANCE → (la hausse du chiffre d'affaires est lue par CRO@6 ; ici c'est le rapport qui se rompt) ; HIÉRARCHIE → (aucun rang de créanciers ou d'ayants droit n'est en jeu)"
+  },
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Les contrats DRAM et NAND sont projetés en hausse de 10–15 % et 15–20 % en glissement trimestriel au T4 2026, et la direction de TD SYNNEX indique que les contrats Hyve, pluriannuels, comportent des droits d'annulation et une flexibilité de volume, tandis que les prix des serveurs IA augmentent de plus de 15 %.",
+   "objet": "coûts composants et clauses contractuelles Hyve, T4 2026",
+   "source": "TrendForce (2026-09-30) ; The Buildout, TD Synnex (SNX): Customers, Suppliers & Earnings",
+   "source_url": "https://trendforce.com/presscenter/news/20260930-13258.html",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "La hausse des coûts mémoire s'est traduite par des marges élargies chez Arrow (10,82 % stable) et un chiffre d'affaires en hausse chez Avnet : la contrainte de coût n'a pas bloqué l'activité, elle a été répercutée.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "un cabinet d'études mémoire et une note d'analyse sur les contrats clients de TD SYNNEX : deux origines distinctes, aucun ne reprend l'autre"
+   },
+   "passage": [
+    {
+     "localisation": "TrendForce, §1",
+     "relation": "soutient",
+     "extrait": "Conventional DRAM contract prices are projected to grow 10–15% QoQ in 4Q26, while NAND Flash contract prices are expected to increase 15–20%"
+    },
+    {
+     "localisation": "The Buildout, section Q4 FY2026",
+     "relation": "soutient",
+     "extrait": "Hyve contracts are multi-year but carry cancellation rights and volume flexibility"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une règle ou une limite retire des options de l'espace des possibles",
+    "support": {
+     "type": "donnee",
+     "reference": "prévisions de prix contractuels DRAM/NAND T4 2026 (TrendForce) et clauses contractuelles Hyve",
+     "disponible_le": "2026-09-30"
+    },
+    "attendu": "une option nommée devenue inaccessible ou un plafond qui lie effectivement la décision",
+    "contredirait": "une option restée accessible, seulement plus coûteuse"
+   },
+   "option": {
+    "acteur": "TD SYNNEX / Hyve",
+    "avant": "fixer les volumes et les prix des programmes hyperscale sur plusieurs trimestres",
+    "apres": "subir des droits d'annulation et une flexibilité de volume côté clients tout en absorbant des coûts composants en hausse"
+   },
+   "a6": "CONTRAINTE@6 : HIÉRARCHIE → (aucun rang contractuel de remboursement n'est en jeu) ; INCERTITUDE → (les clauses bornent l'engagement, elles ne créent pas un éventail de scénarios tenus) ; POLARITÉ → (aucune opposition agrégée acheteurs/vendeurs n'est établie) ; SEUIL → (aucun franchissement de seuil n'est observé dans les faits) ; TRACE·MÉMOIRE → (les clauses sont des limites actives, non un passé qui s'impose)"
+  },
+  {
+   "carte": "INC",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "TD SYNNEX encadre son T4 FY2026 par des fourchettes explicites — chiffre d'affaires 21,8–22,6 Md$, facturations brutes 31,4–32,4 Md$, BPA non-GAAP 5,65–6,15 $ — et indique que les nouveaux programmes Hyve ne devraient produire une croissance matérielle qu'au trimestre suivant et n'atteindre leur plein potentiel qu'au second semestre FY2027.",
+   "objet": "guidance T4 FY2026 et calendrier de montée des programmes Hyve",
+   "source": "TD SYNNEX Reports Record Fiscal 2026 Third Quarter Results (2026-09-24) ; CRN, entretien avec le CEO (2026)",
+   "source_url": "https://ir.tdsynnex.com/news/news-details/2026/TD-SYNNEX-Reports-Record-Fiscal-2026-Third-Quarter-Results",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "La société a dépassé le haut de sa propre fourchette au T3 (facturations 31,8 Md$ contre une guidance antérieure) et son historique de guidance est favorable (90 réussites sur 104), ce qui réduit l'indétermination perçue.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un communiqué de résultats de la société et un entretien de presse avec son dirigeant : deux producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "communiqué T3 FY2026, tableau Q4 2026 Outlook",
+     "relation": "soutient",
+     "extrait": "Revenue $21.8 - $22.6 billion ; Non-GAAP diluted earnings per share $5.65 - $6.15"
+    },
+    {
+     "localisation": "CRN, entretien CEO",
+     "relation": "soutient",
+     "extrait": "This quarter we started ramping up two new customers, but we should see material growth next quarter"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs états futurs restent possibles et cette indétermination règle les conduites",
+    "support": {
+     "type": "texte",
+     "reference": "fourchettes de guidance publiées et calendrier de montée des programmes Hyve",
+     "disponible_le": "2026-09-24"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée (attente, couverture, report)",
+    "contredirait": "des conduites identiques quelle que soit l'issue, ou une issue déjà connue des acteurs"
+   },
+   "option": {
+    "acteur": "TD SYNNEX (direction et investisseurs)",
+    "avant": "pouvoir annoncer un point unique de chiffre d'affaires et de marge",
+    "apres": "communiquer par fourchettes et conditionner les engagements de capacité à la maturation des programmes"
+   },
+   "a6": "INCERTITUDE@6 : CTR → (les fourchettes bornent l'engagement sans créer d'option exclue) ; ÉMERGENCE → (aucune régularité collective apparue n'est en jeu)"
+  },
+  {
+   "carte": "RES",
+   "strate": 10,
+   "intensite": "f",
+   "fait": "Hyve Solutions sert désormais les cinq hyperscalers, avec trois d'entre eux sur trois programmes ou plus, et deux nouveaux clients en montée au T3 FY2026 ; la direction décrit un modèle de bout en bout allant de l'ingénierie à l'installation, incluant des achats stratégiques de composants pour sécuriser les lancements de production.",
+   "objet": "topologie des liens Hyve–hyperscalers et fournisseurs de composants",
+   "source": "CRN, entretien avec le CEO Patrick Zammit (2026) ; dbl.fund, SNX Analysis",
+   "source_url": "https://crn.com/news/channel-news/2026/td-synnex-ceo-distribution-momentum-broadens-as-hyve-ai-and-market-share-gains-drive-growth",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "La concentration reste forte : un client représente 11 % du chiffre d'affaires et les contrats hyperscale sont dual-sourcés ou internalisables, ce qui fragilise les liens plutôt qu'il ne les structure.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un entretien de presse avec le dirigeant et une note d'analyse financière indépendante : deux producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "CRN, réponse du CEO",
+     "relation": "soutient",
+     "extrait": "We have now all five hyperscalers in our portfolio. And we have three hyperscalers where we are working on three programs or more"
+    },
+    {
+     "localisation": "dbl.fund, section R2",
+     "relation": "soutient",
+     "extrait": "HIVE's +95% growth depends on two hyperscaler customers"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "la topologie des liens détermine les chemins par lesquels un flux passe",
+    "support": {
+     "type": "texte",
+     "reference": "description des programmes Hyve par client hyperscaler et des achats stratégiques de composants",
+     "disponible_le": "2026-09-24"
+    },
+    "attendu": "un flux qui passe par un lien ou un pont nommé, ou qui se bloque quand ce lien manque",
+    "contredirait": "une circulation indépendante des liens nommés"
+   },
+   "option": {
+    "acteur": "Hyve Solutions",
+    "avant": "dépendance à deux clients hyperscalers pour la croissance",
+    "apres": "portefeuille de cinq hyperscalers et programmes multiples, avec chemin d'approvisionnement en composants sécurisé en amont"
+   },
+   "a6": "RÉSEAU@10 : COMMUNAUTÉ → (aucun bien commun ni règles d'accès partagées ne sont décrits) ; HIÉRARCHIE → (la relation est contractuelle et horizontale, sans délégation descendante) ; REC → (aucune réciprocité de flux dans les deux sens n'est établie)"
+  }
+ ],
+ "liaisons": [
+  "CRO@6 appui PRO@6",
+  "CRO@6 transfert RES@10",
+  "CTR@6 tension PRO@6",
+  "CTR@6 averti INC@6",
+  "RES@10 transfert PRO@6"
+ ],
+ "preuves_liaisons": [
+  "FQ3'26 Supplemental (2026-09-22) : sur la même série trimestrielle, le chiffre d'affaires passe de 15,7 à 21,6 Md$ tandis que la marge brute consolidée recule de 7,22 % à 6,61 % — la mesure de croissance et la mesure de rapport portent sur les mêmes états financiers.",
+  "CRN (2026) : « Hyve [revenue] grew 113 percent, where distribution grew 27 percent » — la montée de Hyve, lue comme croissance, passe par les liens de programmes avec les hyperscalers décrits dans RES@10.",
+  "TrendForce (2026-09-30) : hausse projetée des prix contractuels DRAM (+10–15 %) et NAND (+15–20 %) au T4 2026, alors que la marge brute consolidée est déjà à 6,61 % — la contrainte de coût pèse sur le rapport marge/chiffre d'affaires.",
+  "The Buildout (s.d.) : « Hyve contracts are multi-year but carry cancellation rights and volume flexibility » et guidance T4 en fourchettes — la limite contractuelle précède et informe l'indétermination encadrée par la guidance.",
+  "CRN (2026) : Hyve fournit un support de bout en bout incluant des achats stratégiques de composants pour les hyperscalers — le chemin d'approvisionnement décrit dans RES@10 alimente directement le rapport marge/chiffre d'affaires suivi dans PRO@6."
+ ],
+ "questions": [
+  {
+   "question": "Le communiqué du T4 FY2026 du 7 janvier 2027 publie-t-il une marge brute GAAP consolidée inférieure à 6,50 % ?",
+   "si_oui": "PRO@6",
+   "si_non": "indetermine",
+   "resolution": "communiqué de résultats T4 FY2026 de TD SYNNEX (ir.tdsynnex.com, Exhibit 99.1 du Form 8-K), rubrique consolidated GAAP financial highlights",
+   "justification": {
+    "oui": "une marge publiée sous 6,50 % confirme la rupture du rapport marge/chiffre d'affaires déjà observée à 6,61 % au T3",
+    "non": "une marge à 6,50 % ou plus signifierait que la baisse du rapport s'est arrêtée, sans désigner pour autant une autre carte"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "La direction confirme-t-elle, lors de la publication du T4 FY2026, que le mix Hyve et les programmes IA à faible marge restent le principal facteur de baisse de la marge brute ?",
+   "si_oui": "PRO@6",
+   "si_non": "indetermine",
+   "resolution": "transcription de la conférence de résultats T4 FY2026 et section MD&A du communiqué",
+   "justification": {
+    "oui": "l'attribution au mix confirme que la rupture du rapport provient de la composition des parties, non d'un effet ponctuel",
+    "non": "une autre explication retirerait l'appui du mécanisme de proportion sans établir de carte alternative"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "EME@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "EME@10": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-28 | 10 jours] CROISSANCE@6[f] + PROPORTION@6[f] + CONTRAINTE@6[f] + INCERTITUDE@6[f] + RÉSEAU@10[f]",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "TD SYNNEX Hyve Solutions revenue growth share of total revenue fiscal 2026 quarterly",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "PRO@6"
+   ],
+   "requete": "TD SYNNEX Hyve versus Advanced Solutions gross profit rate and revenue mix fiscal Q3 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "TD SYNNEX Hyve growth deceleration or Advanced Solutions mix recovery fiscal Q4 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "TD SYNNEX gross-to-net ratio percentage of billings netted fiscal Q4 2026 guidance",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "TD SYNNEX net-basis revenue presentation impact basis points gross margin fiscal 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "DRAM NAND contract price increase Q4 2026 memory cost inflation distributor gross margin",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "INC@6"
+   ],
+   "requete": "TD SYNNEX Q4 FY2026 guidance revenue billings versus actual historical beat",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "memory price inflation gross profit dollars versus percentage margin IT distribution 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "TD SYNNEX Q4 FY2026 guidance revenue 21.8 22.6 billion billings 31.4 32.4 billion",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@10"
+   ],
+   "requete": "TD SYNNEX supply chain distribution network hyperscale AI server customers 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RES@10",
+    "EME@10"
+   ],
+   "requete": "TD SYNNEX Hyve hyperscale customer concentration versus broadline distribution mix 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@10"
+   ],
+   "requete": "TD SYNNEX product mix shift Hyve growth slower than Advanced Solutions fiscal Q4 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "presence",
+   "temporalite": "generique",
+   "resolution": "OUI si la marge brute GAAP consolidée publiée par TD SYNNEX pour le Q4 fiscal 2026 (trimestre clos le 30 novembre 2026) est inférieure à 6,50 % dans le communiqué de résultats du 7 janvier 2027.",
+   "source_resolution": {
+    "emetteur": "TD SYNNEX Corporation",
+    "document": "Communiqué de résultats du quatrième trimestre fiscal 2026 (Exhibit 99.1 au Form 8-K, SEC EDGAR CIK 0001177394), rubrique Consolidated GAAP Financial Highlights",
+    "regle_ambiguite": "Seule la marge brute GAAP consolidée telle que publiée en premier dans le communiqué fait foi ; si seul le bénéfice brut et le chiffre d'affaires sont donnés, marge = bénéfice brut GAAP / chiffre d'affaires GAAP ; non-GAAP et marges par segment exclues ; toute retraitée ultérieure ou différence d'arrondi du 10-K n'affecte pas la résolution."
+   },
+   "vue_exterieure": {
+    "frequence": 0.2857142857142857,
+    "classe_de_reference": "trimestres fiscaux de TD SYNNEX pour lesquels la marge brute GAAP publiée est inférieure à 6,50 %",
+    "source": "TD SYNNEX, communiqués de résultats trimestriels (Q4 fiscaux 2019-2025) ; historique de marge brute GAAP par trimestre [R1], [R2]",
+    "periode": "2019-2025",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune classe alternative honnête : les questions résolues voisines sont absentes et un registre historique d'une autre entreprise (Ingram Micro) ne compte pas le même émetteur.",
+    "ecart_critere": "Identique : la classe compte exactement les Q4 fiscaux de TD SYNNEX dont la marge brute GAAP publiée est inférieure à 6,50 %, ce qui est le critère de résolution (marge GAAP consolidée du Q4 2026 < 6,50 %)."
+   }
+  }
+ ],
+ "_reparations": [
+  "rejet ajouté pour EME@10 (candidate sans motif)"
+ ]
+}
