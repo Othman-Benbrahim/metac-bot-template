@@ -1,28 +1,28 @@
 {
- "date": "2026-12-27T18:47Z",
+ "date": "2026-12-28T07:42Z",
  "alpha": 0.05,
  "outil": "anywatch 0.1.0 (Imanov, MPL-2.0) ; e-processus par pari, Waudby-Smith et Ramdas",
- "questions": 58,
+ "questions": 67,
  "M_contre_A": {
-  "n": 43,
-  "ecart_brier_M_moins_A": -0.023,
+  "n": 52,
+  "ecart_brier_M_moins_A": -0.0186,
   "p_valeur_tout_moment": 0.4748,
   "tranche": false,
   "verdict": "pas encore tranché"
  },
  "brier_contre_50": {
-  "n": 58,
-  "brier_moyen": 0.2391,
+  "n": 67,
+  "brier_moyen": 0.2609,
   "p_valeur_tout_moment": 0.7448,
   "tranche": false,
   "verdict": "pas encore tranché"
  },
  "taux_reussite": {
-  "n": 58,
-  "taux": 0.621,
+  "n": 67,
+  "taux": 0.597,
   "intervalle_95_tout_moment": [
    0.443,
-   0.791
+   0.779
   ]
  }
 }
