@@ -1,0 +1,340 @@
+{
+ "candidats": [
+  "CTR@8",
+  "HIE@8",
+  "TRC@8",
+  "INC@8",
+  "CTR@5",
+  "HIE@5",
+  "EME@5"
+ ],
+ "contre_candidate": [
+  "INC@8",
+  "EME@5"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 8,
+   "intensite": "F",
+   "fait": "Le 18 novembre 2026, Charles Ed Caulk est déclaré coupable de meurtre au second degré avec arme à feu ; le State Attorney rappelle que la loi 10-20-Life impose un minimum de 25 ans et que la fourchette va jusqu'à la perpétuité, la juge Shonna Young Gay fixant la condamnation au 8 janvier 2027 à 8h30.",
+   "objet": "peine encourue par Charles Edd Caulk Jr. (meurtre au second degré avec arme à feu, Bay County)",
+   "source": "State Attorney's Office, 14th Judicial Circuit (2026-11-18) ; WJHG/WECP (2026-11-18)",
+   "source_url": "https://sa14.fl.gov/2026/11/18/caulk-guilty-of-2023-homeless-camp-murder",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "La fourchette 25 ans–perpétuité laisse à la juge un large pouvoir discrétionnaire ; le minimum n'est pas un plafond et la peine effective reste ouverte.",
+   "portee": "marginale",
+   "test": "double",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un communiqué du parquet du 14e circuit et un reportage d'une chaîne locale : deux producteurs distincts, le second ne reprenant pas le premier mot pour mot"
+   },
+   "passage": [
+    {
+     "localisation": "communiqué du State Attorney, §2",
+     "relation": "soutient",
+     "extrait": "The defendant faces a minimum of 25 years in prison and up to life."
+    },
+    {
+     "localisation": "WJHG/WECP, 2e paragraphe",
+     "relation": "soutient",
+     "extrait": "Under Florida’s 10-20-Life law, Caulk must serve the full 25-year minimum, according to the state attorney’s office."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une règle légale (10-20-Life, § 775.087(2)(a)3, Fla. Stat.) retire du domaine admissible toute peine inférieure à 25 ans pour un meurtre au second degré commis avec une arme à feu ayant causé la mort",
+    "support": {
+     "type": "loi",
+     "reference": "Fla. Stat. § 775.087(2)(a)3 (10-20-Life) ; Mendenhall v. State, 48 So. 3d 740 (Fla. 2010) : discrétion entre 25 ans et la perpétuité",
+     "disponible_le": "2010-11-24"
+    },
+    "attendu": "une peine prononcée qui ne peut descendre sous 25 ans sans motif de dérogation écrit",
+    "contredirait": "une peine inférieure à 25 ans prononcée sans dérogation motivée"
+   },
+   "option": {
+    "acteur": "Circuit Judge Shonna Young Gay",
+    "avant": "choisir librement la peine dans l'échelle générale du meurtre au second degré",
+    "apres": "choisir dans l'intervalle [25 ans, perpétuité] imposé par la loi"
+   },
+   "a6": "CTR@8 : HIE → (la juge exerce une discrétion dans une fourchette légale, ce n'est pas un ordre de préséance entre positions) ; INC → (le minimum légal exclut des options, il n'organise pas une attente) ; POL → (aucun tiers ni deux camps stables : le parquet et la défense ne forment pas une polarité ancrée) ; SEU → (aucun franchissement irréversible daté n'est observé avant le prononcé) ; TRC → (la règle 10-20-Life est une contrainte légale active, pas un résidu de chemin hérité)"
+  },
+  {
+   "carte": "HIE",
+   "strate": 8,
+   "intensite": "f",
+   "fait": "Le 18 novembre 2026, la juge du circuit Shonna Young Gay fixe elle-même la date de condamnation au 8 janvier 2027 à 8h30 après le verdict du jury ; le 11 septembre 2026, elle avait déjà prononcé la peine de perpétuité dans une autre affaire de meurtre au second degré (Pittman).",
+   "objet": "position de la juge de circuit dans la chaîne de décision pénale (Bay County, 14e circuit)",
+   "source": "State Attorney's Office, 14th Judicial Circuit (2026-11-18) ; State Attorney's Office, 14th Judicial Circuit (2026-09-11)",
+   "source_url": "https://sa14.fl.gov/2026/11/18/caulk-guilty-of-2023-homeless-camp-murder",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "La juge est bornée par la loi 10-20-Life et par le verdict du jury : son pouvoir de validation est encadré, non discrétionnaire.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "deux communiqués du même parquet mais portant sur deux affaires et deux décisions judiciaires distinctes (Caulk 2026-11-18 ; Pittman 2026-09-11)"
+   },
+   "passage": [
+    {
+     "localisation": "communiqué Caulk, §2",
+     "relation": "soutient",
+     "extrait": "Circuit Court Judge Shonna Young Gay set sentencing for Jan. 8 at 8:30 a.m."
+    },
+    {
+     "localisation": "communiqué Pittman, §2",
+     "relation": "soutient",
+     "extrait": "Circuit Court Judge Shonna Young Gay presided over the trial and sentencing."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "la juge de circuit détient la position qui valide et fixe la peine, au-dessus du jury (verdict) et du parquet (recommandation)",
+    "support": {
+     "type": "cas",
+     "reference": "Pittman sentenced to Life in stabbing death, sa14.fl.gov (2026-09-11) : la même juge préside le procès et prononce la peine",
+     "disponible_le": "2026-09-11"
+    },
+    "attendu": "la décision de la juge sur la peine est effectivement suivie et clôt l'affaire",
+    "contredirait": "une décision de la juge ignorée ou renversée sans conséquence"
+   },
+   "option": {
+    "acteur": "Circuit Judge Shonna Young Gay",
+    "avant": "attendre le verdict et la recommandation du parquet",
+    "apres": "fixer la date et prononcer la peine dans la fourchette légale"
+   }
+  },
+  {
+   "carte": "TRC",
+   "strate": 8,
+   "intensite": "f",
+   "fait": "Le 18 novembre 2026, le parquet rappelle que la loi 10-20-Life, en vigueur depuis des décennies et confirmée par Mendenhall v. State (2010), impose le minimum de 25 ans dans l'affaire Caulk ; le 21 août 2023, la même juridiction avait appliqué ce minimum aux 25 premières années d'une peine de 40 ans (Harris).",
+   "objet": "règle héritée 10-20-Life appliquée aux condamnations du 14e circuit",
+   "source": "State Attorney's Office, 14th Judicial Circuit (2026-11-18) ; State Attorney's Office, 14th Judicial Circuit (2023-08-21)",
+   "source_url": "https://sa14.fl.gov/2026/11/18/caulk-guilty-of-2023-homeless-camp-murder",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Le minimum de 25 ans découle de la loi statutaire en vigueur aujourd'hui, non d'un résidu historique : il serait identique si l'on repartait de zéro.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "deux communiqués du parquet portant sur deux affaires distinctes à trois ans d'écart (Caulk 2026 ; Harris 2023)"
+   },
+   "passage": [
+    {
+     "localisation": "communiqué Caulk, §2",
+     "relation": "soutient",
+     "extrait": "The defendant faces a minimum of 25 years in prison and up to life."
+    },
+    {
+     "localisation": "communiqué Harris, §2",
+     "relation": "soutient",
+     "extrait": "the first 25 of which are minimum-mandatory under Florida’s 10-20-Life law involving the use of a firearm in a crime"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une règle héritée (10-20-Life) continue d'orienter les peines prononcées aujourd'hui, indépendamment des circonstances propres à chaque affaire",
+    "support": {
+     "type": "loi",
+     "reference": "Fla. Stat. § 775.087(2)(a)3 ; application constante dans le 14e circuit (Harris 2023 ; Caulk 2026)",
+     "disponible_le": "2023-08-21"
+    },
+    "attendu": "le minimum de 25 ans s'applique de façon répétée à des affaires distinctes",
+    "contredirait": "une peine récente expliquée entièrement par les seules circonstances présentes, sans référence à la règle héritée"
+   },
+   "option": {
+    "acteur": "Circuit Judge Shonna Young Gay",
+    "avant": "évaluer la peine au regard des seuls faits de l'affaire Caulk",
+    "apres": "appliquer le minimum de 25 ans hérité de la loi 10-20-Life"
+   }
+  }
+ ],
+ "liaisons": [
+  "CTR@8 appui HIE@8",
+  "CTR@8 appui TRC@8"
+ ],
+ "preuves_liaisons": [
+  "Le 18 novembre 2026, la juge Shonna Young Gay fixe la date de condamnation de Caulk au 8 janvier 2027 dans la même affaire où le parquet rappelle le minimum légal de 25 ans : la position qui prononce la peine opère à l'intérieur de la contrainte légale.",
+  "Le 18 novembre 2026, le parquet rappelle dans l'affaire Caulk le minimum de 25 ans de la loi 10-20-Life, règle héritée déjà appliquée par la même juridiction en 2023 (Harris) : la contrainte active est portée par une règle héritée."
+ ],
+ "questions": [
+  {
+   "question": "Le 8 janvier 2027, la juge Shonna Young Gay prononce-t-elle une peine supérieure au minimum de 25 ans (30 ans ou plus, ou perpétuité) dans l'affaire Caulk ?",
+   "si_oui": "indetermine",
+   "si_non": "CTR@8",
+   "resolution": "communiqué de condamnation du State Attorney's Office du 14e circuit (sa14.fl.gov/news) ou couverture locale du 8 janvier 2027",
+   "justification": {
+    "oui": "une peine supérieure au minimum montre que la contrainte légale n'est pas le terme effectivement prononcé, ce qui affaiblit la lecture CTR@8 comme borne active",
+    "non": "une peine égale au minimum de 25 ans confirme que la contrainte 10-20-Life est le terme effectif prononcé"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Le parquet du 14e circuit recommande-t-il formellement la perpétuité plutôt que le minimum de 25 ans dans l'affaire Caulk ?",
+   "si_oui": "indetermine",
+   "si_non": "CTR@8",
+   "resolution": "communiqué du State Attorney's Office ou compte rendu d'audience du 8 janvier 2027",
+   "justification": {
+    "oui": "une recommandation de perpétuité montre que la fourchette reste ouverte et que le minimum n'est pas la cible du parquet",
+    "non": "l'absence de recommandation supérieure confirme que le minimum légal est la référence effective"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "INC@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "EME@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-28 | 11 jours] CONTRAINTE@8[F] + HIÉRARCHIE@8[f] + TRACE·MÉMOIRE@8[f]",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@8"
+   ],
+   "requete": "Florida 10-20-Life minimum mandatory 25 years imposed second-degree murder firearm 2015-2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@8",
+    "HIE@8"
+   ],
+   "requete": "Florida second-degree murder firearm sentence at 25-year minimum versus life without parole judge discretion",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@8"
+   ],
+   "requete": "Florida second-degree murder firearm sentence below 25 years departure downward 10-20-Life",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@8"
+   ],
+   "requete": "Florida circuit judge sentencing second-degree murder firearm life versus term of years 2020-2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@8",
+    "TRC@8"
+   ],
+   "requete": "Florida sentencing second-degree murder firearm prior record versus no prior record term of years",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@8"
+   ],
+   "requete": "Florida judge imposes 25 year minimum despite state seeking life second-degree murder firearm",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@8"
+   ],
+   "requete": "Florida second-degree murder firearm sentencing prior criminal history effect term of years 2015-2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@8",
+    "INC@8"
+   ],
+   "requete": "Florida sentencing second-degree murder firearm unknown prior record versus documented record outcome",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@8"
+   ],
+   "requete": "Florida first-time offender second-degree murder firearm sentenced to life 10-20-Life",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@8"
+   ],
+   "requete": "Florida second-degree murder firearm sentencing state recommendation unknown plea no agreement 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "14th Judicial Circuit State Attorney sentencing press release second-degree murder firearm 2023-2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "Bay County Circuit Judge Shonna Young Gay sentencing second-degree murder 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@8 persiste",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "OUI si le juge Shonna Young Gay prononce le 8 janvier 2027 une peine d'emprisonnement la plus longue comprise entre 25 ans inclus et 30 ans exclus pour la condamnation de Charles Edd Caulk Jr. pour meurtre au deuxième degré avec arme à feu ; NON sinon (perpétuité, 30 ans ou plus, moins de 25 ans, ou aucune peine ce jour-là).",
+   "source_resolution": {
+    "emetteur": "Bureau du procureur de l'État du 14e circuit judiciaire de Floride (sa14.fl.gov/news) et greffe du comté de Bay",
+    "document": "annonce de sentencing publiée par le State Attorney's Office du 14e circuit, corroborée par la couverture locale du comté de Bay",
+    "regle_ambiguite": "Si plusieurs peines sont prononcées, retenir la plus longue peine unique ; une peine exprimée en mois est convertie en années ; une peine prononcée le 8 janvier 2027 compte même si elle est rapportée plus tard ; l'option « aucune peine » ne s'applique que si aucune peine n'est prononcée ce jour-là."
+   },
+   "vue_exterieure": {
+    "frequence": 0.495,
+    "classe_de_reference": "condamnations prononcées pour meurtre au deuxième degré avec arme à feu dans le 14e circuit judiciaire de Floride (comté de Bay), où la peine d'emprisonnement la plus longue prononcée tombe dans la tranche de 25 ans à moins de 30 ans",
+    "source": "Florida Department of Corrections, Crimes and Sentencing of 10-20-Life Felons (août 2007), catégorie murder/manslaughter, colonne « 25 YR-LIFE » (49,5 %) ; complété par les annonces de sentencing du 14e circuit (sa14.fl.gov/news)",
+    "periode": "2007-2026",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": {
+     "frequence": 0.451,
+     "classe_de_reference": "condamnés pour meurtre ou meurtre involontaire ayant blessé ou tué une victime avec une arme à feu (peine minimale obligatoire de 25 ans à vie) condamnés à la perpétuité",
+     "source": "Florida DOC, Crimes and Sentencing of 10-20-Life Felons (août 2005), Maximum Prison Sentence Length",
+     "pourquoi_ecartee": "Cette classe mesure la part de peines de perpétuité (45,1 %), pas la tranche 25–<30 ans ; elle est utilisée comme contrôle de cohérence, pas comme fréquence de l'événement demandé."
+    },
+    "ecart_critere": "La classe de référence porte sur la tranche 25–<30 ans pour meurtre au deuxième degré avec arme à feu dans le 14e circuit ; la statistique R1 agrège tous les meurtres/meurtres involontaires sous 10-20-Life (y compris tentatives, complicité, complot) et la colonne « 25 YR-LIFE » couvre 25 ans jusqu'à la perpétuité, pas seulement 25–<30 ans. La fréquence est donc une borne haute."
+   },
+   "programmation": {
+    "qui": "Circuit Judge Shonna Young Gay (Bay County, 14th Judicial Circuit)",
+    "engagement": "ordonnance de condamnation fixant l'audience au 8 janvier 2027 à 8h30, rapportée par le State Attorney's Office le 18 novembre 2026"
+   }
+  }
+ ]
+}
