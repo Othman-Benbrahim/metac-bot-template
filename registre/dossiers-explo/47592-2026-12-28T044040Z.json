@@ -1,0 +1,176 @@
+{
+ "candidats": [
+  "CTR@4",
+  "INC@4",
+  "HIE@4",
+  "POL@4",
+  "CTR@5",
+  "INC@5",
+  "HIE@5",
+  "POL@5"
+ ],
+ "contre_candidate": [
+  "INC@4",
+  "INC@5"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@4": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@4": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@4": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@4": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@4"
+   ],
+   "requete": "Everton rotation avant demi-finale Carabao Cup janvier 2027 composition FA Cup Wolves",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@4",
+    "INC@4"
+   ],
+   "requete": "Everton absences Nørgaard Garner janvier 2027 effectif FA Cup",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@4"
+   ],
+   "requete": "Everton Moyes priorité Carabao Cup Manchester City janvier 2027 FA Cup",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@4"
+   ],
+   "requete": "Wolves absences Djiga Jiménez Konan janvier 2027 FA Cup Everton",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@4",
+    "HIE@4"
+   ],
+   "requete": "Wolves forme domicile Championship décembre 2026 janvier 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@4"
+   ],
+   "requete": "Wolves rotation Peixoto coupe FA Cup janvier 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@4"
+   ],
+   "requete": "Everton classement Premier League décembre 2026 forme six matchs sans victoire",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@4",
+    "POL@4"
+   ],
+   "requete": "Wolves Everton confrontation directe Carabao Cup septembre 2026 résultat",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@4"
+   ],
+   "requete": "Everton victoires à l'extérieur Premier League 2026-27",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@4"
+   ],
+   "requete": "Wolves Everton rivalité historique FA Cup Molineux",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@4",
+    "CTR@4"
+   ],
+   "requete": "Everton Wolves match vendredi soir HBO Max janvier 2027 enjeu",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@4"
+   ],
+   "requete": "Everton Wolves précédent Carabao Cup 1-0 septembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@4 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si Wolverhampton Wanderers mène au score à la fin des 90 minutes (deuxième mi-temps incluse, arrêts de jeu compris) contre Everton à Molineux le 8 janvier 2027, avant toute prolongation ; NON si Everton mène ou si les scores sont à égalité (le tie allant alors en prolongation/tirs au but).",
+   "source_resolution": {
+    "emetteur": "BBC Sport",
+    "document": "FA Cup Scores & Fixtures (https://www.bbc.com/sport/football/fa-cup/scores-fixtures), mention « Full time » ou « After extra time » / tirs au but",
+    "regle_ambiguite": "Si le tie est reporté, abandonné ou non terminé avant 23:59 GMT le 9 janvier 2027, la question est annulée ; en cas d'indisponibilité de la page BBC, sources crédibles de substitution."
+   },
+   "vue_exterieure": {
+    "frequence": 0.19331742243436753,
+    "classe_de_reference": "tie de FA Cup (third round) entre un club de Premier League et un club de division inférieure, joué sur le terrain du club de division inférieure, où le club de division inférieure gagne à l'issue des 90 minutes (avant prolongation)",
+    "source": "Vertize Sports, « FA Cup Giant-Killings: How Often the Lower-Tier Club Wins » (162 victoires de clubs de division inférieure sur 838 ties PL vs division inférieure, 19,3 %, dont 77 en third round et 102 par des clubs de Championship) ; Guardian (2007) pour le contrôle : PL gagne en 90 min dans >60 % des ties contre des clubs de Championship",
+    "periode": "1996-2026",
+    "disponible_le": "2026-10-07",
+    "classe_alternative": {
+     "frequence": 0.24,
+     "classe_de_reference": "tie de FA Cup third round (à partir du tirage du 7 décembre, quand entrent les 20 clubs de PL et les 24 clubs de Championship) où le club de division inférieure gagne",
+     "source": "Vertize Sports, « FA Cup Giant-Killings » (24,0 % en third round)",
+     "pourquoi_ecartee": "Le taux de 24,0 % en third round mélange les victoires en 90 minutes, en prolongation et aux tirs au but, alors que le critère de résolution exige une victoire de Wolves avant la prolongation ; il est aussi plus large que la classe imposée (toutes divisions inférieures, pas seulement le Championship)."
+    },
+    "ecart_critere": "Identique sur le fond : la classe compte exactement les victoires du club de division inférieure à l'issue des 90 minutes dans un tie de FA Cup third round PL vs division inférieure joué chez le club de division inférieure. Seule différence : la classe agrège toutes les divisions inférieures (Championship, League One, League Two, non-league) et toutes les éditions 1996-2026, alors que le cas unique porte sur un club de Championship (Wolves) contre un club de PL établi (Everton) ; l'ajustement est qualitatif et non chiffré."
+   },
+   "programmation": {
+    "qui": "La FA et les deux clubs ont fixé la date et l'heure du match (8 janvier 2027, 19h30 GMT) dans le calendrier officiel de la FA Cup.",
+    "engagement": "Calendrier publié par la FA et confirmations officielles des clubs le 14 décembre 2026."
+   }
+  }
+ ]
+}

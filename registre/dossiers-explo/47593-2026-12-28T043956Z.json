@@ -1,0 +1,172 @@
+{
+ "candidats": [
+  "TRC@6",
+  "CTR@6",
+  "INC@6",
+  "PRO@6",
+  "TRC@10",
+  "CTR@10",
+  "INC@10",
+  "PRO@10"
+ ],
+ "contre_candidate": [
+  "INC@6",
+  "INC@10"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "TRC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "PRO@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "PRO@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "Destatis Einzelhandel Revisionstabelle 2025 2026 Differenz zwischen vorläufigem und revidiertem Monatswert real",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@6",
+    "CTR@6"
+   ],
+   "requete": "Destatis Einzelhandel Revisionen 2026 nach neuem Stichprobenwechsel Januar 2026 rückwirkend Größe der Revisionen",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "Destatis Einzelhandel Monatswerte ohne Revision veröffentlicht 2025 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Destatis Einzelhandel Revisionstabelle Berichtsmonat Oktober 2026 Stand 30 November 2026 real Monatsveränderung",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "INC@6"
+   ],
+   "requete": "Destatis Einzelhandel GENESIS 15 Dezember 2026 Oktober 2026 real 0,8 Prozent Abweichung Pressemitteilung",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Destatis Einzelhandel Revisionstabelle November 2026 Berichtsmonat Januar 2027 veröffentlicht",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Destatis Einzelhandel Oktober 2026 vorläufig 0,5 Prozent real Monatsveränderung Pressemitteilung 415/2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "PRO@6"
+   ],
+   "requete": "Destatis Einzelhandel Revisionen 2025 2026 durchschnittliche Größe in Prozentpunkten real Monatsveränderung",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Destatis Einzelhandel Oktober 2026 endgültige Ergebnisse veröffentlicht vor Januar 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "Destatis Einzelhandel Revisionstabelle 2025 April Mai Juli August Revision in Prozentpunkten real",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PRO@6",
+    "TRC@6"
+   ],
+   "requete": "Destatis Einzelhandel Revisionen 2026 März bis September Prozentpunkte real Monatsveränderung",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "Destatis Einzelhandel Revision 2026 größer als 0,5 Prozentpunkte real Monatsveränderung",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si la valeur révisée de la variation mensuelle réelle désaisonnalisée d'octobre 2026 publiée par Destatis le 7 janvier 2027 est strictement supérieure à 0,6 % ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "Statistisches Bundesamt (Destatis)",
+    "document": "table de révision einzelhandel-ksb-vjm.html mise à jour pour le mois de rapport novembre 2026, ou à défaut communiqué de presse n° 004 du 7 janvier 2027",
+    "regle_ambiguite": "Si la table de révision n'est pas mise à jour, utiliser la valeur révisée d'octobre 2026 citée dans le communiqué ; si aucune des deux n'est disponible, attendre."
+   },
+   "vue_exterieure": {
+    "frequence": 0.5,
+    "classe_de_reference": "révisions de la variation mensuelle réelle désaisonnalisée de l'octobre 2026, telles que publiées dans la table de révision Destatis (écart entre la valeur révisée et la valeur provisoire)",
+    "source": "table de révision Destatis einzelhandel-ksb-vjm (X13 JDemetra+) et communiqué PD26_415_45212",
+    "periode": "2025-2026",
+    "disponible_le": "2026-11-30",
+    "classe_alternative": null,
+    "motif_sans_alternative": "La classe imposée est trop étroite (un seul cas dans la fenêtre) pour un comptage honnête ; aucune classe alternative comparable n'est fournie par les résultats de recherche, et aucune question résolue voisine n'est disponible.",
+    "ecart_critere": "La classe compte l'écart entre valeur révisée et valeur provisoire (une révision publiée), tandis que le critère de résolution porte sur le niveau de la valeur révisée (> 0,6 %). Une révision positive n'implique pas nécessairement un niveau supérieur à 0,6 %."
+   },
+   "programmation": {
+    "qui": "Destatis (Statistisches Bundesamt), via son calendrier de publication et son calendrier de révision EVAS 45212",
+    "engagement": "Communiqué n° 004 annoncé pour le 7 janvier 2027 à 08:00 CET dans la Wochenvorschau et le calendrier de publication du 18 décembre 2026 ; le calendrier de révision prévoit une première révision à t+1 mois et 15 jours, et la table de révision est mise à jour à chaque communiqué mensuel."
+   }
+  }
+ ]
+}
