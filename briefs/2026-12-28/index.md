@@ -21,3 +21,7 @@
 - [hezbollah-warns-of-dangerous-consequences-after-israel-kille](hezbollah-warns-of-dangerous-consequences-after-israel-kille.md) (telephone/Qwen3-14B-Q4_0)
 - [traders-urge-govt-to-refine-renegotiate-several-free-trade-a](traders-urge-govt-to-refine-renegotiate-several-free-trade-a.md) (telephone/Qwen3-14B-Q4_0)
 - [asif-tarar-take-exception-to-emotional-ppp-speeches-against](asif-tarar-take-exception-to-emotional-ppp-speeches-against.md) (telephone/Qwen3-14B-Q4_0)
+- [karachi-jugular-vein-of-sindh-president-zardari-breaks-sile](karachi-jugular-vein-of-sindh-president-zardari-breaks-sile.md) (telephone/Qwen3-14B-Q4_0)
+- [japanese-education-minister-resigns-over-fundraising-scandal](japanese-education-minister-resigns-over-fundraising-scandal.md) (telephone/Qwen3-14B-Q4_0)
+- [at-least-six-killed-as-boat-capsizes-off-ecuadors-coast-as-h](at-least-six-killed-as-boat-capsizes-off-ecuadors-coast-as-h.md) (telephone/Qwen3-14B-Q4_0)
+- [trump-seeks-to-ban-remittances-from-u-s-to-somalia](trump-seeks-to-ban-remittances-from-u-s-to-somalia.md) (telephone/Qwen3-14B-Q4_0)
