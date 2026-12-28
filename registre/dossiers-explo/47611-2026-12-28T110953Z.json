@@ -1,0 +1,282 @@
+{
+ "candidats": [
+  "CRO@6",
+  "CTR@6",
+  "PRO@6",
+  "PER@11",
+  "RCS@11"
+ ],
+ "contre_candidate": [
+  "CTR@6",
+  "PER@11"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "La pointe électrique all-India a atteint 251,99 GW en décembre 2026 contre 241,20 GW un an plus tôt, après un record de 271,8 GW en mai 2026 et une pointe de 245 GW le 9 janvier 2026 ; la demande a crû de 11,6 % en glissement annuel sur les huit premiers mois de FY27 et de 7,3 % sur les 19 premiers jours de décembre 2026.",
+   "objet": "pointe journalière all-India (Max Demand Met)",
+   "source": "Asianet Newsable / khelja.in (2026-12-28) ; Business Standard, Icra (2026-12-22)",
+   "source_url": "https://newsable.asianetnews.com/business/behind-india-record-december-power-usage-depleted-reservoirs-active-factories-and-tight-coal-stocks-articleshow-gbfqlhf",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Nomura projette une décélération de la croissance de la demande à 4-5 % en 2027 sur effet de base élevé, et la pointe de janvier 2026 (245 GW) n'a dépassé la pointe estivale que sous l'effet d'une vague de froid sévère.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un article de presse relayant des données de pointe mensuelles et une note de l'agence de notation Icra citant les données de Grid Controller of India : deux producteurs distincts, aucun ne reprenant l'autre."
+   },
+   "passage": [
+    {
+     "localisation": "Asianet Newsable, §1",
+     "relation": "soutient",
+     "extrait": "India’s peak electricity demand has climbed sharply this winter, reaching 251.99 gigawatts (GW) so far in December compared with 241.20GW a year earlier"
+    },
+    {
+     "localisation": "Business Standard, §2",
+     "relation": "soutient",
+     "extrait": "Demand grew by 7.3 per cent during the first 19 days of December 2026."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "la grandeur croît à un taux qui dépend de son niveau atteint, jusqu'à une limite de capacité",
+    "support": {
+     "type": "donnee",
+     "reference": "série quotidienne Grid-India (NLDC) Max Demand Met during the day, All India, décembre 2025 – décembre 2026",
+     "disponible_le": "2026-12-28"
+    },
+    "attendu": "une série datée d'une même source dont l'accroissement suit le niveau atteint, avec une limite de capacité identifiée",
+    "contredirait": "une hausse ponctuelle, ou à taux indépendant du niveau"
+   },
+   "option": {
+    "acteur": "Grid-India / planificateurs CEA",
+    "avant": "dimensionner la pointe hivernale sur la base de ~241 GW (décembre 2025)",
+    "apres": "dimensionner sur une base de ~252 GW en décembre et anticiper une pointe de 300 GW en 2027"
+   },
+   "a6": "CROISSANCE@6 : ÉMERGENCE → (la pointe est une grandeur agrégée mesurée, non une structure apparue d'interactions locales) ; PROPORTION → (aucun rapport entre parties suivi à deux dates n'est fourni) ; TRANSFORMATION → (la grandeur augmente, la composition du système électrique n'est pas montrée comme conservée)"
+  },
+  {
+   "carte": "PER",
+   "strate": 11,
+   "intensite": "f",
+   "fait": "La pointe all-India suit un cycle saisonnier constaté sur trois hivers : 241 GW en décembre 2025 et 245 GW le 9 janvier 2026 (vague de froid), 235,5 GW en novembre 2026 et 251,99 GW en décembre 2026 ; le CEA projette une pointe annuelle de 269 277 MW pour 2026-27 et l'IMD situe le pic d'El Niño entre décembre 2026 et janvier 2027.",
+   "objet": "cycle saisonnier de la pointe journalière all-India",
+   "source": "Indian Express (2026-01-16) ; Asianet Newsable (2026-12-28) ; CEA LGBR 2026-27 relayé par LinkedIn (2026-06-05)",
+   "source_url": "https://indianexpress.com/article/business/electrifying-peak-power-demand-this-winter-outpaces-last-summers-10476603",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "La pointe hivernale 2025-26 a dépassé la pointe estivale (245 GW contre 243 GW en juin) sous l'effet d'une vague de froid exceptionnelle, ce qui brouille la phase attendue du cycle ; l'IMD prévoit un hiver plus doux qu'à l'ordinaire en 2026-27.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un quotidien citant les données Grid-India et un article de presse économique relayant les données mensuelles de pointe : deux producteurs distincts."
+   },
+   "passage": [
+    {
+     "localisation": "Indian Express, §2",
+     "relation": "soutient",
+     "extrait": "the country’s maximum power demand met during the day rose to 245 GW on January 9 and 243 GW on January 13"
+    },
+    {
+     "localisation": "Asianet Newsable, §2",
+     "relation": "soutient",
+     "extrait": "The upward momentum carried over from November, when peak demand touched 235.5GW, up from 215.5GW the previous year"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un état revient à intervalles réguliers, entretenu par le système (saison) ou forcé par un calendrier",
+    "support": {
+     "type": "donnee",
+     "reference": "série mensuelle de pointe CEA/Grid-India FY23–FY26 (Crisil Intelligence, Sector Vector, 2026-02-10)",
+     "disponible_le": "2026-12-28"
+    },
+    "attendu": "au moins deux retours datés à intervalle comparable, avec phases identifiables",
+    "contredirait": "un épisode unique, ou des retours sans régularité"
+   },
+   "option": {
+    "acteur": "Grid-India / discoms",
+    "avant": "traiter la pointe hivernale comme un épisode atypique",
+    "apres": "planifier l'approvisionnement hivernal sur un cycle saisonnier récurrent (pointe décembre-janvier)"
+   },
+   "a6": "PÉRIODICITÉ@11 : RÉCURSIVITÉ → (aucune prévision publiée suivie d'un mouvement dans son sens n'est montrée) ; RÉSONANCE → (aucun alignement de deux rythmes par couplage n'est établi) ; TRACE·MÉMOIRE → (le retour est réglé par la saison, non par un passé persistant)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "La pointe journalière all-India du 7 janvier 2027 dépasse-t-elle 254 GW dans le Daily PSP Report de Grid-India (NLDC) publié le 8 janvier 2027 ?",
+   "si_oui": "CRO@6",
+   "si_non": "indetermine",
+   "resolution": "figure « Max Demand Met during the day (MW) » du Daily PSP Report de Grid-India pour le 7 janvier 2027, convertie en GW",
+   "justification": {
+    "oui": "une valeur > 254 GW confirme la poursuite de la hausse au-delà du niveau de décembre 2026 (251,99 GW), marqueur de la croissance en cours",
+    "non": "une valeur ≤ 254 GW n'établit aucune carte de l'état : elle indique seulement que la hausse ne s'est pas poursuivie jusqu'au seuil"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Une vague de froid sévère sur le nord de l'Inde est-elle signalée par l'IMD entre le 1er et le 7 janvier 2027 (températures minimales 2-4 °C sous la normale) ?",
+   "si_oui": "PER@11",
+   "si_non": "indetermine",
+   "resolution": "bulletins hebdomadaires de l'IMD et relevés de température minimale pour la première semaine de janvier 2027",
+   "justification": {
+    "oui": "le précédent du 9 janvier 2026 (245 GW sous vague de froid) montre que la phase froide du cycle porte la pointe hivernale",
+    "non": "l'absence de vague de froid ne désigne aucune carte : elle laisse la phase du cycle indéterminée"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "RCS@11": "[non_cherchee] [non_cherchee] voisine de la carte ancrée, non examinée (ajoutée par le bot)",
+  "CTR@6": "[non_cherchee] [non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "PRO@6": "[non_cherchee] [non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-28 | 11 jours] CROISSANCE@6[f] + PÉRIODICITÉ@11[f]",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "India all-India maximum demand met daily December 2026 January 2027 GW growth",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "CTR@6"
+   ],
+   "requete": "India peak demand met versus generation capacity constraint winter 2026-2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "India power demand growth slowdown December 2026 January 2027 peak met",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "India installed capacity peak availability winter January 2027 GW",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "PRO@6"
+   ],
+   "requete": "India peak demand met shortfall capacity ratio January 2026 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "India power supply position surplus deficit January 2027 peak met",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "India peak demand met year-on-year percentage January 2025 2026 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PRO@6",
+    "CRO@6"
+   ],
+   "requete": "India peak demand met growth rate versus absolute level January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "India peak demand met growth rate decline winter 2026-2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@11"
+   ],
+   "requete": "India daily peak demand met January seasonal pattern cold wave 2025 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@11",
+    "CRO@6"
+   ],
+   "requete": "India January peak demand met seasonal versus trend growth 2026 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PER@11"
+   ],
+   "requete": "India mild winter January 2027 peak demand met below seasonal norm",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si la « Max Demand Met during the day (MW) » all-India du 7 janvier 2027 (IST) dans le Daily PSP Report de Grid-India (NLDC) est strictement supérieure à 254 000 MW.",
+   "source_resolution": {
+    "emetteur": "Grid Controller of India Limited (Grid-India), NLDC",
+    "document": "Daily PSP Report — « Max Demand Met during the day (MW) » all-India, 7 janvier 2027",
+    "regle_ambiguite": "En cas d'écart entre le rapport Grid-India et la page FactIQ, le rapport Grid-India fait foi ; la valeur affichée au moment de la résolution est retenue, les révisions ultérieures ne changent pas la résolution ; à défaut, la valeur du 7 janvier 2027 publiée par des sources crédibles est utilisée."
+   },
+   "vue_exterieure": {
+    "frequence": 0.09090909090909091,
+    "classe_de_reference": "journées où la « Max Demand Met during the day (MW) » all-India dépasse 254 GW, c'est-à-dire où la grandeur croît d'au moins le rapport seuil / dernière valeur connue (254 / ~245,4 ≈ +3,5 %) par rapport à la valeur de référence",
+    "source": "Grid-India (NLDC) Daily PSP Report, série « Max Demand Met during the day (MW) » all-India, janvier 2021–janvier 2026 (via [R1], [R2], [R3])",
+    "periode": "2021-2026",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine n'est fournie et aucun registre historique vérifiable ne recense les dépassements quotidiens de 254 GW ; la seule base honnête est la série Grid-India citée.",
+    "ecart_critere": "identique : la classe compte les jours où la « Max Demand Met during the day (MW) » all-India dépasse 254 GW, exactement le critère de résolution (valeur du 7 janvier 2027 > 254 GW)."
+   },
+   "programmation": {
+    "qui": "Grid-India (NLDC) publie le Daily PSP Report le lendemain de la date couverte ; la date du 7 janvier 2027 est fixée par le calendrier",
+    "engagement": "série quotidienne publiée et calendrier de résolution fixé au 8 janvier 2027"
+   }
+  }
+ ]
+}

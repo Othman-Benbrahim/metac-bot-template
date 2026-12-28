@@ -1,0 +1,167 @@
+{
+ "candidats": [
+  "INC@6",
+  "CTR@6",
+  "POL@6",
+  "TRC@6"
+ ],
+ "contre_candidate": [
+  "TRC@6"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "INC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "NVDA implied volatility options January 2027 expiry December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "CTR@6"
+   ],
+   "requete": "NVDA December 2026 trading volume and bid-ask spread around 140",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "NVDA analyst price targets dispersion December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "US chip export restrictions China law December 2026 NVIDIA impact",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "POL@6"
+   ],
+   "requete": "NVIDIA SEC DOJ inquiries December 2026 filing",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "NVIDIA export license approvals China December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "NVIDIA Jensen Huang reinstatement board December 2026 news",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@6",
+    "TRC@6"
+   ],
+   "requete": "NVIDIA securities class action lead plaintiff January 8 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "NVIDIA governance reforms announcement December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "NVDA price reaction after December 15 2026 low rebound",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@6",
+    "INC@6"
+   ],
+   "requete": "NVDA historical post-drawdown 10-day returns 2022 2024",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "NVIDIA stock mean reversion after 50% drawdown historical",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si la colonne « Close » de NVDA sur Yahoo Finance (ou Stock Analysis à défaut) pour la séance régulière du 8 janvier 2027 est strictement supérieure à 143,5 $ ; NON sinon ; question annulée si le Nasdaq ne tient pas de séance régulière ce jour-là.",
+   "source_resolution": {
+    "emetteur": "Yahoo Finance (NASDAQ: NVDA, tableau des cours historiques), Stock Analysis en source de repli",
+    "document": "Tableau « Historical prices » de NVDA, colonne « Close » (non « Adj Close »), ligne du 8 janvier 2027",
+    "regle_ambiguite": "Utiliser « Close » et non « Adj Close » ; si Yahoo Finance n'affiche pas de Close pour cette date, recourir à Stock Analysis ; si aucune séance régulière n'a lieu le 8 janvier 2027, la question est annulée."
+   },
+   "vue_exterieure": {
+    "frequence": 0.54,
+    "classe_de_reference": "fenêtres de 10 séances de bourse consécutives où le cours de clôture de NVDA progresse d'au moins le rapport seuil / dernière valeur connue, c'est-à-dire le pourcentage nécessaire pour que la clôture dépasse 143,5 $",
+    "source": "Tradermarkus, « Bull trap: How often breakouts fail, and how to spot one » (17 décembre 2026) — données quotidiennes Nasdaq de neuf grandes valeurs américaines dont Nvidia, 15 décembre 2016 au 15 décembre 2026",
+    "periode": "2016-2026",
+    "disponible_le": "2026-12-17",
+    "classe_alternative": {
+     "frequence": 0.77,
+     "classe_de_reference": "cas où NVDA est en hausse après 10 séances de bourse (20 cas sur 26), données NVDA 1999–2024",
+     "source": "Active Trader Commentary (E*TRADE), « August market patterns »",
+     "pourquoi_ecartee": "source déjà utilisée par une autre estimation ; de plus, elle ne mesure que le signe de la variation sur 10 séances, sans le rapport seuil / dernière valeur connue exigé par la classe de référence"
+    },
+    "ecart_critere": "La classe compte des fenêtres de 10 séances où NVDA progresse d'au moins le rapport requis (143,5 $ / dernière clôture − 1) ; la source R3 mesure la proportion de clôtures supérieures 10 séances après un signal de volume sur un panier de neuf grandes valeurs (dont NVDA), sans condition de seuil en pourcentage ni restriction à NVDA seul : elle approche le critère sans le reproduire exactement."
+   },
+   "programmation": {
+    "qui": "Nasdaq et Yahoo Finance (calendrier de cotation et publication du Close du 8 janvier 2027)",
+    "engagement": "Calendrier officiel du Nasdaq : séance régulière le 8 janvier 2027 ; page historique Yahoo Finance publiant la colonne Close pour cette date"
+   }
+  }
+ ]
+}
