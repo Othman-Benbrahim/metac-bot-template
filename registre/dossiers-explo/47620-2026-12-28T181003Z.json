@@ -1,0 +1,346 @@
+{
+ "candidats": [
+  "CTR@7",
+  "POL@7",
+  "INC@7",
+  "HIE@7",
+  "PER@10",
+  "CTR@10",
+  "EME@10",
+  "RES@10"
+ ],
+ "contre_candidate": [
+  "INC@7",
+  "EME@10"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 7,
+   "intensite": "f",
+   "fait": "La coalition publie des annonces d'interception individuelles et datées (17 déc. 2026 : deux UAVs vers la région de Riyad ; 14 déc. 2026 : tentative d'attaque par UAV déjouée à Riyad ; 23 déc. 2026 : missile de croisière vers l'ouest du Royaume), chaque communiqué portant une dateline SPA distincte et un numéro de dépêche propre.",
+   "objet": "rythme de publication des annonces d'interception de la coalition via SPA",
+   "source": "SPA (spa.gov.sa/en/N2757187 ; spa.gov.sa/en/N2754236) ; TrackGulf (trackgulf.com/event/983)",
+   "source_url": "https://spa.gov.sa/en/N2757187",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Les Houthis ont transmis fin novembre 2026 une proposition de cessez-le-feu global via Oman, sans réponse saoudienne ; une trêve réduirait le nombre d'annonces.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "SPA, agence d'État saoudienne, et TrackGulf, agrégateur indépendant qui recense les dépêches SPA numérotées : deux producteurs distincts, le second ne reprenant pas le premier."
+   },
+   "passage": [
+    {
+     "localisation": "[8] SPA N2757187, corps",
+     "relation": "soutient",
+     "extrait": "Riyadh, December 17, 2026, SPA -- ... air defenses intercepted and destroyed two UAVs launched by the terrorist Houthi militia toward Riyadh Region."
+    },
+    {
+     "localisation": "[2] TrackGulf event 983",
+     "relation": "soutient",
+     "extrait": "SPA N2763040 (02:03 local / 23:03 GMT on 22 December): al-Maliki said air defense intercepted and destroyed a cruise missile"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "la procédure de publication individuelle de la coalition (une annonce par interception, republiée par SPA avec dateline et numéro de dépêche) impose un rythme minimal d'items dès que les tirs se poursuivent",
+    "support": {
+     "type": "texte",
+     "reference": "dépêches SPA numérotées N2757187, N2754236, N2763040 (spa.gov.sa/en)",
+     "disponible_le": "2026-12-23"
+    },
+    "attendu": "plusieurs items SPA datés d'interception sur une fenêtre de deux jours dès que la campagne de tirs continue",
+    "contredirait": "un regroupement des annonces en un seul communiqué, ou l'arrêt des tirs"
+   },
+   "option": {
+    "acteur": "SPA / porte-parole de la coalition",
+    "avant": "publier une dépêche par interception",
+    "apres": "regrouper ou cesser les annonces si la trêve aboutit"
+   },
+   "a6": "HIÉRARCHIE@7 : → (aucune chaîne de validation ou préséance observée entre positions) ; INCERTITUDE@7 : → (la trêve en suspens est portée par INC@7, pas par la contrainte de publication) ; POLARITÉ@7 : → (l'opposition des camps est portée par POL@7) ; SEUIL@7 : → (aucun franchissement irréversible daté) ; TRACE·MÉMOIRE@7 : → (la procédure est une règle active, pas un héritage contraignant)"
+  },
+  {
+   "carte": "POL",
+   "strate": 7,
+   "intensite": "f",
+   "fait": "Les deux camps se définissent l'un par l'autre dans leur propre vocabulaire : la coalition qualifie les Houthis de « milice terroriste houthie » et les Houthis revendiquent des attaques contre « l'agression » saoudienne, chaque partie ripostant aux frappes de l'autre.",
+   "objet": "relation coalition saoudienne – Houthis",
+   "source": "SPA (spa.gov.sa/en/N2757187) ; Xinhua (french.xinhuanet.com, 2026-12-28)",
+   "source_url": "https://spa.gov.sa/en/N2757187",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Oman agit comme médiateur entre les deux camps (proposition de cessez-le-feu transmise le 29-30 novembre 2026), sans former un troisième pôle.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "SPA, agence d'État saoudienne, et Xinhua, agence chinoise rapportant la déclaration houthie : deux producteurs distincts rendant compte de camps opposés."
+   },
+   "passage": [
+    {
+     "localisation": "[8] SPA N2757187",
+     "relation": "soutient",
+     "extrait": "two UAVs launched by the terrorist Houthi militia toward Riyadh Region"
+    },
+    {
+     "localisation": "[4] Xinhua, 2026-12-28",
+     "relation": "soutient",
+     "extrait": "le groupe houthi du Yémen a revendiqué dimanche une série d'attaques contre l'Arabie saoudite"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "chaque camp construit son action contre l'autre, ce qui rend toute concession coûteuse et entretient les tirs et les annonces",
+    "support": {
+     "type": "texte",
+     "reference": "dépêches SPA et Xinhua sur les attaques et interceptions de décembre 2026",
+     "disponible_le": "2026-12-28"
+    },
+    "attendu": "des alignements exclusifs : chaque attaque appelle une riposte et une annonce de l'autre camp",
+    "contredirait": "une troisième position stable, ou des alignements croisés durables"
+   },
+   "option": {
+    "acteur": "coalition saoudienne",
+    "avant": "annoncer les interceptions comme riposte défensive",
+    "apres": "toute négociation suppose de désavouer la qualification de « milice terroriste »"
+   },
+   "tiers": {
+    "type": "mediateur",
+    "qui": "Oman",
+    "fait": "Le 29-30 novembre 2026, les Houthis annoncent avoir transmis à Oman une proposition de cessez-le-feu global pour médiation avec Riyad, sans réponse saoudienne ([3], [6])."
+   },
+   "a6": "CTR@7 : → (la contrainte de publication est distincte de l'opposition des camps) ; SEUIL@7 : → (aucun franchissement irréversible daté)"
+  },
+  {
+   "carte": "INC",
+   "strate": 7,
+   "intensite": "f",
+   "fait": "La proposition de cessez-le-feu houthie transmise via Oman le 29-30 novembre 2026 reste sans réponse saoudienne, et les deux camps maintiennent leurs conditions concurrentes (plan onusien pour la coalition, cessez-le-feu global pour les Houthis) tout en poursuivant les attaques.",
+   "objet": "issue des négociations de trêve Houthis–Arabie saoudite",
+   "source": "Al Jazeera (aljazeera.com, 2026-11-30) ; Xinhua (english.news.cn, 2026-11-30)",
+   "source_url": "https://aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Les frappes et les annonces d'interception se poursuivent quotidiennement fin décembre 2026, ce qui montre que l'indétermination n'a pas suspendu les conduites militaires.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Al Jazeera et Xinhua rapportent séparément la déclaration de Mahdi al-Mashat : deux producteurs distincts."
+   },
+   "passage": [
+    {
+     "localisation": "[3] Al Jazeera, 2026-11-30",
+     "relation": "soutient",
+     "extrait": "There has been no comment yet from Oman or Saudi Arabia on the proposal from the Iran-affiliated group."
+    },
+    {
+     "localisation": "[6] Xinhua, 2026-11-30",
+     "relation": "soutient",
+     "extrait": "the group had responded positively to peace proposals passed to Saudi Arabia via Oman, but that Riyadh had yet to engage with them"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs issues futures (trêve ou poursuite de la guerre) restent possibles et cette indétermination organise les conduites des deux camps",
+    "support": {
+     "type": "texte",
+     "reference": "déclarations de Mahdi al-Mashat et de Turki al-Maliki, 29-30 novembre 2026",
+     "disponible_le": "2026-11-30"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée : attente de réponse, maintien des frappes en attendant",
+    "contredirait": "des conduites identiques quelle que soit l'issue, ou une issue déjà connue des acteurs"
+   },
+   "option": {
+    "acteur": "Riyad",
+    "avant": "répondre ou non à l'initiative omanaise",
+    "apres": "l'absence de réponse laisse ouverte la poursuite de la campagne"
+   },
+   "a6": "CTR@7 : → (la contrainte de publication est distincte de l'indétermination sur la trêve) ; EME@10 : → (aucune régularité apparue sans prescription n'est observée)"
+  }
+ ],
+ "liaisons": [
+  "CTR@7 appui POL@7",
+  "POL@7 appui INC@7"
+ ],
+ "preuves_liaisons": [
+  "Le 17 décembre 2026, SPA publie l'annonce d'interception de deux UAVs « launched by the terrorist Houthi militia toward Riyadh Region » ([8]) : la contrainte de publication individuelle s'appuie sur l'opposition des camps qui produit les tirs.",
+  "Le 29-30 novembre 2026, les Houthis annoncent une proposition de cessez-le-feu via Oman sans réponse saoudienne ([3], [6]) : l'opposition des camps entretient l'indétermination sur l'issue des négociations."
+ ],
+ "questions": [
+  {
+   "question": "SPA a-t-elle publié, entre le 7 et le 8 janvier 2027, au moins quatre items distincts datés de ces jours et rapportant une interception de missiles ou de drones houthis vers l'Arabie saoudite ?",
+   "si_oui": "CTR@7",
+   "si_non": "indetermine",
+   "resolution": "pages du tag coalition (spa.gov.sa/en/news/hashtags/414) et du fil local-news (spa.gov.sa/en/news/local-news), ou leurs copies archivées, pour les 7 et 8 janvier 2027",
+   "justification": {
+    "oui": "quatre items qualifiants ou plus sur deux jours confirment que la contrainte de publication individuelle persiste au-dessus du seuil de 3",
+    "non": "moins de quatre items ne permet pas de conclure à la persistance de la contrainte ; l'issue dépend alors de l'état des tirs et de la trêve"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Un accord de trêve Houthis–Arabie saoudite a-t-il été annoncé entre le 28 décembre 2026 et le 6 janvier 2027 ?",
+   "si_oui": "indetermine",
+   "si_non": "INC@7",
+   "resolution": "déclarations officielles saoudiennes, houthies ou omanaises rapportées par SPA ou une agence de presse majeure dans cette fenêtre",
+   "justification": {
+    "oui": "une trêve annoncée trancherait l'indétermination et ferait probablement tomber le nombre d'annonces sous le seuil",
+    "non": "l'absence d'accord maintient les scénarios concurrents et la poursuite des tirs, donc l'indétermination organisant les conduites"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "HIE@7": "[aucun_fait] Aucun fait des résultats n'établit une relation d'ordre de préséance ou de subordination entre positions : les communiqués de la coalition et les déclarations houthies rapportent des actes, pas des chaînes de validation ou des préséances observées.",
+  "PER@10": "[marqueur_non_rempli] Les résultats donnent des annonces d'interception ponctuelles (11 nov., 17 déc., 14 déc., 23 déc., 24 déc.) mais aucune série de trois occurrences datées à intervalle approximativement constant ni de phases de cycle identifiables ; la requête PER@10 n'a ramené que des résultats hors sujet (podcast France Inter, interceptions judiciaires).",
+  "CTR@10": "[aucun_fait] Aucun fait de la strate technique n'établit une règle ou limite retirant une option à un acteur ; les résultats portent sur des interceptions militaires et des procédures judiciaires françaises sans lien avec la situation.",
+  "EME@10": "[marqueur_non_rempli] Le format standard des communiqués SPA (dateline « Riyadh, December 17, 2026, SPA », URL numérotée N2757187) est un format prescrit par l'agence, non une régularité apparue sans prescription ; aucun fait ne montre une apparition datable sans décision ni adoption par imitation.",
+  "RES@10": "[aucun_fait] Aucun fait des résultats ne décrit une topologie de liens (nœuds nommables, chemins de transmission, ponts) dans la strate technique ; les résultats concernent des annonces d'interception et des négociations diplomatiques."
+ },
+ "etat": "[2026-12-28 | 12 jours] CONTRAINTE@7[f] + POLARITÉ@7[f] + INCERTITUDE@7[f]",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@7"
+   ],
+   "requete": "nombre d'annonces d'interception de la coalition publiées par SPA par jour décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@7",
+    "POL@7"
+   ],
+   "requete": "fréquence des tirs Houthis vers l'Arabie saoudite comparée au nombre d'annonces d'interception SPA décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@7"
+   ],
+   "requete": "trêve Houthi-Arabie saoudite Oman décembre 2026 annonce cessez-le-feu",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@7"
+   ],
+   "requete": "intensité de la campagne Houthi contre Riyad Province orientale Yanbu Jazan décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@7",
+    "INC@7"
+   ],
+   "requete": "incertitude sur la durée de la trêve Houthi et poursuite des attaques janvier 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@7"
+   ],
+   "requete": "baisse des attaques Houthi ou accord de trêve annoncé fin décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@7"
+   ],
+   "requete": "négociations Sanaa délégation saoudienne omanaise accord quasi final décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@7",
+    "HIE@7"
+   ],
+   "requete": "déclarations du porte-parole Turki Al-Malki et calendrier de publication SPA décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@7"
+   ],
+   "requete": "échec ou report des négociations de trêve Sanaa décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@10"
+   ],
+   "requete": "rythme quotidien des items SPA interception 20-28 décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@10",
+    "CTR@10"
+   ],
+   "requete": "régularité des annonces d'interception par rapport aux contraintes de publication SPA",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@10"
+   ],
+   "requete": "format standard des communiqués de la coalition republiés par SPA avec dateline et URL numérotée",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@7 persiste",
+   "semantique": "continue",
+   "temporalite": "generique",
+   "resolution": "OUI si le décompte des items SPA qualifiants datés du 7 ou 8 janvier 2027 est strictement supérieur à 3 ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "Saudi Press Agency (SPA), spa.gov.sa/en",
+    "document": "page tag coalition 414 et flux local-news, plus tout article qualifiant ; archives web.archive.org en cas d'inaccessibilité",
+    "regle_ambiguite": "un item couvrant plusieurs munitions compte une fois ; les reprises de la même déclaration sur les mêmes munitions comptent une fois ; les items sur attaques/impacts seuls ou frappes de la coalition au Yémen ne comptent pas ; la dateline imprimée fait foi"
+   },
+   "vue_exterieure": {
+    "frequence": 0.5,
+    "classe_de_reference": "annonces de la Coalition pour rétablir la légitimité au Yémen (ou de son porte-parole) publiées par SPA en anglais, avec dateline imprimée du 7 ou 8 janvier 2027, rapportant l'interception et la destruction par la défense aérienne d'un ou plusieurs missiles ou drones (UAV) lancés par les Houthis vers l'Arabie saoudite",
+    "source": "SPA English (spa.gov.sa/en), tag coalition 414 et flux local-news, via [R1] et [R3] ; taux de base des interceptions [R2]",
+    "periode": "2026-2026",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": {
+     "frequence": 0.31,
+     "classe_de_reference": "jours calendaires comportant au moins une annonce SPA qualifiante d'interception de missile/drone houthi vers l'Arabie saoudite",
+     "source": "SPA English via [R1], [R3] (décembre 2026)",
+     "pourquoi_ecartee": "compte des jours actifs et non des items ; ne capture pas le seuil >3 items sur deux jours, qui exige plusieurs annonces distinctes le même jour"
+    },
+    "ecart_critere": "identique : la classe compte exactement les items SPA qualifiants (annonce de coalition, interception/destruction de missile ou drone houthi vers l'Arabie saoudite), avec la même règle de dédoublonnage des déclarations répétées ; seule la fenêtre diffère (jours observés en décembre 2026 vs 7-8 janvier 2027)."
+   }
+  }
+ ]
+}

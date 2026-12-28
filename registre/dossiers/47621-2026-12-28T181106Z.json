@@ -1,0 +1,346 @@
+{
+ "candidats": [
+  "CRO@6",
+  "CTR@6",
+  "PRO@6",
+  "INC@6"
+ ],
+ "contre_candidate": [
+  "INC@6"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "F",
+   "fait": "Les exportations taïwanaises croissent à un rythme élevé et soutenu : +44,8 % en glissement annuel en novembre 2026 à 92,73 Md$ (37e mois consécutif de hausse, deuxième plus haut niveau mensuel), après +58,9 % en octobre (96,76 Md$) et +60,9 % en septembre (87,22 Md$), avec des commandes à l'export record de 130,98 Md$ en novembre (+79,4 %).",
+   "objet": "exportations mensuelles de Taïwan (série 2026)",
+   "source": "Ministry of Finance, Summary Explanation, Nov. 2026 (2026-12-04) ; Focus Taiwan, MOEA export orders (2026-12-22)",
+   "source_url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11511/11511_%E8%8B%B1%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF.pdf",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "La croissance des exportations décélère : +60,9 % en septembre, +58,9 % en octobre, +44,8 % en novembre, et le MOF prévoit +40 à 46 % en décembre (87,6-91,2 Md$), soit un ralentissement du taux.",
+   "portee": "marginale",
+   "test": "pistolet",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "le ministère des Finances publie les statistiques douanières ; le ministère des Affaires économiques publie les commandes à l'export, relayé par Focus Taiwan : deux producteurs distincts, mesures distinctes"
+   },
+   "passage": [
+    {
+     "localisation": "Summary Explanation, §1",
+     "relation": "soutient",
+     "extrait": "For Nov. 2026, total exports expanded by 44.8% year on year to US$92.73 billion"
+    },
+    {
+     "localisation": "Focus Taiwan, 1er paragraphe",
+     "relation": "soutient",
+     "extrait": "export orders surged 79.4 percent from a year earlier to US$130.98 billion in November, breaking the previous record"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une grandeur (exportations) augmente à un taux élevé qui se maintient sur plusieurs mois, portée par la demande d'IA",
+    "support": {
+     "type": "donnee",
+     "reference": "série mensuelle des exportations taïwanaises, MOF, janvier-novembre 2026",
+     "disponible_le": "2026-12-09"
+    },
+    "attendu": "une série datée dont l'accroissement se poursuit à un taux élevé, avec une limite de capacité identifiée",
+    "contredirait": "une hausse ponctuelle ou un taux indépendant du niveau atteint"
+   },
+   "option": {
+    "acteur": "Ministry of Finance",
+    "avant": "prévoir la poursuite de la croissance des exportations",
+    "apres": "prévoir +40 à 46 % en décembre, avec des risques (contrôles à l'exportation américains, tarifs)"
+   },
+   "a6": "CROISSANCE@6 : ÉMERGENCE → (la demande d'IA est une cause externe, pas une formation spontanée de prix) ; PROPORTION → (le rapport surplus/exportations est mesuré mais n'est pas ce qui croît) ; TRANSFORMATION → (aucune reconversion d'activité à site conservé n'est documentée)"
+  },
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "F",
+   "fait": "Les contrôles américains à l'exportation de puces IA, élargis le 19 novembre 2026 à cinq marchés (Thaïlande, Singapour, Malaisie, Indonésie, Brésil), ont retiré l'option d'expédier sans licence : les assembleurs taïwanais ont suspendu les livraisons de serveurs IA vers ces marchés, et le BIS a précisé le 1er décembre que la période de grâce de 90 jours exclut les expéditions physiques de puces.",
+   "objet": "expéditions de serveurs IA taïwanais vers l'Asie du Sud-Est",
+   "source": "TrendForce, citant Commercial Times (2026-12-07) ; casrai.org, guidance BIS du 2026-12-01 (2026-12-03)",
+   "source_url": "https://trendforce.com/news/2026/12/07/news-nvidia-probes-taiwan-shipments-ai-server-freeze-in-five-markets-foxconn-and-wistron-largely-shielded",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Foxconn et Wistron restent directement épargnés (clients NVIDIA et américains), et Wiwynn et Inventec aussi pour leurs projets non-ASIC : la contrainte ne bloque qu'une partie des acteurs.",
+   "portee": "marginale",
+   "test": "double",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "un rapport de presse industrielle taïwanaise citant des dirigeants d'OEM, et une note sur la guidance du BIS américain : deux origines distinctes, l'une côté fournisseurs, l'autre côté régulateur"
+   },
+   "passage": [
+    {
+     "localisation": "TrendForce, 2e paragraphe",
+     "relation": "soutient",
+     "extrait": "shipments of export-controlled AI servers to the five countries have been suspended since November 19, following the expansion of U.S. export restrictions"
+    },
+    {
+     "localisation": "casrai.org, §1",
+     "relation": "soutient",
+     "extrait": "its 90-day remote-access grace period excludes chip shipments as Taiwan server suppliers froze AI deliveries"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une règle de licence retire une option nommée (expédier sans autorisation) et l'action est tentée puis bloquée",
+    "support": {
+     "type": "loi",
+     "reference": "règles BIS d'octobre-novembre 2026 sur les puces IA et l'accès à distance, guidance du 1er décembre 2026",
+     "disponible_le": "2026-12-01"
+    },
+    "attendu": "une option nommée devenue inaccessible, avec contournement tenté (demandes de licence) ou sanction prévue",
+    "contredirait": "une option restée accessible, seulement plus coûteuse"
+   },
+   "option": {
+    "acteur": "ASUS, Gigabyte, ASRock Rack",
+    "avant": "expédier des serveurs IA vers l'Asie du Sud-Est sans licence",
+    "apres": "attendre l'obtention de licences couvrant destination et utilisateur final"
+   },
+   "a6": "CONTRAINTE@6 : HIÉRARCHIE → (aucun rang de créanciers ou ordre de remboursement n'est en jeu) ; INCERTITUDE → (la règle exclut une option, elle n'ajoute pas d'aléa sur l'issue) ; POLARITÉ → (aucun positionnement opposé agrégé haussiers/baissiers) ; SEUIL → (aucun franchissement irréversible de seuil économique) ; TRACE·MÉMOIRE → (la règle est un acte présent, pas un standard hérité maintenu par coûts de changement)"
+  },
+  {
+   "carte": "PRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le rapport entre les deux grandeurs du commerce taïwanais se rompt : en novembre 2026, les importations (76,84 Md$, record, +59,9 %) croissent plus vite que les exportations (92,73 Md$, +44,8 %), ramenant le surplus à 15,90 Md$ (15 896 M$), en baisse de 0,5 % sur un an, contre 27,88 Md$ en octobre et 23,63 Md$ en septembre.",
+   "objet": "rapport importations/exportations et surplus mensuel de Taïwan",
+   "source": "Ministry of Finance, Summary Explanation, Nov. 2026 (2026-12-04) ; Trading Economics, Taiwan Trade Surplus Narrows to 5-Month Low (2026-12-09)",
+   "source_url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11511/11511_%E8%8B%B1%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF.pdf",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Le surplus cumulé janvier-novembre reste en hausse de 50,9 % à 204,47 Md$, et le rapport surplus/exportations s'est maintenu autour de 17-27 % sur l'année : la rupture est mensuelle, pas structurelle.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "le ministère des Finances publie les montants douaniers ; Trading Economics en tire un commentaire de marché : deux producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "Summary Explanation, Table 1",
+     "relation": "soutient",
+     "extrait": "Exports 92,732 44.8 ; Imports 76,835 59.9 ; Trade Balance 15,896 -0.5"
+    },
+    {
+     "localisation": "Trading Economics, 1er paragraphe",
+     "relation": "soutient",
+     "extrait": "Taiwan's trade surplus narrowed to USD 15.9 billion in November 2026 from USD 16 billion in the same month last year"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un rapport entre deux grandeurs mesurables (importations/exportations) est suivi à plusieurs dates et se rompt quand l'ensemble change d'échelle",
+    "support": {
+     "type": "donnee",
+     "reference": "série mensuelle exportations/importations/solde, MOF, septembre-novembre 2026",
+     "disponible_le": "2026-12-09"
+    },
+    "attendu": "deux mesures du même rapport à deux dates au moins, montrant conservation ou rupture",
+    "contredirait": "un rapport non mesuré, ou des grandeurs non comparables"
+   },
+   "option": {
+    "acteur": "Ministry of Finance",
+    "avant": "constater un surplus record de 27,88 Md$ en octobre",
+    "apres": "constater un surplus ramené à 15,90 Md$ en novembre, sous les attentes de marché (27,7 Md$)"
+   },
+   "a6": "PROPORTION@6 : CROISSANCE → (la croissance des exportations est mesurée séparément, le rapport import/export est ce qui se rompt) ; HIÉRARCHIE → (aucun rang contractuel de remboursement n'est en jeu)"
+  }
+ ],
+ "liaisons": [
+  "CRO@6 appui PRO@6",
+  "CTR@6 conflit CRO@6"
+ ],
+ "preuves_liaisons": [
+  "Les exportations croissent (+44,8 % en novembre, 92,73 Md$) mais les importations croissent plus vite (+59,9 %, 76,84 Md$), ce qui rompt le rapport et ramène le surplus à 15,90 Md$ (MOF, 2026-12-04).",
+  "Les contrôles américains à l'exportation ont suspendu les livraisons de serveurs IA vers cinq marchés depuis le 19 novembre 2026 (TrendForce, 2026-12-07), alors que les exportations et commandes restent en forte croissance (MOF, 2026-12-04 ; Focus Taiwan, 2026-12-22)."
+ ],
+ "questions": [
+  {
+   "question": "Le MOF a-t-il publié le 8 janvier 2027 un solde commercial de décembre 2026 inférieur à 16,00 Md$ ?",
+   "si_oui": "PRO@6",
+   "si_non": "indetermine",
+   "resolution": "MOF, Summary of Exports and Imports for December 2026, publié le 8 janvier 2027 à 16:00 heure de Taipei",
+   "justification": {
+    "oui": "un solde sous 16,00 Md$ confirme la rupture du rapport import/export observée en novembre (importations croissant plus vite que les exportations)",
+    "non": "un solde supérieur ou égal à 16,00 Md$ ne tranche pas entre les lectures"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Les importations de décembre 2026 dépassent-elles les attentes de marché comme en octobre (+75,1 % contre 54,5 % attendu) et novembre (+59,9 % contre 45,6 % attendu) ?",
+   "si_oui": "PRO@6",
+   "si_non": "indetermine",
+   "resolution": "MOF, Summary of Exports and Imports for December 2026 (8 janvier 2027), comparé aux attentes de marché rapportées par Trading Economics",
+   "justification": {
+    "oui": "une nouvelle surprise haussière des importations prolonge la compression du surplus et soutient la lecture du rapport rompu",
+    "non": "une importation conforme ou inférieure aux attentes ne tranche pas"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "INC@6": "[marqueur_non_rempli] Les faits montrent des prévisions officielles et des surprises (MOF prévoit 87,6-91,2 Md$ d'exportations en décembre ; ING attendait 27,5 Md$ de surplus en novembre contre 15,9 publié), mais aucune conduite d'acteur organisée par l'indétermination (décision reportée, couverture, dispositif provisoire) n'est documentée : les prévisions sont des pronostics d'analyste, pas des conduites conditionnées à une issue non tranchée."
+ },
+ "_categories_rejet": {
+  "INC@6": "marqueur_non_rempli"
+ },
+ "_details_rejet": {
+  "INC@6": {
+   "fait_attendu": "Un acteur (importateur, exportateur, autorité) reporte une décision ou prend une couverture dans l'attente de la publication du chiffre de décembre 2026.",
+   "extrait_proche": "[10] « The ministry forecast that exports would grow 40 to 46 percent year-on-year this month, reaching between US$87.6 billion and US$91.2 billion »"
+  }
+ },
+ "etat": "[2026-12-28 | 11 jours] CROISSANCE@6[F] + CONTRAINTE@6[F] + PROPORTION@6[f]",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Taiwan export growth rate 2026 AI hardware cycle monthly y/y, November December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "CTR@6"
+   ],
+   "requete": "Taiwan import surge 2026 memory chips semiconductor equipment versus export growth, monthly data",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Taiwan exports slowdown or order decline late 2026, AI server shipment timing shift",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "US export licensing rules November 2026 AI chip shipments Southeast Asia effect on Taiwan trade timing",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "PRO@6"
+   ],
+   "requete": "Taiwan import-to-export ratio 2026 monthly, import share of exports",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Taiwan import capacity constraints or customs delays December 2026, port and shipping bottlenecks",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "Taiwan trade surplus as share of exports 2026 monthly, surplus-to-export ratio",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PRO@6",
+    "INC@6"
+   ],
+   "requete": "Taiwan December 2026 import forecast uncertainty, MOF no import forecast, analyst import estimates",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "Taiwan trade surplus ratio compression 2026, imports outpacing exports months",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Taiwan MOF December 2026 export forecast range 87.6 91.2 billion, import uncertainty commentary",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "CRO@6"
+   ],
+   "requete": "Taiwan December 2026 trade outlook analyst expectations surplus range",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Taiwan trade data surprises 2026, imports above expectations months",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si le solde commercial imprimé dans la publication du MOF « Summary of Exports and Imports for December 2026 » (8 janvier 2027) est ≥ US$16,00 Md ; NON s'il est inférieur.",
+   "source_resolution": {
+    "emetteur": "Ministry of Finance (MOF), Taiwan",
+    "document": "Summary of Exports and Imports for December 2026 (communiqué de presse anglais, 8 janvier 2027, 16:00 heure de Taipei)",
+    "regle_ambiguite": "Le chiffre imprimé du solde commercial fait foi, même s'il diffère de quelques centièmes de milliard de la différence exports − imports par arrondi ; seules les données préliminaires de décembre 2026 comptent, les révisions ultérieures ne changent pas la résolution ; en cas de report, la première publication préliminaire de décembre 2026 fait foi."
+   },
+   "vue_exterieure": {
+    "frequence": 0.75,
+    "classe_de_reference": "mois calendaires pour lesquels le solde commercial mensuel publié par le MOF atteint ou dépasse US$16 milliards",
+    "source": "MOF Taiwan, série mensuelle Balance of Trade (statistiques douanières préliminaires), via [R1] et [R2]",
+    "periode": "2024-2026",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": {
+     "frequence": 0.8,
+     "classe_de_reference": "mois de décembre pour lesquels le solde commercial mensuel publié par le MOF atteint ou dépasse US$16 milliards",
+     "source": "MOF Taiwan, série mensuelle Balance of Trade, décembre 2015-2025 ([R2])",
+     "pourquoi_ecartee": "La classe imposée porte sur tous les mois calendaires de 2024-2026, pas seulement les décembre ; la sous-classe décembre (4 décembre sur 5 au-dessus du seuil depuis 2021, décembre 2024 à 6,08 Md étant l'exception) est plus étroite et n'est pas la classe de référence imposée."
+    },
+    "ecart_critere": "Identique : la classe compte exactement les mois dont le solde commercial imprimé dans la publication mensuelle du MOF est ≥ US$16,00 Md, ce qui est le critère de résolution ; la seule différence est que la classe agrège tous les mois de 2024-2026 alors que la résolution porte sur le seul décembre 2026."
+   },
+   "programmation": {
+    "qui": "Taiwan's Ministry of Finance (Department of Statistics), via its published monthly customs release calendar",
+    "engagement": "The MOF's release schedule fixes the preliminary December 2026 trade statistics for 16:00 Taipei time on 8 January 2027, and the resolution criteria name that release and date."
+   }
+  }
+ ],
+ "_reparations": []
+}
