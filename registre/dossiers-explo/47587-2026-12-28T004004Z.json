@@ -1,0 +1,440 @@
+{
+ "candidats": [
+  "CTR@6",
+  "CRO@6",
+  "POL@6",
+  "INC@6",
+  "HIE@5",
+  "EME@5"
+ ],
+ "contre_candidate": [
+  "INC@6",
+  "EME@5"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "La Fed a relevé sa fourchette cible de 25 pb à 4,00-4,25 % le 9 décembre 2026 (vote unanime 12-0) et projette 50 pb de hausse supplémentaire en 2027 ; les contrats à terme sur fed funds cotent 95,830 pour la réunion du 27 janvier 2027, soit 88,2 % de probabilité d'une fourchette 4,25-4,50 %.",
+   "objet": "taux directeur des fed funds et taux courts américains",
+   "source": "compte rendu de la conférence de presse du président Warsh (2026-12-09) ; baromètre des taux de la Fed, Investing.com (relevé du 2026-12-26)",
+   "source_url": "https://federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf?source_check=20261210",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Le président Warsh a jugé que « l'inflation ne se détériore pas » et le marché obligataire a connu une pause le 17 novembre 2026 après une vente massive, signalant que la réévaluation hawkish pourrait avoir atteint ses limites.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "la Réserve fédérale (source primaire de la décision) et un agrégateur de contrats à terme (Investing.com) : deux producteurs distincts, le second ne reprenant pas le texte du premier"
+   },
+   "passage": [
+    {
+     "localisation": "transcription, déclaration d'ouverture",
+     "relation": "soutient",
+     "extrait": "by unanimous vote, the FOMC decided to raise the federal funds rate by ¼ percentage point to 4 to 4¼ percent"
+    },
+    {
+     "localisation": "baromètre Fed, tableau des probabilités",
+     "relation": "soutient",
+     "extrait": "4,25 - 4,50 88,2%"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un taux directeur relevé et une trajectoire de hausses annoncée retirent aux taux courts la possibilité de rester sous le niveau actuel, ce qui borne le taux d'escompte des bons à 4 semaines",
+    "support": {
+     "type": "donnee",
+     "reference": "série EFFR et cotation à l'escompte du bon à 4 semaines (Kresmion Research, 2026-12-09) : 4,10 % contre EFFR 3,89 %",
+     "disponible_le": "2026-12-09"
+    },
+    "attendu": "les taux d'escompte des bons courts se situent au-dessus du taux directeur effectif et suivent ses hausses",
+    "contredirait": "un taux d'escompte du bon à 4 semaines durablement inférieur au taux directeur effectif"
+   },
+   "option": {
+    "acteur": "Trésor américain (Bureau of the Fiscal Service)",
+    "avant": "adjuger le bon à 4 semaines autour de 4,10 % avec un taux directeur à 3,75-4,00 %",
+    "apres": "adjuger au-dessus de 4,21 % si la fourchette cible passe à 4,25-4,50 % le 27 janvier 2027"
+   },
+   "a6": "CTR@6 : HIE → (le rang des créanciers n'est pas en jeu : la contrainte est le taux directeur, pas un ordre de préséance) ; INC → (la contrainte réduit l'éventail des taux possibles, elle n'ajoute pas d'aléa) ; POL → (l'opposition hawkish/dovish est portée par POL@6, pas par la règle de taux) ; SEU → (aucun franchissement de seuil n'est encore observé, l'événement est prévu) ; TRC → (la décision de décembre est une règle active, pas un précédent hérité)"
+  },
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le rendement du Trésor à 3 mois est passé de 4,37 % le 7 décembre 2026 (contre EFFR 3,89 %) et le bon à 4 semaines cotait 4,10 % à l'escompte le 7 décembre, après une hausse continue des taux courts sur plusieurs semaines ; le 2-Y a progressé à 4,834 % le 9 décembre après la décision de la Fed.",
+   "objet": "taux courts américains (bon à 4 semaines, 3 mois, 2 ans)",
+   "source": "Kresmion Research, note du 2026-12-09 ; Investing.com, dépêche du 2026-12-09",
+   "source_url": "https://kresmion.com/fr/notes/2026-12-09",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Le 17 novembre 2026, les rendements des bons du Trésor se sont stabilisés près de leurs plus hauts d'un mois, marquant une pause dans la vente massive ; Morgan Stanley anticipe un plateau à 4,375 % d'ici mars 2027.",
+   "portee": "substantielle",
+   "force_initiale": "F",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "une société de recherche (Kresmion) et un fournisseur de données de marché (Investing.com) : deux producteurs distincts rapportant des séries différentes"
+   },
+   "passage": [
+    {
+     "localisation": "note Kresmion, 2e paragraphe",
+     "relation": "soutient",
+     "extrait": "le bon à 4 semaines 4,10 % en cotation à l'escompte, soit 0,21 de plus"
+    },
+    {
+     "localisation": "dépêche Investing.com, 3e paragraphe",
+     "relation": "soutient",
+     "extrait": "Le , à court terme, a progressé de 1 point de base à 4,834 %"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "les taux courts montent à un rythme qui suit le niveau atteint, sous l'effet des hausses successives du taux directeur, jusqu'à une capacité limite (plateau anticipé)",
+    "support": {
+     "type": "donnee",
+     "reference": "série EFFR et DGS3MO, 2000-2026 (Kresmion Research, 2026-12-09)",
+     "disponible_le": "2026-12-09"
+    },
+    "attendu": "une série datée de taux courts dont l'accroissement suit le niveau atteint, puis une saturation",
+    "contredirait": "une hausse ponctuelle sans lien avec le niveau, ou un taux indépendant du taux directeur"
+   },
+   "option": {
+    "acteur": "investisseurs en bons du Trésor à 4 semaines",
+    "avant": "placer à 4,10 % d'escompte",
+    "apres": "arbitrer entre un taux proche de 4,21 % et un plateau anticipé à 4,375 %"
+   },
+   "a6": "CRO@6 : EME → (la hausse des taux est prescrite par la Fed, elle n'émerge pas d'interactions locales) ; PRO → (il s'agit d'une grandeur qui croît, pas d'un rapport de grandeurs) ; TRA → (les taux montent, ils ne changent pas de forme à mission conservée)"
+  },
+  {
+   "carte": "POL",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le champ des taux américains s'organise autour de deux pôles : les membres du FOMC résolument hawkish (Bowman, Waller évoquant 50 pb, Logan et Schmid réclamant deux hausses de 25 pb) contre une lecture dovish portée par le président Warsh lui-même, jugé « plus dovish que les projections » après la hausse du 9 décembre 2026.",
+   "objet": "orientation de la politique monétaire américaine",
+   "source": "rapport hebdo Horacle Capital (2026-11-14) ; note Standard Chartered « Hawkish Fed vs. dovish Warsh » (2026-12-10)",
+   "source_url": "https://horaclecapital.com/reports/2026-11-14-rapport-hebdo-fx",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Le vote du 9 décembre 2026 a été unanime (12-0) et 17 des 18 participants projettent un taux plus élevé fin 2027 : l'opposition interne est faible et les positions intermédiaires ne sont pas disqualifiées.",
+   "portee": "substantielle",
+   "force_initiale": "F",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un cabinet de recherche indépendant (Horacle Capital) et une banque (Standard Chartered) : deux producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "rapport Horacle, section FOMC",
+     "relation": "soutient",
+     "extrait": "La fonction de réaction des membres du FOMC a été immédiate et résolument hawkish"
+    },
+    {
+     "localisation": "note Standard Chartered, résumé",
+     "relation": "soutient",
+     "extrait": "Fed Chair Warsh sounded more dovish than the projections."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "deux pôles (hawkish/dovish) se définissent l'un par l'autre et organisent les anticipations de taux",
+    "support": {
+     "type": "texte",
+     "reference": "note Standard Chartered, 2026-12-10",
+     "disponible_le": "2026-12-10"
+    },
+    "attendu": "des alignements exclusifs : rejoindre un pôle écarte de l'autre",
+    "contredirait": "une troisième position stable, ou des alignements croisés durables"
+   },
+   "option": {
+    "acteur": "opérateurs de taux",
+    "avant": "anticiper une trajectoire unique de hausses",
+    "apres": "couvrir deux scénarios opposés selon la lecture hawkish ou dovish de la Fed"
+   },
+   "tiers": {
+    "type": "aucun",
+    "qui": "cherché : ni médiateur ni arbitre identifié dans les résultats",
+    "fait": "Le vote unanime du 9 décembre 2026 ne constitue pas un tiers stable mais un alignement ponctuel des deux pôles."
+   },
+   "a6": "POL@6 : CTR → (la règle de taux borne l'espace, elle ne crée pas l'opposition) ; SEU → (aucun franchissement de seuil observé à ce stade)"
+  },
+  {
+   "carte": "INC",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Avant la réunion du FOMC du 27 janvier 2027, les acteurs tiennent des scénarios concurrents : 88,2 % de probabilité d'une hausse à 4,25-4,50 % contre 11,8 % de statu quo (Investing.com, relevé du 26 décembre 2026), et les économistes divergent entre deux hausses (Rissmiller, Baird) et une seule en mars (Hodge), en attendant les données d'inflation.",
+   "objet": "décision de taux du FOMC du 27 janvier 2027",
+   "source": "baromètre des taux de la Fed, Investing.com (relevé du 2026-12-26) ; Morningstar, article du 2026-12-21",
+   "source_url": "https://fr.investing.com/central-banks/fed-rate-Monitor",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Le consensus est très fort (88,2 % de hausse, vote unanime en décembre, 17 responsables sur 18 anticipant une hausse en 2027) : l'indétermination est faible et ne reporte aucune décision.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un agrégateur de contrats à terme (Investing.com) et un éditeur financier (Morningstar) : deux producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "baromètre Fed, tableau des probabilités",
+     "relation": "soutient",
+     "extrait": "4,00 - 4,25 11,8% / 4,25 - 4,50 88,2%"
+    },
+    {
+     "localisation": "article Morningstar, section prévisions",
+     "relation": "soutient",
+     "extrait": "les prévisions divergent"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs états futurs restent possibles et cette indétermination règle les conduites (couverture, attente des données)",
+    "support": {
+     "type": "donnee",
+     "reference": "cours des futures sur fed funds à 30 jours, 95,830 (Investing.com, 2026-12-26)",
+     "disponible_le": "2026-12-26"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée (attente, couverture, report)",
+    "contredirait": "des conduites identiques quelle que soit l'issue, ou une issue déjà connue des acteurs"
+   },
+   "option": {
+    "acteur": "opérateurs de taux",
+    "avant": "positionner selon une trajectoire unique",
+    "apres": "couvrir les deux issues (hausse ou statu quo) jusqu'au 27 janvier 2027"
+   },
+   "a6": "INC@6 : CTR → (la règle de taux fixe le cadre, l'indétermination porte sur la décision à venir) ; EME → (aucune régularité collective apparue sans prescripteur)"
+  },
+  {
+   "carte": "HIE",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "La hiérarchie des taux est explicite : le taux directeur des fed funds est fixé à 4,00-4,25 % par le FOMC, tandis que les bons du Trésor à 4 semaines cotent 4,10 % à l'escompte et le 3 mois 4,37 %, soit 0,48 point au-dessus de l'EFFR de 3,89 % le 7 décembre 2026 ; le Trésor américain adjuge les titres selon ce calendrier.",
+   "objet": "ordre des taux : taux directeur Fed, EFFR, taux d'escompte des bons",
+   "source": "Kresmion Research, note du 2026-12-09 ; compte rendu de la conférence de presse du président Warsh (2026-12-09)",
+   "source_url": "https://kresmion.com/fr/notes/2026-12-09",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "L'écart entre le 3 mois et l'EFFR (0,48 point) n'a été observé que 100 jours sur 6 603 depuis 2000, dont 88 en 2022 : l'ordre n'est pas stable et peut s'inverser.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "une société de recherche (Kresmion) et la Réserve fédérale (transcription) : deux producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "note Kresmion, 2e paragraphe",
+     "relation": "soutient",
+     "extrait": "le 3 mois affichant 0,48 point de plus"
+    },
+    {
+     "localisation": "transcription, déclaration d'ouverture",
+     "relation": "soutient",
+     "extrait": "raise the federal funds rate by ¼ percentage point to 4 to 4¼ percent"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une position (le taux directeur) prime sur les autres taux, qui s'y indexent selon un ordre partiellement transitif",
+    "support": {
+     "type": "donnee",
+     "reference": "série EFFR et DGS3MO, 2000-2026 (Kresmion Research, 2026-12-09)",
+     "disponible_le": "2026-12-09"
+    },
+    "attendu": "un arbitrage ou une validation de l'une sur l'autre, effectivement suivi",
+    "contredirait": "un arbitrage ignoré sans conséquence, ou un ordre circulaire"
+   },
+   "option": {
+    "acteur": "Trésor américain",
+    "avant": "fixer le taux d'escompte du bon à 4 semaines indépendamment du taux directeur",
+    "apres": "indexer l'adjudication sur la fourchette cible de la Fed"
+   },
+   "a6": "HIE@5 : CTR → (le taux directeur est une règle active, pas un rang de préséance) ; PRO → (l'écart de 0,48 point est un rapport de grandeurs, pas un ordre de validation) ; REC → (aucun service rendu réciproque entre les parties) ; RES → (aucune synchronisation de rythmes observée)"
+  }
+ ],
+ "liaisons": [
+  "CTR@6 appui CRO@6",
+  "POL@6 tension CTR@6",
+  "INC@6 averti CTR@6",
+  "HIE@5 transfert CTR@6"
+ ],
+ "preuves_liaisons": [
+  "Le 9 décembre 2026, la Fed relève sa fourchette cible à 4,00-4,25 % (vote unanime 12-0) et projette 50 pb de hausse supplémentaire en 2027 ; le même jour, le 2-Y progresse à 4,834 % et le 3 mois cotait 4,37 % le 7 décembre contre un EFFR de 3,89 % : la règle de taux soutient la hausse des taux court",
+  "Le 9 décembre 2026, la décision est unanime et 17 des 18 participants projettent un taux plus élevé fin 2027, tandis que le président Warsh est jugé « plus dovish que les projections » (Standard Chartered, 2026-12-10) : la polarisation hawkish/dovish entre en tension avec la contrainte unanime du ta",
+  "Le 26 décembre 2026, les contrats à terme cotent 88,2 % de probabilité d'une hausse à 4,25-4,50 % pour la réunion du 27 janvier 2027, avant que la Fed ne fixe sa décision : l'indétermination précède et renseigne sur la contrainte de taux à venir.",
+  "Le 7 décembre 2026, le bon à 4 semaines cotait 4,10 % à l'escompte et le 3 mois 4,37 %, soit 0,48 point au-dessus de l'EFFR de 3,89 % : l'ordre des taux (taux directeur en tête) se transmet aux taux d'escompte des bons courts."
+ ],
+ "questions": [
+  {
+   "question": "Le taux d'escompte élevé (High Rate) du bon à 4 semaines adjugé le 7 janvier 2027 dépasse-t-il 4,21 % ?",
+   "si_oui": "CTR@6",
+   "si_non": "indetermine",
+   "resolution": "tableau Bills de la page Auction Results de TreasuryDirect (https://www.treasurydirect.gov/auctions/auction-results) pour l'adjudication du 7 janvier 2027",
+   "justification": {
+    "oui": "un High Rate supérieur à 4,21 % confirme que la contrainte de taux directeur relevée le 9 décembre 2026 borne effectivement l'adjudication au-dessus du seuil",
+    "non": "un High Rate inférieur ou égal à 4,21 % montrerait que la contrainte de taux n'a pas encore déplacé l'adjudication au-delà du seuil, sans désigner une autre carte"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Le FOMC a-t-il relevé sa fourchette cible à 4,25-4,50 % lors de la réunion des 26-27 janvier 2027 ?",
+   "si_oui": "CTR@6",
+   "si_non": "INC@6",
+   "resolution": "communiqué du FOMC du 27 janvier 2027 (federalreserve.gov)",
+   "justification": {
+    "oui": "une hausse effective confirme la contrainte de taux directeur qui borne les taux courts",
+    "non": "un statu quo trancherait l'indétermination en faveur du scénario de pause, ce qui établit l'incertitude comme organisatrice des conduites avant la réunion"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "EME@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-28 | 10 jours] CONTRAINTE@6[f] + CROISSANCE@6[f] + POLARITÉ@6[f] + INCERTITUDE@6[f] + HIÉRARCHIE@5[f]",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "taille des adjudications de bons du Trésor à 4 semaines et taux directeur Fed décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "CRO@6"
+   ],
+   "requete": "hausse des taux courts américains 2026 : resserrement Fed versus dynamique de croissance des rendements",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "adjudications de bons à 4 semaines 2026 : taux élevés malgré demande forte et bid-to-cover élevé",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "trajectoire des taux des bons du Trésor à 1 mois novembre-décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "POL@6"
+   ],
+   "requete": "taux courts américains 2026 : tendance haussière versus polarisation hawkish/dovish du marché",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "rendements des bons à 1 mois 2026 : hausse continue versus stabilisation après hausses Fed",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "attentes de marché sur la réunion FOMC janvier 2027 et probabilité de hausse",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@6",
+    "INC@6"
+   ],
+   "requete": "marché des taux janvier 2027 : consensus hawkish versus incertitude sur la décision Fed",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "discours Fed décembre 2026 : unanimité hawkish versus signaux de pause",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "incertitude de marché sur les taux courts avant FOMC janvier 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "CTR@6"
+   ],
+   "requete": "prévisions de taux courts janvier 2027 : dispersion des attentes versus contrainte de politique monétaire",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "hiérarchie des taux Fed et rendements des bons du Trésor décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si le High Rate (taux d'escompte haut) publié pour l'enchère du 4-week bill du 7 janvier 2027 est strictement supérieur à 4,21 % ; NON sinon ; Annulé si l'enchère n'a pas lieu.",
+   "source_resolution": {
+    "emetteur": "TreasuryDirect (U.S. Department of the Treasury)",
+    "document": "Bills table de la page Auction Results (https://www.treasurydirect.gov/auctions/auction-results), à défaut l'API auction data (https://www.treasurydirect.gov/TA_WS/securities/auctioned?type=Bill&days=60) ou le communiqué de résultats de l'enchère",
+    "regle_ambiguite": "Utiliser le High Rate (high discount rate), pas l'Investment Rate ; si l'enchère du 7 janvier 2027 est annulée ou reportée, résoudre Annulé."
+   },
+   "vue_exterieure": {
+    "frequence": 0.011111111111111112,
+    "classe_de_reference": "séances d'enchère du bon du Trésor à 4 semaines où le taux d'escompte haut (high discount rate) dépasse 4,21 %",
+    "source": "TreasuryDirect, table Bills (séries de taux haut du 4-week bill), via [R1], [R2], [R3]",
+    "periode": "2022-2026",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune classe alternative honnête : les questions résolues [M1] et [M2] portent sur des grandeurs différentes (rendement 10 ans, projection du Fed) et sont trop peu nombreuses (<5) pour être utilisées seules.",
+    "ecart_critere": "La classe compte les dépassements du niveau 4,21 % sur 2022-2026, alors que le critère de résolution porte sur la valeur du high discount rate à la séance du 7 janvier 2027 ; la mise à l'échelle par le rapport seuil/dernière valeur (4,21/4,165) est une approximation de la progression nécessaire en 10 jours."
+   },
+   "programmation": {
+    "qui": "Le Trésor américain (Bureau of the Fiscal Service), via son calendrier d'adjudications publié à l'avance",
+    "engagement": "Calendrier prévisionnel des adjudications : annonce le 5 janvier 2027, adjudication le 7 janvier 2027, règlement le 12 janvier 2027, échéance le 9 février 2027"
+   }
+  }
+ ]
+}
