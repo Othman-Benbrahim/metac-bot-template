@@ -1,0 +1,246 @@
+{
+ "candidats": [
+  "EME@2",
+  "COM@5",
+  "POL@5",
+  "REC@5"
+ ],
+ "contre_candidate": [
+  "EME@2",
+  "COM@5"
+ ],
+ "mots": [
+  {
+   "carte": "POL",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Les taux d'admission hospitalière par région HHS s'écartent en deux extrêmes nommés dans le rapport FluView : Week 48 de 3.6 (Region 7) à 8.0 (Region 6), Week 49 de 4.0 (Region 10) à 7.4 (Region 3), avec des évolutions opposées (hausse en Region 7, baisse dans toutes les autres en Week 49).",
+   "objet": "classement régional des taux d'admission hospitalière pour grippe (HHS regions)",
+   "source": "CDC FluView, Weekly US Influenza Surveillance Report, Week 49 (2026-12-18) ; CDC FluView, Week 48 (2026-12-11)",
+   "source_url": "https://portugues.cdc.gov/fluview/surveillance/2026-week-49.html",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Le rapport note que les tendances varient selon les régions (hausse, baisse, stabilité) et que les baisses peuvent refléter des changements de recours aux soins ou de déclaration liés aux fêtes, ce qui affaiblit la lecture en deux camps nets.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "deux éditions hebdomadaires distinctes du même rapport CDC, publiées à une semaine d'intervalle, chacune rapportant ses propres chiffres régionaux."
+   },
+   "passage": [
+    {
+     "localisation": "Week 49, section NHSN hospitalizations",
+     "relation": "soutient",
+     "extrait": "Regional admission rates during Week 49 ranged from 4.0 (Region 10) to 7.4 (Region 3)."
+    },
+    {
+     "localisation": "Week 48, section NHSN hospitalizations",
+     "relation": "soutient",
+     "extrait": "Regional admission rates during Week 48 ranged from 3.6 (Region 7) to 8.0 (Region 6)."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "les régions se situent par rapport à deux extrêmes opposés (plus haut / plus bas taux), chaque position n'ayant de sens que par rapport à l'autre pôle",
+    "support": {
+     "type": "donnee",
+     "reference": "CDC FluView, NHSN regional influenza admission rates, Weeks 48-49 2026",
+     "disponible_le": "2026-12-18"
+    },
+    "attendu": "les régions se classent en pôles haut/bas stables d'une semaine à l'autre, les positions intermédiaires étant peu marquées",
+    "contredirait": "une troisième position stable hors des deux pôles, ou des alignements croisés durables"
+   },
+   "option": {
+    "acteur": "CDC / régions HHS",
+    "avant": "suivre un taux national unique",
+    "apres": "situer chaque région par rapport aux extrêmes régionaux publiés"
+   },
+   "tiers": {
+    "type": "aucun",
+    "qui": "CDC (FluView/NHSN)",
+    "fait": "Le CDC publie la fourchette régionale sans se ranger dans un camp ; aucun médiateur ni arbitre tiers n'est identifié dans les résultats."
+   },
+   "a6": "POLARITÉ@5 : CONTRAINTE → (le plafond de reporting NHSN borne la mesure, il ne crée pas les deux pôles) ; SEUIL → (aucun basculement irréversible observé, seulement des hausses/baisses hebdomadaires)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Le premier rapport FluView publié le 8 janvier 2027 (Week 50/51) nomme-t-il encore la Region 3 comme borne haute de la fourchette régionale des taux d'admission hospitalière ?",
+   "si_oui": "POL@5",
+   "si_non": "indetermine",
+   "resolution": "section NHSN hospitalizations du premier FluView publié le 8 janvier 2027, phrase « Regional admission rates during Week X ranged from … to … »",
+   "justification": {
+    "oui": "la Region 3 restant le pôle haut nommé, la structure en deux extrêmes se maintient et soutient la lecture POL@5",
+    "non": "si la borne haute change de région, l'ancrage du pôle haut pour la Region 3 n'est plus établi"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "EME@2": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "COM@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "REC@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-28 | 11 jours] POLARITÉ@5[f]",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@2"
+   ],
+   "requete": "regional spread of influenza A(H1N1)pdm09 hospitalizations by HHS region December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@2",
+    "COM@5"
+   ],
+   "requete": "regional influenza rate differences driven by epidemic phase versus coordinated regional reporting December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@2"
+   ],
+   "requete": "uniform national influenza activity across regions December 2026 FluView",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "COM@5"
+   ],
+   "requete": "state health department influenza hospitalization reporting coordination NHSN December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "COM@5",
+    "POL@5"
+   ],
+   "requete": "regional influenza ranking driven by collective reporting versus regional epidemic contrast December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "COM@5"
+   ],
+   "requete": "state reporting gaps influenza hospital admissions NHSN December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@5"
+   ],
+   "requete": "regional contrast in influenza admission rates Northeast Mid-Atlantic versus other HHS regions December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@5",
+    "REC@5"
+   ],
+   "requete": "regional influenza rate divergence versus reciprocal spread between regions December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@5"
+   ],
+   "requete": "no regional contrast influenza admission rates December 2026 FluView",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "REC@5"
+   ],
+   "requete": "influenza transmission between HHS regions travel spread December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "REC@5",
+    "EME@2"
+   ],
+   "requete": "inter-regional influenza spread versus local epidemic emergence December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "REC@5"
+   ],
+   "requete": "independent regional influenza epidemics no cross-region coupling December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "REC@5"
+   ],
+   "requete": "HHS regions influenza hospital admissions data sharing exchange between CDC and state health departments December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "REC@5"
+   ],
+   "requete": "state health departments withholding or delaying influenza hospitalization data to CDC NHSN December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "HIÉRARCHIE@5 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si le premier rapport FluView publié le ou après le 7 janvier 2027 nomme la Region 3 comme région au taux d'admission hospitalière grippale le plus élevé (ou si les taux NHSN affichés la placent en tête, départage par numéro de région le plus bas).",
+   "source_resolution": {
+    "emetteur": "CDC (Centers for Disease Control and Prevention), FluView",
+    "document": "Weekly U.S. Influenza Surveillance Report, section NHSN Hospital Respiratory Data, premier rapport publié le ou après le 2027-01-07",
+    "regle_ambiguite": "Si plusieurs semaines MMWR sont présentées, la plus récente gouverne ; à égalité de taux, la région au numéro HHS le plus bas l'emporte ; les révisions ultérieures ne changent pas la résolution."
+   },
+   "vue_exterieure": {
+    "frequence": 0.25,
+    "classe_de_reference": "semaines de surveillance grippale (rapports FluView hebdomadaires) où la région HHS ayant le taux d'admission hospitalière pour grippe confirmée en laboratoire le plus élevé est la Region 3",
+    "source": "CDC FluView, rapports hebdomadaires NHSN hospitalization (archive des rapports passés), 2020-2026",
+    "periode": "2020-2026",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue comparable n'est fournie ; la classe de référence imposée est la seule base honnête.",
+    "ecart_critere": "identique : la classe compte exactement les semaines où la Region 3 a le taux d'admission le plus élevé dans le rapport FluView, ce qui est le critère de résolution."
+   },
+   "programmation": {
+    "qui": "CDC (FluView / NHSN), calendrier hebdomadaire du vendredi",
+    "engagement": "FluView publié chaque vendredi après 11h00 ET ; rapport de la semaine 50 annoncé pour le 29 décembre 2026, prochain rapport attendu le 8 janvier 2027"
+   }
+  }
+ ]
+}
