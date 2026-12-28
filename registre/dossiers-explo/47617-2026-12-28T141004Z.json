@@ -1,0 +1,288 @@
+{
+ "candidats": [
+  "CRO@2",
+  "CTR@2",
+  "TRC@2",
+  "PER@1",
+  "PRO@1"
+ ],
+ "contre_candidate": [
+  "CTR@2",
+  "PER@1"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 2,
+   "intensite": "f",
+   "fait": "La positivité nationale des laboratoires cliniques pour la grippe est passée de 4,77 % (semaine 40) à 17,31 % (semaine 47), puis 16,11 % (semaine 48) et 15,0 % (semaine 49) : hausse mesurée sur une série datée, avec un taux estimable, suivie d'un repli attribué aux fêtes.",
+   "objet": "positivité nationale des tests grippaux en laboratoires cliniques, saison 2026-27",
+   "source": "CDC FluView, tableau des tests des laboratoires cliniques, semaine 49 (2026-12-18) ; archive CDC whoAllregt_cl48 (semaine 48)",
+   "source_url": "https://portugues.cdc.gov/fluview/surveillance/2026-week-49.html",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "La positivité a reculé de 17,31 % (semaine 47) à 15,0 % (semaine 49), et le CDC indique que ce repli peut refléter le reporting et le recours aux soins pendant les fêtes plutôt qu'un pic ; une hausse ponctuelle ou un plateau ne suffit pas à établir une accélération.",
+   "portee": "substantielle",
+   "force_initiale": "F",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "le rapport hebdomadaire FluView semaine 49 et le fichier d'archive whoAllregt_cl48 sont deux publications CDC distinctes, l'une narrative, l'autre tabulaire, portant sur des semaines différentes"
+   },
+   "passage": [
+    {
+     "localisation": "tableau « Results of tests from Clinical Laboratories », ligne No. of positive specimens (%)",
+     "relation": "soutient",
+     "extrait": "No. of positive specimens (%) | 11,109 (15.0%)"
+    },
+    {
+     "localisation": "archive whoAllregt_cl48, ligne 202647",
+     "relation": "soutient",
+     "extrait": "202647 | 13420 | 162 | 17.1 | 0.2 | 78437 | 17.31"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une grandeur augmente à un taux qui dépend de son propre niveau, jusqu'à une limite de capacité",
+    "support": {
+     "type": "donnee",
+     "reference": "série hebdomadaire CDC de positivité grippale en laboratoires cliniques, semaines 40 à 49 de la saison 2026-27",
+     "disponible_le": "2026-12-18"
+    },
+    "attendu": "une série datée d'une même source dont l'accroissement suit le niveau atteint, puis une inflexion ou un plateau",
+    "contredirait": "une hausse ponctuelle, ou à taux indépendant du niveau"
+   },
+   "option": {
+    "acteur": "CDC / cliniciens interprétant la courbe",
+    "avant": "lire la positivité comme encore en montée vers un pic hivernal",
+    "apres": "devoir distinguer un repli de fêtes d'un véritable retournement de courbe"
+   },
+   "a6": "CROISSANCE@2 : ÉMERGENCE → (aucun motif collectif apparu sans gabarit externe n'est décrit) ; PROPORTION → (le rapport positifs/testés est la mesure elle-même, aucun rapport entre parties n'est suivi à deux échelles) ; TRANSFORMATION → (la forme de la série change, mais aucune quantité conservée n'est montrée)"
+  },
+  {
+   "carte": "TRC",
+   "strate": 2,
+   "intensite": "f",
+   "fait": "La saison 2026-27 a démarré tôt et fort (positivité déjà à 4,77 % en semaine 40, 12,2 % en semaine 44, pic à 17,31 % en semaine 47, avec A(H1N1)pdm09 à 99 % des sous-typés) ; le CDC note que ce démarrage précoce ne préjuge pas d'un pic plus haut, mais la trajectoire présente reste orientée par cette avance initiale.",
+   "objet": "trajectoire de positivité grippale de la saison 2026-27",
+   "source": "CDC FluView semaine 42 (2026-11-04) ; CDC FluView semaine 47 (2026-12-09)",
+   "source_url": "https://cdc.gov/fluview/surveillance/2026-week-47.html",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Le CDC précise explicitement qu'un démarrage précoce « does not necessarily lead to a higher seasonal peak or greater severity overall » : l'état présent pourrait être entièrement expliqué par les forces actuelles (transmission hivernale, sous-variant circulant) plutôt que par le chemin suivi.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "deux rapports FluView de semaines différentes (42 et 47) publiés séparément par le CDC, chacun documentant l'avance de la saison à sa date"
+   },
+   "passage": [
+    {
+     "localisation": "FluView semaine 42, Key Points",
+     "relation": "soutient",
+     "extrait": "This early-season influenza activity is currently higher than typically observed at this time of year"
+    },
+    {
+     "localisation": "FluView semaine 47, Key Points",
+     "relation": "soutient",
+     "extrait": "While flu activity started early this season, that does not necessarily lead to a higher seasonal peak or greater severity overall."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "l'état présent dépend du chemin suivi, pas seulement des forces actuelles ; un résidu du passé continue d'agir",
+    "support": {
+     "type": "donnee",
+     "reference": "série CDC de positivité grippale des semaines 40 à 49, saison 2026-27, comparée aux saisons antérieures",
+     "disponible_le": "2026-12-18"
+    },
+    "attendu": "un trait présent inexplicable par les forces actuelles, expliqué par un événement passé daté",
+    "contredirait": "un état entièrement expliqué par les forces présentes"
+   },
+   "option": {
+    "acteur": "CDC et services de santé publique",
+    "avant": "anticiper un pic hivernal standard",
+    "apres": "caler la planification sur une saison avancée d'environ six semaines"
+   },
+   "a6": "TRACE·MÉMOIRE@2 : CTR → (le calendrier de publication est une échéance, pas un résidu du passé) ; PER → (la saisonnalité est un rythme, pas une trace datable) ; SEU → (aucun franchissement irréversible n'est montré) ; TRA → (aucune transformation avec quantité conservée n'est décrite)"
+  }
+ ],
+ "liaisons": [
+  "CRO@2 appui TRC@2"
+ ],
+ "preuves_liaisons": [
+  "Le CDC attribue l'avance de la saison 2026-27 (positivité 4,77 % dès la semaine 40, 17,31 % en semaine 47) à un démarrage précoce, et cette même série est celle dont la hausse mesurée ancre CRO@2 : le chemin suivi soutient la lecture de la courbe en cours."
+ ],
+ "questions": [
+  {
+   "question": "La positivité nationale des laboratoires cliniques pour la semaine 52 (semaine se terminant le 2 janvier 2027), publiée dans le rapport FluView Week 52 du 8 janvier 2027, dépasse-t-elle 15,9 % ?",
+   "si_oui": "CRO@2",
+   "si_non": "indetermine",
+   "resolution": "ligne « No. of positive specimens (%) » de la semaine 52 dans le tableau « Results of tests from Clinical Laboratories » du rapport CDC FluView Week 52 (https://www.cdc.gov/fluview/surveillance/2026-week-52.html ou rapport lié depuis https://www.cdc.gov/fluview/surveillance/)",
+   "justification": {
+    "oui": "une valeur supérieure à 15,9 % après le repli de 15,0 % en semaine 49 confirme que la hausse reprend au-dessus du niveau de la semaine 47, ce qui soutient la lecture d'une courbe de croissance encore active",
+    "non": "une valeur inférieure ou égale à 15,9 % signifierait que la série ne reprend pas sa montée et que la lecture de croissance en cours n'est pas confirmée"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Le rapport FluView Week 52 (semaine se terminant le 2 janvier 2027) est-il publié au plus tard le 8 janvier 2027, comme annoncé, sans report supplémentaire lié aux fêtes ?",
+   "si_oui": "CRO@2",
+   "si_non": "indetermine",
+   "resolution": "date de publication officielle du rapport Week 52 sur https://www.cdc.gov/fluview/surveillance/ et note de calendrier du rapport précédent",
+   "justification": {
+    "oui": "une publication à la date prévue permet de lire la positivité de la semaine 52 dans la fenêtre d'information et de tester la poursuite de la croissance",
+    "non": "un report supplémentaire laisserait la valeur de la semaine 52 hors de la fenêtre et empêcherait de trancher la lecture de croissance"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "CTR@2": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "PER@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "PRO@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-28 | 11 jours] CROISSANCE@2[f] + TRACE·MÉMOIRE@2[f]",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@2"
+   ],
+   "requete": "CDC FluView national clinical laboratory influenza positivity weekly trend December 2026 January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@2",
+    "CTR@2"
+   ],
+   "requete": "influenza positivity rise after holiday dip week 50 51 52 2026-27 season",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@2"
+   ],
+   "requete": "influenza activity decline after early peak December 2026 CDC FluView",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@2"
+   ],
+   "requete": "CDC FluView reporting delay holiday week 50 51 52 2026-27 schedule",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@2",
+    "TRC@2"
+   ],
+   "requete": "holiday reporting artifact influenza positivity revision week 48 49 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@2"
+   ],
+   "requete": "CDC FluView on-time publication week 52 January 2027 no delay",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@2"
+   ],
+   "requete": "influenza positivity revision archived clinical laboratory data week 48 49 2026-27",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@2",
+    "CRO@2"
+   ],
+   "requete": "path dependence early intense influenza season 2026-27 H1N1pdm09 positivity trajectory",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@2"
+   ],
+   "requete": "influenza positivity stable no revision CDC FluView 2026-27",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@1"
+   ],
+   "requete": "seasonal influenza peak timing week 52 historical CDC FluView",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@1",
+    "PRO@1"
+   ],
+   "requete": "regional variation influenza positivity national average week 52 2026-27",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PER@1"
+   ],
+   "requete": "influenza season peak earlier than usual December 2026 CDC",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@2 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si la valeur publiée de positivité clinique nationale pour la semaine 52 de la saison 2026-27 dans le rapport FluView semaine 52 est strictement supérieure à 15,9 %.",
+   "source_resolution": {
+    "emetteur": "CDC FluView",
+    "document": "Rapport hebdomadaire FluView, semaine 52 de la saison 2026-2027 (https://www.cdc.gov/fluview/surveillance/2026-week-52.html), ligne « No. of positive specimens (%) » du tableau « Results of tests from Clinical Laboratories »",
+    "regle_ambiguite": "Seul le tableau des laboratoires cliniques compte ; la valeur imprimée dans le rapport semaine 52 prime sur les fichiers archivés ultérieurs ; si aucun chiffre clinique semaine 52 n'est publié, la question est annulée."
+   },
+   "vue_exterieure": {
+    "frequence": 0.625,
+    "classe_de_reference": "semaines MMWR (saisons grippales) où le pourcentage national de positivité influenza des laboratoires cliniques pour la semaine 52 dépasse 15,9 %",
+    "source": "CDC FluView / API Delphi FluView clinical (percent_positive national par epiweek)",
+    "periode": "2016-2025",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune autre classe honnête et comparable n'est disponible : les questions résolues sont absentes et un registre historique distinct n'existe pas.",
+    "ecart_critere": "identique : même grandeur (positivité clinique nationale), même semaine MMWR (52), même seuil strict de 15,9 %, même source CDC FluView."
+   },
+   "programmation": {
+    "qui": "CDC (FluView), calendrier hebdomadaire MMWR publié à l'avance",
+    "engagement": "FluView publie chaque semaine le rapport de la semaine MMWR précédente ; le rapport Week 52 (semaine se terminant le 2 janvier 2027) est annoncé pour le vendredi 8 janvier 2027, avec décalage dû aux fêtes fédérales"
+   }
+  }
+ ]
+}
