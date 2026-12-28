@@ -31,3 +31,7 @@
 - [latest-ceasefire-between-russia-ukraine-broadly-held-russian](latest-ceasefire-between-russia-ukraine-broadly-held-russian.md) (telephone/Qwen3-14B-Q4_0)
 - [russian-forces-strictly-observed-ceasefire-regime-on-decembe](russian-forces-strictly-observed-ceasefire-regime-on-decembe.md) (telephone/Qwen3-14B-Q4_0)
 - [russia-strikes-ukrainian-military-targets-with-high-precisio](russia-strikes-ukrainian-military-targets-with-high-precisio.md) (telephone/Qwen3-14B-Q4_0)
+- [over-60-brazilian-cities-hit-by-floods-two-killed](over-60-brazilian-cities-hit-by-floods-two-killed.md) (telephone/Qwen3-14B-Q4_0)
+- [sabotage-for-sale-russian-citizen-sentenced-over-plans-to-bl](sabotage-for-sale-russian-citizen-sentenced-over-plans-to-bl.md) (telephone/Qwen3-14B-Q4_0)
+- [polands-new-diplomatic-front-from-a-1b-jordan-deal-to-return](polands-new-diplomatic-front-from-a-1b-jordan-deal-to-return.md) (telephone/Qwen3-14B-Q4_0)
+- [iceye-aims-for-launch-autonomy-with-2bn-avio-deal](iceye-aims-for-launch-autonomy-with-2bn-avio-deal.md) (telephone/Qwen3-14B-Q4_0)
