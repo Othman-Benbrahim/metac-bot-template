@@ -1,0 +1,280 @@
+{
+ "candidats": [
+  "CRO@6",
+  "CTR@6",
+  "EME@6",
+  "TRC@6"
+ ],
+ "contre_candidate": [
+  "TRC@6"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le taux de chômage des jeunes de la zone euro (EA21, moins de 25 ans, CVS) monte de 15,2 % en octobre 2025 à 15,7 % en octobre 2026, avec une hausse mesurée de +0,1 pp en octobre 2026 après +0,2 pp en septembre ; le nombre de jeunes chômeurs passe de 2 417 à 2 542 milliers sur un an (+125 milliers).",
+   "objet": "taux de chômage des jeunes de la zone euro (EA21), série mensuelle CVS",
+   "source": "Eurostat, dataset une_rt_m (EA21, Y_LT25, T, PC_ACT, SA) ; Eurostat, communiqué « Euro area unemployment at 6.6% » du 2026-12-02",
+   "source_url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "La hausse n'est pas monotone : le taux recule de 15,4 % (mars 2026) à 15,2 % (avril 2026) et stagne à 15,3 % en mai-juin ; l'ECB projette un chômage global stable début 2027 puis en baisse.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "la série ouverte une_rt_m (base de données Eurostat) et le communiqué mensuel Eurostat sont deux supports distincts de la même institution, mais la série fournit les points mensuels et le communiqué le commentaire de publication ; le fait est vérifié sur la série elle-même."
+   },
+   "passage": [
+    {
+     "localisation": "une_rt_m, EA21/Y_LT25/T/PC_ACT/SA, points 2025-10 à 2026-10",
+     "relation": "soutient",
+     "extrait": "[2025-10-01] 15.2 … [2026-09-01] 15.6 [2026-10-01] 15.7"
+    },
+    {
+     "localisation": "communiqué Eurostat 2026-12-02, section youth unemployment",
+     "relation": "soutient",
+     "extrait": "15.7% in the euro area, also up from 15.6% in September 2026 … increased by 125 thousand in the euro area"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une grandeur augmente à un taux qui dépend de son propre niveau, jusqu'à une limite",
+    "support": {
+     "type": "donnee",
+     "reference": "Eurostat une_rt_m, série mensuelle EA21 Y_LT25 T PC_ACT SA, 2000-01 à 2026-10",
+     "disponible_le": "2026-12-02"
+    },
+    "attendu": "une série datée d'une même source dont l'accroissement suit le niveau atteint",
+    "contredirait": "une hausse ponctuelle, ou à taux indépendant du niveau"
+   },
+   "option": {
+    "acteur": "Eurostat / analystes du marché du travail",
+    "avant": "taux de 15,2 % en octobre 2025, sous la moyenne décennale de 16,3 %",
+    "apres": "taux de 15,7 % en octobre 2026, au plus haut depuis août 2021, seuil de 15,7 % atteint"
+   },
+   "a6": "CROISSANCE@6 : ÉMERGENCE → (la dispersion des taux par pays est une mesure statistique, pas une régularité née d'interactions locales sans prescripteur) ; PROPORTION → (le fait est une hausse de niveau dans le temps, non un ratio structurel entre deux grandeurs) ; TRANSFORMATION → (la série monte sans changement de forme ni reconversion d'une entité conservée)"
+  },
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "La faiblesse de l'activité et le durcissement monétaire bornent la demande de travail : l'ECB relève ses taux de 25 pb le 2026-12-17 et ses projections Eurosystem de décembre 2026 relèvent le sentier du chômage de 0,2 à 0,4 pp par rapport à septembre, avec un taux projeté en hausse jusqu'à fin 2026 puis stable au T1 2027 ; les offres d'emploi de la zone euro restent 10,6 % inférieures à un an plus tôt.",
+   "objet": "espace des options d'embauche des entreprises de la zone euro",
+   "source": "BCE, projections Eurosystem de décembre 2026 (2026-12-17) ; BCE, déclaration de politique monétaire (2026-12-17) ; Indeed Hiring Lab, European Labour Market Snapshot (2026-11-24)",
+   "source_url": "https://ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "L'emploi reste résilient : l'indice des offres d'emploi de la zone euro rebondit de +2,3 % sur un mois au 13 novembre 2026 et le chômage global (6,6 %) reste bas pour l'historique ; la contrainte est donc partielle.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "la BCE (projections et décision de taux) et Indeed Hiring Lab (indice des offres d'emploi) sont deux producteurs distincts, l'un institutionnel, l'autre privé, sans reprise l'un de l'autre."
+   },
+   "passage": [
+    {
+     "localisation": "projections Eurosystem décembre 2026, encadré chômage",
+     "relation": "soutient",
+     "extrait": "The unemployment rate is projected to increase slightly until the end of 2026, remain stable in the first quarter of 2027 … 0.2-0.4 percentage points above the path envisaged in the September projections"
+    },
+    {
+     "localisation": "Indeed Hiring Lab, snapshot novembre 2026",
+     "relation": "soutient",
+     "extrait": "Job postings in the euro area were down 10.6% year-over-year as of 13 November"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une limite matérielle (coût du crédit, demande atone) retire des options d'embauche aux entreprises",
+    "support": {
+     "type": "donnee",
+     "reference": "BCE, projections Eurosystem décembre 2026 ; Indeed Job Postings Index zone euro, novembre 2026",
+     "disponible_le": "2026-12-17"
+    },
+    "attendu": "une option nommée (embaucher des jeunes) devenue plus coûteuse ou inaccessible, avec effet mesuré sur l'emploi",
+    "contredirait": "une option restée pleinement accessible, seulement plus coûteuse sans effet observable"
+   },
+   "option": {
+    "acteur": "entreprises de la zone euro",
+    "avant": "embaucher sur la base d'une demande soutenue et de taux bas",
+    "apres": "arbitrer entre absorber le coût du crédit et geler les recrutements"
+   },
+   "a6": "CONTRAINTE@6 : HIÉRARCHIE → (aucun rang de créanciers ou ordre de priorité contractuel n'est en jeu) ; INCERTITUDE → (la contrainte réduit l'éventail des options, elle n'ajoute pas de possibles non tranchés) ; POLARITÉ → (aucune opposition agrégée de camps n'est documentée) ; SEUIL → (aucun franchissement irréversible observé, la carte de l'événement est hors mots) ; TRACE·MÉMOIRE → (le durcissement monétaire est une force présente, pas un résidu hérité du passé)"
+  }
+ ],
+ "liaisons": [
+  "CRO@6 appui CTR@6"
+ ],
+ "preuves_liaisons": [
+  "Le communiqué Eurostat du 2026-12-02 relie la hausse du chômage des jeunes (+125 milliers sur un an en zone euro) à la dégradation du marché du travail global (6,6 % en octobre 2026, +507 milliers de chômeurs sur un an), que l'ECB attribue à la faiblesse de l'activité et au durcissement monétaire (p"
+ ],
+ "questions": [
+  {
+   "question": "Le taux de chômage des jeunes de la zone euro publié pour novembre 2026 par Eurostat le 7 janvier 2027 est-il strictement supérieur à 15,7 % ?",
+   "si_oui": "CRO@6",
+   "si_non": "indetermine",
+   "resolution": "communiqué Eurostat « Unemployment, November 2026 » du 2027-01-07 à 11:00 CET et dataset une_rt_m (EA21, Y_LT25, T, PC_ACT, SA) pour novembre 2026",
+   "justification": {
+    "oui": "une valeur > 15,7 % prolonge la hausse mesurée de la série (15,2 % en octobre 2025 → 15,7 % en octobre 2026) et confirme la dynamique de croissance du chômage des jeunes",
+    "non": "une valeur ≤ 15,7 % signalerait un arrêt de la hausse, sans établir à elle seule une autre structure"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Les offres d'emploi de la zone euro (indice Indeed JPI) restent-elles en baisse annuelle de plus de 5 % en décembre 2026 ?",
+   "si_oui": "CTR@6",
+   "si_non": "indetermine",
+   "resolution": "European Labour Market Snapshot d'Indeed Hiring Lab pour décembre 2026 (indice JPI zone euro, variation annuelle)",
+   "justification": {
+    "oui": "une baisse annuelle persistante des offres confirme que la contrainte sur l'embauche reste active fin 2026",
+    "non": "un retournement des offres affaiblirait la lecture de contrainte active"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "EME@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-28 | 10 jours] CROISSANCE@6[f] + CONTRAINTE@6[f]",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "euro area youth unemployment rate trend 2026 monthly increases Eurostat",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "CTR@6"
+   ],
+   "requete": "euro area youth unemployment rate versus overall unemployment rate 2026 divergence Eurostat",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "euro area youth unemployment rate stabilisation or decline late 2026 Eurostat",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "euro area labour market weakness winter 2026 ECB projections unemployment",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "EME@6"
+   ],
+   "requete": "euro area youth unemployment country dispersion Germany Finland Spain 2026 Eurostat",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "euro area labour market resilience hiring surveys late 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "euro area youth unemployment aggregate composition large economies 2026 Eurostat",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@6",
+    "TRC@6"
+   ],
+   "requete": "euro area youth unemployment first published versus revised November 2026 Eurostat",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "euro area youth unemployment aggregate driven by single country 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "Eurostat youth unemployment rate revisions history EA21 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@6",
+    "CRO@6"
+   ],
+   "requete": "euro area youth unemployment rate path dependence 2025-2026 Eurostat",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "Eurostat monthly unemployment first release accuracy revisions 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si la valeur publiée pour novembre 2026 dans une_rt_m (EA21, Y_LT25, T, SA) est strictement supérieure à 15,7 %.",
+   "source_resolution": {
+    "emetteur": "Eurostat",
+    "document": "Communiqué mensuel « Unemployment, November 2026 » du 7 janvier 2027 et jeu de données une_rt_m (geo EA21)",
+    "regle_ambiguite": "Si le communiqué ne cite pas le taux jeunes de la zone euro, utiliser la valeur de une_rt_m pour novembre 2026 sous EA21 ; les révisions ultérieures n'affectent pas la résolution ; annulation si aucune valeur n'est jamais publiée."
+   },
+   "vue_exterieure": {
+    "frequence": 0.9984520123839009,
+    "classe_de_reference": "fenêtres de 10 jours autour de la publication Eurostat du taux de chômage des jeunes de la zone euro",
+    "source": "Eurostat — Unemployment by sex and age - monthly data {\"geo\": \"EA21\", \"age\": \"Y_LT25\", \"sex\": \"T\", \"unit\": \"PC_ACT\", \"s_adj\": \"SA\", \"freq\": \"M\"} (https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table)",
+    "periode": "2000-2026",
+    "disponible_le": "2026-10-01",
+    "classe_alternative": null,
+    "motif_sans_alternative": "compte calculé sur une seule série du catalogue ; pas de seconde classe",
+    "ecart_critere": "identique : même grandeur (moins de 25 ans, total sexe, désaisonnalisé, % de la population active), même source Eurostat, géo EA21"
+   }
+  }
+ ]
+}
