@@ -1,0 +1,203 @@
+{
+ "candidats": [
+  "CRO@2",
+  "EME@2",
+  "CTR@10",
+  "INC@10"
+ ],
+ "contre_candidate": [
+  "CTR@10",
+  "EME@2"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 2,
+   "intensite": "f",
+   "fait": "Le total cumulé des décès pédiatriques associés à la grippe pour la saison 2026-2027 passe de 10 (semaine 47, 28 novembre 2026) à 15 (semaine 48), 25 (semaine 49, 12 décembre 2026) puis 27 (semaine 50, 19 décembre 2026), avec 10 décès ajoutés en une seule semaine à la semaine 49.",
+   "objet": "total cumulé des décès pédiatriques grippe, saison 2026-2027",
+   "source": "CDC FluView, Key Updates for Week 49 (2026-12-18) ; CDC FluView, Key Updates for Week 47 (2026-12-09) ; CDC, Weekly cases of notifiable diseases, week ending December 19, 2026",
+   "source_url": "https://portugues.cdc.gov/fluview/surveillance/2026-week-49.html",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Les comptages sont préliminaires et sujets à révision, et les décès peuvent être déclarés des semaines après le décès ; aucune limite de capacité ni saturation n'est identifiée dans les résultats.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "deux publications CDC distinctes (rapport hebdomadaire FluView semaine 49 et tableau hebdomadaire des maladies à déclaration obligatoire semaine 50) rapportant le même total cumulé à des dates différentes"
+   },
+   "passage": [
+    {
+     "localisation": "Week 49, section Influenza-Associated Pediatric Mortality",
+     "relation": "soutient",
+     "extrait": "Ten deaths occurred during the 2026-2027 season, bringing the total pediatric deaths for this season to 25."
+    },
+    {
+     "localisation": "Weekly cases of notifiable diseases, week ending December 19, 2026",
+     "relation": "soutient",
+     "extrait": "Since October 4, 2026, 27 influenza-associated pediatric deaths occurring during the 2026-2027 season have been reported."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une grandeur cumulative augmente à un rythme qui dépend de son niveau, les déclarations s'accumulant semaine après semaine",
+    "support": {
+     "type": "donnee",
+     "reference": "séries hebdomadaires FluView des décès pédiatriques grippe, saisons 2022-23 à 2026-27",
+     "disponible_le": "2026-12-18"
+    },
+    "attendu": "une série datée d'une même source dont l'accroissement suit le niveau atteint, jusqu'à un plateau",
+    "contredirait": "une hausse ponctuelle, ou un total qui stagne ou recule en pleine saison"
+   },
+   "option": {
+    "acteur": "CDC",
+    "avant": "publier un total de 25 décès pour la saison",
+    "apres": "publier un total de 27 puis davantage, avec des révisions à la hausse"
+   },
+   "a6": "CROISSANCE@2 : ÉMERGENCE → (aucune régularité collective apparue sans prescription : les totaux sont des déclarations administratives) ; PROPORTION → (aucun rapport de proportionnalité entre deux grandeurs n'est mesuré) ; TRANSFORMATION → (le total augmente, il ne change pas de forme)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Le rapport FluView de la semaine MMWR 52 (données au 2 janvier 2027, publication attendue le 8 janvier 2027) indique-t-il un total cumulé de décès pédiatriques 2026-2027 strictement supérieur à 56 ?",
+   "si_oui": "CRO@2",
+   "si_non": "indetermine",
+   "resolution": "section « Influenza-Associated Pediatric Mortality » du FluView de la semaine 52, publié sur cdc.gov/fluview/surveillance/index.html (ou source crédible reprenant le même chiffre si les pages CDC sont indisponibles)",
+   "justification": {
+    "oui": "un total supérieur à 56 confirme la poursuite de l'accroissement cumulé au-delà du niveau de 27 observé à la semaine 50, ce qui soutient la lecture en croissance",
+    "non": "un total inférieur ou égal à 56 n'établit pas l'absence de croissance (le total peut croître sans franchir 56) et ne désigne aucune autre carte"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "EME@2": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-28 | 11 jours] CROISSANCE@2[f]",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@2"
+   ],
+   "requete": "CDC FluView 2026-2027 pediatric deaths weekly cumulative total December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@2",
+    "EME@2"
+   ],
+   "requete": "influenza pediatric deaths reporting delay holiday season CDC FluView week 52",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@2"
+   ],
+   "requete": "CDC FluView pediatric deaths season total plateau or decline mid-season",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@2"
+   ],
+   "requete": "state health departments reporting pediatric influenza deaths to CDC lag",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@2"
+   ],
+   "requete": "CDC FluView pediatric mortality revisions retroactive earlier seasons",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "CDC FluView publication schedule holiday delay Week 52 January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@10",
+    "INC@10"
+   ],
+   "requete": "FluView Week 52 report publication date delay federal holidays 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "CDC FluView report cancelled or not published week 52",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@10"
+   ],
+   "requete": "CDC FluSight ensemble influenza hospital admissions forecast January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@10"
+   ],
+   "requete": "influenza season peak early decline January 2027 United States",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@2 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si le total cumulé de décès pédiatriques associés à la grippe pour la saison 2026-2027, tel que publié dans la section « Influenza-Associated Pediatric Mortality » du FluView de semaine 52 2026 (semaine de données se terminant le 2 janvier 2027), est strictement supérieur à 56 ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "CDC (Centers for Disease Control and Prevention), FluView Weekly US Influenza Surveillance Report",
+    "document": "FluView Week 52 2026, section « Influenza-Associated Pediatric Mortality », publication attendue le 8 janvier 2027",
+    "regle_ambiguite": "La valeur publiée en premier dans ce rapport fait foi ; les révisions ultérieures et les décès des saisons antérieures mentionnés dans la même section sont exclus ; si le rapport est retardé, on attend ; s'il n'est jamais publié, on utilise le prochain FluView fournissant le total de la saison 2026-2027."
+   },
+   "vue_exterieure": {
+    "frequence": 0.25,
+    "classe_de_reference": "décès pédiatriques associés à la grippe (influenza-associated pediatric deaths) déclarés au CDC pour la saison grippale 2026-2027, cumulés depuis le début de la saison",
+    "source": "CDC FluView, section « Influenza-Associated Pediatric Mortality », totaux de saison publiés en semaine 52 (saisons 2022-2023, 2024-2025, 2025-2026) et série 2026-2027 (semaines 48-49)",
+    "periode": "2022-2026",
+    "disponible_le": "2026-12-18",
+    "classe_alternative": {
+     "frequence": 0.5,
+     "classe_de_reference": "saisons grippales récentes (2022-2023, 2025-2026) pour lesquelles le total cumulé de décès pédiatriques associés à la grippe publié dans le FluView de semaine 52 dépasse 56",
+     "source": "CDC FluView, section « Influenza-Associated Pediatric Mortality », semaines 52 de 2022 et 2025",
+     "pourquoi_ecartee": "Ne retient que deux saisons avec total explicite, ignore 2024-2025 (total en semaine 52 non chiffré dans l'extrait mais saison à 280 décès) et 2026-2027 en cours ; échantillon trop petit et biaisé."
+    },
+    "ecart_critere": "identique : la classe compte exactement les décès pédiatriques associés à la grippe de la saison 2026-2027 rapportés au CDC, cumulés, tels que publiés dans le FluView de semaine 52 ; le seuil de 56 est comparé au même total cumulé."
+   }
+  }
+ ]
+}

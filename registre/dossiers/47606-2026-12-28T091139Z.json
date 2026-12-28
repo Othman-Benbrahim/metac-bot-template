@@ -1,0 +1,189 @@
+{
+ "candidats": [
+  "CTR@8",
+  "INC@8",
+  "HIE@8",
+  "TRC@8",
+  "CTR@5",
+  "HIE@5",
+  "INC@5"
+ ],
+ "contre_candidate": [
+  "INC@8",
+  "INC@5"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@8": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "CTR@8": "non_cherchee",
+  "INC@8": "non_cherchee",
+  "HIE@8": "non_cherchee",
+  "TRC@8": "non_cherchee",
+  "CTR@5": "non_cherchee",
+  "HIE@5": "non_cherchee",
+  "INC@5": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@8"
+   ],
+   "requete": "Finnish Border Guard pretrial investigation airspace violation completed before deadline press release December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@8",
+    "INC@8"
+   ],
+   "requete": "Finland airspace violation investigation concluded established versus still suspected status January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@8"
+   ],
+   "requete": "Finnish Border Guard says investigation ongoing no conclusion airspace violation Porvoo January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@8"
+   ],
+   "requete": "Finnish authorities hedged likely probably entered airspace Porvoo An-124 statement",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@8",
+    "HIE@8"
+   ],
+   "requete": "prosecutor versus Border Guard announcement territorial violation established Finland",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@8"
+   ],
+   "requete": "Finland confirms established territorial violation Porvoo December 2026 official statement",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@8"
+   ],
+   "requete": "Finnish prosecutor decision airspace violation Porvoo An-124 charges declined established",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@8",
+    "TRC@8"
+   ],
+   "requete": "Finland airspace violation precedent Loviisa 2024 16 days conclusion timing comparison",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@8"
+   ],
+   "requete": "Ministry of Defence Finland statement Porvoo violation confirmed versus investigation continues",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@8"
+   ],
+   "requete": "Finland previous airspace violation investigations duration 2016 2024 conclusion timeline",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@8",
+    "CTR@8"
+   ],
+   "requete": "Finland airspace violation case closed quickly versus prolonged investigation precedent",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@8"
+   ],
+   "requete": "Finnish Border Guard no timeline investigation Porvoo December 2026 statement",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@8 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si, avant le 8 janvier 2027 (23h59 EET le 7 janvier 2027), la Garde-frontière finlandaise ou une autre autorité finlandaise (ministère de la Défense, procureur) déclare publiquement que la violation territoriale par l'An-124 russe au large de Porvoo le 25 décembre 2026 est établie ou confirmée, et non seulement suspectée.",
+   "source_resolution": {
+    "emetteur": "Rajavartiolaitos (Garde-frontière finlandaise), ministère de la Défense ou procureur finlandais",
+    "document": "Communiqué de presse officiel, décision du procureur ou reportage de Yle News",
+    "regle_ambiguite": "Les formulations finlandaises telles que « voidaan pitää selvitettynä » ou « alueloukkaus on tapahtunut » satisfont l'exigence ; les annonces de simple suspicion, d'enquête en cours ou de formulations hypothétiques (« probablement », « vraisemblablement ») ne comptent pas."
+   },
+   "vue_exterieure": {
+    "frequence": 0.5,
+    "classe_de_reference": "cas où une autorité finlandaise (Garde-frontière, ministère de la Défense ou procureur) annonce publiquement, après une violation suspectée de l'espace aérien finlandais, que la violation est établie ou confirmée (et non seulement suspectée), dans un délai court après l'incident",
+    "source": "Communiqués du Rajavartiolaitos (raja.fi), du poliisi.fi et de Yle News, 2014-2026 [R1][R2][R3]",
+    "periode": "2014-2026",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue d'apparence voisine n'est fournie, et aucune autre classe de référence honnête n'est disponible dans les sources pour ce type d'événement sur la période 2014-2026.",
+    "ecart_critere": "Identique : la classe compte les cas où une autorité finlandaise confirme officiellement une violation suspectée de l'espace aérien finlandais dans un délai court (≤11 jours) après l'incident, ce qui correspond exactement au critère de résolution (déclaration officielle établissant/confirmant la violation avant le 8 janvier 2027)."
+   }
+  }
+ ],
+ "_reparations": [
+  "question « La Border Guard ou le parquet finlandais » : branche non → indetermine (décorative)",
+  "question irréparable retirée : La Border Guard ou le parquet finlandais a-t-il publié, avan",
+  "question « L'enquête préliminaire sur l'incident du » : branche non → indetermine (décorative)",
+  "question irréparable retirée : L'enquête préliminaire sur l'incident du 25 décembre 2026 a-",
+  "rejet ajouté pour CTR@8 (candidate sans motif)",
+  "rejet ajouté pour INC@8 (candidate sans motif)",
+  "rejet ajouté pour HIE@8 (candidate sans motif)",
+  "rejet ajouté pour TRC@8 (candidate sans motif)",
+  "rejet ajouté pour CTR@5 (candidate sans motif)",
+  "rejet ajouté pour HIE@5 (candidate sans motif)",
+  "rejet ajouté pour INC@5 (candidate sans motif)"
+ ]
+}
