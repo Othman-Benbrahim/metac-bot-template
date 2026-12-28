@@ -1,0 +1,130 @@
+{
+ "candidats": [
+  "CTR@6",
+  "HIE@6",
+  "RES@6"
+ ],
+ "contre_candidate": [
+  "RES@6"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "RES@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Applied Digital 8.5% senior secured notes 2031 trading price December 2026 January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@6"
+   ],
+   "requete": "Applied Digital analyst price target changes January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@6"
+   ],
+   "requete": "Applied Digital short interest borrow fee December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "HIE@6"
+   ],
+   "requete": "APLD earnings day move versus financing news day move 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "RES@6"
+   ],
+   "requete": "Applied Digital financing overhang versus short interest positioning January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@6",
+    "RES@6"
+   ],
+   "requete": "Applied Digital analyst revisions versus short interest positioning January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6",
+    "HIE@6"
+   ],
+   "requete": "Applied Digital earnings beat but stock falls October 2026 Q1 fiscal 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6",
+    "RES@6"
+   ],
+   "requete": "Applied Digital revenue growth 322% stock down 2026 divergence",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "INCERTITUDE@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si la clôture d'APLD le 8 janvier 2027 est strictement supérieure à sa clôture le 7 janvier 2027 (variation en pourcentage > 0 %), selon la colonne « Close » de StockAnalysis.com.",
+   "source_resolution": {
+    "emetteur": "StockAnalysis.com",
+    "document": "Page historique des prix d'APLD (https://stockanalysis.com/stocks/apld/history/), colonne « Close »",
+    "regle_ambiguite": "Si aucune séance régulière n'a lieu le 7 ou le 8 janvier 2027, on utilise les clôtures régulières les plus proches avant et après la publication des résultats du 7 janvier 2027 ; si la page est indisponible, sources crédibles selon la FAQ Metaculus."
+   },
+   "vue_exterieure": {
+    "frequence": 0.4166666666666667,
+    "classe_de_reference": "journées de bourse où le cours de clôture d'APLD augmente par rapport à la clôture de la séance précédente (variation quotidienne strictement positive)",
+    "source": "Stocknear / ChartCompass — historique des réactions d'APLD le jour suivant ses résultats (12 derniers rapports, 2024-2026) ; [R1]",
+    "periode": "2024-2026",
+    "disponible_le": "2026-11-19",
+    "classe_alternative": {
+     "frequence": 0.5,
+     "classe_de_reference": "séances de bourse où le cours de clôture d'APLD augmente par rapport à la clôture de la séance précédente, sur l'ensemble des séances de la période 2024-2026",
+     "source": "StockAnalysis.com APLD historical price page (séances 2024-2026)",
+     "pourquoi_ecartee": "source déjà utilisée par d'autres estimations ; de plus, la part de séances en hausse sur toutes les séances n'est pas directement extraite des résultats de recherche fournis, seuls les jours de réaction post-résultats le sont"
+    },
+    "ecart_critere": "La classe compte les séances de hausse quotidienne d'APLD, alors que le critère de résolution porte sur la variation de clôture entre le 7 et le 8 janvier 2027 (une seule séance, le 8 janvier, comparée au 7 janvier) ; la classe est plus large (toutes les séances) mais la fréquence est estimée sur les jours de réaction post-résultats, qui sont les séances les plus proches du type d'événement visé (publication des résultats le 7 janvier 2027)."
+   },
+   "programmation": {
+    "qui": "Applied Digital Corporation (relations investisseurs), via son calendrier IR et son communiqué du 22 décembre 2026",
+    "engagement": "Communiqué du 22 décembre 2026 et calendrier IR publié : résultats du T2 fiscal 2027 après la clôture du 7 janvier 2027, conférence à 17h00 ET ; date corroborée par les trackers d'earnings (VeritasData, HowManyTradingDays, Aries, TradingView)."
+   }
+  }
+ ]
+}
