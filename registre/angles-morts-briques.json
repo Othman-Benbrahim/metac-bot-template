@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-27",
- "questions_ouvertes": 101,
+ "genere_le": "2026-12-28",
+ "questions_ouvertes": 104,
  "etats": {
-  "aucune": 86,
+  "aucune": 89,
   "servie": 2,
   "reconnue depuis la prévision": 11,
   "reconnue sans servir": 2
@@ -158,11 +158,11 @@
   {
    "type": "binaire",
    "forme": "autre",
-   "questions": 14,
+   "questions": 15,
    "compartiments": {
+    "sciences-techniques:recherche": 2,
     "calendriers-echeances:elections": 1,
-    "dirigeants-elus:mandats_succession": 1,
-    "elections-amerique-latine:partis_gouverneurs": 1
+    "dirigeants-elus:mandats_succession": 1
    },
    "exemples": [
     "Will a US governor, congressperson or cabinet member formally declare a 2028 presidential run before 2027?",
@@ -173,11 +173,11 @@
   {
    "type": "numerique",
    "forme": "prix ou rendement",
-   "questions": 12,
+   "questions": 14,
    "compartiments": {
+    "crises-bancaires:seuils_de_prix": 9,
     "crises-bancaires:marches": 8,
-    "economie-entreprises:finance_entreprise": 8,
-    "crises-bancaires:seuils_de_prix": 8
+    "economie-entreprises:finance_entreprise": 8
    },
    "exemples": [
     "What will Moderna's closing stock price be on December 31, 2026?",
@@ -218,7 +218,7 @@
   {
    "type": "choix_multiple",
    "forme": "autre",
-   "questions": 6,
+   "questions": 5,
    "compartiments": {
     "environnement-dechets:eaux_usees": 1,
     "epidemies:agent": 1,
@@ -276,6 +276,21 @@
    ]
   },
   {
+   "type": "numerique",
+   "forme": "économie, indicateur",
+   "questions": 4,
+   "compartiments": {
+    "calendriers-echeances:banques_centrales": 1,
+    "inflation-mondiale:banques_centrales": 1,
+    "politique-americaine:reserve_federale": 1
+   },
+   "exemples": [
+    "What will the average interest rate on the US federal government's total debt be at the end of these fiscal years? (FY 2028 (ending Sep 30, 2028))",
+    "What will be the average US 30-year Fixed-Rate Mortgage on December 31, 2026?",
+    "What will be the weekly overall influenza hospital admission rate in England for week commencing December 21, 2026?"
+   ]
+  },
+  {
    "type": "binaire",
    "forme": "IA, technologie",
    "questions": 3,
@@ -307,36 +322,6 @@
   },
   {
    "type": "numerique",
-   "forme": "économie, indicateur",
-   "questions": 3,
-   "compartiments": {
-    "calendriers-echeances:banques_centrales": 1,
-    "inflation-mondiale:banques_centrales": 1,
-    "politique-americaine:reserve_federale": 1
-   },
-   "exemples": [
-    "What will the average interest rate on the US federal government's total debt be at the end of these fiscal years? (FY 2028 (ending Sep 30, 2028))",
-    "What will be the average US 30-year Fixed-Rate Mortgage on December 31, 2026?",
-    "What will be the weekly overall influenza hospital admission rate in England for week commencing December 21, 2026?"
-   ]
-  },
-  {
-   "type": "choix_multiple",
-   "forme": "IA, technologie",
-   "questions": 3,
-   "compartiments": {
-    "sciences-techniques:bancs_ia": 3,
-    "sciences-techniques:ia": 3,
-    "sciences-techniques:attentes": 2
-   },
-   "exemples": [
-    "Who will have the #1 lab rank on Arena AI's overall Text Arena leaderboard on December 27, 2026?",
-    "Which AI lab will have the top-scoring model on the Arena \"Creative Writing\" leaderboard on January 1, 2027?",
-    "Which lab's model will rank #1 on the LMArena (arena.ai) Text leaderboard (overall, default view) on January 5, 2027?"
-   ]
-  },
-  {
-   "type": "numerique",
    "forme": "publication ou annonce",
    "questions": 3,
    "compartiments": {
@@ -348,6 +333,20 @@
     "What will Turkey's annual core CPI inflation (special CPI aggregate indicator C) be for December 2026, as published by TURKSTAT?",
     "What will South Korea's Manufacturing Average Capacity Utilization Rate be for November 2026, as first published by the Ministry of Data and Statistics?",
     "What labour force participation rate for Saudi nationals will GASTAT report for Q3 2026?"
+   ]
+  },
+  {
+   "type": "choix_multiple",
+   "forme": "IA, technologie",
+   "questions": 2,
+   "compartiments": {
+    "sciences-techniques:bancs_ia": 2,
+    "sciences-techniques:ia": 2,
+    "sciences-techniques:attentes": 1
+   },
+   "exemples": [
+    "Which AI lab will have the top-scoring model on the Arena \"Creative Writing\" leaderboard on January 1, 2027?",
+    "Which lab's model will rank #1 on the LMArena (arena.ai) Text leaderboard (overall, default view) on January 5, 2027?"
    ]
   },
   {
@@ -471,6 +470,15 @@
    },
    "exemples": [
     "What will voter turnout be in the first round of Serbia’s December 2026 presidential election?"
+   ]
+  },
+  {
+   "type": "choix_multiple",
+   "forme": "loi, justice, régulation",
+   "questions": 1,
+   "compartiments": {},
+   "exemples": [
+    "What term of imprisonment will Bay County Circuit Judge Shonna Young Gay impose on Charles Edd Caulk Jr. on January 8, 2027?"
    ]
   }
  ],

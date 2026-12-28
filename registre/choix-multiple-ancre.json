@@ -1,10 +1,10 @@
 {
  "w": 0.15,
- "questions_au_journal": 43,
- "resolues": 23,
- "ecart_moyen": -0.0855,
+ "questions_au_journal": 44,
+ "resolues": 25,
+ "ecart_moyen": -0.0886,
  "e_processus": {
-  "richesse": 1.1428,
+  "richesse": 1.1632,
   "seuil": 20.0,
   "atteint_a": null,
   "trajet": [
@@ -30,7 +30,9 @@
    1.1473,
    1.1399,
    1.1523,
-   1.1428
+   1.1428,
+   1.1677,
+   1.1632
   ]
  },
  "verdict": "en cours",
@@ -241,6 +243,24 @@
    "p_bot_gagnante": 0.88,
    "p_melange_gagnante": 0.7855,
    "ecart": 0.1136
+  },
+  {
+   "question_id": "47014",
+   "titre": "Who will have the #1 lab rank on Arena AI's overall Text Arena leaderboard on December 27,",
+   "n_options": 6,
+   "constatee_le": "2026-12-28T03:48:46+00:00",
+   "p_bot_gagnante": 0.05,
+   "p_melange_gagnante": 0.0675,
+   "ecart": -0.3001
+  },
+  {
+   "question_id": "47361",
+   "titre": "Which film will post the highest domestic box office gross on Christmas Day 2026 (Friday, ",
+   "n_options": 4,
+   "constatee_le": "2026-12-28T03:48:46+00:00",
+   "p_bot_gagnante": 0.38,
+   "p_melange_gagnante": 0.3605,
+   "ecart": 0.0527
   }
  ],
  "note": "écart = perte(mélange) − perte(bot) sur l'option gagnante ; négatif : le mélange aide"
