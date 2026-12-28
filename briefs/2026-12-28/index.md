@@ -16,3 +16,8 @@
 - [trump-ne-signe-pas-mais-laisse-entrer-en-vigueur-une-loi-res](trump-ne-signe-pas-mais-laisse-entrer-en-vigueur-une-loi-res.md) (mistral/mistral-small-latest)
 - [violences-au-bangladesh-avant-le-retour-prevu-de-sheikh-hasi](violences-au-bangladesh-avant-le-retour-prevu-de-sheikh-hasi.md) (mistral/mistral-small-latest)
 - [trump-menace-d-interdire-les-transferts-d-argent-vers-la-som](trump-menace-d-interdire-les-transferts-d-argent-vers-la-som.md) (mistral/mistral-small-latest)
+- [in-u-turn-trump-says-he-wont-sign-misguided-china-chip-bill](in-u-turn-trump-says-he-wont-sign-misguided-china-chip-bill.md) (telephone/Qwen3-14B-Q4_0)
+- [trump-seeks-to-ban-money-transfers-from-us-to-somalia](trump-seeks-to-ban-money-transfers-from-us-to-somalia.md) (telephone/Qwen3-14B-Q4_0)
+- [hezbollah-warns-of-dangerous-consequences-after-israel-kille](hezbollah-warns-of-dangerous-consequences-after-israel-kille.md) (telephone/Qwen3-14B-Q4_0)
+- [traders-urge-govt-to-refine-renegotiate-several-free-trade-a](traders-urge-govt-to-refine-renegotiate-several-free-trade-a.md) (telephone/Qwen3-14B-Q4_0)
+- [asif-tarar-take-exception-to-emotional-ppp-speeches-against](asif-tarar-take-exception-to-emotional-ppp-speeches-against.md) (telephone/Qwen3-14B-Q4_0)
