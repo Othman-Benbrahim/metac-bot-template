@@ -1,0 +1,296 @@
+{
+ "candidats": [
+  "CTR@6",
+  "INC@6",
+  "POL@6",
+  "PRO@6",
+  "CTR@10",
+  "INC@10",
+  "PER@10"
+ ],
+ "contre_candidate": [
+  "POL@6",
+  "PER@10"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "La position nette Managed Money en WTI NYMEX (futures only) est bornée dans une bande étroite autour de zéro : -645 contrats au 16 déc. 2026, +9 680 au 21 déc. 2026 (150 200 long, 140 520 short), soit un maintien dans [0, +15 000) malgré une variation hebdomadaire de +10 325.",
+   "objet": "position nette Managed Money, WTI-PHYSICAL NYMEX (code 067651), futures only",
+   "source": "futuresbench.com (COT Crude Oil WTI, 21 déc. 2026) ; whittakertec.com (COT Crude Oil, 21 déc. 2026)",
+   "source_url": "https://futuresbench.com/cot/crude-oil",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "La variation hebdomadaire de +10 325 contrats (longs +7 213, shorts -3 112) montre que la bande n'est pas un plafond structurel : un mouvement de cette ampleur peut la franchir en une seule semaine.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "deux sites distincts (futuresbench.com et whittakertec.com) reprenant chacun le rapport CFTC disaggregated futures-only du 21 déc. 2026, avec des tableaux et des mises en forme propres"
+   },
+   "passage": [
+    {
+     "localisation": "futuresbench, tableau 26 rapports, ligne Dec 21, 2026",
+     "relation": "soutient",
+     "extrait": "Dec 21, 2026 | 150,200 | 140,520 | 9,680 | +10,325"
+    },
+    {
+     "localisation": "whittakertec, tableau Managed money",
+     "relation": "soutient",
+     "extrait": "Managed money | 150,200 | 140,520 | 295,117 | +9,680 | +0.5%"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une bande de positionnement étroite borne l'espace des positions nettes admissibles des fonds, ce qui retire l'option d'un positionnement net long étendu ou net short profond",
+    "support": {
+     "type": "donnee",
+     "reference": "série COTWTIMM (Managed Money net, WTI NYMEX, futures only), CFTC Disaggregated COT, 2006-2026",
+     "disponible_le": "2026-12-23"
+    },
+    "attendu": "la position nette reste dans la bande [0, +15 000) sur les rapports suivants",
+    "contredirait": "une position nette sortant de la bande, par exemple un net long supérieur à +15 000 ou un net short marqué"
+   },
+   "option": {
+    "acteur": "managed money (fonds, CTAs)",
+    "avant": "porter un net long étendu (25 714 au 10 nov., 21 728 au 3 nov.)",
+    "apres": "rester dans une bande étroite autour de zéro (-645 au 16 déc., +9 680 au 21 déc.)"
+   },
+   "a6": "CTR@6 : HIÉRARCHIE → (aucun rang ni délégation descendante : la bande borne, elle ne hiérarchise pas) ; INC → (la bande réduit l'éventail des positions, elle n'ajoute pas d'indétermination) ; POL → (l'opposition longs/shorts est portée par POL@6, pas par la borne) ; SEUIL → (aucun franchissement irréversible observé : la position reste dans la bande) ; TRC → (la borne est une limite courante, pas un passé qui persiste)"
+  },
+  {
+   "carte": "POL",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le positionnement Managed Money en WTI s'organise autour de deux pôles opposés, longs et shorts, dont l'équilibre bascule : 142 987 long contre 143 632 short au 16 déc. 2026 (net -645), puis 150 200 long contre 140 520 short au 21 déc. 2026 (net +9 680), avec 57 traders longs contre 26 shorts.",
+   "objet": "positionnement longs/shorts Managed Money, WTI NYMEX",
+   "source": "futuresbench.com (COT Crude Oil WTI, 21 déc. 2026) ; whittakertec.com (COT Crude Oil, 21 déc. 2026)",
+   "source_url": "https://futuresbench.com/cot/crude-oil",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Les positions intermédiaires ne sont pas rares : les spread positions (295 117 contrats) et les autres catégories (swap dealers -434 050, producteurs +393 212) montrent un champ à plusieurs camps, pas une dyade exclusive.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "deux sites distincts rapportant le même rapport CFTC du 21 déc. 2026, chacun avec ses propres tableaux"
+   },
+   "passage": [
+    {
+     "localisation": "futuresbench, tableau 26 rapports",
+     "relation": "soutient",
+     "extrait": "Dec 16, 2026 | 142,987 | 143,632 | -645"
+    },
+    {
+     "localisation": "whittakertec, tableau Managed money",
+     "relation": "soutient",
+     "extrait": "Longs +7,213 · shorts −3,112"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "les positions agrégées se répartissent entre deux camps opposés (haussiers longs / baissiers shorts) dont le solde définit le net",
+    "support": {
+     "type": "donnee",
+     "reference": "série COTWTIMM, CFTC Disaggregated COT, longs et shorts Managed Money WTI",
+     "disponible_le": "2026-12-23"
+    },
+    "attendu": "les alignements basculent d'un pôle à l'autre (net long ↔ net short) plutôt que de rester intermédiaires",
+    "contredirait": "une troisième position stable hors des deux camps, ou des alignements croisés durables"
+   },
+   "option": {
+    "acteur": "managed money",
+    "avant": "net short de 645 contrats (16 déc.)",
+    "apres": "net long de 9 680 contrats (21 déc.)"
+   },
+   "tiers": {
+    "type": "aucun",
+    "qui": "spread traders / swap dealers",
+    "fait": "Les spread positions (295 117 contrats) et les swap dealers (-434 050) se tiennent hors de la dyade longs/shorts sans former un troisième pôle stable."
+   },
+   "a6": "POL@6 : CTR → (la bande borne le positionnement, elle ne crée pas l'opposition) ; SEU → (aucun franchissement irréversible observé dans le basculement -645 → +9 680)"
+  }
+ ],
+ "liaisons": [
+  "CTR@6 appui POL@6"
+ ],
+ "preuves_liaisons": [
+  "Le 21 déc. 2026, la position nette Managed Money (+9 680, 150 200 long / 140 520 short) reste dans la bande [0, +15 000) tout en résultant du basculement des deux pôles longs/shorts (net -645 au 16 déc.) : la borne s'appuie sur l'opposition des camps."
+ ],
+ "questions": [
+  {
+   "question": "Le rapport COT du 8 janvier 2027 (positions au 6 janvier 2027) publie-t-il une position nette Managed Money WTI-PHYSICAL NYMEX dans [0, +15 000) ?",
+   "si_oui": "CTR@6",
+   "si_non": "indetermine",
+   "resolution": "CFTC Disaggregated Futures-Only COT, marché WTI-PHYSICAL (code 067651), rapport du 8 janvier 2027 à 15h30 ET, publié sur cftc.gov/dea/futures/petroleum_lf.htm",
+   "justification": {
+    "oui": "un net dans [0, +15 000) confirme la persistance de la bande, attendu de la garantie de CTR@6",
+    "non": "un net hors bande (net short ou net long ≥ +15 000) infirme la persistance de la borne"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "La variation hebdomadaire de la position nette Managed Money dépasse-t-elle +10 000 contrats sur le rapport du 8 janvier 2027 ?",
+   "si_oui": "indetermine",
+   "si_non": "CTR@6",
+   "resolution": "comparaison des nets des rapports du 4 janvier (positions au 30 déc.) et du 8 janvier 2027 (positions au 6 janv.) dans le COT CFTC",
+   "justification": {
+    "oui": "une variation de cette ampleur montre que la bande n'est pas contraignante et peut être franchie en une semaine",
+    "non": "une variation modérée soutient le maintien de la position dans la bande étroite"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "INC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "PRO@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "PER@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-28 | 11 jours] CONTRAINTE@6[f] + POLARITÉ@6[f]",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "CFTC COT WTI managed money net position January 2027 report release",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "INC@6"
+   ],
+   "requete": "WTI crude managed money net positioning volatility January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "WTI managed money net position outside 0 to 15000 range COT 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "WTI crude price headlines January 2027 Iran Hormuz",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@6",
+    "PRO@6"
+   ],
+   "requete": "managed money net long vs short WTI crude COT December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "WTI crude speculative positioning surge January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "WTI crude managed money long short balance December 2026 COT",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@10",
+    "INC@10"
+   ],
+   "requete": "CFTC COT twice weekly publication schedule January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "WTI crude managed money net short December 2026 COT",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@10"
+   ],
+   "requete": "CFTC COT release calendar January 2027 Friday Wednesday",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@10",
+    "CTR@10"
+   ],
+   "requete": "COT report latency two days January 2027 positions as of Wednesday",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PER@10"
+   ],
+   "requete": "CFTC COT report delayed holiday January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@6 persiste",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "OUI si la position nette Managed Money (long moins short) du contrat WTI-PHYSICAL dans le rapport CFTC Disaggregated futures-only couvrant les positions au 6 janvier 2027 (publié le 8 janvier 2027) est comprise entre 0 et +15 000 contrats exclus ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "Commodity Futures Trading Commission (CFTC)",
+    "document": "Disaggregated Futures-Only Commitments of Traders report, marché WTI-PHYSICAL (NYMEX, code 067651), publié le 8 janvier 2027 à 15h30 ET (positions au 6 janvier 2027), page https://www.cftc.gov/dea/futures/petroleum_lf.htm ou archive Historical Viewable",
+    "regle_ambiguite": "Si le rapport couvrant les positions au 6 janvier 2027 n'est pas publié le 8 janvier 2027, la question se résout sur ce rapport dès sa publication ; si la page courante a été remplacée, l'archive Historical Viewable fait foi ; le rapport Futures-and-Options Combined n'est pas utilisé."
+   },
+   "vue_exterieure": {
+    "frequence": 0.12,
+    "classe_de_reference": "rapports hebdomadaires du CFTC Commitments of Traders (Disaggregated, futures-only) pour WTI-PHYSICAL où la position nette Managed Money (long moins short) est comprise entre 0 et +15 000 contrats, c'est-à-dire nulle ou nette longue de moins de 15 000 contrats",
+    "source": "CFTC Disaggregated Futures-Only Commitments of Traders, dataset 72hh-3qpy, marché WTI-PHYSICAL (code 067651), série hebdomadaire 2006-2026 (1072 observations) via Humanity Vector / Swiftedge [R1][R2]",
+    "periode": "2006-2026",
+    "disponible_le": "2026-12-21",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune classe alternative honnête n'est disponible : la seule question résolue voisine [M1] porte sur le prix du Brent, pas sur la position nette Managed Money du WTI, et un registre historique notoire et vérifiable de la distribution hebdomadaire des positions nettes Managed Money n'existe pas en dehors des séries CFTC déjà utilisées.",
+    "ecart_critere": "Identique : la classe compte exactement les rapports hebdomadaires Disaggregated futures-only du contrat WTI-PHYSICAL dont la position nette Managed Money (long moins short, hors spreads) est comprise entre 0 et +15 000 contrats, ce qui correspond au critère de résolution de la question."
+   },
+   "programmation": {
+    "qui": "La CFTC, via son calendrier de publication des rapports COT (Release 9336-26, calendrier 2027)",
+    "engagement": "Calendrier publié : le rapport du vendredi 8 janvier 2027 à 15h30 ET couvre les positions du mercredi 6 janvier 2027 ; dates de janvier 2027 listées (4, 6, 8, 13, 15, 20, 22, 27, 29)"
+   }
+  }
+ ]
+}
