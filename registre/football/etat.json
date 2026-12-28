@@ -1,24 +1,24 @@
 {
- "calcule_le": "2026-12-27",
+ "calcule_le": "2026-12-28",
  "saison": 2026,
  "ligues": {
   "en.1": {
    "titre": "2026–27 Premier League",
-   "mise_a_jour": "2026-12-26",
+   "mise_a_jour": "2026-12-27",
    "complete": false,
    "equipes": {
     "ARS": {
      "nom": "Arsenal",
-     "joues": 16,
-     "points": 37,
-     "elo": 1767.8,
+     "joues": 17,
+     "points": 38,
+     "elo": 1762.6,
      "cle": "arsenal"
     },
     "AVL": {
      "nom": "Aston Villa",
      "joues": 17,
      "points": 28,
-     "elo": 1628.5,
+     "elo": 1628.4,
      "cle": "aston villa"
     },
     "BOU": {
@@ -39,70 +39,70 @@
      "nom": "Brighton & Hove Albion",
      "joues": 17,
      "points": 33,
-     "elo": 1608.5,
+     "elo": 1608.4,
      "cle": "brighton"
     },
     "CHE": {
      "nom": "Chelsea",
-     "joues": 16,
-     "points": 23,
-     "elo": 1555.8,
+     "joues": 17,
+     "points": 26,
+     "elo": 1562.5,
      "cle": "chelsea"
     },
     "COV": {
      "nom": "Coventry City",
-     "joues": 16,
+     "joues": 17,
      "points": 16,
-     "elo": 1422.8,
+     "elo": 1416.9,
      "cle": "coventry city"
     },
     "CRY": {
      "nom": "Crystal Palace",
-     "joues": 16,
-     "points": 12,
-     "elo": 1473.2,
+     "joues": 17,
+     "points": 13,
+     "elo": 1477.6,
      "cle": "crystal palace"
     },
     "EVE": {
      "nom": "Everton",
      "joues": 17,
      "points": 18,
-     "elo": 1508.1,
+     "elo": 1507.9,
      "cle": "everton"
     },
     "FUL": {
      "nom": "Fulham",
      "joues": 17,
      "points": 13,
-     "elo": 1492.0,
+     "elo": 1491.8,
      "cle": "fulham"
     },
     "HUL": {
      "nom": "Hull City",
      "joues": 17,
      "points": 25,
-     "elo": 1484.4,
+     "elo": 1484.5,
      "cle": "hull city"
     },
     "IPS": {
      "nom": "Ipswich Town",
      "joues": 17,
      "points": 13,
-     "elo": 1411.2,
+     "elo": 1411.1,
      "cle": "ipswich town"
     },
     "LEE": {
      "nom": "Leeds United",
      "joues": 17,
      "points": 27,
-     "elo": 1523.2,
+     "elo": 1523.0,
      "cle": "leeds"
     },
     "LIV": {
      "nom": "Liverpool",
      "joues": 17,
      "points": 30,
-     "elo": 1646.1,
+     "elo": 1646.0,
      "cle": "liverpool"
     },
     "MCI": {
@@ -114,9 +114,9 @@
     },
     "MUN": {
      "nom": "Manchester United",
-     "joues": 16,
-     "points": 11,
-     "elo": 1545.8,
+     "joues": 17,
+     "points": 14,
+     "elo": 1552.0,
      "cle": "man united"
     },
     "NEW": {
@@ -128,9 +128,9 @@
     },
     "NFO": {
      "nom": "Nottingham Forest",
-     "joues": 16,
+     "joues": 17,
      "points": 18,
-     "elo": 1525.1,
+     "elo": 1519.8,
      "cle": "forest"
     },
     "SUN": {
@@ -411,10 +411,6 @@
     ],
     [
      "COV",
-     "CHE"
-    ],
-    [
-     "COV",
      "EVE"
     ],
     [
@@ -440,10 +436,6 @@
     [
      "COV",
      "TOT"
-    ],
-    [
-     "CRY",
-     "ARS"
     ],
     [
      "CRY",
@@ -824,10 +816,6 @@
     [
      "MUN",
      "NEW"
-    ],
-    [
-     "MUN",
-     "NFO"
     ],
     [
      "MUN",
@@ -1005,11 +993,11 @@
    "H": 60.0,
    "p_nul": 0.2375,
    "controle": {
-    "matchs_classement": 167,
-    "resultats_lus": 167,
-    "restants": 213,
+    "matchs_classement": 170,
+    "resultats_lus": 170,
+    "restants": 210,
     "attendu_total": 380,
-    "resultats_ajoutes_elo": 117
+    "resultats_ajoutes_elo": 120
    }
   },
   "es.1": {
