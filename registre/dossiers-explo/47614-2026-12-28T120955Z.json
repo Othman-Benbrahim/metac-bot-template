@@ -1,0 +1,332 @@
+{
+ "candidats": [
+  "CRO@6",
+  "CTR@6",
+  "INC@6",
+  "PRO@6"
+ ],
+ "contre_candidate": [
+  "INC@6"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le revenu mensuel consolidé de TSMC croît à un rythme qui s'accélère : la croissance annuelle passe de 17,5 % en avril 2026 à 67,9 % en juin, puis 53,3 % (août), 54,6 % (septembre), 59,7 % (octobre) et 63,5 % (novembre) ; le cumul janvier–novembre atteint NT$5 047,52 Md, +45,3 % sur un an, et la société prévoit une croissance d'environ 44 % en dollars pour 2026.",
+   "objet": "revenu mensuel consolidé de TSMC (NT$)",
+   "source": "TSMC, 2026 Monthly Revenue (investor.tsmc.com) ; TSMC, rapport de revenus de novembre 2026 (pr.tsmc.com, 2026-12-10)",
+   "source_url": "https://investor.tsmc.com/english/monthly-revenue/2026",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Le revenu de novembre recule de 4,3 % sur octobre (NT$561,91 Md contre NT$586,89 Md), et Bernstein estime qu'avec une saisonnalité normale le T4 2026 pourrait finir environ 2 % sous le milieu de la fourchette guidée.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "la table mensuelle du site investisseurs de TSMC et le communiqué de revenus du 10 décembre 2026 sont deux publications distinctes de la même société, l'une tabulaire, l'autre textuelle ; le second confirme le chiffre du premier"
+   },
+   "passage": [
+    {
+     "localisation": "table 2026 Monthly Revenue, lignes Jan.–Nov.",
+     "relation": "soutient",
+     "extrait": "Oct. | 586,890 | 59.7% ; Nov. | 561,907 | 63.5% ; Total | 5,047,524 | 45.3%"
+    },
+    {
+     "localisation": "communiqué de revenus de novembre 2026, 1er paragraphe",
+     "relation": "soutient",
+     "extrait": "revenue for November 2026 was approximately NT$561.91 billion, a decrease of 4.3 percent from October 2026 and an increase of 63.5 percent from November 2025"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une grandeur augmente à un taux qui dépend de son propre niveau, jusqu'à une limite de capacité",
+    "support": {
+     "type": "donnee",
+     "reference": "série mensuelle TSMC 2026 (janvier–novembre) et guidance T4 2026 de US$52,3–54,3 Md",
+     "disponible_le": "2026-12-10"
+    },
+    "attendu": "une série datée dont l'accroissement suit le niveau atteint, avec une capacité identifiée comme limite",
+    "contredirait": "une hausse ponctuelle, ou à taux indépendant du niveau"
+   },
+   "option": {
+    "acteur": "TSMC",
+    "avant": "planifier la capacité sur une croissance de plus de 40 % en dollars",
+    "apres": "engager environ US$40,9 Md d'appropriations en capital en un trimestre pour suivre la demande"
+   },
+   "a6": "CROISSANCE@6 : ÉMERGENCE → (la hausse est mesurée sur une série publiée, non un prix ou un moyen d'échange apparu sans autorité) ; PROPORTION → (aucun rapport entre parties suivi à deux dates n'est établi) ; TRANSFORMATION → (l'activité et les sites restent les mêmes, seule la grandeur croît)"
+  },
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "La capacité de fabrication de TSMC est la limite active : la société déclare que la demande dépasse encore sa capacité de production, et sa guidance T4 2026 (US$52,3–54,3 Md au taux de 31,8 NT$/US$) borne le revenu de décembre entre NT$514,3 Md et NT$577,9 Md une fois octobre et novembre (NT$1 148,8 Md) déduits ; le ramp-up du N2 dilue la marge brute de 130 points de base au T3 et de 40 points de base guidés au T4.",
+   "objet": "capacité de production et fourchette de revenu T4 2026 de TSMC",
+   "source": "TSMC, 3Q26 Earnings Release et présentation (2026-10-15) ; TSMC, 3Q26 Earnings Call Transcript (2026-10-15)",
+   "source_url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "La contrainte de capacité est présentée comme temporaire : TSMC approuve environ US$40,9 Md de nouvelles appropriations et prévoit une capacité annuelle de la famille N2 plus que doublée en 2027, ce qui desserre la limite.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "le communiqué de résultats du T3 2026 et la transcription de la conférence téléphonique du même jour sont deux documents distincts de TSMC, l'un chiffré, l'autre discursif"
+   },
+   "passage": [
+    {
+     "localisation": "3Q26 Earnings Release, section 4Q26 Guidance",
+     "relation": "soutient",
+     "extrait": "Revenue is expected to be between US$52.3 billion and US$54.3 billion; And, based on the exchange rate assumption of 1 US dollar to 31.8 NT dollars"
+    },
+    {
+     "localisation": "3Q26 Transcript, remarques sur la marge brute",
+     "relation": "soutient",
+     "extrait": "gross margin decreased by 130 basis points sequentially to 66.4%, primarily due to the margin dilution from the initial ramp-up of our 2-nanometer technology"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une limite matérielle de capacité retire des options de volume à l'acteur et borne ce qu'il peut livrer",
+    "support": {
+     "type": "donnee",
+     "reference": "guidance trimestrielle T4 2026 et budget de capital 2026 de US$60–64 Md",
+     "disponible_le": "2026-10-15"
+    },
+    "attendu": "une option nommée devenue inaccessible (livrer au-delà de la capacité) et un effet mesuré sur les marges",
+    "contredirait": "une capacité restée sans effet sur ce que la société peut livrer, ou une option seulement plus coûteuse"
+   },
+   "option": {
+    "acteur": "TSMC",
+    "avant": "accepter toute commande entrante",
+    "apres": "arbitrer les allocations de capacité entre HPC/AI et smartphones et accepter la dilution de marge du N2"
+   },
+   "a6": "CONTRAINTE@6 : HIÉRARCHIE → (aucun ordre de rang ou de remboursement n'est créé par la limite de capacité) ; INCERTITUDE → (la capacité borne l'éventail des volumes, elle n'ajoute pas d'indétermination) ; POLARITÉ → (aucun positionnement opposé agrégé n'est établi) ; TRACE·MÉMOIRE → (la limite est matérielle et actuelle, non un passé maintenu par coûts de changement)"
+  },
+  {
+   "carte": "INC",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "L'issue de décembre 2026 reste indéterminée et organise les conduites : les analystes tiennent des scénarios concurrents (Bernstein : environ 2 % sous le milieu de la guidance si la saisonnalité habituelle se répète ; CoreValue : décembre doit égaler novembre pour le bas de fourchette et dépasser le record d'octobre pour le milieu au taux courant), et la publication du chiffre est attendue au 8 janvier 2027 à 13:30 Taipei.",
+   "objet": "revenu de décembre 2026 de TSMC",
+   "source": "Bernstein via Unhidea (2026-12-10) ; CoreValue Research (2026-12-10)",
+   "source_url": "https://unhidea.com/en/articles/research-b9d9dfb303614c13b2a3a6c4c82bc44a",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "La fourchette de décembre compatible avec la guidance est étroite (NT$514,3–577,9 Md) et le chiffre est publié à date fixe ; l'indétermination est bornée et de courte durée, ce qui réduit sa portée organisatrice.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "deux maisons de recherche distinctes (Bernstein et CoreValue) produisent chacune leur propre estimation à partir des mêmes chiffres publiés"
+   },
+   "passage": [
+    {
+     "localisation": "Bernstein, key takeaway",
+     "relation": "soutient",
+     "extrait": "Assuming December sales follow seasonal patterns, Bernstein estimates that 4Q26 revenue will be about 2% below both the midpoint of company guidance and consensus"
+    },
+    {
+     "localisation": "CoreValue, section « The read »",
+     "relation": "soutient",
+     "extrait": "a December equal to November only reaches the bottom of the guide, and the midpoint needs a month above October's NT dollar record. The 8 January figure settles it."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs états futurs restent possibles et cette indétermination règle les conduites (attente, scénarios, couverture)",
+    "support": {
+     "type": "texte",
+     "reference": "notes de recherche Bernstein et CoreValue du 2026-12-10 sur le T4 2026 de TSMC",
+     "disponible_le": "2026-12-10"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée : scénarios concurrents tenus, attente de la publication",
+    "contredirait": "des conduites identiques quelle que soit l'issue, ou une issue déjà connue des acteurs"
+   },
+   "option": {
+    "acteur": "analystes et investisseurs",
+    "avant": "se positionner sur le T4 2026 sans connaître décembre",
+    "apres": "tenir des scénarios concurrents et attendre le chiffre du 8 janvier 2027"
+   },
+   "a6": "INCERTITUDE@6 : CONTRAINTE → (la guidance borne l'éventail mais ne tranche pas l'issue de décembre) ; ÉMERGENCE → (aucun prix ou moyen d'échange adopté sans autorité n'est en jeu)"
+  }
+ ],
+ "liaisons": [
+  "CRO@6 appui CTR@6",
+  "CTR@6 tension INC@6"
+ ],
+ "preuves_liaisons": [
+  "La croissance mesurée (cumul janvier–novembre +45,3 %, guidance 2026 d'environ +44 % en dollars) est ce qui sature la capacité : TSMC déclare que la demande dépasse encore sa capacité et engage environ US$40,9 Md d'appropriations (2026-11-10).",
+  "La guidance T4 2026 borne décembre entre NT$514,3 Md et NT$577,9 Md, tandis que Bernstein et CoreValue tiennent des scénarios divergents sur la position de décembre dans cette fourchette (2026-12-10)."
+ ],
+ "questions": [
+  {
+   "question": "Le chiffre de décembre 2026 publié par TSMC le 8 janvier 2027 est-il supérieur à NT$563,5 Md ?",
+   "si_oui": "CRO@6",
+   "si_non": "CTR@6",
+   "resolution": "ligne « Dec. » de la table 2026 Monthly Revenue sur investor.tsmc.com/english/monthly-revenue/2026, publiée le 2027-01-08 à 13:30 Taipei",
+   "justification": {
+    "oui": "un chiffre supérieur au seuil confirme la poursuite de la croissance au-delà du niveau de novembre (NT$561,9 Md)",
+    "non": "un chiffre inférieur au seuil confirme que la capacité et la guidance bornent la livraison mensuelle sous ce niveau"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Le revenu de décembre 2026 se situe-t-il dans la fourchette NT$514,3–577,9 Md compatible avec la guidance T4 2026 ?",
+   "si_oui": "CTR@6",
+   "si_non": "indetermine",
+   "resolution": "comparaison du chiffre de décembre publié le 2027-01-08 avec la fourchette déduite de la guidance du 2026-10-15",
+   "justification": {
+    "oui": "rester dans la fourchette confirme que la limite de capacité et la guidance bornent effectivement la livraison",
+    "non": "une sortie de fourchette ne désigne aucune carte de l'état"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "PRO@6": "[non_cherchee] [non_cherchee] candidate non examinée par le lecteur : aucun fait, source ni passage ne lui est rattaché dans la lecture"
+ },
+ "etat": "[2026-12-28 | 11 jours] CROISSANCE@6[f] + CONTRAINTE@6[f] + INCERTITUDE@6[f]",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "TSMC monthly revenue growth trend 2026 AI demand capacity utilization",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "CTR@6"
+   ],
+   "requete": "TSMC capacity constraint versus demand growth monthly revenue 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "TSMC revenue decline month-on-month November 2026 seasonal pattern",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "TSMC Q4 2026 revenue guidance US$52.3-54.3 billion exchange rate NT$31.8",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "PRO@6"
+   ],
+   "requete": "TSMC December revenue implied by Q4 guidance midpoint versus October November actuals",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "TSMC N2 ramp gross margin dilution capacity constraint 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "TSMC monthly revenue share of quarterly revenue December historical proportion",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PRO@6",
+    "INC@6"
+   ],
+   "requete": "TSMC NT dollar exchange rate December 2026 versus guidance assumption effect on NT$ revenue",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "TSMC monthly revenue volatility versus quarterly guidance historical deviation",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "TSMC December 2026 revenue market commentary range NT$540-575 billion",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "CRO@6"
+   ],
+   "requete": "TSMC December 2026 revenue uncertainty AI demand versus seasonal decline",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "TSMC CEO caution 2027 consumer end markets component prices macroeconomic uncertainty",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si la revenue nette consolidée de décembre 2026 publiée par TSMC est strictement supérieure à 563,5 milliards NT$ ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "TSMC (Taiwan Semiconductor Manufacturing Company)",
+    "document": "Tableau « 2026 Monthly Revenue » sur investor.tsmc.com (ligne Dec., colonne Net Revenue), ou à défaut le communiqué de revenue de décembre 2026 (pr.tsmc.com) ou le Form 6-K correspondant déposé auprès de la SEC",
+    "regle_ambiguite": "Utiliser le chiffre tel que publié en premier par TSMC pour décembre 2026, sans ajustement pour retraitement ultérieur ; seul le chiffre mensuel de décembre compte, pas le cumul janvier-décembre."
+   },
+   "vue_exterieure": {
+    "frequence": 0.1,
+    "classe_de_reference": "mois de décembre (fenêtres annuelles de même durée) où la revenue mensuelle consolidée de TSMC a progressé d'au moins 68,0 % par rapport au même mois de l'année précédente (seuil 563,5 / dernière valeur connue 335,0 = +68,2 % en glissement annuel)",
+    "source": "TSMC Monthly Revenue (investor.tsmc.com) et rapports de revenue SEC/TSMC, série décembre 2016-2025",
+    "periode": "2016-2025",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine n'est fournie ; la classe de référence imposée est la seule base honnête et directement comptable dans les sources.",
+    "ecart_critere": "La classe compte les mois de décembre dont la croissance YoY atteint +68,2 %, alors que le critère de résolution porte sur le niveau absolu de décembre 2026 (> 563,5 NT$bn) ; le seuil est exprimé comme le rapport 563,5/335,0 = +68,2 % pour rester comparable à la série en croissance."
+   },
+   "programmation": {
+    "qui": "TSMC (Taiwan Semiconductor Manufacturing Co.), via son calendrier financier publié",
+    "engagement": "Le calendrier financier de TSMC (investor.tsmc.com/english/financial-calendar) fixe la publication « TSMC Monthly Sales – December 2026 » au 8 janvier 2027 à 13:30 Asia/Taipei ; la table « 2026 Monthly Revenue » comporte une ligne « Dec. » à remplir."
+   }
+  }
+ ]
+}
