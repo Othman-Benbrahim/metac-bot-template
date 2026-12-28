@@ -1,0 +1,167 @@
+{
+ "candidats": [
+  "CTR@6",
+  "CRO@6",
+  "INC@6",
+  "POL@6"
+ ],
+ "contre_candidate": [
+  "POL@6"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CRO@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Japan November 2026 CPI excluding imputed rent deflator year-on-year electricity gas subsidy end",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "CRO@6"
+   ],
+   "requete": "Japan November 2026 nominal total cash earnings year-on-year winter bonuses monthly labour survey",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Japan core CPI acceleration 2026 real wage growth slowdown near zero forecasts",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Japan 2026 nominal wage growth monthly path July August September October monthly labour survey",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "INC@6"
+   ],
+   "requete": "Japan November 2025 preliminary versus final nominal earnings revision monthly labour survey base effect",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Japan real wages turn negative early 2027 core CPI above 3 percent forecasts",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Japan November 2025 monthly labour survey preliminary nominal earnings special earnings revision final",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "POL@6"
+   ],
+   "requete": "Japan real wage index CPI excluding imputed rent versus total CPI November 2026 preliminary",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Japan monthly labour survey preliminary release revisions historical magnitude nominal earnings",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "Japan real wage index total cash earnings CPI excluding imputed rent 2020 average 100 October 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@6",
+    "CTR@6"
+   ],
+   "requete": "Japan real wage growth positive versus negative months 2022 2024 monthly labour survey",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "Japan real wages positive streak 2026 October preliminary final revision slowdown",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si la variation annuelle publiée le 7 janvier 2027 pour novembre 2026 (現金給与総額, déflaté par l'IPC hors loyers imputés, 速報) est strictement supérieure à +0,5 % ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "Ministère de la Santé, du Travail et des Affaires sociales du Japon (厚生労働省)",
+    "document": "毎月勤労統計調査 2026（令和8）年11月分結果速報, publié le 7 janvier 2027 à 08:30 JST (https://www.mhlw.go.jp/toukei/list/30-1.html ; calendrier e-Stat https://www.e-stat.go.jp/release-calendar/detail/00450071/202701070830)",
+    "regle_ambiguite": "Si plusieurs séries de salaires réels figurent dans le communiqué, c'est celle déflatée par le 消費者物価指数（持家の帰属家賃を除く総合） qui gouverne ; la valeur telle que publiée initialement dans le 速報 est définitive (les révisions ultérieures et les 確報 du 22 janvier 2027 ne comptent pas) ; en cas de report, la résolution attend la publication."
+   },
+   "vue_exterieure": {
+    "frequence": 0.6,
+    "classe_de_reference": "Mois pour lesquels la variation annuelle de l'indice des salaires réels (現金給与総額, déflaté par l'IPC hors loyers imputés) publiée dans la 毎月勤労統計調査 速報 dépasse strictement +0,5 %",
+    "source": "毎月勤労統計調査 速報 — séries mensuelles de variation annuelle des salaires réels (déflateur IPC hors loyers imputés), oct. 2024 → oct. 2026, telles que compilées par DurationDesk [R2] et TraderInput [R3]",
+    "periode": "2024-2026",
+    "disponible_le": "2026-12-14",
+    "classe_alternative": {
+     "frequence": 0.6,
+     "classe_de_reference": "Mois pour lesquels la variation annuelle de l'indice des salaires réels (現金給与総額, déflaté par l'IPC hors loyers imputés) publiée dans la 毎月勤労統計調査 速報 est positive (> 0 %)",
+     "source": "毎月勤労統計調査 速報 — séries mensuelles, oct. 2024 → oct. 2026 [R2]",
+     "pourquoi_ecartee": "Seuil plus laxiste (> 0 % au lieu de > 0,5 %) : 16/25 = 0,64, écart de 0,04 ; la classe imposée est conservée car elle correspond exactement au critère de résolution."
+    },
+    "ecart_critere": "identique : la classe compte exactement les mois de la série 速報 (déflateur IPC hors loyers imputés) dont la variation annuelle publiée est > 0,5 %, ce qui est le critère de résolution ; seule la fenêtre diffère (un seul mois évalué contre le seuil, la fréquence servant de taux de base)."
+   },
+   "programmation": {
+    "qui": "Ministère de la Santé, du Travail et des Affaires sociales (MHLW), via le calendrier de publication e-Stat",
+    "engagement": "Calendrier de publication e-Stat fixant la sortie du 速報 de novembre 2026 au 7 janvier 2027 à 08:30 JST"
+   }
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "candidats": [
+  "CTR@6",
+  "CRO@6",
+  "INC@6",
+  "EME@10"
+ ],
+ "contre_candidate": [
+  "INC@6",
+  "EME@10"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CRO@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "EME@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "CTR@6": "non_cherchee",
+  "CRO@6": "non_cherchee",
+  "INC@6": "non_cherchee",
+  "EME@10": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Destatis Einzelhandel November 2026 Umsatz real Vormonat saisonbereinigt Pressemitteilung 7 Januar 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "CRO@6"
+   ],
+   "requete": "Einzelhandelsumsatz Deutschland November 2026 real Monatsveränderung positiv negativ null",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Destatis Einzelhandel November 2026 Revision Oktober 2026 Index 45212-0005 real saisonbereinigt",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "HDE Einzelhandel November Dezember 2026 Umsatz nominal real Prognose 129,2 Milliarden",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "INC@6"
+   ],
+   "requete": "GfK NIM Konsumklima Januar 2027 Anschaffungsneigung Einkommenserwartung Einzelhandel November 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Einzelhandel Deutschland November 2026 Tankstellen Steuerentlastung Kraftstoff Umsatz real",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Destatis Einzelhandel November 2026 Konsens Prognose real Vormonat 0,1 Prozent",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "CTR@6"
+   ],
+   "requete": "Einzelhandel Deutschland Monatsveränderung real 2026 März bis Oktober positiv negativ Übersicht",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Destatis Einzelhandel November 2026 Veröffentlichung verschoben 29 Dezember 2026 7 Januar 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@10"
+   ],
+   "requete": "Destatis Einzelhandel Methodenumstellung September 2026 Stichprobe Revision 2026 Index",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@10",
+    "CTR@6"
+   ],
+   "requete": "Einzelhandel Deutschland November 2026 vorläufige Schätzung erste Veröffentlichung Revision Vormonat",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@10"
+   ],
+   "requete": "GENESIS 45212-0005 Einzelhandel Oktober 2026 revidiert 0,8 Prozent September 1,5 Prozent",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si le communiqué Destatis n° 004 « Umsatz im Einzelhandel, November 2026 » (EVAS 45212), publié le 7 janvier 2027, indique une variation mensuelle réelle corrigée des variations calendaires et saisonnières strictement supérieure à 0,0 % par rapport à octobre 2026 ; NON si elle est négative ou nulle.",
+   "source_resolution": {
+    "emetteur": "Statistisches Bundesamt (Destatis)",
+    "document": "Communiqué de presse n° 004 « Umsatz im Einzelhandel, November 2026 » (EVAS 45212), publié le 7 janvier 2027 à 08:00 CET ; à défaut, page thématique Destatis du commerce de détail",
+    "regle_ambiguite": "Seule la figure préliminaire réelle « zum Vormonat » de la première publication compte ; les révisions ultérieures n'affectent pas la résolution ; en cas de report, la première figure publiée fait foi ; si Destatis cesse définitivement de publier, la question est annulée."
+   },
+   "vue_exterieure": {
+    "frequence": 0.55,
+    "classe_de_reference": "mois pour lesquels la première publication Destatis du chiffre d'affaires du commerce de détail réel, corrigé des variations calendaires et saisonnières, indique une variation mensuelle positive par rapport au mois précédent",
+    "source": "Destatis, communiqués mensuels « Umsatz im Einzelhandel » (EVAS 45212) et tableaux de révision ; série mensuelle corrigée (X13 JDemetra+)",
+    "periode": "2015-2026",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine n'est fournie ; aucune classe alternative honnête n'est disponible dans les sources collectées.",
+    "ecart_critere": "identique : la classe compte exactement les mois dont la première publication Destatis indique une variation mensuelle réelle corrigée strictement positive, ce qui correspond au critère de résolution (figure préliminaire réelle « zum Vormonat » > 0,0 %)."
+   },
+   "programmation": {
+    "qui": "Destatis (Office fédéral de la statistique), via son calendrier de publication à court terme",
+    "engagement": "Calendrier de publication Destatis : communiqué n° 004 « Umsatz im Einzelhandel, November 2026 » (EVAS 45212), 7 janvier 2027 à 08:00 CET"
+   }
+  }
+ ],
+ "_reparations": [
+  "question « La première publication Destatis du 7 ja » : branche non → indetermine (décorative)",
+  "question irréparable retirée : La première publication Destatis du 7 janvier 2027 (PM Nr. 0",
+  "question « Les données GENESIS révisées le 15 décem » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Les données GENESIS révisées le 15 décembre 2026 (octobre 20",
+  "rejet ajouté pour CTR@6 (candidate sans motif)",
+  "rejet ajouté pour CRO@6 (candidate sans motif)",
+  "rejet ajouté pour INC@6 (candidate sans motif)",
+  "rejet ajouté pour EME@10 (candidate sans motif)"
+ ]
+}

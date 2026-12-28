@@ -1,0 +1,389 @@
+{
+ "candidats": [
+  "CRO@6",
+  "TRC@6",
+  "CTR@6",
+  "PRO@6",
+  "INC@10",
+  "EME@10",
+  "RES@10"
+ ],
+ "contre_candidate": [
+  "CTR@6",
+  "INC@10"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le taux de chômage harmonisé désaisonnalisé de l'Estonie monte de 6,4 % en janvier 2026 à 8,2 % en octobre 2026, avec une accélération nette au troisième trimestre (6,6 % au T2, 7,9 % au T3 selon Statistics Estonia).",
+   "objet": "taux de chômage harmonisé désaisonnalisé de l'Estonie, 2026",
+   "source": "Eurostat, communiqué « Euro area unemployment at 6.6% » (2026-12-02) ; Statistics Estonia, « The unemployment rate was 7.9% in the third quarter » (2026-11-16)",
+   "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Le chômage enregistré auprès de la Töötukassa baisse (38 000 au T3 2026, −13 % sur un an) et les postes vacants augmentent de plus de 25 % : une partie du marché du travail s'améliore.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Eurostat (série harmonisée mensuelle) et Statistics Estonia (enquête emploi trimestrielle) : deux producteurs distincts, le second étant la source nationale benchmarkée par le premier."
+   },
+   "passage": [
+    {
+     "localisation": "Eurostat, tableau des taux harmonisés, ligne Estonia",
+     "relation": "soutient",
+     "extrait": "| **Estonia** | 6.8 | 7.9 | 7.9 | 8.1 | **8.2** | 50 | 59 | 59 | 60 | **60** |"
+    },
+    {
+     "localisation": "Statistics Estonia, §2",
+     "relation": "soutient",
+     "extrait": "Following a decline in the second quarter, the unemployment rate was up again in the third quarter."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une grandeur augmente à un taux qui dépend de son propre niveau, jusqu'à une limite de capacité",
+    "support": {
+     "type": "donnee",
+     "reference": "série mensuelle Eurostat une_rt_m, Estonie, SA, PC_ACT, 2026-01 à 2026-10",
+     "disponible_le": "2026-12-02"
+    },
+    "attendu": "une série datée dont l'accroissement suit le niveau atteint, avec une limite ou saturation identifiable",
+    "contredirait": "une hausse ponctuelle, ou à taux indépendant du niveau"
+   },
+   "option": {
+    "acteur": "Eurostat / Statistics Estonia",
+    "avant": "publier un taux estonien stable autour de 6,5 %",
+    "apres": "publier une série en accélération qui rapproche l'Estonie du seuil français"
+   },
+   "a6": "CROISSANCE@6 : ÉMERGENCE → (aucune régularité collective apparue sans prescripteur n'est montrée) ; PROPORTION → (le rapport EE/FR est suivi mais la carte retenue est la dynamique de la grandeur, pas la conservation du ratio) ; TRANSFORMATION → (le taux monte, aucune forme d'activité n'est remplacée)"
+  },
+  {
+   "carte": "TRC",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le taux de chômage estonien de 2026 reste porté par un niveau élevé hérité de 2024-2025 (7,6 % en 2024, 7,5 % en 2025, 8,6 % au T1 2025) : la série trimestrielle ne redescend jamais sous 6,4 % et remonte à 7,9 % au T3 2026, alors que le chômage enregistré et les vacances s'améliorent.",
+   "objet": "persistance du taux de chômage estonien 2024-2026",
+   "source": "Statistics Estonia, « Unemployment rate by quarter, 2nd quarter 2024 – 3rd quarter 2026 » (2026-11-16) ; Eurostat, communiqué « Euro area unemployment at 6.6% » (2026-12-02)",
+   "source_url": "https://stat.ee/en/find-statistics/statistics-theme/work-life/labour-market/unemployment-rate",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Le chômage enregistré recule de 13 % sur un an et les postes vacants progressent : une partie de la persistance pourrait s'expliquer par les forces présentes (inadéquation des compétences) plutôt que par le chemin suivi.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Statistics Estonia (série trimestrielle nationale) et Eurostat (série mensuelle harmonisée) : deux producteurs distincts."
+   },
+   "passage": [
+    {
+     "localisation": "Statistics Estonia, tableau trimestriel",
+     "relation": "soutient",
+     "extrait": "| | 7.6 | 7.4 | 7.4 | 8.6 | 7.8 | 7.1 | 6.4 | 7.1 | 6.6 | 7.9 |"
+    },
+    {
+     "localisation": "Eurostat, ligne Estonia",
+     "relation": "soutient",
+     "extrait": "| **Estonia** | 6.8 | 7.9 | 7.9 | 8.1 | **8.2** |"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "l'état présent dépend du chemin suivi, pas seulement des forces actuelles",
+    "support": {
+     "type": "donnee",
+     "reference": "série trimestrielle du taux de chômage estonien, T2 2024 – T3 2026",
+     "disponible_le": "2026-11-16"
+    },
+    "attendu": "un trait présent inexplicable par les forces actuelles, expliqué par un événement passé daté",
+    "contredirait": "un état entièrement expliqué par les forces présentes"
+   },
+   "option": {
+    "acteur": "Statistics Estonia",
+    "avant": "lire la hausse de 2026 comme un choc conjoncturel isolé",
+    "apres": "lire la hausse comme la continuation d'un plateau élevé depuis 2024"
+   },
+   "a6": "TRACE·MÉMOIRE@6 : CONTRAINTE → (aucune règle ni plafond ne retire d'option aux acteurs) ; PÉRIODICITÉ → (moins de trois retournements datés à intervalle régulier) ; SEUIL → (aucun franchissement irréversible observé dans la série) ; TRANSFORMATION → (la structure de l'emploi n'est pas montrée comme remplacée)"
+  },
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "L'inadéquation des compétences et la pénurie de main-d'œuvre plafonnent la hausse du chômage estonien : la Töötukassa relève une pénurie chronique dans les métiers de santé et d'éducation et un excédent dans les emplois administratifs, tandis que les licenciements de novembre-décembre 2026 (1 256 postes) butent sur un marché où l'on compte près de cinq chômeurs enregistrés par vacance.",
+   "objet": "plafond de compétences sur le taux de chômage estonien",
+   "source": "Ulla Saar, ERR, « Estonia's labor market pickin up but skills failing to keep pace » (2026-12-23) ; entity.ee, « Redundancies in Estonia over the years » (2026-12-17)",
+   "source_url": "https://news.err.ee/1610231749/ulla-saar-estonia-s-labor-market-pickin-up-but-skills-failing-to-keep-pace",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Les licenciements massifs de novembre-décembre 2026 (981 en novembre, plus haut de l'année) et la hausse du slack de +1,6 pt au T3 montrent que la contrainte n'empêche pas le chômage de monter.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "une chronique d'opinion (ERR) et une analyse de données de la Töötukassa/Statistics Estonia (entity.ee) : deux origines distinctes."
+   },
+   "passage": [
+    {
+     "localisation": "ERR, §3",
+     "relation": "soutient",
+     "extrait": "employers complain of chronic labor shortages — a clear sign of a mismatch between skills and needs"
+    },
+    {
+     "localisation": "entity.ee, §1",
+     "relation": "soutient",
+     "extrait": "There are 4.9 registered unemployed per job vacancy, against 2.8 before the pandemic."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une règle ou une limite retire des options de l'espace des possibles",
+    "support": {
+     "type": "donnee",
+     "reference": "baromètre de la demande de travail de la Töötukassa, 2026",
+     "disponible_le": "2026-12-23"
+    },
+    "attendu": "une option nommée devenue inaccessible, avec un contournement tenté ou une sanction prévue",
+    "contredirait": "une option restée accessible, seulement plus coûteuse"
+   },
+   "option": {
+    "acteur": "employeurs estoniens",
+    "avant": "recruter sur le marché local sans condition de compétence",
+    "apres": "attendre des candidats déjà formés ou financer la reconversion"
+   },
+   "a6": "CONTRAINTE@6 : HIÉRARCHIE → (aucun ordre de rang ni délégation descendante n'est décrit) ; INCERTITUDE → (la pénurie de compétences borne l'action, elle n'ouvre pas d'éventail d'issues) ; POLARITÉ → (aucun camp opposé agrégé n'est nommé) ; SEUIL → (aucun franchissement de valeur critique n'est observé) ; TRACE·MÉMOIRE → (la pénurie est une limite présente, pas un résidu daté du passé)"
+  },
+  {
+   "carte": "PRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le rapport des taux de chômage Estonie/France se referme : 8,2 % contre 8,3 % en octobre 2026, soit un écart de 0,1 point, contre 1,2 point un an plus tôt ; en nombre de personnes, 60 000 chômeurs en Estonie contre 2 668 000 en France.",
+   "objet": "rapport des taux de chômage EE/FR, octobre 2026",
+   "source": "Eurostat, communiqué « Euro area unemployment at 6.6% » (2026-12-02) ; statr.eu, « Le taux de chômage par pays en Europe (oct. 2026) »",
+   "source_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "L'écart de 0,1 point est à la limite de l'arrondi : les valeurs non arrondies pourraient déjà être égales ou inversées, ce qui rend le rapport instable.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Eurostat (source primaire) et statr.eu (agrégateur) : deux producteurs distincts, le second reprenant les chiffres du premier."
+   },
+   "passage": [
+    {
+     "localisation": "Eurostat, lignes Estonia et France",
+     "relation": "soutient",
+     "extrait": "| **Estonia** | 6.8 | 7.9 | 7.9 | 8.1 | **8.2** | 50 | 59 | 59 | 60 | **60** |"
+    },
+    {
+     "localisation": "statr.eu, §1",
+     "relation": "soutient",
+     "extrait": "écart de 0,1 point de pourcentage, contre 1,2 point de pourcentage il y a un an"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un rapport entre les grandeurs des parties est conservé ou rompu quand l'ensemble change d'échelle",
+    "support": {
+     "type": "donnee",
+     "reference": "séries mensuelles Eurostat une_rt_m, EE et FR, SA, PC_ACT, octobre 2025 et octobre 2026",
+     "disponible_le": "2026-12-02"
+    },
+    "attendu": "deux mesures du même rapport, à deux échelles ou à deux dates",
+    "contredirait": "un rapport non mesuré, ou des grandeurs non comparables"
+   },
+   "option": {
+    "acteur": "Eurostat",
+    "avant": "publier un écart EE−FR de 1,2 point",
+    "apres": "publier un écart de 0,1 point, à la frontière du renversement"
+   },
+   "a6": "PROPORTION@6 : CROISSANCE → (la carte retenue est le rapport entre les deux taux, non la dynamique d'une seule grandeur) ; HIÉRARCHIE → (aucun rang contractuel ou légal n'est en jeu)"
+  }
+ ],
+ "liaisons": [
+  "CRO@6 appui TRC@6",
+  "CTR@6 tension CRO@6"
+ ],
+ "preuves_liaisons": [
+  "La hausse mesurée du taux estonien (6,4 % en janvier à 8,2 % en octobre 2026, Eurostat 2026-12-02) s'inscrit dans un plateau élevé hérité de 2024-2025 (7,6 % en 2024, 7,5 % en 2025, Statistics Estonia 2026-11-16) : la croissance du taux appuie la lecture par le chemin suivi.",
+  "La pénurie de compétences plafonne la hausse (ERR 2026-12-23 : « chronic labor shortages ») alors que le taux monte de 6,6 % à 7,9 % au T3 2026 (Statistics Estonia 2026-11-16) : la contrainte borne la croissance sans l'empêcher."
+ ],
+ "questions": [
+  {
+   "question": "Le taux de chômage harmonisé désaisonnalisé de l'Estonie dépasse-t-il 8,3 % en novembre 2026 dans la publication Eurostat du 7 janvier 2027 ?",
+   "si_oui": "CRO@6",
+   "si_non": "indetermine",
+   "resolution": "dataset Eurostat une_rt_m, série EE, SA, PC_ACT, T, TOTAL, 2026-11, publié le 7 janvier 2027",
+   "justification": {
+    "oui": "un dépassement de 8,3 % confirme la poursuite de la hausse au-delà du niveau français et donc la dynamique de croissance du taux estonien",
+    "non": "un maintien sous 8,3 % ne désigne aucune carte de l'état et laisse le renversement indéterminé"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Les licenciements annoncés en novembre-décembre 2026 (1 256 postes) se traduisent-ils par une hausse du chômage enregistré en janvier 2027 ?",
+   "si_oui": "CTR@6",
+   "si_non": "indetermine",
+   "resolution": "statistiques mensuelles de la Töötukassa sur les chômeurs enregistrés, janvier 2027",
+   "justification": {
+    "oui": "une hausse du chômage enregistré malgré les vacances montrerait que la contrainte de compétences ne bloque pas la montée du chômage",
+    "non": "une baisse ou une stabilité ne tranche pas entre contrainte et chemin suivi"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "INC@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "EME@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "RES@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "INC@10": "non_cherchee",
+  "EME@10": "non_cherchee",
+  "RES@10": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-28 | 10 jours] CROISSANCE@6[f] + TRACE·MÉMOIRE@6[f] + CONTRAINTE@6[f] + PROPORTION@6[f]",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Estonia unemployment rate monthly increase 2026 Statistics Estonia labour force survey employment decline",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Estonia unemployment rate October November 2026 monthly change versus France flat rate",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Estonia unemployment rate stabilisation or decline late 2026 job vacancies recovery",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "Estonia unemployment rate path dependence 2025 2026 quarterly labour force survey revisions",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "Estonia versus France unemployment persistence monthly model-based estimates Eurostat",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "Estonia unemployment rate sharp reversal 2026 seasonal adjustment revision",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Estonia labour market constraints 2026 construction manufacturing layoffs unemployment",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Estonia France unemployment rate gap 0.1 point October 2026 rounding Eurostat",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Estonia unemployment rate capped below 8.3 percent 2026 labour shortage",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "Estonia unemployed persons 60000 versus France 2.6 million labour force size 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "Estonia France unemployment rate ratio percentage labour force 2026 Eurostat",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "Estonia labour force participation change 2026 unemployment rate denominator effect",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si, dans la publication Eurostat une_rt_m du 7 janvier 2027, le taux désaisonnalisé de l'Estonie pour novembre 2026 est strictement supérieur à celui de la France ; égalité ou EE < FR donne NON.",
+   "source_resolution": {
+    "emetteur": "Eurostat",
+    "document": "une_rt_m — Unemployment by sex and age, monthly data, table https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table?lang=en (SA, PC_ACT, T, TOTAL, EE/FR, 2026-11), publiée avec le communiqué du 7 janvier 2027",
+    "regle_ambiguite": "Égalité des deux valeurs = NON ; les révisions postérieures au 7 janvier 2027 ne comptent pas ; si une valeur de novembre 2026 manque, la résolution attend la première publication des deux valeurs."
+   },
+   "vue_exterieure": {
+    "frequence": 0.115625,
+    "classe_de_reference": "mois (observations mensuelles de une_rt_m) où le taux de chômage désaisonnalisé de l'Estonie (EE) est strictement supérieur à celui de la France (FR), c'est-à-dire les inversions de rang EE > FR entre deux pays voisins en niveau",
+    "source": "Eurostat une_rt_m (séries mensuelles désaisonnalisées EE 2000-02–2026-09 et FR 1983-01–2026-09, via [R1] Angeloi/Eurostat et [R2] tableaux comparatifs)",
+    "periode": "2000-2026",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune autre classe de référence honnête n'est disponible dans les sources : les questions résolues sont vides et aucun registre historique nommé ne recense les inversions de rang EE/FR mois par mois.",
+    "ecart_critere": "Identique : la classe compte exactement les mois où EE > FR strictement en niveau (SA, total, % de la population active), ce qui correspond au critère de résolution ; la seule différence est que la classe porte sur 2000-2026 et la résolution sur le seul mois de novembre 2026."
+   }
+  }
+ ],
+ "_reparations": [
+  "liaison retirée, type incompatible avec ses strates : PRO@6 echo CRO@6",
+  "rejet ajouté pour INC@10 (candidate sans motif)",
+  "rejet ajouté pour EME@10 (candidate sans motif)",
+  "rejet ajouté pour RES@10 (candidate sans motif)"
+ ]
+}
