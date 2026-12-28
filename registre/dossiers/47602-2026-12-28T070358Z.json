@@ -1,0 +1,197 @@
+{
+ "candidats": [
+  "CTR@6",
+  "CRO@6",
+  "INC@6",
+  "POL@6",
+  "PER@11",
+  "CTR@11",
+  "INC@11"
+ ],
+ "contre_candidate": [
+  "INC@6",
+  "INC@11"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CRO@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "PER@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "CTR@6": "non_cherchee",
+  "CRO@6": "non_cherchee",
+  "INC@6": "non_cherchee",
+  "POL@6": "non_cherchee",
+  "PER@11": "non_cherchee",
+  "CTR@11": "non_cherchee",
+  "INC@11": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "UK retail footfall December 2026 BRC Sensormatic total year-on-year press release 8 January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "UK retail footfall monthly year-on-year trend October November December 2026 BRC Sensormatic",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "UK consumer confidence retail spending December 2026 Christmas trading footfall uncertainty",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@6"
+   ],
+   "requete": "UK shoppers holding out for discounts December 2026 sales versus full-price footfall",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@11"
+   ],
+   "requete": "UK December retail footfall seasonal pattern Christmas week year-on-year history",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@11"
+   ],
+   "requete": "UK weather December 2026 mild Christmas Met Office impact on store visits",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@11"
+   ],
+   "requete": "UK December 2026 weather forecast uncertainty storms Christmas week footfall",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "CRO@6"
+   ],
+   "requete": "BRC footfall December 2026 decline driven by structural retail contraction versus one-off weather and calendar effects",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "INC@6"
+   ],
+   "requete": "UK December 2026 footfall weakness: consumer caution versus weather and Black Friday timing",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@11",
+    "CTR@11"
+   ],
+   "requete": "UK Christmas 2026 footfall: seasonal baseline versus exceptional mild weather effect",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6",
+    "INC@6"
+   ],
+   "requete": "Sensormatic weekly footfall down 5.8% 23 December 2026 versus Visa card spend up 4.1% contradiction",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6",
+    "POL@6"
+   ],
+   "requete": "UK December 2026 footfall decline despite mild weather and Boxing Day forecast busiest day contradiction",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si le « Total UK footfall » de décembre 2026 publié par le BRC-Sensormatic IQ Footfall Monitor (communiqué du 8 janvier 2027) affiche une variation YoY ≤ −4,0 %.",
+   "source_resolution": {
+    "emetteur": "British Retail Consortium (BRC) / Sensormatic IQ Footfall Monitor",
+    "document": "communiqué de presse BRC du rapport de décembre 2026, publié le 8 janvier 2027 (brc.org.uk/news-and-events/news/), chiffre de tête « Total UK footfall »",
+    "regle_ambiguite": "chiffre de première publication, sans retraitement des révisions ultérieures ; si le communiqué est inaccessible, le même chiffre de tête relayé par une source crédible ; si aucune donnée de décembre 2026 n'est jamais publiée, question annulée."
+   },
+   "vue_exterieure": {
+    "frequence": 0.5,
+    "classe_de_reference": "mois de décembre (fenêtre de 5 semaines couvrant Noël) où le « Total UK footfall » publié par le BRC-Sensormatic IQ Footfall Monitor affiche une variation annuelle (YoY) de −4,0 % ou pire",
+    "source": "BRC-Sensormatic IQ Footfall Monitor, communiqués de décembre (brc.org.uk), via [R1], [R2], [R3]",
+    "periode": "2019-2025",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": {
+     "frequence": 0.75,
+     "classe_de_reference": "mois de décembre du BRC-Sensormatic IQ Footfall Monitor avec « Total UK footfall » ≤ −4,0 % YoY, parmi les seules éditions dont le chiffre est retrouvé dans les sources (2020, 2022, 2023, 2024, 2025)",
+     "source": "BRC-Sensormatic IQ Footfall Monitor via [R1], [R2], [R3]",
+     "pourquoi_ecartee": "dénominateur réduit aux éditions documentées (4) au lieu de la population complète 2019-2025 (6) ; 3/4 = 0,75 surestime la fréquence si les éditions manquantes (2019, 2021) étaient sous le seuil."
+    },
+    "ecart_critere": "identique : même chiffre de tête « Total UK footfall » YoY de décembre, même seuil −4,0 %, même source BRC-Sensormatic IQ ; seule la période diffère (décembre 2026 vs décembre 2019-2025)."
+   },
+   "programmation": {
+    "qui": "BRC-Sensormatic IQ Footfall Monitor (publication mensuelle du chiffre Total UK footfall)",
+    "engagement": "Calendrier de publication BRC Market Intelligence 2027 : rapport de décembre 2026 prévu le vendredi 8 janvier 2027"
+   }
+  }
+ ],
+ "_reparations": [
+  "question « Le BRC-Sensormatic Footfall Monitor de d » : branche non → indetermine (décorative)",
+  "question irréparable retirée : Le BRC-Sensormatic Footfall Monitor de décembre 2026, publié",
+  "question irréparable retirée : Les détaillants ou consommateurs britanniques ont-ils, par d",
+  "rejet ajouté pour CTR@6 (candidate sans motif)",
+  "rejet ajouté pour CRO@6 (candidate sans motif)",
+  "rejet ajouté pour INC@6 (candidate sans motif)",
+  "rejet ajouté pour POL@6 (candidate sans motif)",
+  "rejet ajouté pour PER@11 (candidate sans motif)",
+  "rejet ajouté pour CTR@11 (candidate sans motif)",
+  "rejet ajouté pour INC@11 (candidate sans motif)"
+ ]
+}

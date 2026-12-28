@@ -1,0 +1,172 @@
+{
+ "candidats": [
+  "CTR@1",
+  "CRO@1",
+  "POL@1",
+  "EME@10",
+  "INC@1",
+  "RES@10"
+ ],
+ "contre_candidate": [
+  "INC@1",
+  "RES@10"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CRO@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "EME@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "RES@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@1"
+   ],
+   "requete": "MCG Gabba boundary dimensions pitch report sixes per match BBL 2021-2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@1",
+    "CRO@1"
+   ],
+   "requete": "BBL venue sixes rate versus season scoring trend 2026-27",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@1"
+   ],
+   "requete": "BBL matches with fewer than 10 sixes at MCG Gabba rain shortened",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@1"
+   ],
+   "requete": "BBL 2026-27 average first innings score sixes per match trend",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@1",
+    "POL@1"
+   ],
+   "requete": "BBL high-scoring season versus low-scoring venue effect on sixes",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@1"
+   ],
+   "requete": "BBL 2026-27 matches with low six totals despite high scoring season",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@1"
+   ],
+   "requete": "Melbourne Stars Sydney Sixers Brisbane Heat Perth Scorchers six-hitting rates BBL|16",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "POL@1",
+    "CTR@1"
+   ],
+   "requete": "team six-hitting strength versus venue sixes baseline BBL",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "POL@1"
+   ],
+   "requete": "BBL matches where strong six-hitting teams hit few sixes",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@10"
+   ],
+   "requete": "BBL sixes per match league-wide average 2025-26 2026-27",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@10",
+    "CRO@1"
+   ],
+   "requete": "BBL league sixes average versus individual match variance",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@10"
+   ],
+   "requete": "BBL matches with unusually low six totals compared to league average",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@1 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si le total des sixes comptabilisés sur les scorecards des matchs 27 (Stars–Sixers, MCG) et 28 (Heat–Scorchers, Gabba) des 7–8 janvier 2027, hors Super Over, est strictement supérieur à 21,5.",
+   "source_resolution": {
+    "emetteur": "Cricket Australia (match centre officiel) ; ESPNcricinfo en secours",
+    "document": "Scorecards des matchs CA:40746 (Melbourne Stars v Sydney Sixers) et CA:40745 (Brisbane Heat v Perth Scorchers), colonne « 6s » de chaque batteur, deux innings par match",
+    "regle_ambiguite": "Les sixes du Super Over ne comptent pas ; un match abandonné sans balle ou reporté après le 8 janvier 2027 compte 0 ; si les deux matchs sont concernés, la question est annulée ; en cas d'indisponibilité de la page Cricket Australia, le scorecard ESPNcricinfo fait foi."
+   },
+   "vue_exterieure": {
+    "frequence": 0.5,
+    "classe_de_reference": "paires de matchs BBL consécutifs (deux matchs sur deux jours consécutifs) dont le total cumulé de sixes dépasse 21,5",
+    "source": "CricSearch, archive des 662 matchs masculins BBL|01–BBL|15 (sixes par match et par saison) ; [R1], [R2]",
+    "periode": "2011-2026",
+    "disponible_le": "2026-12-17",
+    "classe_alternative": {
+     "frequence": 0.74,
+     "classe_de_reference": "paires de matchs BBL consécutifs dont le total cumulé de sixes dépasse 21,5, modélisées par une somme de deux comptages de Poisson de moyenne 12,5",
+     "source": "CricSearch, archive BBL|01–BBL|15 ([R1], [R2])",
+     "pourquoi_ecartee": "Cette estimation repose sur une hypothèse de distribution (Poisson) non vérifiée dans les sources et sur la moyenne la plus élevée (BBL|15), ce qui surestime probablement la fréquence ; la valeur de 0,5 est plus prudente et tient compte de la variabilité entre saisons et entre stades."
+    },
+    "ecart_critere": "Identique : la classe compte exactement les paires de matchs BBL consécutifs dont le total de sixes dépasse 21,5, ce qui correspond au critère de résolution (total des sixes des deux matchs des 7–8 janvier 2027 > 21,5). Seule différence : la classe historique porte sur toutes les paires consécutives de la ligue, alors que la question porte sur deux matchs précis ; la mise à l'échelle suppose que ces deux matchs sont représentatifs de la moyenne de la ligue."
+   },
+   "programmation": {
+    "qui": "Cricket Australia (calendrier BBL|16 publié)",
+    "engagement": "Matchs 27 et 28 fixés au 7 et 8 janvier 2027, horaires publiés (7:15 PM AEDT / 6:15 PM AEST)"
+   }
+  }
+ ]
+}

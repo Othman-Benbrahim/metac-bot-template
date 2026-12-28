@@ -1,0 +1,163 @@
+{
+ "candidats": [
+  "CTR@6",
+  "CRO@6",
+  "INC@6",
+  "TRC@6"
+ ],
+ "contre_candidate": [
+  "TRC@6"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CRO@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Japan November 2026 CPI excluding imputed rent 2.9% electricity gas price rise household real spending deflator",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "CRO@6"
+   ],
+   "requete": "Japan household consumption expenditure nominal growth versus CPI deflator real change November 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Japan household spending real decline despite nominal increase 2026 deflator effect",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Japan household consumption expenditure seasonally adjusted real index October 2026 rebound 95.6 month-on-month",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "INC@6"
+   ],
+   "requete": "Japan household spending monthly volatility sample 7000 households single-month reading variance",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Japan household spending real year-on-year negative every month 2026 despite month-on-month gains",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Japan household spending forecast uncertainty November 2026 base effect November 2025 +2.9%",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "TRC@6"
+   ],
+   "requete": "Japan household spending November 2026 high base prior year versus year-end demand factors",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Japan household spending November 2026 release 8 January 2027 Statistics Bureau schedule",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "Japan household consumption expenditure real YoY series 2025-2026 path dependence consecutive declines",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@6",
+    "CTR@6"
+   ],
+   "requete": "Japan household spending November 2025 strong month transport communication vehicle purchases base effect 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "Japan household spending real YoY November 2026 above -3.5% despite high base and 2.9% deflator",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si la variation annuelle réelle publiée le 8 janvier 2027 pour novembre 2026 (二人以上の世帯, 消費支出, 実質, 前年同月比, 原数値) est strictement supérieure à -3,5 % ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "総務省統計局 (Statistics Bureau of Japan)",
+    "document": "家計調査報告（二人以上の世帯）2026年11月分, fies_mr.pdf, publié le 8 janvier 2027 à 08:30 JST",
+    "regle_ambiguite": "La valeur retenue est celle publiée pour la première fois le 8 janvier 2027 ; toute révision ultérieure est ignorée ; en cas d'écart, la version japonaise prévaut sur le résumé anglais."
+   },
+   "vue_exterieure": {
+    "frequence": 0.7857142857142857,
+    "classe_de_reference": "mois où la variation annuelle réelle (prix constants) des dépenses de consommation par ménage de deux personnes ou plus, en glissement annuel, est strictement supérieure à -3,5 %",
+    "source": "総務省統計局 家計調査（二人以上の世帯・消費支出・実質・前年同月比・原数値）séries mensuelles 2015-2026, via [R1] et [R2]",
+    "periode": "2015-2026",
+    "disponible_le": "2026-12-08",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune autre classe de référence n'est définie dans l'énoncé ; la classe imposée est la seule base de comptage honnête disponible.",
+    "ecart_critere": "Identique : la classe compte exactement les mois où la variation annuelle réelle (原数値, 二人以上の世帯, 消費支出) est strictement supérieure à -3,5 %, ce qui est le critère de résolution appliqué au mois de novembre 2026."
+   },
+   "programmation": {
+    "qui": "Le Statistics Bureau du ministère des Affaires intérieures et des Communications (総務省統計局) fixe la date de publication du rapport de novembre 2026.",
+    "engagement": "Calendrier de publication officiel confirmé : 8 janvier 2027 à 08h30 JST (rapport de décembre le 5 février 2027)."
+   }
+  }
+ ]
+}

@@ -1,0 +1,381 @@
+{
+ "candidats": [
+  "CRO@6",
+  "CTR@6",
+  "PRO@6",
+  "INC@6"
+ ],
+ "contre_candidate": [
+  "INC@6"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le revenu HPC Hosting d'Applied Digital passe de 71,0 M$ au T3 FY2026 (base rent 44,1 M$ pour 100 MW) à 262,6 M$ au T1 FY2027 (base rent 65,8 M$, fit-out 183,5 M$), puis la capacité en service grimpe de 175 MW (31 août 2026) à 250 MW (1er octobre 2026), avec un objectif de 300 MW fin décembre 2026.",
+   "objet": "revenu HPC Hosting et capacité en service d'Applied Digital",
+   "source": "Applied Digital, communiqué de résultats T3 FY2026 (2026-04-08) ; Applied Digital, communiqué de résultats T1 FY2027 (2026-10-07) ; Applied Digital, communiqué 250 MW Polaris Forge 1 (2026-10-02)",
+   "source_url": "https://ir.applieddigital.com/_assets/_24468ca358d41940c79de4638f404931/appliedblockchaininc/news/2026-04-08_Applied_Digital_Reports_Fiscal_Third_Quarter_2026__148.pdf",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Le revenu du T1 FY2027 est porté à plus de la moitié par le fit-out (183,5 M$), ligne irrégulière et à faible marge, et le consensus T2 FY2027 (162,1 M$) est inférieur au T1 : la hausse n'est pas lisse.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "communiqués de résultats de l'émetteur et communiqué opérationnel distinct sur la mise en service : deux publications séparées de la même société, l'une financière, l'autre opérationnelle"
+   },
+   "passage": [
+    {
+     "localisation": "communiqué T3 FY2026, paragraphe revenus HPC",
+     "relation": "soutient",
+     "extrait": "Revenue from our HPC Hosting business totaled $71.0 million for the quarter, including $44.1 million related to base rent"
+    },
+    {
+     "localisation": "communiqué 250 MW, titre",
+     "relation": "soutient",
+     "extrait": "Completion of three additional 25 MW data halls brings fully operational capacity at Polaris Forge 1 to 250 MW"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une grandeur (revenu et capacité en service) augmente à un taux qui dépend de son propre niveau, chaque salle mise sous tension convertissant le carnet de baux en loyer",
+    "support": {
+     "type": "donnee",
+     "reference": "séries de revenus HPC Hosting et de MW en service publiées par Applied Digital, T3 FY2026 à T1 FY2027",
+     "disponible_le": "2026-10-07"
+    },
+    "attendu": "une série datée dont l'accroissement suit le niveau atteint, jusqu'à une capacité limite",
+    "contredirait": "une hausse ponctuelle, ou à taux indépendant du niveau"
+   },
+   "option": {
+    "acteur": "Applied Digital",
+    "avant": "100 MW facturés, 71 M$ de revenu HPC",
+    "apres": "250 MW en service, 262,6 M$ de revenu HPC, objectif 300 MW fin 2026"
+   }
+  },
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "La capacité en service d'Applied Digital est bornée par le calendrier de construction : 175 MW au 31 août 2026, 250 MW au 1er octobre 2026, et la première salle de 25 MW de Polaris Forge 2 n'atteint Ready for Service que le 24 novembre 2026, les 50 MW restants de la phase devant encore passer en fit-out ; l'objectif de 300 MW fin décembre 2026 dépend de cette livraison.",
+   "objet": "capacité en service et calendrier de livraison des data halls",
+   "source": "Applied Digital, communiqué 250 MW Polaris Forge 1 (2026-10-02) ; Applied Digital, communiqué 25 MW Polaris Forge 2 (2026-11-24)",
+   "source_url": "https://ir.applieddigital.com/_assets/_ff8f85f00ce3b0fe05da1f2f0239144d/appliedblockchaininc/news/2026-11-24_Applied_Digital_Achieves_Initial_25_MW_Ready_for_166.pdf",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Les jalons annoncés ont été tenus (« on schedule ») : la limite matérielle n'a pas encore bloqué une livraison nommée.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "deux communiqués opérationnels distincts de l'émetteur portant sur deux campus différents (Polaris Forge 1 et Polaris Forge 2)"
+   },
+   "passage": [
+    {
+     "localisation": "communiqué 25 MW Polaris Forge 2, §1",
+     "relation": "soutient",
+     "extrait": "With the base-build infrastructure for the full 75 MW phase successfully tested and commissioned, the remaining 50 MW can now advance through fit-out and customer delivery."
+    },
+    {
+     "localisation": "communiqué 250 MW, titre",
+     "relation": "soutient",
+     "extrait": "Completion of three additional 25 MW data halls brings fully operational capacity at Polaris Forge 1 to 250 MW"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une limite matérielle (délai de construction et de fit-out) retire des options de facturation à court terme : seuls les MW en service produisent du loyer",
+    "support": {
+     "type": "texte",
+     "reference": "communiqués opérationnels Applied Digital sur les jalons Ready for Service (octobre et novembre 2026)",
+     "disponible_le": "2026-11-24"
+    },
+    "attendu": "une option nommée (facturer plus de MW sur le trimestre) devenue inaccessible, avec un contournement tenté (accélération du fit-out)",
+    "contredirait": "une option restée accessible, seulement plus coûteuse"
+   },
+   "option": {
+    "acteur": "Applied Digital",
+    "avant": "compter sur 300 MW en service fin décembre 2026",
+    "apres": "dépendre du fit-out des 50 MW restants de Polaris Forge 2 pour atteindre l'objectif"
+   }
+  },
+  {
+   "carte": "PRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le rapport loyer de base / MW est stable : 44,1 M$ pour 100 MW sur chacun des deux trimestres jusqu'à mai 2026, puis 65,8 M$ pour une moyenne d'environ 150 MW au T1 FY2027, soit environ 0,44 M$ par MW et par trimestre ; la prévision de 100,4 M$ pour le T2 FY2027 repose sur une moyenne d'environ 227 MW au même taux.",
+   "objet": "rapport loyer de base par MW et par trimestre",
+   "source": "Applied Digital, communiqué de résultats T3 FY2026 (2026-04-08) ; Equibles, Applied Digital Q2 FY27 Earnings Preview and Forecast (2026-12-15)",
+   "source_url": "https://equibles.com/research/applied-digital-apld-q2-fy27-earnings-preview-and-forecast",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Le rapport est calculé sur une capacité moyenne estimée (150 MW puis 227 MW) et non publiée telle quelle ; les incitations au bail réduisent le loyer comptabilisé (66,0 M$ théoriques contre 65,8 M$ rapportés).",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un communiqué de résultats de l'émetteur et une note d'analyse tierce qui recalcule le taux par MW : deux producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "communiqué T3 FY2026, paragraphe revenus HPC",
+     "relation": "soutient",
+     "extrait": "$44.1 million related to base rent"
+    },
+    {
+     "localisation": "Equibles, section base rent",
+     "relation": "soutient",
+     "extrait": "The first 100 MW earned $44.1 million of base rent in each of the two quarters to May."
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un rapport entre deux grandeurs (loyer et MW) se conserve quand l'ensemble change d'échelle, ce qui permet de projeter le loyer à partir de la capacité",
+    "support": {
+     "type": "donnee",
+     "reference": "loyers de base trimestriels et MW en service publiés par Applied Digital, T3 FY2026 à T1 FY2027",
+     "disponible_le": "2026-10-07"
+    },
+    "attendu": "deux mesures du même rapport à deux dates ou deux échelles",
+    "contredirait": "un rapport non mesuré, ou des grandeurs non comparables"
+   },
+   "option": {
+    "acteur": "Applied Digital",
+    "avant": "loyer de 44,1 M$ pour 100 MW",
+    "apres": "loyer de 65,8 M$ pour environ 150 MW, taux par MW inchangé"
+   }
+  },
+  {
+   "carte": "INC",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Les estimations pour le T2 FY2027 divergent fortement (consensus 162,1 M$, fourchette 118,8 à 199,8 M$ ; 165,19 M$ chez Yahoo ; 169,3 M$ et 166,40 M$ ailleurs), et une note d'analyse tient explicitement trois scénarios concurrents de fit-out (20, 80 et 160 M$) donnant un revenu total de 195, 255 ou 335 M$.",
+   "objet": "revenu total et revenu HPC Hosting du T2 FY2027",
+   "source": "TickerBase, Applied Digital Corporation (APLD) Revenue & EPS Forecast (consulté 2026-12-28) ; Equibles, Applied Digital Q2 FY27 Earnings Preview and Forecast (2026-12-15)",
+   "source_url": "https://tickerbase.app/companies/us/APLD/forecast",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Les scénarios sont ceux d'un analyste et non une conduite des acteurs ; l'entreprise elle-même n'a pas publié de fourchette pour le trimestre.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un agrégateur de consensus et une note d'analyse indépendante : deux producteurs distincts"
+   },
+   "passage": [
+    {
+     "localisation": "TickerBase, tableau consensus",
+     "relation": "soutient",
+     "extrait": "Q2 FY2027 | 2026-11-30 | $162.1M | $118.8M – $199.8M"
+    },
+    {
+     "localisation": "Equibles, tableau des scénarios",
+     "relation": "soutient",
+     "extrait": "Low | $20M | $195M | +20% | Fit-out at Polaris Forge 2 billed mostly in December"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "plusieurs états futurs restent possibles et cette indétermination organise les conduites (fourchettes d'estimation, scénarios concurrents, couverture)",
+    "support": {
+     "type": "donnee",
+     "reference": "consensus d'analystes et scénarios publiés pour le T2 FY2027 d'Applied Digital, décembre 2026",
+     "disponible_le": "2026-12-15"
+    },
+    "attendu": "des conduites conditionnées à une issue non tranchée (attente, couverture, scénarios tenus)",
+    "contredirait": "des conduites identiques quelle que soit l'issue, ou une issue déjà connue des acteurs"
+   },
+   "option": {
+    "acteur": "analystes et investisseurs",
+    "avant": "estimation unique du revenu T2 FY2027",
+    "apres": "fourchette de 118,8 à 199,8 M$ et trois scénarios de fit-out tenus simultanément"
+   }
+  }
+ ],
+ "liaisons": [
+  "CRO@6 appui CTR@6",
+  "CRO@6 appui PRO@6",
+  "CTR@6 appui PRO@6",
+  "INC@6 tension CRO@6",
+  "INC@6 tension CTR@6"
+ ],
+ "preuves_liaisons": [
+  "Le communiqué du 24 novembre 2026 lie la mise en service de 25 MW à Polaris Forge 2 à la progression de la capacité en service (175 MW puis 250 MW), qui porte la croissance du revenu HPC.",
+  "Le loyer de base de 44,1 M$ pour 100 MW puis 65,8 M$ pour environ 150 MW montre que la croissance du revenu suit le rapport stable loyer/MW.",
+  "Le calendrier de livraison (175 MW au 31 août, 250 MW au 1er octobre, 25 MW le 24 novembre) borne la capacité facturable qui entre dans le rapport loyer/MW.",
+  "Le consensus de 162,1 M$ (fourchette 118,8 à 199,8 M$) et les scénarios de fit-out de 20 à 160 M$ tranchent mal la trajectoire de croissance du revenu HPC.",
+  "L'incertitude sur le fit-out (20 à 160 M$) porte précisément sur la capacité livrée dans le trimestre, que le calendrier de construction borne."
+ ],
+ "questions": [
+  {
+   "question": "Le revenu HPC Hosting du T2 FY2027 publié le 7 janvier 2027 dépasse-t-il 177,5 M$ ?",
+   "si_oui": "CRO@6",
+   "si_non": "indetermine",
+   "resolution": "communiqué de résultats du T2 FY2027 d'Applied Digital, figure « Revenue from our HPC Hosting business totaled $X million »",
+   "justification": {
+    "oui": "un total supérieur à 177,5 M$ confirme la poursuite de la hausse du revenu HPC au-delà du niveau du T1 FY2027 hors fit-out exceptionnel",
+    "non": "un total inférieur ne permet pas de conclure à une rupture de la croissance, le fit-out étant irrégulier"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Applied Digital atteint-elle 300 MW en service à la fin du calendrier 2026, comme annoncé ?",
+   "si_oui": "CTR@6",
+   "si_non": "indetermine",
+   "resolution": "communiqué opérationnel d'Applied Digital ou release du T2 FY2027 indiquant la capacité Ready for Service au 31 décembre 2026",
+   "justification": {
+    "oui": "l'objectif atteint montre que la limite de calendrier n'a pas retiré l'option de livraison prévue",
+    "non": "un retard confirmerait la contrainte de calendrier sur la capacité facturable"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {},
+ "etat": "[2026-12-28 | 11 jours] CROISSANCE@6[f] + CONTRAINTE@6[f] + PROPORTION@6[f] + INCERTITUDE@6[f]",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "Applied Digital capacité MW en service Polaris Forge 1 et 2 octobre novembre 2026 ramp",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Applied Digital contraintes de construction fit-out calendrier livraison data halls 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "Applied Digital base rent par MW par trimestre 44,1 millions 100 MW",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Applied Digital consensus analystes revenus T2 2027 fourchette estimations",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "CTR@6"
+   ],
+   "requete": "Applied Digital revenus fit-out vs base rent trimestre T2 2027 progression",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "PRO@6"
+   ],
+   "requete": "Applied Digital revenu par MW trimestriel évolution 2025 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "INC@6"
+   ],
+   "requete": "Applied Digital écart entre revenus réalisés et consensus analystes trimestres passés",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "PRO@6"
+   ],
+   "requete": "Applied Digital capacité facturable moyenne vs capacité en service trimestre",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "INC@6"
+   ],
+   "requete": "Applied Digital retards de livraison data halls impact revenus trimestriels",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PRO@6",
+    "INC@6"
+   ],
+   "requete": "Applied Digital prévisions base rent fit-out recoveries T2 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Applied Digital revenus T2 2027 inférieurs à 177,5 millions fit-out faible",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Applied Digital capacité en service inférieure aux attentes fin 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si le chiffre d'affaires total du segment HPC Hosting publié pour le trimestre clos le 30 novembre 2026 (base rent + tenant fit-out + tenant recoveries) est strictement supérieur à 177,5 M$ ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "Applied Digital Corporation (NASDAQ: APLD)",
+    "document": "Communiqué de résultats du FY27 Q2 (trimestre clos le 30 novembre 2026), publié après la clôture du 7 janvier 2027 sur https://ir.applieddigital.com/news-events/press-releases ; à défaut, Form 10-Q correspondant sur EDGAR (CIK 0001144879)",
+    "regle_ambiguite": "On retient le total du segment HPC Hosting tel que publié (base rent + tenant fit-out + tenant recoveries), sans ajustements non-GAAP (ex. amortissement non monétaire des incitations locatives), en excluant Data Center Hosting (bitcoin) et ChronoScale ; si le communiqué ne donne pas de total, on utilise le chiffre du 10-Q et la résolution attend sa publication."
+   },
+   "vue_exterieure": {
+    "frequence": 0.2,
+    "classe_de_reference": "trimestres fiscaux où la croissance séquentielle du chiffre d'affaires HPC Hosting (base rent + tenant fit-out + tenant recoveries) atteint au moins le rapport seuil / dernière valeur connue, soit 177,5 / 262,6 ≈ 67,6 %",
+    "source": "Historique trimestriel du segment HPC Hosting d'Applied Digital (APLD) : FY26 Q1 à FY27 Q1, [R1] et [R3]",
+    "periode": "2025-2027",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue comparable n'est fournie, et aucun registre historique notoire ne recense les franchissements séquentiels de seuil de chiffre d'affaires d'un segment d'Applied Digital ; la seule base honnête est l'historique trimestriel du segment lui-même ([R1], [R3]).",
+    "ecart_critere": "La classe compte des franchissements séquentiels de seuil (croissance ≥ 67,6 % d'un trimestre à l'autre) sur l'historique du segment HPC Hosting ; le critère de résolution porte sur le niveau absolu du chiffre d'affaires HPC Hosting de FY27 Q2 (> 177,5 M$), ce qui, rapporté à la dernière valeur connue (262,6 M$), équivaut à une progression séquentielle ≥ 67,6 % — les deux coïncident pour cette publication unique, mais la classe mesure un taux historique de franchissement, pas une prévision."
+   },
+   "programmation": {
+    "qui": "Applied Digital Corporation (direction financière et relations investisseurs)",
+    "engagement": "Communiqué du 22 décembre 2026 fixant la publication des résultats du T2 2027 au 7 janvier 2027 après clôture ; calendrier publié sur le site IR (page Financial Results / Q2 2027 earnings call)."
+   }
+  }
+ ]
+}

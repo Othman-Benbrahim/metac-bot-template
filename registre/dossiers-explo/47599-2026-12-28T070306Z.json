@@ -1,0 +1,445 @@
+{
+ "candidats": [
+  "CRO@6",
+  "CTR@6",
+  "PRO@6",
+  "TRC@6",
+  "HIE@5",
+  "EME@5",
+  "REC@5"
+ ],
+ "contre_candidate": [
+  "CTR@6",
+  "HIE@5"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le chiffre d'affaires de TD SYNNEX atteint 21,6 Md$ au T3 FY2026, en hausse de 37,7 % sur un an, après une guidance T4 de 21,8–22,6 Md$ (+28 %), et le BPA non-GAAP progresse de 58,7 % à 5,68 $.",
+   "objet": "croissance du chiffre d'affaires et du BPA de TD SYNNEX",
+   "source": "TD SYNNEX, communiqué de résultats T3 FY2026 (2026-09-24) ; Signals.AI, guidance SNX FY2026-Q4",
+   "source_url": "https://ir.tdsynnex.com/news/news-details/2026/TD-SYNNEX-Reports-Record-Fiscal-2026-Third-Quarter-Results",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "La consommation de flux de trésorerie disponible atteint environ 1 Md$ au T3 et -2,24 Md$ sur neuf mois, ce qui pèse sur la capacité de distribution mais ne contredit pas la croissance mesurée.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "le communiqué de la société et l'agrégateur de guidance rapportent la même grandeur à partir de sources distinctes (publication primaire vs compilation de guidance)."
+   },
+   "passage": [
+    {
+     "localisation": "communiqué T3 FY2026, premier point",
+     "relation": "soutient",
+     "extrait": "Revenue of $21.6 billion, an increase of 37.7% year over year"
+    },
+    {
+     "localisation": "Signals.AI, tableau de guidance",
+     "relation": "soutient",
+     "extrait": "Revenue | FY2026-Q4 | $21.8 to $22.6 billion"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une grandeur augmente à un taux qui dépend de son propre niveau, jusqu'à une limite de capacité",
+    "support": {
+     "type": "donnee",
+     "reference": "série de chiffre d'affaires trimestriel TD SYNNEX FY2025-FY2026",
+     "disponible_le": "2026-09-24"
+    },
+    "attendu": "une série datée dont l'accroissement suit le niveau atteint, avec une limite identifiée",
+    "contredirait": "une hausse ponctuelle ou à taux indépendant du niveau"
+   },
+   "option": {
+    "acteur": "TD SYNNEX",
+    "avant": "croissance à deux chiffres modérée",
+    "apres": "croissance de 37,7 % tirée par Hyve, avec besoin de fonds de roulement accru"
+   },
+   "a6": "CROISSANCE@6 : ÉMERGENCE → (la croissance du chiffre d'affaires n'est pas une régularité apparue sans prescription) ; PROPORTION → (le rapport dividende/résultat est traité par PRO@6, pas la dynamique de la grandeur) ; TRANSFORMATION → (aucune activité changée à entité conservée n'est décrite)"
+  },
+  {
+   "carte": "CTR",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le conseil d'administration de TD SYNNEX a déclaré un dividende trimestriel de 0,48 $/action le 24 septembre 2026, payable le 30 octobre 2026, et les statuts réservent au conseil le pouvoir de déclarer les dividendes ; la politique de retour de 50 %–75 % du cash excédentaire et le programme de rachat de 2 Md$ bornent l'espace de la décision.",
+   "objet": "déclaration du dividende trimestriel TD SYNNEX",
+   "source": "TD SYNNEX, communiqué T3 FY2026 (2026-09-24) ; statuts (bylaws) §8.1 ; Fitch Ratings (2026-04-27)",
+   "source_url": "https://ir.tdsynnex.com/news/news-details/2026/TD-SYNNEX-Reports-Record-Fiscal-2026-Third-Quarter-Results",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Le ratio de distribution de 11,7 % des bénéfices et la couverture par les flux de trésorerie (40 % selon DivIQ) montrent que la contrainte budgétaire n'est pas active : elle ne bloque aucune hausse nommée.",
+   "portee": "substantielle",
+   "force_initiale": "F",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "un communiqué de la société, un texte statutaire et une note d'agence de notation : trois origines distinctes, aucune ne reprenant l'autre."
+   },
+   "passage": [
+    {
+     "localisation": "communiqué T3 FY2026, section Dividend",
+     "relation": "soutient",
+     "extrait": "its Board of Directors declared a quarterly cash dividend of $0.48 per common share"
+    },
+    {
+     "localisation": "bylaws §8.1",
+     "relation": "soutient",
+     "extrait": "Dividends ... may be declared by the Board at any regular or special meeting"
+    },
+    {
+     "localisation": "Fitch Ratings, 2026-04-27",
+     "relation": "soutient",
+     "extrait": "returning 50%-75% of excess cash to shareholders"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une règle ou une limite retire des options de l'espace des possibles",
+    "support": {
+     "type": "texte",
+     "reference": "bylaws TD SYNNEX §8.1 et politique de allocation du capital (Fitch 2026-04-27)",
+     "disponible_le": "2026-04-27"
+    },
+    "attendu": "une option nommée devenue inaccessible, avec contournement tenté ou sanction prévue",
+    "contredirait": "une option restée accessible, seulement plus coûteuse"
+   },
+   "option": {
+    "acteur": "conseil d'administration de TD SYNNEX",
+    "avant": "fixer librement le taux trimestriel",
+    "apres": "déclarer dans la fourchette de retour 50 %–75 % et sous l'autorité statutaire du conseil"
+   },
+   "a6": "CONTRAINTE@6 : HIÉRARCHIE → (l'autorité du conseil est un ordre de positions, traité par HIE@5, pas une limite d'options) ; INCERTITUDE → (aucune option couvrant plusieurs issues n'est décrite) ; POLARITÉ → (aucun camp opposé n'est nommé) ; TRACE·MÉMOIRE → (la règle statutaire est une contrainte active, pas un précédent hérité)"
+  },
+  {
+   "carte": "PRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "Le dividende trimestriel de TD SYNNEX est passé de 0,44 $ à 0,48 $ (+9 %) au 8 janvier 2026, soit un ratio de distribution de 11,7 % des bénéfices et 10,94 % des flux de trésorerie, avec un rendement de 0,83 % pour un dividende annualisé de 1,92 $.",
+   "objet": "rapport dividende / bénéfices et dividende / flux de trésorerie de TD SYNNEX",
+   "source": "MarketBeat, TD SYNNEX Dividend Yield 2027 (2026-09-24) ; TD SYNNEX, historique des dividendes",
+   "source_url": "https://marketbeat.com/stocks/NYSE/SNX/dividend",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "La couverture par les flux de trésorerie est contestée : Dividend Coverage indique -5,38x sur douze mois glissants à août 2026, contre 40 % selon DivIQ sur douze mois à mai 2026 ; le rapport n'est donc pas stable.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un agrégateur de données de marché et la page investisseurs de la société : deux producteurs distincts."
+   },
+   "passage": [
+    {
+     "localisation": "MarketBeat, tableau des ratios",
+     "relation": "soutient",
+     "extrait": "Dividend Payout Ratio 11.70% ... Based on Cashflow 10.94%"
+    },
+    {
+     "localisation": "TD SYNNEX, historique des dividendes",
+     "relation": "soutient",
+     "extrait": "01/08/2026 | 01/16/2026 | 01/30/2026 | $ 0.48"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "un rapport entre les grandeurs des parties est conservé ou rompu quand l'ensemble change d'échelle",
+    "support": {
+     "type": "donnee",
+     "reference": "ratios dividende/bénéfices et dividende/flux de trésorerie TD SYNNEX 2025-2026",
+     "disponible_le": "2026-09-24"
+    },
+    "attendu": "deux mesures du même rapport, à deux échelles ou à deux dates",
+    "contredirait": "un rapport non mesuré, ou des grandeurs non comparables"
+   },
+   "option": {
+    "acteur": "TD SYNNEX",
+    "avant": "ratio de distribution de 11,7 %",
+    "apres": "marge de manœuvre pour une hausse du taux sans rompre le rapport"
+   },
+   "a6": "PROPORTION@6 : CROISSANCE → (la dynamique du chiffre d'affaires est traitée par CRO@6, pas le rapport entre parties) ; HIÉRARCHIE → (aucun rang de créanciers n'est en jeu)"
+  },
+  {
+   "carte": "TRC",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "TD SYNNEX a relevé son dividende chaque année depuis 2022 (0,30 $ en 2022, 0,35 $ en 2023, 0,40 $ en 2024, 0,44 $ en 2025, 0,48 $ en 2026), soit quatre années consécutives de hausse, et la déclaration de janvier 2026 a suivi le précédent de janvier 2025.",
+   "objet": "série historique des dividendes TD SYNNEX",
+   "source": "ChartRow, TD SYNNEX Dividend History (2026-12-18) ; TD SYNNEX, historique des dividendes",
+   "source_url": "https://chartrow.com/quote/snx/dividends",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "La série n'est pas strictement monotone : le dividende annuel est passé de 0,75 $ en 2019 à 0,20 $ en 2020 (-73,3 %), ce qui montre que le chemin n'impose pas la hausse.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un agrégateur de données de dividendes et la page investisseurs de la société : deux producteurs distincts."
+   },
+   "passage": [
+    {
+     "localisation": "ChartRow, tableau annuel",
+     "relation": "soutient",
+     "extrait": "2025 | $1.76 | +10.0% | 4 | — ; 2024 | $1.60 | +14.3%"
+    },
+    {
+     "localisation": "TD SYNNEX, historique des dividendes",
+     "relation": "soutient",
+     "extrait": "01/08/2026 | 01/16/2026 | 01/30/2026 | $ 0.48"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "l'état présent dépend du chemin suivi, pas seulement des forces actuelles",
+    "support": {
+     "type": "donnee",
+     "reference": "série des dividendes déclarés TD SYNNEX 2014-2026",
+     "disponible_le": "2026-12-18"
+    },
+    "attendu": "un trait présent inexplicable par les forces actuelles, expliqué par un événement passé daté",
+    "contredirait": "un état entièrement expliqué par les forces présentes"
+   },
+   "option": {
+    "acteur": "conseil d'administration de TD SYNNEX",
+    "avant": "taux de 0,44 $ en 2025",
+    "apres": "taux de 0,48 $ en 2026, dans une trajectoire de hausse annuelle"
+   },
+   "a6": "TRACE·MÉMOIRE@6 : CONTRAINTE → (la règle statutaire borne la décision, elle n'est pas un résidu du passé) ; PÉRIODICITÉ → (le calendrier trimestriel est une périodicité, pas une dépendance au chemin) ; SEUIL → (aucun franchissement irréversible n'est observé) ; TRANSFORMATION → (aucune activité changée à entité conservée)"
+  },
+  {
+   "carte": "HIE",
+   "strate": 5,
+   "intensite": "f",
+   "fait": "Les statuts de TD SYNNEX disposent que les dividendes « may be declared by the Board at any regular or special meeting », et aucun comité ne peut déclarer un dividende sauf autorisation expresse ; le conseil a approuvé le dividende de 0,48 $ le 8 janvier 2026.",
+   "objet": "autorité de déclaration du dividende chez TD SYNNEX",
+   "source": "TD SYNNEX, bylaws §8.1 et §3.13 ; TD SYNNEX, transcription de la conférence T4 FY2025 (2026-01-08)",
+   "source_url": "https://sec.gov/Archives/edgar/data/0001177394/000162828026021769/ex3ii1bylaws.htm",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "Aucun arbitrage effectivement suivi n'est observé dans les résultats : la chaîne de validation est statutaire, pas mise en acte par un refus ou une validation contestée.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "origine",
+    "motif": "un texte statutaire déposé à la SEC et une transcription de conférence de la société : deux origines distinctes."
+   },
+   "passage": [
+    {
+     "localisation": "bylaws §8.1",
+     "relation": "soutient",
+     "extrait": "Dividends ... may be declared by the Board at any regular or special meeting or by unanimous written consent"
+    },
+    {
+     "localisation": "transcription T4 FY2025, 2026-01-08",
+     "relation": "soutient",
+     "extrait": "our Board of Directors has approved a cash dividend of $0.48 per common share"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une position prime sur une autre, selon un ordre au moins partiellement transitif",
+    "support": {
+     "type": "texte",
+     "reference": "bylaws TD SYNNEX §3.13 et §8.1",
+     "disponible_le": "2026-03-27"
+    },
+    "attendu": "un arbitrage ou une validation de l'une sur l'autre, effectivement suivi",
+    "contredirait": "un arbitrage ignoré sans conséquence, ou un ordre circulaire"
+   },
+   "option": {
+    "acteur": "conseil d'administration de TD SYNNEX",
+    "avant": "déclaration soumise à l'autorisation du conseil",
+    "apres": "déclaration approuvée par le conseil le 8 janvier 2026"
+   },
+   "a6": "HIÉRARCHIE@5 : CTR → (la limite d'options est traitée par CTR@6, pas l'ordre de positions) ; PRO → (aucun rapport de grandeurs n'est en jeu) ; REC → (aucune boucle don/retour entre parties) ; RES → (aucune synchronisation de rythmes)"
+  }
+ ],
+ "liaisons": [
+  "CRO@6 appui PRO@6",
+  "CTR@6 appui PRO@6",
+  "TRC@6 appui CTR@6",
+  "HIE@5 transfert CTR@6"
+ ],
+ "preuves_liaisons": [
+  "Le chiffre d'affaires record de 21,6 Md$ (+37,7 %) et le BPA non-GAAP de 5,68 $ (+58,7 %) soutiennent le ratio de distribution de 11,7 % des bénéfices (MarketBeat, 2026-09-24).",
+  "La politique de retour de 50 %–75 % du cash excédentaire (Fitch, 2026-04-27) et le programme de rachat de 2 Md$ bornent le rapport dividende/flux de trésorerie mesuré à 10,94 % (MarketBeat, 2026-09-24).",
+  "La série de hausses annuelles (0,44 $ en 2025 → 0,48 $ en 2026, ChartRow 2026-12-18) s'inscrit dans le cadre statutaire qui réserve au conseil la déclaration du dividende (bylaws §8.1).",
+  "Le conseil d'administration, seul habilité par les statuts (§8.1), a approuvé le dividende de 0,48 $ le 8 janvier 2026 (transcription T4 FY2025), ce qui exerce l'autorité hiérarchique sur la déclaration."
+ ],
+ "questions": [
+  {
+   "question": "Le conseil d'administration de TD SYNNEX déclare-t-il, le 7 ou 8 janvier 2027, un dividende trimestriel supérieur à 0,48 $/action (par exemple 0,52 $) ?",
+   "si_oui": "CTR@6",
+   "si_non": "indetermine",
+   "resolution": "communiqué de résultats T4 FY2026 ou communiqué séparé publié le 7 ou 8 janvier 2027 sur ir.tdsynnex.com/news et dépôt 8-K à la SEC",
+   "justification": {
+    "oui": "une déclaration supérieure à 0,48 $ confirme que la trajectoire de hausse annuelle (TRC@6) et la marge de distribution (PRO@6) l'emportent sur la contrainte budgétaire",
+    "non": "un taux maintenu à 0,48 $ ou inférieur indiquerait que la contrainte de trésorerie (CTR@6) est devenue active, sans désigner une autre carte"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "Le flux de trésorerie disponible de TD SYNNEX redevient-il positif au T4 FY2026, comme la direction l'anticipe ?",
+   "si_oui": "CTR@6",
+   "si_non": "indetermine",
+   "resolution": "communiqué de résultats T4 FY2026 (7 janvier 2027) et 10-K FY2026, ligne « free cash flow »",
+   "justification": {
+    "oui": "un flux de trésorerie positif lève la contrainte de liquidité qui pèse sur la déclaration du dividende",
+    "non": "une consommation persistante renforcerait la contrainte sans établir à elle seule une autre carte"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "EME@5": "[non_cherchee] [non_cherchee] candidate du plan, non examinée par le lecteur (ajoutée par le bot)",
+  "REC@5": "[non_cherchee] [non_cherchee] [non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-28 | 11 jours] CROISSANCE@6[f] + CONTRAINTE@6[f] + PROPORTION@6[f] + TRACE·MÉMOIRE@6[f] + HIÉRARCHIE@5[f]",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "TD SYNNEX revenue and non-GAAP EPS growth FY2026 Q4 guidance versus FY2025",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "CTR@6"
+   ],
+   "requete": "TD SYNNEX free cash flow negative FY2026 working capital Hyve inventory versus dividend affordability",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "TD SYNNEX dividend increase slowed or held flat despite record revenue 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "TD SYNNEX cash flow from operations Q4 FY2026 and FY2027 guidance capex working capital",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "PRO@6"
+   ],
+   "requete": "TD SYNNEX dividend payout ratio and dividend as percent of free cash flow 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "TD SYNNEX board dividend policy statement capital allocation priorities 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "TD SYNNEX quarterly dividend per share 0.48 annualized 1.92 yield 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PRO@6",
+    "TRC@6"
+   ],
+   "requete": "TD SYNNEX dividend per share sequence 0.30 0.35 0.40 0.44 0.48 annual increases",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PRO@6"
+   ],
+   "requete": "TD SYNNEX special dividend or accelerated share repurchase instead of dividend increase 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "TD SYNNEX dividend history since 2014 initiation and consecutive annual increases",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "TD SYNNEX board of directors dividend declaration authority audit committee 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@5",
+    "EME@5"
+   ],
+   "requete": "TD SYNNEX capital allocation framework board approval dividend increase January earnings release",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si le dividende trimestriel régulier déclaré par TD SYNNEX le 7 ou 8 janvier 2027 (communiqué de résultats Q4 FY2026 ou communiqué séparé) est strictement supérieur à 0,519999 $/action ; sinon NON (0,48 $ si aucune nouvelle déclaration).",
+   "source_resolution": {
+    "emetteur": "TD SYNNEX Corporation",
+    "document": "communiqué de résultats du quatrième trimestre de l'exercice 2026 (ex-99.1 déposé en 8-K auprès de la SEC) ou communiqué de presse séparé du 7-8 janvier 2027, publié sur ir.tdsynnex.com/news",
+    "regle_ambiguite": "Seule la déclaration de dividende trimestriel régulier compte ; une distribution spéciale ou ponctuelle annoncée en parallèle ne modifie pas la valeur résolue ; en l'absence de nouvelle déclaration les 7-8 janvier 2027, la valeur résolue est 0,48 $."
+   },
+   "vue_exterieure": {
+    "frequence": 0.2,
+    "classe_de_reference": "déclarations de dividende trimestriel par action de TD SYNNEX dont le montant dépasse 0,519999 $/action, c'est-à-dire hausses du taux déclaré au-delà de ce seuil",
+    "source": "communiqués de résultats trimestriels TD SYNNEX (SEC 8-K / ex-99.1) pour les déclarations de janvier 2022-2026, complétés par le registre DGI&R pour les taux antérieurs",
+    "periode": "2022-2026",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": {
+     "frequence": 0.08,
+     "classe_de_reference": "sociétés américaines versant un dividende qui déclarent en janvier une hausse de leur dividende trimestriel (hausse typique ~8,0 %)",
+     "source": "calendrier des hausses de dividendes de janvier, smarterdividends.com (83 sociétés américaines) [R2]",
+     "pourquoi_ecartee": "classe générique de sociétés américaines, non spécifique à TD SYNNEX ni au seuil de 0,519999 $ ; elle ignore le niveau actuel de 0,48 $ et le rythme propre de SNX (hausses annuelles de janvier de 9 à 17 % depuis 2023, sous le seuil)."
+    },
+    "ecart_critere": "identique : la classe compte exactement les déclarations trimestrielles de janvier de TD SYNNEX dont le taux déclaré dépasse 0,519999 $/action, ce qui est le critère de résolution (OUI si > 0,519999 $)."
+   },
+   "programmation": {
+    "qui": "le conseil d'administration de TD SYNNEX, via la déclaration annoncée avec les résultats du quatrième trimestre fiscal 2026",
+    "engagement": "communiqué du 17 décembre 2026 fixant la publication des résultats au 7 janvier 2027 avant l'ouverture du NYSE, matériels vers 7h00 ET ; la déclaration du dividende trimestriel accompagne traditionnellement ce communiqué (précédent du 8 janvier 2026)"
+   }
+  }
+ ]
+}
