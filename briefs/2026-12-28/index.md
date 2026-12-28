@@ -1,0 +1,18 @@
+# Briefs du 2026-12-28
+
+- [tensions-au-bangladesh-face-a-l-eventualite-d-un-retour-de-s](tensions-au-bangladesh-face-a-l-eventualite-d-un-retour-de-s.md) (gemini/gemini-flash-latest)
+- [execution-au-japon-d-un-condamne-pour-un-massacre-en-centre](execution-au-japon-d-un-condamne-pour-un-massacre-en-centre.md) (mistral/mistral-small-latest)
+- [l-afghanistan-reste-engage-dans-les-negociations-de-paix-ave](l-afghanistan-reste-engage-dans-les-negociations-de-paix-ave.md) (mistral/mistral-small-latest)
+- [execution-de-deux-condamnes-a-mort-au-japon-dont-un-meurtrie](execution-de-deux-condamnes-a-mort-au-japon-dont-un-meurtrie.md) (mistral/mistral-small-latest)
+- [trump-ne-bloque-pas-une-loi-sur-les-exportations-de-puces-d](trump-ne-bloque-pas-une-loi-sur-les-exportations-de-puces-d.md) (mistral/mistral-small-latest)
+- [trump-refuse-de-signer-un-projet-de-loi-sur-les-puces-electr](trump-refuse-de-signer-un-projet-de-loi-sur-les-puces-electr.md) (mistral/mistral-small-latest)
+- [l-eff-denonce-l-extension-de-la-surveillance-de-masse-et-ses](l-eff-denonce-l-extension-de-la-surveillance-de-masse-et-ses.md) (mistral/mistral-small-latest)
+- [l-armee-teste-un-reseau-de-donnees-unifiant-ciblage-et-situa](l-armee-teste-un-reseau-de-donnees-unifiant-ciblage-et-situa.md) (mistral/mistral-small-latest)
+- [attaque-de-missiles-sur-kiev-apres-une-treve-de-noel](attaque-de-missiles-sur-kiev-apres-une-treve-de-noel.md) (mistral/mistral-small-latest)
+- [en-serbie-l-ia-au-service-de-la-contestation-democratique-fa](en-serbie-l-ia-au-service-de-la-contestation-democratique-fa.md) (mistral/mistral-small-latest)
+- [marco-rubio-exclut-une-intervention-militaire-a-cuba](marco-rubio-exclut-une-intervention-militaire-a-cuba.md) (mistral/mistral-small-latest)
+- [royaume-uni-zones-anti-drones-renforcees-et-integration-des](royaume-uni-zones-anti-drones-renforcees-et-integration-des.md) (mistral/mistral-small-latest)
+- [l-embargo-americain-sur-le-carburant-aggrave-la-crise-sanita](l-embargo-americain-sur-le-carburant-aggrave-la-crise-sanita.md) (mistral/mistral-small-latest)
+- [trump-ne-signe-pas-mais-laisse-entrer-en-vigueur-une-loi-res](trump-ne-signe-pas-mais-laisse-entrer-en-vigueur-une-loi-res.md) (mistral/mistral-small-latest)
+- [violences-au-bangladesh-avant-le-retour-prevu-de-sheikh-hasi](violences-au-bangladesh-avant-le-retour-prevu-de-sheikh-hasi.md) (mistral/mistral-small-latest)
+- [trump-menace-d-interdire-les-transferts-d-argent-vers-la-som](trump-menace-d-interdire-les-transferts-d-argent-vers-la-som.md) (mistral/mistral-small-latest)
