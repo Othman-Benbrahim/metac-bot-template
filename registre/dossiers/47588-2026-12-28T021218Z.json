@@ -1,0 +1,266 @@
+{
+ "candidats": [
+  "CTR@5",
+  "INC@5",
+  "HIE@5",
+  "TRC@5",
+  "CTR@10",
+  "INC@10",
+  "TRC@10",
+  "PER@10"
+ ],
+ "contre_candidate": [
+  "HIE@5",
+  "PER@10"
+ ],
+ "mots": [
+  {
+   "carte": "CTR",
+   "strate": 5,
+   "intensite": "F",
+   "fait": "L'avis aux médias M26-097 du 22 décembre 2026 fixe la conférence de presse de l'essai de remplissage Artemis III au jeudi 7 janvier 2027 à 13 h EST, avec participation en personne au KSC Press Site et à distance, et précise que l'horaire du roulage et de l'essai peut changer si des préparations techniques ou la météo l'exigent.",
+   "objet": "calendrier de la conférence de presse de l'essai de remplissage Artemis III",
+   "source": "NASA, avis aux médias M26-097 (2026-12-22) ; AirPro News (2026-12-24)",
+   "source_url": "https://nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "L'avis lui-même réserve la possibilité d'un décalage : « The time of rollout and the tanking test is subject to change, if additional time is needed for technical preparations or weather. »",
+   "portee": "marginale",
+   "test": "double",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "un avis officiel de la NASA et un article de presse spécialisé qui le relaie en citant les participants et l'horaire : deux producteurs distincts, le second ne se contentant pas de recopier le premier"
+   },
+   "passage": [
+    {
+     "localisation": "avis M26-097, rubrique Thursday, Jan. 7",
+     "relation": "soutient",
+     "extrait": "1 p.m.: Artemis III short stack tanking test news conference"
+    },
+    {
+     "localisation": "avis M26-097, rubrique Thursday, Jan. 7, fin",
+     "relation": "soutient",
+     "extrait": "Media previously credentialed for tanking test activities are invited to NASA Kennedy’s Press Site for this event."
+    },
+    {
+     "localisation": "AirPro News, 2e paragraphe",
+     "relation": "soutient",
+     "extrait": "A news conference follows at 1 p.m. on Thursday, January 7, 2027"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une échéance de calendrier fixée par un avis officiel retire aux acteurs la liberté de placer la conférence à une autre date sans la déplacer explicitement",
+    "support": {
+     "type": "texte",
+     "reference": "NASA Media Advisory M26-097, « NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage »",
+     "disponible_le": "2026-12-22"
+    },
+    "attendu": "la conférence se tient à la date fixée, ou son déplacement est annoncé explicitement",
+    "contredirait": "une conférence tenue à une autre date sans annonce de report, ou remplacée par une simple mise à jour écrite"
+   },
+   "option": {
+    "acteur": "NASA (bureau des communications, programme Artemis, KSC)",
+    "avant": "date de conférence non encore arrêtée publiquement",
+    "apres": "date du 7 janvier 2027 à 13 h EST engagée publiquement, tout changement devant être annoncé"
+   },
+   "a6": "CTR@5 : HIE → (l'avis liste des participants sans montrer de chaîne de validation ni d'arbitrage) ; INC → (la réserve « subject to change » est générique, aucun dispositif de report ni scénario concurrent tenu n'est observé) ; POL → (aucun tiers ni deux camps nommés dans la situation) ; SEU → (aucun franchissement irréversible observé) ; TRC → (le rappel des fuites d'Artemis I/II motive une refonte, il n'oriente pas les conduites présentes)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "La NASA a-t-elle publié, entre le 28 décembre 2026 et le 7 janvier 2027, une mise à jour du blog Artemis ou de la page NASA Live annonçant le report, l'annulation ou le remplacement par une simple mise à jour écrite de la conférence de presse du 7 janvier 2027 ?",
+   "si_oui": "indetermine",
+   "si_non": "CTR@5",
+   "resolution": "entrées datées du blog Artemis (https://www.nasa.gov/blogs/artemis/) et de la page NASA Live (https://www.nasa.gov/live) entre le 2026-12-28 et le 2027-01-07",
+   "justification": {
+    "oui": "un report ou une annulation annoncés explicitement réaliseraient le contredirait de la garantie et retireraient l'engagement de date",
+    "non": "l'absence de report ou d'annulation publiée laisse l'échéance du 7 janvier 2027 active, ce qui est l'attendu de la contrainte"
+   },
+   "statut": "ouverte"
+  },
+  {
+   "question": "La conférence de presse a-t-elle effectivement commencé le 7 janvier 2027 (heure de l'Est), à quelque heure que ce soit, selon le blog Artemis ou NASA Live ?",
+   "si_oui": "CTR@5",
+   "si_non": "indetermine",
+   "resolution": "compte rendu ou diffusion listée sur https://www.nasa.gov/blogs/artemis/ et https://www.nasa.gov/live le 2027-01-07",
+   "justification": {
+    "oui": "un début de briefing le 7 janvier 2027, quel que soit le contenu rapporté (résultats, scrub ou point d'étape), satisfait la définition de résolution",
+    "non": "l'absence de briefing ce jour-là ne désigne aucune carte de l'état"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "INC@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "HIE@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@5": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "PER@10": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "INC@5": "non_cherchee",
+  "HIE@5": "non_cherchee",
+  "TRC@5": "non_cherchee",
+  "CTR@10": "non_cherchee",
+  "INC@10": "non_cherchee",
+  "TRC@10": "non_cherchee",
+  "PER@10": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "[2026-12-28 | 11 jours] CONTRAINTE@5[F]",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "NASA Artemis III short-stack rollout tanking test schedule update December 2026 January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@5",
+    "INC@5"
+   ],
+   "requete": "NASA Artemis III tanking test weather technical delay probability January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@5"
+   ],
+   "requete": "NASA Artemis III short-stack rollout delayed scrubbed December 28 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@5"
+   ],
+   "requete": "NASA Artemis III quick disconnect leak hydrogen tanking test risk December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@5",
+    "HIE@5"
+   ],
+   "requete": "NASA Artemis program manager statements schedule confidence tanking test January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@5"
+   ],
+   "requete": "NASA Artemis III tanking test completed successfully on first attempt January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "NASA Artemis III news conference participants Jeremy Parsons Nate Rychlik January 7 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "HIE@5",
+    "TRC@5"
+   ],
+   "requete": "NASA Artemis III briefing rescheduled after Artemis I Artemis II precedent",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "HIE@5"
+   ],
+   "requete": "NASA cancels Artemis III tanking test news conference January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "SLS core stage cryogenic propellant loading 733000 gallons quick disconnect test January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@10",
+    "INC@10"
+   ],
+   "requete": "SLS tanking test terminal count T-30 seconds ground launch sequencer handover January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@10"
+   ],
+   "requete": "SLS short stack tanking test scrub liquid hydrogen leak January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@5 persiste",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "OUI si un briefing de presse NASA sur la campagne de tanking test Artemis III short-stack commence le 7 janvier 2027 (heure de l'Est), qu'il rapporte des résultats, un scrub, un report ou une mise à jour ; NON s'il est reporté à une autre date, annulé, ou remplacé par un simple billet de blog, communiqué ou vidéo.",
+   "source_resolution": {
+    "emetteur": "NASA (blog Artemis et listings NASA Live)",
+    "document": "https://www.nasa.gov/blogs/artemis/ et https://www.nasa.gov/live",
+    "regle_ambiguite": "Tout début de briefing le 7 janvier 2027 (heure de l'Est) compte, quelle que soit l'heure ou l'issue rapportée ; un briefing tenu un autre jour, même le 8 janvier, ne compte pas."
+   },
+   "vue_exterieure": {
+    "frequence": 0.5,
+    "classe_de_reference": "briefings de presse NASA tenus à la date prévue pour une campagne de test de remplissage (tanking test / wet dress rehearsal) d'un étage ou d'un stack SLS, annoncés par un avis aux médias NASA",
+    "source": "avis aux médias NASA (media advisories), blog Artemis (https://www.nasa.gov/blogs/artemis/) et listings NASA Live (https://www.nasa.gov/live)",
+    "periode": "2022-2027",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue voisine n'est fournie, et le registre historique nommé (avis aux médias NASA) ne permet pas de compter d'autres campagnes de tanking test SLS/Artemis sur 2022-2027 au-delà des deux identifiées ; une classe plus large (tous les briefings NASA post-test) mélangerait des événements hors critère.",
+    "ecart_critere": "La classe compte les briefings tenus à leur date prévue pour toute campagne de test de remplissage SLS/Artemis (y compris ceux rapportant un scrub ou un report), ce qui correspond au critère de résolution ; elle est simplement plus large que le seul événement Artemis III du 7 janvier 2027."
+   },
+   "programmation": {
+    "qui": "NASA (bureau des communications et programme Artemis, Centre spatial Kennedy)",
+    "engagement": "Avis aux médias du 22 décembre 2026 (mis à jour le 23 décembre) fixant la conférence de presse au 7 janvier 2027 à 13 h EST, avec participation en personne au KSC Press Site et à distance ; corroboré par SpacePolicyOnline et Orbital Wire."
+   }
+  }
+ ],
+ "_reparations": [
+  "rejet ajouté pour INC@5 (candidate sans motif)",
+  "rejet ajouté pour HIE@5 (candidate sans motif)",
+  "rejet ajouté pour TRC@5 (candidate sans motif)",
+  "rejet ajouté pour CTR@10 (candidate sans motif)",
+  "rejet ajouté pour INC@10 (candidate sans motif)",
+  "rejet ajouté pour TRC@10 (candidate sans motif)",
+  "rejet ajouté pour PER@10 (candidate sans motif)"
+ ]
+}

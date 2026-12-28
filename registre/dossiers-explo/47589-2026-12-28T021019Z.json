@@ -1,0 +1,180 @@
+{
+ "candidats": [
+  "CRO@6",
+  "CTR@6",
+  "EME@6",
+  "PRO@6"
+ ],
+ "contre_candidate": [
+  "PRO@6"
+ ],
+ "mots": [
+  {
+   "carte": "CRO",
+   "strate": 6,
+   "intensite": "f",
+   "fait": "L'IPP de la zone euro en glissement annuel s'accélère de 11,2 % en septembre à 13,1 % en octobre 2026, plus haut depuis février 2023, porté par l'énergie (+36,7 % en annuel) ; la hausse mensuelle ralentit de 2,6 % à 1,7 %.",
+   "objet": "taux annuel de l'IPP zone euro, total industrie, marché intérieur",
+   "source": "Eurostat, euro-indicateur « Industrial producer prices up by 1.7% in both the euro area and the EU » (2026-12-03) ; Trading Economics, « Eurozone Producer Price Inflation Exceeds Forecasts » (2026-12-03)",
+   "source_url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/4-03122026-ap",
+   "date_consultation": "2026-12-28",
+   "classe_source": "contemporain",
+   "contre_observation": "La hausse mensuelle décélère (2,6 % en septembre, 1,7 % en octobre) et les prix du pétrole Brent chutent de 12 % en novembre sur octobre ; la série pourrait plafonner sous 13,3 %.",
+   "portee": "marginale",
+   "test": "cerceau",
+   "corroboration": "independantes",
+   "independance": {
+    "critere": "producteur",
+    "motif": "Eurostat publie la série officielle ; Trading Economics reprend la publication Eurostat et ajoute les attentes de marché — deux producteurs distincts, le second ne crée pas la donnée"
+   },
+   "passage": [
+    {
+     "localisation": "[1] tableau mensuel, ligne Total industry, colonne Oct-26",
+     "relation": "soutient",
+     "extrait": "Total industry | 0.2 | -0.3 | 1.7 | 1.9 | 2.6 | 1.7"
+    },
+    {
+     "localisation": "[6] Trading Economics, 2026-12-03",
+     "relation": "soutient",
+     "extrait": "producer price inflation accelerated sharply to 13.1%, surpassing market expectations of 12.6%"
+    }
+   ],
+   "garantie": {
+    "mecanisme": "une grandeur (prix à la production) augmente à un taux qui dépend de son niveau, ici porté par la composante énergie",
+    "support": {
+     "type": "donnee",
+     "reference": "Eurostat, sts_inppd_m, zone euro, total industrie, taux de variation annuel, mai-octobre 2026",
+     "disponible_le": "2026-12-03"
+    },
+    "attendu": "une série datée d'une même source dont l'accroissement suit le niveau atteint, jusqu'à une limite",
+    "contredirait": "une hausse ponctuelle ou à taux indépendant du niveau"
+   },
+   "option": {
+    "acteur": "Eurostat / analystes de marché",
+    "avant": "anticiper un IPP annuel de 12,6 % en octobre",
+    "apres": "réviser la trajectoire à 13,1 % et projeter 13,0 % en fin de trimestre"
+   },
+   "a6": "CROISSANCE@6 : ÉMERGENCE → (la hausse de prix est une grandeur mesurée, non une régularité apparue sans prescripteur) ; PROPORTION → (les faits donnent des taux de variation, pas un ratio entre grandeurs) ; TRANSFORMATION → (aucune entité conservée qui change de forme n'est observée)"
+  }
+ ],
+ "liaisons": [],
+ "questions": [
+  {
+   "question": "Le taux annuel de l'IPP de la zone euro publié le 7 janvier 2027 pour novembre 2026 dépasse-t-il 13,3 % ?",
+   "si_oui": "CRO@6",
+   "si_non": "indetermine",
+   "resolution": "Eurostat, euro-indicateur « Industrial producer prices, domestic market », 7 janvier 2027 à 11:00 CET, ou à défaut sts_inppd_m, zone euro, total industrie, variation sur un an",
+   "justification": {
+    "oui": "un taux supérieur à 13,3 % prolonge l'accélération mesurée (11,2 % → 13,1 %) au-delà du pic de février 2023, confirmant la poursuite de la croissance du taux",
+    "non": "un taux inférieur ou égal à 13,3 % signale un plafonnement de la série, sans désigner une autre carte"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "CTR@6": "[non_cherchee] [non_cherchee] [non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "EME@6": "[non_cherchee] [non_cherchee] [non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "PRO@6": "[non_cherchee] [non_cherchee] [non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "[2026-12-28 | 10 jours] CROISSANCE@6[f]",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "euro area industrial producer prices monthly change October November 2026 energy intermediate goods",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "euro area PPI November 2026 national data Germany France Italy Spain energy prices",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "euro area producer price inflation consensus expectations November 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "CTR@6"
+   ],
+   "requete": "euro area PPI annual rate momentum versus base effect November 2025 monthly change",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@6",
+    "EME@6"
+   ],
+   "requete": "euro area PPI October 2026 13.1 percent versus market expectations 12.6 percent",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "euro area PPI energy component weight versus non-energy components November 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@6"
+   ],
+   "requete": "euro area producer prices monthly decline November 2026 oil price fall",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Germany France Italy producer prices November 2026 monthly change below October",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "presence",
+   "temporalite": "generique",
+   "resolution": "OUI si la première estimation Eurostat du taux annuel PPI zone euro, industrie totale, marché intérieur, pour novembre 2026, publiée le 7 janvier 2027, est strictement supérieure à 13,3 %.",
+   "source_resolution": {
+    "emetteur": "Eurostat (office statistique de l'Union européenne)",
+    "document": "communiqué euro-indicateurs « Industrial producer prices, domestic market » du 7 janvier 2027 à 11:00 CET, et à défaut série sts_inppd_m (zone euro, industrie totale, variation sur un an)",
+    "regle_ambiguite": "La première valeur publiée fait foi ; les révisions ultérieures n'affectent pas la résolution ; un retard de publication ne change pas la valeur ; l'agrégat zone euro est retenu, pas l'UE ni les États membres."
+   },
+   "vue_exterieure": {
+    "frequence": 0.5,
+    "classe_de_reference": "fenêtres de même durée (10 jours) au cours desquelles l'inflation annuelle des prix à la production industrielle de la zone euro (marché intérieur, industrie totale) a progressé d'au moins le rapport seuil / dernière valeur connue, soit 13,3 % / 13,1 % ≈ +1,5 % en points de pourcentage",
+    "source": "Eurostat, communiqués euro-indicateurs « Industrial producer prices » et série sts_inppd_m (zone euro, industrie totale, marché intérieur, taux annuel), via [R1] et [R2]",
+    "periode": "2026-2026",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune question résolue d'apparence voisine n'est fournie, et aucun registre historique notoire ne recense les fenêtres de progression du PPI zone euro ; la seule base honnête est la série mensuelle Eurostat citée en [R1]/[R2].",
+    "ecart_critere": "La classe compte des fenêtres où le taux annuel PPI progresse d'au moins +1,5 pt, alors que le critère de résolution porte sur le niveau absolu du taux annuel de novembre 2026 (> 13,3 %), qui est un seuil nouveau jamais atteint auparavant (maximum historique 13,1 % en octobre 2026) ; la fréquence de progression est donc un proxy de dynamique, pas une fréquence de dépassement de niveau."
+   }
+  }
+ ]
+}

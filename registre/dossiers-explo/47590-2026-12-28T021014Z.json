@@ -1,0 +1,180 @@
+{
+ "candidats": [
+  "PER@6",
+  "CTR@6",
+  "INC@6",
+  "TRC@6"
+ ],
+ "contre_candidate": [
+  "INC@6"
+ ],
+ "mots": [],
+ "liaisons": [
+  "PER@6 appui CTR@6"
+ ],
+ "preuves_liaisons": [
+  "Le calendrier de publication hebdomadaire du DOL (jeudi 08:30 ET, release du 7 janvier 2027 pour la semaine se terminant le 2 janvier 2027) est le même mécanisme calendaire qui entretient le retour annuel de la phase de janvier des claims : la périodicité et l'échéance de publication se soutiennent "
+ ],
+ "questions": [
+  {
+   "question": "La release advance du 7 janvier 2027 pour la semaine se terminant le 2 janvier 2027 publie-t-elle un chiffre strictement supérieur à 182 500 claims ?",
+   "si_oui": "PER@6",
+   "si_non": "indetermine",
+   "resolution": "premier paragraphe de la release UI Weekly Claims du DOL du 7 janvier 2027 (https://www.dol.gov/ui/data.pdf), chiffre advance seasonally adjusted",
+   "justification": {
+    "oui": "un chiffre supérieur au seuil confirme que la phase de janvier du cycle saisonnier s'est bien matérialisée dans la valeur publiée",
+    "non": "un chiffre inférieur ou égal au seuil ne désigne aucune autre carte de l'état et laisse la lecture indéterminée"
+   },
+   "statut": "ouverte"
+  }
+ ],
+ "rejets": {
+  "INC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "PER@6": "[non_classe] fait daté après la date d'information (2027-01-02) et absent des résultats : retiré",
+  "CTR@6": "[non_classe] fait daté après la date d'information (2027-01-02) et absent des résultats : retiré"
+ },
+ "etat": "",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@6"
+   ],
+   "requete": "weekly initial claims seasonally adjusted values week ending January 2 2015-2026 DOL",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@6",
+    "CTR@6"
+   ],
+   "requete": "New Year week initial claims seasonal factor versus holiday processing distortion DOL",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PER@6"
+   ],
+   "requete": "initial claims week ending January 2 below 182500 historical cases",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "DOL seasonal adjustment factors initial claims first week January published",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "INC@6"
+   ],
+   "requete": "initial claims forecast uncertainty New Year week seasonal adjustment versus state advance data",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "initial claims seasonal adjustment not binding week ending January 2",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "initial claims advance figure revisions week ending January 2 DOL",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "TRC@6"
+   ],
+   "requete": "initial claims path dependence low-hire low-fire versus seasonal calendar effect",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "initial claims week ending January 2 predictable from state-level advance figures",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "initial claims 52-week history seasonal factors DOL release December 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@6",
+    "PER@6"
+   ],
+   "requete": "initial claims historical path versus weekly periodicity January 2027",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "initial claims week ending January 2 independent of prior weeks history",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "PÉRIODICITÉ@6 persiste",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "OUI si la valeur hebdomadaire ICSA (en milliers) dépasse strictement 182,5 ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "U.S. Department of Labor, Employment and Training Administration",
+    "document": "Unemployment Insurance Claims news release (advance seasonally adjusted initial claims), https://www.dol.gov/ui/data.pdf, publié le jeudi 7 janvier 2027 à 08:30 ET",
+    "regle_ambiguite": "La valeur advance de la première publication pour la semaine se terminant le 2 janvier 2027 fait foi ; toute révision ultérieure est ignorée ; à défaut de publication, recours à des sources crédibles."
+   },
+   "vue_exterieure": {
+    "frequence": 0.9903846153846154,
+    "classe_de_reference": "fenêtres de 10 jours où la valeur hebdomadaire ICSA dépasse 182,5 milliers de demandes",
+    "source": "FRED (ALFRED, millésime) — ICSA (https://fred.stlouisfed.org/series/ICSA)",
+    "periode": "2026-2026",
+    "disponible_le": "2026-12-19",
+    "classe_alternative": null,
+    "motif_sans_alternative": "compte calculé sur une seule série du catalogue ; pas de seconde classe",
+    "ecart_critere": "identique : ICSA est la série hebdomadaire des initial claims saisonnalisés du DOL/ETA, en milliers ; seule nuance, FRED peut publier la valeur révisée plutôt que la valeur advance du premier jeudi, ce qui ne change pas la grandeur mesurée."
+   },
+   "programmation": {
+    "qui": "U.S. Department of Labor, Employment and Training Administration (calendrier hebdomadaire des UI Weekly Claims)",
+    "engagement": "Calendrier de publication publié (jeudi 08:30 ET, décalé les semaines de jour férié fédéral) ; la release pour la semaine se terminant le 2 janvier 2027 est fixée au jeudi 7 janvier 2027."
+   }
+  }
+ ]
+}
