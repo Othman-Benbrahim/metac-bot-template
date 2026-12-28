@@ -88,8 +88,8 @@ BA,gouvernement,Jure Pelivan,Q16513879,1992-03-03,1992-11-10
 BA,gouvernement,Mile Akmadžić,Q23008485,1992-11-10,1993-10-25
 BA,gouvernement,Haris Silajdžić,Q57381,1993-10-25,1996-01-30
 BA,gouvernement,Hasan Muratović,Q4808284,1996-01-30,1997-01-03
-BA,gouvernement,Boro Bosić,Q23014904,1997-01-03,1999-02-03
 BA,gouvernement,Haris Silajdžić,Q57381,1997-01-03,1999-02-03
+BA,gouvernement,Boro Bosić,Q23014904,1997-01-03,1999-02-03
 BA,gouvernement,Haris Silajdžić,Q57381,1999-02-03,2000-06-06
 BA,gouvernement,Svetozar Mihajlović,Q23682424,1999-02-03,2000-06-06
 BA,gouvernement,Spasoje Tuševljak,Q20640948,2000-06-06,2000-10-18
@@ -270,8 +270,8 @@ CR,gouvernement,Carlos Alvarado Quesada,Q26996246,2018-05-08,2022-05-08
 CR,gouvernement,Rodrigo Chaves,Q98017689,2022-05-08,2026-05-08
 CR,gouvernement,Laura Fernández Delgado,Q114705150,2026-05-08,
 CU,etat,Raúl Castro,Q46809,2008-02-24,2018-04-19
-CU,etat,Miguel Díaz-Canel,Q1932603,2018-04-19,
-CU,gouvernement,Miguel Díaz-Canel,Q1932603,2018-04-19,2019-10-10
+CU,etat,Q1932603,Q1932603,2018-04-19,
+CU,gouvernement,Q1932603,Q1932603,2018-04-19,2019-10-10
 CU,gouvernement,Manuel Marrero Cruz,Q79358625,2019-12-21,
 CV,etat,Antonio Mascarenhas Monteiro,Q336265,1991-03-22,2001-03-22
 CV,etat,Pedro Pires,Q107431,2001-03-22,2011-09-09
@@ -418,8 +418,8 @@ GA,gouvernement,Raymond Ndong Sima,Q57856,2023-09-07,
 GB,etat,Charles III,Q43274,2022-09-08,
 GB,gouvernement,John Major,Q9559,1990-11-28,1997-05-02
 GB,gouvernement,Tony Blair,Q9545,1997-05-02,2007-06-27
-GB,gouvernement,Q10648,Q10648,2007-06-27,2010-05-11
-GB,gouvernement,Q192,Q192,2010-05-11,2016-07-12
+GB,gouvernement,Gordon Brown,Q10648,2007-06-27,2010-05-11
+GB,gouvernement,David Cameron,Q192,2010-05-11,2016-07-12
 GB,gouvernement,Theresa May,Q264766,2016-07-13,2019-07-24
 GB,gouvernement,Boris Johnson,Q180589,2019-07-24,2022-09-06
 GB,gouvernement,Q272201,Q272201,2022-09-06,2022-10-25
@@ -586,7 +586,7 @@ IQ,etat,Barham Salih,Q808173,2018-10-02,2022-10-17
 IQ,etat,Nizar Amidi,Q115579547,2022-10-17,
 IQ,gouvernement,Mustafa Al-Kadhimi,Q85317569,2020-05-07,2022-10-27
 IQ,gouvernement,Muhammad Shia' al-Sudani,Q3700793,2022-10-27,
-IR,etat,Mojtaba Khamenei is dead,Q2919350,2026-03-08,
+IR,etat,Mojtaba Khamenei,Q2919350,2026-03-08,
 IR,gouvernement,Mohammad Khatami,Q180795,1997-08-03,2005-08-03
 IR,gouvernement,Mahmoud Ahmadinejad,Q34448,2005-08-03,2013-08-03
 IR,gouvernement,Hassan Rouhani,Q348144,2013-08-03,2021-08-03
@@ -1226,8 +1226,8 @@ SL,gouvernement,Jacob Jusu Saffa,Q107067181,2021-01-01,2023-01-01
 SL,gouvernement,David Sengeh,Q23728768,2023-01-01,
 SM,etat,Gianfranco Terenzi,Q878336,2014-10-01,2015-04-01
 SM,etat,Guerrino Zanotti,Q18119638,2014-10-01,2015-04-01
-SM,etat,Mimma Zavoli,Q28968159,2017-04-01,2017-10-01
 SM,etat,Vanessa D'Ambrosio,Q28968160,2017-04-01,2017-10-01
+SM,etat,Mimma Zavoli,Q28968159,2017-04-01,2017-10-01
 SM,etat,Enrico Carattoni,Q40112930,2017-10-01,2018-04-01
 SM,etat,Matteo Fiorini,Q885363,2017-10-01,2018-04-01
 SM,etat,Nicola Selva,Q37817514,2019-04-01,2019-09-30
@@ -1236,8 +1236,8 @@ SM,etat,Alessandro Mancini,Q888508,2020-04-01,2020-10-01
 SM,etat,Grazia Zafferani,Q87974161,2020-04-01,2020-10-01
 SM,etat,Mirko Dolcini,Q99485737,2020-10-01,2021-01-01
 SM,etat,Alessandro Cardelli,Q3609898,2020-10-01,2021-01-01
-SM,etat,Alessandro Scarano,Q117197974,2023-04-01,2023-10-01
 SM,etat,Adele Tonnini,Q117199896,2023-04-01,2023-10-01
+SM,etat,Alessandro Scarano,Q117197974,2023-04-01,2023-10-01
 SM,etat,Milena Gasperoni,Q125102936,2024-04-01,2024-09-30
 SM,etat,Alessandro Rossi,Q82919,2024-04-01,2024-09-30
 SM,etat,Francesca Civerchia,Q130390817,2024-10-01,
