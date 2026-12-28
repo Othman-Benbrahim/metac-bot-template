@@ -1,0 +1,170 @@
+{
+ "candidats": [
+  "CRO@1",
+  "CTR@1",
+  "TRC@1",
+  "INC@1",
+  "PER@11",
+  "CTR@11",
+  "TRC@11"
+ ],
+ "contre_candidate": [
+  "INC@1",
+  "PER@11"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CRO@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "PER@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@11": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@1"
+   ],
+   "requete": "South Tyrol snow depth accumulation late December 2026 January 2027 avalanche danger evolution",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@1",
+    "CTR@1"
+   ],
+   "requete": "South Tyrol avalanche danger level 3 regions count after snowfall versus after warm föhn periods January",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@1"
+   ],
+   "requete": "South Tyrol avalanche danger decrease warm föhn rain January level 2 regions",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@1"
+   ],
+   "requete": "South Tyrol persistent weak layers avalanche problem January 2027 bulletin",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@1",
+    "TRC@1"
+   ],
+   "requete": "South Tyrol avalanche danger level 3 driven by new snow versus persistent weak layers January",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@1"
+   ],
+   "requete": "South Tyrol avalanche danger level 1 or 2 calm stable snowpack January",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@1"
+   ],
+   "requete": "South Tyrol avalanche season 2025/26 2024/25 days level 3 level 4 statistics",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@1",
+    "INC@1"
+   ],
+   "requete": "South Tyrol avalanche danger level 3 frequency January versus forecast uncertainty",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@1"
+   ],
+   "requete": "South Tyrol avalanche bulletin forecast accuracy 12 days ahead January",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@11"
+   ],
+   "requete": "South Tyrol avalanche danger level 3 seasonal cycle January climatology",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@11",
+    "CTR@11"
+   ],
+   "requete": "South Tyrol January avalanche danger level 3 climatological frequency versus storm-driven episodes",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PER@11"
+   ],
+   "requete": "South Tyrol January avalanche danger level 2 typical calm winter days",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@1 apparait",
+   "semantique": "presence",
+   "temporalite": "programmee",
+   "resolution": "OUI si le bulletin avalanche.report valide pour le 9 janvier 2027 (édition du 8 janvier 2027 à 17 h CET) attribue un niveau maximal ≥ 3 à plus de 15 micro-régions IT-32-BZ ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "avalanche.report (plateforme d'information sur les avalanches du Tyrol du Sud / Euregio)",
+    "document": "https://avalanche.report/simple/2027-01-09/IT-32-BZ_en.html et https://static.avalanche.report/bulletins/2027-01-09/IT-32-BZ.json (CAAMLv6), édition publiée le 2027-01-08 à 17 h CET",
+    "regle_ambiguite": "Prendre le niveau maximal par micro-région toutes tranches d'altitude et périodes confondues ; une mise à jour matinale du 9 janvier ne modifie pas la résolution ; si l'édition du 8 janvier 17 h est indisponible, utiliser la première édition récupérable du bulletin du 9 janvier ; absence de bulletin = annulation."
+   },
+   "vue_exterieure": {
+    "frequence": 0.5,
+    "classe_de_reference": "micro-régions d'avalanche du Tyrol du Sud (regionID commençant par IT-32-BZ) dont le niveau de danger maximal dans le bulletin quotidien est 3, 4 ou 5",
+    "source": "bulletins avalanche.report IT-32-BZ (CAAMLv6) et pages simples avalanche.report/simple/AAAA-MM-JJ/IT-32-BZ_en.html",
+    "periode": "2026-2027",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune autre classe de référence n'est définie ; les questions résolues [M1]-[M3] portent sur des événements météorologiques/sismiques sans rapport avec le comptage de micro-régions d'avalanche.",
+    "ecart_critere": "identique : la classe compte les micro-régions IT-32-BZ dont le niveau maximal est ≥ 3 dans le bulletin quotidien, exactement le critère de résolution (seuil > 15)."
+   },
+   "programmation": {
+    "qui": "avalanche.report (services d'alerte de la province de Bolzano) publie l'édition de 17h00 CET le 8 janvier 2027, valable pour le 9 janvier 2027",
+    "engagement": "calendrier de publication quotidien à 17h00 CET documenté dans le handbook ; la date de validité du bulletin est fixée d'avance"
+   }
+  }
+ ]
+}
