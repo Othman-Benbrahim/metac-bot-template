@@ -1,0 +1,163 @@
+{
+ "candidats": [
+  "INC@6",
+  "CTR@6",
+  "EME@6",
+  "TRC@6"
+ ],
+ "contre_candidate": [
+  "TRC@6"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "INC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "EME@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "dispersion des prévisions publiées pour le rapport emploi BLS décembre 2026 et intervalle de confiance ±130k sur la variation mensuelle",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6",
+    "CTR@6"
+   ],
+   "requete": "écart entre prévisions professionnelles (+25k à +125k) et contraintes de capacité du marché du travail (embauches faibles, licenciements faibles) pour décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "signaux contradictoires sur l'emploi US fin 2026 : demandes hebdomadaires au plus bas vs cyberattaques sur 17 États et révisions négatives de septembre-octobre",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "contraintes actives sur l'embauche aux États-Unis fin 2026 : taux Fed 4,00-4,25 %, inflation core PCE 3,4 %, heures travaillées 34,4",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6",
+    "EME@6"
+   ],
+   "requete": "rôle des contraintes macro (taux, inflation) vs dynamique sectorielle auto-organisée (santé +17k, manufacturing +13k) dans le print de décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "contraintes qui poussent à la baisse (transport -13k, retail -6k, finance -5k) contre celles qui soutiennent l'emploi (santé, manufacturing) en décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "régularité collective du marché du travail US fin 2026 : moyenne 12 mois +67k, moyenne 3 mois +47k, taux de chômage 4,0 %",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@6",
+    "TRC@6"
+   ],
+   "requete": "régularité émergente du marché du travail vs dépendance au chemin des révisions (septembre +60k→+3k, octobre +165k→+144k) pour le print de décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@6"
+   ],
+   "requete": "signaux d'émergence d'un régime de faible embauche durable vs rebond ponctuel de l'emploi en décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "dépendance au chemin des révisions BLS 2026 et effet sur la première estimation de décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@6",
+    "INC@6"
+   ],
+   "requete": "part de la mémoire des révisions vs incertitude du bruit d'échantillonnage (±130k) dans le print de décembre 2026",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "révisions négatives répétées en 2026 (septembre, octobre) contre stabilité des demandes hebdomadaires au plus bas",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si la première estimation BLS de décembre 2026 (Employment Situation du 8 janvier 2027) indique un changement de l'emploi total non agricole saisonnalisé strictement supérieur à +57,5 milliers.",
+   "source_resolution": {
+    "emetteur": "U.S. Bureau of Labor Statistics",
+    "document": "Employment Situation news release du 8 janvier 2027 (Table B-1, Total nonfarm, over-the-month change, saisonnalisé)",
+    "regle_ambiguite": "utiliser le chiffre du texte de synthèse ; à défaut, la variation 'Total nonfarm' de la Table B-1 ; une correction BLS avant résolution s'applique ; les révisions ultérieures et re-benchmarkings n'affectent pas la résolution"
+   },
+   "vue_exterieure": {
+    "frequence": 0.782608695652174,
+    "classe_de_reference": "premières estimations mensuelles de la variation de l'emploi total non agricole (total nonfarm payrolls) publiées par le BLS, classées selon qu'elles sont strictement supérieures à 57,5 milliers d'emplois ou non",
+    "source": "BLS CES0000000001 (1-Month Net Change, saisonnalisé) via data.bls.gov et Macrosights, complété par econtally.com/jobs pour 2015",
+    "periode": "2015-2026",
+    "disponible_le": "2026-12-28",
+    "classe_alternative": {
+     "frequence": 0.75,
+     "classe_de_reference": "mois dont la première estimation du changement d'emploi total non agricole dépasse 50 milliers dans les régimes de faible embauche (moyenne 3 mois < 60k)",
+     "source": "[R2] Richmond Fed / econlib (contexte de faible embauche)",
+     "pourquoi_ecartee": "seuil différent (50k vs 57,5k) et régime conditionnel non quantifié précisément dans les extraits ; moins directement aligné sur le critère de résolution"
+    },
+    "ecart_critere": "identique : la classe compte les premières estimations mensuelles du changement d'emploi total non agricole (CES saisonnalisé) strictement supérieures à 57,5 milliers, exactement le critère de résolution ; seule limite : couverture partielle 2015 et 2026 seulement"
+   }
+  }
+ ]
+}

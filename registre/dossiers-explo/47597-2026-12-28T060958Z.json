@@ -1,0 +1,167 @@
+{
+ "candidats": [
+  "CRO@4",
+  "EME@4",
+  "TRC@4",
+  "CTR@4",
+  "CRO@13",
+  "EME@13",
+  "CTR@13",
+  "INC@13"
+ ],
+ "contre_candidate": [
+  "CTR@4",
+  "INC@13"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CRO@4": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "EME@4": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@4": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@4": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CRO@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "EME@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@13": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@4"
+   ],
+   "requete": "ONS LGB share trend 2019-2024 cohort replacement young adults identification",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CRO@4",
+    "EME@4"
+   ],
+   "requete": "LGB identification increase driven by cohort replacement versus social acceptance change APS",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CRO@4"
+   ],
+   "requete": "ONS sexual orientation 2024 LGB share fell 3.8 to 3.7 sampling variability",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "EME@4"
+   ],
+   "requete": "younger cohorts higher LGB identification UK APS age 16-24 25-34",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "EME@4",
+    "TRC@4"
+   ],
+   "requete": "LGB identification rise due to generational norm change versus path dependence survey design",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "EME@4"
+   ],
+   "requete": "ONS caution sexual orientation estimates change small sample volatility",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@4"
+   ],
+   "requete": "ONS sexual orientation series revisions earlier years 2017 2.0 to 2.1",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@4",
+    "CTR@4"
+   ],
+   "requete": "APS response rate decline effect on sexual orientation estimates bias",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@4"
+   ],
+   "requete": "ONS sexual orientation estimates revised across releases methodology change",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@4"
+   ],
+   "requete": "APS sample size 2025 184000 individuals May June 2026 operational issue responses",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CRO@13"
+   ],
+   "requete": "UK LGB population share demographic cohort replacement projection 2025",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@13"
+   ],
+   "requete": "ONS APS quality update September 2026 reduced sample size collection changes",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@4 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "generique",
+   "resolution": "OUI si la valeur publiée par l'ONS dans « Sexual orientation, UK: 2025 » le 7 janvier 2027 pour la part LGB des 16 ans et plus au Royaume-Uni est strictement supérieure à 3,75 % (arrondie à une décimale, donc 3,8 % ou plus).",
+   "source_resolution": {
+    "emetteur": "Office for National Statistics (ONS)",
+    "document": "Sexual orientation, UK: 2025, bulletin statistique publié le 7 janvier 2027 (https://www.ons.gov.uk/releases/sexualorientationuk2025)",
+    "regle_ambiguite": "Valeur publiée à une décimale ; si « gay ou lesbienne » et « bisexuel » sont publiés séparément sans total LGB, faire la somme ; figure inférieure à 2,0 % résolue à 2,0 et supérieure à 5,0 % résolue à 5,0 ; première publication faisant foi, révisions ultérieures ignorées ; absence d'estimation pour 2025 = annulation."
+   },
+   "vue_exterieure": {
+    "frequence": 0.5,
+    "classe_de_reference": "fenêtres de même durée (10 jours) sur lesquelles la part de la population britannique âgée de 16 ans et plus identifiée comme LGB par l'ONS progresse d'au moins le rapport seuil / dernière valeur connue, soit 3,75 % / 3,7 % ≈ +1,4 % en relatif (et symétriquement à la baisse)",
+    "source": "ONS, série annuelle « Sexual orientation, UK » (APS), estimations de la part LGB chez les 16 ans et plus, 2017-2024",
+    "periode": "2017-2024",
+    "disponible_le": "2025-12-09",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune classe alternative honnête n'est disponible : la série ONS ne publie qu'une valeur annuelle par an, sans décomposition infra-annuelle, et aucune question résolue comparable n'existe dans l'historique fourni.",
+    "ecart_critere": "La classe compte des fenêtres de 10 jours où la variation relative atteint +1,4 %, alors que le critère de résolution porte sur le niveau absolu de la part LGB en 2025 (> 3,75 %). La classe mesure donc la dynamique de la série, pas le franchissement d'un niveau ; elle est utilisée conformément à la règle de série en croissance."
+   }
+  }
+ ]
+}
