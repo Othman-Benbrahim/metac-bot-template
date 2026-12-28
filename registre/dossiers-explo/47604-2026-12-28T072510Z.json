@@ -1,0 +1,159 @@
+{
+ "candidats": [
+  "PER@6",
+  "CTR@6",
+  "TRC@6",
+  "INC@6"
+ ],
+ "contre_candidate": [
+  "INC@6"
+ ],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "PER@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "INC@6": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "",
+ "disponible_le": "2026-12-28",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "PER@6"
+   ],
+   "requete": "Challenger December job cuts 2022-2025 monthly totals seasonality",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "PER@6"
+   ],
+   "requete": "Challenger December job cuts versus November percentage decline 2022-2025",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "PER@6"
+   ],
+   "requete": "Challenger December job cuts above 43,500 in any year 2022-2025",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Challenger December 2026 announced layoffs Boeing iQor Foster Farms Spotify Allstate Qualcomm",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Challenger December 2026 announced job cuts total versus threshold 43,500",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "CTR@6"
+   ],
+   "requete": "Challenger December 2026 layoff announcements below 43,500",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "Challenger 2026 monthly job cuts January through November totals",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "Challenger November 2026 75,321 job cuts momentum versus December seasonality",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "TRC@6"
+   ],
+   "requete": "Challenger 2026 job cuts year-to-date 692,510 versus 2025",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Challenger December 2026 report release January 7 2027 forecast uncertainty",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Challenger December 2026 job cuts estimate range analysts",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  },
+  {
+   "famille": "contradiction",
+   "cartes": [
+    "INC@6"
+   ],
+   "requete": "Challenger December 2026 report delayed or not published",
+   "executee": true,
+   "date_execution": "2026-12-28"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@6 apparait",
+   "semantique": "au-moins-une-fois",
+   "temporalite": "programmee",
+   "resolution": "OUI si le total mensuel de licenciements de décembre 2026 publié par Challenger, Gray & Christmas (chiffre du rapport PDF) est strictement supérieur à 43,5 milliers ; NON sinon.",
+   "source_resolution": {
+    "emetteur": "Challenger, Gray & Christmas, Inc.",
+    "document": "Challenger Report — December 2026 (PDF lié depuis https://www.challengergray.com/blog/), chiffre du premier paragraphe / tableau mois par mois",
+    "regle_ambiguite": "Le chiffre tel que publié en premier fait foi ; en cas d'écart entre le billet de blog et le PDF, le PDF prévaut ; si le rapport n'est pas publié, la question est annulée."
+   },
+   "vue_exterieure": {
+    "frequence": 0.25,
+    "classe_de_reference": "mois de décembre où le total mensuel de licenciements annoncés par Challenger, Gray & Christmas dépasse 43,5 milliers",
+    "source": "Challenger, Gray & Christmas — rapports mensuels de décembre (séries des totaux mensuels), via [R1], [R2], [R3]",
+    "periode": "2022-2025",
+    "disponible_le": "2026-01-08",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune autre classe honnête : les questions résolues [M1] et [M2] portent sur des événements sans rapport (transits maritimes, rencontres à la frontière) et sont trop peu nombreuses ; un registre historique antérieur à 2022 n'est pas fourni de façon vérifiable dans les sources.",
+    "ecart_critere": "identique : la classe compte exactement le critère de résolution (total mensuel de décembre de Challenger > 43,5 milliers), sur les seuls rapports de décembre disponibles dans la période 2022-2025."
+   },
+   "programmation": {
+    "qui": "Challenger, Gray & Christmas (calendrier de publication 2027)",
+    "engagement": "Calendrier publié listant le rapport de décembre 2026 pour le jeudi 7 janvier 2027 à 5h30 ET"
+   }
+  }
+ ]
+}
