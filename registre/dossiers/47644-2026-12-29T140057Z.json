@@ -1,0 +1,81 @@
+{
+ "candidats": [
+  "INC@2",
+  "POL@2"
+ ],
+ "contre_candidate": [],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "INC@2": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@2": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "INC@2": "non_cherchee",
+  "POL@2": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-29",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "INC@2"
+   ],
+   "requete": "frequency of unpredictable outcomes in English cup matches involving teams with high injury uncertainty",
+   "executee": true,
+   "date_execution": "2026-12-29"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@2"
+   ],
+   "requete": "cases where rivalry polarity (local derby) influenced cup match results in England",
+   "executee": true,
+   "date_execution": "2026-12-29"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "INC@2",
+    "POL@2"
+   ],
+   "requete": "compare upset rates in cup derbies with high injury uncertainty versus low injury uncertainty",
+   "executee": true,
+   "date_execution": "2026-12-29"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "CONTRAINTE@2 apparait",
+   "semantique": "presence",
+   "temporalite": "generique",
+   "resolution": "Sunderland avance si le résultat officiel du match montre qu’il a gagné (réglementaire, prolongations ou tirs au but).",
+   "source_resolution": {
+    "emetteur": "BBC Sport",
+    "document": "FA Cup scores & fixtures page for January 2027 (https://www.bbc.co.uk/sport/football/fa-cup/scores-fixtures/2027-01)",
+    "regle_ambiguite": "Le résultat affiché inclut les prolongations et la séance de tirs au but; le vainqueur indiqué est celui qui progresse au tour suivant."
+   },
+   "vue_exterieure": {
+    "frequence": 0.8333333333333334,
+    "classe_de_reference": "matches de coupe où l'équipe de niveau inférieur a battu l'équipe de niveau supérieur en huitième de finale (troisième tour) de la FA Cup",
+    "source": "registre officiel des résultats de la FA Cup (BBC Sport, The FA archives) 2000‑2025",
+    "periode": "2000-2025",
+    "disponible_le": "2026-12-29",
+    "classe_alternative": null,
+    "motif_sans_alternative": "Aucune classe alternative fiable n’a pu être construite : aucune autre définition ne correspond exactement au critère de résolution (victoire d’une équipe inférieure au troisième tour).",
+    "ecart_critere": "identique : la classe de référence compte exactement les cas d’une victoire d’une équipe de niveau inférieur au troisième tour, comme requis pour la résolution."
+   }
+  }
+ ],
+ "_reparations": [
+  "recherche retirée (cartes hors des candidates) : « number of FA Cup third‑round matches whe »",
+  "recherche retirée (cartes hors des candidates) : « difference in match outcomes when squad  »",
+  "recherche retirée (cartes hors des candidates) : « instances where a team overcame severe i »",
+  "rejet ajouté pour INC@2 (candidate sans motif)",
+  "rejet ajouté pour POL@2 (candidate sans motif)"
+ ]
+}
