@@ -1,10 +1,10 @@
 {
- "calcule_le": "2026-12-28",
+ "calcule_le": "2026-12-29",
  "fenetre_etalon": [
-  "2026-06-29",
-  "2026-12-28"
+  "2026-06-30",
+  "2026-12-29"
  ],
- "questions_fenetre": 762,
+ "questions_fenetre": 759,
  "sondes": {
   "relations": {
    "actif": true,
@@ -27,7 +27,7 @@
     "k": 0.9,
     "lues": 13,
     "perte_base": 0.6897,
-    "perte_k": 0.5974
+    "perte_k": 0.597
    },
    "log_e": 0.0,
    "resolues": 0
@@ -35,12 +35,12 @@
   "phase": {
    "actif": true,
    "plafond": 0.05,
-   "k": -1.7,
+   "k": -1.2,
    "etalon": {
-    "k": -1.7,
-    "lues": 28,
-    "perte_base": 0.4988,
-    "perte_k": 0.4834
+    "k": -1.2,
+    "lues": 26,
+    "perte_base": 0.5115,
+    "perte_k": 0.5046
    },
    "log_e": 0.0,
    "resolues": 0

@@ -1,11 +1,11 @@
 {
- "genere_le": "2026-12-28",
- "questions_ouvertes": 104,
+ "genere_le": "2026-12-29",
+ "questions_ouvertes": 135,
  "etats": {
-  "aucune": 89,
-  "servie": 2,
-  "reconnue depuis la prévision": 11,
-  "reconnue sans servir": 2
+  "aucune": 116,
+  "servie": 3,
+  "reconnue depuis la prévision": 9,
+  "reconnue sans servir": 7
  },
  "reconnues_sans_servir": [
   {
@@ -29,6 +29,61 @@
    "prevue_le": "2026-12-25",
    "version_bot": "0.10.411",
    "url": "https://www.metaculus.com/questions/47255"
+  },
+  {
+   "question_id": "47600",
+   "titre": "How many sixes will be hit across the two BBL|16 matches on 7–8 January 2027 (Stars v Sixers at the MCG, Heat v Scorchers at the Gabba)?",
+   "type": "numerique",
+   "briques": [
+    "comptage"
+   ],
+   "prevue_le": "2026-12-28",
+   "version_bot": "0.10.411",
+   "url": "https://www.metaculus.com/questions/47355"
+  },
+  {
+   "question_id": "47604",
+   "titre": "How many job cuts will Challenger report for December 2026 (in thousands)?",
+   "type": "numerique",
+   "briques": [
+    "comptage"
+   ],
+   "prevue_le": "2026-12-28",
+   "version_bot": "0.10.411",
+   "url": "https://www.metaculus.com/questions/47359"
+  },
+  {
+   "question_id": "47607",
+   "titre": "How many cumulative influenza-associated pediatric deaths will CDC report for the 2026-27 season in its Week 52 FluView report (data week ending January 2, 2027)?",
+   "type": "numerique",
+   "briques": [
+    "comptage"
+   ],
+   "prevue_le": "2026-12-28",
+   "version_bot": "0.10.411",
+   "url": "https://www.metaculus.com/questions/47362"
+  },
+  {
+   "question_id": "47615",
+   "titre": "How many South Tyrol avalanche micro-regions will be rated danger level 3 or higher for 9 January 2027?",
+   "type": "numerique",
+   "briques": [
+    "comptage"
+   ],
+   "prevue_le": "2026-12-28",
+   "version_bot": "0.10.411",
+   "url": "https://www.metaculus.com/questions/47370"
+  },
+  {
+   "question_id": "47620",
+   "titre": "How many separate Saudi-led coalition interception announcements will Saudi Arabia's SPA publish dated 7 or 8 January 2027?",
+   "type": "numerique",
+   "briques": [
+    "comptage"
+   ],
+   "prevue_le": "2026-12-28",
+   "version_bot": "0.10.411",
+   "url": "https://www.metaculus.com/questions/47375"
   }
  ],
  "reconnues_depuis_la_prevision": [
@@ -110,17 +165,6 @@
    "url": "https://www.metaculus.com/questions/46275"
   },
   {
-   "question_id": "47078",
-   "titre": "How many distinct critical CVEs will Epoch AI report as published in the December 8–21, 2026 time period?",
-   "type": "numerique",
-   "briques": [
-    "comptage"
-   ],
-   "prevue_le": "2026-12-05",
-   "version_bot": "0.10.411",
-   "url": "https://www.metaculus.com/questions/46820"
-  },
-  {
    "question_id": "47082",
    "titre": "How many Falcon 9 or Falcon Heavy orbital launches will SpaceX have in the second half of December 2026?",
    "type": "choix_multiple",
@@ -130,17 +174,6 @@
    "prevue_le": "2026-12-07",
    "version_bot": "0.10.411",
    "url": "https://www.metaculus.com/questions/46824"
-  },
-  {
-   "question_id": "47184",
-   "titre": "How many regions in England will have Cold-Health Alerts on December 28, 2026?",
-   "type": "numerique",
-   "briques": [
-    "comptage"
-   ],
-   "prevue_le": "2026-12-13",
-   "version_bot": "0.10.411",
-   "url": "https://www.metaculus.com/questions/46930"
   },
   {
    "question_id": "47202",
@@ -158,7 +191,7 @@
   {
    "type": "binaire",
    "forme": "autre",
-   "questions": 15,
+   "questions": 20,
    "compartiments": {
     "sciences-techniques:recherche": 2,
     "calendriers-echeances:elections": 1,
@@ -172,32 +205,32 @@
   },
   {
    "type": "numerique",
-   "forme": "prix ou rendement",
-   "questions": 14,
-   "compartiments": {
-    "crises-bancaires:seuils_de_prix": 9,
-    "crises-bancaires:marches": 8,
-    "economie-entreprises:finance_entreprise": 8
-   },
-   "exemples": [
-    "What will Moderna's closing stock price be on December 31, 2026?",
-    "What will be the Italian 10Y Bond Yield on December 30, 2026?",
-    "What first round vote share will Radomir Saičić win in the 2026 Serbian presidential election?"
-   ]
-  },
-  {
-   "type": "numerique",
    "forme": "autre",
-   "questions": 9,
+   "questions": 16,
    "compartiments": {
     "dirigeants-elus:executifs": 2,
     "politique-americaine:executif": 2,
-    "crises-bancaires:marches": 2
+    "economie-entreprises:conjoncture": 2
    },
    "exemples": [
     "What will net outlays by the US government be in millions of dollars in FY 2028?",
     "What will be Donald Trump's net approval on December 31, 2026?",
     "What will the average new forecasters per day be on this question before this question closes?"
+   ]
+  },
+  {
+   "type": "numerique",
+   "forme": "prix ou rendement",
+   "questions": 16,
+   "compartiments": {
+    "crises-bancaires:marches": 9,
+    "economie-entreprises:finance_entreprise": 9,
+    "crises-bancaires:seuils_de_prix": 9
+   },
+   "exemples": [
+    "What will Moderna's closing stock price be on December 31, 2026?",
+    "What will be the Italian 10Y Bond Yield on December 30, 2026?",
+    "What first round vote share will Radomir Saičić win in the 2026 Serbian presidential election?"
    ]
   },
   {
@@ -218,7 +251,7 @@
   {
    "type": "choix_multiple",
    "forme": "autre",
-   "questions": 5,
+   "questions": 7,
    "compartiments": {
     "environnement-dechets:eaux_usees": 1,
     "epidemies:agent": 1,
@@ -228,6 +261,51 @@
     "What will be the nationwide wastewater detection category of rotavirus on January 1, 2027?",
     "Which epidemiological week will be the onset week for the flu in HHS Region 7 in 2026-27?",
     "Which epidemiological week will be the onset week for the flu in HHS Region 5 in 2026-27?"
+   ]
+  },
+  {
+   "type": "numerique",
+   "forme": "publication ou annonce",
+   "questions": 7,
+   "compartiments": {
+    "sciences-techniques:sorties_modeles": 2,
+    "inflation-mondiale:prix_conso": 1,
+    "inflation-mondiale:statistiques": 1
+   },
+   "exemples": [
+    "What will Turkey's annual core CPI inflation (special CPI aggregate indicator C) be for December 2026, as published by TURKSTAT?",
+    "What will South Korea's Manufacturing Average Capacity Utilization Rate be for November 2026, as first published by the Ministry of Data and Statistics?",
+    "What labour force participation rate for Saudi nationals will GASTAT report for Q3 2026?"
+   ]
+  },
+  {
+   "type": "binaire",
+   "forme": "publication ou annonce",
+   "questions": 5,
+   "compartiments": {
+    "dirigeants-elus:executifs": 1,
+    "sciences-techniques:sorties_modeles": 1,
+    "economie-entreprises:entreprises": 1
+   },
+   "exemples": [
+    "Will the Ukraine President official website report in December 2026 the release of at least 1,000 Ukrainian captives from Russia?",
+    "Will AMD announce a Zen 6 desktop Ryzen processor before January 6, 2027?",
+    "Will Nvidia announce a GeForce RTX 50 SUPER desktop graphics card before January 7, 2027?"
+   ]
+  },
+  {
+   "type": "numerique",
+   "forme": "économie, indicateur",
+   "questions": 5,
+   "compartiments": {
+    "economie-entreprises:conjoncture": 2,
+    "inflation-mondiale:salaires": 2,
+    "calendriers-echeances:banques_centrales": 1
+   },
+   "exemples": [
+    "What will the average interest rate on the US federal government's total debt be at the end of these fiscal years? (FY 2028 (ending Sep 30, 2028))",
+    "What will be the average US 30-year Fixed-Rate Mortgage on December 31, 2026?",
+    "What will be the weekly overall influenza hospital admission rate in England for week commencing December 21, 2026?"
    ]
   },
   {
@@ -262,36 +340,6 @@
   },
   {
    "type": "binaire",
-   "forme": "publication ou annonce",
-   "questions": 4,
-   "compartiments": {
-    "dirigeants-elus:executifs": 1,
-    "sciences-techniques:sorties_modeles": 1,
-    "economie-entreprises:entreprises": 1
-   },
-   "exemples": [
-    "Will the Ukraine President official website report in December 2026 the release of at least 1,000 Ukrainian captives from Russia?",
-    "Will AMD announce a Zen 6 desktop Ryzen processor before January 6, 2027?",
-    "Will Nvidia announce a GeForce RTX 50 SUPER desktop graphics card before January 7, 2027?"
-   ]
-  },
-  {
-   "type": "numerique",
-   "forme": "économie, indicateur",
-   "questions": 4,
-   "compartiments": {
-    "calendriers-echeances:banques_centrales": 1,
-    "inflation-mondiale:banques_centrales": 1,
-    "politique-americaine:reserve_federale": 1
-   },
-   "exemples": [
-    "What will the average interest rate on the US federal government's total debt be at the end of these fiscal years? (FY 2028 (ending Sep 30, 2028))",
-    "What will be the average US 30-year Fixed-Rate Mortgage on December 31, 2026?",
-    "What will be the weekly overall influenza hospital admission rate in England for week commencing December 21, 2026?"
-   ]
-  },
-  {
-   "type": "binaire",
    "forme": "IA, technologie",
    "questions": 3,
    "compartiments": {
@@ -321,18 +369,17 @@
    ]
   },
   {
-   "type": "numerique",
-   "forme": "publication ou annonce",
-   "questions": 3,
+   "type": "choix_multiple",
+   "forme": "sport",
+   "questions": 2,
    "compartiments": {
-    "inflation-mondiale:prix_conso": 1,
-    "inflation-mondiale:statistiques": 1,
-    "economie-entreprises:industrie_manufacturiere": 1
+    "competitions-culture:calendrier": 1,
+    "competitions-culture:classements_force": 1,
+    "competitions-culture:forme": 1
    },
    "exemples": [
-    "What will Turkey's annual core CPI inflation (special CPI aggregate indicator C) be for December 2026, as published by TURKSTAT?",
-    "What will South Korea's Manufacturing Average Capacity Utilization Rate be for November 2026, as first published by the Ministry of Data and Statistics?",
-    "What labour force participation rate for Saudi nationals will GASTAT report for Q3 2026?"
+    "Who will be ranked first in the Men's FIS Alpine Ski World Cup standings at the end of 2026?",
+    "Wolves v Everton, FA Cup third round (8 January 2027): what will the result be at the end of 90 minutes?"
    ]
   },
   {
@@ -347,6 +394,20 @@
    "exemples": [
     "Which AI lab will have the top-scoring model on the Arena \"Creative Writing\" leaderboard on January 1, 2027?",
     "Which lab's model will rank #1 on the LMArena (arena.ai) Text leaderboard (overall, default view) on January 5, 2027?"
+   ]
+  },
+  {
+   "type": "numerique",
+   "forme": "élection, vote, sondage",
+   "questions": 2,
+   "compartiments": {
+    "calendriers-echeances:elections": 2,
+    "dirigeants-elus:mandats_succession": 2,
+    "politique-interieure:dirigeants": 1
+   },
+   "exemples": [
+    "What will voter turnout be in the first round of Serbia’s December 2026 presidential election?",
+    "On January 7, 2027, what percentage will Rasmussen Reports' daily presidential tracking poll show approving of President Trump's job performance?"
    ]
   },
   {
@@ -380,6 +441,18 @@
    "compartiments": {},
    "exemples": [
     "Will a Met Office snow or ice warning be in force anywhere in the UK on New Year’s Day 2027?"
+   ]
+  },
+  {
+   "type": "binaire",
+   "forme": "économie, indicateur",
+   "questions": 1,
+   "compartiments": {
+    "economie-entreprises:conjoncture": 1,
+    "inflation-mondiale:salaires": 1
+   },
+   "exemples": [
+    "In November 2026, will Estonia's unemployment rate be higher than France's?"
    ]
   },
   {
@@ -422,19 +495,6 @@
    ]
   },
   {
-   "type": "choix_multiple",
-   "forme": "sport",
-   "questions": 1,
-   "compartiments": {
-    "competitions-culture:calendrier": 1,
-    "competitions-culture:classements_force": 1,
-    "competitions-culture:forme": 1
-   },
-   "exemples": [
-    "Who will be ranked first in the Men's FIS Alpine Ski World Cup standings at the end of 2026?"
-   ]
-  },
-  {
    "type": "numerique",
    "forme": "IA, technologie",
    "questions": 1,
@@ -460,25 +520,34 @@
    ]
   },
   {
-   "type": "numerique",
-   "forme": "élection, vote, sondage",
-   "questions": 1,
-   "compartiments": {
-    "calendriers-echeances:elections": 1,
-    "dirigeants-elus:mandats_succession": 1,
-    "politique-interieure:dirigeants": 1
-   },
-   "exemples": [
-    "What will voter turnout be in the first round of Serbia’s December 2026 presidential election?"
-   ]
-  },
-  {
    "type": "choix_multiple",
    "forme": "loi, justice, régulation",
    "questions": 1,
    "compartiments": {},
    "exemples": [
     "What term of imprisonment will Bay County Circuit Judge Shonna Young Gay impose on Charles Edd Caulk Jr. on January 8, 2027?"
+   ]
+  },
+  {
+   "type": "choix_multiple",
+   "forme": "publication ou annonce",
+   "questions": 1,
+   "compartiments": {},
+   "exemples": [
+    "Which HHS region will report the highest influenza hospital admission rate in the first FluView weekly report published on or after January 7, 2027?"
+   ]
+  },
+  {
+   "type": "choix_multiple",
+   "forme": "prix ou rendement",
+   "questions": 1,
+   "compartiments": {
+    "crises-bancaires:seuils_de_prix": 1,
+    "energie-mondiale:decisions": 1,
+    "energie-mondiale:prix": 1
+   },
+   "exemples": [
+    "Which range will managed-money net positioning in NYMEX WTI crude oil futures fall into in the CFTC Commitments of Traders report released January 8, 2027?"
    ]
   }
  ],
