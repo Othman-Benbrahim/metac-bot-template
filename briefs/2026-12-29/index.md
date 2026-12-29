@@ -1,0 +1,18 @@
+# Briefs du 2026-12-29
+
+- [australie-du-sud-alerte-maximale-aux-feux-de-brousse](australie-du-sud-alerte-maximale-aux-feux-de-brousse.md) (mistral/mistral-small-latest)
+- [l-acceleration-de-l-autonomie-chinoise-dans-les-semi-conduct](l-acceleration-de-l-autonomie-chinoise-dans-les-semi-conduct.md) (gemini/gemini-flash-latest)
+- [poutine-accuse-de-negligence-des-responsables-locaux-apres-u](poutine-accuse-de-negligence-des-responsables-locaux-apres-u.md) (mistral/mistral-small-latest)
+- [reactions-latino-americaines-divisees-apres-le-bombardement](reactions-latino-americaines-divisees-apres-le-bombardement.md) (mistral/mistral-small-latest)
+- [la-cour-supreme-pakistanaise-encadre-la-preuve-numerique-fac](la-cour-supreme-pakistanaise-encadre-la-preuve-numerique-fac.md) (gemini/gemini-flash-latest)
+- [manifestation-massive-a-la-havane-contre-une-attaque-america](manifestation-massive-a-la-havane-contre-une-attaque-america.md) (mistral/mistral-small-latest)
+- [nigeria-incertitude-sur-la-candidature-d-atiku-abubakar-a-3](nigeria-incertitude-sur-la-candidature-d-atiku-abubakar-a-3.md) (mistral/mistral-small-latest)
+- [des-frappes-americaines-sur-cuba-pourraient-retarder-les-liv](des-frappes-americaines-sur-cuba-pourraient-retarder-les-liv.md) (mistral/mistral-small-latest)
+- [trois-eliminations-ou-captures-de-chefs-criminels-en-2026-im](trois-eliminations-ou-captures-de-chefs-criminels-en-2026-im.md) (mistral/mistral-small-latest)
+- [leff-plaide-pour-une-ia-encadree-par-le-public-et-les-droits](leff-plaide-pour-une-ia-encadree-par-le-public-et-les-droits.md) (mistral/mistral-small-latest)
+- [etats-unis-lancent-des-frappes-militaires-contre-cuba](etats-unis-lancent-des-frappes-militaires-contre-cuba.md) (mistral/mistral-small-latest)
+- [les-etats-unis-de-trump-isoles-apres-des-frappes-sur-cuba](les-etats-unis-de-trump-isoles-apres-des-frappes-sur-cuba.md) (mistral/mistral-small-latest)
+- [les-frappes-americaines-contre-cuba-objectifs-et-reactions](les-frappes-americaines-contre-cuba-objectifs-et-reactions.md) (mistral/mistral-small-latest)
+- [ruee-d-entreprises-non-technologiques-chinoises-vers-les-cen](ruee-d-entreprises-non-technologiques-chinoises-vers-les-cen.md) (gemini/gemini-flash-latest)
+- [trump-accuse-cuba-de-financer-les-manifestations-de-black-li](trump-accuse-cuba-de-financer-les-manifestations-de-black-li.md) (mistral/mistral-small-latest)
+- [reactions-mondiales-aux-frappes-americaines-sur-cuba](reactions-mondiales-aux-frappes-americaines-sur-cuba.md) (mistral/mistral-small-latest)

@@ -1,156 +1,190 @@
 {
- "jour": "2026-12-27",
+ "jour": "2026-12-28",
  "gdelt_lu": true,
  "alertes": [
   {
    "guerre": "russie_ukraine",
-   "jour": "2026-12-27",
+   "jour": "2026-12-28",
    "sources": {
     "puits": {
-     "n": 55
+     "n": 34
     }
    },
    "statut": "a_verifier",
    "modele": "mistral/mistral-small-latest",
    "titres": [
     {
-     "titre": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-     "lien": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
-     "source": "bbc.co.uk",
-     "jour": "2026-12-25",
-     "classe": "treve_declaree"
-    },
-    {
-     "titre": "Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
-     "lien": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/",
-     "source": "kyivindependent.com",
-     "jour": "2026-12-25",
+     "titre": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
+     "lien": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+     "source": "nytimes.com",
+     "jour": "2026-12-26",
      "classe": "treve_refusee_ou_rompue"
     },
     {
-     "titre": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-     "lien": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning",
+     "titre": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+     "lien": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
      "source": "aljazeera.com",
-     "jour": "2026-12-25",
+     "jour": "2026-12-26",
+     "classe": "treve_refusee_ou_rompue"
+    },
+    {
+     "titre": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+     "lien": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+     "source": "theguardian.com",
+     "jour": "2026-12-26",
+     "classe": "treve_refusee_ou_rompue"
+    },
+    {
+     "titre": "Kyiv attacked by missiles as Christmas ceasefire ends",
+     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends",
+     "source": "aljazeera.com",
+     "jour": "2026-12-26",
+     "classe": "treve_refusee_ou_rompue"
+    },
+    {
+     "titre": "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
+     "lien": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
+     "source": "scmp.com",
+     "jour": "2026-12-26",
+     "classe": "treve_refusee_ou_rompue"
+    },
+    {
+     "titre": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
+     "lien": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
+     "source": "meduza.io",
+     "jour": "2026-12-26",
+     "classe": "treve_refusee_ou_rompue"
+    },
+    {
+     "titre": "One Killed as Kyiv Hit by Missiles After Christmas Ceasefire",
+     "lien": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620",
+     "source": "themoscowtimes.com",
+     "jour": "2026-12-26",
+     "classe": "treve_refusee_ou_rompue"
+    },
+    {
+     "titre": "Russian missiles target Kyiv after Christmas truce ends",
+     "lien": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
+     "source": "thehindu.com",
+     "jour": "2026-12-26",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "Latest ceasefire between Russia, Ukraine broadly held, Russian military says",
+     "lien": "https://tass.com/defense/2241523",
+     "source": "tass.com",
+     "jour": "2026-12-26",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "Russian forces strictly observed ceasefire regime on December 24-26 — top brass",
+     "lien": "https://tass.com/defense/2241503",
+     "source": "tass.com",
+     "jour": "2026-12-26",
+     "classe": "treve_refusee_ou_rompue"
+    },
+    {
+     "titre": "Russia strikes Ukrainian military targets with high precision weapons as ceasefire expires",
+     "lien": "https://tass.com/defense/2241477",
+     "source": "tass.com",
+     "jour": "2026-12-26",
      "classe": "treve_proposee_ou_negociee"
     },
     {
-     "titre": "Russia says ceasefire holding as both sides report thousands of violations",
-     "lien": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
-     "source": "aljazeera.com",
-     "jour": "2026-12-25",
-     "classe": "treve_refusee_ou_rompue"
-    },
-    {
-     "titre": "Russian drone attack injures at least 3 in Kherson Oblast despite ceasefire, officials say",
-     "lien": "https://kyivindependent.com/russian-drone-attack-injures-at-least-3-in-kherson-oblast-despite-ceasefire-officials-say/",
-     "source": "kyivindependent.com",
-     "jour": "2026-12-25",
-     "classe": "treve_refusee_ou_rompue"
-    },
-    {
-     "titre": "The Christmas ceasefire enters its second day. Russia and Ukraine accuse each other of minor violations, but there have been no large-scale strikes.",
-     "lien": "https://meduza.io/en/feature/2026/12/25/the-christmas-ceasefire-enters-its-second-day-russia-and-ukraine-accuse-each-other-of-violations-but-there-have-been-no-large-scale-strikes",
-     "source": "meduza.io",
-     "jour": "2026-12-25",
-     "classe": "treve_declaree"
-    },
-    {
-     "titre": "Russia Accuses Ukraine of 3,210 Ceasefire Violations",
-     "lien": "https://www.themoscowtimes.com/2026/12/25/russia-accuses-ukraine-of-3-210-ceasefire-violations-a812613",
-     "source": "themoscowtimes.com",
-     "jour": "2026-12-25",
-     "classe": "treve_refusee_ou_rompue"
-    },
-    {
-     "titre": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-     "lien": "https://www.thehindu.com/news/international/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article71856294.ece",
-     "source": "thehindu.com",
-     "jour": "2026-12-25",
-     "classe": "treve_refusee_ou_rompue"
-    },
-    {
-     "titre": "Russian troops liberate four communities in Ukraine operation over week before ceasefire",
-     "lien": "https://tass.com/politics/2241233",
-     "source": "tass.com",
-     "jour": "2026-12-25",
-     "classe": "sans_rapport"
-    },
-    {
-     "titre": "Russian forces strictly observe Christmas ceasefire — top brass",
-     "lien": "https://tass.com/politics/2241219",
-     "source": "tass.com",
-     "jour": "2026-12-25",
-     "classe": "treve_declaree"
-    },
-    {
-     "titre": "Kremlin comments on ceasefire between Russia, Ukraine, cooperation in Arctic",
-     "lien": "https://tass.com/politics/2241139",
-     "source": "tass.com",
-     "jour": "2026-12-25",
-     "classe": "treve_refusee_ou_rompue"
-    },
-    {
-     "titre": "Moscow hopes Kiev’s ceasefire violations will not affect deals — Kremlin spokesman",
-     "lien": "https://tass.com/politics/2241105",
-     "source": "tass.com",
-     "jour": "2026-12-25",
-     "classe": "treve_declaree"
-    },
-    {
-     "titre": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-     "lien": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+     "titre": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+     "lien": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "jour": "2026-12-25",
+     "jour": "2026-12-26",
      "classe": "treve_refusee_ou_rompue"
     },
     {
-     "titre": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-     "lien": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-     "source": "theguardian.com",
-     "jour": "2026-12-25",
+     "titre": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+     "lien": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+     "source": "nytimes.com",
+     "jour": "2026-12-26",
      "classe": "treve_refusee_ou_rompue"
     },
     {
-     "titre": "2 killed in Ukraine by Russian attack amid disputed Christmas truce",
-     "lien": "https://globalnews.ca/news/12206918/russia-ukraine-attack-christmas/",
+     "titre": "Ukraine’s Christmas ceasefire ends with missiles and drones",
+     "lien": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/",
+     "source": "washingtonpost.com",
+     "jour": "2026-12-26",
+     "classe": "treve_refusee_ou_rompue"
+    },
+    {
+     "titre": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+     "lien": "https://globalnews.ca/news/12207240/russia-ukraine-christmas-truce-ends/",
      "source": "globalnews.ca",
-     "jour": "2026-12-25",
+     "jour": "2026-12-26",
      "classe": "treve_refusee_ou_rompue"
     },
     {
-     "titre": "Kyiv, Moscow trade blame over ceasefire violations",
-     "lien": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+     "titre": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+     "lien": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
      "source": "france24.com",
-     "jour": "2026-12-25",
-     "classe": "sans_rapport"
+     "jour": "2026-12-26",
+     "classe": "treve_refusee_ou_rompue"
     },
     {
-     "titre": "Guerre en Ukraine : quelles sont les violations de la trêve de Noël dénoncées par Moscou et Kiev ?",
-     "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-quelles-sont-les-violations-de-la-treve-de-noel-denoncees-par-moscou-et-kiev_8344262.html#xtor=RSS-3-[lestitres]",
+     "titre": "Ukraine: Several Russian strikes reported after Christmas truce ends",
+     "lien": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
+     "source": "france24.com",
+     "jour": "2026-12-26",
+     "classe": "treve_refusee_ou_rompue"
+    },
+    {
+     "titre": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
+     "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
      "source": "franceinfo.fr",
-     "jour": "2026-12-25",
-     "classe": "treve_declaree"
+     "jour": "2026-12-26",
+     "classe": "treve_refusee_ou_rompue"
     },
     {
-     "titre": "Ukraine: Christmas ceasefire largely holding despite minor violations",
-     "lien": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
-     "source": "dw.com",
-     "jour": "2026-12-25",
-     "classe": "treve_declaree"
+     "titre": "Russia resumes strikes on Ukraine’s military infrastructure after truce",
+     "lien": "https://rt-english.com/russia/650598-ukraine-strikes-kiev-ceasfire/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+     "source": "rt-english.com",
+     "jour": "2026-12-26",
+     "classe": "treve_refusee_ou_rompue"
+    }
+   ]
+  },
+  {
+   "guerre": "israel_hamas",
+   "jour": "2026-12-28",
+   "sources": {
+    "puits": {
+     "n": 3
+    }
+   },
+   "statut": "a_verifier",
+   "modele": "mistral/mistral-small-latest",
+   "titres": [
+    {
+     "titre": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2",
+     "source": "aljazeera.com",
+     "jour": "2026-12-27",
+     "classe": "treve_refusee_ou_rompue"
     },
     {
-     "titre": "Ukraine and Russia say Christmas truce holds despite violations",
-     "lien": "https://www.thejournal.ie/ukraine-russia-christmas-truce-7268946-Dec2026/",
-     "source": "thejournal.ie",
-     "jour": "2026-12-25",
+     "titre": "Despite of ceasefire, Israel kills four Palestinians in Gaza",
+     "lien": "https://www.nation.com.pk/27-Dec-2026/despite-ceasefire-israel-kills-four-palestinians-gaza",
+     "source": "nation.com.pk",
+     "jour": "2026-12-26",
+     "classe": "treve_refusee_ou_rompue"
+    },
+    {
+     "titre": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+     "lien": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+     "source": "theguardian.com",
+     "jour": "2026-12-28",
      "classe": "treve_declaree"
     }
    ]
   },
   {
    "guerre": "israel_iran",
-   "jour": "2026-12-27",
+   "jour": "2026-12-28",
    "sources": {
     "puits": {
      "n": 4
@@ -164,7 +198,7 @@
      "lien": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port",
      "source": "aljazeera.com",
      "jour": "2026-12-26",
-     "classe": "treve_proposee_ou_negociee"
+     "classe": "sans_rapport"
     },
     {
      "titre": "No serious US-Iran ceasefire talks currently under way — top Iranian diplomat",
