@@ -1,751 +1,41 @@
 {
- "date": "2026-12-28",
- "listes_completes": 2,
+ "date": "2026-12-29",
+ "listes_completes": 3,
  "par_mecanisme": {
   "calendrier": {
-   "possibles": 9,
-   "suivis": 8
+   "possibles": 12,
+   "suivis": 9
   },
   "attention": {
-   "possibles": 111,
-   "suivis": 18
+   "possibles": 168,
+   "suivis": 30
   },
   "seuil": {
-   "possibles": 58,
-   "suivis": 33
+   "possibles": 88,
+   "suivis": 55
   },
   "induction": {
-   "possibles": 1,
-   "suivis": 1
+   "possibles": 2,
+   "suivis": 2
   }
  },
  "temoins": {
-  "possibles": 43,
-  "suivis": 30
+  "possibles": 59,
+  "suivis": 41
  },
  "deja_vus": [
   {
-   "jour": "2026-12-15",
-   "id": "moment:2026-12-18:réunion de politique monétaire de la Banque du Japon",
+   "jour": "2026-12-16",
+   "id": "moment:2027-01-01:2027 Taiwanese legislative by-elections",
    "mecanisme": "calendrier",
-   "nom": "réunion de politique monétaire de la Banque du Japon",
-   "compartiment": null,
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Bank of Japan rate decision in January",
-     "cree": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "entite:7654",
-   "mecanisme": "attention",
-   "nom": "Jamie Iannone",
+   "nom": "2027 Taiwanese legislative by-elections",
    "compartiment": null,
    "questions": 1,
    "exemples": [
     {
      "plateforme": "polymarket",
-     "titre": "Will GameStop acquire eBay by...?",
-     "cree": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "theme:organisations-internationales:clubs_puissances",
-   "mecanisme": "attention",
-   "nom": "Clubs de puissances (G7, G20, OCS, BRICS)",
-   "compartiment": null,
-   "questions": 2,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Will the G7 become the G8 (or larger) at some point before the end of 2032?",
-     "cree": "2026-12-17"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "Brazil 2027: Which major international organizations or blocs will Brazil join or leave? (Brics, OPEC, Mercosur, OECD)",
-     "cree": "2026-12-22"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "theme:medias-diffusion:jeux_video",
-   "mecanisme": "attention",
-   "nom": "Jeux vidéo",
-   "compartiment": null,
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Will the Nintendo Switch 2 outsell the Nintendo Switch?",
-     "cree": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "theme:plancher-social:inegalites",
-   "mecanisme": "attention",
-   "nom": "Inégalités de revenu et de patrimoine",
-   "compartiment": null,
-   "questions": 2,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Wo wil win 2027 nations league",
-     "cree": "2026-12-25"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "Wo wil win the mens champions leageua 26/27",
-     "cree": "2026-12-25"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "theme:climat-extremes:exposes",
-   "mecanisme": "attention",
-   "nom": "Sociétés et infrastructures exposées",
-   "compartiment": null,
-   "questions": 5,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Pittsburgh Penguins at Carolina Hurricanes, Dec 26",
-     "cree": "2026-12-20"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "Tampa Bay Lightning at Carolina Hurricanes, Dec 28",
-     "cree": "2026-12-22"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "Carolina Hurricanes at Pittsburgh Penguins, Dec 29",
-     "cree": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "theme:reseaux-sociaux:proprietaires_ligne",
-   "mecanisme": "attention",
-   "nom": "Propriétaires et ligne des plateformes",
-   "compartiment": null,
-   "questions": 14,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Meta revenue in Q4 2026",
-     "cree": "2026-12-17"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "What will Meta Platforms, Inc. (META) hit Week of December 21 2026?",
-     "cree": "2026-12-18"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "Will Meta (META) finish week of December 21 above___?",
-     "cree": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "theme:guerre-levant:recits",
-   "mecanisme": "attention",
-   "nom": "Récits et opinion",
-   "compartiment": null,
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Released private correspondence reveals a huge gap between elite public and private opinion [eigenrobot 2027]",
-     "cree": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "theme:union-europeenne:sanctions_ue",
-   "mecanisme": "attention",
-   "nom": "Sanctions de l'Union (instrument)",
-   "compartiment": null,
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "If the Israeli invasion of Lebanon continues into 2027, will the EU impose broad-based sanctions on Israel?",
-     "cree": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "theme:liban-institutions:opinion_colere",
-   "mecanisme": "attention",
-   "nom": "Opinion, colère et attente de justice",
-   "compartiment": null,
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Released private correspondence reveals a huge gap between elite public and private opinion [eigenrobot 2027]",
-     "cree": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "entite:7588",
-   "mecanisme": "attention",
-   "nom": "Satya Nadella",
-   "compartiment": null,
-   "questions": 14,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Microsoft revenue in Q2 2027",
-     "cree": "2026-12-16"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "What will Microsoft Corporation (MSFT) hit Week of December 21 2026?",
-     "cree": "2026-12-18"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "Will Microsoft (MSFT) finish week of December 21 above___?",
-     "cree": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "theme:dirigeants-elus:executifs",
-   "mecanisme": "attention",
-   "nom": "Chefs d'État et de gouvernement",
-   "compartiment": null,
-   "questions": 7,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "If Donald Trump is impeached again, what will be the reason?",
-     "cree": "2026-12-18"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "Donald Trump out as President? (Excluding death)",
-     "cree": "2026-12-19"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "Donald Trump # Truth Social posts December 22 - December 29, 2026?",
-     "cree": "2026-12-19"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:calendriers-echeances:marches",
-   "mecanisme": "seuil",
-   "nom": "Marchés et calendrier",
-   "compartiment": "calendriers-echeances:marches",
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Will Brent crude futures settle above $100 a barrel on any trading day between 19 December 2026 and 28 February 2027?",
-     "cree": "2026-12-20"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:crises-bancaires:regulateurs",
-   "mecanisme": "seuil",
-   "nom": "Régulateurs et prêteurs en dernier ressort",
-   "compartiment": "crises-bancaires:regulateurs",
-   "questions": 2,
-   "exemples": [
-    {
-     "plateforme": "polymarket",
-     "titre": "How many ECB rate hikes in 2027?",
-     "cree": "2026-12-23"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "How many ECB rate cuts in 2027?",
-     "cree": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:inflation-mondiale:banques_centrales",
-   "mecanisme": "seuil",
-   "nom": "Banques centrales",
-   "compartiment": "inflation-mondiale:banques_centrales",
-   "questions": 2,
-   "exemples": [
-    {
-     "plateforme": "polymarket",
-     "titre": "How many ECB rate hikes in 2027?",
-     "cree": "2026-12-23"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "How many ECB rate cuts in 2027?",
-     "cree": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:monnaie-pouvoir:banques_centrales_puissance",
-   "mecanisme": "seuil",
-   "nom": "Banques centrales comme acteurs de puissance",
-   "compartiment": "monnaie-pouvoir:banques_centrales_puissance",
-   "questions": 7,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Next Fed rate hike?",
-     "cree": "2026-12-16"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "HKMA Base Rate after the January Fed decision",
-     "cree": "2026-12-17"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "If the Israeli invasion of Lebanon continues into 2027, will the EU impose broad-based sanctions on Israel?",
-     "cree": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:politique-americaine:reserve_federale",
-   "mecanisme": "seuil",
-   "nom": "Réserve fédérale (institution)",
-   "compartiment": "politique-americaine:reserve_federale",
-   "questions": 16,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Next Canadian Federal election by May 30, 2029",
-     "cree": "2026-12-17"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "How will the Cologne court rule on the federal AfD's \"confirmed right-wing extremist\" label by 30 June 2027?",
-     "cree": "2026-12-16"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "What will Rocket Lab USA, Inc. (RKLB) hit Week of December 21 2026?",
-     "cree": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:politique-americaine:tribunaux",
-   "mecanisme": "seuil",
-   "nom": "Tribunaux",
-   "compartiment": "politique-americaine:tribunaux",
-   "questions": 9,
-   "exemples": [
-    {
-     "plateforme": "polymarket",
-     "titre": "What will Rocket Lab USA, Inc. (RKLB) hit Week of December 21 2026?",
-     "cree": "2026-12-18"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "Mass analysis of judicial decisions finds unsuspected favoritism [eigenrobot 2027]",
-     "cree": "2026-12-21"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "Will there be a case of polio in the USA in 2027?",
-     "cree": "2026-12-22"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:economie-chinoise:activite",
-   "mecanisme": "seuil",
-   "nom": "Activité économique",
-   "compartiment": "economie-chinoise:activite",
-   "questions": 17,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Hong Kong real GDP growth YoY in Q4 2026",
-     "cree": "2026-12-17"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "US retail sales in December",
-     "cree": "2026-12-17"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "Brazil GDP Growth in Q4 2026 (QoQ)?",
-     "cree": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:crises-bancaires:cryptomonnaies",
-   "mecanisme": "seuil",
-   "nom": "Cryptomonnaies et sociétés exposées",
-   "compartiment": "crises-bancaires:cryptomonnaies",
-   "questions": 3,
-   "exemples": [
-    {
-     "plateforme": "polymarket",
-     "titre": "Russia x Ukraine prisoner exchange by...?",
-     "cree": "2026-12-16"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "Russia x Ukraine major prisoner exchange by...?",
-     "cree": "2026-12-16"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "Brazil 2027: Which levels will the USD/BRL exchange rate reach?",
-     "cree": "2026-12-22"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:crises-bancaires:seuils_de_prix",
-   "mecanisme": "seuil",
-   "nom": "Seuils de prix (actions, indices, cryptomonnaies, taux, pétrole)",
-   "compartiment": "crises-bancaires:seuils_de_prix",
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "polymarket",
-     "titre": "NYSE marketwide circuit breaker by...?",
-     "cree": "2026-12-22"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:monnaie-pouvoir:monnaies_numeriques",
-   "mecanisme": "seuil",
-   "nom": "Stablecoins et monnaies numériques",
-   "compartiment": "monnaie-pouvoir:monnaies_numeriques",
-   "questions": 29,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Will Bitcoin be over $40,000... on Christmas Day?",
-     "cree": "2026-12-18"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "Well Bitcoin be under 35k by New Year's Day?",
-     "cree": "2026-12-18"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "Will Bitcoin be under 40K by New Year's Day?",
-     "cree": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:afrique:climat_continent",
-   "mecanisme": "seuil",
-   "nom": "Climat : Sahel, Corne, sécheresses",
-   "compartiment": "afrique:climat_continent",
-   "questions": 8,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Will climate change cause mass human extinction before 2100?",
-     "cree": "2026-12-22"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "Precipitation in Sydney in January?",
-     "cree": "2026-12-23"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "Precipitation in Tokyo in January?",
-     "cree": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:australie:climat_aus",
-   "mecanisme": "seuil",
-   "nom": "Climat extrême (feux, sécheresses, Grande Barrière)",
-   "compartiment": "australie:climat_aus",
-   "questions": 3,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Australia unemployment rate in December",
-     "cree": "2026-12-18"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "Reserve Bank of Australia Decision in May?",
-     "cree": "2026-12-19"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "By which year will Mandarin Chinese be adopted on a major city's road signage in Australia?",
-     "cree": "2026-12-26"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:inde:mousson",
-   "mecanisme": "seuil",
-   "nom": "Mousson du sud-ouest (facteur structurel)",
-   "compartiment": "inde:mousson",
-   "questions": 7,
-   "exemples": [
-    {
-     "plateforme": "polymarket",
-     "titre": "Precipitation in Sydney in January?",
-     "cree": "2026-12-23"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "Precipitation in Tokyo in January?",
-     "cree": "2026-12-23"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "Precipitation in Hong Kong in January?",
-     "cree": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:humain:disponibilite",
-   "mecanisme": "seuil",
-   "nom": "Disponibilité (ce qui vient à l'esprit : récent, saillant, chargé d'émotion)",
-   "compartiment": "humain:disponibilite",
-   "questions": 1,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Micron Cloud Memory Business Unit revenue in Q2 2027",
-     "cree": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:guerre-levant:gaza",
-   "mecanisme": "seuil",
-   "nom": "Gaza et territoires palestiniens",
-   "compartiment": "guerre-levant:gaza",
-   "questions": 2,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Will the Haitian conflict be over by EOY 2027?",
-     "cree": "2026-12-17"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "Will at least 100 Britons be killed in armed conflict with Russia before 2030?",
-     "cree": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:afrique:conflits_continent",
-   "mecanisme": "seuil",
-   "nom": "Conflits à l'échelle du continent",
-   "compartiment": "afrique:conflits_continent",
-   "questions": 5,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Nigeria real GDP growth YoY in Q4 2026",
-     "cree": "2026-12-27"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "Nigeria rate decision in February",
-     "cree": "2026-12-27"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "Nigeria food inflation YoY for December",
-     "cree": "2026-12-27"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:competitions-culture:classements_force",
-   "mecanisme": "seuil",
-   "nom": "Classements de force et têtes de série",
-   "compartiment": "competitions-culture:classements_force",
-   "questions": 2,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Will Jim's free mana 2 poll get more votes than the previous one (free mana)?",
-     "cree": "2026-12-21"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "Magnus Carlsen to lose and regain official fide standard open chess #1 ranking during 2027",
-     "cree": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:inflation-mondiale:salaires",
-   "mecanisme": "seuil",
-   "nom": "Salaires et emploi",
-   "compartiment": "inflation-mondiale:salaires",
-   "questions": 14,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Hong Kong unemployment rate (Oct–Dec)",
-     "cree": "2026-12-18"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "Australia unemployment rate in December",
-     "cree": "2026-12-18"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "Sep-Nov Unemployment Rate - U.K.",
-     "cree": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:inflation-mondiale:anticipations",
-   "mecanisme": "seuil",
-   "nom": "Anticipations d'inflation",
-   "compartiment": "inflation-mondiale:anticipations",
-   "questions": 3,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Will North Carolina raise its minimum wage?",
+     "titre": "2027 Taiwanese Legislative By-Elections: Party Winner?",
      "cree": "2026-12-28"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "Japan's spring wage increase in 2027?",
-     "cree": "2026-12-28"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "South Korea CPI YoY in December",
-     "cree": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:dette-emergents:inflation_locale",
-   "mecanisme": "seuil",
-   "nom": "Inflation locale",
-   "compartiment": "dette-emergents:inflation_locale",
-   "questions": 2,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "European Central Bank rate decision in February",
-     "cree": "2026-12-17"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "South Korea CPI YoY in December",
-     "cree": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "seuil:elections-amerique-latine:recoltes_exports",
-   "mecanisme": "seuil",
-   "nom": "Récoltes et exportations",
-   "compartiment": "elections-amerique-latine:recoltes_exports",
-   "questions": 3,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Will Trump announce a general U.S. tariff cut for India?",
-     "cree": "2026-12-17"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "What will the U.S. tariff on Vietnam be on Apr 1, 2027?",
-     "cree": "2026-12-17"
-    },
-    {
-     "plateforme": "polymarket",
-     "titre": "Will ground beef hit __ in 2027?",
-     "cree": "2026-12-22"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-15",
-   "id": "induction:inflation-mondiale:anticipations>inflation-mondiale:prix_conso",
-   "mecanisme": "induction",
-   "nom": "Prix à la consommation",
-   "compartiment": "inflation-mondiale:prix_conso",
-   "questions": 6,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "US headline PCE inflation YoY in December 2027",
-     "cree": "2026-12-22"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "Headline PCE inflation in December",
-     "cree": "2026-12-24"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "How much will core PCE increase in Dec 2026?",
-     "cree": "2026-12-24"
     }
    ]
   },
@@ -775,12 +65,17 @@
    "mecanisme": "attention",
    "nom": "Exécutif",
    "compartiment": null,
-   "questions": 1,
+   "questions": 2,
    "exemples": [
     {
      "plateforme": "manifold",
      "titre": "Will Miguel Díaz-Canel be leader of Cuba on January 1st 2028?",
      "cree": "2026-12-26"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Miguel Díaz-Canel leaves Cuba by...?",
+     "cree": "2026-12-29"
     }
    ]
   },
@@ -790,7 +85,7 @@
    "mecanisme": "attention",
    "nom": "Propriétaires et ligne des plateformes",
    "compartiment": null,
-   "questions": 14,
+   "questions": 15,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -845,7 +140,7 @@
    "mecanisme": "attention",
    "nom": "Fleuves et eau (Mississippi, Colorado)",
    "compartiment": null,
-   "questions": 28,
+   "questions": 32,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -861,6 +156,21 @@
      "plateforme": "kalshi",
      "titre": "Mississippi gas price tomorrow",
      "cree": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-16",
+   "id": "theme:russie-ukraine:negociations",
+   "mecanisme": "attention",
+   "nom": "Négociations et diplomatie",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "Díaz-Canel meets with Putin by March 31?",
+     "cree": "2026-12-28"
     }
    ]
   },
@@ -885,12 +195,17 @@
    "mecanisme": "seuil",
    "nom": "Marchés et calendrier",
    "compartiment": "calendriers-echeances:marches",
-   "questions": 1,
+   "questions": 2,
    "exemples": [
     {
      "plateforme": "manifold",
      "titre": "Will Brent crude futures settle above $100 a barrel on any trading day between 19 December 2026 and 28 February 2027?",
      "cree": "2026-12-20"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will NASA award Vast a Commercial LEO Destinations contract before July 2027?",
+     "cree": "2026-12-28"
     }
    ]
   },
@@ -940,7 +255,7 @@
    "mecanisme": "seuil",
    "nom": "Banques centrales comme acteurs de puissance",
    "compartiment": "monnaie-pouvoir:banques_centrales_puissance",
-   "questions": 6,
+   "questions": 7,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -965,7 +280,7 @@
    "mecanisme": "seuil",
    "nom": "Réserve fédérale (institution)",
    "compartiment": "politique-americaine:reserve_federale",
-   "questions": 15,
+   "questions": 20,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -981,6 +296,21 @@
      "plateforme": "kalshi",
      "titre": "How low will the US cap credit card interest rates?",
      "cree": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-16",
+   "id": "seuil:oceans-et-fleuves:cycle",
+   "mecanisme": "seuil",
+   "nom": "Cycle de l'eau",
+   "compartiment": "oceans-et-fleuves:cycle",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "What % of Mexico will be in drought on Jan 31, 2027?",
+     "cree": "2026-12-29"
     }
    ]
   },
@@ -1035,7 +365,7 @@
    "mecanisme": "seuil",
    "nom": "Classements de force et têtes de série",
    "compartiment": "competitions-culture:classements_force",
-   "questions": 2,
+   "questions": 3,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -1046,6 +376,11 @@
      "plateforme": "manifold",
      "titre": "Magnus Carlsen to lose and regain official fide standard open chess #1 ranking during 2027",
      "cree": "2026-12-23"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will any UK political party consistently poll at 35% or higher in 2027?",
+     "cree": "2026-12-28"
     }
    ]
   },
@@ -1055,7 +390,7 @@
    "mecanisme": "seuil",
    "nom": "Activité économique",
    "compartiment": "economie-chinoise:activite",
-   "questions": 17,
+   "questions": 19,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -1080,12 +415,17 @@
    "mecanisme": "seuil",
    "nom": "Cryptomonnaies et sociétés exposées",
    "compartiment": "crises-bancaires:cryptomonnaies",
-   "questions": 1,
+   "questions": 2,
    "exemples": [
     {
      "plateforme": "manifold",
      "titre": "Brazil 2027: Which levels will the USD/BRL exchange rate reach?",
      "cree": "2026-12-22"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will Cuba agree to host Russian nuclear weapons in exchange for protection from US strikes before 2028?",
+     "cree": "2026-12-28"
     }
    ]
   },
@@ -1110,7 +450,7 @@
    "mecanisme": "seuil",
    "nom": "Stablecoins et monnaies numériques",
    "compartiment": "monnaie-pouvoir:monnaies_numeriques",
-   "questions": 29,
+   "questions": 30,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -1135,7 +475,7 @@
    "mecanisme": "seuil",
    "nom": "Salaires et emploi",
    "compartiment": "inflation-mondiale:salaires",
-   "questions": 14,
+   "questions": 18,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -1160,7 +500,7 @@
    "mecanisme": "seuil",
    "nom": "Tribunaux",
    "compartiment": "politique-americaine:tribunaux",
-   "questions": 9,
+   "questions": 10,
    "exemples": [
     {
      "plateforme": "polymarket",
@@ -1185,7 +525,7 @@
    "mecanisme": "seuil",
    "nom": "Anticipations d'inflation",
    "compartiment": "inflation-mondiale:anticipations",
-   "questions": 3,
+   "questions": 4,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -1210,7 +550,7 @@
    "mecanisme": "seuil",
    "nom": "Climat : Sahel, Corne, sécheresses",
    "compartiment": "afrique:climat_continent",
-   "questions": 8,
+   "questions": 9,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -1235,7 +575,7 @@
    "mecanisme": "seuil",
    "nom": "Climat extrême (feux, sécheresses, Grande Barrière)",
    "compartiment": "australie:climat_aus",
-   "questions": 3,
+   "questions": 4,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -1291,6 +631,646 @@
      "plateforme": "kalshi",
      "titre": "Micron Cloud Memory Business Unit revenue in Q2 2027",
      "cree": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-16",
+   "id": "induction:inflation-mondiale:anticipations>inflation-mondiale:prix_conso",
+   "mecanisme": "induction",
+   "nom": "Prix à la consommation",
+   "compartiment": "inflation-mondiale:prix_conso",
+   "questions": 7,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "US headline PCE inflation YoY in December 2027",
+     "cree": "2026-12-22"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Headline PCE inflation in December",
+     "cree": "2026-12-24"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "How much will core PCE increase in Dec 2026?",
+     "cree": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "moment:2027-01-01:2027 Taiwanese legislative by-elections",
+   "mecanisme": "calendrier",
+   "nom": "2027 Taiwanese legislative by-elections",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "2027 Taiwanese Legislative By-Elections: Party Winner?",
+     "cree": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "theme:transports-villes:gouvernance_urbaine",
+   "mecanisme": "attention",
+   "nom": "Gouvernance urbaine (municipalités, réseaux de villes, plans de mobilité)",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "San Diego City Council District 5 special election winner?",
+     "cree": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "theme:climat-extremes:exposes",
+   "mecanisme": "attention",
+   "nom": "Sociétés et infrastructures exposées",
+   "compartiment": null,
+   "questions": 5,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Pittsburgh Penguins at Carolina Hurricanes, Dec 26",
+     "cree": "2026-12-20"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Tampa Bay Lightning at Carolina Hurricanes, Dec 28",
+     "cree": "2026-12-22"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Carolina Hurricanes at Pittsburgh Penguins, Dec 29",
+     "cree": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "theme:climat-extremes:secheresses",
+   "mecanisme": "attention",
+   "nom": "Sécheresses",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "What % of Mexico will be in drought on Jan 31, 2027?",
+     "cree": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "theme:elections-amerique-latine:executif",
+   "mecanisme": "attention",
+   "nom": "Exécutif",
+   "compartiment": null,
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will Miguel Díaz-Canel be leader of Cuba on January 1st 2028?",
+     "cree": "2026-12-26"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Miguel Díaz-Canel leaves Cuba by...?",
+     "cree": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "theme:famille-genre:mariage",
+   "mecanisme": "attention",
+   "nom": "Mariage et unions (dont mariages d'enfants)",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Divorce can be predicted years in advance from relatively sparse samples of ordinary conversation [eigenrobot 2027]",
+     "cree": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "theme:rivalite-sino-americaine:finance",
+   "mecanisme": "attention",
+   "nom": "Finance et monnaies",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Bill Pulte out as Federal Housing Finance Agency Director?",
+     "cree": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "theme:organisations-internationales:clubs_puissances",
+   "mecanisme": "attention",
+   "nom": "Clubs de puissances (G7, G20, OCS, BRICS)",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Brazil 2027: Which major international organizations or blocs will Brazil join or leave? (Brics, OPEC, Mercosur, OECD)",
+     "cree": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "moment:2026-12-27:profits_industriels",
+   "mecanisme": "calendrier",
+   "nom": "profits_industriels",
+   "compartiment": null,
+   "questions": 15,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Will the U.S. raise its AI chip export ceiling for China?",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will \"Dune: Part Three\" be released in China on December 31?",
+     "cree": "2026-12-19"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will China report a 4th confirmed MERS case by January 31, 2027?",
+     "cree": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "moment:2026-12-31:Next Fijian general election",
+   "mecanisme": "calendrier",
+   "nom": "Next Fijian general election",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Will the 2027 Fijian constitutional referendum pass?",
+     "cree": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "moment:2026-12-31:pmi",
+   "mecanisme": "calendrier",
+   "nom": "pmi",
+   "compartiment": null,
+   "questions": 15,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Will the U.S. raise its AI chip export ceiling for China?",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will \"Dune: Part Three\" be released in China on December 31?",
+     "cree": "2026-12-19"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will China report a 4th confirmed MERS case by January 31, 2027?",
+     "cree": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:energie-mondiale:decisions",
+   "mecanisme": "seuil",
+   "nom": "Décisions et conventions",
+   "compartiment": "energie-mondiale:decisions",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Brazil 2027: Which major international organizations or blocs will Brazil join or leave? (Brics, OPEC, Mercosur, OECD)",
+     "cree": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:securite-europeenne:menace",
+   "mecanisme": "seuil",
+   "nom": "Menace perçue (Russie)",
+   "compartiment": "securite-europeenne:menace",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will Donald Trump publicly call for the United States to withdraw from NATO before June 1, 2027?",
+     "cree": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:oceans-et-fleuves:cycle",
+   "mecanisme": "seuil",
+   "nom": "Cycle de l'eau",
+   "compartiment": "oceans-et-fleuves:cycle",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "What % of Mexico will be in drought on Jan 31, 2027?",
+     "cree": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:calendriers-echeances:marches",
+   "mecanisme": "seuil",
+   "nom": "Marchés et calendrier",
+   "compartiment": "calendriers-echeances:marches",
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will Brent crude futures settle above $100 a barrel on any trading day between 19 December 2026 and 28 February 2027?",
+     "cree": "2026-12-20"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will NASA award Vast a Commercial LEO Destinations contract before July 2027?",
+     "cree": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:crises-bancaires:regulateurs",
+   "mecanisme": "seuil",
+   "nom": "Régulateurs et prêteurs en dernier ressort",
+   "compartiment": "crises-bancaires:regulateurs",
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "How many ECB rate hikes in 2027?",
+     "cree": "2026-12-23"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "How many ECB rate cuts in 2027?",
+     "cree": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:inflation-mondiale:banques_centrales",
+   "mecanisme": "seuil",
+   "nom": "Banques centrales",
+   "compartiment": "inflation-mondiale:banques_centrales",
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "How many ECB rate hikes in 2027?",
+     "cree": "2026-12-23"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "How many ECB rate cuts in 2027?",
+     "cree": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:monnaie-pouvoir:banques_centrales_puissance",
+   "mecanisme": "seuil",
+   "nom": "Banques centrales comme acteurs de puissance",
+   "compartiment": "monnaie-pouvoir:banques_centrales_puissance",
+   "questions": 5,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Chicago Fed National Activity Index for December",
+     "cree": "2026-12-22"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will Polymarket be right a week in advance about every Fed decision in 2027?",
+     "cree": "2026-12-22"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "How many ECB rate hikes in 2027?",
+     "cree": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:politique-americaine:reserve_federale",
+   "mecanisme": "seuil",
+   "nom": "Réserve fédérale (institution)",
+   "compartiment": "politique-americaine:reserve_federale",
+   "questions": 19,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "What will Rocket Lab USA, Inc. (RKLB) hit Week of December 21 2026?",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "How low will the US cap credit card interest rates?",
+     "cree": "2026-12-19"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Reserve Bank of Australia Decision in May?",
+     "cree": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:competitions-culture:classements_force",
+   "mecanisme": "seuil",
+   "nom": "Classements de force et têtes de série",
+   "compartiment": "competitions-culture:classements_force",
+   "questions": 3,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will Jim's free mana 2 poll get more votes than the previous one (free mana)?",
+     "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Magnus Carlsen to lose and regain official fide standard open chess #1 ranking during 2027",
+     "cree": "2026-12-23"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will any UK political party consistently poll at 35% or higher in 2027?",
+     "cree": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:economie-chinoise:activite",
+   "mecanisme": "seuil",
+   "nom": "Activité économique",
+   "compartiment": "economie-chinoise:activite",
+   "questions": 17,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "Brazil GDP Growth in Q4 2026 (QoQ)?",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "UK retail sales in December",
+     "cree": "2026-12-19"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Mexico real GDP growth in 2026",
+     "cree": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:crises-bancaires:cryptomonnaies",
+   "mecanisme": "seuil",
+   "nom": "Cryptomonnaies et sociétés exposées",
+   "compartiment": "crises-bancaires:cryptomonnaies",
+   "questions": 2,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Brazil 2027: Which levels will the USD/BRL exchange rate reach?",
+     "cree": "2026-12-22"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will Cuba agree to host Russian nuclear weapons in exchange for protection from US strikes before 2028?",
+     "cree": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:crises-bancaires:seuils_de_prix",
+   "mecanisme": "seuil",
+   "nom": "Seuils de prix (actions, indices, cryptomonnaies, taux, pétrole)",
+   "compartiment": "crises-bancaires:seuils_de_prix",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "NYSE marketwide circuit breaker by...?",
+     "cree": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:monnaie-pouvoir:monnaies_numeriques",
+   "mecanisme": "seuil",
+   "nom": "Stablecoins et monnaies numériques",
+   "compartiment": "monnaie-pouvoir:monnaies_numeriques",
+   "questions": 30,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will Bitcoin be over $40,000... on Christmas Day?",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Well Bitcoin be under 35k by New Year's Day?",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will Bitcoin be under 40K by New Year's Day?",
+     "cree": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:inflation-mondiale:salaires",
+   "mecanisme": "seuil",
+   "nom": "Salaires et emploi",
+   "compartiment": "inflation-mondiale:salaires",
+   "questions": 18,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Hong Kong unemployment rate (Oct–Dec)",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Australia unemployment rate in December",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Sep-Nov Unemployment Rate - U.K.",
+     "cree": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:politique-americaine:tribunaux",
+   "mecanisme": "seuil",
+   "nom": "Tribunaux",
+   "compartiment": "politique-americaine:tribunaux",
+   "questions": 10,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "What will Rocket Lab USA, Inc. (RKLB) hit Week of December 21 2026?",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Mass analysis of judicial decisions finds unsuspected favoritism [eigenrobot 2027]",
+     "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Will there be a case of polio in the USA in 2027?",
+     "cree": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:inflation-mondiale:anticipations",
+   "mecanisme": "seuil",
+   "nom": "Anticipations d'inflation",
+   "compartiment": "inflation-mondiale:anticipations",
+   "questions": 4,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Will North Carolina raise its minimum wage?",
+     "cree": "2026-12-28"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Japan's spring wage increase in 2027?",
+     "cree": "2026-12-28"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "South Korea CPI YoY in December",
+     "cree": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:afrique:climat_continent",
+   "mecanisme": "seuil",
+   "nom": "Climat : Sahel, Corne, sécheresses",
+   "compartiment": "afrique:climat_continent",
+   "questions": 9,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will climate change cause mass human extinction before 2100?",
+     "cree": "2026-12-22"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Precipitation in Sydney in January?",
+     "cree": "2026-12-23"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Precipitation in Tokyo in January?",
+     "cree": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:australie:climat_aus",
+   "mecanisme": "seuil",
+   "nom": "Climat extrême (feux, sécheresses, Grande Barrière)",
+   "compartiment": "australie:climat_aus",
+   "questions": 4,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Australia unemployment rate in December",
+     "cree": "2026-12-18"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Reserve Bank of Australia Decision in May?",
+     "cree": "2026-12-19"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "By which year will Mandarin Chinese be adopted on a major city's road signage in Australia?",
+     "cree": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-17",
+   "id": "seuil:inde:mousson",
+   "mecanisme": "seuil",
+   "nom": "Mousson du sud-ouest (facteur structurel)",
+   "compartiment": "inde:mousson",
+   "questions": 7,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "Precipitation in Sydney in January?",
+     "cree": "2026-12-23"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Precipitation in Tokyo in January?",
+     "cree": "2026-12-23"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "Precipitation in Hong Kong in January?",
+     "cree": "2026-12-23"
     }
    ]
   }
