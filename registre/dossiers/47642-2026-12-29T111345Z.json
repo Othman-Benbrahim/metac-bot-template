@@ -1,0 +1,118 @@
+{
+ "candidats": [
+  "SEU@1",
+  "CTR@1",
+  "TRC@1"
+ ],
+ "contre_candidate": [],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "SEU@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "CTR@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "TRC@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "_categories_rejet": {
+  "SEU@1": "non_cherchee",
+  "CTR@1": "non_cherchee",
+  "TRC@1": "non_cherchee"
+ },
+ "_details_rejet": {},
+ "etat": "",
+ "disponible_le": "2026-12-29",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "SEU@1"
+   ],
+   "requete": "historical dates of Tokai deep low‑frequency tremor episodes 2022 to 2026",
+   "executee": true,
+   "date_execution": "2026-12-29"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@1"
+   ],
+   "requete": "constraints listed by JMA for inclusion of tremor episodes in monthly reports",
+   "executee": true,
+   "date_execution": "2026-12-29"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "TRC@1"
+   ],
+   "requete": "memory effects in JMA reporting of Tokai tremor episodes",
+   "executee": true,
+   "date_execution": "2026-12-29"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "SEU@1",
+    "CTR@1"
+   ],
+   "requete": "compare influence of threshold versus reporting constraints on Tokai tremor episode inclusion",
+   "executee": true,
+   "date_execution": "2026-12-29"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "SEU@1",
+    "TRC@1"
+   ],
+   "requete": "compare threshold effects versus memory trace on recurrence of Tokai tremor listings",
+   "executee": true,
+   "date_execution": "2026-12-29"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@1",
+    "TRC@1"
+   ],
+   "requete": "compare reporting constraints versus trace‑memory on periodic appearance of Tokai tremor episodes",
+   "executee": true,
+   "date_execution": "2026-12-29"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "PÉRIODICITÉ@1 apparait",
+   "semantique": "presence",
+   "temporalite": "generique",
+   "resolution": "Oui, si le rapport du 8 janvier 2027 liste au moins un épisode numéroté dont le libellé de localisation contient les caractères 東海",
+   "source_resolution": {
+    "emetteur": "Japan Meteorological Agency (JMA)",
+    "document": "南海トラフ地震関連解説情報 – 評価検討会／判定会 du 8 janvier 2027, section 1 (地震の観測状況) sous‑section （ゆっくりすべりに関係する現象）",
+    "regle_ambiguite": "seul le libellé « 東海 » dans la liste numérotée de tremblements profonds compte ; toute autre mention ne constitue pas une occurrence"
+   },
+   "vue_exterieure": {
+    "frequence": 0.0502283105022831,
+    "classe_de_reference": "épisodes de tremblement profond à basse fréquence (深部低周波地震（微動）) numérotés dans la sous‑section «（ゆっくりすべりに関係する現象）» du rapport mensuel du Nankai Trough",
+    "source": "étude historique des courts‑termes glissements lents (S‑SSE) dans la région de Tokai, 2004‑2009 (voir R3)",
+    "periode": "2004-2009",
+    "disponible_le": "2026-12-29",
+    "classe_alternative": {
+     "frequence": null,
+     "classe_de_reference": "épisodes de tremblement profond à basse fréquence (深部低周波地震（微動）) numérotés dans la sous‑section «（ゆっくりすべりに関係する現象）» du rapport mensuel du Nankai Trough",
+     "source": "rapports mensuels JMA de novembre 2026 et décembre 2026 (voir R2)",
+     "pourquoi_ecartee": "aucun épisode avec l’étiquette « 東海 » n’est présent dans la période 29‑12‑2026 → 08‑01‑2027 ; la base de comptage serait nulle, ce qui ne permet pas d’estimer une fréquence fiable"
+    },
+    "motif_sans_alternative": "la source directe (rapports JMA de la fenêtre considérée) ne fournit aucun cas, donc aucun dénombrement possible pour établir une fréquence fiable",
+    "ecart_critere": "identique : les deux classes comptent exactement les mêmes épisodes numérotés dans la même sous‑section du rapport mensuel"
+   }
+  }
+ ],
+ "_reparations": [
+  "recherche retirée (cartes hors des candidates) : « uncertainty in detection of deep low‑fre »",
+  "recherche retirée (cartes hors des candidates) : « instances where uncertainty prevented To »",
+  "rejet ajouté pour SEU@1 (candidate sans motif)",
+  "rejet ajouté pour CTR@1 (candidate sans motif)",
+  "rejet ajouté pour TRC@1 (candidate sans motif)"
+ ]
+}
