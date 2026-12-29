@@ -1,14 +1,26 @@
 {
  "lectures": [],
  "etat": {
+  "escalade": {
+   "type": "binaire",
+   "issues_admises": 0,
+   "jugees": 0,
+   "hors_domaine": 0,
+   "verdicts": {
+    "rejete": 1
+   },
+   "integrite": {
+    "scelle_pas_avant_issue": 1
+   }
+  },
   "prix": {
    "type": "binaire",
    "issues_admises": 1,
-   "jugees": 4,
-   "hors_domaine": 2,
+   "jugees": 5,
+   "hors_domaine": 3,
    "verdicts": {
     "conforme": 2,
-    "hors_domaine": 2
+    "hors_domaine": 3
    },
    "integrite": {}
   },
@@ -27,8 +39,8 @@
   "briques_en_echec_au_scellement": 0,
   "compteurs": {}
  },
- "questions_vues": 3055,
- "questions_declenchees": 50,
+ "questions_vues": 3516,
+ "questions_declenchees": 72,
  "issues_non_admissibles": 0,
- "mis_a_jour": "2026-12-28"
+ "mis_a_jour": "2026-12-29"
 }
