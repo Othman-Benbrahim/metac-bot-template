@@ -1,0 +1,100 @@
+{
+ "candidats": [
+  "CTR@1",
+  "RES@1",
+  "POL@1"
+ ],
+ "contre_candidate": [],
+ "mots": [],
+ "liaisons": [],
+ "questions": [],
+ "rejets": {
+  "CTR@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "RES@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée",
+  "POL@1": "[non_cherchee] motif non donné par le lecteur : candidate non examinée"
+ },
+ "etat": "",
+ "disponible_le": "2026-12-29",
+ "recherches": [
+  {
+   "famille": "observation",
+   "cartes": [
+    "CTR@1"
+   ],
+   "requete": "weekly French prevention figures constraint operational capacity Home Office 2024-2026",
+   "executee": true,
+   "date_execution": "2026-12-29"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "RES@1"
+   ],
+   "requete": "network of French coastguard interceptions small boat migrants 2024-2026",
+   "executee": true,
+   "date_execution": "2026-12-29"
+  },
+  {
+   "famille": "observation",
+   "cartes": [
+    "POL@1"
+   ],
+   "requete": "UK‑France bilateral agreements enforcement small boat crossings 2024-2026",
+   "executee": true,
+   "date_execution": "2026-12-29"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@1",
+    "RES@1"
+   ],
+   "requete": "compare impact of operational constraints vs network surveillance on weekly French preventions 2024-2026",
+   "executee": true,
+   "date_execution": "2026-12-29"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "CTR@1",
+    "POL@1"
+   ],
+   "requete": "effect of policy changes versus resource constraints on French prevention numbers 2024-2026",
+   "executee": true,
+   "date_execution": "2026-12-29"
+  },
+  {
+   "famille": "discrimination",
+   "cartes": [
+    "RES@1",
+    "POL@1"
+   ],
+   "requete": "relative contribution of coastguard network and bilateral policy to exceedance of 115 preventions per week 2024-2026",
+   "executee": true,
+   "date_execution": "2026-12-29"
+  }
+ ],
+ "evenements": [
+  {
+   "evenement": "SEUIL@1 apparait",
+   "semantique": "presence",
+   "temporalite": "generique",
+   "resolution": "Oui, le nombre prévu sera strictement supérieur à 115 migrants",
+   "source_resolution": {
+    "emetteur": "UK Home Office",
+    "document": "Weekly summary of small boat arrivals and preventions – tableau SB_02, semaine se terminant le 3 janvier 2027",
+    "regle_ambiguite": "on utilise la première publication du vendredi 8 janvier 2027, sans tenir compte des révisions ultérieures"
+   },
+   "vue_exterieure": {
+    "frequence": 0.5,
+    "classe_de_reference": "semaine où le nombre de migrants empêchés par les autorités françaises dépasse 115 migrants",
+    "source": "tableau hebdomadaire SB_02 du jeu de données ODS du UK Home Office (extraits de [R2])",
+    "periode": "2026-11-22‑2026-12-13",
+    "disponible_le": "2026-12-29",
+    "classe_alternative": null,
+    "motif_sans_alternative": "non fourni par le modèle (champ vide ; inscrit par le bot, 0.2.0)",
+    "ecart_critere": "identique : la classe compte exactement le même type d’événement (migrants empêchés) et le même seuil (>115)"
+   }
+  }
+ ]
+}
