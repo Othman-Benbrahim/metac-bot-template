@@ -1,0 +1,18 @@
+# Briefs du 2026-12-30
+
+- [zelenskyy-alerte-sur-une-attaque-russe-majeure-prevue-pour-l](zelenskyy-alerte-sur-une-attaque-russe-majeure-prevue-pour-l.md) (mistral/mistral-small-latest)
+- [le-responsable-de-l-ia-de-meta-s-excuse-pour-des-propos-juge](le-responsable-de-l-ia-de-meta-s-excuse-pour-des-propos-juge.md) (mistral/mistral-small-latest)
+- [la-russie-augmente-les-droits-de-douane-sur-certains-produit](la-russie-augmente-les-droits-de-douane-sur-certains-produit.md) (mistral/mistral-small-latest)
+- [cuba-rompt-ses-relations-diplomatiques-avec-les-etats-unis-a](cuba-rompt-ses-relations-diplomatiques-avec-les-etats-unis-a.md) (mistral/mistral-small-latest)
+- [pti-demande-au-gouvernement-pakistanais-de-clarifier-sa-posi](pti-demande-au-gouvernement-pakistanais-de-clarifier-sa-posi.md) (mistral/mistral-small-latest)
+- [attaque-russe-sur-kiev-avant-une-treve-du-nouvel-an](attaque-russe-sur-kiev-avant-une-treve-du-nouvel-an.md) (mistral/mistral-small-latest)
+- [risques-sanitaires-lies-aux-boissons-energisantes-au-togo](risques-sanitaires-lies-aux-boissons-energisantes-au-togo.md) (mistral/mistral-small-latest)
+- [mexique-appel-a-ne-pas-utiliser-le-veto-au-conseil-de-securi](mexique-appel-a-ne-pas-utiliser-le-veto-au-conseil-de-securi.md) (mistral/mistral-small-latest)
+- [l-europe-face-a-l-escalade-de-la-guerre-informationnelle-rus](l-europe-face-a-l-escalade-de-la-guerre-informationnelle-rus.md) (mistral/mistral-small-latest)
+- [leff-denonce-lextension-des-controles-dage-en-ligne-et-des-b](leff-denonce-lextension-des-controles-dage-en-ligne-et-des-b.md) (mistral/mistral-small-latest)
+- [condamnation-d-un-haut-responsable-russe-pour-corruption](condamnation-d-un-haut-responsable-russe-pour-corruption.md) (mistral/mistral-small-latest)
+- [john-mcentee-nouvelle-figure-du-trumpisme-en-quete-dinfluenc](john-mcentee-nouvelle-figure-du-trumpisme-en-quete-dinfluenc.md) (mistral/mistral-small-latest)
+- [l-usage-des-drones-par-le-crime-organise-en-amerique-latine](l-usage-des-drones-par-le-crime-organise-en-amerique-latine.md) (mistral/mistral-small-latest)
+- [un-pere-palestino-americain-detenu-sans-charge-en-israel](un-pere-palestino-americain-detenu-sans-charge-en-israel.md) (mistral/mistral-small-latest)
+- [manifestations-internationales-contre-les-frappes-aeriennes](manifestations-internationales-contre-les-frappes-aeriennes.md) (mistral/mistral-small-latest)
+- [houthis-exigent-l-evacuation-des-ports-saoudiens-en-mer-roug](houthis-exigent-l-evacuation-des-ports-saoudiens-en-mer-roug.md) (mistral/mistral-small-latest)
