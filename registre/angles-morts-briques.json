@@ -1,11 +1,11 @@
 {
- "genere_le": "2026-12-29",
- "questions_ouvertes": 135,
+ "genere_le": "2026-12-30",
+ "questions_ouvertes": 144,
  "etats": {
-  "aucune": 116,
+  "aucune": 123,
   "servie": 3,
   "reconnue depuis la prévision": 9,
-  "reconnue sans servir": 7
+  "reconnue sans servir": 9
  },
  "reconnues_sans_servir": [
   {
@@ -84,6 +84,28 @@
    "prevue_le": "2026-12-28",
    "version_bot": "0.10.411",
    "url": "https://www.metaculus.com/questions/47375"
+  },
+  {
+   "question_id": "47634",
+   "titre": "How many deaths will be registered in England and Wales in the week ending 11 December 2026, according to the ONS release of 8 January 2027?",
+   "type": "numerique",
+   "briques": [
+    "comptage"
+   ],
+   "prevue_le": "2026-12-29",
+   "version_bot": "0.10.411",
+   "url": "https://www.metaculus.com/questions/47389"
+  },
+  {
+   "question_id": "47632",
+   "titre": "How many migrants will the Home Office report as prevented by French authorities from crossing the English Channel in the week ending 3 January 2027?",
+   "type": "numerique",
+   "briques": [
+    "comptage"
+   ],
+   "prevue_le": "2026-12-29",
+   "version_bot": "0.10.411",
+   "url": "https://www.metaculus.com/questions/47387"
   }
  ],
  "reconnues_depuis_la_prevision": [
@@ -191,7 +213,7 @@
   {
    "type": "binaire",
    "forme": "autre",
-   "questions": 20,
+   "questions": 21,
    "compartiments": {
     "sciences-techniques:recherche": 2,
     "calendriers-echeances:elections": 1,
@@ -223,44 +245,43 @@
    "forme": "prix ou rendement",
    "questions": 16,
    "compartiments": {
-    "crises-bancaires:marches": 9,
-    "economie-entreprises:finance_entreprise": 9,
-    "crises-bancaires:seuils_de_prix": 9
+    "crises-bancaires:seuils_de_prix": 9,
+    "crises-bancaires:marches": 8,
+    "economie-entreprises:finance_entreprise": 8
    },
    "exemples": [
     "What will Moderna's closing stock price be on December 31, 2026?",
     "What will be the Italian 10Y Bond Yield on December 30, 2026?",
-    "What first round vote share will Radomir Saičić win in the 2026 Serbian presidential election?"
-   ]
-  },
-  {
-   "type": "binaire",
-   "forme": "prix ou rendement",
-   "questions": 8,
-   "compartiments": {
-    "crises-bancaires:marches": 3,
-    "economie-entreprises:finance_entreprise": 3,
-    "crises-bancaires:seuils_de_prix": 2
-   },
-   "exemples": [
-    "Will the NASDAQ close below 22,000 during December 2026?",
-    "Will the US High Yield Option-Adjusted Spread rise during December 2026?",
-    "Will Nvidia's market capitalization be higher than Alphabet's at the close of trading on December 31, 2026?"
+    "What will be the Japanese 10Y Bond Yield on December 30, 2026?"
    ]
   },
   {
    "type": "choix_multiple",
    "forme": "autre",
-   "questions": 7,
+   "questions": 8,
    "compartiments": {
     "environnement-dechets:eaux_usees": 1,
-    "epidemies:agent": 1,
-    "crises-bancaires:marches": 1
+    "epidemies:agent": 1
    },
    "exemples": [
     "What will be the nationwide wastewater detection category of rotavirus on January 1, 2027?",
     "Which epidemiological week will be the onset week for the flu in HHS Region 7 in 2026-27?",
     "Which epidemiological week will be the onset week for the flu in HHS Region 5 in 2026-27?"
+   ]
+  },
+  {
+   "type": "binaire",
+   "forme": "publication ou annonce",
+   "questions": 7,
+   "compartiments": {
+    "dirigeants-elus:executifs": 1,
+    "sciences-techniques:sorties_modeles": 1,
+    "economie-entreprises:entreprises": 1
+   },
+   "exemples": [
+    "Will the Ukraine President official website report in December 2026 the release of at least 1,000 Ukrainian captives from Russia?",
+    "Will AMD announce a Zen 6 desktop Ryzen processor before January 6, 2027?",
+    "Will Nvidia announce a GeForce RTX 50 SUPER desktop graphics card before January 7, 2027?"
    ]
   },
   {
@@ -280,23 +301,23 @@
   },
   {
    "type": "binaire",
-   "forme": "publication ou annonce",
-   "questions": 5,
+   "forme": "prix ou rendement",
+   "questions": 6,
    "compartiments": {
-    "dirigeants-elus:executifs": 1,
-    "sciences-techniques:sorties_modeles": 1,
-    "economie-entreprises:entreprises": 1
+    "crises-bancaires:marches": 3,
+    "economie-entreprises:finance_entreprise": 3,
+    "crises-bancaires:seuils_de_prix": 2
    },
    "exemples": [
-    "Will the Ukraine President official website report in December 2026 the release of at least 1,000 Ukrainian captives from Russia?",
-    "Will AMD announce a Zen 6 desktop Ryzen processor before January 6, 2027?",
-    "Will Nvidia announce a GeForce RTX 50 SUPER desktop graphics card before January 7, 2027?"
+    "Will the NASDAQ close below 22,000 during December 2026?",
+    "Will the US High Yield Option-Adjusted Spread rise during December 2026?",
+    "Will Nvidia's market capitalization be higher than Alphabet's at the close of trading on December 31, 2026?"
    ]
   },
   {
    "type": "numerique",
    "forme": "économie, indicateur",
-   "questions": 5,
+   "questions": 6,
    "compartiments": {
     "economie-entreprises:conjoncture": 2,
     "inflation-mondiale:salaires": 2,
@@ -369,6 +390,34 @@
    ]
   },
   {
+   "type": "numerique",
+   "forme": "météo",
+   "questions": 3,
+   "compartiments": {
+    "climat-extremes:atmosphere": 1,
+    "climat-extremes:tendance": 1,
+    "dirigeants-elus:diplomatie_personnelle": 1
+   },
+   "exemples": [
+    "What will be the lowest temperature at Summit, Greenland during December 2026?",
+    "What will the snow depth at Rein i.T. Tristenboden, South Tyrol, be on 8 January 2027?",
+    "What will the snow depth at Prettau Merbalm (Ahrntal, South Tyrol, 2,002 m) be at 07:00 CET on 8 January 2027?"
+   ]
+  },
+  {
+   "type": "binaire",
+   "forme": "sport",
+   "questions": 2,
+   "compartiments": {
+    "competitions-culture:classements_force": 1,
+    "competitions-culture:forme": 1
+   },
+   "exemples": [
+    "Will the highest score in the Fall 2026 FutureEval Bot Tournament be higher than in the previous tournament?",
+    "Sunderland v Middlesbrough, FA Cup third round (9 Jan 2027): will Sunderland advance to the fourth round?"
+   ]
+  },
+  {
    "type": "choix_multiple",
    "forme": "sport",
    "questions": 2,
@@ -411,6 +460,20 @@
    ]
   },
   {
+   "type": "choix_multiple",
+   "forme": "prix ou rendement",
+   "questions": 2,
+   "compartiments": {
+    "crises-bancaires:seuils_de_prix": 2,
+    "energie-mondiale:decisions": 1,
+    "energie-mondiale:prix": 1
+   },
+   "exemples": [
+    "Which range will managed-money net positioning in NYMEX WTI crude oil futures fall into in the CFTC Commitments of Traders report released January 8, 2027?",
+    "What will EIP-8560's status be on eips.ethereum.org on 9 January 2027: Final, Last Call, Review, or other?"
+   ]
+  },
+  {
    "type": "binaire",
    "forme": "accord, rencontre, diplomatie",
    "questions": 1,
@@ -420,18 +483,6 @@
    },
    "exemples": [
     "Will the European Council reach a political agreement on the overall 2028-2034 Multiannual Financial Framework before January 1, 2027?"
-   ]
-  },
-  {
-   "type": "binaire",
-   "forme": "sport",
-   "questions": 1,
-   "compartiments": {
-    "competitions-culture:classements_force": 1,
-    "competitions-culture:forme": 1
-   },
-   "exemples": [
-    "Will the highest score in the Fall 2026 FutureEval Bot Tournament be higher than in the previous tournament?"
    ]
   },
   {
@@ -483,19 +534,6 @@
   },
   {
    "type": "numerique",
-   "forme": "météo",
-   "questions": 1,
-   "compartiments": {
-    "climat-extremes:atmosphere": 1,
-    "climat-extremes:tendance": 1,
-    "dirigeants-elus:diplomatie_personnelle": 1
-   },
-   "exemples": [
-    "What will be the lowest temperature at Summit, Greenland during December 2026?"
-   ]
-  },
-  {
-   "type": "numerique",
    "forme": "IA, technologie",
    "questions": 1,
    "compartiments": {
@@ -535,19 +573,6 @@
    "compartiments": {},
    "exemples": [
     "Which HHS region will report the highest influenza hospital admission rate in the first FluView weekly report published on or after January 7, 2027?"
-   ]
-  },
-  {
-   "type": "choix_multiple",
-   "forme": "prix ou rendement",
-   "questions": 1,
-   "compartiments": {
-    "crises-bancaires:seuils_de_prix": 1,
-    "energie-mondiale:decisions": 1,
-    "energie-mondiale:prix": 1
-   },
-   "exemples": [
-    "Which range will managed-money net positioning in NYMEX WTI crude oil futures fall into in the CFTC Commitments of Traders report released January 8, 2027?"
    ]
   }
  ],

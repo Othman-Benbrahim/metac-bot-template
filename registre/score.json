@@ -1,9 +1,9 @@
 {
   "a_lire_d_abord": "Orientation : voir README.md et README-alphabet.md (« Orientation actuelle »). Ce qui est POSTÉ : bras M ou A, remplacés par une brique mécanique quand une règle testée s'applique (journaux journal-*.jsonl : seuils, competitions, scrutin, banque-centrale, garde-fou, juge…). EN OMBRE, jamais posté : le bras C et ses variantes. Les diagnostics fidelite_plan, diversite_lectures, invariance_lecteur, preselection_ombre, C_*_sur_B et C_*_sur_C portent sur cette ombre, pas sur la prévision postée.",
-  "lignes": 143,
+  "lignes": 148,
   "lignes_essai_exclues": 9,
-  "questions": 126,
-  "resolues": 68,
+  "questions": 131,
+  "resolues": 73,
   "retouchees": [],
   "dossiers_non_conformes": [
     {
@@ -19,16 +19,16 @@
   },
   "bras": {
     "A": {
-      "n": 68,
-      "log": 0.7357447144360912,
-      "score_reference_metaculus": -6.145525087721531,
-      "brier": 0.2677323529411765
+      "n": 73,
+      "log": 0.755288595069302,
+      "score_reference_metaculus": -8.965111054647448,
+      "brier": 0.2756123287671233
     },
     "B": {
-      "n": 27,
-      "log": 1.289828416250377,
-      "score_reference_metaculus": -86.08290597220845,
-      "brier": 0.29155760983200024
+      "n": 29,
+      "log": 1.41317514734239,
+      "score_reference_metaculus": -103.87807769783959,
+      "brier": 0.3233014492765172
     },
     "C": {
       "n": 1,
@@ -214,17 +214,17 @@
   },
   "recalibration_etudiee": {
     "A": {
-      "n": 68,
-      "a": 0.2943610221258515,
-      "b": -0.14691013875976902,
-      "gain_hors_echantillon": 2.737191904666268,
+      "n": 73,
+      "a": 0.20323210332475705,
+      "b": -0.1797309904890609,
+      "gain_hors_echantillon": 4.502999898290843,
       "lecture": "a < 1 : prévisions trop tranchées ; a > 1 : trop timides ; b ≠ 0 : biais vers OUI ou NON. Le gain hors échantillon (points de score de pair) dit si la correction vaudrait d'être appliquée."
     },
     "B": {
-      "n": 27,
-      "a": 40.863065876231566,
-      "b": -4.059433561921213,
-      "gain_hors_echantillon": -146.7931377438131,
+      "n": 29,
+      "a": 40.85316329994685,
+      "b": -4.113366456885217,
+      "gain_hors_echantillon": -163.0768493109693,
       "lecture": "a < 1 : prévisions trop tranchées ; a > 1 : trop timides ; b ≠ 0 : biais vers OUI ou NON. Le gain hors échantillon (points de score de pair) dit si la correction vaudrait d'être appliquée."
     },
     "C": null
@@ -242,9 +242,9 @@
     },
     "B": {
       "bas": {
-        "n": 7,
-        "p_moyen": 0.0088,
-        "frequence_observee": 0.4286
+        "n": 8,
+        "p_moyen": 0.0086,
+        "frequence_observee": 0.5
       },
       "haut": {
         "n": 2,
@@ -280,9 +280,9 @@
     "lecture": "entropie basse, états distincts rares ou états nuls quasi constants : le lecteur s'effondre"
   },
   "sorties_illisibles": {
-    "lignes": 134,
+    "lignes": 139,
     "illisibles": 4,
-    "part": 0.0299,
+    "part": 0.0288,
     "par_modele": {
       "non_renseigne (avant 0.6.0)": {
         "lignes": 11,
@@ -306,7 +306,7 @@
         "part": 0.0851
       },
       "ovh/gpt-oss-120b": {
-        "lignes": 1,
+        "lignes": 6,
         "illisibles": 0,
         "etapes": {},
         "part": 0.0
@@ -315,19 +315,19 @@
     "lecture": "part élevée : le modèle échoue au format ; ces lignes n'ont pas de lecture, ce n'est pas un état nul"
   },
   "preselection_ombre": {
-    "questions": 121,
-    "calculees": 121,
+    "questions": 126,
+    "calculees": 126,
     "indisponibles": 0,
-    "recouvrement_moyen": 0.2933,
-    "jaccard_moyen": 0.1918,
-    "rang_moyen_evenement": 6.5289,
+    "recouvrement_moyen": 0.2916,
+    "jaccard_moyen": 0.1909,
+    "rang_moyen_evenement": 6.5952,
     "modeles": [
       "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
     ],
     "lecture": "recouvrement haut et stable : la présélection retrouve le choix du planificateur ; bas : le planificateur voit autre chose que le texte de la question"
   },
   "couts": {
-    "total_usd": 38.48,
+    "total_usd": 38.93,
     "par_modele": {
       "azure_ai/gpt-5-mini": {
         "questions": 195,
@@ -340,9 +340,9 @@
         "moyenne_usd": 0.029
       },
       "ovh/gpt-oss-120b": {
-        "questions": 11,
-        "total_usd": 0.27,
-        "moyenne_usd": 0.025
+        "questions": 26,
+        "total_usd": 0.72,
+        "moyenne_usd": 0.028
       }
     },
     "par_jour": {
@@ -387,30 +387,30 @@
       "2026-12-25": 0.12,
       "2026-12-26": 0.06,
       "2026-12-28": 1.14,
-      "2026-12-29": 0.06
+      "2026-12-29": 0.51
     }
   },
   "negation_A": {
-    "questions": 23,
-    "testees": 21,
+    "questions": 25,
+    "testees": 23,
     "erreurs": 2,
-    "incoherence_moyenne": 0.1107,
+    "incoherence_moyenne": 0.1085,
     "incoherence_mediane": 0.07,
-    "part_au_dela_de_0_1": 0.381,
+    "part_au_dela_de_0_1": 0.3913,
     "lecture": "incohérence élevée : la probabilité du modèle dépend de la formulation, pas seulement de la situation"
   },
   "fidelite_plan": {
-    "relus": 121,
+    "relus": 126,
     "verdicts": {
-      "non": 120,
-      "partiel": 1
+      "non": 124,
+      "partiel": 2
     },
     "types_ecart": {
-      "autre_evenement": 121,
-      "mauvaise_semantique": 55,
+      "autre_evenement": 126,
+      "mauvaise_semantique": 57,
       "evenement_plus_difficile": 1,
       "negation": 4,
-      "mauvaise_fenetre": 31,
+      "mauvaise_fenetre": 32,
       "evenement_plus_facile": 4,
       "autre": 1,
       "mauvaise_fenêtre": 3
@@ -441,9 +441,9 @@
       "B_moins_A": -0.5167
     },
     "vue_modele": {
-      "n": 19,
-      "perte_B": 1.2357,
-      "B_moins_A": 0.4302
+      "n": 21,
+      "perte_B": 1.4112,
+      "B_moins_A": 0.5508
     },
     "vue_modele_compte_echoue": {
       "n": 6,
@@ -452,33 +452,33 @@
     }
   },
   "discordances_B": {
-    "questions": 63,
-    "alarmes": 36,
-    "part": 0.5714,
+    "questions": 65,
+    "alarmes": 38,
+    "part": 0.5846,
     "alarmes_par_methode": {
-      "vue_modele": 28,
+      "vue_modele": 30,
       "vue_modele_compte_echoue": 6,
       "compte_taux_poisson": 2
     },
     "B_moins_A_avec_alarme": {
-      "n": 14,
-      "moyenne": 1.1082
+      "n": 15,
+      "moyenne": 1.2333
     },
     "B_moins_A_sans_alarme": {
-      "n": 13,
-      "moyenne": -0.0714
+      "n": 14,
+      "moyenne": -0.0373
     },
     "lecture": "B_moins_A > 0 avec alarme : quand B s'écarte fortement de A, c'est B qui se trompe"
   },
   "C_selon_surprise": {
     "mediane_surprise": 0.0,
     "surprise_forte": {
-      "questions": 5,
-      "brier_C": 0.0447
+      "questions": 6,
+      "brier_C": 0.084
     },
     "surprise_faible": {
       "questions": 5,
-      "brier_C": 0.4352
+      "brier_C": 0.5738
     }
   },
   "plafonnement_etudie": {
@@ -486,7 +486,7 @@
       0.02,
       0.98
     ],
-    "n": 68,
+    "n": 73,
     "questions_touchees": 0,
     "gain_moyen": 0.0,
     "grille": {
@@ -503,7 +503,7 @@
         "questions_touchees": 0
       },
       "0.05–0.95": {
-        "gain_moyen": 0.018084225651979365,
+        "gain_moyen": 0.01684558005937804,
         "questions_touchees": 1
       }
     },
@@ -647,47 +647,47 @@
       "dispersion_B_moyenne": 0.0007423624757164913
     },
     "0.10.411": {
-      "lignes": 75,
+      "lignes": 80,
       "statuts": {
-        "sans_vue": 24,
-        "hors_strate": 45,
+        "sans_vue": 27,
+        "hors_strate": 47,
         "estime": 2,
         "etat_nul": 3,
         "panne": 1
       },
       "classe": {
-        "figee": 74
+        "figee": 79
       },
       "mots_ancres": 72,
       "mots_non_attribues": 42,
-      "dispersion_B_moyenne": 0.08511388947641924
+      "dispersion_B_moyenne": 0.11550203947819404
     }
   },
   "effectifs_diagnostics": {
-    "lignes_publiees": 134,
-    "questions_scorees": 126
+    "lignes_publiees": 139,
+    "questions_scorees": 131
   },
-  "rappel": "68 questions résolues : décider du plafonnement de la valeur postée (voir plafonnement_etudie et README-alphabet.md, « Décisions en attente »).",
+  "rappel": "73 questions résolues : décider du plafonnement de la valeur postée (voir plafonnement_etudie et README-alphabet.md, « Décisions en attente »).",
   "statuts_exploratoires": {
     "estime": 32,
-    "etat_nul": 21,
+    "etat_nul": 23,
     "refuse": 3
   },
   "C_exploratoire_sur_B": {
     "note": "hors verdict ; lecture hors strate 7, chiffre scellé non posté (§29)",
-    "n": 11,
+    "n": 12,
     "tous": {
-      "gain_log_moyen": 0.31886946553465184,
-      "questions_gagnees": 4,
+      "gain_log_moyen": 5.140166597124732,
+      "questions_gagnees": 5,
       "questions_perdues": 4,
       "verdict": "C_exploratoire indéterminé par rapport à B",
       "intervalle_sequentiel_95": [
-        -230.25850929898576,
+        -226.7079601687131,
         230.25850929898576
       ],
       "test_sequentiel": {
-        "e_mieux": 0.9032057195763823,
-        "e_moins_bien": 0.8858587915859919,
+        "e_mieux": 0.9528349561472993,
+        "e_moins_bien": 0.8484150599397388,
         "seuil_mieux": 60.0,
         "seuil_moins_bien": 60.0,
         "hypothese_principale": false,
@@ -696,33 +696,33 @@
         "lecture": "e ≥ 20 : écart établi au niveau 0.05, valide à tout moment de consultation ; en dessous, rien n'est établi dans un sens ni dans l'autre"
       },
       "puissance": {
-        "ecart_type": 26.990297130339435,
+        "ecart_type": 30.678818556045655,
         "origine": "observé",
         "borne": 230.25850929940458,
         "test_classique": {
-          "5 points": 181,
-          "10 points": 46,
-          "20 points": 12
+          "5 points": 233,
+          "10 points": 59,
+          "20 points": 15
         },
         "test_sequentiel": {
-          "5 points": 330,
-          "10 points": 130,
+          "5 points": 420,
+          "10 points": 140,
           "20 points": 70
         },
         "lecture": "le test séquentiel est celui que le score applique ; le test classique n'est valide que si l'on fixe le nombre de questions d'avance et qu'on ne regarde qu'une fois"
       },
       "fragilite": {
         "pire_question": -52.18526502622951,
-        "gain_sans_pire_question": 5.569282914711068,
+        "gain_sans_pire_question": 10.351569471975118,
         "lecture": "diagnostic d'influence, pas un test"
       },
       "brier_critere_L7": {
-        "ecart_moyen": 0.0010287960487011425,
-        "accord_avec_log": false
+        "ecart_moyen": -4.281977963901488e-05,
+        "accord_avec_log": true
       },
       "auc": {
-        "C_exploratoire": 0.7,
-        "B": 0.6666666666666666
+        "C_exploratoire": 0.6571428571428571,
+        "B": 0.6285714285714286
       }
     },
     "par_strate": {
@@ -976,6 +976,56 @@
           "B": 0.5
         }
       },
+      "6": {
+        "n": 1,
+        "gain_log_moyen": 58.17443504461561,
+        "questions_gagnees": 1,
+        "questions_perdues": 0,
+        "verdict": "C_exploratoire indéterminé par rapport à B",
+        "intervalle_sequentiel_95": [
+          -230.25850929898576,
+          230.25850929898576
+        ],
+        "test_sequentiel": {
+          "e_mieux": 1.03902013579725,
+          "e_moins_bien": 0.9609798642027502,
+          "seuil_mieux": 60.0,
+          "seuil_moins_bien": 60.0,
+          "hypothese_principale": false,
+          "borne": 230.25850929940458,
+          "borne_depassee": false,
+          "lecture": "e ≥ 20 : écart établi au niveau 0.05, valide à tout moment de consultation ; en dessous, rien n'est établi dans un sens ni dans l'autre"
+        },
+        "puissance": {
+          "ecart_type": 40.0,
+          "origine": "supposé (moins de 5 questions appariées)",
+          "borne": 230.25850929940458,
+          "test_classique": {
+            "5 points": 396,
+            "10 points": 99,
+            "20 points": 25
+          },
+          "test_sequentiel": {
+            "5 points": 660,
+            "10 points": 180,
+            "20 points": 80
+          },
+          "lecture": "le test séquentiel est celui que le score applique ; le test classique n'est valide que si l'on fixe le nombre de questions d'avance et qu'on ne regarde qu'une fois"
+        },
+        "fragilite": {
+          "pire_question": 58.17443504461561,
+          "gain_sans_pire_question": null,
+          "lecture": "diagnostic d'influence, pas un test"
+        },
+        "brier_critere_L7": {
+          "ecart_moyen": -0.011830593891380747,
+          "accord_avec_log": true
+        },
+        "auc": {
+          "C_exploratoire": null,
+          "B": null
+        }
+      },
       "8": {
         "n": 2,
         "gain_log_moyen": 0.20505410132698335,
@@ -1030,11 +1080,11 @@
   },
   "exploratoire_non_binaire": {
     "note": "hors verdict ; questions non binaires ramenées à une question binaire dérivée (§29)",
-    "questions": 183,
+    "questions": 193,
     "statuts": {
-      "sans_vue": 106,
+      "sans_vue": 115,
       "estime": 30,
-      "etat_nul": 22,
+      "etat_nul": 23,
       "refuse": 17,
       "hors_alphabet": 6,
       "panne": 2
@@ -1190,19 +1240,19 @@
   },
   "C_symetrique_sur_B": {
     "note": "en ombre : candidates contredites comptées CONTRE l'événement (symétrie)",
-    "n": 12,
+    "n": 13,
     "tous": {
-      "gain_log_moyen": 2.9082851430162866,
-      "questions_gagnees": 4,
+      "gain_log_moyen": 7.159527443139312,
+      "questions_gagnees": 5,
       "questions_perdues": 5,
       "verdict": "C_symetrique indéterminé par rapport à B",
       "intervalle_sequentiel_95": [
-        -230.25850929898576,
-        230.25850929898576
+        -181.66781023741348,
+        209.80407176656468
       ],
       "test_sequentiel": {
-        "e_mieux": 0.9144674143504128,
-        "e_moins_bien": 0.8082335321286882,
+        "e_mieux": 1.0463048306711946,
+        "e_moins_bien": 0.7739052628588738,
         "seuil_mieux": 60.0,
         "seuil_moins_bien": 60.0,
         "hypothese_principale": false,
@@ -1211,16 +1261,16 @@
         "lecture": "e ≥ 20 : écart établi au niveau 0.05, valide à tout moment de consultation ; en dessous, rien n'est établi dans un sens ni dans l'autre"
       },
       "puissance": {
-        "ecart_type": 27.701792589280885,
+        "ecart_type": 30.633151935409153,
         "origine": "observé",
         "borne": 230.25850929940458,
         "test_classique": {
-          "5 points": 190,
-          "10 points": 48,
-          "20 points": 12
+          "5 points": 233,
+          "10 points": 59,
+          "20 points": 15
         },
         "test_sequentiel": {
-          "5 points": 340,
+          "5 points": 400,
           "10 points": 140,
           "20 points": 70
         },
@@ -1228,16 +1278,16 @@
       },
       "fragilite": {
         "pire_question": -52.18526502622956,
-        "gain_sans_pire_question": 7.916789703856818,
+        "gain_sans_pire_question": 12.104926815586717,
         "lecture": "diagnostic d'influence, pas un test"
       },
       "brier_critere_L7": {
-        "ecart_moyen": -0.012628554132905812,
+        "ecart_moyen": -0.012567172575865423,
         "accord_avec_log": true
       },
       "auc": {
-        "C_symetrique": 0.8055555555555556,
-        "B": 0.7777777777777778
+        "C_symetrique": 0.7857142857142857,
+        "B": 0.7619047619047619
       }
     },
     "par_canal": {
@@ -1291,17 +1341,17 @@
         }
       },
       "exploratoire": {
-        "gain_log_moyen": -0.03768247222245562,
-        "questions_gagnees": 3,
+        "gain_log_moyen": 4.8133273208473835,
+        "questions_gagnees": 4,
         "questions_perdues": 5,
         "verdict": "C_symetrique indéterminé par rapport à B",
         "intervalle_sequentiel_95": [
-          -230.25850929898576,
+          -227.42166372167105,
           230.25850929898576
         ],
         "test_sequentiel": {
-          "e_mieux": 0.8915010483414185,
-          "e_moins_bien": 0.8852592056493349,
+          "e_mieux": 0.9293347136631624,
+          "e_moins_bien": 0.8461360546903399,
           "seuil_mieux": 60.0,
           "seuil_moins_bien": 60.0,
           "hypothese_principale": false,
@@ -1310,46 +1360,46 @@
           "lecture": "e ≥ 20 : écart établi au niveau 0.05, valide à tout moment de consultation ; en dessous, rien n'est établi dans un sens ni dans l'autre"
         },
         "puissance": {
-          "ecart_type": 27.0105363037653,
+          "ecart_type": 30.75113270318064,
           "origine": "observé",
           "borne": 230.25850929940458,
           "test_classique": {
-            "5 points": 181,
-            "10 points": 46,
-            "20 points": 12
+            "5 points": 234,
+            "10 points": 59,
+            "20 points": 15
           },
           "test_sequentiel": {
-            "5 points": 330,
-            "10 points": 130,
+            "5 points": 430,
+            "10 points": 140,
             "20 points": 70
           },
           "lecture": "le test séquentiel est celui que le score applique ; le test classique n'est valide que si l'on fixe le nombre de questions d'avance et qu'on ne regarde qu'une fois"
         },
         "fragilite": {
           "pire_question": -52.18526502622956,
-          "gain_sans_pire_question": 5.177075783178255,
+          "gain_sans_pire_question": 9.995017534218015,
           "lecture": "diagnostic d'influence, pas un test"
         },
         "brier_critere_L7": {
-          "ecart_moyen": 0.0014823328964687734,
-          "accord_avec_log": true
+          "ecart_moyen": 0.0003729223308146466,
+          "accord_avec_log": false
         },
         "auc": {
-          "C_symetrique": 0.8,
-          "B": 0.7666666666666667
+          "C_symetrique": 0.7777777777777778,
+          "B": 0.75
         }
       }
     }
   },
   "C_mediation_sur_C": {
     "note": "en ombre (§33) : règle des médiateurs contre le calcul actuel, mêmes questions",
-    "gain_log_moyen": 0.5960174026777768,
+    "gain_log_moyen": 0.5501699101641017,
     "questions_gagnees": 1,
     "questions_perdues": 0,
     "verdict": "C_mediation indéterminé par rapport à C",
     "intervalle_sequentiel_95": [
-      -690.675477863599,
-      690.675477863599
+      -582.2888826442615,
+      584.4535303802268
     ],
     "test_sequentiel": {
       "e_mieux": 1.001599331314099,
@@ -1362,11 +1412,11 @@
       "lecture": "e ≥ 20 : écart établi au niveau 0.05, valide à tout moment de consultation ; en dessous, rien n'est établi dans un sens ni dans l'autre"
     },
     "puissance": {
-      "ecart_type": 2.0646648472662963,
+      "ecart_type": 1.983665821314085,
       "origine": "observé",
       "borne": 690.6754778648553,
       "test_classique": {
-        "5 points": 2,
+        "5 points": 1,
         "10 points": 1,
         "20 points": 1
       },
@@ -1379,31 +1429,31 @@
     },
     "fragilite": {
       "pire_question": 0.0,
-      "gain_sans_pire_question": 0.6502008029212111,
+      "gain_sans_pire_question": 0.5960174026777768,
       "lecture": "diagnostic d'influence, pas un test"
     },
     "brier_critere_L7": {
-      "ecart_moyen": -0.0028409358059509776,
+      "ecart_moyen": -0.002622402282416287,
       "accord_avec_log": true
     },
     "auc": {
-      "C_mediation": 0.7142857142857143,
-      "C": 0.7142857142857143
+      "C_mediation": 0.675,
+      "C": 0.675
     }
   },
   "C_noisy_or_sur_C": {
     "note": "en ombre (§34) : cartes lues comme des causes (noisy-or) contre le produit, mêmes questions",
-    "gain_log_moyen": -0.2384757376773401,
+    "gain_log_moyen": -0.22013145016372587,
     "questions_gagnees": 3,
-    "questions_perdues": 2,
+    "questions_perdues": 3,
     "verdict": "C_noisy_or indéterminé par rapport à C",
     "intervalle_sequentiel_95": [
-      -690.675477863599,
-      690.675477863599
+      -583.8049105246628,
+      582.9387966492886
     ],
     "test_sequentiel": {
-      "e_mieux": 0.9959896830036742,
-      "e_moins_bien": 0.9991211822842845,
+      "e_mieux": 0.9959896830036741,
+      "e_moins_bien": 0.9991211822842847,
       "seuil_mieux": 60.0,
       "seuil_moins_bien": 60.0,
       "hypothese_principale": false,
@@ -1412,7 +1462,7 @@
       "lecture": "e ≥ 20 : écart établi au niveau 0.05, valide à tout moment de consultation ; en dessous, rien n'est établi dans un sens ni dans l'autre"
     },
     "puissance": {
-      "ecart_type": 2.4171104449119802,
+      "ecart_type": 2.315152045796922,
       "origine": "observé",
       "borne": 690.6754778648553,
       "test_classique": {
@@ -1429,16 +1479,16 @@
     },
     "fragilite": {
       "pire_question": -7.384386632333129,
-      "gain_sans_pire_question": 0.4111525254731862,
+      "gain_sans_pire_question": 0.3768898150170577,
       "lecture": "diagnostic d'influence, pas un test"
     },
     "brier_critere_L7": {
-      "ecart_moyen": 0.0013752682556398461,
+      "ecart_moyen": 0.0012694783898213964,
       "accord_avec_log": true
     },
     "auc": {
-      "C_noisy_or": 0.7142857142857143,
-      "C": 0.7142857142857143
+      "C_noisy_or": 0.675,
+      "C": 0.675
     }
   },
   "C_avec_liaisons_sur_C": {
@@ -1494,17 +1544,17 @@
   "C_mixte_averti_sur_C": null,
   "C_tempere_sur_C": {
     "note": "en ombre (§35) : produit des λ à la puissance 0,5, fixée d'avance, contre C",
-    "gain_log_moyen": -1.0410383335345543,
+    "gain_log_moyen": -3.1950804785058273,
     "questions_gagnees": 4,
-    "questions_perdues": 4,
+    "questions_perdues": 5,
     "verdict": "C_tempere indéterminé par rapport à C",
     "intervalle_sequentiel_95": [
-      -690.675477863599,
-      690.675477863599
+      -589.7645505091753,
+      577.178983576127
     ],
     "test_sequentiel": {
-      "e_mieux": 0.97094441888227,
-      "e_moins_bien": 0.9845570662584988,
+      "e_mieux": 0.9645270545458909,
+      "e_moins_bien": 1.0093572707232923,
       "seuil_mieux": 60.0,
       "seuil_moins_bien": 60.0,
       "hypothese_principale": false,
@@ -1513,13 +1563,13 @@
       "lecture": "e ≥ 20 : écart établi au niveau 0.05, valide à tout moment de consultation ; en dessous, rien n'est établi dans un sens ni dans l'autre"
     },
     "puissance": {
-      "ecart_type": 13.594664904186107,
+      "ecart_type": 15.156923808799244,
       "origine": "observé",
       "borne": 690.6754778648553,
       "test_classique": {
-        "5 points": 46,
-        "10 points": 12,
-        "20 points": 3
+        "5 points": 57,
+        "10 points": 15,
+        "20 points": 4
       },
       "test_sequentiel": {
         "5 points": 600,
@@ -1530,31 +1580,31 @@
     },
     "fragilite": {
       "pire_question": -29.715885157221532,
-      "gain_sans_pire_question": 1.5657659231642618,
+      "gain_sans_pire_question": -0.9850134219461854,
       "lecture": "diagnostic d'influence, pas un test"
     },
     "brier_critere_L7": {
-      "ecart_moyen": 0.0058163490249287355,
+      "ecart_moyen": 0.005888328016780351,
       "accord_avec_log": true
     },
     "auc": {
-      "C_tempere": 0.6857142857142857,
-      "C": 0.7142857142857143
+      "C_tempere": 0.65,
+      "C": 0.675
     }
   },
   "C_generatif_sur_C": {
     "note": "en ombre (§36) : programme génératif (lecteur bruité, rejets comme preuves) contre C",
-    "gain_log_moyen": -0.4415579805161329,
+    "gain_log_moyen": -2.1456984562419663,
     "questions_gagnees": 4,
-    "questions_perdues": 4,
+    "questions_perdues": 5,
     "verdict": "C_generatif indéterminé par rapport à C",
     "intervalle_sequentiel_95": [
       -690.675477863599,
       690.675477863599
     ],
     "test_sequentiel": {
-      "e_mieux": 0.9799736054111013,
-      "e_moins_bien": 0.984938118582231,
+      "e_mieux": 0.9757029108920141,
+      "e_moins_bien": 1.0013458816858156,
       "seuil_mieux": 60.0,
       "seuil_moins_bien": 60.0,
       "hypothese_principale": false,
@@ -1563,16 +1613,16 @@
       "lecture": "e ≥ 20 : écart établi au niveau 0.05, valide à tout moment de consultation ; en dessous, rien n'est établi dans un sens ni dans l'autre"
     },
     "puissance": {
-      "ecart_type": 13.252576627774706,
+      "ecart_type": 13.784511268761548,
       "origine": "observé",
       "borne": 690.6754778648553,
       "test_classique": {
-        "5 points": 44,
-        "10 points": 11,
+        "5 points": 48,
+        "10 points": 12,
         "20 points": 3
       },
       "test_sequentiel": {
-        "5 points": 600,
+        "5 points": 610,
         "10 points": 290,
         "20 points": 150
       },
@@ -1580,16 +1630,16 @@
     },
     "fragilite": {
       "pire_question": -21.809800580280292,
-      "gain_sans_pire_question": 1.9326911972354404,
+      "gain_sans_pire_question": -0.17928824383813372,
       "lecture": "diagnostic d'influence, pas un test"
     },
     "brier_critere_L7": {
-      "ecart_moyen": 0.003358095979094422,
+      "ecart_moyen": 0.003477743834902342,
       "accord_avec_log": true
     },
     "auc": {
-      "C_generatif": 0.75,
-      "C": 0.75
+      "C_generatif": 0.7142857142857143,
+      "C": 0.7142857142857143
     }
   },
   "C_lecture_probabiliste_sur_C": {
@@ -1644,13 +1694,13 @@
   },
   "C_sans_plafond_sur_C": {
     "note": "en ombre (§38) : le même calcul sans troncature du score contre C",
-    "gain_log_moyen": 0.33518810181157505,
+    "gain_log_moyen": 0.30940440167222316,
     "questions_gagnees": 1,
     "questions_perdues": 0,
     "verdict": "C_sans_plafond indéterminé par rapport à C",
     "intervalle_sequentiel_95": [
-      -690.675477863599,
-      690.675477863599
+      -582.7613353184464,
+      583.9786878069677
     ],
     "test_sequentiel": {
       "e_mieux": 1.0008994315013826,
@@ -1663,7 +1713,7 @@
       "lecture": "e ≥ 20 : écart établi au niveau 0.05, valide à tout moment de consultation ; en dessous, rien n'est établi dans un sens ni dans l'autre"
     },
     "puissance": {
-      "ecart_type": 1.161125644860435,
+      "ecart_type": 1.1155734350834563,
       "origine": "observé",
       "borne": 690.6754778648553,
       "test_classique": {
@@ -1680,31 +1730,31 @@
     },
     "fragilite": {
       "pire_question": 0.0,
-      "gain_sans_pire_question": 0.36565974743080915,
+      "gain_sans_pire_question": 0.33518810181157505,
       "lecture": "diagnostic d'influence, pas un test"
     },
     "brier_critere_L7": {
-      "ecart_moyen": -0.00019823226893765902,
+      "ecart_moyen": -0.0001829836328655314,
       "accord_avec_log": true
     },
     "auc": {
-      "C_sans_plafond": 0.7142857142857143,
-      "C": 0.7142857142857143
+      "C_sans_plafond": 0.675,
+      "C": 0.675
     }
   },
   "A_moyen_sur_A": {
     "note": "en ombre (§35) : moyenne de K essais du modèle seul contre le premier essai",
-    "gain_log_moyen": 0.10513574356735086,
-    "questions_gagnees": 22,
-    "questions_perdues": 32,
+    "gain_log_moyen": 0.27350171012629987,
+    "questions_gagnees": 23,
+    "questions_perdues": 36,
     "verdict": "A_moyen indéterminé par rapport à A",
     "intervalle_sequentiel_95": [
-      -64.9392588760906,
-      66.06831097949546
+      -58.800192713743165,
+      60.21998674273338
     ],
     "test_sequentiel": {
-      "e_mieux": 0.9257635329464482,
-      "e_moins_bien": 0.9365615781678547,
+      "e_mieux": 0.9301822399600806,
+      "e_moins_bien": 0.900269318249194,
       "seuil_mieux": 60.0,
       "seuil_moins_bien": 60.0,
       "hypothese_principale": false,
@@ -1713,16 +1763,16 @@
       "lecture": "e ≥ 20 : écart établi au niveau 0.05, valide à tout moment de consultation ; en dessous, rien n'est établi dans un sens ni dans l'autre"
     },
     "puissance": {
-      "ecart_type": 17.188692682032038,
+      "ecart_type": 17.432372740919757,
       "origine": "observé",
       "borne": 690.6754778648553,
       "test_classique": {
-        "5 points": 74,
+        "5 points": 76,
         "10 points": 19,
         "20 points": 5
       },
       "test_sequentiel": {
-        "5 points": 610,
+        "5 points": 620,
         "10 points": 300,
         "20 points": 150
       },
@@ -1730,31 +1780,31 @@
     },
     "fragilite": {
       "pire_question": -26.570316573300566,
-      "gain_sans_pire_question": 0.5814831063685636,
+      "gain_sans_pire_question": 0.7135643049365763,
       "lecture": "diagnostic d'influence, pas un test"
     },
     "brier_critere_L7": {
-      "ecart_moyen": -0.000872709551656925,
+      "ecart_moyen": -0.0007623655913978586,
       "accord_avec_log": true
     },
     "auc": {
-      "A_moyen": 0.501875,
-      "A": 0.5175
+      "A_moyen": 0.473015873015873,
+      "A": 0.49417989417989416
     }
   },
   "C_sur_A_moyen": {
     "note": "en ombre (§35) : C contre A moyenné, la référence qui retire le bruit d'un tirage",
-    "gain_log_moyen": -51.667026379292565,
+    "gain_log_moyen": -70.83463086985252,
     "questions_gagnees": 6,
-    "questions_perdues": 5,
+    "questions_perdues": 6,
     "verdict": "C indéterminé par rapport à A_moyen",
     "intervalle_sequentiel_95": [
       -690.675477863599,
-      690.675477863599
+      647.334832869351
     ],
     "test_sequentiel": {
-      "e_mieux": 0.8677650081266182,
-      "e_moins_bien": 1.0507340501973856,
+      "e_mieux": 0.8377251576931248,
+      "e_moins_bien": 1.3017851439600099,
       "seuil_mieux": 60.0,
       "seuil_moins_bien": 60.0,
       "hypothese_principale": false,
@@ -1763,40 +1813,40 @@
       "lecture": "e ≥ 20 : écart établi au niveau 0.05, valide à tout moment de consultation ; en dessous, rien n'est établi dans un sens ni dans l'autre"
     },
     "puissance": {
-      "ecart_type": 201.5250516411798,
+      "ecart_type": 203.295547633011,
       "origine": "observé",
       "borne": 690.6754778648553,
       "test_classique": {
-        "5 points": 10048,
-        "10 points": 2512,
-        "20 points": 628
+        "5 points": 10226,
+        "10 points": 2557,
+        "20 points": 640
       },
       "test_sequentiel": {
         "5 points": "> 1500",
         "10 points": "> 1500",
-        "20 points": 1270
+        "20 points": 1290
       },
       "lecture": "le test séquentiel est celui que le score applique ; le test classique n'est valide que si l'on fixe le nombre de questions d'avance et qu'on ne regarde qu'une fois"
     },
     "fragilite": {
       "pire_question": -575.7849695926477,
-      "gain_sans_pire_question": 0.7447679420429495,
+      "gain_sans_pire_question": -24.930054622325688,
       "lecture": "diagnostic d'influence, pas un test"
     },
     "brier_critere_L7": {
-      "ecart_moyen": 0.026823000281098505,
+      "ecart_moyen": 0.05584032014229915,
       "accord_avec_log": true
     },
     "auc": {
-      "C": 0.6785714285714286,
-      "A_moyen": 0.5535714285714286
+      "C": 0.625,
+      "A_moyen": 0.484375
     }
   },
   "C_selon_arret_vdi": {
     "note": "en ombre (§34) : Brier de C selon que la borne de valeur de l'information était sous le seuil (arret) ou non ; descriptif, pas un test",
     "arret": {
-      "questions": 7,
-      "brier_C": 0.277355123976919
+      "questions": 8,
+      "brier_C": 0.36432014386229794
     },
     "non_arret": {
       "questions": 5,
@@ -1804,17 +1854,17 @@
     }
   },
   "C_exploratoire_corrige_sur_B": {
-    "gain_log_moyen": -9.895217307795392,
+    "gain_log_moyen": -12.800746739415468,
     "questions_gagnees": 5,
-    "questions_perdues": 5,
+    "questions_perdues": 6,
     "verdict": "C_exploratoire_corrige indéterminé par rapport à B",
     "intervalle_sequentiel_95": [
       -230.25850929898576,
-      230.25850929898576
+      210.1650319865743
     ],
     "test_sequentiel": {
-      "e_mieux": 0.912154405414108,
-      "e_moins_bien": 1.2637859092857457,
+      "e_mieux": 0.890687533572053,
+      "e_moins_bien": 1.4233124968787476,
       "seuil_mieux": 60.0,
       "seuil_moins_bien": 60.0,
       "hypothese_principale": false,
@@ -1823,11 +1873,11 @@
       "lecture": "e ≥ 20 : écart établi au niveau 0.05, valide à tout moment de consultation ; en dessous, rien n'est établi dans un sens ni dans l'autre"
     },
     "puissance": {
-      "ecart_type": 32.523618830914685,
+      "ecart_type": 32.60258660581127,
       "origine": "observé",
       "borne": 230.25850929940458,
       "test_classique": {
-        "5 points": 262,
+        "5 points": 263,
         "10 points": 66,
         "20 points": 17
       },
@@ -1840,16 +1890,16 @@
     },
     "fragilite": {
       "pire_question": -100.69134850635338,
-      "gain_sans_pire_question": -0.8156041879395929,
+      "gain_sans_pire_question": -4.810692033330204,
       "lecture": "diagnostic d'influence, pas un test"
     },
     "brier_critere_L7": {
-      "ecart_moyen": 0.00838627432389043,
+      "ecart_moyen": 0.00814020759989265,
       "accord_avec_log": true
     },
     "auc": {
-      "C_exploratoire_corrige": 0.7,
-      "B": 0.6666666666666666
+      "C_exploratoire_corrige": 0.6571428571428571,
+      "B": 0.6285714285714286
     }
   },
   "compte_sur_B": {
@@ -2004,8 +2054,8 @@
   "statuts_alphabet": {
     "refuse": 5,
     "etat_nul": 5,
-    "hors_strate": 60,
-    "sans_vue": 58,
+    "hors_strate": 62,
+    "sans_vue": 61,
     "estime": 4,
     "hors_alphabet": 1,
     "panne": 1
@@ -2013,36 +2063,36 @@
   "calibration_par_groupe": {
     "horizon": {
       "≤ 30 j": {
-        "n": 27,
-        "oui": 12,
+        "n": 29,
+        "oui": 14,
         "petit": true,
         "B": {
-          "n": 27,
+          "n": 29,
           "petit": true,
-          "moyenne_annoncee": 0.384,
-          "frequence_observee": 0.444,
+          "moyenne_annoncee": 0.367,
+          "frequence_observee": 0.483,
           "murphy": {
-            "n": 27,
-            "fiabilite": 0.0817,
-            "resolution": 0.0506,
-            "incertitude": 0.2469,
-            "brier": 0.2917
+            "n": 29,
+            "fiabilite": 0.1061,
+            "resolution": 0.047,
+            "incertitude": 0.2497,
+            "brier": 0.3234
           },
-          "auc": 0.622
+          "auc": 0.59
         },
         "C": {
-          "n": 12,
+          "n": 13,
           "petit": true,
-          "moyenne_annoncee": 0.416,
-          "frequence_observee": 0.583,
+          "moyenne_annoncee": 0.385,
+          "frequence_observee": 0.615,
           "murphy": {
-            "n": 12,
-            "fiabilite": 0.077,
-            "resolution": 0.0458,
-            "incertitude": 0.2431,
-            "brier": 0.2782
+            "n": 13,
+            "fiabilite": 0.1201,
+            "resolution": 0.0316,
+            "incertitude": 0.2367,
+            "brier": 0.3317
           },
-          "auc": 0.714
+          "auc": 0.675
         }
       }
     },
@@ -2064,7 +2114,7 @@
       "marqueur_non_rempli": 37,
       "contredit": 9,
       "non_classe": 1,
-      "non_cherchee": 166,
+      "non_cherchee": 171,
       "aucun_fait": 2
     },
     "lecture": "aucun_fait = recherche ; marqueur_non_rempli = marqueur ou vraie absence ; contredit = vraie absence de structure (seul motif qui renseigne sur l'alphabet)"
@@ -2074,14 +2124,14 @@
     "B": 1,
     "C": 0,
     "AB": 0,
-    "M": 103
+    "M": 108
   },
   "regle_arret_M": {
-    "n": 53,
-    "M": 0.7342,
-    "A": 0.7632,
-    "ecart_M_moins_A": -0.0291,
-    "verdict": "en attente (53 sur 100)"
+    "n": 57,
+    "M": 0.7473,
+    "A": 0.7749,
+    "ecart_M_moins_A": -0.0276,
+    "verdict": "en attente (57 sur 100)"
   },
   "ombre_depart_C": {
     "n": 0
@@ -2089,7 +2139,7 @@
   "par_modele": {
     "azure_ai/gpt-5-mini": {
       "questions": 75,
-      "resolues": 54,
+      "resolues": 57,
       "C_sur_B_gain_log_moyen": null,
       "C_sur_B_verdict": null
     },
@@ -2107,16 +2157,16 @@
     },
     "openai/deepseek-v4-pro:cloud": {
       "questions": 47,
-      "resolues": 14,
+      "resolues": 16,
       "C_sur_B_gain_log_moyen": 35.31392891064245,
       "C_sur_B_verdict": "C indéterminé par rapport à B"
     },
     "ovh/gpt-oss-120b": {
-      "questions": 1,
+      "questions": 6,
       "resolues": 0,
       "C_sur_B_gain_log_moyen": null,
       "C_sur_B_verdict": null
     }
   },
-  "calcule_le": "2026-12-29T03:43:38+00:00"
+  "calcule_le": "2026-12-30T03:46:08+00:00"
 }

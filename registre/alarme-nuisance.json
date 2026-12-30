@@ -1,8 +1,8 @@
 {
- "calcule_le": "2026-12-29",
+ "calcule_le": "2026-12-30",
  "procedure": "preenregistrements/alarme-nuisance.md",
  "seuil_e": 20.0,
- "traces": 105,
+ "traces": 110,
  "suivis": {
   "brique:escalade": {
    "questions": 1,
@@ -17,9 +17,9 @@
    "alarme": false
   },
   "pipeline": {
-   "questions": 48,
-   "perte_cumulee_points": -213.5,
-   "e": 0.904,
+   "questions": 52,
+   "perte_cumulee_points": -216.9,
+   "e": 0.903,
    "alarme": false
   }
  },

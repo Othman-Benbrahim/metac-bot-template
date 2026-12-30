@@ -1,10 +1,10 @@
 {
  "w": 0.15,
- "questions_au_journal": 49,
- "resolues": 25,
- "ecart_moyen": -0.0886,
+ "questions_au_journal": 52,
+ "resolues": 26,
+ "ecart_moyen": -0.0807,
  "e_processus": {
-  "richesse": 1.1632,
+  "richesse": 1.1535,
   "seuil": 20.0,
   "atteint_a": null,
   "trajet": [
@@ -32,7 +32,8 @@
    1.1523,
    1.1428,
    1.1677,
-   1.1632
+   1.1632,
+   1.1535
   ]
  },
  "verdict": "en cours",
@@ -261,6 +262,15 @@
    "p_bot_gagnante": 0.38,
    "p_melange_gagnante": 0.3605,
    "ecart": 0.0527
+  },
+  {
+   "question_id": "47013",
+   "titre": "Which of these companies will have the highest rank among their group on CompaniesMarketCa",
+   "n_options": 5,
+   "constatee_le": "2026-12-30T03:46:08+00:00",
+   "p_bot_gagnante": 0.74,
+   "p_melange_gagnante": 0.659,
+   "ecart": 0.1159
   }
  ],
  "note": "écart = perte(mélange) − perte(bot) sur l'option gagnante ; négatif : le mélange aide"

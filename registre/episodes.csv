@@ -48,8 +48,8 @@ question_id,date,canal,evenement,strate,statut_C,p_B,p_C,issue,COM,CRO,CTR,EME,H
 47490,2026-12-23,C,PÉRIODICITÉ@13 apparait,13,hors_strate,0.008767123287671232,,,,,R:non_cherchee,,,,,,,,,,,R:non_cherchee,,R:non_cherchee
 47491,2026-12-23,C,INCERTITUDE@4 disparait,4,hors_strate,0.004383561643835615,,,,,f,,,F,,,,,R:non_cherchee,,,,,
 47492,2026-12-23,C,HIÉRARCHIE@5 apparait,5,hors_strate,0.043835616438356165,,,f,,,f,,,,f,,,f,,,,,
-47493,2026-12-24,C,SEUIL@6 apparait,6,hors_strate,0.007575757575757576,,,,,f,R:non_cherchee,,R:non_cherchee,,,,,,,,,,R:non_cherchee
-47495,2026-12-24,C,SEUIL@6 apparait,6,hors_strate,0.27973568281938327,,,,R:non_cherchee,R:non_cherchee,R:non_cherchee,,R:non_cherchee,,,,,,,,,,
+47493,2026-12-24,C,SEUIL@6 apparait,6,hors_strate,0.007575757575757576,,1,,,f,R:non_cherchee,,R:non_cherchee,,,,,,,,,,R:non_cherchee
+47495,2026-12-24,C,SEUIL@6 apparait,6,hors_strate,0.27973568281938327,,1,,R:non_cherchee,R:non_cherchee,R:non_cherchee,,R:non_cherchee,,,,,,,,,,
 47496,2026-12-24,C,CONTRAINTE@6 apparait,6,hors_strate,0.8571428571428571,,,,R:non_cherchee,,,,F,,R:non_cherchee,,,,,,R:non_cherchee,,
 47497,2026-12-24,C,PÉRIODICITÉ@11 apparait,11,hors_strate,0.4,,,,,R:non_cherchee,,,R:non_cherchee,,,,,,,,R:non_cherchee,,R:non_cherchee
 47499,2026-12-24,C,PÉRIODICITÉ@13 apparait,13,hors_strate,0.5025641025641026,,,,,R:non_cherchee,,,R:non_cherchee,,,,,,,,,,R:non_cherchee
@@ -63,3 +63,5 @@ question_id,date,canal,evenement,strate,statut_C,p_B,p_C,issue,COM,CRO,CTR,EME,H
 47618,2026-12-28,C,CONTRAINTE@8 persiste,8,hors_strate,0.00037359900373599,,,,,f,,f,f,,R:non_cherchee,,,,,,,,
 47619,2026-12-28,C,SEUIL@6 apparait,6,hors_strate,0.2857142857142857,,,,f,f,,,f,,,f,,,,,,,
 47621,2026-12-28,C,SEUIL@6 apparait,6,hors_strate,0.75,,,,F,F,,,R:marqueur_non_rempli,,,f,,,,,,,
+47642,2026-12-29,C,PÉRIODICITÉ@1 apparait,1,hors_strate,0.0502283105022831,,,,,R:non_cherchee,,,,,,,,,,,R:non_cherchee,,R:non_cherchee
+47644,2026-12-29,C,CONTRAINTE@2 apparait,2,hors_strate,0.8333333333333334,,,,,,,,R:non_cherchee,,R:non_cherchee,,,,,,,,
