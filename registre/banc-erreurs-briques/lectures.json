@@ -15,12 +15,13 @@
   },
   "prix": {
    "type": "binaire",
-   "issues_admises": 1,
-   "jugees": 5,
+   "issues_admises": 2,
+   "jugees": 6,
    "hors_domaine": 3,
    "verdicts": {
     "conforme": 2,
-    "hors_domaine": 3
+    "hors_domaine": 3,
+    "contre_terrain": 1
    },
    "integrite": {}
   },
@@ -39,8 +40,8 @@
   "briques_en_echec_au_scellement": 0,
   "compteurs": {}
  },
- "questions_vues": 3516,
- "questions_declenchees": 72,
+ "questions_vues": 3906,
+ "questions_declenchees": 83,
  "issues_non_admissibles": 0,
- "mis_a_jour": "2026-12-29"
+ "mis_a_jour": "2026-12-30"
 }
