@@ -1,13 +1,13 @@
 {
- "jour": "2026-12-29",
+ "jour": "2026-12-30",
  "gdelt_lu": true,
  "alertes": [
   {
    "guerre": "russie_ukraine",
-   "jour": "2026-12-29",
+   "jour": "2026-12-30",
    "sources": {
     "puits": {
-     "n": 15
+     "n": 34
     }
    },
    "statut": "a_verifier",
@@ -109,6 +109,41 @@
      "lien": "https://www.lemonde.fr/m-le-mag/article/2026/12/29/la-guerre-en-ukraine-a-travers-les-lettres-d-olga-et-de-sasha-pour-2027-j-ai-souhaite-a-tous-mes-etudiants-qu-on-puisse-enfin-enlever-le-t-du-mot-treve-et-voir-ce-reve-se-realiser_6826259_4500055.html",
      "source": "lemonde.fr",
      "jour": "2026-12-29",
+     "classe": "treve_declaree"
+    },
+    {
+     "titre": "EN DIRECT, guerre en Ukraine : l’UE s’indigne de l’intensification des bombardements russes entre « les cessez-le-feu de fin d’année »",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-la-pologne-craint-un-desinteret-de-la-part-des-etats-unis-apres-leur-attaque-sur-cuba_6825724_3210.html",
+     "source": "lemonde.fr",
+     "jour": "2026-12-29",
+     "classe": "treve_refusee_ou_rompue"
+    },
+    {
+     "titre": "Russia injures 3 in ballistic missile attack on Kyiv hours before New Year's ceasefire begins",
+     "lien": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
+     "source": "kyivindependent.com",
+     "jour": "2026-12-29",
+     "classe": "treve_refusee_ou_rompue"
+    },
+    {
+     "titre": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+     "lien": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+     "source": "bbc.co.uk",
+     "jour": "2026-12-30",
+     "classe": "treve_proposee_ou_negociee"
+    },
+    {
+     "titre": "Trump and Putin discuss final steps of fragile holiday truce",
+     "lien": "https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire",
+     "source": "axios.com",
+     "jour": "2026-12-30",
+     "classe": "treve_refusee_ou_rompue"
+    },
+    {
+     "titre": "Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire",
+     "lien": "https://oilprice.com/Energy/Energy-General/Russia-Pounds-Ukraines-Power-Grid-Hours-Before-New-Year-Cease-Fire.html",
+     "source": "oilprice.com",
+     "jour": "2026-12-30",
      "classe": "treve_refusee_ou_rompue"
     }
    ]

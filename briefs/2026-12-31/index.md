@@ -1,0 +1,18 @@
+# Briefs du 2026-12-31
+
+- [rejet-de-la-demande-de-reduction-de-peine-de-jair-bolsonaro](rejet-de-la-demande-de-reduction-de-peine-de-jair-bolsonaro.md) (gemini/gemini-flash-latest)
+- [arrestation-d-un-homme-a-hong-kong-pour-trafic-de-drogue-d-u](arrestation-d-un-homme-a-hong-kong-pour-trafic-de-drogue-d-u.md) (mistral/mistral-small-latest)
+- [une-militante-russe-exfiltree-du-kazakhstan-vers-la-france-a](une-militante-russe-exfiltree-du-kazakhstan-vers-la-france-a.md) (mistral/mistral-small-latest)
+- [diaz-canel-rejette-toute-capitulation-de-cuba-apres-une-frap](diaz-canel-rejette-toute-capitulation-de-cuba-apres-une-frap.md) (mistral/mistral-small-latest)
+- [bilan-2026-des-operations-antiterroristes-au-pakistan-hausse](bilan-2026-des-operations-antiterroristes-au-pakistan-hausse.md) (mistral/mistral-small-latest)
+- [rumeurs-d-attaques-americaines-contre-l-iran-apres-des-tensi](rumeurs-d-attaques-americaines-contre-l-iran-apres-des-tensi.md) (mistral/mistral-small-latest)
+- [benin-arrestations-liees-a-la-tentative-de-coup-d-etat-de-20](benin-arrestations-liees-a-la-tentative-de-coup-d-etat-de-20.md) (mistral/mistral-small-latest)
+- [seisme-de-magnitude-6-8-au-large-de-l-indonesie](seisme-de-magnitude-6-8-au-large-de-l-indonesie.md) (mistral/mistral-small-latest)
+- [eff-defense-du-droit-de-s-exprimer-en-ligne-face-aux-surveil](eff-defense-du-droit-de-s-exprimer-en-ligne-face-aux-surveil.md) (mistral/mistral-small-latest)
+- [nouvelle-strategie-spatiale-americaine-ambitions-et-incertit](nouvelle-strategie-spatiale-americaine-ambitions-et-incertit.md) (mistral/mistral-small-latest)
+- [predictions-de-l-ia-pour-2027-selon-le-ceo-de-microsoft-ai](predictions-de-l-ia-pour-2027-selon-le-ceo-de-microsoft-ai.md) (mistral/mistral-small-latest)
+- [les-frappes-americaines-a-cuba-n-influencent-pas-la-strategi](les-frappes-americaines-a-cuba-n-influencent-pas-la-strategi.md) (mistral/mistral-small-latest)
+- [l-ia-et-les-capteurs-lacustres-pourraient-ameliorer-les-aler](l-ia-et-les-capteurs-lacustres-pourraient-ameliorer-les-aler.md) (mistral/mistral-small-latest)
+- [gamechangers-2026-criminal-groups-stay-a-step-ahead-in-latin](gamechangers-2026-criminal-groups-stay-a-step-ahead-in-latin.md) (gemini/gemini-flash-latest)
+- [une-communaute-portugaise-mobilise-les-reseaux-sociaux-contr](une-communaute-portugaise-mobilise-les-reseaux-sociaux-contr.md) (mistral/mistral-small-latest)
+- [nouvelles-negociations-de-paix-ukraine-russie-envisagees-en](nouvelles-negociations-de-paix-ukraine-russie-envisagees-en.md) (mistral/mistral-small-latest)
