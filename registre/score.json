@@ -1,8 +1,8 @@
 {
   "a_lire_d_abord": "Orientation : voir README.md et README-alphabet.md (« Orientation actuelle »). Ce qui est POSTÉ : bras M ou A, remplacés par une brique mécanique quand une règle testée s'applique (journaux journal-*.jsonl : seuils, competitions, scrutin, banque-centrale, garde-fou, juge…). EN OMBRE, jamais posté : le bras C et ses variantes. Les diagnostics fidelite_plan, diversite_lectures, invariance_lecteur, preselection_ombre, C_*_sur_B et C_*_sur_C portent sur cette ombre, pas sur la prévision postée.",
-  "lignes": 148,
+  "lignes": 149,
   "lignes_essai_exclues": 9,
-  "questions": 131,
+  "questions": 132,
   "resolues": 73,
   "retouchees": [],
   "dossiers_non_conformes": [
@@ -280,9 +280,9 @@
     "lecture": "entropie basse, états distincts rares ou états nuls quasi constants : le lecteur s'effondre"
   },
   "sorties_illisibles": {
-    "lignes": 139,
+    "lignes": 140,
     "illisibles": 4,
-    "part": 0.0288,
+    "part": 0.0286,
     "par_modele": {
       "non_renseigne (avant 0.6.0)": {
         "lignes": 11,
@@ -306,7 +306,7 @@
         "part": 0.0851
       },
       "ovh/gpt-oss-120b": {
-        "lignes": 6,
+        "lignes": 7,
         "illisibles": 0,
         "etapes": {},
         "part": 0.0
@@ -315,19 +315,19 @@
     "lecture": "part élevée : le modèle échoue au format ; ces lignes n'ont pas de lecture, ce n'est pas un état nul"
   },
   "preselection_ombre": {
-    "questions": 126,
-    "calculees": 126,
+    "questions": 127,
+    "calculees": 127,
     "indisponibles": 0,
-    "recouvrement_moyen": 0.2916,
-    "jaccard_moyen": 0.1909,
-    "rang_moyen_evenement": 6.5952,
+    "recouvrement_moyen": 0.2946,
+    "jaccard_moyen": 0.1934,
+    "rang_moyen_evenement": 6.5669,
     "modeles": [
       "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
     ],
     "lecture": "recouvrement haut et stable : la présélection retrouve le choix du planificateur ; bas : le planificateur voit autre chose que le texte de la question"
   },
   "couts": {
-    "total_usd": 38.93,
+    "total_usd": 38.96,
     "par_modele": {
       "azure_ai/gpt-5-mini": {
         "questions": 195,
@@ -340,8 +340,8 @@
         "moyenne_usd": 0.029
       },
       "ovh/gpt-oss-120b": {
-        "questions": 26,
-        "total_usd": 0.72,
+        "questions": 27,
+        "total_usd": 0.75,
         "moyenne_usd": 0.028
       }
     },
@@ -387,7 +387,8 @@
       "2026-12-25": 0.12,
       "2026-12-26": 0.06,
       "2026-12-28": 1.14,
-      "2026-12-29": 0.51
+      "2026-12-29": 0.51,
+      "2026-12-30": 0.03
     }
   },
   "negation_A": {
@@ -400,13 +401,13 @@
     "lecture": "incohérence élevée : la probabilité du modèle dépend de la formulation, pas seulement de la situation"
   },
   "fidelite_plan": {
-    "relus": 126,
+    "relus": 127,
     "verdicts": {
-      "non": 124,
+      "non": 125,
       "partiel": 2
     },
     "types_ecart": {
-      "autre_evenement": 126,
+      "autre_evenement": 127,
       "mauvaise_semantique": 57,
       "evenement_plus_difficile": 1,
       "negation": 4,
@@ -647,16 +648,16 @@
       "dispersion_B_moyenne": 0.0007423624757164913
     },
     "0.10.411": {
-      "lignes": 80,
+      "lignes": 81,
       "statuts": {
-        "sans_vue": 27,
+        "sans_vue": 28,
         "hors_strate": 47,
         "estime": 2,
         "etat_nul": 3,
         "panne": 1
       },
       "classe": {
-        "figee": 79
+        "figee": 80
       },
       "mots_ancres": 72,
       "mots_non_attribues": 42,
@@ -664,8 +665,8 @@
     }
   },
   "effectifs_diagnostics": {
-    "lignes_publiees": 139,
-    "questions_scorees": 131
+    "lignes_publiees": 140,
+    "questions_scorees": 132
   },
   "rappel": "73 questions résolues : décider du plafonnement de la valeur postée (voir plafonnement_etudie et README-alphabet.md, « Décisions en attente »).",
   "statuts_exploratoires": {
@@ -2055,7 +2056,7 @@
     "refuse": 5,
     "etat_nul": 5,
     "hors_strate": 62,
-    "sans_vue": 61,
+    "sans_vue": 62,
     "estime": 4,
     "hors_alphabet": 1,
     "panne": 1
@@ -2124,7 +2125,7 @@
     "B": 1,
     "C": 0,
     "AB": 0,
-    "M": 108
+    "M": 109
   },
   "regle_arret_M": {
     "n": 57,
@@ -2162,11 +2163,11 @@
       "C_sur_B_verdict": "C indéterminé par rapport à B"
     },
     "ovh/gpt-oss-120b": {
-      "questions": 6,
+      "questions": 7,
       "resolues": 0,
       "C_sur_B_gain_log_moyen": null,
       "C_sur_B_verdict": null
     }
   },
-  "calcule_le": "2026-12-30T03:46:08+00:00"
+  "calcule_le": "2026-12-31T03:45:14+00:00"
 }
