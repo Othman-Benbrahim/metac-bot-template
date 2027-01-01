@@ -4,10 +4,11 @@
   "escalade": {
    "type": "binaire",
    "issues_admises": 0,
-   "jugees": 0,
-   "hors_domaine": 0,
+   "jugees": 1,
+   "hors_domaine": 1,
    "verdicts": {
-    "rejete": 1
+    "rejete": 1,
+    "hors_domaine": 1
    },
    "integrite": {
     "scelle_pas_avant_issue": 1
@@ -15,13 +16,13 @@
   },
   "prix": {
    "type": "binaire",
-   "issues_admises": 2,
-   "jugees": 6,
-   "hors_domaine": 3,
+   "issues_admises": 5,
+   "jugees": 13,
+   "hors_domaine": 6,
    "verdicts": {
-    "conforme": 2,
-    "hors_domaine": 3,
-    "contre_terrain": 1
+    "conforme": 5,
+    "contre_terrain": 2,
+    "hors_domaine": 6
    },
    "integrite": {}
   },
@@ -40,8 +41,8 @@
   "briques_en_echec_au_scellement": 0,
   "compteurs": {}
  },
- "questions_vues": 4166,
- "questions_declenchees": 88,
- "issues_non_admissibles": 0,
- "mis_a_jour": "2026-12-31"
+ "questions_vues": 4491,
+ "questions_declenchees": 93,
+ "issues_non_admissibles": 1,
+ "mis_a_jour": "2027-01-01"
 }
