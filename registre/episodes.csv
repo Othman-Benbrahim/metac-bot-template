@@ -14,7 +14,7 @@ question_id,date,canal,evenement,strate,statut_C,p_B,p_C,issue,COM,CRO,CTR,EME,H
 47153,2026-12-01,C,TRANSFORMATION@10 apparait,10,hors_strate,0.0005475701574264203,,1,,,R:contredit,,,,,,,,,,,R:contredit,,
 47157,2026-12-01,C,CONTRAINTE@13 apparait,13,hors_strate,0.0004803073967339097,,0,,R:marqueur_non_rempli,,R:marqueur_non_rempli,,R:contredit,,,,,,,,,,
 47159,2026-12-02,C,CONTRAINTE@8 apparait,8,hors_strate,0.0037332005973120955,,0,,R:marqueur_non_rempli,,R:marqueur_non_rempli,,f,,,,,,,,,,
-47063,2026-12-04,C,HIÉRARCHIE@13 apparait,13,hors_strate,0.021348119909894298,,,f,,,R:marqueur_non_rempli,,,,,,,f,,,,,
+47063,2026-12-04,C,HIÉRARCHIE@13 apparait,13,hors_strate,0.021348119909894298,,1,f,,,R:marqueur_non_rempli,,,,,,,f,,,,,
 47188,2026-12-09,C,SEUIL@5 persiste,5,hors_strate,0.6666666666666666,,1,,R:contredit,,,,,R:marqueur_non_rempli,,,,,,,R:contredit,,
 47192,2026-12-10,C,CONTRAINTE@8 apparait,8,hors_strate,0.9432947433304968,,1,,f,,R:contredit,,f,,,,,,,,,,
 47335,2026-12-14,C,SEUIL@1 apparait,1,hors_strate,0.8938390449093812,,1,,,R:non_cherchee,,,,,,,,,f,,,,f
@@ -54,7 +54,7 @@ question_id,date,canal,evenement,strate,statut_C,p_B,p_C,issue,COM,CRO,CTR,EME,H
 47497,2026-12-24,C,PÉRIODICITÉ@11 apparait,11,hors_strate,0.4,,,,,R:non_cherchee,,,R:non_cherchee,,,,,,,,R:non_cherchee,,R:non_cherchee
 47499,2026-12-24,C,PÉRIODICITÉ@13 apparait,13,hors_strate,0.5025641025641026,,,,,R:non_cherchee,,,R:non_cherchee,,,,,,,,,,R:non_cherchee
 47500,2026-12-24,C,SEUIL@6 apparait,6,hors_strate,0.010273972602739725,,,,f,f,R:non_cherchee,,,,,,,,,,,,
-47504,2026-12-25,C,SEUIL@13 apparait,13,hors_strate,0.05,,,,,f,,,f,R:non_cherchee,f,,,,,,,,
+47504,2026-12-25,C,SEUIL@13 apparait,13,hors_strate,0.05,,0,,,f,,,f,R:non_cherchee,f,,,,,,,,
 47588,2026-12-28,C,CONTRAINTE@5 persiste,5,hors_strate,0.5,,,,,F,,R:non_cherchee,R:non_cherchee,,,,,,,,,,R:non_cherchee
 47594,2026-12-28,C,SEUIL@6 apparait,6,hors_strate,0.55,,,,R:non_cherchee,R:non_cherchee,,,R:non_cherchee,,,,,,,,,,
 47596,2026-12-28,C,SEUIL@6 apparait,6,hors_strate,0.115625,,,,f,f,,,,,,f,,,,,,,f

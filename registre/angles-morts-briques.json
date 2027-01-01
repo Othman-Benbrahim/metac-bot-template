@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-31",
- "questions_ouvertes": 143,
+ "genere_le": "2027-01-01",
+ "questions_ouvertes": 131,
  "etats": {
-  "aucune": 123,
+  "aucune": 111,
   "servie": 3,
   "reconnue depuis la prévision": 9,
   "reconnue sans servir": 8
@@ -202,7 +202,7 @@
   {
    "type": "binaire",
    "forme": "autre",
-   "questions": 22,
+   "questions": 20,
    "compartiments": {
     "sciences-techniques:recherche": 2,
     "calendriers-echeances:elections": 1,
@@ -217,11 +217,11 @@
   {
    "type": "numerique",
    "forme": "autre",
-   "questions": 16,
+   "questions": 14,
    "compartiments": {
     "dirigeants-elus:executifs": 2,
     "politique-americaine:executif": 2,
-    "economie-entreprises:conjoncture": 2
+    "crises-bancaires:marches": 2
    },
    "exemples": [
     "What will net outlays by the US government be in millions of dollars in FY 2028?",
@@ -232,16 +232,16 @@
   {
    "type": "numerique",
    "forme": "prix ou rendement",
-   "questions": 16,
+   "questions": 13,
    "compartiments": {
-    "crises-bancaires:seuils_de_prix": 9,
-    "crises-bancaires:marches": 8,
-    "economie-entreprises:finance_entreprise": 8
+    "crises-bancaires:marches": 7,
+    "crises-bancaires:seuils_de_prix": 7,
+    "economie-entreprises:finance_entreprise": 7
    },
    "exemples": [
-    "What will Moderna's closing stock price be on December 31, 2026?",
-    "What will be the Italian 10Y Bond Yield on December 30, 2026?",
-    "What will be the Japanese 10Y Bond Yield on December 30, 2026?"
+    "How much will Gold Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 18 - Jan 1)",
+    "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026? (Dec 21 - Jan 1 (wider range))",
+    "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 21 - Jan 1)"
    ]
   },
   {
@@ -274,21 +274,6 @@
    ]
   },
   {
-   "type": "numerique",
-   "forme": "publication ou annonce",
-   "questions": 7,
-   "compartiments": {
-    "sciences-techniques:sorties_modeles": 2,
-    "inflation-mondiale:prix_conso": 1,
-    "inflation-mondiale:statistiques": 1
-   },
-   "exemples": [
-    "What will Turkey's annual core CPI inflation (special CPI aggregate indicator C) be for December 2026, as published by TURKSTAT?",
-    "What will South Korea's Manufacturing Average Capacity Utilization Rate be for November 2026, as first published by the Ministry of Data and Statistics?",
-    "What labour force participation rate for Saudi nationals will GASTAT report for Q3 2026?"
-   ]
-  },
-  {
    "type": "binaire",
    "forme": "prix ou rendement",
    "questions": 6,
@@ -306,7 +291,7 @@
   {
    "type": "numerique",
    "forme": "économie, indicateur",
-   "questions": 6,
+   "questions": 5,
    "compartiments": {
     "economie-entreprises:conjoncture": 2,
     "inflation-mondiale:salaires": 2,
@@ -315,22 +300,22 @@
    "exemples": [
     "What will the average interest rate on the US federal government's total debt be at the end of these fiscal years? (FY 2028 (ending Sep 30, 2028))",
     "What will be the average US 30-year Fixed-Rate Mortgage on December 31, 2026?",
-    "What will be the weekly overall influenza hospital admission rate in England for week commencing December 21, 2026?"
+    "What will be the advance seasonally adjusted initial unemployment claims figure for the week ending January 2, 2027?"
    ]
   },
   {
-   "type": "binaire",
-   "forme": "dirigeant, mandat",
-   "questions": 4,
+   "type": "numerique",
+   "forme": "publication ou annonce",
+   "questions": 5,
    "compartiments": {
-    "dirigeants-elus:executifs": 3,
-    "dirigeants-elus:diplomatie_personnelle": 1,
-    "dirigeants-elus:ministres": 1
+    "sciences-techniques:sorties_modeles": 2,
+    "inflation-mondiale:prix_conso": 1,
+    "inflation-mondiale:statistiques": 1
    },
    "exemples": [
-    "Will the sitting U.S. president’s net worth reach ≥4x its value before they became president at any point in the following years? (2025-2026)",
-    "Will the sitting U.S. president’s net worth reach ≥4x its value before they became president at any point in the following years? (2027-2028)",
-    "Will Russian Foreign Minister Sergey Lavrov visit Florida in December 2026?"
+    "What will Turkey's annual core CPI inflation (special CPI aggregate indicator C) be for December 2026, as published by TURKSTAT?",
+    "What will Destatis report as the revised October 2026 real retail turnover month-on-month change in its 7 January 2027 release?",
+    "What will the December 2026 change in total US nonfarm payrolls be, as first reported by the BLS (scheduled for January 8, 2027)?"
    ]
   },
   {
@@ -346,6 +331,21 @@
     "Will Moderna and Merck's FDA application for intismeran autogene for melanoma be submitted before 2027?",
     "Will the SEC publicly consider requiring filers to use the term \"super intelligence\" before January 7, 2027?",
     "Will the Ninth Circuit issue its decision in xAI's appeal challenging California's AB 2013 (generative-AI training-data transparency law) before January 8, 2027?"
+   ]
+  },
+  {
+   "type": "binaire",
+   "forme": "dirigeant, mandat",
+   "questions": 3,
+   "compartiments": {
+    "dirigeants-elus:executifs": 2,
+    "dirigeants-elus:diplomatie_personnelle": 1,
+    "dirigeants-elus:ministres": 1
+   },
+   "exemples": [
+    "Will the sitting U.S. president’s net worth reach ≥4x its value before they became president at any point in the following years? (2025-2026)",
+    "Will the sitting U.S. president’s net worth reach ≥4x its value before they became president at any point in the following years? (2027-2028)",
+    "Will Russian Foreign Minister Sergey Lavrov visit Florida in December 2026?"
    ]
   },
   {
@@ -430,20 +430,6 @@
    "exemples": [
     "Which AI lab will have the top-scoring model on the Arena \"Creative Writing\" leaderboard on January 1, 2027?",
     "Which lab's model will rank #1 on the LMArena (arena.ai) Text leaderboard (overall, default view) on January 5, 2027?"
-   ]
-  },
-  {
-   "type": "numerique",
-   "forme": "élection, vote, sondage",
-   "questions": 2,
-   "compartiments": {
-    "calendriers-echeances:elections": 2,
-    "dirigeants-elus:mandats_succession": 2,
-    "politique-interieure:dirigeants": 1
-   },
-   "exemples": [
-    "What will voter turnout be in the first round of Serbia’s December 2026 presidential election?",
-    "On January 7, 2027, what percentage will Rasmussen Reports' daily presidential tracking poll show approving of President Trump's job performance?"
    ]
   },
   {
@@ -560,6 +546,19 @@
    "compartiments": {},
    "exemples": [
     "Which HHS region will report the highest influenza hospital admission rate in the first FluView weekly report published on or after January 7, 2027?"
+   ]
+  },
+  {
+   "type": "numerique",
+   "forme": "élection, vote, sondage",
+   "questions": 1,
+   "compartiments": {
+    "calendriers-echeances:elections": 1,
+    "dirigeants-elus:executifs": 1,
+    "dirigeants-elus:mandats_succession": 1
+   },
+   "exemples": [
+    "On January 7, 2027, what percentage will Rasmussen Reports' daily presidential tracking poll show approving of President Trump's job performance?"
    ]
   }
  ],
