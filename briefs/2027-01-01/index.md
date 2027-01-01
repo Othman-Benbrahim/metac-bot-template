@@ -1,0 +1,18 @@
+# Briefs du 2027-01-01
+
+- [mise-en-place-de-droits-de-douane-americains-sur-le-cuivre-r](mise-en-place-de-droits-de-douane-americains-sur-le-cuivre-r.md) (gemini/gemini-flash-latest)
+- [entree-en-vigueur-de-l-interdiction-de-fumer-a-hong-kong-en](entree-en-vigueur-de-l-interdiction-de-fumer-a-hong-kong-en.md) (gemini/gemini-flash-latest)
+- [entree-en-vigueur-d-une-treve-du-nouvel-an-entre-moscou-et-k](entree-en-vigueur-d-une-treve-du-nouvel-an-entre-moscou-et-k.md) (gemini/gemini-flash-latest)
+- [debat-houleux-a-l-onu-apres-une-frappe-americaine-a-cuba](debat-houleux-a-l-onu-apres-une-frappe-americaine-a-cuba.md) (gemini/gemini-flash-latest)
+- [confirmation-judiciaire-du-renvoi-de-l-ex-president-du-fonds](confirmation-judiciaire-du-renvoi-de-l-ex-president-du-fonds.md) (gemini/gemini-flash-latest)
+- [marche-anti-indienne-stoppee-par-les-forces-de-l-ordre-a-dac](marche-anti-indienne-stoppee-par-les-forces-de-l-ordre-a-dac.md) (gemini/gemini-flash-latest)
+- [benin-seize-interpellations-apres-la-tentative-de-coup-d-eta](benin-seize-interpellations-apres-la-tentative-de-coup-d-eta.md) (gemini/gemini-flash-latest)
+- [entree-en-vigueur-de-l-interdiction-du-gnl-russe-sous-contra](entree-en-vigueur-de-l-interdiction-du-gnl-russe-sous-contra.md) (gemini/gemini-flash-latest)
+- [la-france-coupe-des-sites-publics-apres-des-cyberattaques](la-france-coupe-des-sites-publics-apres-des-cyberattaques.md) (mistral/mistral-small-latest)
+- [neutralisation-d-un-petrolier-par-un-aeronef-militaire-ameri](neutralisation-d-un-petrolier-par-un-aeronef-militaire-ameri.md) (gemini/gemini-flash-latest)
+- [bilan-thematique-de-l-annee-2026-selon-le-grand-continent](bilan-thematique-de-l-annee-2026-selon-le-grand-continent.md) (gemini/gemini-flash-latest)
+- [calme-precaire-a-matanzas-au-lendemain-d-une-attaque-america](calme-precaire-a-matanzas-au-lendemain-d-une-attaque-america.md) (gemini/gemini-flash-latest)
+- [les-technologies-liees-a-la-russie-constituent-une-menace-hy](les-technologies-liees-a-la-russie-constituent-une-menace-hy.md) (gemini/gemini-flash-latest)
+- [mandats-d-arret-contre-des-dirigeants-petroliers-irakiens-ap](mandats-d-arret-contre-des-dirigeants-petroliers-irakiens-ap.md) (mistral/mistral-small-latest)
+- [les-etats-unis-augmentent-les-droits-de-douane-sur-les-voitu](les-etats-unis-augmentent-les-droits-de-douane-sur-les-voitu.md) (mistral/mistral-small-latest)
+- [pakistan-bilan-d-affrontements-armes-dans-deux-provinces](pakistan-bilan-d-affrontements-armes-dans-deux-provinces.md) (mistral/mistral-small-latest)
