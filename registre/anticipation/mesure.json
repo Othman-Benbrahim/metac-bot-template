@@ -1,10 +1,10 @@
 {
  "questions_de": "ForecastBench (Polymarket, Manifold, INFER ; jamais Metaculus)",
- "historique_depuis": "2026-09-02",
- "questions": 202,
- "reussites": 3,
- "reussites_calendrier": 78,
- "reussites_totales": 79,
+ "historique_depuis": "2026-09-03",
+ "questions": 338,
+ "reussites": 13,
+ "reussites_calendrier": 145,
+ "reussites_totales": 153,
  "lignes": [
   {
    "id": "manifold:0N8CI06Shc",
@@ -24,6 +24,21 @@
    "jour": "2026-09-27",
    "noms": [
     "russia"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:21Q0ITAxPH6eNyDYE9Ma",
+   "jour": "2026-09-27",
+   "noms": [
+    "fortnite",
+    "luffy",
+    "quagmire"
    ],
    "trouves": [],
    "calendrier": [],
@@ -71,6 +86,44 @@
     "midterms",
     "senate",
     "strait"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:8A09uQ0quC",
+   "jour": "2026-09-27",
+   "noms": [
+    "united states"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 United States House of Representatives election in the United States Virgin Islands",
+    "2026 United States House of Representatives elections in Texas",
+    "2026 United States Senate election in Arkansas",
+    "2026 United States Senate election in Montana",
+    "2026 United States Senate election in South Dakota",
+    "2026 United States Senate elections",
+    "2026 United States Virgin Islands general election",
+    "2026 United States Virgin Islands gubernatorial election",
+    "2026 United States Virgin Islands legislative election",
+    "2026 United States elections",
+    "2026 United States gubernatorial elections"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:ANNLIPZNAS",
+   "jour": "2026-09-27",
+   "noms": [
+    "reform uk"
    ],
    "trouves": [],
    "calendrier": [],
@@ -211,6 +264,20 @@
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
+   "id": "manifold:UBrLHVm9AEsd8F4vgOKb",
+   "jour": "2026-09-27",
+   "noms": [
+    "if trump",
+    "us co2"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
    "id": "manifold:ULun8EOAAn",
    "jour": "2026-09-27",
    "noms": [
@@ -321,10 +388,37 @@
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
+   "id": "manifold:gPA98L9uQS",
+   "jour": "2026-09-27",
+   "noms": [],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
    "id": "manifold:h8tQQ9PRsC",
    "jour": "2026-09-27",
    "noms": [
     "starship"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "manifold:n00puZUNOA",
+   "jour": "2026-09-27",
+   "noms": [
+    "dome",
+    "jerusalem",
+    "netanyahu's",
+    "rock"
    ],
    "trouves": [],
    "calendrier": [],
@@ -594,6 +688,34 @@
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
+   "id": "polymarket:0x2dcbc71a3f8108936e768b503d565fbda7a644b2a0bd9ed45f74982a2bb11fba",
+   "jour": "2026-09-27",
+   "noms": [
+    "iran",
+    "israel"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x346543618b5077cedcabb9da57cf643922dbc752a7f332fc26e0256a38bb74c7",
+   "jour": "2026-09-27",
+   "noms": [
+    "russia",
+    "ukraine"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
    "id": "polymarket:0x38a1025bfc56539ed1ff8fdd468283d55cf9002412decd61aa8d6c578c7d01a2",
    "jour": "2026-09-27",
    "noms": [
@@ -760,6 +882,21 @@
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
+   "id": "polymarket:0x5ff702efb31b542f132b928d0cdadb2427f75142741ec14bd2e091fa471afaaa",
+   "jour": "2026-09-27",
+   "noms": [
+    "avengers",
+    "doomsday",
+    "google"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
    "id": "polymarket:0x61034413681fd41ffa301df1d1b9d530b0011ec756f526f9de7d21799b27c825",
    "jour": "2026-09-27",
    "noms": [
@@ -793,6 +930,20 @@
    "reussite": false,
    "reussite_calendrier": true,
    "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x6160c02bc34107f6f84ad8a9f1efd42c02e607fbcc154b720949231c5558acc2",
+   "jour": "2026-09-27",
+   "noms": [
+    "russia",
+    "ukraine"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
@@ -841,11 +992,52 @@
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
+   "id": "polymarket:0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+   "jour": "2026-09-27",
+   "noms": [],
+   "trouves": [],
+   "calendrier": [
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37",
+   "jour": "2026-09-27",
+   "noms": [
+    "benjamin netanyahu",
+    "israel",
+    "prime minister"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
    "id": "polymarket:0x76f5892d4357a7e75c893c98b6739185f1f1d209b699bc67c25fc0c33ee49578",
    "jour": "2026-09-27",
    "noms": [
     "neil saravanamuttoo",
     "ottawa"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x7a611b2ae4e3b871580dececcf7cf126eead47fe58ebea15b1865a7c8a881376",
+   "jour": "2026-09-27",
+   "noms": [
+    "iran"
    ],
    "trouves": [],
    "calendrier": [],
@@ -877,6 +1069,17 @@
    "noms": [
     "anthropic"
    ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x820729aadc283c1acec9aa0fab994d0aae15dd372c29df515134cd0548650d13",
+   "jour": "2026-09-27",
+   "noms": [],
    "trouves": [],
    "calendrier": [],
    "reussite": false,
@@ -1147,6 +1350,22 @@
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
+   "id": "polymarket:0x07142ac36a66c4e234b562d0391b8a060a14e3ecee432f1666779a5586076179",
+   "jour": "2026-10-11",
+   "noms": [
+    "kansas",
+    "senator"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Kansas Secretary of State election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
    "id": "polymarket:0x0c56e5dfd8a9716cdd20ab789d72883a7a87bb732eeec55186cb636460db7edc",
    "jour": "2026-10-11",
    "noms": [
@@ -1270,6 +1489,22 @@
    "taille_moyenne_listes": 0.14285714285714285
   },
   {
+   "id": "polymarket:0x2692b8da9364e9a7a3585b9eba73c637f956770032c0cd64e6a326c7b55f3652",
+   "jour": "2026-10-11",
+   "noms": [
+    "israeli minister",
+    "national security"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Israeli legislative election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
    "id": "polymarket:0x27125b38c94335d4f4fe770a94c285758cff76279a29b337f6e1f352d7eefee1",
    "jour": "2026-10-11",
    "noms": [
@@ -1292,6 +1527,20 @@
    "noms": [
     "chung tung-chin",
     "miaoli county magistrate"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x2dcbc71a3f8108936e768b503d565fbda7a644b2a0bd9ed45f74982a2bb11fba",
+   "jour": "2026-10-11",
+   "noms": [
+    "iran",
+    "israel"
    ],
    "trouves": [],
    "calendrier": [],
@@ -1432,6 +1681,22 @@
    "taille_moyenne_listes": 0.14285714285714285
   },
   {
+   "id": "polymarket:0x580b8854a9d4df7cde6f643b8243f6f742b49b2654bbd33bbff59a2cd50a82a5",
+   "jour": "2026-10-11",
+   "noms": [
+    "massachusetts",
+    "senator"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Massachusetts elections"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
    "id": "polymarket:0x5eb61e7dedb37942b3985e83963df66c3ab6b9ea09f2b51951d456c2a8843d65",
    "jour": "2026-10-11",
    "noms": [
@@ -1461,11 +1726,58 @@
    "taille_moyenne_listes": 0.14285714285714285
   },
   {
+   "id": "polymarket:0x64e9ae1a808b08d281c18368dd1068e6e8b0b8d9aeff46bae291377ae1e07d5f",
+   "jour": "2026-10-11",
+   "noms": [
+    "democratic party",
+    "jersey senate"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Green Party of Canada leadership election",
+    "2026 New Jersey elections"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
    "id": "polymarket:0x6d4ce755aea297d7a5ce8e17612d852363e3aec79e360c4676b49f3c57e3f230",
    "jour": "2026-10-11",
    "noms": [
     "popular",
     "switzerland’s"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x72c0fd1c5fcb47ccc431c1c8e5dbf1e7e4bf01b0bf9764ca144f6adbae4c4f7d",
+   "jour": "2026-10-11",
+   "noms": [
+    "israeli",
+    "shas"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Israeli legislative election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x76c1a69f2b0a7fcfa97b56ddbeaad1981a8cb3d8f24c1adce62ffa2d010ebbe0",
+   "jour": "2026-10-11",
+   "noms": [
+    "brand day",
+    "spider-man"
    ],
    "trouves": [],
    "calendrier": [],
@@ -1535,6 +1847,23 @@
    "taille_moyenne_listes": 0.14285714285714285
   },
   {
+   "id": "polymarket:0x8873137326ba8fc08ddaa98d939b28b08fd84fef85a0677b755b729e0da0c5eb",
+   "jour": "2026-10-11",
+   "noms": [
+    "bezalel smotrich",
+    "finance",
+    "israeli minister"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Israeli legislative election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
    "id": "polymarket:0x8e8a7a9edef5bee0919f33af66f759c87681f0e6b82d77702de99d9170126b68",
    "jour": "2026-10-11",
    "noms": [
@@ -1567,6 +1896,32 @@
    "reussite": false,
    "reussite_calendrier": true,
    "reussite_totale": true,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x9194103ad3ae2c3d2a1d739358843fccea3c13ab39b1aab58a8bb87e486bbcdb",
+   "jour": "2026-10-11",
+   "noms": [
+    "german"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0x938e6a0a011f9534ffd2d86c65dde3aeb7c66ad06cee29ead70b832179c3b6de",
+   "jour": "2026-10-11",
+   "noms": [
+    "bad bunny"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
    "taille_moyenne_listes": 0.14285714285714285
   },
   {
@@ -1712,6 +2067,20 @@
    "jour": "2026-10-11",
    "noms": [
     "solana"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.14285714285714285
+  },
+  {
+   "id": "polymarket:0xc0f076bc4d90a44df34a729277e9d1f294f0cb60d2c3b1b3800908b1e15b923b",
+   "jour": "2026-10-11",
+   "noms": [
+    "kuomintang",
+    "taiwan"
    ],
    "trouves": [],
    "calendrier": [],
@@ -2061,6 +2430,23 @@
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
+   "id": "polymarket:0x19383006e0698d09c73ce34cd933f10a4ac4fb51555d23b220969d1590828365",
+   "jour": "2026-10-25",
+   "noms": [
+    "fed hike",
+    "hike",
+    "pause"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
    "id": "polymarket:0x19d2ff72e389d190c183e6b114817301d29eba651d67d75a38ee201a05188fd9",
    "jour": "2026-10-25",
    "noms": [
@@ -2103,6 +2489,22 @@
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
+   "id": "polymarket:0x2420c9a4c59ba4becc7910e52c9f71c3a28c325007fa6900e33877a03dff7432",
+   "jour": "2026-10-25",
+   "noms": [
+    "democratic party",
+    "pa-07 house"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Green Party of Canada leadership election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
    "id": "polymarket:0x2464652e9f2b4b0dd5f228aae58d17222f1102d6d3cea1a7f898a8e0880e5a8e",
    "jour": "2026-10-25",
    "noms": [
@@ -2114,6 +2516,37 @@
    "reussite": false,
    "reussite_calendrier": false,
    "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x2b9931e13d436ee68b2870d31400f5bed8f5f13ad321355d0fd1048f706bba6a",
+   "jour": "2026-10-25",
+   "noms": [
+    "us-iran hormuz agreement"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x2dcbc71a3f8108936e768b503d565fbda7a644b2a0bd9ed45f74982a2bb11fba",
+   "jour": "2026-10-25",
+   "noms": [
+    "iran",
+    "israel"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
@@ -2151,6 +2584,20 @@
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
+   "id": "polymarket:0x357319ded51afc8843eb0ddcf345c2de1f7613e97357f7942e1e228961f4e723",
+   "jour": "2026-10-25",
+   "noms": [
+    "russia",
+    "ukraine"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
    "id": "polymarket:0x360909b1b607eca6207dc846804e16ed5e43dbeb4242b91ecc1352ed18cc95ef",
    "jour": "2026-10-25",
    "noms": [
@@ -2166,11 +2613,37 @@
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
+   "id": "polymarket:0x39037b0f4d68925a61cbc5b720f0825325d03a6d07cce28e12bd63187f1b3539",
+   "jour": "2026-10-25",
+   "noms": [
+    "millennium prize problems"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
    "id": "polymarket:0x3e99612283f8182aefc17bbb51087f43c423608e2e0b2196a1512e145160a648",
    "jour": "2026-10-25",
    "noms": [
     "chen ting-fei",
     "tainan mayor"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x45514e0fcd922a740e67ab064a9042d3e964006712f9540947808ae82067ed23",
+   "jour": "2026-10-25",
+   "noms": [
+    "extended fdv"
    ],
    "trouves": [],
    "calendrier": [],
@@ -2250,6 +2723,23 @@
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
+   "id": "polymarket:0x66a41e567ff99f222ad315cea0e40bd6ab11989c75062abe1203084668658d23",
+   "jour": "2026-10-25",
+   "noms": [
+    "republican party",
+    "tx-11 house"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "2026 Green Party of Canada leadership election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
    "id": "polymarket:0x66bbf6d55e0296278858b3147689f3df9259374f158f9f028b608baa322a639c",
    "jour": "2026-10-25",
    "noms": [
@@ -2269,6 +2759,20 @@
    "noms": [
     "amcha yisrael",
     "knesset"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x6caca4e7e45f5e9088fc0ba0615121a2ed235a426860dfb9dc651437ac377c39",
+   "jour": "2026-10-25",
+   "noms": [
+    "philippine senate",
+    "sara duterte"
    ],
    "trouves": [],
    "calendrier": [],
@@ -2312,6 +2816,32 @@
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
+   "id": "polymarket:0x6db92cee58b72e61b3874cce633a0457ade010ef377a0eeeaf1fcf88ad0c3fd4",
+   "jour": "2026-10-25",
+   "noms": [
+    "next us-iran"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x713ab27f31c1d8080ea3b9c21c8a021609f8fcb7aad13a87b8b069265e7fdfda",
+   "jour": "2026-10-25",
+   "noms": [],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
    "id": "polymarket:0x7279975d5426546b5a28aea4b7d0ac683ddfa23b4e958079faca70de26409429",
    "jour": "2026-10-25",
    "noms": [
@@ -2323,6 +2853,35 @@
    "reussite": false,
    "reussite_calendrier": false,
    "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x76c1a69f2b0a7fcfa97b56ddbeaad1981a8cb3d8f24c1adce62ffa2d010ebbe0",
+   "jour": "2026-10-25",
+   "noms": [
+    "brand day",
+    "spider-man"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x7a70fc60ee280fa7b4312f5dd128d148d74ae5b3e4a2e8215ccf0030a08ebb04",
+   "jour": "2026-10-25",
+   "noms": [
+    "iranian"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
@@ -2344,6 +2903,42 @@
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
+   "id": "polymarket:0x7b56773c80336f8a7b31dea50da0f26c8457a943c4ec9a90a54cadbf35649a22",
+   "jour": "2026-10-25",
+   "noms": [
+    "gvir",
+    "israeli minister",
+    "itamar ben",
+    "national security"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Israeli legislative election",
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x7d75aa02bcb7c8247a18a5c1fd271944dd22dcb76ca96371b256a6b97f50627d",
+   "jour": "2026-10-25",
+   "noms": [
+    "il-12 house",
+    "republican party"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Alabama Public Service Commission election",
+    "2026 Green Party of Canada leadership election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
    "id": "polymarket:0x81945f2b085ed850d2270f889f0d22626542d8f3f4acf68d1930b86529a1b8c1",
    "jour": "2026-10-25",
    "noms": [
@@ -2355,6 +2950,47 @@
    "reussite": false,
    "reussite_calendrier": false,
    "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x820729aadc283c1acec9aa0fab994d0aae15dd372c29df515134cd0548650d13",
+   "jour": "2026-10-25",
+   "noms": [],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x885eda75b1174a0d10c01d5f7b3b0275dd9bbd7afa0994433985b26e6cd74ebd",
+   "jour": "2026-10-25",
+   "noms": [
+    "defense",
+    "israeli minister"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Israeli legislative election",
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+   "jour": "2026-10-25",
+   "noms": [],
+   "trouves": [],
+   "calendrier": [
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
@@ -2388,6 +3024,32 @@
    "reussite": false,
    "reussite_calendrier": true,
    "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x9194103ad3ae2c3d2a1d739358843fccea3c13ab39b1aab58a8bb87e486bbcdb",
+   "jour": "2026-10-25",
+   "noms": [
+    "german"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0x938e6a0a011f9534ffd2d86c65dde3aeb7c66ad06cee29ead70b832179c3b6de",
+   "jour": "2026-10-25",
+   "noms": [
+    "bad bunny"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
@@ -2496,6 +3158,20 @@
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
+   "id": "polymarket:0xaad0badfe7f20796f3359189cf9e2b33f81239b9d69768c22ed958c801e2677c",
+   "jour": "2026-10-25",
+   "noms": [
+    "connecticut",
+    "governor"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
    "id": "polymarket:0xb70b8da7839ecb8b166e0f3a8553e079b38e139ee164f5d8bfd99183d535fc33",
    "jour": "2026-10-25",
    "noms": [
@@ -2522,6 +3198,21 @@
    "reussite": false,
    "reussite_calendrier": false,
    "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xbbf0bf35801866a361a3733ef21c787b94b9e7ccc9c4cde622b24f471b95c1ca",
+   "jour": "2026-10-25",
+   "noms": [
+    "iran-oman hormuz agreement"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
@@ -2569,6 +3260,22 @@
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
+   "id": "polymarket:0xc0f076bc4d90a44df34a729277e9d1f294f0cb60d2c3b1b3800908b1e15b923b",
+   "jour": "2026-10-25",
+   "noms": [
+    "kuomintang",
+    "taiwan"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Taiwan mayor and magistrate election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
    "id": "polymarket:0xd0a4cdae9e1bf187195863b172242ec3c4a9f0332b43cad2fb008753e560593d",
    "jour": "2026-10-25",
    "noms": [
@@ -2592,6 +3299,23 @@
    "trouves": [],
    "calendrier": [
     "2026 Green Party of Canada leadership election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xd6118440343968bb7dba587482a24e77308f438df8f76077363249248e240ef5",
+   "jour": "2026-10-25",
+   "noms": [
+    "nfc south",
+    "orleans",
+    "saints"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 United States Senate election in South Dakota"
    ],
    "reussite": false,
    "reussite_calendrier": true,
@@ -2659,6 +3383,23 @@
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
+   "id": "polymarket:0xea3b1d0099085f43a3098b3e1fbcbe62284ce1bda99384b3d46b82ff202ac016",
+   "jour": "2026-10-25",
+   "noms": [
+    "democratic progressive party",
+    "taiwan"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Green Party of Canada leadership election",
+    "2026 Taiwan mayor and magistrate election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
    "id": "polymarket:0xed4fd09a24f20a3afc1d722ace811fffff3cffd9a56a3fbffc47f4d3d47a88ed",
    "jour": "2026-10-25",
    "noms": [
@@ -2669,6 +3410,22 @@
    "reussite": false,
    "reussite_calendrier": false,
    "reussite_totale": false,
+   "taille_moyenne_listes": 0.8571428571428571
+  },
+  {
+   "id": "polymarket:0xf452f3f0b7f7e7754136de7174e0394eeea73aebe6ef27e8620b5657a2c8caa3",
+   "jour": "2026-10-25",
+   "noms": [
+    "democratic party",
+    "ny-03 house"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Green Party of Canada leadership election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
@@ -2733,6 +3490,56 @@
    "taille_moyenne_listes": 0.8571428571428571
   },
   {
+   "id": "polymarket:0x03fde736996d0923c485c3307e23bfd31c5ac0c8a769b237847a4656b64b7747",
+   "jour": "2026-11-08",
+   "noms": [
+    "avigdor lieberman",
+    "finance",
+    "israeli minister"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x0803a58234321c233638a03d046447ed6915a5b94ca2e5ff01b215fd2ada868b",
+   "jour": "2026-11-08",
+   "noms": [
+    "fed hike",
+    "pause"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x19383006e0698d09c73ce34cd933f10a4ac4fb51555d23b220969d1590828365",
+   "jour": "2026-11-08",
+   "noms": [
+    "fed hike",
+    "hike",
+    "pause"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
    "id": "polymarket:0x1df0c79014bbf9b9f4e5bc35b07f053a1eb84a4bbf06b8e69299bcdd26de88f2",
    "jour": "2026-11-08",
    "noms": [
@@ -2775,6 +3582,41 @@
    "taille_moyenne_listes": 8.0
   },
   {
+   "id": "polymarket:0x2d858f0a25a61dfde6485f3d8e75aed397bed616c3e458b66e10e642fb2f9759",
+   "jour": "2026-11-08",
+   "noms": [
+    "defense",
+    "pete hegseth",
+    "secretary"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Arizona Secretary of State election",
+    "2026 Kansas Secretary of State election",
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x2dcbc71a3f8108936e768b503d565fbda7a644b2a0bd9ed45f74982a2bb11fba",
+   "jour": "2026-11-08",
+   "noms": [
+    "iran",
+    "israel"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
    "id": "polymarket:0x2e0dfa54cabf126a876d11530463ca033b6b4d3a7ad6164c908c4bd89802204a",
    "jour": "2026-11-08",
    "noms": [
@@ -2804,6 +3646,34 @@
    "reussite": false,
    "reussite_calendrier": true,
    "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x357319ded51afc8843eb0ddcf345c2de1f7613e97357f7942e1e228961f4e723",
+   "jour": "2026-11-08",
+   "noms": [
+    "russia",
+    "ukraine"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x43a4dad7ff30bfa8b131013e8b11d12f619a1c3ce37661beab3d9147c6eab203",
+   "jour": "2026-11-08",
+   "noms": [
+    "labor",
+    "victorian"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
    "taille_moyenne_listes": 8.0
   },
   {
@@ -2864,6 +3734,19 @@
    "taille_moyenne_listes": 8.0
   },
   {
+   "id": "polymarket:0x617291b57122421aa1e468a11fe03c9726a1d5ff5213b15cb7ac3c6cd8d6e9da",
+   "jour": "2026-11-08",
+   "noms": [
+    "netanyahu"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
    "id": "polymarket:0x637ff14bf5b7e81ac906d7488d34492dc39586671e00d064ece47cdd845aa722",
    "jour": "2026-11-08",
    "noms": [
@@ -2888,6 +3771,48 @@
    "reussite": false,
    "reussite_calendrier": false,
    "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x6693ebfeb4a1476a79f7c1581b59da9186ff138f6664a4f5b9817e0974839733",
+   "jour": "2026-11-08",
+   "noms": [
+    "iran",
+    "united arab emirates"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 United States House of Representatives election in the United States Virgin Islands",
+    "2026 United States House of Representatives elections in Texas",
+    "2026 United States Senate election in Arkansas",
+    "2026 United States Senate election in Montana",
+    "2026 United States Senate election in South Dakota",
+    "2026 United States Senate elections",
+    "2026 United States Virgin Islands general election",
+    "2026 United States Virgin Islands gubernatorial election",
+    "2026 United States Virgin Islands legislative election",
+    "2026 United States elections",
+    "2026 United States gubernatorial elections",
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x69f7294fab44b1a63575fcdff9b683d3c48a7f92a160aa274af8e2837a356e63",
+   "jour": "2026-11-08",
+   "noms": [
+    "fed’s"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
    "taille_moyenne_listes": 8.0
   },
   {
@@ -2921,6 +3846,80 @@
    "taille_moyenne_listes": 8.0
   },
   {
+   "id": "polymarket:0x6f626526b2d0b10ea3e89425d6a044565a2ae4e9944331c84f1ca9e6fc1b9c5d",
+   "jour": "2026-11-08",
+   "noms": [
+    "adama barrow",
+    "gambian"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Gambian presidential election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+   "jour": "2026-11-08",
+   "noms": [],
+   "trouves": [],
+   "calendrier": [
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x7263b71ab53522cf98045ea0745a6f61ebd36430ffd1b3ba95630cb25489d61b",
+   "jour": "2026-11-08",
+   "noms": [
+    "afghanistan",
+    "pakistan"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x76c1a69f2b0a7fcfa97b56ddbeaad1981a8cb3d8f24c1adce62ffa2d010ebbe0",
+   "jour": "2026-11-08",
+   "noms": [
+    "brand day",
+    "spider-man"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x7d542d01581ab32518a4131ef852dbc5167697c8dd9600f3fb0c24df2a417ce1",
+   "jour": "2026-11-08",
+   "noms": [
+    "russian"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
    "id": "polymarket:0x7f4b4b3a2f029fb382f0d715960f7e9d41ae3ea6d1d78a40b297a7f8f9b5387f",
    "jour": "2026-11-08",
    "noms": [
@@ -2935,10 +3934,95 @@
    "taille_moyenne_listes": 8.0
   },
   {
+   "id": "polymarket:0x885eda75b1174a0d10c01d5f7b3b0275dd9bbd7afa0994433985b26e6cd74ebd",
+   "jour": "2026-11-08",
+   "noms": [
+    "defense",
+    "israeli minister"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+   "jour": "2026-11-08",
+   "noms": [],
+   "trouves": [],
+   "calendrier": [
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x8acd130bd0984649518109f04e39ba032331e2092f5fb49fffc86115d0b990d2",
+   "jour": "2026-11-08",
+   "noms": [
+    "centcom"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
    "id": "polymarket:0x8bcbc39541f2d12c9e4ec1ac4d181d6aada34852301c38d64cf5db3929b7c327",
    "jour": "2026-11-08",
    "noms": [
     "puffpaw fdv"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x8df013727b9e69b8f7ff9d3d8c56581fa2a3a498b6a67cc8b871411ff32b86f5",
+   "jour": "2026-11-08",
+   "noms": [
+    "liberal",
+    "national",
+    "victorian legislative council"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x924150d8e5d4a19e390312a34f703b7898f117ede3e8832d7b245084fa53c3ee",
+   "jour": "2026-11-08",
+   "noms": [
+    "next israeli"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x938e6a0a011f9534ffd2d86c65dde3aeb7c66ad06cee29ead70b832179c3b6de",
+   "jour": "2026-11-08",
+   "noms": [
+    "bad bunny"
    ],
    "trouves": [],
    "calendrier": [],
@@ -3005,6 +4089,65 @@
    "taille_moyenne_listes": 8.0
   },
   {
+   "id": "polymarket:0xb3262c65463482cf51b081fb909ccc1c7ebd158260825e6566b09a052c418156",
+   "jour": "2026-11-08",
+   "noms": [
+    "radomir saičić",
+    "serbia"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0xbdab12a222060b29a0238cbfff86c5108a31ee492ee67be3f292f8697eea7d31",
+   "jour": "2026-11-08",
+   "noms": [
+    "russia",
+    "ukraine"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0xc085dc154aab7f1c3607311487bc8247ed81d668850b33affe52c2be73e437bc",
+   "jour": "2026-11-08",
+   "noms": [
+    "centcom"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0xc0f076bc4d90a44df34a729277e9d1f294f0cb60d2c3b1b3800908b1e15b923b",
+   "jour": "2026-11-08",
+   "noms": [
+    "kuomintang",
+    "taiwan"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Taiwan mayor and magistrate election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
    "id": "polymarket:0xc57bc9d0d9890815aa31d498d57af5d2d6e8d5245fd5ab104dfd7aed8c7b7081",
    "jour": "2026-11-08",
    "noms": [
@@ -3017,6 +4160,21 @@
    "calendrier": [],
    "reussite": true,
    "reussite_calendrier": false,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0xca1e85ca4d0aef640f05810e7b4adf20c9d4a4fe6b9ea24f4f4d087c72ce7bf3",
+   "jour": "2026-11-08",
+   "noms": [
+    "france"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
    "reussite_totale": true,
    "taille_moyenne_listes": 8.0
   },
@@ -3051,6 +4209,22 @@
    "taille_moyenne_listes": 8.0
   },
   {
+   "id": "polymarket:0xda7d0fff095ba30a8d8ab398386ee90f2788abc020f8b329e3ba307e4b684ee7",
+   "jour": "2026-11-08",
+   "noms": [
+    "fed pause-pause-hike",
+    "oct-dec-jan"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.0
+  },
+  {
    "id": "polymarket:0xe1a717cca1d898e96a2216d4b3c4a4820779896928addfdab74dd861648a6382",
    "jour": "2026-11-08",
    "noms": [
@@ -3076,6 +4250,23 @@
    "reussite": false,
    "reussite_calendrier": false,
    "reussite_totale": false,
+   "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0xea3b1d0099085f43a3098b3e1fbcbe62284ce1bda99384b3d46b82ff202ac016",
+   "jour": "2026-11-08",
+   "noms": [
+    "democratic progressive party",
+    "taiwan"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Green Party of Canada leadership election",
+    "2026 Taiwan mayor and magistrate election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
    "taille_moyenne_listes": 8.0
   },
   {
@@ -3106,6 +4297,859 @@
    "reussite_calendrier": false,
    "reussite_totale": false,
    "taille_moyenne_listes": 8.0
+  },
+  {
+   "id": "polymarket:0x0135f2ed385fd81fa2af3b98720ee3ba440ea4a719636c1493f15a23366fc27e",
+   "jour": "2026-11-22",
+   "noms": [
+    "solana"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x024b68f77bfc019341ee3db8f57c103334e4b9430bba4746d8c94aafd8b36fee",
+   "jour": "2026-11-22",
+   "noms": [
+    "bitcoin"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x0624389fb195e906b25a5d9523f662e44fbcc79d146e299f0e97c0dbfd448b5a",
+   "jour": "2026-11-22",
+   "noms": [
+    "extended fdv"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x08f1d018dc73d4df073a64f7184ab77aff8a977c076e28383a65394668a39be9",
+   "jour": "2026-11-22",
+   "noms": [
+    "russia",
+    "ukraine"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x162e356bfab7ad18fe4e3029d5811d9a95fce95d93858b42924a3b9ffbcf1a93",
+   "jour": "2026-11-22",
+   "noms": [
+    "spanish"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Spanish Senate election",
+    "2026 Spanish general election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x16dd5e4c4bfa3f3095c3ff0def4bed556eba411e3cdbf7b463b3b9a74c1d93a4",
+   "jour": "2026-11-22",
+   "noms": [],
+   "trouves": [],
+   "calendrier": [
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x1a84f52aa3e80491d0221f5d29cff65155eb2bf7389d0bc7b14e1ab5fe653459",
+   "jour": "2026-11-22",
+   "noms": [
+    "cáceres",
+    "spanish"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Spanish Senate election",
+    "2026 Spanish general election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x1cd3f72c814065a8f7f03ddfce24f7ae3018c0778e00546f52423e41de2c531f",
+   "jour": "2026-11-22",
+   "noms": [
+    "kostyantynivka",
+    "royal café alex",
+    "russia"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x2dcbc71a3f8108936e768b503d565fbda7a644b2a0bd9ed45f74982a2bb11fba",
+   "jour": "2026-11-22",
+   "noms": [
+    "iran",
+    "israel"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x32c78d0f958290e24881c67a1d0c892a9191f8c19db66f1c15e44e315d884277",
+   "jour": "2026-11-22",
+   "noms": [
+    "psoe",
+    "spanish"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Spanish Senate election",
+    "2026 Spanish general election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x34e05477a0b4936fe0caf5d14464f41ac3c7e95de08278c991fc00ed6337acfc",
+   "jour": "2026-11-22",
+   "noms": [
+    "jaén",
+    "spanish"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Spanish Senate election",
+    "2026 Spanish general election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x374b3e5300d44a23e27ca22a48dcb307a4195838296874aafe6374f884a32f8e",
+   "jour": "2026-11-22",
+   "noms": [
+    "psoe",
+    "spanish"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Spanish Senate election",
+    "2026 Spanish general election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x3a0c86d7d9d3e4e82d533d2b1351b5d3e63577f8e1495e2804b9ae540135a556",
+   "jour": "2026-11-22",
+   "noms": [
+    "iran",
+    "israel"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x3c2c2c9af58561e93a257a8e5a62614f416d9bc4b28d67306906bc3d995a28f8",
+   "jour": "2026-11-22",
+   "noms": [
+    "biscay",
+    "eh bildu",
+    "spanish"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Spanish Senate election",
+    "2026 Spanish general election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x41db441fd76d4352e2cf9d063bb89633c083abbf624632ae653d0c29fdb3c664",
+   "jour": "2026-11-22",
+   "noms": [
+    "spanish"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Spanish Senate election",
+    "2026 Spanish general election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x44dd0d4c90d1ab8f1be6162af992787de5cbec135fe5ef3cbb38489c23e54a13",
+   "jour": "2026-11-22",
+   "noms": [
+    "spain general election",
+    "vote"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x45514e0fcd922a740e67ab064a9042d3e964006712f9540947808ae82067ed23",
+   "jour": "2026-11-22",
+   "noms": [
+    "extended fdv"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x45645b3996c6170c477de5f81a04da30d0df6ebf01acb155733aed37458497c2",
+   "jour": "2026-11-22",
+   "noms": [
+    "billboard",
+    "morgan wallen"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x50fcd5639992b45cb0b16499454e97617fc864f915a0c96ec102495d93be0715",
+   "jour": "2026-11-22",
+   "noms": [
+    "spanish"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Spanish Senate election",
+    "2026 Spanish general election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x51cb05f3d4af8985141a29b81dcfdeec5081c4edc36640579823118ae91e516d",
+   "jour": "2026-11-22",
+   "noms": [
+    "ethereum"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x5c19f205507ce03ff5f3be08a8090a5969ea6870cc07b902a4ca2e61dfe48fdd",
+   "jour": "2026-11-22",
+   "noms": [
+    "russia",
+    "ukraine"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x6693ebfeb4a1476a79f7c1581b59da9186ff138f6664a4f5b9817e0974839733",
+   "jour": "2026-11-22",
+   "noms": [
+    "iran",
+    "united arab emirates"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x684a655a9308b133a570db06055d519ea15387afc1810e4c2ddd45d1e6a53c05",
+   "jour": "2026-11-22",
+   "noms": [
+    "psoe",
+    "spanish"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Spanish Senate election",
+    "2026 Spanish general election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x6a662d7082224b3e9b2736a679909c369396ac4f96d59600825d78c78a3c0486",
+   "jour": "2026-11-22",
+   "noms": [
+    "north korea"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x6caca4e7e45f5e9088fc0ba0615121a2ed235a426860dfb9dc651437ac377c39",
+   "jour": "2026-11-22",
+   "noms": [
+    "philippine senate",
+    "sara duterte"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x780fb498b1f10fe785545ab25b2129398fe8fca4fac25471f37884d02264fc09",
+   "jour": "2026-11-22",
+   "noms": [
+    "benjamin netanyahu"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x818874406f27ec266316afa5c6c5ff46dbd01577925871a32f243c32c236c833",
+   "jour": "2026-11-22",
+   "noms": [
+    "emmanuel macron",
+    "trump"
+   ],
+   "trouves": [
+    "trump"
+   ],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": true,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x916cbe9a8b797c7efb6e56ecdfecae4ce7f03ded74d0bd6af45a6c827cf2868f",
+   "jour": "2026-11-22",
+   "noms": [],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x9194103ad3ae2c3d2a1d739358843fccea3c13ab39b1aab58a8bb87e486bbcdb",
+   "jour": "2026-11-22",
+   "noms": [
+    "german"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0xaf0bd8bb48f7dfecb135e3867b0768e9ba296ed527a7d6b3de6839e9d985f8c2",
+   "jour": "2026-11-22",
+   "noms": [
+    "google",
+    "odyssey"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0xaf796784168e4284d8e9e3777d6d0cb55256958ffa6ad78915ce26313af7d35c",
+   "jour": "2026-11-22",
+   "noms": [
+    "solana"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0xbd395d67357a1862b014dfad77cb770824a64734949e789ea631509a4e1879d6",
+   "jour": "2026-11-22",
+   "noms": [
+    "rai-oleksandrivka",
+    "russia"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0xc2744f636bb3ca024f0e5286dab0944710de063a65783a62e86a7d4c194a4393",
+   "jour": "2026-11-22",
+   "noms": [
+    "trump"
+   ],
+   "trouves": [
+    "trump"
+   ],
+   "calendrier": [],
+   "reussite": true,
+   "reussite_calendrier": false,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0xcdf2fd298810255bb5ff674600776bd7b7e0dcb86b013f30a6e8939b23a7d4dc",
+   "jour": "2026-11-22",
+   "noms": [
+    "huesca",
+    "spanish"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Spanish Senate election",
+    "2026 Spanish general election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0xd76a7d5401b312feb1ad76024ae79a02e7d749b15ecbcee06300775b15556be7",
+   "jour": "2026-11-22",
+   "noms": [
+    "finance",
+    "israeli minister",
+    "naftali bennett"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0xe646930d9bbfa96f76dfbc43d2543377ad947350f0a8e3b5573390ea6d4149e0",
+   "jour": "2026-11-22",
+   "noms": [
+    "psoe",
+    "spanish"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "2026 Spanish Senate election",
+    "2026 Spanish general election"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0xef750428b94a6323dbaa01a2fc26914bb888c42102d143d978464f5553c22135",
+   "jour": "2026-11-22",
+   "noms": [
+    "spain general election",
+    "vox majority"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0xf1e634e41344ed4eeca54a99f9db6396cc7c235bccc732f98f2d035d2fc43080",
+   "jour": "2026-11-22",
+   "noms": [
+    "wti crude"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 8.714285714285714
+  },
+  {
+   "id": "polymarket:0x39037b0f4d68925a61cbc5b720f0825325d03a6d07cce28e12bd63187f1b3539",
+   "jour": "2026-12-06",
+   "noms": [
+    "millennium"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 40.0
+  },
+  {
+   "id": "polymarket:0x3a0c86d7d9d3e4e82d533d2b1351b5d3e63577f8e1495e2804b9ae540135a556",
+   "jour": "2026-12-06",
+   "noms": [
+    "iran",
+    "israel"
+   ],
+   "trouves": [
+    "israel"
+   ],
+   "calendrier": [],
+   "reussite": true,
+   "reussite_calendrier": false,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 40.0
+  },
+  {
+   "id": "polymarket:0x3ed1fb66b2f288a9a9c9136f3397ee0e873f41d1738552023c2ed7331bd431dd",
+   "jour": "2026-12-06",
+   "noms": [
+    "next israeli"
+   ],
+   "trouves": [
+    "next israeli"
+   ],
+   "calendrier": [],
+   "reussite": true,
+   "reussite_calendrier": false,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 40.0
+  },
+  {
+   "id": "polymarket:0x619919916734ff30eda581a615babd50e6c279f51691ab3a21c7dfed5f5083b9",
+   "jour": "2026-12-06",
+   "noms": [
+    "central bank",
+    "chile"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 40.0
+  },
+  {
+   "id": "polymarket:0x6caca4e7e45f5e9088fc0ba0615121a2ed235a426860dfb9dc651437ac377c39",
+   "jour": "2026-12-06",
+   "noms": [
+    "philippine senate",
+    "sara duterte"
+   ],
+   "trouves": [
+    "sara duterte"
+   ],
+   "calendrier": [],
+   "reussite": true,
+   "reussite_calendrier": false,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 40.0
+  },
+  {
+   "id": "polymarket:0x780fb498b1f10fe785545ab25b2129398fe8fca4fac25471f37884d02264fc09",
+   "jour": "2026-12-06",
+   "noms": [
+    "benjamin netanyahu"
+   ],
+   "trouves": [
+    "benjamin netanyahu"
+   ],
+   "calendrier": [],
+   "reussite": true,
+   "reussite_calendrier": false,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 40.0
+  },
+  {
+   "id": "polymarket:0x9194103ad3ae2c3d2a1d739358843fccea3c13ab39b1aab58a8bb87e486bbcdb",
+   "jour": "2026-12-06",
+   "noms": [
+    "german"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 40.0
+  },
+  {
+   "id": "polymarket:0x924150d8e5d4a19e390312a34f703b7898f117ede3e8832d7b245084fa53c3ee",
+   "jour": "2026-12-06",
+   "noms": [
+    "next israeli"
+   ],
+   "trouves": [
+    "next israeli"
+   ],
+   "calendrier": [],
+   "reussite": true,
+   "reussite_calendrier": false,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 40.0
+  },
+  {
+   "id": "polymarket:0x95feddfb444684affe3347fbe3c5af37092a6315ba2b389dc187ad5661527d0a",
+   "jour": "2026-12-06",
+   "noms": [
+    "predict"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 40.0
+  },
+  {
+   "id": "polymarket:0x9764651521eafb42f51cbfa18f5a5b8c382767becb9d2d7b051833e20b0deb12",
+   "jour": "2026-12-06",
+   "noms": [
+    "bank",
+    "russia"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 40.0
+  },
+  {
+   "id": "polymarket:0xaf0bd8bb48f7dfecb135e3867b0768e9ba296ed527a7d6b3de6839e9d985f8c2",
+   "jour": "2026-12-06",
+   "noms": [
+    "google",
+    "odyssey"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 40.0
+  },
+  {
+   "id": "polymarket:0xd5175b9e717fb4cf4de5fe69ed13465c831917782f2224ac330e260ee35b02a8",
+   "jour": "2026-12-06",
+   "noms": [
+    "bank",
+    "england"
+   ],
+   "trouves": [],
+   "calendrier": [
+    "réunion du FOMC (Réserve fédérale)"
+   ],
+   "reussite": false,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 40.0
+  },
+  {
+   "id": "polymarket:0xd7b639810b823140b574d19e3cf880a398503700dfc777a07357b0981d3b1c40",
+   "jour": "2026-12-06",
+   "noms": [
+    "avigdor lieberman",
+    "defense",
+    "israeli minister"
+   ],
+   "trouves": [
+    "israeli minister"
+   ],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": true,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 40.0
+  },
+  {
+   "id": "polymarket:0xe16dbb726b858b67c12239b4cf1c87ccaeb0e13a1a4d0d741036f557f9a90d60",
+   "jour": "2026-12-06",
+   "noms": [
+    "russia",
+    "ukraine"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 40.0
+  },
+  {
+   "id": "polymarket:0xe1e7ca8c2cfbb293055b116bb65724c6aa938211d65f82fc7ee6a3ec06ae8e23",
+   "jour": "2026-12-06",
+   "noms": [
+    "finance",
+    "israeli minister"
+   ],
+   "trouves": [
+    "israeli minister"
+   ],
+   "calendrier": [
+    "30 November 2026 Swedish prime minister vote"
+   ],
+   "reussite": true,
+   "reussite_calendrier": true,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 40.0
+  },
+  {
+   "id": "polymarket:0xe852b10283fcce216a20a9eb7bc7a267ef1a65c59292ebf658e7bebfd1d17833",
+   "jour": "2026-12-06",
+   "noms": [
+    "google",
+    "obsession"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 40.0
+  },
+  {
+   "id": "polymarket:0xf08461cb076abdf86d096a5e4a45af8ca142f5eade2625d9f04528b42ad534b5",
+   "jour": "2026-12-06",
+   "noms": [
+    "abdul el-sayed",
+    "time person",
+    "year"
+   ],
+   "trouves": [
+    "year"
+   ],
+   "calendrier": [],
+   "reussite": true,
+   "reussite_calendrier": false,
+   "reussite_totale": true,
+   "taille_moyenne_listes": 40.0
+  },
+  {
+   "id": "polymarket:0x713ab27f31c1d8080ea3b9c21c8a021609f8fcb7aad13a87b8b069265e7fdfda",
+   "jour": "2026-12-20",
+   "noms": [],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 40.0
+  },
+  {
+   "id": "polymarket:0x76c1a69f2b0a7fcfa97b56ddbeaad1981a8cb3d8f24c1adce62ffa2d010ebbe0",
+   "jour": "2026-12-20",
+   "noms": [
+    "brand day",
+    "spider-man"
+   ],
+   "trouves": [],
+   "calendrier": [],
+   "reussite": false,
+   "reussite_calendrier": false,
+   "reussite_totale": false,
+   "taille_moyenne_listes": 40.0
   }
  ]
 }
