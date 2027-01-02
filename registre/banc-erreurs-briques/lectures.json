@@ -3,10 +3,11 @@
  "etat": {
   "escalade": {
    "type": "binaire",
-   "issues_admises": 0,
-   "jugees": 1,
+   "issues_admises": 2,
+   "jugees": 3,
    "hors_domaine": 1,
    "verdicts": {
+    "conforme": 2,
     "rejete": 1,
     "hors_domaine": 1
    },
@@ -41,8 +42,8 @@
   "briques_en_echec_au_scellement": 0,
   "compteurs": {}
  },
- "questions_vues": 4491,
- "questions_declenchees": 93,
+ "questions_vues": 5264,
+ "questions_declenchees": 121,
  "issues_non_admissibles": 1,
- "mis_a_jour": "2027-01-01"
+ "mis_a_jour": "2027-01-02"
 }
