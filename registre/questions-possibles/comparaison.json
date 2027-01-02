@@ -1,31 +1,35 @@
 {
- "date": "2027-01-01",
- "listes_completes": 6,
+ "date": "2027-01-02",
+ "listes_completes": 7,
  "par_mecanisme": {
   "calendrier": {
-   "possibles": 43,
-   "suivis": 18
+   "possibles": 61,
+   "suivis": 22
   },
   "attention": {
-   "possibles": 317,
-   "suivis": 56
+   "possibles": 359,
+   "suivis": 63
   },
   "seuil": {
-   "possibles": 166,
-   "suivis": 117
+   "possibles": 191,
+   "suivis": 139
   },
   "induction": {
-   "possibles": 5,
-   "suivis": 5
+   "possibles": 6,
+   "suivis": 6
+  },
+  "frequence": {
+   "possibles": 80,
+   "suivis": 80
   }
  },
  "temoins": {
-  "possibles": 75,
-  "suivis": 52
+  "possibles": 77,
+  "suivis": 54
  },
  "deja_vus": [
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "entite:7375",
    "mecanisme": "attention",
    "nom": "Lisa Su",
@@ -50,32 +54,27 @@
    ]
   },
   {
-   "jour": "2026-12-19",
-   "id": "theme:minerais-critiques:cuivre",
+   "jour": "2026-12-20",
+   "id": "theme:asie-du-nord-est:coree_du_nord",
    "mecanisme": "attention",
-   "nom": "Cuivre",
+   "nom": "Corée du Nord (programmes nucléaire et balistique)",
    "compartiment": null,
-   "questions": 8,
+   "questions": 2,
    "exemples": [
     {
      "plateforme": "kalshi",
-     "titre": "Copper price on Dec 22, 2026 at 5:00 PM EST?",
+     "titre": "Where will Trump and Kim Jong Un next meet?",
      "cree": "2026-12-22"
     },
     {
      "plateforme": "kalshi",
-     "titre": "Copper price on Dec 23, 2026 at 5:00 PM EST?",
-     "cree": "2026-12-23"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "Copper price on Dec 24, 2026 at 1:45 PM EST?",
-     "cree": "2026-12-24"
+     "titre": "Will Lee Jae-myung and Kim Jong Un meet?",
+     "cree": "2027-01-02"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "theme:corruption:corruption_quotidienne",
    "mecanisme": "attention",
    "nom": "Corruption quotidienne (services publics, police, justice, santé)",
@@ -95,27 +94,7 @@
    ]
   },
   {
-   "jour": "2026-12-19",
-   "id": "theme:climat-extremes:oceans",
-   "mecanisme": "attention",
-   "nom": "Océans",
-   "compartiment": null,
-   "questions": 2,
-   "exemples": [
-    {
-     "plateforme": "polymarket",
-     "titre": "January 2027 1st, 2nd, or 3rd hottest on record?",
-     "cree": "2026-12-22"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "Will January 2027 be the hottest January on record?",
-     "cree": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "theme:organisations-internationales:conseil_securite",
    "mecanisme": "attention",
    "nom": "Conseil de sécurité (veto des cinq membres permanents)",
@@ -130,57 +109,12 @@
    ]
   },
   {
-   "jour": "2026-12-19",
-   "id": "theme:asie-du-sud-est:philippines",
-   "mecanisme": "attention",
-   "nom": "Philippines",
-   "compartiment": null,
-   "questions": 4,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Philippines real GDP growth YoY in Q4 2026",
-     "cree": "2026-12-23"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "Philippines electronics share of merchandise exports in December",
-     "cree": "2026-12-23"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "Philippines unemployment rate in November",
-     "cree": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-19",
-   "id": "theme:migrations-demographie:natalite_vieillissement",
-   "mecanisme": "attention",
-   "nom": "Natalité et vieillissement",
-   "compartiment": null,
-   "questions": 2,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Will the population of Los Angeles California (City Proper) be lower than 3.65 million by EOY 2030?",
-     "cree": "2026-12-29"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "Armenia employed population for Q4 2026",
-     "cree": "2026-12-30"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "moment:2026-12-27:profits_industriels",
    "mecanisme": "calendrier",
    "nom": "profits_industriels",
    "compartiment": null,
-   "questions": 21,
+   "questions": 24,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -200,7 +134,7 @@
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "moment:2026-12-31:Next Fijian general election",
    "mecanisme": "calendrier",
    "nom": "Next Fijian general election",
@@ -215,12 +149,12 @@
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "moment:2026-12-31:pmi",
    "mecanisme": "calendrier",
    "nom": "pmi",
    "compartiment": null,
-   "questions": 21,
+   "questions": 24,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -240,7 +174,7 @@
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "moment:2027-01-01:2027 Manchester City Council election",
    "mecanisme": "calendrier",
    "nom": "2027 Manchester City Council election",
@@ -255,22 +189,47 @@
    ]
   },
   {
-   "jour": "2026-12-19",
-   "id": "seuil:oceans-et-fleuves:cycle",
-   "mecanisme": "seuil",
-   "nom": "Cycle de l'eau",
-   "compartiment": "oceans-et-fleuves:cycle",
-   "questions": 1,
+   "jour": "2026-12-20",
+   "id": "moment:2027-01-01:2027 South Korean by-elections",
+   "mecanisme": "calendrier",
+   "nom": "2027 South Korean by-elections",
+   "compartiment": null,
+   "questions": 48,
    "exemples": [
     {
      "plateforme": "kalshi",
-     "titre": "What % of Mexico will be in drought on Jan 31, 2027?",
-     "cree": "2026-12-29"
+     "titre": "South Dakota gas price tomorrow",
+     "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "South Carolina gas price tomorrow",
+     "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "South Dakota gas price tomorrow",
+     "cree": "2026-12-22"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
+   "id": "moment:2027-01-01:2027 Taiwanese legislative by-elections",
+   "mecanisme": "calendrier",
+   "nom": "2027 Taiwanese legislative by-elections",
+   "compartiment": null,
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "polymarket",
+     "titre": "2027 Taiwanese Legislative By-Elections: Party Winner?",
+     "cree": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-20",
    "id": "seuil:energie-mondiale:decisions",
    "mecanisme": "seuil",
    "nom": "Décisions et conventions",
@@ -295,7 +254,7 @@
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "seuil:securite-europeenne:menace",
    "mecanisme": "seuil",
    "nom": "Menace perçue (Russie)",
@@ -303,39 +262,44 @@
    "questions": 2,
    "exemples": [
     {
-     "plateforme": "manifold",
-     "titre": "Will Donald Trump publicly call for the United States to withdraw from NATO before June 1, 2027?",
-     "cree": "2026-12-20"
-    },
-    {
      "plateforme": "polymarket",
      "titre": "Military action in Kaliningrad Oblast by...?",
      "cree": "2026-12-29"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will USA leave NATO by the end of 2027?",
+     "cree": "2027-01-01"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "seuil:calendriers-echeances:marches",
    "mecanisme": "seuil",
    "nom": "Marchés et calendrier",
    "compartiment": "calendriers-echeances:marches",
-   "questions": 2,
+   "questions": 3,
    "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Will Brent crude futures settle above $100 a barrel on any trading day between 19 December 2026 and 28 February 2027?",
-     "cree": "2026-12-20"
-    },
     {
      "plateforme": "manifold",
      "titre": "Will NASA award Vast a Commercial LEO Destinations contract before July 2027?",
      "cree": "2026-12-28"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "How much lower will US futures open on Sunday Jan 3?",
+     "cree": "2027-01-02"
+    },
+    {
+     "plateforme": "polymarket",
+     "titre": "How high will oil futures open on January 3?",
+     "cree": "2027-01-02"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "seuil:crises-bancaires:regulateurs",
    "mecanisme": "seuil",
    "nom": "Régulateurs et prêteurs en dernier ressort",
@@ -355,7 +319,7 @@
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "seuil:inflation-mondiale:banques_centrales",
    "mecanisme": "seuil",
    "nom": "Banques centrales",
@@ -375,12 +339,12 @@
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "seuil:monnaie-pouvoir:banques_centrales_puissance",
    "mecanisme": "seuil",
    "nom": "Banques centrales comme acteurs de puissance",
    "compartiment": "monnaie-pouvoir:banques_centrales_puissance",
-   "questions": 13,
+   "questions": 19,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -400,12 +364,12 @@
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "seuil:politique-americaine:reserve_federale",
    "mecanisme": "seuil",
    "nom": "Réserve fédérale (institution)",
    "compartiment": "politique-americaine:reserve_federale",
-   "questions": 19,
+   "questions": 32,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -425,7 +389,37 @@
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
+   "id": "seuil:economie-chinoise:eau_fleuves",
+   "mecanisme": "seuil",
+   "nom": "Eau et fleuves (nord sec, sud humide)",
+   "compartiment": "economie-chinoise:eau_fleuves",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Who will be the Yellow Guy of the 2020s?",
+     "cree": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-20",
+   "id": "seuil:oceans-et-fleuves:cycle",
+   "mecanisme": "seuil",
+   "nom": "Cycle de l'eau",
+   "compartiment": "oceans-et-fleuves:cycle",
+   "questions": 1,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "What % of Mexico will be in drought on Jan 31, 2027?",
+     "cree": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-20",
    "id": "seuil:competitions-culture:classements_force",
    "mecanisme": "seuil",
    "nom": "Classements de force et têtes de série",
@@ -450,32 +444,32 @@
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "seuil:economie-chinoise:activite",
    "mecanisme": "seuil",
    "nom": "Activité économique",
    "compartiment": "economie-chinoise:activite",
-   "questions": 22,
+   "questions": 19,
    "exemples": [
     {
      "plateforme": "kalshi",
-     "titre": "Mexico real GDP growth in 2026",
-     "cree": "2026-12-20"
+     "titre": "Mexico public debt-to-GDP ratio at the end of 2026",
+     "cree": "2026-12-21"
     },
     {
      "plateforme": "kalshi",
-     "titre": "Mexico real GDP growth QoQ in Q4 2026",
-     "cree": "2026-12-20"
+     "titre": "Philippines real GDP growth YoY in Q4 2026",
+     "cree": "2026-12-23"
     },
     {
      "plateforme": "kalshi",
-     "titre": "Mexico retail sales MoM in November",
-     "cree": "2026-12-20"
+     "titre": "Nissan Mexico retail vehicle sales in December 2026",
+     "cree": "2026-12-24"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "seuil:crises-bancaires:cryptomonnaies",
    "mecanisme": "seuil",
    "nom": "Cryptomonnaies et sociétés exposées",
@@ -495,47 +489,52 @@
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "seuil:crises-bancaires:seuils_de_prix",
    "mecanisme": "seuil",
    "nom": "Seuils de prix (actions, indices, cryptomonnaies, taux, pétrole)",
    "compartiment": "crises-bancaires:seuils_de_prix",
-   "questions": 1,
+   "questions": 2,
    "exemples": [
     {
      "plateforme": "polymarket",
      "titre": "NYSE marketwide circuit breaker by...?",
      "cree": "2026-12-22"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Will a NYSE marketwide circuit breaker happen in 2027?",
+     "cree": "2027-01-02"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "seuil:monnaie-pouvoir:monnaies_numeriques",
    "mecanisme": "seuil",
    "nom": "Stablecoins et monnaies numériques",
    "compartiment": "monnaie-pouvoir:monnaies_numeriques",
-   "questions": 30,
+   "questions": 34,
    "exemples": [
     {
      "plateforme": "manifold",
-     "titre": "Will Bitcoin touch $50,000 before $40,000?",
-     "cree": "2026-12-20"
+     "titre": "15-Min Bitcoin Hi/Lo - Dec 22",
+     "cree": "2026-12-22"
     },
     {
      "plateforme": "manifold",
-     "titre": "hi or lower bitcoin 46.368",
-     "cree": "2026-12-20"
+     "titre": "15-Min Bitcoin Hi/Lo - Dec 22",
+     "cree": "2026-12-22"
     },
     {
      "plateforme": "manifold",
-     "titre": "Bitcoin will reach $75,000 before it drops below $25.000 again",
-     "cree": "2026-12-20"
+     "titre": "15-Min Bitcoin Hi/Lo - Dec 22",
+     "cree": "2026-12-22"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "seuil:inflation-mondiale:salaires",
    "mecanisme": "seuil",
    "nom": "Salaires et emploi",
@@ -560,7 +559,7 @@
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "seuil:humain:risque_percu",
    "mecanisme": "seuil",
    "nom": "Risque perçu (poids donné aux probabilités, aux pertes et au cadre)",
@@ -575,7 +574,7 @@
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "seuil:inflation-mondiale:anticipations",
    "mecanisme": "seuil",
    "nom": "Anticipations d'inflation",
@@ -600,7 +599,7 @@
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "seuil:afrique:climat_continent",
    "mecanisme": "seuil",
    "nom": "Climat : Sahel, Corne, sécheresses",
@@ -625,12 +624,12 @@
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "seuil:australie:climat_aus",
    "mecanisme": "seuil",
    "nom": "Climat extrême (feux, sécheresses, Grande Barrière)",
    "compartiment": "australie:climat_aus",
-   "questions": 2,
+   "questions": 9,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -641,11 +640,16 @@
      "plateforme": "manifold",
      "titre": "Will Australia describe the US attack on Cuba as illegal, unprovoked, unjustified and immoral aggression?",
      "cree": "2026-12-28"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will Australia be where the next nuclear attack is from or to?",
+     "cree": "2027-01-02"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "seuil:inde:mousson",
    "mecanisme": "seuil",
    "nom": "Mousson du sud-ouest (facteur structurel)",
@@ -670,7 +674,7 @@
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "seuil:humain:disponibilite",
    "mecanisme": "seuil",
    "nom": "Disponibilité (ce qui vient à l'esprit : récent, saillant, chargé d'émotion)",
@@ -690,7 +694,7 @@
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "induction:inflation-mondiale:anticipations>inflation-mondiale:prix_conso",
    "mecanisme": "induction",
    "nom": "Prix à la consommation",
@@ -715,137 +719,187 @@
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "frequence:climat-extremes:tendance",
    "mecanisme": "frequence",
    "nom": "Réchauffement de fond",
    "compartiment": "climat-extremes:tendance",
-   "questions": 982,
+   "questions": 986,
    "exemples": [
     {
-     "plateforme": "manifold",
-     "titre": "Miami Heat at New Orleans Pelicans, Jan 2",
-     "cree": "2026-12-20"
+     "plateforme": "kalshi",
+     "titre": "Lowest temperature in Trenton on Dec 21, 2026?",
+     "cree": "2026-12-21"
     },
     {
      "plateforme": "kalshi",
-     "titre": "Lowest temperature in Trenton on Dec 20, 2026?",
-     "cree": "2026-12-20"
+     "titre": "Lowest temperature in San Francisco on Dec 21, 2026?",
+     "cree": "2026-12-21"
     },
     {
      "plateforme": "kalshi",
-     "titre": "Lowest temperature in San Francisco on Dec 20, 2026?",
-     "cree": "2026-12-20"
+     "titre": "Lowest temperature in Seattle on Dec 21, 2026?",
+     "cree": "2026-12-21"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "frequence:climat-extremes:atmosphere",
    "mecanisme": "frequence",
    "nom": "Circulation atmosphérique",
    "compartiment": "climat-extremes:atmosphere",
-   "questions": 981,
+   "questions": 984,
    "exemples": [
     {
-     "plateforme": "manifold",
-     "titre": "Miami Heat at New Orleans Pelicans, Jan 2",
-     "cree": "2026-12-20"
+     "plateforme": "kalshi",
+     "titre": "Lowest temperature in Trenton on Dec 21, 2026?",
+     "cree": "2026-12-21"
     },
     {
      "plateforme": "kalshi",
-     "titre": "Lowest temperature in Trenton on Dec 20, 2026?",
-     "cree": "2026-12-20"
+     "titre": "Lowest temperature in San Francisco on Dec 21, 2026?",
+     "cree": "2026-12-21"
     },
     {
      "plateforme": "kalshi",
-     "titre": "Lowest temperature in San Francisco on Dec 20, 2026?",
-     "cree": "2026-12-20"
+     "titre": "Lowest temperature in Seattle on Dec 21, 2026?",
+     "cree": "2026-12-21"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "frequence:politique-interieure:elections",
    "mecanisme": "frequence",
    "nom": "Élections et alternances",
    "compartiment": "politique-interieure:elections",
-   "questions": 147,
+   "questions": 170,
    "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Will Trump issue a presidential action on Dec 20, 2026?",
-     "cree": "2026-12-20"
-    },
     {
      "plateforme": "manifold",
      "titre": "A significant hist. election result is credibly questioned by newly analyzed irregularity evidence [eigenrobot 2027]",
      "cree": "2026-12-21"
     },
     {
-     "plateforme": "manifold",
-     "titre": "Which party will win the most seats in the 2027 Manitoba provincial election?",
-     "cree": "2026-12-20"
+     "plateforme": "kalshi",
+     "titre": "How many presidential actions will Trump take this week? (12/20-12/26)",
+     "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Will Trump issue a presidential action on Dec 21, 2026?",
+     "cree": "2026-12-21"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "frequence:calendriers-echeances:elections",
    "mecanisme": "frequence",
    "nom": "Échéances électorales",
    "compartiment": "calendriers-echeances:elections",
-   "questions": 129,
+   "questions": 147,
    "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Will Trump issue a presidential action on Dec 20, 2026?",
-     "cree": "2026-12-20"
-    },
     {
      "plateforme": "manifold",
      "titre": "A significant hist. election result is credibly questioned by newly analyzed irregularity evidence [eigenrobot 2027]",
      "cree": "2026-12-21"
     },
     {
-     "plateforme": "manifold",
-     "titre": "Which party will win the most seats in the 2027 Manitoba provincial election?",
-     "cree": "2026-12-20"
+     "plateforme": "kalshi",
+     "titre": "How many presidential actions will Trump take this week? (12/20-12/26)",
+     "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Will Trump issue a presidential action on Dec 21, 2026?",
+     "cree": "2026-12-21"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "frequence:dirigeants-elus:mandats_succession",
    "mecanisme": "frequence",
    "nom": "Mandats, limites et successions",
    "compartiment": "dirigeants-elus:mandats_succession",
-   "questions": 65,
+   "questions": 73,
    "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Will Trump issue a presidential action on Dec 20, 2026?",
-     "cree": "2026-12-20"
-    },
     {
      "plateforme": "manifold",
      "titre": "A historical royal succession is convincingly shown to have involved concealed illegitimacy [eigenrobot 2027]",
      "cree": "2026-12-21"
     },
     {
-     "plateforme": "manifold",
-     "titre": "Will any ICE agent during Trumps second term serve jail time for crimes?",
-     "cree": "2026-12-20"
+     "plateforme": "kalshi",
+     "titre": "How many presidential actions will Trump take this week? (12/20-12/26)",
+     "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Will Trump issue a presidential action on Dec 21, 2026?",
+     "cree": "2026-12-21"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
+   "id": "frequence:sciences-techniques:ia",
+   "mecanisme": "frequence",
+   "nom": "Intelligence artificielle (modèles, laboratoires, produits)",
+   "compartiment": "sciences-techniques:ia",
+   "questions": 283,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "An influential online intellectual caught using AI considerably earlier than generally believed [eigenrobot 2027]",
+     "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "A major university president resigns after an AI-assisted investigation by an amateur [eigenrobot 2027]",
+     "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will Claude rank above ChatGPT on Apple's US top free iPhone apps chart on January 15, 2027?",
+     "cree": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-20",
+   "id": "frequence:sciences-techniques:attentes",
+   "mecanisme": "frequence",
+   "nom": "Attentes et engouement",
+   "compartiment": "sciences-techniques:attentes",
+   "questions": 283,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "An influential online intellectual caught using AI considerably earlier than generally believed [eigenrobot 2027]",
+     "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "A major university president resigns after an AI-assisted investigation by an amateur [eigenrobot 2027]",
+     "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will Claude rank above ChatGPT on Apple's US top free iPhone apps chart on January 15, 2027?",
+     "cree": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-20",
    "id": "frequence:politique-interieure:dirigeants",
    "mecanisme": "frequence",
    "nom": "Dirigeants et élus (rôle public)",
    "compartiment": "politique-interieure:dirigeants",
-   "questions": 20,
+   "questions": 21,
    "exemples": [
     {
      "plateforme": "polymarket",
@@ -865,68 +919,38 @@
    ]
   },
   {
-   "jour": "2026-12-19",
-   "id": "frequence:sciences-techniques:ia",
+   "jour": "2026-12-20",
+   "id": "frequence:crises-bancaires:seuils_de_prix",
    "mecanisme": "frequence",
-   "nom": "Intelligence artificielle (modèles, laboratoires, produits)",
-   "compartiment": "sciences-techniques:ia",
-   "questions": 239,
+   "nom": "Seuils de prix (actions, indices, cryptomonnaies, taux, pétrole)",
+   "compartiment": "crises-bancaires:seuils_de_prix",
+   "questions": 313,
    "exemples": [
     {
-     "plateforme": "manifold",
-     "titre": "Would \"AI Apocalypse\" questions be more accurate if resolved:",
-     "cree": "2026-12-20"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "An influential online intellectual caught using AI considerably earlier than generally believed [eigenrobot 2027]",
+     "plateforme": "kalshi",
+     "titre": "Where will WTI crude oil end on Dec 21?",
      "cree": "2026-12-21"
     },
     {
-     "plateforme": "manifold",
-     "titre": "A major university president resigns after an AI-assisted investigation by an amateur [eigenrobot 2027]",
+     "plateforme": "kalshi",
+     "titre": "Where will Brent crude oil end on Dec 21?",
+     "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "US gas prices tomorrow",
      "cree": "2026-12-21"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
-   "id": "frequence:sciences-techniques:attentes",
-   "mecanisme": "frequence",
-   "nom": "Attentes et engouement",
-   "compartiment": "sciences-techniques:attentes",
-   "questions": 239,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Would \"AI Apocalypse\" questions be more accurate if resolved:",
-     "cree": "2026-12-20"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "An influential online intellectual caught using AI considerably earlier than generally believed [eigenrobot 2027]",
-     "cree": "2026-12-21"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "A major university president resigns after an AI-assisted investigation by an amateur [eigenrobot 2027]",
-     "cree": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "frequence:politique-americaine:congres",
    "mecanisme": "frequence",
    "nom": "Congrès",
    "compartiment": "politique-americaine:congres",
-   "questions": 89,
+   "questions": 108,
    "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "At the next UK general election, will votes choose members in two chambers of Parliament?",
-     "cree": "2026-12-20"
-    },
     {
      "plateforme": "manifold",
      "titre": "Will Jim's free mana 2 poll get more votes than the previous one (free mana)?",
@@ -936,22 +960,22 @@
      "plateforme": "manifold",
      "titre": "Will the Democratic nominee be more attractive than the Republican nominee for 2028 election?",
      "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will California's AB 1 (ASSURE Act) become law with its embedded evaluators intact?",
+     "cree": "2026-12-21"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "frequence:economie-entreprises:entreprises",
    "mecanisme": "frequence",
    "nom": "Entreprises nommées",
    "compartiment": "economie-entreprises:entreprises",
-   "questions": 130,
+   "questions": 167,
    "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "How many new Tesla models will go on sale in 2027?",
-     "cree": "2026-12-20"
-    },
     {
      "plateforme": "manifold",
      "titre": "Will Claude rank above ChatGPT on Apple's US top free iPhone apps chart on January 15, 2027?",
@@ -961,66 +985,21 @@
      "plateforme": "kalshi",
      "titre": "Tesla Energy generation and storage revenue in Q4 2026",
      "cree": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-19",
-   "id": "frequence:crises-bancaires:seuils_de_prix",
-   "mecanisme": "frequence",
-   "nom": "Seuils de prix (actions, indices, cryptomonnaies, taux, pétrole)",
-   "compartiment": "crises-bancaires:seuils_de_prix",
-   "questions": 255,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "US gas prices tomorrow",
-     "cree": "2026-12-20"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "Will Bitcoin touch $50,000 before $40,000?",
-     "cree": "2026-12-20"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "hi or lower bitcoin 46.368",
-     "cree": "2026-12-20"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-19",
-   "id": "frequence:economie-entreprises:investissement_ia",
-   "mecanisme": "frequence",
-   "nom": "Investissement dans l'IA et les centres de données",
-   "compartiment": "economie-entreprises:investissement_ia",
-   "questions": 133,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "How many new Tesla models will go on sale in 2027?",
-     "cree": "2026-12-20"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "Will Claude rank above ChatGPT on Apple's US top free iPhone apps chart on January 15, 2027?",
-     "cree": "2026-12-21"
     },
     {
      "plateforme": "kalshi",
-     "titre": "Tesla Energy generation and storage revenue in Q4 2026",
+     "titre": "Tesla total automotive revenue in Q4 2026",
      "cree": "2026-12-21"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "frequence:sciences-techniques:sorties_modeles",
    "mecanisme": "frequence",
    "nom": "Sorties des modèles de pointe (quand un modèle annoncé devient public)",
    "compartiment": "sciences-techniques:sorties_modeles",
-   "questions": 176,
+   "questions": 209,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -1029,98 +1008,148 @@
     },
     {
      "plateforme": "manifold",
-     "titre": "Will OpenAI restrict use of its AI for LLM pretraining research by January 31, 2027?",
-     "cree": "2026-12-20"
+     "titre": "New claude model name in first half of 2027?",
+     "cree": "2026-12-21"
     },
     {
      "plateforme": "manifold",
-     "titre": "When will the next Dunk and Egg story by George R. R. Martin be released?",
-     "cree": "2026-12-20"
+     "titre": "Will United States have a radical anti-AI and anti-chatgpt president before 2030?",
+     "cree": "2026-12-21"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
+   "id": "frequence:economie-entreprises:investissement_ia",
+   "mecanisme": "frequence",
+   "nom": "Investissement dans l'IA et les centres de données",
+   "compartiment": "economie-entreprises:investissement_ia",
+   "questions": 167,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "Will Claude rank above ChatGPT on Apple's US top free iPhone apps chart on January 15, 2027?",
+     "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Tesla Energy generation and storage revenue in Q4 2026",
+     "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Tesla total automotive revenue in Q4 2026",
+     "cree": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-20",
    "id": "frequence:politique-americaine:executif",
    "mecanisme": "frequence",
    "nom": "Exécutif",
    "compartiment": "politique-americaine:executif",
-   "questions": 136,
+   "questions": 169,
    "exemples": [
     {
-     "plateforme": "kalshi",
-     "titre": "How many Executive Orders will Trump sign this week? (12/20 - 12/26)",
-     "cree": "2026-12-20"
+     "plateforme": "manifold",
+     "titre": "A major university president resigns after an AI-assisted investigation by an amateur [eigenrobot 2027]",
+     "cree": "2026-12-21"
     },
     {
      "plateforme": "kalshi",
-     "titre": "How many people will Trump endorse on Truth Social this week? (12/19-12/25)",
-     "cree": "2026-12-20"
+     "titre": "Will Mamdani sign an executive order this week? (12/20 - 12/26)",
+     "cree": "2026-12-21"
     },
     {
      "plateforme": "kalshi",
-     "titre": "Will Trump issue a presidential action on Dec 20, 2026?",
-     "cree": "2026-12-20"
+     "titre": "Will Trump be photographed today?",
+     "cree": "2026-12-21"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "frequence:energie-mondiale:prix",
    "mecanisme": "frequence",
    "nom": "Prix et marchés",
    "compartiment": "energie-mondiale:prix",
-   "questions": 154,
+   "questions": 176,
    "exemples": [
     {
      "plateforme": "kalshi",
-     "titre": "Will Mexico resume oil exports to Cuba?",
-     "cree": "2026-12-20"
-    },
-    {
-     "plateforme": "kalshi",
      "titre": "Diesel prices tomorrow",
-     "cree": "2026-12-20"
+     "cree": "2026-12-21"
     },
     {
      "plateforme": "kalshi",
-     "titre": "US gas prices tomorrow",
-     "cree": "2026-12-20"
+     "titre": "Where will WTI crude oil end on Dec 21?",
+     "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Where will Brent crude oil end on Dec 21?",
+     "cree": "2026-12-21"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "frequence:politique-interieure:partis",
    "mecanisme": "frequence",
    "nom": "Partis et mouvements",
    "compartiment": "politique-interieure:partis",
-   "questions": 56,
+   "questions": 57,
    "exemples": [
     {
      "plateforme": "manifold",
-     "titre": "Which party will win the most seats in the 2027 Manitoba provincial election?",
-     "cree": "2026-12-20"
+     "titre": "Will Marco Rubio win the 2028 GOP presidential primary?",
+     "cree": "2026-12-21"
     },
     {
      "plateforme": "manifold",
-     "titre": "Which party will win the most seats in the 2027 Prince Edward Island provincial election?",
-     "cree": "2026-12-20"
+     "titre": "Will the Democratic nominee be more attractive than the Republican nominee for 2028 election?",
+     "cree": "2026-12-21"
     },
     {
      "plateforme": "manifold",
-     "titre": "At the next UK general election, will votes choose members in two chambers of Parliament?",
-     "cree": "2026-12-20"
+     "titre": "When will Jon Ossoff announce his candidacy in the 2028 Democratic primary?",
+     "cree": "2026-12-21"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
+   "id": "frequence:energie-mondiale:decisions",
+   "mecanisme": "frequence",
+   "nom": "Décisions et conventions",
+   "compartiment": "energie-mondiale:decisions",
+   "questions": 121,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "Where will WTI crude oil end on Dec 21?",
+     "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Where will Brent crude oil end on Dec 21?",
+     "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "US gas prices tomorrow",
+     "cree": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-20",
    "id": "frequence:politique-americaine:elections",
    "mecanisme": "frequence",
    "nom": "Élections et opinion",
    "compartiment": "politique-americaine:elections",
-   "questions": 58,
+   "questions": 78,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -1140,43 +1169,63 @@
    ]
   },
   {
-   "jour": "2026-12-19",
-   "id": "frequence:energie-mondiale:decisions",
+   "jour": "2026-12-20",
+   "id": "frequence:inflation-mondiale:prix_conso",
    "mecanisme": "frequence",
-   "nom": "Décisions et conventions",
-   "compartiment": "energie-mondiale:decisions",
-   "questions": 109,
+   "nom": "Prix à la consommation",
+   "compartiment": "inflation-mondiale:prix_conso",
+   "questions": 27,
    "exemples": [
     {
      "plateforme": "kalshi",
-     "titre": "Will Mexico resume oil exports to Cuba?",
-     "cree": "2026-12-20"
+     "titre": "US headline PCE inflation YoY in December 2027",
+     "cree": "2026-12-22"
     },
     {
      "plateforme": "kalshi",
-     "titre": "US gas prices tomorrow",
-     "cree": "2026-12-20"
+     "titre": "Hong Kong inflation rate YoY for December",
+     "cree": "2026-12-22"
     },
     {
-     "plateforme": "manifold",
-     "titre": "Will Brent crude futures settle above $100 a barrel on any trading day between 19 December 2026 and 28 February 2027?",
-     "cree": "2026-12-20"
+     "plateforme": "kalshi",
+     "titre": "Will Japan’s inflation rate be above Singapore’s in December?",
+     "cree": "2026-12-23"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
+   "id": "frequence:inflation-mondiale:statistiques",
+   "mecanisme": "frequence",
+   "nom": "Statistiques officielles (convention)",
+   "compartiment": "inflation-mondiale:statistiques",
+   "questions": 27,
+   "exemples": [
+    {
+     "plateforme": "kalshi",
+     "titre": "US headline PCE inflation YoY in December 2027",
+     "cree": "2026-12-22"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Hong Kong inflation rate YoY for December",
+     "cree": "2026-12-22"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Will Japan’s inflation rate be above Singapore’s in December?",
+     "cree": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-20",
    "id": "frequence:partis-politiques:adhesion_militantisme",
    "mecanisme": "frequence",
    "nom": "Adhésion, militantisme, financement",
    "compartiment": "partis-politiques:adhesion_militantisme",
-   "questions": 33,
+   "questions": 35,
    "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Will primary energy consumption per capita in the United States exceed 72,000 kWh/person/year in 2040?",
-     "cree": "2026-12-20"
-    },
     {
      "plateforme": "manifold",
      "titre": "Will Marco Rubio win the 2028 GOP presidential primary?",
@@ -1186,66 +1235,21 @@
      "plateforme": "manifold",
      "titre": "Will the Democratic nominee be more attractive than the Republican nominee for 2028 election?",
      "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "When will Jon Ossoff announce his candidacy in the 2028 Democratic primary?",
+     "cree": "2026-12-21"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
-   "id": "frequence:inflation-mondiale:prix_conso",
-   "mecanisme": "frequence",
-   "nom": "Prix à la consommation",
-   "compartiment": "inflation-mondiale:prix_conso",
-   "questions": 28,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Mexico core inflation rate YoY for December",
-     "cree": "2026-12-20"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "US headline PCE inflation YoY in December 2027",
-     "cree": "2026-12-22"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "Hong Kong inflation rate YoY for December",
-     "cree": "2026-12-22"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-19",
-   "id": "frequence:inflation-mondiale:statistiques",
-   "mecanisme": "frequence",
-   "nom": "Statistiques officielles (convention)",
-   "compartiment": "inflation-mondiale:statistiques",
-   "questions": 28,
-   "exemples": [
-    {
-     "plateforme": "kalshi",
-     "titre": "Mexico core inflation rate YoY for December",
-     "cree": "2026-12-20"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "US headline PCE inflation YoY in December 2027",
-     "cree": "2026-12-22"
-    },
-    {
-     "plateforme": "kalshi",
-     "titre": "Hong Kong inflation rate YoY for December",
-     "cree": "2026-12-22"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "frequence:politique-interieure:procedures",
    "mecanisme": "frequence",
    "nom": "Procédures et affaires publiques",
    "compartiment": "politique-interieure:procedures",
-   "questions": 25,
+   "questions": 30,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -1265,12 +1269,12 @@
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "frequence:medias-diffusion:geants_mango",
    "mecanisme": "frequence",
    "nom": "Géants de la technologie et de l'IA (« MANGO »)",
    "compartiment": "medias-diffusion:geants_mango",
-   "questions": 52,
+   "questions": 67,
    "exemples": [
     {
      "plateforme": "kalshi",
@@ -1290,37 +1294,12 @@
    ]
   },
   {
-   "jour": "2026-12-19",
-   "id": "frequence:competitions-culture:forme",
-   "mecanisme": "frequence",
-   "nom": "Forme et blessures",
-   "compartiment": "competitions-culture:forme",
-   "questions": 24,
-   "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Will VfB Stuttgart be the champion of German football Bundesliga in 2027?",
-     "cree": "2026-12-20"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "Will VfB Stuttgart be the champion of German football Bundesliga in 2027?",
-     "cree": "2026-12-20"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "If the Israeli invasion of Lebanon continues into 2027, will FIFA suspend Israel from competitions?",
-     "cree": "2026-12-24"
-    }
-   ]
-  },
-  {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "frequence:dirigeants-elus:executifs",
    "mecanisme": "frequence",
    "nom": "Chefs d'État et de gouvernement",
    "compartiment": "dirigeants-elus:executifs",
-   "questions": 29,
+   "questions": 40,
    "exemples": [
     {
      "plateforme": "manifold",
@@ -1329,88 +1308,113 @@
     },
     {
      "plateforme": "manifold",
-     "titre": "Will Donald Trump publicly call for the United States to withdraw from NATO before June 1, 2027?",
-     "cree": "2026-12-20"
+     "titre": "Will Andy Burnham successfully abolish the House of Lords?",
+     "cree": "2026-12-22"
     },
     {
      "plateforme": "manifold",
-     "titre": "Will Andy Burnham successfully abolish the House of Lords?",
-     "cree": "2026-12-22"
+     "titre": "Will United States have a radical anti-AI and anti-chatgpt president before 2030?",
+     "cree": "2026-12-21"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "frequence:sciences-techniques:recherche",
    "mecanisme": "frequence",
    "nom": "Recherche scientifique",
    "compartiment": "sciences-techniques:recherche",
-   "questions": 64,
+   "questions": 69,
    "exemples": [
     {
      "plateforme": "manifold",
-     "titre": "Will a FOURTH Millennium prize problem be solved by the end of 2026",
-     "cree": "2026-12-20"
+     "titre": "MLC (Mandelbrot locally connected) conjecture solved before 2028?",
+     "cree": "2026-12-21"
     },
     {
      "plateforme": "manifold",
-     "titre": "Will a FOURTH Millennium Prize problem be solved by the end of 2026?",
-     "cree": "2026-12-20"
+     "titre": "Will quantum gravity still be an open problem as of 1 January 2030?",
+     "cree": "2026-12-21"
     },
     {
      "plateforme": "manifold",
-     "titre": "Will ANOTHER millennium prize problem be solved in 2026?",
-     "cree": "2026-12-20"
+     "titre": "Which Millennium prize problem will be solved next? (after the Birch and Swinnerton-Dyer Conjecture)",
+     "cree": "2026-12-21"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
-   "id": "frequence:calendriers-echeances:banques_centrales",
+   "jour": "2026-12-20",
+   "id": "frequence:competitions-culture:forme",
    "mecanisme": "frequence",
-   "nom": "Réunions des banques centrales et des producteurs",
-   "compartiment": "calendriers-echeances:banques_centrales",
-   "questions": 16,
+   "nom": "Forme et blessures",
+   "compartiment": "competitions-culture:forme",
+   "questions": 22,
+   "exemples": [
+    {
+     "plateforme": "manifold",
+     "titre": "If the Israeli invasion of Lebanon continues into 2027, will FIFA suspend Israel from competitions?",
+     "cree": "2026-12-24"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Men's professional boxing weight classes to have an undisputed world champion on December 31, 2027",
+     "cree": "2026-12-26"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Women's Professional Boxing Undisputed World Champion on December 31, 2027",
+     "cree": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "jour": "2026-12-20",
+   "id": "frequence:dette-emergents:gisements",
+   "mecanisme": "frequence",
+   "nom": "Gisements et ressources du sous-sol",
+   "compartiment": "dette-emergents:gisements",
+   "questions": 56,
    "exemples": [
     {
      "plateforme": "kalshi",
-     "titre": "Chicago Fed National Activity Index for December",
-     "cree": "2026-12-22"
+     "titre": "Where will silver end on Dec 21?",
+     "cree": "2026-12-21"
     },
     {
-     "plateforme": "manifold",
-     "titre": "Brazil 2027: Which major international organizations or blocs will Brazil join or leave? (Brics, OPEC, Mercosur, OECD)",
-     "cree": "2026-12-22"
+     "plateforme": "kalshi",
+     "titre": "Silver 15 min · $43.041 target",
+     "cree": "2026-12-21"
     },
     {
-     "plateforme": "manifold",
-     "titre": "Will Polymarket be right a week in advance about every Fed decision in 2027?",
-     "cree": "2026-12-22"
+     "plateforme": "kalshi",
+     "titre": "Copper 15 min · $5.51200 target",
+     "cree": "2026-12-21"
     }
    ]
   },
   {
-   "jour": "2026-12-19",
+   "jour": "2026-12-20",
    "id": "frequence:economie-entreprises:finance_entreprise",
    "mecanisme": "frequence",
    "nom": "Finance d'entreprise",
    "compartiment": "economie-entreprises:finance_entreprise",
-   "questions": 45,
+   "questions": 61,
    "exemples": [
-    {
-     "plateforme": "manifold",
-     "titre": "Procussion stock",
-     "cree": "2026-12-20"
-    },
-    {
-     "plateforme": "manifold",
-     "titre": "Concussion stock",
-     "cree": "2026-12-20"
-    },
     {
      "plateforme": "manifold",
      "titre": "Will the S&P 500 close higher on January 8, 2027 than on December 31, 2026?",
      "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "manifold",
+     "titre": "Will the S&P 500 close higher on Thursday, December 31, 2026 than on Friday, December 18, 2026?",
+     "cree": "2026-12-21"
+    },
+    {
+     "plateforme": "kalshi",
+     "titre": "Where will the S&P 500 close on Dec 22?",
+     "cree": "2026-12-22"
     }
    ]
   }
