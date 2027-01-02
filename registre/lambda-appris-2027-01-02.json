@@ -1,0 +1,54 @@
+{
+  "calcule_le": "2027-01-02T03:53:22+00:00",
+  "version_bot": "0.10.411",
+  "version_skill": "0.7.77",
+  "questions": 244,
+  "par_source": {
+    "bot": 15,
+    "forecastbench": 229
+  },
+  "questions_avec_source": 243,
+  "lambda_stipules": {
+    "F": 3.0,
+    "M": 1.8,
+    "f": 1.2,
+    "I": 0.556
+  },
+  "a_priori": "normal sur ln λ, centré sur le stipulé, écart-type 0.5",
+  "lambda_appris": {
+    "F": 2.906,
+    "M": 0.937,
+    "f": 1.067,
+    "I": 0.752
+  },
+  "intervalle_95": {
+    "F": [
+      1.111,
+      7.601
+    ],
+    "M": [
+      0.805,
+      1.09
+    ],
+    "f": [
+      0.824,
+      1.382
+    ],
+    "I": [
+      0.298,
+      1.899
+    ]
+  },
+  "exposition": {
+    "F": 3,
+    "M": 426,
+    "f": 215,
+    "I": 2
+  },
+  "perte_log_hors_echantillon": {
+    "stipules": 0.8533,
+    "appris": 0.6521,
+    "lecture": "appris < stipulés : les données corrigent utilement les λ"
+  },
+  "statut": "exploitable pour une décision d'auteur"
+}

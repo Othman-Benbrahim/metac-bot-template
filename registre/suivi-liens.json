@@ -1,7 +1,7 @@
 {
  "releve": "2026-11-20 →",
  "liens_suivis": 39,
- "liens_touches": 8,
+ "liens_touches": 11,
  "par_lien": {
   "houthis_bab_el_mandeb": {
    "relation": "peut_bloquer",
@@ -18,25 +18,39 @@
   },
   "il_formation_du_gouvernement": {
    "relation": "depend_de",
-   "questions": 1,
-   "resolues": 1,
+   "questions": 4,
+   "resolues": 4,
    "part_oui": 1.0,
    "perte_log_bot": 1.7148,
    "franchissent_echeance": 1,
    "exemples": [
-    "Will Gadi Eisenkot be serving as Prime Minister of Israel on December 31, 2026?"
+    "Will Gadi Eisenkot be serving as Prime Minister of Israel on December 31, 2026?",
+    "Will Benjamin Netanyahu cease to be Prime Minister of Israel during 2026?",
+    "Next Israeli government formed by December 15, 2026?"
+   ]
+  },
+  "iran_detroit_d_ormuz": {
+   "relation": "peut_bloquer",
+   "questions": 1,
+   "resolues": 1,
+   "part_oui": 0.0,
+   "perte_log_bot": null,
+   "franchissent_echeance": 0,
+   "exemples": [
+    "Will the Strait of Hormuz return to normal commercial traffic before December 1, 2026?"
    ]
   },
   "ru_ua_negociation_reprise": {
    "relation": "depend_de",
-   "questions": 2,
-   "resolues": 2,
-   "part_oui": 0.5,
+   "questions": 4,
+   "resolues": 4,
+   "part_oui": 0.75,
    "perte_log_bot": 1.7594,
    "franchissent_echeance": 0,
    "exemples": [
     "Will Donald Trump and Vladimir Putin meet in person or talk on the phone before January 1, 2027?",
-    "By December 11, 2026, will a new four-way (US–Ukraine–Russia–Europe) round of Ukraine peace talks ha"
+    "By December 11, 2026, will a new four-way (US–Ukraine–Russia–Europe) round of Ukraine peace talks ha",
+    "Russia x Ukraine ceasefire agreement by September 30, 2027?"
    ]
   },
   "treve_sino_americaine": {
@@ -81,6 +95,28 @@
    "franchissent_echeance": 0,
    "exemples": [
     "Will Congress pass an FY2027 NDAA containing new AI-chip export-control restrictions before 2027?"
+   ]
+  },
+  "us_tarifs_ieepa_annules": {
+   "relation": "peut_bloquer",
+   "questions": 1,
+   "resolues": 1,
+   "part_oui": 0.0,
+   "perte_log_bot": null,
+   "franchissent_echeance": 0,
+   "exemples": [
+    "Will a Section 301 overcapacity determination result in new US tariffs or trade measures specificall"
+   ]
+  },
+  "us_veto_bloque_le_congres": {
+   "relation": "peut_bloquer",
+   "questions": 1,
+   "resolues": 1,
+   "part_oui": 1.0,
+   "perte_log_bot": null,
+   "franchissent_echeance": 0,
+   "exemples": [
+    "Will Trump veto a bill by February 1, 2027?"
    ]
   },
   "ve_transition_sans_date": {

@@ -1,5 +1,5 @@
 {
- "calcule_le": "2027-01-01",
+ "calcule_le": "2027-01-02",
  "procedure": "preenregistrements/alarme-nuisance.md",
  "seuil_e": 20.0,
  "traces": 111,
@@ -17,9 +17,9 @@
    "alarme": false
   },
   "pipeline": {
-   "questions": 56,
-   "perte_cumulee_points": -171.7,
-   "e": 0.908,
+   "questions": 60,
+   "perte_cumulee_points": -141.0,
+   "e": 0.913,
    "alarme": false
   }
  },

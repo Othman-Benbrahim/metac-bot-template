@@ -1,24 +1,12 @@
 {
- "genere_le": "2027-01-01",
- "questions_ouvertes": 131,
+ "genere_le": "2027-01-02",
+ "questions_ouvertes": 82,
  "etats": {
-  "aucune": 111,
-  "servie": 3,
-  "reconnue depuis la prévision": 9,
-  "reconnue sans servir": 8
+  "aucune": 73,
+  "servie": 2,
+  "reconnue sans servir": 7
  },
  "reconnues_sans_servir": [
-  {
-   "question_id": "47302",
-   "titre": "How many additional US states will enter litigation against Kalshi or Polymarket during December 2026?",
-   "type": "choix_multiple",
-   "briques": [
-    "comptage"
-   ],
-   "prevue_le": "2026-12-22",
-   "version_bot": "0.10.411",
-   "url": "https://www.metaculus.com/questions/47051"
-  },
   {
    "question_id": "47600",
    "titre": "How many sixes will be hit across the two BBL|16 matches on 7–8 January 2027 (Stars v Sixers at the MCG, Heat v Scorchers at the Gabba)?",
@@ -97,210 +85,77 @@
    "url": "https://www.metaculus.com/questions/47387"
   }
  ],
- "reconnues_depuis_la_prevision": [
-  {
-   "question_id": "47022",
-   "titre": "Will Kuwait, the UAE, Qatar, Bahrain, Saudi Arabia, Oman or Jordan officially accuse Iran of a missile or drone strike targeting its territory in December 2026?",
-   "type": "binaire",
-   "briques": [
-    "escalade"
-   ],
-   "prevue_le": "2026-11-30",
-   "version_bot": "0.10.410",
-   "url": "https://www.metaculus.com/questions/46765"
-  },
-  {
-   "question_id": "43322",
-   "titre": "How many of these 15 top US executive branch officials will be out before 2027?",
-   "type": "numerique",
-   "briques": [
-    "comptage"
-   ],
-   "prevue_le": "2026-11-04",
-   "version_bot": "0.1.6",
-   "url": "https://www.metaculus.com/questions/43321"
-  },
-  {
-   "question_id": "46890",
-   "titre": "How many Clade I Mpox cases will have been reported in the US before 2027?",
-   "type": "choix_multiple",
-   "briques": [
-    "comptage"
-   ],
-   "prevue_le": "2026-11-23",
-   "version_bot": "0.10.410",
-   "url": "https://www.metaculus.com/questions/46630"
-  },
-  {
-   "question_id": "46894",
-   "titre": "What will be the water level of the Great Salt Lake on December 31, 2026?",
-   "type": "numerique",
-   "briques": [
-    "série à une date"
-   ],
-   "prevue_le": "2026-11-24",
-   "version_bot": "0.10.410",
-   "url": "https://www.metaculus.com/questions/46634"
-  },
-  {
-   "question_id": "47020",
-   "titre": "How many Swiss regions will be classified as \"Very Dry\" or \"Extremely Dry\" according to the Swiss drought platform on January 1, 2027?",
-   "type": "numerique",
-   "briques": [
-    "comptage"
-   ],
-   "prevue_le": "2026-11-29",
-   "version_bot": "0.10.410",
-   "url": "https://www.metaculus.com/questions/46763"
-  },
-  {
-   "question_id": "47021",
-   "titre": "How many US banks will fail in December 2026?",
-   "type": "choix_multiple",
-   "briques": [
-    "comptage"
-   ],
-   "prevue_le": "2026-11-30",
-   "version_bot": "0.10.410",
-   "url": "https://www.metaculus.com/questions/46764"
-  },
-  {
-   "question_id": "46505",
-   "titre": "How many inches of snow will fall in Central Park in December 2026?",
-   "type": "numerique",
-   "briques": [
-    "comptage"
-   ],
-   "prevue_le": "2026-12-02",
-   "version_bot": "0.10.410",
-   "url": "https://www.metaculus.com/questions/46275"
-  },
-  {
-   "question_id": "47082",
-   "titre": "How many Falcon 9 or Falcon Heavy orbital launches will SpaceX have in the second half of December 2026?",
-   "type": "choix_multiple",
-   "briques": [
-    "comptage"
-   ],
-   "prevue_le": "2026-12-07",
-   "version_bot": "0.10.411",
-   "url": "https://www.metaculus.com/questions/46824"
-  },
-  {
-   "question_id": "47202",
-   "titre": "How many days will Colorado City experience rain during the last 10 days of 2026?",
-   "type": "numerique",
-   "briques": [
-    "comptage"
-   ],
-   "prevue_le": "2026-12-14",
-   "version_bot": "0.10.411",
-   "url": "https://www.metaculus.com/questions/46948"
-  }
- ],
+ "reconnues_depuis_la_prevision": [],
  "non_couvertes": [
   {
    "type": "binaire",
    "forme": "autre",
-   "questions": 20,
+   "questions": 13,
    "compartiments": {
     "sciences-techniques:recherche": 2,
-    "calendriers-echeances:elections": 1,
-    "dirigeants-elus:mandats_succession": 1
+    "calendriers-echeances:anticipations": 1,
+    "calendriers-echeances:dates_limites": 1
    },
    "exemples": [
-    "Will a US governor, congressperson or cabinet member formally declare a 2028 presidential run before 2027?",
-    "Will Senegal's National Assembly be dissolved before January 1, 2027?",
-    "Will VVD withdraw from the Dutch government before January 1, 2027?"
+    "Will any Democrat file with the Kentucky Secretary of State to run for Attorney General before the January 8, 2027 filing deadline?",
+    "Will North Korea's Supreme People's Assembly elect a Chairman of its Standing Committee between December 24, 2026 and January 7, 2027?",
+    "Will Levent Alpöge's \"anonymous-for-now\" collaborator on the December 2026 abc conjecture proofs be publicly named between December 24, 2026 and January 7, 2027?"
    ]
   },
   {
    "type": "numerique",
    "forme": "autre",
-   "questions": 14,
+   "questions": 9,
    "compartiments": {
-    "dirigeants-elus:executifs": 2,
-    "politique-americaine:executif": 2,
-    "crises-bancaires:marches": 2
+    "politique-interieure:gouvernement": 1,
+    "economie-entreprises:conjoncture": 1,
+    "migrations-demographie:natalite_vieillissement": 1
    },
    "exemples": [
     "What will net outlays by the US government be in millions of dollars in FY 2028?",
-    "What will be Donald Trump's net approval on December 31, 2026?",
-    "What will the average new forecasters per day be on this question before this question closes?"
-   ]
-  },
-  {
-   "type": "numerique",
-   "forme": "prix ou rendement",
-   "questions": 13,
-   "compartiments": {
-    "crises-bancaires:marches": 7,
-    "crises-bancaires:seuils_de_prix": 7,
-    "economie-entreprises:finance_entreprise": 7
-   },
-   "exemples": [
-    "How much will Gold Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 18 - Jan 1)",
-    "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026? (Dec 21 - Jan 1 (wider range))",
-    "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 21 - Jan 1)"
-   ]
-  },
-  {
-   "type": "choix_multiple",
-   "forme": "autre",
-   "questions": 8,
-   "compartiments": {
-    "environnement-dechets:eaux_usees": 1,
-    "epidemies:agent": 1
-   },
-   "exemples": [
-    "What will be the nationwide wastewater detection category of rotavirus on January 1, 2027?",
-    "Which epidemiological week will be the onset week for the flu in HHS Region 7 in 2026-27?",
-    "Which epidemiological week will be the onset week for the flu in HHS Region 5 in 2026-27?"
+    "What will the average new forecasters per day be on this question before this question closes?",
+    "What will Japan's November 2026 preliminary real wage growth be, year-on-year?"
    ]
   },
   {
    "type": "binaire",
    "forme": "publication ou annonce",
-   "questions": 7,
+   "questions": 6,
    "compartiments": {
-    "dirigeants-elus:executifs": 1,
-    "sciences-techniques:sorties_modeles": 1,
-    "economie-entreprises:entreprises": 1
+    "economie-entreprises:entreprises": 1,
+    "economie-entreprises:investissement_ia": 1,
+    "sciences-techniques:calcul": 1
    },
    "exemples": [
-    "Will the Ukraine President official website report in December 2026 the release of at least 1,000 Ukrainian captives from Russia?",
     "Will AMD announce a Zen 6 desktop Ryzen processor before January 6, 2027?",
-    "Will Nvidia announce a GeForce RTX 50 SUPER desktop graphics card before January 7, 2027?"
+    "Will Nvidia announce a GeForce RTX 50 SUPER desktop graphics card before January 7, 2027?",
+    "Will the Lean FRO and/or the Mathlib Initiative publish a statement confirming OpenAI's Lean proof of the extended Riemann hypothesis between December 24, 2026 and January 7, 2027?"
    ]
   },
   {
-   "type": "binaire",
-   "forme": "prix ou rendement",
+   "type": "choix_multiple",
+   "forme": "autre",
    "questions": 6,
-   "compartiments": {
-    "crises-bancaires:marches": 3,
-    "economie-entreprises:finance_entreprise": 3,
-    "crises-bancaires:seuils_de_prix": 2
-   },
+   "compartiments": {},
    "exemples": [
-    "Will the NASDAQ close below 22,000 during December 2026?",
-    "Will the US High Yield Option-Adjusted Spread rise during December 2026?",
-    "Will Nvidia's market capitalization be higher than Alphabet's at the close of trading on December 31, 2026?"
+    "Which epidemiological week will be the onset week for the flu in HHS Region 7 in 2026-27?",
+    "Which epidemiological week will be the onset week for the flu in HHS Region 5 in 2026-27?",
+    "What will Mohamed Sabry Soliman say on his own behalf at his January 7, 2027 federal sentencing hearing?"
    ]
   },
   {
    "type": "numerique",
-   "forme": "économie, indicateur",
-   "questions": 5,
+   "forme": "prix ou rendement",
+   "questions": 6,
    "compartiments": {
-    "economie-entreprises:conjoncture": 2,
-    "inflation-mondiale:salaires": 2,
-    "calendriers-echeances:banques_centrales": 1
+    "crises-bancaires:seuils_de_prix": 2,
+    "inflation-mondiale:budget": 1,
+    "politique-americaine:budget": 1
    },
    "exemples": [
-    "What will the average interest rate on the US federal government's total debt be at the end of these fiscal years? (FY 2028 (ending Sep 30, 2028))",
-    "What will be the average US 30-year Fixed-Rate Mortgage on December 31, 2026?",
-    "What will be the advance seasonally adjusted initial unemployment claims figure for the week ending January 2, 2027?"
+    "What will the high discount rate be at the January 7, 2027 4-week Treasury bill auction?",
+    "What will Eurostat's first estimate of euro area annual industrial producer price inflation (domestic market, total industry) for November 2026 be?",
+    "What quarterly cash dividend per share will TD SYNNEX declare in its January 2027 Q4 FY2026 results announcement?"
    ]
   },
   {
@@ -319,76 +174,33 @@
    ]
   },
   {
-   "type": "binaire",
-   "forme": "loi, justice, régulation",
+   "type": "numerique",
+   "forme": "économie, indicateur",
    "questions": 4,
    "compartiments": {
-    "sciences-techniques:developpement": 1,
+    "economie-entreprises:conjoncture": 2,
+    "inflation-mondiale:salaires": 2,
+    "calendriers-echeances:banques_centrales": 1
+   },
+   "exemples": [
+    "What will the average interest rate on the US federal government's total debt be at the end of these fiscal years? (FY 2028 (ending Sep 30, 2028))",
+    "What will be the advance seasonally adjusted initial unemployment claims figure for the week ending January 2, 2027?",
+    "What will the euro area youth (under-25) seasonally adjusted unemployment rate be in November 2026?"
+   ]
+  },
+  {
+   "type": "binaire",
+   "forme": "loi, justice, régulation",
+   "questions": 3,
+   "compartiments": {
     "politique-americaine:congres": 1,
-    "politique-interieure:procedures": 1
+    "politique-interieure:procedures": 1,
+    "sciences-techniques:attentes": 1
    },
    "exemples": [
-    "Will Moderna and Merck's FDA application for intismeran autogene for melanoma be submitted before 2027?",
     "Will the SEC publicly consider requiring filers to use the term \"super intelligence\" before January 7, 2027?",
-    "Will the Ninth Circuit issue its decision in xAI's appeal challenging California's AB 2013 (generative-AI training-data transparency law) before January 8, 2027?"
-   ]
-  },
-  {
-   "type": "binaire",
-   "forme": "dirigeant, mandat",
-   "questions": 3,
-   "compartiments": {
-    "dirigeants-elus:executifs": 2,
-    "dirigeants-elus:diplomatie_personnelle": 1,
-    "dirigeants-elus:ministres": 1
-   },
-   "exemples": [
-    "Will the sitting U.S. president’s net worth reach ≥4x its value before they became president at any point in the following years? (2025-2026)",
-    "Will the sitting U.S. president’s net worth reach ≥4x its value before they became president at any point in the following years? (2027-2028)",
-    "Will Russian Foreign Minister Sergey Lavrov visit Florida in December 2026?"
-   ]
-  },
-  {
-   "type": "binaire",
-   "forme": "IA, technologie",
-   "questions": 3,
-   "compartiments": {
-    "sciences-techniques:attentes": 2,
-    "sciences-techniques:ia": 2,
-    "politique-americaine:congres": 1
-   },
-   "exemples": [
-    "Will any of these AI companies (Lovable, DeepSeek, or Perplexity) have a funding round in December 2026?",
-    "Will Congress pass an FY2027 NDAA containing new AI-chip export-control restrictions before 2027?",
-    "Will Anthropic make a successor to Claude Opus 5.5 or Claude Fable 5.2 generally available before January 7, 2027?"
-   ]
-  },
-  {
-   "type": "numerique",
-   "forme": "météo",
-   "questions": 3,
-   "compartiments": {
-    "climat-extremes:atmosphere": 1,
-    "climat-extremes:tendance": 1,
-    "dirigeants-elus:diplomatie_personnelle": 1
-   },
-   "exemples": [
-    "What will be the lowest temperature at Summit, Greenland during December 2026?",
-    "What will the snow depth at Rein i.T. Tristenboden, South Tyrol, be on 8 January 2027?",
-    "What will the snow depth at Prettau Merbalm (Ahrntal, South Tyrol, 2,002 m) be at 07:00 CET on 8 January 2027?"
-   ]
-  },
-  {
-   "type": "binaire",
-   "forme": "élection, vote, sondage",
-   "questions": 2,
-   "compartiments": {
-    "calendriers-echeances:elections": 1,
-    "politique-interieure:elections": 1
-   },
-   "exemples": [
-    "Will the French Parliament pass the 2027 national budget by vote before 2027?",
-    "Will Maariv publish a Lazar Research Knesset seat projection from December 26, 2026 through January 6, 2027?"
+    "Will the Ninth Circuit issue its decision in xAI's appeal challenging California's AB 2013 (generative-AI training-data transparency law) before January 8, 2027?",
+    "Will Judge John L. Kane sentence Mohamed Sabry Soliman to life in prison plus 50 years?"
    ]
   },
   {
@@ -405,31 +217,31 @@
    ]
   },
   {
-   "type": "choix_multiple",
-   "forme": "sport",
-   "questions": 2,
-   "compartiments": {
-    "competitions-culture:calendrier": 1,
-    "competitions-culture:classements_force": 1,
-    "competitions-culture:forme": 1
-   },
-   "exemples": [
-    "Who will be ranked first in the Men's FIS Alpine Ski World Cup standings at the end of 2026?",
-    "Wolves v Everton, FA Cup third round (8 January 2027): what will the result be at the end of 90 minutes?"
-   ]
-  },
-  {
-   "type": "choix_multiple",
+   "type": "binaire",
    "forme": "IA, technologie",
    "questions": 2,
    "compartiments": {
-    "sciences-techniques:bancs_ia": 2,
-    "sciences-techniques:ia": 2,
+    "politique-americaine:congres": 1,
+    "politique-interieure:procedures": 1,
     "sciences-techniques:attentes": 1
    },
    "exemples": [
-    "Which AI lab will have the top-scoring model on the Arena \"Creative Writing\" leaderboard on January 1, 2027?",
-    "Which lab's model will rank #1 on the LMArena (arena.ai) Text leaderboard (overall, default view) on January 5, 2027?"
+    "Will Congress pass an FY2027 NDAA containing new AI-chip export-control restrictions before 2027?",
+    "Will Anthropic make a successor to Claude Opus 5.5 or Claude Fable 5.2 generally available before January 7, 2027?"
+   ]
+  },
+  {
+   "type": "binaire",
+   "forme": "prix ou rendement",
+   "questions": 2,
+   "compartiments": {
+    "crises-bancaires:marches": 1,
+    "economie-entreprises:finance_entreprise": 1,
+    "sciences-techniques:attentes": 1
+   },
+   "exemples": [
+    "Will Arbor Realty Trust declare dividends on all of its Series D, E and F preferred stock between December 20, 2026 and January 7, 2027?",
+    "Will Lenovo (including Motorola) announce AI smart glasses with a price or availability date for a market outside mainland China before January 8, 2027?"
    ]
   },
   {
@@ -447,24 +259,33 @@
    ]
   },
   {
-   "type": "binaire",
-   "forme": "accord, rencontre, diplomatie",
-   "questions": 1,
-   "compartiments": {
-    "union-europeenne:budget": 1,
-    "union-europeenne:institutions": 1
-   },
+   "type": "numerique",
+   "forme": "météo",
+   "questions": 2,
+   "compartiments": {},
    "exemples": [
-    "Will the European Council reach a political agreement on the overall 2028-2034 Multiannual Financial Framework before January 1, 2027?"
+    "What will the snow depth at Rein i.T. Tristenboden, South Tyrol, be on 8 January 2027?",
+    "What will the snow depth at Prettau Merbalm (Ahrntal, South Tyrol, 2,002 m) be at 07:00 CET on 8 January 2027?"
    ]
   },
   {
    "type": "binaire",
-   "forme": "météo",
+   "forme": "dirigeant, mandat",
+   "questions": 1,
+   "compartiments": {
+    "dirigeants-elus:executifs": 1
+   },
+   "exemples": [
+    "Will the sitting U.S. president’s net worth reach ≥4x its value before they became president at any point in the following years? (2027-2028)"
+   ]
+  },
+  {
+   "type": "binaire",
+   "forme": "élection, vote, sondage",
    "questions": 1,
    "compartiments": {},
    "exemples": [
-    "Will a Met Office snow or ice warning be in force anywhere in the UK on New Year’s Day 2027?"
+    "Will Maariv publish a Lazar Research Knesset seat projection from December 26, 2026 through January 6, 2027?"
    ]
   },
   {
@@ -506,15 +327,16 @@
    ]
   },
   {
-   "type": "numerique",
+   "type": "choix_multiple",
    "forme": "IA, technologie",
    "questions": 1,
    "compartiments": {
-    "sciences-techniques:attentes": 1,
-    "sciences-techniques:ia": 1
+    "sciences-techniques:bancs_ia": 1,
+    "sciences-techniques:ia": 1,
+    "sciences-techniques:recherche": 1
    },
    "exemples": [
-    "What percentage of AI Gateway requests will DeepSeek have on December 30, 2026 according to Vercel?"
+    "Which lab's model will rank #1 on the LMArena (arena.ai) Text leaderboard (overall, default view) on January 5, 2027?"
    ]
   },
   {
@@ -537,6 +359,15 @@
    "compartiments": {},
    "exemples": [
     "What term of imprisonment will Bay County Circuit Judge Shonna Young Gay impose on Charles Edd Caulk Jr. on January 8, 2027?"
+   ]
+  },
+  {
+   "type": "choix_multiple",
+   "forme": "sport",
+   "questions": 1,
+   "compartiments": {},
+   "exemples": [
+    "Wolves v Everton, FA Cup third round (8 January 2027): what will the result be at the end of 90 minutes?"
    ]
   },
   {

@@ -1,10 +1,10 @@
 {
  "w": 0.15,
  "questions_au_journal": 52,
- "resolues": 26,
- "ecart_moyen": -0.0807,
+ "resolues": 27,
+ "ecart_moyen": -0.0743,
  "e_processus": {
-  "richesse": 1.1535,
+  "richesse": 1.1458,
   "seuil": 20.0,
   "atteint_a": null,
   "trajet": [
@@ -33,7 +33,8 @@
    1.1428,
    1.1677,
    1.1632,
-   1.1535
+   1.1535,
+   1.1458
   ]
  },
  "verdict": "en cours",
@@ -271,6 +272,15 @@
    "p_bot_gagnante": 0.74,
    "p_melange_gagnante": 0.659,
    "ecart": 0.1159
+  },
+  {
+   "question_id": "46887",
+   "titre": "What will be the nationwide wastewater detection category of rotavirus on January 1, 2027?",
+   "n_options": 4,
+   "constatee_le": "2027-01-02T03:44:51+00:00",
+   "p_bot_gagnante": 0.6,
+   "p_melange_gagnante": 0.5475,
+   "ecart": 0.0916
   }
  ],
  "note": "écart = perte(mélange) − perte(bot) sur l'option gagnante ; négatif : le mélange aide"

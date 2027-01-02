@@ -1,20 +1,20 @@
 {
- "calcule_le": "2027-01-01",
+ "calcule_le": "2027-01-02",
  "fenetre_etalon": [
-  "2026-07-03",
-  "2027-01-01"
+  "2026-07-04",
+  "2027-01-02"
  ],
- "questions_fenetre": 676,
+ "questions_fenetre": 820,
  "sondes": {
   "relations": {
    "actif": true,
    "plafond": 0.05,
-   "k": -0.5,
+   "k": -0.3,
    "etalon": {
-    "k": -0.5,
-    "lues": 15,
-    "perte_base": 0.6426,
-    "perte_k": 0.594
+    "k": -0.3,
+    "lues": 21,
+    "perte_base": 0.723,
+    "perte_k": 0.7041
    },
    "log_e": 0.0,
    "resolues": 0
@@ -22,10 +22,12 @@
   "ponts": {
    "actif": true,
    "plafond": 0.05,
-   "k": 0.0,
+   "k": 2.1,
    "etalon": {
-    "k": 0.0,
-    "lues": 7
+    "k": 2.1,
+    "lues": 10,
+    "perte_base": 0.7831,
+    "perte_k": 0.6325
    },
    "log_e": 0.0,
    "resolues": 0
@@ -36,9 +38,9 @@
    "k": -3.0,
    "etalon": {
     "k": -3.0,
-    "lues": 20,
-    "perte_base": 0.4257,
-    "perte_k": 0.3682
+    "lues": 19,
+    "perte_base": 0.4413,
+    "perte_k": 0.3844
    },
    "log_e": 0.0,
    "resolues": 0
