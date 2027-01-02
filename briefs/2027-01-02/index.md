@@ -1,0 +1,18 @@
+# Briefs du 2027-01-02
+
+- [declaration-de-donald-trump-sur-le-sort-du-guide-supreme-ira](declaration-de-donald-trump-sur-le-sort-du-guide-supreme-ira.md) (gemini/gemini-flash-latest)
+- [deces-d-un-cycliste-percute-par-un-camion-grue-a-tsing-yi](deces-d-un-cycliste-percute-par-un-camion-grue-a-tsing-yi.md) (gemini/gemini-flash-latest)
+- [entree-en-vigueur-de-hausses-fiscales-et-de-nouvelles-restri](entree-en-vigueur-de-hausses-fiscales-et-de-nouvelles-restri.md) (gemini/gemini-flash-latest)
+- [soutien-de-javier-milei-a-l-operation-aerienne-americaine-co](soutien-de-javier-milei-a-l-operation-aerienne-americaine-co.md) (gemini/gemini-flash-latest)
+- [intemperies-et-routes-bloquees-dans-le-nord-du-pakistan](intemperies-et-routes-bloquees-dans-le-nord-du-pakistan.md) (gemini/gemini-flash-latest)
+- [operation-conjointe-des-etats-unis-et-d-israel-contre-l-iran](operation-conjointe-des-etats-unis-et-d-israel-contre-l-iran.md) (gemini/gemini-flash-latest)
+- [cuba-la-havane-accuse-les-etats-unis-d-une-frappe-aerienne-e](cuba-la-havane-accuse-les-etats-unis-d-une-frappe-aerienne-e.md) (gemini/gemini-flash-latest)
+- [des-elus-democrates-preparent-la-destitution-de-donald-trump](des-elus-democrates-preparent-la-destitution-de-donald-trump.md) (gemini/gemini-flash-latest)
+- [frappes-conjointes-signalees-des-etats-unis-et-d-israel-en-i](frappes-conjointes-signalees-des-etats-unis-et-d-israel-en-i.md) (gemini/gemini-flash-latest)
+- [piratage-informatique-de-la-federation-espagnole-de-football](piratage-informatique-de-la-federation-espagnole-de-football.md) (gemini/gemini-flash-latest)
+- [calendrier-des-evenements-geopolitiques-annonces-pour-2027](calendrier-des-evenements-geopolitiques-annonces-pour-2027.md) (gemini/gemini-flash-latest)
+- [transition-politique-au-venezuela-un-an-apres-la-capture-de](transition-politique-au-venezuela-un-an-apres-la-capture-de.md) (gemini/gemini-flash-latest)
+- [revocation-contestee-a-la-tete-de-la-television-publique-lit](revocation-contestee-a-la-tete-de-la-television-publique-lit.md) (gemini/gemini-flash-latest)
+- [le-harcelement-en-ligne-pousse-les-journalistes-femmes-a-l-a](le-harcelement-en-ligne-pousse-les-journalistes-femmes-a-l-a.md) (mistral/mistral-small-latest)
+- [opposition-venezuelienne-exige-des-elections-via-des-manifes](opposition-venezuelienne-exige-des-elections-via-des-manifes.md) (mistral/mistral-small-latest)
+- [trump-evoque-une-probabilite-de-50-a-70-de-la-mort-du-guide](trump-evoque-une-probabilite-de-50-a-70-de-la-mort-du-guide.md) (mistral/mistral-small-latest)
